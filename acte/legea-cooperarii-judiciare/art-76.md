@@ -1,0 +1,11 @@
+---
+articol: 76
+titlu: "Extrădarea aparentă"
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 76 - Extrădarea aparentă
+
+(1) Când cererea de predare este formulată în baza unor acte internaționale speciale, cum sunt statutele tribunalelor penale internaționale, remiterea pentru urmărire și judecată a persoanelor învinuite de săvârșirea unor crime grave se examinează printr-o procedură legală distinctă.
+
+(2) De asemenea, începând cu data la care România va fi membră a Uniunii Europene, dispozițiile prezentului titlu nu se vor mai aplica în raporturile cu celelalte state membre ale acesteia, fiind înlocuite cu dispozițiile titlului III.

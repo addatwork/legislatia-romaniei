@@ -1,0 +1,11 @@
+---
+articol: 72
+titlu: "Primirea extrădatului"
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 72 - Primirea extrădatului
+
+(1) Persoana extrădată, adusă în România, va fi, de urgență, predată administrației penitenciare sau autorității judiciare competente, după caz.
+
+(2) Dacă extradatul a fost condamnat în lipsa, el va fi rejudecat, la cerere, cu respectarea drepturilor prevăzute la art. 34 alin. (1).

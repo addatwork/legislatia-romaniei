@@ -1,0 +1,11 @@
+---
+articol: 15
+titlu: "Alte modalități de transmitere a cererilor"
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 15 - Alte modalități de transmitere a cererilor
+
+(1) Pentru transmiterea cererilor în baza acordului între statul solicitant și statul solicitat, pot fi folosite și mijloacele electronice adecvate, în special faxul, atunci când sunt disponibile, dacă autenticitatea și confidențialitatea cererii, precum și credibilitatea datelor transmise sunt garantate.
+
+(2) Dispozițiile alineatului precedent nu împiedică recurgerea la căile urgente prevăzute la art. 14.

@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: "Dreptul aplicabil"
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 7 - Dreptul aplicabil
+
+Cererile de asistență judiciară adresate autorităților române se îndeplinesc potrivit dreptului procesual intern român, dacă prin prezenta lege nu se prevede altfel.

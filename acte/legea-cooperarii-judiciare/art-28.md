@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: "Gravitatea pedepsei"
+cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 28 - Gravitatea pedepsei
+
+Extrădarea este acordată de România, în vederea urmăririi penale sau a judecății, numai pentru fapte a căror săvârșire atrage, potrivit legislației statului solicitant și legislației române, o pedeapsă privativă de libertate mai mare de 2 ani, iar în vederea executării unei sancțiuni penale, numai dacă aceasta este mai mare de un an.
