@@ -22,6 +22,6 @@ f) solicitarea de informații cu privire la rezultatul medierii;
 
 g) instrumentarea cazului împreună cu asistentul familial.
 
-(2) În cazul comiterii actelor de violenta în familie, organele de poliție intervin la sesizarea victimei, a altui membru de familie sau a unei autorități.
+(2) În cazul comiterii actelor de violență în familie, organele de poliție intervin la sesizarea victimei, a altui membru de familie, a unei autorități sau din oficiu.
 
 (3) Lucrătorul de poliție va anunța imediat autoritatea competentă la nivel local, în legătură cu situația victimei.

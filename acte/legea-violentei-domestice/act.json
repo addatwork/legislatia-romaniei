@@ -1,12 +1,16 @@
 {
   "cod": "legea-violentei-domestice",
   "titlu": "Legea violenței domestice (Legea nr. 217/2003)",
-  "in_vigoare_din": "2003-08-27",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2004-01-08",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 367 din 29 mai 2003",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/44014",
-  "articole": 31,
+  "act_modificator": {
+    "titlu": "Ordonanța Guvernului nr. 95/2003",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 13 din 8 ianuarie 2004",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/48921"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/60818",
+  "articole": 36,
   "cuprins": [
     {
       "nivel": 0,

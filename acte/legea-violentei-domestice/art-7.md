@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 (1) Comunitățile locale, prin reprezentanți legali, precum și autoritățile administrației publice locale asigura condiții pentru consolidarea familiei, pentru prevenirea conflictelor și a violențelor în familie.
 
-(2) În cazul declanșării unor violențe, comunitățile locale, prin reprezentanți legali, precum și autoritățile administrației publice vor acorda sprijinul logistic, informațional și material Agenției Naționale pentru Protecția Familiei.
+(2) În cazul declanșării unor violențe în familie, comunitățile locale, prin reprezentanții legali, precum și autoritățile administrației publice vor acorda sprijinul logistic, informațional și material Agenției Naționale pentru Protecția Familiei, respectiv compartimentelor aflate în coordonarea sa.
 
 (3) Primării și consiliile locale vor conlucra cu organizațiile de cult, organizațiile neguvernamentale, precum și cu oricare alte persoane juridice și fizice implicate în acțiuni caritabile, acordându-le sprijinul necesar în vederea îndeplinirii obiectivelor prevăzute la alin. (1) și (2).
 
