@@ -8,9 +8,9 @@ cale: []
 
 Constituie contravenții următoarele fapte dacă, potrivit legii penale, nu sunt considerate infracțiuni:
 
-a) comercializarea de către agenții economici a aparatelor de marcat electronice fiscale fără avizul Comisiei de avizare a distribuției și utilizării aparatelor de marcat electronice fiscale ori nerespectarea condițiilor stipulate în aviz, altele decât cele definite ca fiind contravenții în prezentul articol;
+a) comercializarea de către agenții economici a aparatelor de marcat electronice fiscale fără avizul Comisiei de avizare a distribuitorilor și a aparatelor de marcat electronice fiscale ori nerespectarea condițiilor stipulate în aviz, altele decât cele definite ca fiind contravenții în prezentul articol;
 
-b) neîndeplinirea obligației agenților economici de a utiliza aparate de marcat electronice fiscale avizate conform art. 5 alin. (2), la termenele stabilite la art. 6, cu excepția prevăzută la art. 1 alin. (5), neemiterea bonului fiscal pentru toate bunurile livrate sau serviciile prestate ori emiterea de bonuri cu o valoare inferioară celei reale, precum și nereintroducerea datelor înscrise pe rola jurnal privind tranzacțiile efectuate de la ultima închidere zilnica până în momentul stergerii memoriei operative;
+b) neîndeplinirea obligației agenților economici de a se dota și de a utiliza aparate de marcat electronice fiscale avizate conform art. 5 alin. (2), la termenele stabilite la art. 6, cu excepția prevăzută la art. 1 alin. (4), neemiterea bonului fiscal pentru toate bunurile livrate sau serviciile prestate ori emiterea de bonuri cu o valoare inferioară celei reale, precum și nereintroducerea datelor înscrise pe rola jurnal privind tranzacțiile efectuate de la ultima închidere zilnică până în momentul ștergerii memoriei operative;
 
 c) emiterea bonului fiscal fără ca acesta să conțină toate datele prevăzute la art. 4 alin. (1);
 
@@ -18,18 +18,22 @@ d) nepredarea bonului fiscal clientului de către operatorul aparatului de marca
 
 e) neîndeplinirea de către utilizatorii aparatelor de marcat electronice fiscale a obligației de a afișa anunțurile de atenționare prevăzute la art. 9 alin. (2);
 
-f) nerespectarea de către utilizatori a obligației de a anunta unitatea de service desemnată de distribuitorul autorizat ori, după caz, distribuitorul sau reprezentantul acestuia în momentul constatării defectării aparatelor de marcat electronice fiscale;
+f) neîndeplinirea de către utilizatorii aparatelor de marcat electronice fiscale a obligației de a preda raportul memoriei fiscale, conform dispozițiilor art. 4 alin. (10);
 
-g) folosirea de către agenții economici care utilizează aparate de marcat electronice fiscale a altor consumabile decât cele prevăzute la art. 4 alin. (6);
+g) nerespectarea de către utilizatori a obligației de a anunța unitatea de service desemnată de distribuitorul autorizat ori, după caz, distribuitorul sau reprezentantul acestuia în momentul constatării defectării aparatelor de marcat electronice fiscale;
 
-h) nerespectarea obligațiilor ce revin distribuitorilor autorizați prin unitățile de service acreditate de a instala, de a repune în funcțiune aparatele de marcat electronice fiscale defecte ori de a le înlocui în termenul prevăzut la art. 5 alin. (5);
+h) încălcarea de către agenții economici care utilizează aparate de marcat electronice fiscale a dispozițiilor art. 4 alin. (6), precum și încălcarea de către furnizorii consumabilelor destinate aparatelor de marcat electronice fiscale a dispozițiilor art. 4 alin. (8);
 
-i) nerespectarea de către distribuitorii autorizați care încetează activitatea de comercializare a aparatelor de marcat electronice fiscale, precum și de cei cărora li s-a retras avizul de distribuție și utilizare a aparatelor de marcat electronice fiscale a obligațiilor ce le revin potrivit prezentei ordonanțe de urgență, pentru aparatele livrate;
+i) încălcarea de către distribuitorii autorizați și de către unitățile acreditate de aceștia a dispozițiilor art. 4 alin. (7);
 
-j) nerespectarea obligației de a păstra și arhiva rola jurnal, raportul fiscal de închidere zilnica și registrul special, prevăzut la art. 1 alin. (5);
+j) nerespectarea obligațiilor ce revin distribuitorilor autorizați, prin unitățile de service acreditate, de a instala aparatul de marcat electronic fiscal nou și de a înlocui memoria fiscală defectă ori a cărei capacitate de stocare a fost epuizată, în termenul prevăzut la art. 5 alin. (5);
 
-k) nerespectarea obligației de a păstra, de a completa și de a actualiza cartea de intervenții prevăzută la art. 5 alin. (3), precum și nerespectarea prevederilor art. 1 alin. (5);
+k) nerespectarea de către distribuitorii autorizați care încetează activitatea de comercializare a aparatelor de marcat electronice fiscale, precum și de cei cărora li s-a retras avizul de distribuție și utilizare a aparatelor de marcat electronice fiscale a obligațiilor ce le revin potrivit prezentei ordonanțe de urgență, pentru aparatele livrate;
 
-l) nerespectarea obligației de a preda spre păstrare și arhivare memoria fiscală, conform prevederilor art. 4 alin. (5);
+l) nerespectarea obligației de a păstra și arhiva rola jurnal, raportul fiscal de închidere zilnică și registrul special, prevăzut la art. 1 alin. (4);
 
-m) comercializarea de aparate de marcat electronice fiscale care nu sunt sigilate potrivit dispozițiilor art. 3 alin. (5), nerespectarea prevederilor art. 8 alin. (2), precum și nerespectarea prevederilor normelor prevăzute la art. 15.
+m) nerespectarea obligației de a păstra, de a completa și de a actualiza cartea de intervenții prevăzută la art. 5 alin. (3), precum și nerespectarea prevederilor art. 1 alin. (4);
+
+n) nerespectarea obligației de a preda spre păstrare și arhivare memoria fiscală, conform prevederilor art. 4 alin. (5);
+
+o) comercializarea de aparate de marcat electronice fiscale care nu sunt sigilate potrivit dispozițiilor art. 3 alin. (5), nerespectarea prevederilor art. 8 alin. (2), precum și nerespectarea prevederilor normelor prevăzute la art. 15.

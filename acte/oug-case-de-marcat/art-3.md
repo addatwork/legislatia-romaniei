@@ -22,6 +22,6 @@ e) asigurarea continuității funcționării și înregistrării datelor, coeren
 
 (3) Memoria fiscală este un dispozitiv unic inscriptibil din modulul fiscal, care trebuie să permită obligatoriu acumulări progresive ale datelor fără ca acestea să poată fi modificate sau șterse, precum și conservarea în timp a acestora pe o perioadă de minimum 10 ani.
 
-(4) În memoria fiscală se vor stoca următoarele date: denumirea și codul fiscal ale emitentului, adresa de la locul de instalare a aparatului, logotipul și seria fiscală ale aparatului, precum și datele prevăzute la alin. (2) lit. c).
+(4) În memoria fiscală se vor stoca următoarele date: denumirea și codul fiscal al emitentului, adresa de la locul de instalare a aparatului, logotipul și seria fiscală ale aparatului, precum și datele prevăzute la alin. (2) lit. c).
 
 (5) Aparatele de marcat electronice fiscale vor fi sigilate prin aplicarea unui sigiliu fiscal de către persoane autorizate în acest scop de Ministerul Finanțelor Publice.

@@ -6,9 +6,9 @@ cale: []
 
 # Articolul 2
 
-(1) Se exceptează de la prevederile art. 1 alin. (1):
+Se exceptează de la prevederile art. 1 alin. (1):
 
-a) comerțul ocazional cu produse agricole efectuat de producătorii agricoli individuali în piețe, târguri, oboare sau alte locuri publice autorizate, precum și vânzările efectuate prin automatele comerciale;
+a) comerțul ocazional cu produse agricole efectuat de producătorii agricoli individuali în piețe, târguri, oboare sau alte locuri publice autorizate, livrările de bunuri efectuate prin automatele comerciale, precum și activitățile de jocuri de noroc desfășurate cu mijloace tehnice de joc ce funcționează pe baza acceptatoarelor de bancnote sau monede;
 
 b) serviciile de alimentație publică efectuate în mijloace de transport public de călători;
 
@@ -22,8 +22,24 @@ f) activitățile pentru care încasările se realizează pe bază de bonuri cu 
 
 g) activitățile de asigurări, precum și activitățile financiare și bancare, cu excepția caselor de schimb valutar aparținând persoanelor juridice autorizate;
 
-h) activitățile desfășurate în mod independent de persoanele fizice autorizate, inclusiv ca profesii liberale, exclusiv activitățile de taximetrie auto pentru mărfuri și persoane;
+h) activitățile desfășurate ca profesii libere sub toate formele de organizare care nu implică crearea unei societăți comerciale, precum și activitățile economice desfășurate în mod independent de persoanele fizice autorizate potrivit legii, cu excepția activităților de taximetrie auto pentru mărfuri și persoane;
 
-i) vânzarea obiectelor de cult și serviciile religioase prestate de instituțiile de cult.
+i) vânzarea obiectelor de cult și serviciile religioase prestate de instituțiile de cult;
 
-(2) În situația în care un agent economic prestează atât activități prevăzute la alin. (1) lit. a)-i), cât și activități pentru care este obligatorie utilizarea aparatelor de marcat electronice fiscale, acesta este obligat să organizeze gestiuni și evidențe contabile distincte pentru aceste activități.
+j) vânzarea bunurilor de folosință îndelungată, definite potrivit legii;
+
+k) comerțul cu amănuntul prin comis-voiajori, precum și prin corespondență, cu excepția livrărilor de bunuri la domiciliu efectuate de către magazine;
+
+l) serviciile de instalații, reparații și întreținere a bunurilor, efectuate la domiciliul clientului;
+
+m) vânzarea pachetelor de servicii turistice sau de componente ale acestora de către agențiile de turism, definite potrivit legii;
+
+n) furnizarea la domiciliul clientului a energiei electrice și termice, a gazelor naturale, a apei, a serviciilor de telefonie, inclusiv de telefonie mobilă, de poștă și curier, de salubritate, de televiziune, inclusiv prin cablu, de Internet;
+
+o) efectuarea lucrărilor de construcții, reparații, amenajări și întreținere de locuințe;
+
+p) serviciile medicale cu plată prestate la domiciliul sau la locul de muncă al clientului;
+
+r) vânzările de bunuri și prestările de servicii care nu se încasează integral cu numerar și/sau substituite de numerar;
+
+s) vânzările de bunuri și prestările de servicii care nu se încasează integral în momentul livrării bunului sau prestării serviciului.
