@@ -1,0 +1,32 @@
+{
+  "cod": "legea-contenciosului-administrativ",
+  "titlu": "Legea contenciosului administrativ (Legea nr. 554/2004)",
+  "in_vigoare_din": "2005-01-06",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1.154 din 7 decembrie 2004",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/57426",
+  "articole": 31,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Procedura de soluționare a cererilor în contenciosul administrativ"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Procedura de executare"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

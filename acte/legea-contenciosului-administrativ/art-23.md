@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: "Obligația publicării"
+cale: ["Capitolul III"]
+---
+
+# Articolul 23 - Obligația publicării
+
+Hotărârile judecătorești definitive și irevocabile, prin care s-au anulat acte administrative cu caracter normativ, sunt general obligatorii și au putere numai pentru viitor. Ele se publică în Monitorul Oficial al României, Partea I, sau, după caz, în monitoarele oficiale ale județelor ori al municipiului București, la cererea instanței de executare ori a reclamantului, fiind scutite de plată taxelor de publicitate.

@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: "Judecarea cauzelor aflate pe rol"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 27 - Judecarea cauzelor aflate pe rol
+
+Cauzele aflate pe rolul instanțelor la data intrării în vigoare a prezentei legi vor continua să se judece potrivit legii aplicabile în momentul sesizării instanței.

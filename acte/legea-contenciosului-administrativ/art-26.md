@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: "Acțiunea în regres"
+cale: ["Capitolul III"]
+---
+
+# Articolul 26 - Acțiunea în regres
+
+Conducătorul autorității publice se poate îndrepta cu acțiune împotriva celor vinovați de neexecutarea hotărârii, potrivit dreptului comun. În cazul în care cei vinovați sunt funcționari publici, se vor aplica reglementările speciale.
