@@ -6,6 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 67
 
-(1) Terenurile situate în intravilan și extravilan pot fi înstrăinate, indiferent de întinderea suprafeței, prin acte juridice între vii, încheiate în forma autentică.
-
-(2) În toate cazurile de dobândire, prin acte juridice între vii, proprietatea dobânditorului nu poate depăși 100 ha teren agricol în echivalent arabil, de familie, sub sancțiunea nulității absolute a actului de înstrăinare.
+Abrogat.

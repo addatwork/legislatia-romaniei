@@ -19,3 +19,5 @@ cale: ["Capitolul VII"]
 (6) Pentru terenurile scoase definitiv din circuitul agricol și silvic pentru construcții care deservesc activitățile agricole și silvice, lucrările de îmbunătățiri funciare, regularizarea cursurilor de apa, realizarea de surse de apa potabila și obiective meteorologice nu se datorează taxele prevăzute la alin. 4.
 
 (7) De asemenea, se exceptează de la plata taxelor prevăzute la alin. (4) perimetrele agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
+
+(8) Soldul Fondului de ameliorare a fondului funciar constituit potrivit legii, rămas neutilizat la finele anului, se reportează în anul următor și se utilizează cu aceeași destinație.

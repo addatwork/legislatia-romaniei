@@ -10,7 +10,7 @@ cale: ["Capitolul II"]
 
 (2) Persoanele cărora li s-a reconstituit dreptul de proprietate, potrivit legii, în limita suprafeței de teren de până la 10 ha de familie și cărora li s-a aplicat cota de reducere, potrivit art. 14 alin. (3) din lege, pot formula cerere pentru suprafețele de teren care au constituit aceasta cotă. Cererile se formulează în cazul în care cota de reducere a depășit procentul de 5%.
 
-(3) Cererea se depune la primăria localității sau, după caz, la primăriile localităților în raza cărora se află terenul pentru care urmează să se reconstituie dreptul de proprietate, personal sau prin poștă, cu confirmare de primire, în termen de 90 de zile de la data intrării în vigoare a prezentei legi, sub sancțiunea decăderii.
+(3) Cererea se depune la primăria localității sau, după caz, la primăriile localităților în a căror raza teritorială se află terenul pentru care urmează să fie reconstituit dreptul de proprietate, personal sau prin poștă, cu confirmare de primire, până la data de 31 decembrie 1998, sub sancțiunea decăderii din termen.
 
 (4) Cererea va cuprinde:
 
@@ -32,11 +32,11 @@ c) o declarație în care se va menționa, pe propria răspundere, suprafața to
 
 (7) Pentru cererile depuse prin poștă, pe confirmarea de primire se vor menționa numărul de înregistrare a cererii și data acesteia.
 
-(8) Primarul sau secretarul consiliului local este obligat să primească cererea și să o înregistreze, indiferent dacă aceasta cuprinde sau nu toate mențiunile precizate în alin. (4) și dacă nu este însoțită de toate actele prevăzute la alin. (5). În acest caz, primarul sau secretarul este obligat să comunice solicitantului ca, înlăuntrul termenului de 90 de zile, să depună toate actele menționate la alin. (5), sub sancțiunea decăderii acestuia din termen.
+(8) Primarul sau secretarul consiliului local este obligat să primească cererea și să o înregistreze, indiferent dacă aceasta cuprinde sau nu cuprinde toate mențiunile precizate la alin. (4) și dacă nu este însoțită de toate actele prevăzute la alin. (5). În acest caz, primarul sau secretarul este obligat să comunice solicitantului ca, până la data de 31 decembrie 1998, să depună toate actele menționate la alin. (5), sub sancțiunea decăderii acestuia din termen.
 
 (9) Nerespectarea obligațiilor prevăzute la alin. (6) de către primar sau secretar atrage după sine atât răspunderea administrativă și disciplinară a acestuia, potrivit legii, cât și plata de daune cominatorii sau, după caz, și de daune-interese.
 
-(10) După expirarea termenului de 90 de zile prevăzut la alin. (3), primarul este obligat ca, în termen de 30 de zile, să întocmească situația privind categoriile de persoane, terenurile agricole solicitate și balanța fondului funciar pe localitate - comuna, oraș, municipiu -, în vederea reconstituirii dreptului de proprietate, potrivit legii. Înlăuntrul acestui termen, primarul le va transmite prefectului, sub semnătura.
+(10) După data de 31 decembrie 1998, prevăzută la alin. (3), primarul este obligat ca, în termen de 30 de zile, să întocmească situația privind categoriile de persoane, terenurile agricole solicitate și balanța fondului funciar pe localitate - comuna, oraș sau municipiu - în vederea reconstituirii dreptului de proprietate, potrivit legii. Înlăuntrul acestui termen primarul le va transmite prefectului, sub semnătură.
 
 (11) În termen de 15 zile de la primire, prefectul va întocmi situația privind categoriile de persoane solicitante și balanța fondului funciar pe județ, pe care le va transmite, în același termen, Departamentului pentru Administrație Publică Locală.
 

@@ -16,4 +16,6 @@ cale: ["Capitolul III"]
 
 (5) Terenurile fără construcții, neafectate de lucrări de investiții aprobate, potrivit legii, din intravilanul localităților, aflate în administrarea consiliilor locale, considerate proprietate de stat prin aplicarea dispozițiilor Decretului nr. 712/1966 și a altor acte normative speciale, se restituie foștilor proprietari sau moștenitorilor acestora, după caz, la cerere.
 
+(5^1) Cererile de restituire prevăzute la alin. (5), împreună cu copiile de pe actele de proprietate, se depun la primăria localității sau, după caz, la primăriile localităților în raza cărora se afla situat terenul, personal sau prin posta, cu confirmare de primire, până la data de 1 noiembrie 2001, sub sancțiunea decăderii din termen.
+
 (6) Atribuirea în proprietate a terenurilor prevăzute de alin. (2)-(5) se va face, prin ordinul prefectului, la propunerea primăriilor, făcută pe baza verificării situației juridice a terenurilor.

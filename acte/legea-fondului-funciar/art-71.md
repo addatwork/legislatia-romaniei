@@ -6,4 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 71
 
-Terenurile agricole din extravilan nu pot face obiectul unei executări silite sau voluntare decât în cazurile prevăzute de lege.
+Abrogat.

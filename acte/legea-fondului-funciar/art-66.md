@@ -6,4 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 66
 
-Terenurile proprietate privată, indiferent de titularul lor, sunt și rămân în circuitul civil. Ele pot fi dobândite și înstrăinate prin oricare dintre modurile stabilite de legislația civilă, cu respectarea dispozițiilor din prezenta lege.
+Abrogat.
