@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 15
+
+Persoanele care asistă la ședințele publice, invitate sau din proprie inițiativă, trebuie să respecte regulamentul de organizare și funcționare a autorității publice. În cazul în care președintele de ședință constată că o persoană a încălcat regulamentul, va dispune avertizarea și, în ultimă instanță, evacuarea acesteia.

@@ -1,0 +1,27 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+În sensul prezentei legi, termenii de mai jos se definesc astfel:
+
+a) act normativ - actul emis sau adoptat de o autoritate publică, cu aplicabilitate generală;
+
+b) luarea deciziei - procesul deliberativ desfășurat de autoritățile publice;
+
+c) elaborarea de acte normative - procedura de redactare a unui proiect de act normativ anterior supunerii spre adoptare;
+
+d) recomandare - orice punct de vedere, sugestie, propunere sau opinie, exprimată verbal sau în scris, primită de către autoritățile publice de la orice persoană interesată în procesul de luare a deciziilor și în procesul de elaborare a actelor normative;
+
+e) obligația de transparență - obligația autorităților administrației publice de a informa și de a supune dezbaterii publice proiectele de acte normative, de a permite accesul la luarea deciziilor administrative și la minutele ședințelor publice;
+
+f) asociație legal constituită - orice organizație civică, sindicală, patronală sau orice alt grup asociativ de reprezentare civică;
+
+g) minuta - documentul scris în care se consemnează în rezumat punctele de vedere exprimate de participanți la o ședința, precum și rezultatul dezbaterilor;
+
+h) ordine de precădere - ordinea care determină prioritatea participării la ședințele publice, în raport cu interesul manifestat față de subiectul ședinței;
+
+i) ședință publică - ședința desfășurată în cadrul autorităților administrației publice și la care are acces orice persoană interesată.
