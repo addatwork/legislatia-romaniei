@@ -1,0 +1,357 @@
+{
+  "cod": "cod-muncii",
+  "titlu": "Codul muncii (Legea nr. 53/2003)",
+  "in_vigoare_din": "2003-03-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 72 din 5 februarie 2003",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/41627",
+  "articole": 298,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Domeniul de aplicare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Principii fundamentale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Contractul individual de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Încheierea contractului individual de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Executarea contractului individual de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Modificarea contractului individual de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Suspendarea contractului individual de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Încetarea contractului individual de muncă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Încetarea de drept a contractului individual de muncă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Concedierea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Concedierea pentru motive care țin de persoana salariatului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Concedierea pentru motive care nu țin de persoana salariatului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Concedierea colectivă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Dreptul la preaviz"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Controlul și sancționarea concedierilor nelegale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Demisia"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Contractul individual de muncă pe durata determinata"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Munca prin agent de muncă temporară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Contractul individual de muncă cu timp parțial"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Munca la domiciliu"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Timpul de muncă și timpul de odihnă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Timpul de muncă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Durata timpului de muncă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Munca suplimentară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Munca de noapte"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Norma de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Repausuri periodice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Pauza de masă și repausul zilnic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Repausul săptămânal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Sărbătorile legale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Concediile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Concediul de odihnă anual și alte concedii ale salariaților"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Concediile pentru formare profesională"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Salarizarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Salariul minim garantat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Plata salariului"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Fondul de garantare pentru plata creanțelor salariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Protecția drepturilor salariaților în cazul transferului întreprinderii, al unității sau al unor părți ale acesteia"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Sănătatea și securitatea în munca"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Comitetul de securitate și sănătate în muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Protecția salariaților prin servicii medicale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Formarea profesională"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Contracte speciale de formare profesională organizată de angajator"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Contractul de ucenicie la locul de muncă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VII",
+      "denumire": "Dialogul social"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Sindicatele"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Reprezentanții salariaților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Patronatul"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VIII",
+      "denumire": "Contractele colective de muncă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IX",
+      "denumire": "Conflictele de muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Greva"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul X",
+      "denumire": "Inspecția Muncii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul XI",
+      "denumire": "Răspunderea juridică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Regulamentul intern"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Răspunderea disciplinară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Răspunderea patrimonială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Răspunderea contravențională"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Răspunderea penală"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul XII",
+      "denumire": "Jurisdicția muncii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Competența materială și teritorială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Reguli speciale de procedura"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul XIII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

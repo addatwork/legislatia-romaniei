@@ -1,0 +1,19 @@
+---
+articol: 20
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 20
+
+(1) În afara clauzelor generale prevăzute la art. 17, între părți pot fi negociate și cuprinse în contractul individual de muncă și alte clauze specifice.
+
+(2) Sunt considerate clauze specifice, fără ca enumerarea să fie limitativă:
+
+a) clauza cu privire la formarea profesională;
+
+b) clauza de neconcurență;
+
+c) clauza de mobilitate;
+
+d) clauza de confidențialitate.

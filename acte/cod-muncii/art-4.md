@@ -1,0 +1,21 @@
+---
+articol: 4
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 4
+
+(1) Munca forțată este interzisă.
+
+(2) Termenul muncă forțată desemnează orice muncă sau serviciu impus unei persoane sub amenințare ori pentru care persoana nu și-a exprimat consimțământul în mod liber.
+
+(3) Nu constituie muncă forțată munca sau activitatea impusă de autoritățile publice:
+
+a) în temeiul legii privind serviciul militar obligatoriu;
+
+b) pentru îndeplinirea obligațiilor civice stabilite prin lege;
+
+c) în baza unei hotărâri judecătorești de condamnare, rămasă definitivă, în condițiile legii;
+
+d) în caz de forță majoră, respectiv în caz de război, catastrofe sau pericol de catastrofe precum: incendii, inundații, cutremure, epidemii sau epizootii violente, invazii de animale sau insecte și, în general, în toate circumstanțele care pun în pericol viața sau condițiile normale de existență ale ansamblului populației ori ale unei părți a acesteia.

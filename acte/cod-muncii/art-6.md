@@ -1,0 +1,11 @@
+---
+articol: 6
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 6
+
+(1) Orice salariat care prestează o muncă beneficiază de condiții de muncă adecvate activității desfășurate, de protecție socială, de securitate și sănătate în muncă, precum și de respectarea demnității și a conștiinței sale, fără nici o discriminare.
+
+(2) Tuturor salariaților care prestează o muncă le sunt recunoscute dreptul la plată egală pentru munca egală, dreptul la negocieri colective, dreptul la protecția datelor cu caracter personal, precum și dreptul la protecție împotriva concedierilor nelegale.

@@ -1,0 +1,13 @@
+---
+articol: 14
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 14
+
+(1) În sensul prezentului cod, prin angajator se înțelege persoana fizică sau juridică ce poate, potrivit legii, să angajeze forță de muncă pe bază de contract individual de muncă.
+
+(2) Persoana juridică poate încheia contracte individuale de muncă, în calitate de angajator, din momentul dobândirii personalității juridice.
+
+(3) Persoana fizică poate încheia contracte individuale de muncă, în calitate de angajator, din momentul dobândirii capacității de exercițiu.

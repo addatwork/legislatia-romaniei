@@ -1,0 +1,15 @@
+---
+articol: 55
+titlu: ""
+cale: ["Titlul II", "Capitolul V"]
+---
+
+# Articolul 55
+
+Contractul individual de muncă poate înceta astfel:
+
+a) de drept;
+
+b) ca urmare a acordului părților, la data convenită de acestea;
+
+c) ca urmare a voinței unilaterale a uneia dintre părți, în cazurile și în condițiile limitativ prevăzute de lege.

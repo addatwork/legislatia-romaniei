@@ -1,0 +1,13 @@
+---
+articol: 98
+titlu: ""
+cale: ["Titlul II", "Capitolul VII"]
+---
+
+# Articolul 98
+
+(1) La încetarea misiunii salariatul temporar poate încheia cu utilizatorul un contract individual de muncă.
+
+(2) În cazul în care utilizatorul angajează, după o misiune, un salariat temporar, durata misiunii efectuate se ia în calcul la stabilirea drepturilor salariale, precum și a celorlalte drepturi prevăzute de legislația muncii.
+
+(3) Dacă utilizatorul continuă să beneficieze de muncă salariatului temporar fără a încheia cu acesta un contract individual de muncă sau fără a prelungi contractul de punere la dispoziție, se consideră că între acel salariat temporar și utilizator a intervenit un contract individual de muncă pe durată nedeterminată.

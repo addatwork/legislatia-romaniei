@@ -1,0 +1,11 @@
+---
+articol: 12
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 12
+
+(1) Contractul individual de muncă se încheie pe durată nedeterminată.
+
+(2) Prin excepție, contractul individual de muncă se poate încheia și pe durată determinată, în condițiile expres prevăzute de lege.

@@ -1,0 +1,11 @@
+---
+articol: 58
+titlu: ""
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 58
+
+(1) Concedierea reprezintă încetarea contractului individual de muncă din inițiativa angajatorului.
+
+(2) Concedierea poate fi dispusă pentru motive care țin de persoana salariatului sau pentru motive care nu țin de persoana salariatului.

@@ -1,0 +1,23 @@
+---
+articol: 2
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 2
+
+Dispozițiile cuprinse în prezentul cod se aplică:
+
+a) cetățenilor români încadrați cu contract individual de muncă, care prestează muncă în România;
+
+b) cetățenilor români încadrați cu contract individual de muncă în străinătate, în baza unor contracte încheiate cu un angajator român, cu excepția cazului în care legislația statului pe al cărui teritoriu se execută contractul individual de muncă este mai favorabilă;
+
+c) cetățenilor străini sau apatrizi încadrați cu contract individual de muncă, care prestează muncă pentru un angajator român pe teritoriul României;
+
+d) persoanelor care au dobândit statutul de refugiat și se încadrează cu contract individual de muncă pe teritoriul României, în condițiile legii;
+
+e) ucenicilor care prestează muncă în baza unui contract de ucenicie la locul de muncă;
+
+f) angajatorilor, persoane fizice și juridice;
+
+g) organizațiilor sindicale și patronale.

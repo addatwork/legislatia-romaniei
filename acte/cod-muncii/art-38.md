@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 38
+
+Salariații nu pot renunța la drepturile ce le sunt recunoscute prin lege. Orice tranzacție prin care se urmărește renunțarea la drepturile recunoscute de lege salariaților sau limitarea acestor drepturi este lovită de nulitate.

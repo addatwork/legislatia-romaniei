@@ -1,0 +1,11 @@
+---
+articol: 42
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 42
+
+(1) Locul muncii poate fi modificat unilateral de către angajator prin delegarea sau detașarea salariatului într-un alt loc de muncă decât cel prevăzut în contractul individual de muncă.
+
+(2) Pe durata delegării, respectiv a detașării, salariatul își păstrează funcția și toate celelalte drepturi prevăzute în contractul individual de muncă.

@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 43
+
+Delegarea reprezintă exercitarea temporară, din dispoziția angajatorului, de către salariat, a unor lucrări sau sarcini corespunzătoare atribuțiilor de serviciu în afara locului său de muncă.

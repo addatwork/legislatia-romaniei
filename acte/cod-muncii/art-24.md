@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 24
+
+În cazul nerespectării, cu vinovăție, a clauzei de neconcurență salariatul poate fi obligat la restituirea indemnizației și, după caz, la daune-interese corespunzătoare prejudiciului pe care l-a produs angajatorului.

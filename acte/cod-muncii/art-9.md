@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 9
+
+Cetățenii români sunt liberi să se încadreze în muncă în statele membre ale Uniunii Europene, precum și în oricare alt stat, cu respectarea normelor dreptului internațional al muncii și a tratatelor bilaterale la care România este parte.

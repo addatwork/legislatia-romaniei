@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 10
+
+Contractul individual de muncă este contractul în temeiul căruia o persoană fizică, denumită salariat, se obligă să presteze munca pentru și sub autoritatea unui angajator, persoană fizică sau juridică, în schimbul unei remunerații denumite salariu.

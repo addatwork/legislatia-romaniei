@@ -1,0 +1,11 @@
+---
+articol: 73
+titlu: ""
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 6-a"]
+---
+
+# Articolul 73
+
+(1) Persoanele concediate în temeiul art. 61 lit. c) și d), al art. 65 și 66 beneficiază de dreptul la un preaviz ce nu poate fi mai mic de 15 zile lucrătoare.
+
+(2) Fac excepție de la prevederile alin. (1) persoanele concediate în temeiul art. 61 lit. d), care se află în perioada de probă.

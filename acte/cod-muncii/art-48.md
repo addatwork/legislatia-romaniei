@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 48
+
+Angajatorul poate modifica temporar locul și felul muncii, fără consimțământul salariatului, și în cazul unor situații de forță majoră, cu titlu de sancțiune disciplinară sau ca măsură de protecție a salariatului, în cazurile și în condițiile prevăzute de prezentul cod.

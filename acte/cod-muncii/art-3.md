@@ -1,0 +1,15 @@
+---
+articol: 3
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 3
+
+(1) Libertatea muncii este garantată prin Constituție. Dreptul la muncă nu poate fi îngrădit.
+
+(2) Orice persoană este liberă în alegerea locului de muncă și a profesiei, meseriei sau activității pe care urmează să o presteze.
+
+(3) Nimeni nu poate fi obligat să muncească sau să nu muncească într-un anumit loc de muncă ori într-o anumită profesie, oricare ar fi acestea.
+
+(4) Orice contract de muncă încheiat cu nerespectarea dispozițiilor alin. (1)-(3) este nul de drept.

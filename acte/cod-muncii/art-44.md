@@ -1,0 +1,11 @@
+---
+articol: 44
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 44
+
+(1) Delegarea poate fi dispusă pentru o perioadă de cel mult 60 de zile și se poate prelungi, cu acordul salariatului, cu cel mult 60 de zile.
+
+(2) Salariatul delegat are dreptul la plata cheltuielilor de transport și cazare, precum și la o indemnizație de delegare, în condițiile prevăzute de lege sau de contractul colectiv de muncă aplicabil.

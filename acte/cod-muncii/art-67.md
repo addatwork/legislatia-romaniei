@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 4-a"]
+---
+
+# Articolul 67
+
+Salariații concediați pentru motive care nu țin de persoana lor beneficiază de măsuri active de combatere a șomajului și pot beneficia de compensații în condițiile prevăzute de lege și de contractul colectiv de muncă aplicabil.

@@ -1,0 +1,11 @@
+---
+articol: 26
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 26
+
+(1) Prin clauza de confidențialitate părțile convin ca, pe toată durata contractului individual de muncă și după încetarea acestuia, să nu transmită date sau informații de care au luat cunoștință în timpul executării contractului, în condițiile stabilite în regulamentele interne, în contractele colective de muncă sau în contractele individuale de muncă.
+
+(2) Nerespectarea acestei clauze de către oricare dintre părți atrage obligarea celui în culpă la plata de daune-interese.
