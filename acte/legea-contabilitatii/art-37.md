@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 37
+
+Efectuarea cu știință de înregistrări inexacte, precum și omisiunea cu știință a înregistrărilor în contabilitate, având drept consecință denaturarea veniturilor, cheltuielilor, rezultatelor financiare, precum și a elementelor de activ și de pasiv ce se reflectă în bilanț, constituie infracțiunea de fals intelectual și se pedepsește conform legii.

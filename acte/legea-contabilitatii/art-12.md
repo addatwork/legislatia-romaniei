@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 12
+
+Deținerea, cu orice titlu, de bunuri materiale, titluri de valoare, numerar și alte drepturi și obligații, precum și efectuarea de operațiuni economice, fără să fie înregistrate în contabilitate, sunt interzise.

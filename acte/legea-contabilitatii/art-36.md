@@ -1,0 +1,17 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 36
+
+(1) Contravențiile prevăzute la art. 35 pct. 1 se sancționează cu amendă de la 10.000.000 lei la 100.000.000 lei, cele prevăzute la pct. 2 lit. c) și d) se sancționează cu amendă de la 4.000.000 lei la 50.000.000 lei, cele prevăzute la pct. 2 lit. a) și b), cu amendă de la 3.000.000 lei la 40.000.000 lei, cea prevăzută la pct. 2 lit. e), cu amendă de la 5.000.000 lei la 15.000.000 lei, cea prevăzută la pct. 3, cu amendă de la 2.000.000 lei la 10.000.000 lei, iar cea prevăzută la pct. 2 lit. f), cu amendă de la 1.000.000 lei la 2.000.000 lei.
+
+(2) Guvernul, la propunerea Ministerului Finanțelor Publice, poate modifica nivelul amenzilor prevăzute la alin. (1) în funcție de rata inflației.
+
+(3) Constatarea contravențiilor și aplicarea sancțiunilor se fac de persoanele cu atribuții de control financiar și de alte persoane anume împuternicite de Ministerul Finanțelor Publice.
+
+(4) Amenzile contravenționale prevăzute la alin. (1) se suporta de persoanele vinovate.
+
+(5) Contravențiilor prevăzute la art. 35 le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor.

@@ -1,0 +1,47 @@
+{
+  "cod": "legea-contabilitatii",
+  "titlu": "Legea contabilității (Legea nr. 82/1991)",
+  "in_vigoare_din": "2002-08-26",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 629 din 27 august 2002",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/38127",
+  "articole": 43,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea și conducerea contabilității"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Registrele de contabilitate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Situații financiare anuale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Contabilitatea trezoreriei statului și a instituțiilor publice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Contravenții și infracțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

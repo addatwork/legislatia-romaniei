@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 20
+
+Registrele de contabilitate se utilizează în strictă concordanță cu destinația acestora și se prezintă în mod ordonat și astfel completate încât să permită, în orice moment, identificarea și controlul operațiunilor contabile efectuate.

@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 22
+
+Persoanele prevăzute la art. 1 care utilizează sisteme informatice de prelucrare automată a datelor au obligația să asigure respectarea normelor contabile și controlul datelor înregistrate în contabilitate, precum și păstrarea acestora pe suporturi tehnice.

@@ -1,0 +1,9 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 25
+
+În caz de pierdere, sustragere sau distrugere a unor documente contabile se vor lua măsuri de reconstituire a acestora în termen de maximum 30 de zile de la constatare, potrivit reglementărilor emise în acest scop.

@@ -1,0 +1,11 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Societățile comerciale, societățile/companiile naționale, regiile autonome, institutele naționale de cercetare-dezvoltare, societățile cooperatiste și celelalte persoane juridice cu scop lucrativ au obligația sa organizeze și sa conducă contabilitatea proprie, respectiv contabilitatea financiară, potrivit prezentei legi, și contabilitatea de gestiune adaptată la specificul activității.
+
+(2) Prevederile alin. (1) se aplică și instituțiilor publice, asociațiilor și celorlalte persoane juridice cu și fără scop lucrativ, precum și persoanelor fizice autorizate sa desfășoare activități independente.

@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 24
+
+Registrul-jurnal, Registrul-inventar și Cartea mare, precum și documentele justificative care stau la baza înregistrărilor în contabilitatea financiară se păstrează în arhiva persoanelor prevăzute la art. 1, timp de 10 ani, cu începere de la data încheierii exercițiului financiar în cursul căruia au fost întocmite, cu excepția statelor de salarii, care se păstrează timp de 50 de ani.

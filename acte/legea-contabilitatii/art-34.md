@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 34
+
+Bilanțul anual al instituțiilor publice, în structura stabilită de Ministerul Finanțelor Publice, se prezintă Guvernului o dată cu contul general anual de execuție a bugetului de stat.

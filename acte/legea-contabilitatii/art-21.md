@@ -1,0 +1,9 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 21
+
+Pentru verificarea înregistrării corecte în contabilitate a operațiunilor efectuate, lunar se întocmește balanța de verificare.

@@ -1,0 +1,21 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 30
+
+(1) Contabilitatea Trezoreriei Statului se organizează și funcționează pe principiul execuției de casă și asigură înregistrarea operațiunilor de încasări și plăți în conturi de venituri și cheltuieli deschise pe bugete, ordonatori de credite și subdiviziunile clasificației bugetare stabilite de Ministerul Finanțelor Publice.
+
+(2) În contabilitatea trezoreriei statului se deschid, pe seama ordonatorilor de credite, conturi distincte pentru creditele deschise și repartizate și pentru cheltuielile efectuate din bugetul de stat, bugetul asigurărilor sociale de stat și bugetele locale, precum și conturi de disponibilități din care se pot angaja și efectua plăți.
+
+(3) Contabilitatea Trezoreriei Statului asigură informații cu privire la derularea execuției bugetare în condiții de echilibru financiar, aprobată anual prin lege pentru fiecare buget, precum și în limita disponibilităților aflate în conturi.
+
+(4) În contabilitatea Trezoreriei Statului se reflectă, în conturi distincte, împrumuturile de stat interne și externe primite pentru finanțarea deficitelor bugetare, precum și pentru alte acțiuni prevăzute de lege, plasamentele financiare efectuate din contul curent general al Trezoreriei Statului, precum și depozitele atrase de la instituțiile financiare și de la persoane fizice.
+
+(5) Contabilitatea trezoreriei statului se organizează în cadrul Ministerului Finanțelor Publice și al unităților sale subordonate și cuprinde operațiunile privind execuția de casa a bugetului de stat, bugetului asigurărilor sociale de stat, bugetelor locale; constituirea și utilizarea veniturilor extrabugetare și a fondurilor speciale; gestiunea datoriei publice interne și externe, precum și alte operațiuni financiare efectuate în contul organelor administrației publice centrale și locale.
+
+(6) Organizarea și conducerea contabilității Trezoreriei Statului se efectuează potrivit normelor emise de Ministerul Finanțelor Publice.
+
+(7) Ministerele și celelalte organe ale administrației publice centrale, autoritățile publice, precum și instituțiile publice cu personalitate juridică din subordinea acestora, ai căror conducători au calitatea de ordonator de credite, organizează și conduc contabilitatea veniturilor încasate și a cheltuielilor efectuate, a veniturilor extrabugetare și a fondurilor speciale, potrivit bugetului aprobat.

@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 13
+
+(1) Contabilitatea imobilizărilor se ține pe categorii și pe fiecare obiect de evidență.
+
+(2) Contabilitatea stocurilor se ține cantitativ și valoric sau numai valoric, în condițiile stabilite de reglementările legale.

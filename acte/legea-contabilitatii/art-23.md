@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 23
+
+Înregistrarea în contabilitate a operațiunilor determinate de fuziunea, divizarea sau încetarea, potrivit legii, a activității persoanelor prevăzute la art. 1 se face pe baza documentelor corespunzătoare întocmite în asemenea situații.

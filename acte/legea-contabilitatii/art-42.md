@@ -1,0 +1,11 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 42
+
+(1) Pentru asigurarea cadrului organizatoric de consultare și analiza în procesul de elaborare a normelor și reglementărilor din domeniul contabilității, se reorganizează Colegiul Consultativ al Contabilității, care funcționează pe lângă Ministerul Finanțelor Publice.
+
+(2) Modul de organizare, atribuțiile și sursele de finanțare a cheltuielilor se stabilesc prin Regulamentul de organizare și funcționare a Colegiului Consultativ al Contabilității, care se aproba prin hotărâre a Guvernului.

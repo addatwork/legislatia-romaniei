@@ -1,0 +1,13 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 28
+
+(1) Situațiile financiare anuale, după aprobare, se publică în condițiile prevăzute de reglementările legale.
+
+(2) Situațiile financiare anuale se păstrează timp de 50 de ani.
+
+(3) În caz de încetare a activității persoanelor prevăzute la art. 1, situațiile financiare anuale, precum și registrele și celelalte documente la care se referă art. 24 se predau la arhivele statului, în conformitate cu prevederile legale în materie.

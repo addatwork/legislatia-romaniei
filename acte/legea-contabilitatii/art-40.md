@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 40
+
+Prezenta lege intră în vigoare la data de 1 ianuarie 1992.
