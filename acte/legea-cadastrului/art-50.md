@@ -6,18 +6,16 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 50
 
-În cazul în care judecătorul de la biroul de carte funciară admite cererea, dispune înscrierea prin încheiere, dacă înscrisul îndeplinește următoarele condiții:
+(1) În cazul în care registratorul admite cererea, dispune înscrierea prin încheiere, dacă înscrisul îndeplinește din punct de vedere formal următoarele condiții:
 
-a) cerințele de validitate a actului juridic;
+a) cerințele de validitate a actului juridic încheiat în forma autentică sau, după caz, a certificatului de moștenitor;
 
-b) are deplina putere doveditoare;
+b) indică numele părților;
 
-c) indica numele părților;
+c) individualizează imobilul printr-un identificator unic;
 
-d) individualizează imobilul cu numărul de parcela;
+d) este însoțit de o traducere legalizată, dacă actul nu este întocmit în limba română.
 
-e) este însoțit de o traducere legalizată, dacă nu este întocmită în limba română.
+(2) Încheierea va cuprinde determinarea dreptului sau a faptului, indicarea numărului parcelei și a cărții funciare, precum și a părții cărții funciare în care urmează a se face înscrierea.
 
-Încheierea va cuprinde determinarea dreptului sau a faptului, indicarea numărului parcelei și a cărții funciare, precum și a părții cărții funciare în care urmează a se face înscrierea.
-
-În cazul în care identificarea cadastrala a parcelei nu este posibila, pe baza datelor existente, vor fi folosite schite de plan vizate de oficiul județean de cadastru, geodezie și cartografie.
+(3) În cazul în care identificarea cadastrala a parcelei nu este posibilă, pe baza datelor existente, vor fi folosite schite de plan vizate de oficiul județean de cadastru, geodezie și cartografie.

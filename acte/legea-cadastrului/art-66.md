@@ -12,7 +12,7 @@ a) folosirea, în documente oficiale, a altor date cu privire la proprietari, te
 
 b) refuzul proprietarilor imobilelor de a permite accesul personalului de specialitate pentru executarea lucrărilor de cadastru, a celor geodezice, topografice și fotogrammetrice;
 
-c) refuzul de a pune la dispoziția organelor cadastrale a bazei topografice și a altor date, precum și a documentelor necesare lucrărilor de cadastru de către cei care le dețin, cu excepția Ministerului Apărării Naționale, Ministerului de Interne, Serviciului Roman de Informații, Serviciului de Informații Externe și Serviciului de Protecție și Paza;
+c) refuzul de a pune la dispoziția organelor cadastrale a bazei topografice și a altor date, precum și a documentelor necesare lucrărilor de cadastru de către cei care le dețin, cu excepția Ministerului Apărării Naționale, Ministerului Administrației și Internelor, Serviciului Roman de Informații, Serviciului de Informații Externe și Serviciului de Protecție și Paza;
 
 d) publicarea sau difuzarea de materiale cartografice de orice fel, fără avizul Oficiului Național de Cadastru, Geodezie și Cartografie și al ministerelor interesate, care executa lucrări de cadastru de specialitate.
 

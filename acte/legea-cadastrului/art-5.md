@@ -8,7 +8,9 @@ cale: ["Titlul I", "Capitolul II"]
 
 Oficiul Național de Cadastru, Geodezie și Cartografie are următoarele atribuții principale:
 
-a) organizează, conduce, îndrumă și controlează executarea lucrărilor de geodezie, topografie, fotogrammetrie, teledetectie, cadastru și cartografie la nivelul întregii țări;
+a) coordonează și controlează executarea lucrărilor de cadastru și asigură înscrierea imobilelor în registrul de publicitate imobiliară la nivelul întregii țări;
+
+a^1) coordonează, controlează și executa, după caz, lucrări de cartografie, topografie, geodezie, fotogrammetrie și teledetectie la nivelul întregii țări;
 
 b) elaborează norme, promovează tehnici, procedee și metodologii de specialitate conform progreselor științifice și tehnice în domeniul cadastrului;
 
@@ -24,6 +26,16 @@ g) pune la dispoziția autorităților publice și a altor instituții interesat
 
 h) îndeplinește sarcinile ce rezultă din angajamentele internaționale în domeniul sau de activitate.
 
-i) întocmește lucrările de cadastru agricol și organizează sistemul informațional al teritoriului agricol;
+i) abrogată;
 
-j) organizeaza, coordonează și executa masuratorile pentru punerea în posesie a titularilor prevăzuți de Legea fondului funciar nr. 18/1991, republicată, cu modificările și completările ulterioare, și de Legea nr. 1/2000 pentru reconstituirea dreptului de proprietate asupra terenurilor agricole și celor forestiere, solicitate potrivit prevederilor Legii fondului funciar nr. 18/1991 și ale Legii nr. 169/1997.
+j) organizeaza, coordonează și executa masuratorile pentru punerea în posesie a titularilor prevăzuți de Legea fondului funciar nr. 18/1991, republicată, cu modificările și completările ulterioare, și de Legea nr. 1/2000 pentru reconstituirea dreptului de proprietate asupra terenurilor agricole și celor forestiere, solicitate potrivit prevederilor Legii fondului funciar nr. 18/1991 și ale Legii nr. 169/1997;
+
+k) avizează, înainte de depunerea lor în instanța de judecată, expertizele efectuate de experții judiciari în specialitatea topografie, geodezie și cadastru;
+
+l) asigura înscrierea drepturilor reale ce se constituie, se transmit, se modifica sau se sting, la cererea notarului public sau a titularului dreptului ori a celorlalte persoane interesate;
+
+m) asigura înscrierea căilor de atac împotriva înregistrărilor de carte funciară;
+
+n) asigura înscrierea altor raporturi juridice, drepturi personale, interdicții, incapacități și litigii judiciare în legătură cu bunul imobil;
+
+o) îndeplinește și alte atribuții ce au legătură cu activitatea specifică.
