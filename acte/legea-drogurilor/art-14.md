@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 14
 
-Cu privire la infracțiunile cuprinse în prezentul capitol, pe lângă situațiile prevăzute în Codul penal, constituie circumstanțe agravante următoarele situații:
+(1) Cu privire la infracțiunile cuprinse în prezentul capitol, pe lângă situațiile prevăzute în Codul penal, constituie circumstanțe agravante următoarele situații:
 
 a) persoana care a comis infracțiunea îndeplinea o funcție ce implică exercițiul autorității publice, iar fapta a fost comisă în exercitarea acestei funcții;
 
@@ -17,3 +17,5 @@ c) drogurile au fost trimise și livrate, distribuite sau oferite unui minor, un
 d) folosirea minorilor în săvârșirea faptelor prevăzute la art. 2-11;
 
 e) drogurile au fost amestecate cu alte substanțe care le-au mărit pericolul pentru viața și integritatea persoanelor.
+
+(2) În cazul circumstanței agravante prevăzute la alin. (1) lit. c), referitoare la săvârșirea faptelor într-o instituție de învățământ ori în locuri în care elevii, studenții și tinerii desfășoară activități educative, sportive, sociale sau în apropierea acestora, la maximul special prevăzut de lege se poate adăuga un spor care nu poate depăși 5 ani, în cazul închisorii, sau maximul general, în cazul amenzii.
