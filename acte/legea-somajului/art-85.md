@@ -13,5 +13,3 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 (3) Angajatorii care încetează din inițiativa lor raporturile de muncă sau de serviciu ale persoanelor prevăzute la alin. (1) și (2), anterior termenului de 2 ani, sunt obligați să restituie, în totalitate, agențiilor pentru ocuparea forței de muncă sumele încasate pentru fiecare persoană și dobânzile aferente, calculate la nivelul celor acordate de trezoreria statului pentru bugetul asigurărilor pentru șomaj.
 
 (4) Prevederile alin. (3) nu se aplică în situația în care încetarea raporturilor de muncă sau de serviciu are loc din inițiativa sau din motive imputabile angajatului.
-
-2. Acordarea de credite în condiții avantajoase

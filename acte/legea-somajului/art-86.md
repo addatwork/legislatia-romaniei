@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 86
 
-(1) Pentru crearea de noi locuri de muncă prin înființarea și dezvoltarea de întreprinderi mici și mijlocii, unități cooperatiste, asociații familiale, precum și activități independente desfășurate de persoane fizice autorizate se pot acorda, din bugetul asigurărilor pentru șomaj, credite în condiții avantajoase.
+(1) Pentru crearea de noi locuri de muncă prin înființarea sau dezvoltarea de întreprinderi mici și mijlocii, unități cooperatiste, asociații familiale, precum și activități independente desfășurate de persoane fizice autorizate se pot acorda, din bugetul asigurărilor pentru șomaj, credite în condiții avantajoase.
 
 (2) Creditele se acordă în baza unor proiecte de fezabilitate, proporțional cu numărul de locuri de muncă ce vor fi înființate, pentru o perioadă de cel mult 3 ani, pentru investiții, inclusiv perioada de grație de maximum 6 luni și, respectiv, un an pentru asigurarea producției, cu o dobândă de 50% din dobânda de referința a Băncii Naționale a României.
 
