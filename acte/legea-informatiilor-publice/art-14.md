@@ -1,0 +1,11 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 14
+
+(1) Informațiile cu privire la datele personale ale cetățeanului pot deveni informații de interes public numai în măsura în care afectează capacitatea de exercitare a unei funcții publice.
+
+(2) Informațiile publice de interes personal nu pot fi transferate intre autoritățile publice decât în temeiul unei obligații legale ori cu acordul prealabil în scris al persoanei care are acces la acele informații potrivit art. 2.

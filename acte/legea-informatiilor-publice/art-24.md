@@ -1,0 +1,11 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 24
+
+(1) În termen de 60 de zile de la data intrării în vigoare a prezentei legi Ministerul Informațiilor Publice, Ministerul Comunicațiilor și Tehnologiei Informației și Ministerul Finanțelor Publice vor înainta Guvernului propuneri privind măsurile necesare pentru ca informațiile de interes public să devină disponibile în mod progresiv prin intermediul unor baze de date informatizate accesibile publicului la nivel național.
+
+(2) Măsurile prevăzute la alin. (1) vor privi inclusiv dotarea autorităților și instituțiilor publice cu echipamentele de tehnică de calcul adecvate.

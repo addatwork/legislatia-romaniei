@@ -1,0 +1,15 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 18
+
+(1) Autoritățile publice au obligația să acorde fără discriminare acreditare ziariștilor și reprezentanților mijloacelor de informare în masa.
+
+(2) Acreditarea se acordă la cerere, în termen de doua zile de la înregistrarea acesteia.
+
+(3) Autoritățile publice pot refuza acordarea acreditării sau pot retrage acreditarea unui ziarist numai pentru fapte care împiedică desfășurarea normala a activității autorității publice și care nu privesc opiniile exprimate în presă de respectivul ziarist, în condițiile și în limitele legii.
+
+(4) Refuzul acordării acreditării și retragerea acreditării unui ziarist se comunică în scris și nu afectează dreptul organismului de presă de a obține acreditarea pentru un alt ziarist.

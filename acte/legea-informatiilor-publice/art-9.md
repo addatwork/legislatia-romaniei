@@ -1,0 +1,11 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 9
+
+(1) În cazul în care solicitarea de informații implică realizarea de copii de pe documentele deținute de autoritatea sau instituția publică, costul serviciilor de copiere este suportat de solicitant, în condițiile legii.
+
+(2) Dacă în urma informațiilor primite petentul solicită informații noi privind documentele aflate în posesia autorității sau a instituției publice, aceasta solicitare va fi tratată ca o nouă petiție, răspunsul fiind trimis în termenele prevăzute la art. 7 și 8.

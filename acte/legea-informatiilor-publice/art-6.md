@@ -1,0 +1,19 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 6
+
+(1) Orice persoană are dreptul să solicite și să obțină de la autoritățile și instituțiile publice, în condițiile prezentei legi, informațiile de interes public.
+
+(2) Autoritățile și instituțiile publice sunt obligate să asigure persoanelor, la cererea acestora, informațiile de interes public solicitate în scris sau verbal.
+
+(3) Solicitarea în scris a informațiilor de interes public cuprinde următoarele elemente:
+
+a) autoritatea sau instituția publică la care se adresează cererea;
+
+b) informația solicitată, astfel încât să permită autorității sau instituției publice identificarea informației de interes public;
+
+c) numele, prenumele și semnătura solicitantului, precum și adresa la care se solicită primirea răspunsului.

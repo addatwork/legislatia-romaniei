@@ -1,0 +1,13 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 19
+
+(1) Autoritățile și instituțiile publice au obligația să informeze în timp util mijloacele de informare în masă asupra conferințelor de presa sau oricăror alte acțiuni publice organizate de acestea.
+
+(2) Autoritățile și instituțiile publice nu pot interzice în nici un fel accesul mijloacelor de informare în masă la acțiunile publice organizate de acestea.
+
+(3) Autoritățile publice care sunt obligate prin legea proprie de organizare și funcționare să desfășoare activități specifice în prezenta publicului sunt obligate să permită accesul presei la acele activități, în difuzarea materialelor obținute de ziariști urmând să se țină seama doar de deontologia profesională.

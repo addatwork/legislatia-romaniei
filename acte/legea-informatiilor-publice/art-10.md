@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 10
+
+Nu este supusă prevederilor art. 7-9 activitatea autorităților și instituțiilor publice de răspunsuri la petiții și de audiente, desfășurată potrivit specificului competențelor acestora, dacă aceasta privește alte aprobări, autorizări, prestări de servicii și orice alte solicitări în afara informațiilor de interes public.

@@ -1,0 +1,11 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 15
+
+(1) Accesul mijloacelor de informare în masa la informațiile de interes public este garantat.
+
+(2) Activitatea de culegere și de difuzare a informațiilor de interes public, desfășurată de mijloacele de informare în masa, constituie o concretizare a dreptului cetățenilor de a avea acces la orice informație de interes public.

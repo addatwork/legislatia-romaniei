@@ -1,0 +1,42 @@
+{
+  "cod": "legea-informatiilor-publice",
+  "titlu": "Accesul la informații publice (Legea nr. 544/2001)",
+  "in_vigoare_din": "2001-12-22",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 663 din 23 octombrie 2001",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/31413",
+  "articole": 25,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea și asigurarea accesului la informațiile de interes public"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune privind accesul la informațiile de interes public"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dispoziții speciale privind accesul mijloacelor de informare în masa la informațiile de interes public"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

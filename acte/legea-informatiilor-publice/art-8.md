@@ -1,0 +1,17 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 8
+
+(1) Pentru informațiile solicitate verbal funcționării din cadrul compartimentelor de informare și relații publice au obligația să precizeze condițiile și formele în care are loc accesul la informațiile de interes public și pot furniza pe loc informațiile solicitate.
+
+(2) În cazul în care informațiile solicitate nu sunt disponibile pe loc, persoana este îndrumată să solicite în scris informația de interes public, urmând ca cererea să îi fie rezolvată în termenele prevăzute la art. 7.
+
+(3) Informațiile de interes public solicitate verbal se comunica în cadrul unui program minim stabilit de conducerea autorității sau instituției publice, care va fi afișat la sediul acesteia și care se va desfășura în mod obligatoriu în timpul funcționării instituției, incluzând și o zi pe săptămână, după programul de funcționare.
+
+(4) Activitățile de registratură privind petițiile nu se pot include în acest program și se desfășoară separat.
+
+(5) Informațiile de interes public solicitate verbal de către mijloacele de informare în masă vor fi comunicate, de regulă, imediat sau în cel mult 24 de ore.

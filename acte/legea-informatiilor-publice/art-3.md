@@ -1,0 +1,9 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 3
+
+Asigurarea de către autoritățile și instituțiile publice a accesului la informațiile de interes public se face din oficiu sau la cerere, prin intermediul compartimentului pentru relații publice sau al persoanei desemnate în acest scop.
