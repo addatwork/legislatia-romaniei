@@ -1,0 +1,9 @@
+---
+articol: 25
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 25
+
+Dacă mai multe persoane și-au cedat succesiv una celeilalte dreptul real asupra unui imobil, iar înscrierile nu s-au făcut, cel din urma îndreptățit va putea cere înscrierea dobândirilor succesive o dată cu aceea a dreptului sau, dovedind prin înscrisuri originale întreg sirul actelor juridice pe care se intemeieaza înscrierile.

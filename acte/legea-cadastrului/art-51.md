@@ -1,0 +1,11 @@
+---
+articol: 51
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 51
+
+Dacă se constată că cererea de înscriere în cartea funciară nu întrunește condițiile legale, se va respinge printr-o încheiere motivată. Despre respingerea cererii se va face mențiune în registrul de intrare, în dreptul înregistrării acesteia.
+
+Dispozițiile alineatului precedent se aplică și în cazul cererilor de radiere.

@@ -1,0 +1,11 @@
+---
+articol: 48
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 48
+
+Imobilele ce aparțin domeniului public și domeniului privat al statului sau, după caz, al unității administrativ-teritoriale, se vor înscrie în registrul de publicitate special al unității administrativ-teritoriale pe care sunt situate.
+
+Registrele de publicitate se țin de către biroul de carte funciară al judecătoriei.

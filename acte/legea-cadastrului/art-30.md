@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 30
+
+Dobinditorul anterior poate cere instanței judecătorești sa acorde înscrierii sale rang preferențial față de înscrierea efectuată la cererea unui terț, care a dobândit ulterior imobilul cu titlu gratuit sau care a fost de rea-credința la data încheierii actului.

@@ -1,0 +1,11 @@
+---
+articol: 27
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 27
+
+Înscrierile în cartea funciară devin opozabile față de terți de la data înregistrării cererii.
+
+Ordinea înregistrării cererii va determina rangul înscrierii.

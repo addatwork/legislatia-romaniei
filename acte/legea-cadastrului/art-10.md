@@ -1,0 +1,13 @@
+---
+articol: 10
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 10
+
+Funcția tehnică a cadastrului general se realizează prin determinarea, pe bază de măsurători, a poziției configurației și marimii suprafețelor terenurilor pe destinații, categorii de folosință și pe proprietari, precum și ale construcțiilor.
+
+În cadrul funcției economice a cadastrului general se evidentiaza destinația, categoriile de folosință a parcelelor, precum și elementele necesare stabilirii valorii economice a bunurilor imobile.
+
+Funcția juridică a cadastrului general se realizează prin identificarea proprietarului pe baza actului de proprietate și prin publicitatea imobiliară.

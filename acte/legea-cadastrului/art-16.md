@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 16
+
+În lucrările de cadastru general terenurile se împart din punct de vedere al destinației și al categoriei de folosință, conform prevederilor legale.

@@ -1,0 +1,11 @@
+---
+articol: 33
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 33
+
+Dacă în cartea funciară s-a înscris un drept real, în condițiile prezentei legi, în folosul unei persoane, se prezuma ca dreptul exista în folosul ei, dacă a fost dobândit sau constituit cu buna-credința, cît timp nu se dovedește contrariul.
+
+Dacă un drept s-a radiat din cartea funciară, se prezuma ca acel drept nu exista.

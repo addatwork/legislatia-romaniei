@@ -1,0 +1,13 @@
+---
+articol: 56
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 56
+
+Notarul public care a întocmit un act prin care se transmite, se modifica, se constituie sau se stinge un drept real imobiliar este obligat să ceară, din oficiu, înscrierea în cartea funciară. În acest scop, va trimite cererea de înscriere a acestui act, în ziua întocmirii lui sau cel mai tirziu a doua zi, la biroul de carte funciară al judecătoriei în a cărei rază de activitate se afla imobilul, în afară de cazul în care partea interesată și-a rezervat dreptul de a face diligențele necesare pentru înscriere.
+
+Instanța judecătorească va transmite, în termen de 3 zile, hotărârea rămasă definitivă și irevocabilă, constitutivă sau declarativă asupra unui drept real sau imobiliar, la biroul de carte funciară al judecătoriei în a cărei rază de activitate se afla imobilul.
+
+Instanța judecătorească nu va trece la dezbaterea în fond a acțiunii privind desființarea actului juridic supus înscrierii, dacă acesta nu a fost înscris, în prealabil, pentru informare, în cartea funciară.

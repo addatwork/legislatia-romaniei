@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 23
+
+Modificarea conținutului unui drept ce grevează un drept real imobiliar se înscrie, dacă legea nu dispune altfel, potrivit regulilor stabilite pentru dobindirea și stingerea drepturilor reale.
