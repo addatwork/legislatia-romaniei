@@ -10,8 +10,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (2) Expunerile de motive la propunerile legislative întocmite de deputați sau de senatori se semnează de inițiatorii respectivi.
 
-(3) În cazul în care inițiativa legislativă este exercitată de cetățeni, în condițiile art. 73 din Constituție, expunerea de motive va fi însoțită de documentele întocmite potrivit art. 73 alin. (1) din Constituție, precum și de punctul de vedere al Curții Constituționale, întocmit potrivit prevederilor art. 144 lit. h) din Constituție.
+(3) În cazul în care inițiativa legislativă este exercitată de cetățeni, expunerea de motive trebuie însoțită de punctul de vedere al Curții Constituționale, întocmit potrivit prevederilor art. 146 lit. j) din Constituția României, republicată.
 
-(4) Notele de fundamentare la proiectele de ordonanțe și de hotărâri ale Guvernului se semnează de ministrul sau de miniștrii inițiatori.
+(4) Notele de fundamentare la proiectele de ordonanțe și de hotărâri ale Guvernului se semnează de ministrul sau de miniștrii inițiatori, precum și de cei care le-au avizat.
 
-(5) Expunerile de motive la proiectele de legi și notele de fundamentare la ordonanțe și hotărâri ale Guvernului se publică împreună cu actul normativ.
+(5) Expunerile de motive la legi și notele de fundamentare la ordonanțe și hotărâri ale Guvernului, elaborate de inițiator, se publică împreună cu actul normativ în cauză în Monitorul Oficial al României, Partea I, sau se prezintă pe internet de către autoritatea emitentă. Dacă în cursul dezbaterilor parlamentare proiectul de lege sau propunerea legislativă a suferit modificări de fond, expunerea de motive va fi refăcută, după promulgarea legii, de către inițiator, la sesizarea secretarului general al Camerei Deputaților.

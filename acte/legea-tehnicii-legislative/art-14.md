@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 14 - Evitarea paralelismelor
 
-(1) În procesul de legiferare trebuie evitata instituirea acelorași reglementări în doua sau mai multe acte normative. Pentru sublinierea unor conexiuni legislative se utilizează norma de trimitere.
+(1) În procesul de legiferare este interzisă instituirea acelorași reglementări în mai multe articole sau alineate din același act normativ ori în două sau mai multe acte normative. Pentru sublinierea unor conexiuni legislative se utilizează norma de trimitere.
 
 (2) În cazul existenței unor paralelisme acestea vor fi înlăturate fie prin abrogare, fie prin concentrarea materiei în reglementări unice.
 

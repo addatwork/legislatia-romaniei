@@ -6,8 +6,10 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 # Articolul 40 - Preambulul
 
-(1) Preambulul enunta, în sinteza, scopul reglementării. El nu poate cuprinde nici directive, nici reguli de interpretare. Preambulul preceda formula introductivă.
+(1) Preambulul enunță, în sinteză, scopul și, după caz, motivarea reglementării. El nu poate cuprinde nici directive, nici reguli de interpretare. Preambulul precedă formula introductivă.
 
-(2) La legi, necesitatea preambulului se determina de autoritatea legiuitoare.
+(2) Includerea preambulului în cuprinsul actului normativ se apreciază de la caz la caz.
 
-(3) La actele normative emise în temeiul unei legi sau al unui act normativ al Guvernului, preambulul va cuprinde menționarea dispozițiilor legale pe baza și în executarea cărora actul a fost emis. În cazul actelor normative ale administrației publice centrale de specialitate sau ale administrației publice locale, în preambul se menționează și avizele obligatorii potrivit legii.
+(3) La ordonanțele de urgență preambulul este obligatoriu și cuprinde prezentarea elementelor de fapt și de drept ale situației extraordinare ce impune recurgerea la această cale de reglementare.
+
+(4) În cazul actelor normative ale administrației publice centrale de specialitate sau ale administrației publice locale, în preambul se menționează și avizele prevăzute de lege.

@@ -10,6 +10,6 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (2) În cazul legilor formula introductivă este următoarea: "Parlamentul României adoptă prezenta lege."
 
-(3) Pentru actele Guvernului formula introductivă este: "În temeiul art. 107 din Constituție, Guvernul României adopta prezenta ordonanță" sau, după caz, "hotărâre". La ordonanțe se face referire și la legea de abilitare, iar la ordonanțele de urgenta, la art. 114 alin. (4) din Constituție. La hotărârile date în executarea expresă a unor legi se va adauga și temeiul din legea respectiva.
+(3) Pentru actele Guvernului formula introductivă este: "În temeiul art. 108 din Constituție, republicată, Guvernul României adopta prezenta hotărâre" sau, după caz, "ordonanța". La ordonanțe se face referire și la legea de abilitare. La ordonanțele de urgenta, formula introductivă este: "În temeiul art. 115 alin. (4) din Constituție, republicată, Guvernul României adopta prezenta ordonanță de urgență". La hotărârile date în executarea expresă a unor legi se adauga și temeiul din legea respectiva.
 
-(4) Pentru alte categorii de acte normative formula introductivă cuprinde autoritatea emitenta și denumirea generica a actului, în funcție de natura sa juridică.
+(4) La celelalte categorii de acte normative formula introductivă cuprinde autoritatea emitentă, denumirea generică a actului, în funcție de natura sa juridică, precum și temeiurile juridice pe baza și în executarea cărora actul a fost emis.

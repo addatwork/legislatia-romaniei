@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 33 - Stilul actelor normative
 
-(1) Actele normative trebuie redactate într-un stil concis, sobru, clar și precis, care să excludă orice echivoc, cu respectarea stricta a regulilor gramaticale și de ortografie.
+(1) Actele normative trebuie redactate într-un limbaj și stil juridic specific normativ, concis, sobru, clar și precis, care să excludă orice echivoc, cu respectarea strictă a regulilor gramaticale și de ortografie.
 
 (2) Este interzisă folosirea neologismelor, dacă există un sinonim de largă răspândire în limba română. În cazurile în care se impune folosirea unor termeni și expresii străine, se va alătura, după caz, corespondentul lor în limba română.
 
