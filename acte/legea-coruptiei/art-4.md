@@ -1,0 +1,11 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 4
+
+(1) Persoanele prevăzute la art. 1 lit. a) și c) au obligația să declare, în termen de 30 de zile de la primire, orice donație directă ori indirectă sau daruri manuale primite în legătură cu exercitarea funcțiilor sau atribuțiilor lor, cu excepția celor care au o valoare simbolică.
+
+(2) Dispozițiile Legii nr. 115/1996 referitoare la modalitatea depunerii declarației de avere se aplică în mod corespunzător și în cazul prevăzut la alin. (1).

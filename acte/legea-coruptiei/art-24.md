@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 24
+
+Persoanele prevăzute la art. 1 lit. e), care cunosc operațiuni ce antrenează circulația de capitaluri sau alte activități, prevăzute la art. 1, privind sume de bani, bunuri sau alte valori ce se presupune că provin din infracțiuni de corupție sau asimilate acestora ori din infracțiuni ce au legătură cu acestea, au obligația să sesizeze organele de urmărire penală sau, după caz, organele de constatare a săvârșirii infracțiunii ori organele de control, abilitate de lege.

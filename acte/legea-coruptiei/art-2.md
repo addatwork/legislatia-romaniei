@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 2
+
+Persoanele prevăzute la art. 1 sunt obligate să îndeplinească îndatoririle ce le revin din exercitarea funcțiilor, atribuțiilor sau însărcinărilor încredințate, cu respectarea strictă a legilor și a normelor de conduită profesională, și să asigure ocrotirea și realizarea drepturilor și intereselor legitime ale cetățenilor, fără să se folosească de funcțiile, atribuțiile ori însărcinările primite, pentru dobândirea pentru ele sau pentru alte persoane de bani, bunuri sau alte foloase necuvenite.

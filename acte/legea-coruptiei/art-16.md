@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 16
+
+Dacă faptele prevăzute în prezenta secțiune constituie, potrivit Codului penal sau unor legi speciale, infracțiuni mai grave, acestea se pedepsesc în condițiile și cu sancțiunile stabilite în aceste legi.

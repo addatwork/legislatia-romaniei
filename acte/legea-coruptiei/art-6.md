@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 6
+
+Infracțiunile de luare de mită - prevăzută la art. 254 din Codul penal, de dare de mită - prevăzută la art. 255 din Codul penal, de primire de foloase necuvenite prevăzută la art. 256 din Codul penal și de trafic de influența prevăzută la art. 257 din Codul penal se pedepsesc potrivit acelor texte de lege.

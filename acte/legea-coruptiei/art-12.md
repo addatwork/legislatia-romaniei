@@ -1,0 +1,13 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 12
+
+Sunt pedepsite cu închisoarea de la 1 la 5 ani următoarele fapte, dacă sunt săvârșite în scopul obținerii pentru sine sau pentru altul de bani, bunuri ori alte foloase necuvenite:
+
+a) efectuarea de operațiuni financiare, ca acte de comerț, incompatibile cu funcția, atribuția sau însărcinarea pe care o îndeplinește o persoană ori încheierea de tranzacții financiare, utilizând informațiile obținute în virtutea funcției, atribuției sau însărcinării sale;
+
+b) folosirea, în orice mod, direct sau indirect, de informații ce nu sunt destinate publicității ori permiterea accesului unor persoane neautorizate la aceste informații.
