@@ -6,7 +6,7 @@ cale: ["Capitolul III"]
 
 # Articolul 26
 
-(1) Dacă agentul constatator aplica și sancțiunea, iar contravenientul este prezent la încheierea procesului-verbal acestuia copia de pe acesta și înștiințarea de plată se înmânează contravenientului, făcându-se mențiune în acest sens în procesul-verbal. Contravenientul va semna de primire.
+(1) Dacă agentul constatator aplică și sancțiunea, iar contravenientul este prezent la încheierea procesului-verbal, copia de pe acesta și înștiințarea de plată se înmânează contravenientului, făcându-se mențiune în acest sens în procesul-verbal. Contravenientul va semna de primire.
 
 (2) Dispozițiile alin. (1) se aplică și față de celelalte persoane cărora trebuie să li se comunice copia de pe procesul-verbal, dacă sunt prezente la încheierea acestuia.
 

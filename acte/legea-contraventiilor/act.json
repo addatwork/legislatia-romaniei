@@ -1,11 +1,15 @@
 {
   "cod": "legea-contraventiilor",
   "titlu": "Regimul contravențiilor (OG nr. 2/2001)",
-  "in_vigoare_din": "2001-08-24",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2001-09-18",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 410 din 25 iulie 2001",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/29779",
+  "act_modificator": {
+    "titlu": "Rectificarea din Monitorul Oficial nr. 584/2001",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 584 din 18 septembrie 2001",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/30721"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/38393",
   "articole": 51,
   "cuprins": [
     {
