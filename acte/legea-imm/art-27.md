@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 27
+
+Facilitățile de natura ajutorului de stat, prevăzute de prezenta lege, se vor acorda cu respectarea prevederilor legale în domeniul ajutorului de stat, după autorizarea acestora de Consiliul Concurenței.

@@ -1,0 +1,17 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 19
+
+(1) Guvernul și autoritățile publice locale asigură, prin sume alocate de la bugetul de stat sau de la bugetele locale, precum și prin programe susținute de organisme naționale și internaționale sau alte surse finanțarea integrală ori parțială a unor programe de formare profesională destinate întreprinderilor mici și mijlocii.
+
+(2) Programele de formare profesională prevăzute la alin. (1) vor fi realizate prin intermediul:
+
+a) Agenției Naționale pentru Ocuparea Forței de Muncă;
+
+b) instituțiilor de învățământ de stat și particular, acreditate potrivit legii;
+
+c) furnizorilor de formare profesională autorizați, conform legii, să desfășoare activități de formare profesională.

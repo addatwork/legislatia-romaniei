@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 29
+
+Fondul național de garantare a creditelor pentru întreprinderile mici și mijlocii funcționează sub forma societăților comerciale pe acțiuni, în condițiile Legii nr. 31/1990 privind societățile comerciale, republicată, cu modificările și completările ulterioare.

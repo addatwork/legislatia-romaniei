@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 10
+
+Sub sancțiunea nulității absolute, sunt interzise orice acțiuni sau acte având ca obiect ori putând avea ca efect discriminarea în defavoarea întreprinderilor mici și mijlocii sau a întreprinderilor nou-înființate, pe criterii de mărime ori vechime.

@@ -1,0 +1,11 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 15
+
+(1) De la prevederile art. 12 și 13 sunt exceptate mijloacele fixe și activele componente ale patrimoniului aparținând aeroporturilor, stațiilor de cale ferată, porturilor și Companiei Naționale de Autostrăzi și Drumuri Naționale din România - S.A.
+
+(2) Sunt exceptate de la obligațiile instituite prin art. 12 alin. (1) lit. b), c), d) și e) instituțiile de învățământ de stat și institutele naționale de cercetare-dezvoltare.
