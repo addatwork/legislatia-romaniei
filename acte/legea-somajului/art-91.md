@@ -6,6 +6,6 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 91
 
-(1) Administrarea sumelor alocate din bugetul asigurărilor pentru șomaj pentru acordarea de credite în condiții avantajoase se face de bănci sau de agenții autorizate potrivit legii, cu care Agenția Națională pentru Ocuparea Forței de Muncă încheie contracte în condițiile prevăzute de lege.
+(1) Administrarea sumelor alocate din bugetul asigurărilor pentru șomaj pentru acordarea de credite în condiții avantajoase sau fonduri nerambursabile se face de bănci sau de agenții autorizate potrivit legii, cu care Agenția Națională pentru Ocuparea Forței de Muncă încheie contracte în condițiile prevăzute de lege.
 
-(2) Banca sau agenția de credite care administrează fonduri pentru acordarea de credite poarta răspunderea pentru rambursarea sumelor la bugetul asigurărilor pentru șomaj.
+(2) Banca sau agenția de credite care administrează fonduri pentru acordarea de credite în condiții avantajoase poartă răspunderea pentru rambursarea sumelor la bugetul asigurărilor pentru șomaj.

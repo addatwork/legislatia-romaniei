@@ -6,6 +6,6 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 92
 
-Condițiile de acordare și rambursare a creditelor, modul de stabilire a garanțiilor, organizarea și desfășurarea licitațiilor pentru desemnarea băncilor și agențiilor autorizate să acorde credite din bugetul asigurărilor pentru șomaj se vor stabili prin norme metodologice comune ale Ministerului Muncii și Solidarității Sociale și Băncii Naționale a României.
+(1) Procedura și criteriile de acordare a fondurilor nerambursabile se stabilesc prin hotărâre a Guvernului.
 
-3. Facilități acordate angajatorilor
+(2) Condițiile de acordare și rambursare a creditelor, de acordare a fondurilor nerambursabile, modul de stabilire a garanțiilor, organizarea și desfășurarea licitațiilor pentru desemnarea băncilor și agențiilor autorizate să acorde credite, respectiv fonduri nerambursabile, din bugetul asigurărilor pentru șomaj se vor stabili prin norme metodologice comune ale Ministerului Muncii, Solidarității Sociale și Familiei și Băncii Naționale a României.

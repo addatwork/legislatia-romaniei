@@ -14,6 +14,6 @@ a) cetățenii români care sunt încadrați în muncă sau realizează venituri
 
 b) cetățeni români care lucrează în străinătate, în condițiile legii;
 
-c) străini care, pe perioada în care au domiciliul sau reședința în România, sunt încadrați în muncă sau realizează venituri, în condițiile legii.
+c) cetățeni străini sau apatrizi care, pe perioada în care au domiciliul sau reședința în România, sunt încadrați în muncă sau realizează venituri, în condițiile legii.
 
 (3) Asigurații au obligația să plătească contribuțiile de asigurări pentru șomaj și au dreptul să beneficieze de indemnizație de șomaj, conform prezentei legi.

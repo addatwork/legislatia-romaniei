@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 79
 
-(1) Subvențiile prevăzute la art. 78 alin. (1) se acordă angajatorilor pe o perioadă de cel mult 12 luni, la solicitarea autorităților publice locale, pentru fiecare persoană încadrată cu contract individual de muncă, din rândul șomerilor, pentru servicii de natura celor prevăzute la art. 78 alin. (2).
+(1) Subvențiile prevăzute la art. 78 se acordă, la solicitarea autorităților publice locale, angajatorilor cărora li s-au atribuit contracte cu respectarea reglementărilor în vigoare privind achizițiile publice, pe o perioadă de cel mult 12 luni pentru fiecare persoană încadrată, din rândul șomerilor, cu contract individual de muncă pe perioadă determinată de cel mult 12 luni.
 
 (2) Cuantumul lunar al subvenției acordate pentru fiecare persoană încadrată cu contract individual de muncă din rândul șomerilor este:
 

@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 (1) Indemnizația de șomaj se acordă persoanelor prevăzute la art. 17, la cerere, după caz, de la data:
 
-a) încetării contractului individual de muncă;
+a) încetării contractului individual de muncă sau a contractului de muncă temporară;
 
 b) încetării raporturilor de serviciu;
 
@@ -22,9 +22,9 @@ f) încetării contractului de asigurare pentru șomaj;
 
 g) încetării motivului pentru care au fost pensionate;
 
-h) încetării concediului pentru creșterea copilului până la împlinirea vârstei de 2 ani, respectiv de 3 ani;
+h) încetării motivului pentru care au fost suspendate raporturile de muncă sau de serviciu;
 
-i) încheierii efectuării stagiului militar;
+i) abrogată;
 
 j) rămânerii definitive a hotărârii judecătorești;
 

@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 În sistemul asigurărilor pentru șomaj sunt asigurate obligatoriu, prin efectul legii:
 
-a) persoanele care desfășoară activități pe bază de contract individual de muncă sau persoanele care desfășoară activități exclusiv pe bază de convenție civilă de prestări de servicii și care realizează un venit brut pe an calendaristic echivalent cu 9 salarii de bază minime brute pe țară;
+a) persoanele care desfășoară activități pe bază de contract individual de muncă sau pe bază de contract de muncă temporară, în condițiile legii, cu excepția persoanelor care au calitatea de pensionari;
 
 b) funcționarii publici și alte persoane care desfășoară activități pe baza actului de numire;
 

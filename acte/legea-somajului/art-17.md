@@ -6,9 +6,9 @@ cale: ["Capitolul II", "Secțiunea a 4-a"]
 
 # Articolul 17
 
-(1) Șomerii prevăzuți la art. 16 lit. a) sunt persoanele care se pot găsi în una dintre următoarele situații:
+(1) În vederea stabilirii dreptului de indemnizație de șomaj, șomerii prevăzuți la art. 16 lit. a) sunt persoanele care se pot găsi în una dintre următoarele situații:
 
-a) le-a încetat contractul individual de muncă din motive neimputabile lor;
+a) le-a încetat contractul individual de muncă sau contractul de muncă temporară din motive neimputabile lor;
 
 b) le-au încetat raporturile de serviciu din motive neimputabile lor;
 
@@ -20,11 +20,11 @@ e) le-a încetat raportul de muncă în calitate de membru cooperator, din motiv
 
 f) au încheiat contract de asigurare pentru șomaj și nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât indemnizația de șomaj ce li s-ar fi cuvenit potrivit legii;
 
-g) au încetat activitatea ca urmare a pensionării pentru invaliditate și care, în cazul recuperării capacității de muncă, nu mai pot fi reîncadrate în muncă din cauza încetării definitive a activității angajatorului sau din lipsa unui post vacant de natura celui ocupat anterior;
+g) au încetat activitatea ca urmare a pensionării pentru invaliditate și care, ulterior, au redobândit capacitatea de muncă și nu au reușit să se încadreze în muncă;
 
-h) la încetarea concediului plătit pentru creșterea copilului până la împlinirea vârstei de 2 ani, respectiv 3 ani, în cazul copilului cu handicap, în condițiile legii, nu a mai fost posibilă reluarea activității din cauza încetării definitive a activității angajatorului;
+h) le-au încetat raporturile de muncă sau de serviciu din motive neimputabile lor, în perioada de suspendare a acestora, potrivit legii;
 
-i) nu s-au putut reîncadra în muncă după efectuarea stagiului militar din cauza încetării definitive a activității angajatorului;
+i) abrogată;
 
 j) reintegrarea în muncă, dispusă prin hotărâre judecătorească definitiva, nu mai este posibilă la unitățile la care au fost încadrate în muncă anterior, din cauza încetării definitive a activității, sau la unitățile care au preluat patrimoniul acestora;
 
@@ -32,8 +32,8 @@ k) le-a încetat activitatea desfășurată exclusiv pe baza convenției civile.
 
 (2) Sunt asimilate șomerilor persoanele aflate în situațiile prevăzute la art. 16 lit. b), dacă îndeplinesc următoarele condiții:
 
-a) sunt absolvenți ai instituțiilor de învățământ, în vârstă de minimum 18 ani, care într-o perioadă de 60 de zile de la absolvire nu au reușit să se încadreze în muncă potrivit pregătirii profesionale;
+a) sunt absolvenți ai instituțiilor de învățământ, în vârstă de minimum 16 ani, care într-o perioadă de 60 de zile de la absolvire nu au reușit să se încadreze în muncă potrivit pregătirii profesionale;
 
-b) sunt absolvenți ai școlilor speciale pentru persoane cu handicap sau sunt absolvenți ai instituțiilor de învățământ, în vârstă de 16 ani, care, în cazuri justificate, sunt lipsite de susținători legali sau ai căror susținători legali dovedesc că sunt în imposibilitatea de a presta obligația legală de întreținere datorată minorilor;
+b) sunt absolvenți ai școlilor speciale pentru persoane cu handicap în vârstă de minimum 16 ani, care nu au reușit să se încadreze în muncă potrivit pregătirii profesionale;
 
 c) sunt persoane care, înainte de efectuarea stagiului militar, nu au fost încadrate în muncă și care într-o perioadă de 30 de zile de la data lăsării la vatră nu s-au putut încadra în muncă.

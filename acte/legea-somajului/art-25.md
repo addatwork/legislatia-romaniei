@@ -8,4 +8,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (1) Constituirea resurselor și efectuarea cheltuielilor bugetului asigurărilor pentru șomaj se realizează prin trezoreria statului.
 
-(2) Disponibilitățile bănești înregistrate la finele anului de bugetul asigurărilor pentru șomaj se reportează și se utilizează în anul următor cu aceeași destinație.
+(2) Disponibilitățile bănești înregistrate la finele anului de bugetul asigurărilor pentru șomaj se reportează și se utilizează în anul următor.
+
+(3) Disponibilitățile bănești ale bugetului asigurărilor pentru șomaj sunt purtătoare de dobânzi.

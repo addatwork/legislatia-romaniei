@@ -10,4 +10,4 @@ cale: ["Capitolul IV"]
 
 (2) În perioada preavizului prevăzut la alin. (1) angajații vor participa la serviciile de preconcediere realizate de agențiile pentru ocuparea forței de muncă ori de alți furnizori de servicii de ocupare din sectorului public sau privat, acreditați, selectați de către acestea, în condițiile legii.
 
-(3) În vederea realizării serviciilor de preconcediere angajatorii prevăzuți la art. 49 sunt obligați să înștiințeze agențiile pentru ocuparea forței de muncă cu 30 de zile înaintea acordării preavizelor prevăzute de lege.
+(3) În vederea realizării serviciilor de preconcediere, angajatorii aflați în situațiile prevăzute la art. 49 sunt obligați să înștiințeze agențiile pentru ocuparea forței de muncă cu cel puțin 45 de zile calendaristice anterioare emiterii deciziilor de concediere.

@@ -10,6 +10,4 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 (2) Serviciile prevăzute la alin. (1) pot fi realizate de agențiile pentru ocuparea forței de muncă sau, după caz, de firme private, organizații profesionale, fundații și asociații specializate în aceste domenii, cu care agențiile încheie contracte în condițiile legii.
 
-(3) Serviciile prevăzute la alin. (1) se acordă gratuit, o singură dată, pentru fiecare perioadă în care persoanele beneficiază de indemnizații de șomaj în condițiile prezentei legi.
-
-5. Completarea veniturilor salariale ale angajaților
+(3) Serviciile prevăzute la alin. (1) se acordă, gratuit, persoanelor prevăzute la art. 16 lit. a), b), d), e) și f) o singură dată, pentru fiecare perioadă în care se află în căutarea unui loc de muncă, precum și studenților care solicită acordarea de credite cu dobândă avantajoasă din bugetul asigurărilor pentru șomaj în condițiile prezentei legi.

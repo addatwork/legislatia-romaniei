@@ -12,7 +12,7 @@ a) la data la care nu și-a îndeplinit obligația prevăzută la art. 41 alin. 
 
 b) pe perioada îndeplinirii obligațiilor militare;
 
-c) la data încadrării în muncă, conform legii, cu contract individual de muncă pe perioadă determinată mai mică de 12 luni;
+c) la data încadrării în muncă, conform legii, pe o perioadă de cel mult 12 luni;
 
 d) la data plecării din țară pe o perioadă mai mică de 3 luni, la cererea persoanei;
 

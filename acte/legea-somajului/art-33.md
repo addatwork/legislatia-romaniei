@@ -18,7 +18,7 @@ d) taxe, comisioane și alte cheltuieli ocazionate de efectuarea plăților prev
 
 e) finanțarea măsurilor pentru stimularea ocupării forței de muncă și a măsurilor pentru prevenirea șomajului;
 
-f) finanțarea serviciilor de formare profesională pentru persoanele în căutarea unui loc de muncă, prevăzute la art. 16 lit. a), b), d) și f);
+f) finanțarea serviciilor de formare profesională pentru persoanele care, potrivit legii, beneficiază în mod gratuit de aceste servicii;
 
 g) finanțarea studiilor, rapoartelor și analizelor privind piața muncii, comandate instituțiilor de specialitate de către Comisia Națională de Promovare a Ocupării Forței de Muncă și de Agenția Națională pentru Ocuparea Forței de Muncă;
 
