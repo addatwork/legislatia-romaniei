@@ -1,27 +1,13 @@
 ---
 articol: 62
-titlu: "Ședințe comune"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea 1"]
+titlu: "Alegerea Camerelor"
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 62 - Ședințe comune
+# Articolul 62 - Alegerea Camerelor
 
-(1) Camera Deputaților și Senatul lucrează în ședințe separate și în ședințe comune. În ședințele comune, lucrările se desfășoară potrivit unui regulament adoptat cu votul majorității deputaților și senatorilor.
+(1) Camera Deputaților și Senatul sunt alese prin vot universal, egal, direct, secret și liber exprimat, potrivit legii electorale.
 
-(2) Camerele se întrunesc în ședință comună pentru:
+(2) Organizațiile cetățenilor aparținând minorităților naționale, care nu întrunesc în alegeri numărul de voturi pentru a fi reprezentate în Parlament, au dreptul la câte un loc de deputat, în condițiile legii electorale. Cetățenii unei minorități naționale pot fi reprezentați numai de o singură organizație.
 
-a) primirea mesajului Președintelui României;
-
-b) aprobarea bugetului de stat și a bugetului asigurărilor sociale de stat;
-
-c) declararea mobilizării generale sau parțiale;
-
-d) declararea stării de război;
-
-e) suspendarea sau încetarea ostilităților militare;
-
-f) examinarea rapoartelor Consiliului Suprem de Apărare a Țării și ale Curții de Conturi;
-
-g) numirea, la propunerea Președintelui României, a directorului Serviciului Român de Informații și exercitarea controlului asupra activității acestui serviciu;
-
-h) îndeplinirea altor atribuții care, potrivit Constituției sau regulamentului, se exercită în ședință comună.
+(3) Numărul deputaților și al senatorilor se stabilește prin legea electorală, în raport cu populația țării.

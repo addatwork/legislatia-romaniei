@@ -1,13 +1,11 @@
 ---
 articol: 68
-titlu: "Incompatibilități"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 2-a"]
+titlu: "Caracterul public al ședințelor"
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 68 - Incompatibilități
+# Articolul 68 - Caracterul public al ședințelor
 
-(1) Nimeni nu poate fi, în același timp, deputat și senator.
+(1) Ședințele celor două Camere sunt publice.
 
-(2) Calitatea de deputat sau de senator este incompatibilă cu exercitarea oricărei funcții publice de autoritate, cu excepția celei de membru al Guvernului.
-
-(3) Alte incompatibilități se stabilesc prin lege organică.
+(2) Camerele pot hotărî ca anumite ședințe să fie secrete.

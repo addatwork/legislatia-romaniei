@@ -1,7 +1,7 @@
 ---
 articol: 18
 titlu: "Cetățenii străini și apatrizii"
-cale: ["Titlul 2", "Capitolul 1"]
+cale: ["Titlul II", "Capitolul I"]
 ---
 
 # Articolul 18 - Cetățenii străini și apatrizii

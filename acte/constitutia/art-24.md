@@ -1,7 +1,7 @@
 ---
 articol: 24
 titlu: "Dreptul la apărare"
-cale: ["Titlul 2", "Capitolul 2"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 24 - Dreptul la apărare

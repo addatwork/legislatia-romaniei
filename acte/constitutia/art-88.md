@@ -1,7 +1,7 @@
 ---
 articol: 88
 titlu: "Mesaje"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 88 - Mesaje

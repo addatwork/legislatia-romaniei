@@ -1,11 +1,13 @@
 ---
 articol: 56
-titlu: "Exercitarea atribuțiilor"
-cale: ["Titlul 2", "Capitolul 4"]
+titlu: "Contribuții financiare"
+cale: ["Titlul II", "Capitolul III"]
 ---
 
-# Articolul 56 - Exercitarea atribuțiilor
+# Articolul 56 - Contribuții financiare
 
-(1) Avocatul Poporului își exercită atribuțiile din oficiu sau la cererea persoanelor lezate în drepturile și în libertățile lor, în limitele stabilite de lege.
+(1) Cetățenii au obligația să contribuie, prin impozite și prin taxe, la cheltuielile publice.
 
-(2) Autoritățile publice sînt obligate să asigure Avocatului Poporului sprijinul necesar în exercitarea atribuțiilor sale.
+(2) Sistemul legal de impuneri trebuie să asigure așezarea justă a sarcinilor fiscale.
+
+(3) Orice alte prestații sunt interzise, în afara celor stabilite prin lege, în situații excepționale.

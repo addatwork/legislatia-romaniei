@@ -1,11 +1,33 @@
 ---
 articol: 65
-titlu: "Caracterul public al ședințelor"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea 1"]
+titlu: "Ședințele Camerelor"
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 65 - Caracterul public al ședințelor
+# Articolul 65 - Ședințele Camerelor
 
-(1) Ședințele celor două Camere sînt publice.
+(1) Camera Deputaților și Senatul lucrează în ședințe separate.
 
-(2) Camerele pot hotărî ca anumite ședințe să fie secrete.
+(2) Camerele își desfășoară lucrările și în ședințe comune, potrivit unui regulament adoptat cu votul majorității deputaților și senatorilor, pentru:
+
+a) primirea mesajului Președintelui României;
+
+b) aprobarea bugetului de stat și a bugetului asigurărilor sociale de stat;
+
+c) declararea mobilizării totale sau parțiale;
+
+d) declararea stării de război;
+
+e) suspendarea sau încetarea ostilităților militare;
+
+f) aprobarea strategiei naționale de apărare a țării;
+
+g) examinarea rapoartelor Consiliului Suprem de Apărare a Țării;
+
+h) numirea, la propunerea Președintelui României, a directorilor serviciilor de informații și exercitarea controlului asupra activității acestor servicii;
+
+i) numirea Avocatului Poporului;
+
+j) stabilirea statutului deputaților și al senatorilor, stabilirea indemnizației și a celorlalte drepturi ale acestora;
+
+k) îndeplinirea altor atribuții care, potrivit Constituției sau regulamentului, se exercită în ședință comună.

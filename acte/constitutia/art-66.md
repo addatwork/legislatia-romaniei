@@ -1,11 +1,13 @@
 ---
 articol: 66
-titlu: "Mandatul reprezentativ"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 2-a"]
+titlu: "Sesiuni"
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 66 - Mandatul reprezentativ
+# Articolul 66 - Sesiuni
 
-(1) În exercitarea mandatului, deputații și senatorii sînt în serviciul poporului.
+(1) Camera Deputaților și Senatul se întrunesc în două sesiuni ordinare pe an. Prima sesiune începe în luna februarie și nu poate depăși sfârșitul lunii iunie. A doua sesiune începe în luna septembrie și nu poate depăși sfârșitul lunii decembrie.
 
-(2) Orice mandat imperativ este nul.
+(2) Camera Deputaților și Senatul se întrunesc și în sesiuni extraordinare, la cererea Președintelui României, a biroului permanent al fiecărei Camere ori a cel puțin o treime din numărul deputaților sau al senatorilor.
+
+(3) Convocarea Camerelor se face de președinții acestora.

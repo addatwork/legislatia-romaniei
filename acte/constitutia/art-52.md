@@ -1,13 +1,13 @@
 ---
 articol: 52
-titlu: "Apărarea țării"
-cale: ["Titlul 2", "Capitolul 3"]
+titlu: "Dreptul persoanei vătămate de o autoritate publică"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 52 - Apărarea țării
+# Articolul 52 - Dreptul persoanei vătămate de o autoritate publică
 
-(1) Cetățenii au dreptul și obligația să apere România.
+(1) Persoana vătămată într-un drept al său ori într-un interes legitim, de o autoritate publică, printr-un act administrativ sau prin nesoluționarea în termenul legal a unei cereri, este îndreptățită să obțină recunoașterea dreptului pretins sau a interesului legitim, anularea actului și repararea pagubei.
 
-(2) Serviciul militar este obligatoriu pentru bărbații, cetățeni români, care au împlinit vîrsta de 20 de ani, cu excepția cazurilor prevăzute de lege.
+(2) Condițiile și limitele exercitării acestui drept se stabilesc prin lege organică.
 
-(3) Pentru pregătirea în cadrul serviciului militar activ, cetățenii pot fi încorporați pînă la vîrsta de 35 de ani.
+(3) Statul răspunde patrimonial pentru prejudiciile cauzate prin erorile judiciare. Răspunderea statului este stabilită în condițiile legii și nu înlătură răspunderea magistraților care și-au exercitat funcția cu rea-credință sau gravă neglijență.

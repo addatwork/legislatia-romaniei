@@ -1,7 +1,7 @@
 ---
 articol: 81
 titlu: "Alegerea Președintelui"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 81 - Alegerea Președintelui
@@ -12,4 +12,4 @@ cale: ["Titlul 3", "Capitolul 2"]
 
 (3) În cazul în care nici unul dintre candidați nu a întrunit această majoritate, se organizează al doilea tur de scrutin, între primii doi candidați stabiliți în ordinea numărului de voturi obținute în primul tur. Este declarat ales candidatul care a obținut cel mai mare număr de voturi.
 
-(4) Nici o persoană nu poate îndeplini funcția de Președinte al României decît pentru cel mult două mandate. Acestea pot fi și succesive.
+(4) Nici o persoană nu poate îndeplini funcția de Președinte al României decât pentru cel mult două mandate. Acestea pot fi și succesive.

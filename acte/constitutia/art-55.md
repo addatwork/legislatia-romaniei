@@ -1,11 +1,13 @@
 ---
 articol: 55
-titlu: "Numirea și rolul"
-cale: ["Titlul 2", "Capitolul 4"]
+titlu: "Apărarea țării"
+cale: ["Titlul II", "Capitolul III"]
 ---
 
-# Articolul 55 - Numirea și rolul
+# Articolul 55 - Apărarea țării
 
-(1) Avocatul Poporului este numit de Senat, pe o durată de 4 ani, pentru apărarea drepturilor și a libertăților cetățenilor. Organizarea și funcționarea instituției Avocatului Poporului se stabilesc prin lege organică.
+(1) Cetățenii au dreptul și obligația să apere România.
 
-(2) Avocatul Poporului nu poate îndeplini nici o funcție publică sau privată.
+(2) Condițiile privind îndeplinirea îndatoririlor militare se stabilesc prin lege organică.
+
+(3) Cetățenii pot fi încorporați de la vârsta de 20 de ani și până la vârsta de 35 de ani, cu excepția voluntarilor, în condițiile legii organice.

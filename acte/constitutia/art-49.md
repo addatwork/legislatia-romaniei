@@ -1,11 +1,17 @@
 ---
 articol: 49
-titlu: "Restrîngerea exercițiului unor drepturi sau al unor libertăți"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Protecția copiilor și a tinerilor"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 49 - Restrîngerea exercițiului unor drepturi sau al unor libertăți
+# Articolul 49 - Protecția copiilor și a tinerilor
 
-(1) Exercițiul unor drepturi sau al unor libertăți poate fi restrîns numai prin lege și numai dacă se impune, după caz, pentru: apărarea siguranței naționale, a ordinii, a sănătății ori a moralei publice, a drepturilor și a libertăților cetățenilor; desfășurarea instrucției penale; prevenirea consecințelor unei calamități naturale ori ale unui sinistru deosebit de grav.
+(1) Copiii și tinerii se bucură de un regim special de protecție și de asistență în realizarea drepturilor lor.
 
-(2) Restrîngerea trebuie să fie proporțională cu situația care a determinat-o și nu poate atinge existența dreptului sau a libertății.
+(2) Statul acordă alocații pentru copii și ajutoare pentru îngrijirea copilului bolnav ori cu handicap. Alte forme de protecție socială a copiilor și a tinerilor se stabilesc prin lege.
+
+(3) Exploatarea minorilor, folosirea lor în activități care le-ar dăuna sănătății, moralității sau care le-ar pune în primejdie viața ori dezvoltarea normală sunt interzise.
+
+(4) Minorii sub vârsta de 15 ani nu pot fi angajați ca salariați.
+
+(5) Autoritățile publice au obligația să contribuie la asigurarea condițiilor pentru participarea liberă a tinerilor la viața politică, socială, economică, culturală și sportivă a țării.

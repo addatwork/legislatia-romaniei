@@ -1,23 +1,23 @@
 ---
 articol: 27
 titlu: "Inviolabilitatea domiciliului"
-cale: ["Titlul 2", "Capitolul 2"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 27 - Inviolabilitatea domiciliului
 
-(1) Domiciliul și reședința sînt inviolabile. Nimeni nu poate pătrunde sau rămîne în domiciliul ori în reședința unei persoane fără învoirea acesteia.
+(1) Domiciliul și reședința sunt inviolabile. Nimeni nu poate pătrunde sau rămâne în domiciliul ori în reședința unei persoane fără învoirea acesteia.
 
-(2) De la prevederile alineatului (1) se poate deroga prin lege în următoarele situații:
+(2) De la prevederile alineatului (1) se poate deroga prin lege pentru următoarele situații:
 
-a) pentru executarea unui mandat de arestare sau a unei hotărîri judecătorești;
+a) executarea unui mandat de arestare sau a unei hotărâri judecătorești;
 
-b) pentru înlăturarea unei primejdii privind viața, integritatea fizică sau bunurile unei persoane;
+b) înlăturarea unei primejdii privind viața, integritatea fizică sau bunurile unei persoane;
 
-c) pentru apărarea siguranței naționale sau a ordinii publice;
+c) apărarea securității naționale sau a ordinii publice;
 
-d) pentru prevenirea răspîndirii unei epidemii.
+d) prevenirea răspândirii unei epidemii.
 
-(3) Perchezițiile pot fi ordonate exclusiv de magistrat și pot fi efectuate numai în formele prevăzute de lege.
+(3) Percheziția se dispune de judecător și se efectuează în condițiile și în formele prevăzute de lege.
 
-(4) Perchezițiile în timpul nopții sînt interzise, afară de cazul delictului flagrant.
+(4) Perchezițiile în timpul nopții sunt interzise, în afară de cazul infracțiunilor flagrante.

@@ -1,57 +1,61 @@
 {
   "cod": "constitutia",
   "titlu": "Constituția României",
-  "in_vigoare_din": "1991-12-08",
-  "forma": "forma inițială",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 233 din 21 noiembrie 1991",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/1413",
-  "articole": 152,
+  "in_vigoare_din": "2003-10-29",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 767 din 31 octombrie 2003",
+  "act_modificator": {
+    "titlu": "Legea de revizuire a Constituției României nr. 429/2003",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 758 din 29 octombrie 2003",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/47259"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/47355",
+  "articole": 156,
   "cuprins": [
     {
       "nivel": 0,
-      "eticheta": "Titlul 1",
+      "eticheta": "Titlul I",
       "denumire": "Principii generale"
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul 2",
+      "eticheta": "Titlul II",
       "denumire": "Drepturile, libertățile și îndatoririle fundamentale"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 1",
+      "eticheta": "Capitolul I",
       "denumire": "Dispoziții comune"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 2",
+      "eticheta": "Capitolul II",
       "denumire": "Drepturile și libertățile fundamentale"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 3",
+      "eticheta": "Capitolul III",
       "denumire": "Îndatoririle fundamentale"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 4",
+      "eticheta": "Capitolul IV",
       "denumire": "Avocatul Poporului"
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul 3",
+      "eticheta": "Titlul III",
       "denumire": "Autoritățile publice"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 1",
+      "eticheta": "Capitolul I",
       "denumire": "Parlamentul"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Organizarea și funcționarea"
+      "denumire": "Organizare și funcționare"
     },
     {
       "nivel": 2,
@@ -65,22 +69,22 @@
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 2",
+      "eticheta": "Capitolul II",
       "denumire": "Președintele României"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 3",
+      "eticheta": "Capitolul III",
       "denumire": "Guvernul"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 4",
+      "eticheta": "Capitolul IV",
       "denumire": "Raporturile Parlamentului cu Guvernul"
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 5",
+      "eticheta": "Capitolul V",
       "denumire": "Administrația publică"
     },
     {
@@ -95,7 +99,7 @@
     },
     {
       "nivel": 1,
-      "eticheta": "Capitolul 6",
+      "eticheta": "Capitolul VI",
       "denumire": "Autoritatea judecătorească"
     },
     {
@@ -115,22 +119,27 @@
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul 4",
+      "eticheta": "Titlul IV",
       "denumire": "Economia și finanțele publice"
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul 5",
+      "eticheta": "Titlul V",
       "denumire": "Curtea Constituțională"
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul 6",
+      "eticheta": "Titlul VI",
+      "denumire": "Integrarea euroatlantică"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VII",
       "denumire": "Revizuirea Constituției"
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul 7",
+      "eticheta": "Titlul VIII",
       "denumire": "Dispoziții finale și tranzitorii"
     }
   ]

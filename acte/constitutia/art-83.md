@@ -1,13 +1,13 @@
 ---
 articol: 83
 titlu: "Durata mandatului"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 83 - Durata mandatului
 
-(1) Mandatul Președintelui României este de 4 ani și se exercită de la data depunerii jurămîntului.
+(1) Mandatul Președintelui României este de 5 ani și se exercită de la data depunerii jurământului.
 
-(2) Președintele României își exercită mandatul pînă la depunerea jurămîntului de Președintele nou ales.
+(2) Președintele României își exercită mandatul până la depunerea jurământului de Președintele nou ales.
 
 (3) Mandatul Președintelui României poate fi prelungit, prin lege organică, în caz de război sau de catastrofă.

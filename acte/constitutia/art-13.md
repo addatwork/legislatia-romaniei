@@ -1,7 +1,7 @@
 ---
 articol: 13
 titlu: "Limba oficială"
-cale: ["Titlul 1"]
+cale: ["Titlul I"]
 ---
 
 # Articolul 13 - Limba oficială

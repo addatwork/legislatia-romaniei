@@ -1,9 +1,17 @@
 ---
 articol: 42
-titlu: "Dreptul la moștenire"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Interzicerea muncii forțate"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 42 - Dreptul la moștenire
+# Articolul 42 - Interzicerea muncii forțate
 
-Dreptul la moștenire este garantat.
+(1) Munca forțată este interzisă.
+
+(2) Nu constituie muncă forțată:
+
+a) activitățile pentru îndeplinirea îndatoririlor militare, precum și cele desfășurate, potrivit legii, în locul acestora, din motive religioase sau de conștiință;
+
+b) munca unei persoane condamnate, prestată în condiții normale, în perioada de detenție sau de libertate condiționată;
+
+c) prestațiile impuse în situația creată de calamități ori de alt pericol, precum și cele care fac parte din obligațiile civile normale stabilite de lege.

@@ -1,7 +1,7 @@
 ---
 articol: 10
 titlu: "Relații internaționale"
-cale: ["Titlul 1"]
+cale: ["Titlul I"]
 ---
 
 # Articolul 10 - Relații internaționale

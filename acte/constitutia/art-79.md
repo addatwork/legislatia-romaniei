@@ -1,7 +1,7 @@
 ---
 articol: 79
 titlu: "Consiliul Legislativ"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 3-a"]
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
 # Articolul 79 - Consiliul Legislativ

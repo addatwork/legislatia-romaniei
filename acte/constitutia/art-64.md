@@ -1,9 +1,17 @@
 ---
 articol: 64
-titlu: "Actele juridice și cvorumul legal"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea 1"]
+titlu: "Organizarea internă"
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 64 - Actele juridice și cvorumul legal
+# Articolul 64 - Organizarea internă
 
-Camera Deputaților și Senatul adoptă legi, hotărîri și moțiuni, în prezența majorității membrilor.
+(1) Organizarea și funcționarea fiecărei Camere se stabilesc prin regulament propriu. Resursele financiare ale Camerelor sunt prevăzute în bugetele aprobate de acestea.
+
+(2) Fiecare Cameră își alege un birou permanent. Președintele Camerei Deputaților și președintele Senatului se aleg pe durata mandatului Camerelor. Ceilalți membri ai birourilor permanente sunt aleși la începutul fiecărei sesiuni. Membrii birourilor permanente pot fi revocați înainte de expirarea mandatului.
+
+(3) Deputații și senatorii se pot organiza în grupuri parlamentare, potrivit regulamentului fiecărei Camere.
+
+(4) Fiecare Cameră își constituie comisii permanente și poate institui comisii de anchetă sau alte comisii speciale. Camerele își pot constitui comisii comune.
+
+(5) Birourile permanente și comisiile parlamentare se alcătuiesc potrivit configurației politice a fiecărei Camere.

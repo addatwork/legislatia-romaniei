@@ -1,7 +1,7 @@
 ---
 articol: 77
 titlu: "Promulgarea legii"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 3-a"]
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
 # Articolul 77 - Promulgarea legii

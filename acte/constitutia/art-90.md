@@ -1,7 +1,7 @@
 ---
 articol: 90
 titlu: "Referendumul"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 90 - Referendumul

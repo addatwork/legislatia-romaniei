@@ -1,9 +1,15 @@
 ---
 articol: 51
-titlu: "Respectarea Constituției și a legilor"
-cale: ["Titlul 2", "Capitolul 3"]
+titlu: "Dreptul de petiționare"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 51 - Respectarea Constituției și a legilor
+# Articolul 51 - Dreptul de petiționare
 
-Respectarea Constituției, a supremației sale și a legilor este obligatorie.
+(1) Cetățenii au dreptul să se adreseze autorităților publice prin petiții formulate numai în numele semnatarilor.
+
+(2) Organizațiile legal constituite au dreptul să adreseze petiții exclusiv în numele colectivelor pe care le reprezintă.
+
+(3) Exercitarea dreptului de petiționare este scutită de taxă.
+
+(4) Autoritățile publice au obligația să răspundă la petiții în termenele și în condițiile stabilite potrivit legii.

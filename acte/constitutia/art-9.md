@@ -1,9 +1,9 @@
 ---
 articol: 9
-titlu: "Sindicatele"
-cale: ["Titlul 1"]
+titlu: "Sindicatele, patronatele și asociațiile profesionale"
+cale: ["Titlul I"]
 ---
 
-# Articolul 9 - Sindicatele
+# Articolul 9 - Sindicatele, patronatele și asociațiile profesionale
 
-Sindicatele se constituie și își desfășoară activitatea potrivit cu statutele lor, în condițiile legii. Ele contribuie la apărarea drepturilor și la promovarea intereselor profesionale, economice și sociale ale salariaților.
+Sindicatele, patronatele și asociațiile profesionale se constituie și își desfășoară activitatea potrivit statutelor lor, în condițiile legii. Ele contribuie la apărarea drepturilor și la promovarea intereselor profesionale, economice și sociale ale membrilor lor.

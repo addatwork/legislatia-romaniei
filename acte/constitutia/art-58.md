@@ -1,11 +1,13 @@
 ---
 articol: 58
-titlu: "Rolul și structura"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea 1"]
+titlu: "Numirea și rolul"
+cale: ["Titlul II", "Capitolul IV"]
 ---
 
-# Articolul 58 - Rolul și structura
+# Articolul 58 - Numirea și rolul
 
-(1) Parlamentul este organul reprezentativ suprem al poporului român și unica autoritate legiuitoare a țării.
+(1) Avocatul Poporului este numit pe o durată de 5 ani pentru apărarea drepturilor și libertăților persoanelor fizice. Adjuncții Avocatului Poporului sunt specializați pe domenii de activitate.
 
-(2) Parlamentul este alcătuit din Camera Deputaților și Senat.
+(2) Avocatul Poporului și adjuncții săi nu pot îndeplini nici o altă funcție publică sau privată, cu excepția funcțiilor didactice din învățământul superior.
+
+(3) Organizarea și funcționarea instituției Avocatul Poporului se stabilesc prin lege organică.

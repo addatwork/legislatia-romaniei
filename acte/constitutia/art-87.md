@@ -1,7 +1,7 @@
 ---
 articol: 87
 titlu: "Participarea la ședințele Guvernului"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 87 - Participarea la ședințele Guvernului

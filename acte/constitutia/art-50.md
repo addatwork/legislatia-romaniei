@@ -1,11 +1,9 @@
 ---
 articol: 50
-titlu: "Fidelitatea față de țară"
-cale: ["Titlul 2", "Capitolul 3"]
+titlu: "Protecția persoanelor cu handicap"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 50 - Fidelitatea față de țară
+# Articolul 50 - Protecția persoanelor cu handicap
 
-(1) Fidelitatea față de țară este sacră.
-
-(2) Cetățenii cărora le sînt încredințate funcții publice, precum și militarii, răspund de îndeplinirea cu credință a obligațiilor ce le revin și, în acest scop, vor depune jurămîntul cerut de lege.
+Persoanele cu handicap se bucură de protecție specială. Statul asigură realizarea unei politici naționale de egalitate a șanselor, de prevenire și de tratament ale handicapului, în vederea participării efective a persoanelor cu handicap în viața comunității, respectând drepturile și îndatoririle ce revin părinților și tutorilor.

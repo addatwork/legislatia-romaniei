@@ -1,17 +1,9 @@
 ---
 articol: 39
-titlu: "Interzicerea muncii forțate"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Libertatea întrunirilor"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 39 - Interzicerea muncii forțate
+# Articolul 39 - Libertatea întrunirilor
 
-(1) Munca forțată este interzisă.
-
-(2) Nu constituie muncă forțată:
-
-a) serviciul cu caracter militar sau activitățile desfășurate în locul acestuia de cei care, potrivit legii, nu prestează serviciul militar obligatoriu din motive religioase;
-
-b) munca unei persoane condamnate, prestată în condiții normale, în perioada de detenție sau de libertate condiționată;
-
-c) prestațiile impuse în situația creată de calamități ori de alt pericol, precum și cele care fac parte din obligațiile civile normale stabilite de lege.
+Mitingurile, demonstrațiile, procesiunile sau orice alte întruniri sunt libere și se pot organiza și desfășura numai în mod pașnic, fără nici un fel de arme.

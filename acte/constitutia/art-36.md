@@ -1,9 +1,11 @@
 ---
 articol: 36
-titlu: "Libertatea întrunirilor"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Dreptul de vot"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 36 - Libertatea întrunirilor
+# Articolul 36 - Dreptul de vot
 
-Mitingurile, demonstrațiile, procesiunile sau orice alte întruniri sînt libere și se pot organiza și desfășura numai în mod pașnic, fără nici un fel de arme.
+(1) Cetățenii au drept de vot de la vârsta de 18 ani, împliniți până în ziua alegerilor inclusiv.
+
+(2) Nu au drept de vot debilii sau alienații mintal, puși sub interdicție, și nici persoanele condamnate, prin hotărâre judecătorească definitivă, la pierderea drepturilor electorale.

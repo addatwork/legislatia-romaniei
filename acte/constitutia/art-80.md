@@ -1,7 +1,7 @@
 ---
 articol: 80
 titlu: "Rolul Președintelui"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 80 - Rolul Președintelui

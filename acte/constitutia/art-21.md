@@ -1,7 +1,7 @@
 ---
 articol: 21
 titlu: "Accesul liber la justiție"
-cale: ["Titlul 2", "Capitolul 1"]
+cale: ["Titlul II", "Capitolul I"]
 ---
 
 # Articolul 21 - Accesul liber la justiție
@@ -9,3 +9,7 @@ cale: ["Titlul 2", "Capitolul 1"]
 (1) Orice persoană se poate adresa justiției pentru apărarea drepturilor, a libertăților și a intereselor sale legitime.
 
 (2) Nici o lege nu poate îngrădi exercitarea acestui drept.
+
+(3) Părțile au dreptul la un proces echitabil și la soluționarea cauzelor într-un termen rezonabil.
+
+(4) Jurisdicțiile speciale administrative sunt facultative și gratuite.

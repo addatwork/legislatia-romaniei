@@ -1,9 +1,9 @@
 ---
 articol: 46
-titlu: "Protecția persoanelor handicapate"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Dreptul la moștenire"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 46 - Protecția persoanelor handicapate
+# Articolul 46 - Dreptul la moștenire
 
-Persoanele handicapate se bucură de protecție specială. Statul asigură realizarea unei politici naționale de prevenire, de tratament, de readaptare, de învățămînt, de instruire și de integrare socială a handicapaților, respectînd drepturile și îndatoririle ce revin părinților și tutorilor.
+Dreptul la moștenire este garantat.

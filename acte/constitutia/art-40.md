@@ -1,11 +1,15 @@
 ---
 articol: 40
-titlu: "Dreptul la grevă"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Dreptul de asociere"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 40 - Dreptul la grevă
+# Articolul 40 - Dreptul de asociere
 
-(1) Salariații au dreptul la grevă pentru apărarea intereselor profesionale, economice și sociale.
+(1) Cetățenii se pot asocia liber în partide politice, în sindicate, în patronate și în alte forme de asociere.
 
-(2) Legea stabilește condițiile și limitele exercitării acestui drept, precum și garanțiile necesare asigurării serviciilor esențiale pentru societate.
+(2) Partidele sau organizațiile care, prin scopurile ori prin activitatea lor, militează împotriva pluralismului politic, a principiilor statului de drept ori a suveranității, a integrității sau a independenței României sunt neconstituționale.
+
+(3) Nu pot face parte din partide politice judecătorii Curții Constituționale, avocații poporului, magistrații, membrii activi ai armatei, polițiștii și alte categorii de funcționari publici stabilite prin lege organică.
+
+(4) Asociațiile cu caracter secret sunt interzise.

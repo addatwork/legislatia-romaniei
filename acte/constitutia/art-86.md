@@ -1,7 +1,7 @@
 ---
 articol: 86
 titlu: "Consultarea Guvernului"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 86 - Consultarea Guvernului

@@ -1,17 +1,9 @@
 ---
 articol: 45
-titlu: "Protecția copiilor și a tinerilor"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Libertatea economică"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 45 - Protecția copiilor și a tinerilor
+# Articolul 45 - Libertatea economică
 
-(1) Copiii și tinerii se bucură de un regim special de protecție și de asistență în realizarea drepturilor lor.
-
-(2) Statul acordă alocații de stat pentru copii și ajutoare pentru îngrijirea copilului bolnav ori handicapat. Alte forme de protecție socială a copiilor și a tinerilor se stabilesc prin lege.
-
-(3) Exploatarea minorilor, folosirea lor în activități care le-ar dăuna sănătății, moralității sau care le-ar pune în primejdie viața ori dezvoltarea normală sînt interzise.
-
-(4) Minorii sub vîrsta de 15 ani nu pot fi angajați ca salariați.
-
-(5) Autoritățile publice au obligația să contribuie la asigurarea condițiilor pentru participarea liberă a tinerilor la viața politică, socială, economică, culturală și sportivă a țării.
+Accesul liber al persoanei la o activitate economică, libera inițiativă și exercitarea acestora în condițiile legii sunt garantate.

@@ -1,9 +1,11 @@
 ---
 articol: 54
-titlu: "Exercitarea drepturilor și a libertăților"
-cale: ["Titlul 2", "Capitolul 3"]
+titlu: "Fidelitatea față de țară"
+cale: ["Titlul II", "Capitolul III"]
 ---
 
-# Articolul 54 - Exercitarea drepturilor și a libertăților
+# Articolul 54 - Fidelitatea față de țară
 
-Cetățenii români, cetățenii străini și apatrizii trebuie să-și exercite drepturile și libertățile constituționale cu bună-credință, fără să încalce drepturile și libertățile celorlalți.
+(1) Fidelitatea față de țară este sacră.
+
+(2) Cetățenii cărora le sunt încredințate funcții publice, precum și militarii, răspund de îndeplinirea cu credință a obligațiilor ce le revin și, în acest scop, vor depune jurământul cerut de lege.

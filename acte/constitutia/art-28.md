@@ -1,7 +1,7 @@
 ---
 articol: 28
 titlu: "Secretul corespondenței"
-cale: ["Titlul 2", "Capitolul 2"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 28 - Secretul corespondenței

@@ -1,11 +1,11 @@
 ---
 articol: 69
-titlu: "Imunitatea parlamentară"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 2-a"]
+titlu: "Mandatul reprezentativ"
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 69 - Imunitatea parlamentară
+# Articolul 69 - Mandatul reprezentativ
 
-(1) Deputatul sau senatorul nu poate fi reținut, arestat, percheziționat sau trimis în judecată, penală ori contravențională, fără încuviințarea Camerei din care face parte, după ascultarea sa. Competența de judecată aparține Curții Supreme de Justiție.
+(1) În exercitarea mandatului, deputații și senatorii sunt în serviciul poporului.
 
-(2) În caz de infracțiune flagrantă, deputatul sau senatorul poate fi reținut și supus percheziției. Ministrul justiției va informa neîntîrziat pe președintele Camerei asupra reținerii și a percheziției. În cazul în care Camera sesizată constată că nu există temei pentru reținere, va dispune imediat revocarea acestei măsuri.
+(2) Orice mandat imperativ este nul.

@@ -1,13 +1,17 @@
 ---
 articol: 74
-titlu: "Adoptarea legilor și a hotărîrilor"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 3-a"]
+titlu: "Inițiativa legislativă"
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
-# Articolul 74 - Adoptarea legilor și a hotărîrilor
+# Articolul 74 - Inițiativa legislativă
 
-(1) Legile organice și hotărîrile privind regulamentele Camerelor se adoptă cu votul majorității membrilor fiecărei Camere.
+(1) Inițiativa legislativă aparține, după caz, Guvernului, deputaților, senatorilor sau unui număr de cel puțin 100.000 de cetățeni cu drept de vot. Cetățenii care își manifestă dreptul la inițiativă legislativă trebuie să provină din cel puțin un sfert din județele țării, iar în fiecare din aceste județe, respectiv în municipiul București, trebuie să fie înregistrate cel puțin 5.000 de semnături în sprijinul acestei inițiative.
 
-(2) Legile ordinare și hotărîrile se adoptă cu votul majorității membrilor prezenți din fiecare Cameră.
+(2) Nu pot face obiectul inițiativei legislative a cetățenilor problemele fiscale, cele cu caracter internațional, amnistia și grațierea.
 
-(3) La cererea Guvernului sau din proprie inițiativă, Parlamentul poate adopta proiecte de legi sau propuneri legislative cu procedură de urgență, stabilită potrivit regulamentului fiecărei Camere.
+(3) Guvernul își exercită inițiativa legislativă prin transmiterea proiectului de lege către Camera competentă să îl adopte, ca primă Cameră sesizată.
+
+(4) Deputații, senatorii și cetățenii care exercită dreptul la inițiativă legislativă pot prezenta propuneri legislative numai în forma cerută pentru proiectele de legi.
+
+(5) Propunerile legislative se supun dezbaterii mai întâi Camerei competente să le adopte, ca primă Cameră sesizată.

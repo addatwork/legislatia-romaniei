@@ -1,7 +1,7 @@
 ---
 articol: 26
 titlu: "Viața intimă, familială și privată"
-cale: ["Titlul 2", "Capitolul 2"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 26 - Viața intimă, familială și privată

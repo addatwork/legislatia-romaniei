@@ -1,21 +1,21 @@
 ---
 articol: 32
 titlu: "Dreptul la învățătură"
-cale: ["Titlul 2", "Capitolul 2"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 32 - Dreptul la învățătură
 
-(1) Dreptul la învățătură este asigurat prin învățămîntul general obligatoriu, prin învățămîntul liceal și prin cel profesional, prin învățămîntul superior, precum și prin alte forme de instrucție și de perfecționare.
+(1) Dreptul la învățătură este asigurat prin învățământul general obligatoriu, prin învățământul liceal și prin cel profesional, prin învățământul superior, precum și prin alte forme de instrucție și de perfecționare.
 
-(2) Învățămîntul de toate gradele se desfășoară în limba română. În condițiile legii, învățămîntul se poate desfășura și într-o limbă de circulație internațională.
+(2) Învățământul de toate gradele se desfășoară în limba română. În condițiile legii, învățământul se poate desfășura și într-o limbă de circulație internațională.
 
-(3) Dreptul persoanelor aparținînd minorităților naționale de a învăța limba lor maternă și dreptul de a putea fi instruite în această limbă sînt garantate; modalitățile de exercitare a acestor drepturi se stabilesc prin lege.
+(3) Dreptul persoanelor aparținând minorităților naționale de a învăța limba lor maternă și dreptul de a putea fi instruite în această limbă sunt garantate; modalitățile de exercitare a acestor drepturi se stabilesc prin lege.
 
-(4) Învățămîntul de stat este gratuit, potrivit legii.
+(4) Învățământul de stat este gratuit, potrivit legii. Statul acordă burse sociale de studii copiilor și tinerilor proveniți din familii defavorizate și celor instituționalizați, în condițiile legii.
 
-(5) Instituțiile de învățămînt, inclusiv cele particulare, se înființează și își desfășoară activitatea în condițiile legii.
+(5) Învățământul de toate gradele se desfășoară în unități de stat, particulare și confesionale, în condițiile legii.
 
 (6) Autonomia universitară este garantată.
 
-(7) Statul asigură libertatea învățămîntului religios, potrivit cerințelor specifice fiecărui cult. În școlile de stat, învățămîntul religios este organizat și garantat prin lege.
+(7) Statul asigură libertatea învățământului religios, potrivit cerințelor specifice fiecărui cult. În școlile de stat, învățământul religios este organizat și garantat prin lege.

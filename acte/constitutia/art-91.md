@@ -1,13 +1,13 @@
 ---
 articol: 91
 titlu: "Atribuții în domeniul politicii externe"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 91 - Atribuții în domeniul politicii externe
 
-(1) Președintele încheie tratate internaționale în numele României, negociate de Guvern, și le supune spre ratificare Parlamentului, în termen de 60 de zile.
+(1) Președintele încheie tratate internaționale în numele României, negociate de Guvern, și le supune spre ratificare Parlamentului, într-un termen rezonabil. Celelalte tratate și acorduri internaționale se încheie, se aprobă sau se ratifică potrivit procedurii stabilite prin lege.
 
 (2) Președintele, la propunerea Guvernului, acreditează și recheamă reprezentanții diplomatici ai României și aprobă înființarea, desființarea sau schimbarea rangului misiunilor diplomatice.
 
-(3) Reprezentanții diplomatici ai altor state sînt acreditați pe lîngă Președintele României.
+(3) Reprezentanții diplomatici ai altor state sunt acreditați pe lângă Președintele României.

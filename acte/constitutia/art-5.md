@@ -1,11 +1,11 @@
 ---
 articol: 5
 titlu: "Cetățenia"
-cale: ["Titlul 1"]
+cale: ["Titlul I"]
 ---
 
 # Articolul 5 - Cetățenia
 
-(1) Cetățenia română se dobîndește, se păstrează sau se pierde în condițiile prevăzute de legea organică.
+(1) Cetățenia română se dobândește, se păstrează sau se pierde în condițiile prevăzute de legea organică.
 
-(2) Cetățenia română nu poate fi retrasă aceluia care a dobîndit-o prin naștere.
+(2) Cetățenia română nu poate fi retrasă aceluia care a dobândit-o prin naștere.

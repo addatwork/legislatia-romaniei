@@ -1,7 +1,7 @@
 ---
 articol: 94
 titlu: "Alte atribuții"
-cale: ["Titlul 3", "Capitolul 2"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 94 - Alte atribuții

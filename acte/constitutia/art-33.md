@@ -1,13 +1,13 @@
 ---
 articol: 33
-titlu: "Dreptul la ocrotirea sănătății"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Accesul la cultură"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 33 - Dreptul la ocrotirea sănătății
+# Articolul 33 - Accesul la cultură
 
-(1) Dreptul la ocrotirea sănătății este garantat.
+(1) Accesul la cultură este garantat, în condițiile legii.
 
-(2) Statul este obligat să ia măsuri pentru asigurarea igienei și a sănătății publice.
+(2) Libertatea persoanei de a-și dezvolta spiritualitatea și de a accede la valorile culturii naționale și universale nu poate fi îngrădită.
 
-(3) Organizarea asistenței medicale și a sistemului de asigurări sociale pentru boală, accidente, maternitate și recuperare, controlul exercitării profesiilor medicale și a activităților paramedicale, precum și alte măsuri de protecție a sănătății fizice și mentale a persoanei se stabilesc potrivit legii.
+(3) Statul trebuie să asigure păstrarea identității spirituale, sprijinirea culturii naționale, stimularea artelor, protejarea și conservarea moștenirii culturale, dezvoltarea creativității contemporane, promovarea valorilor culturale și artistice ale României în lume.

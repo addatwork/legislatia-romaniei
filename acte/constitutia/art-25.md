@@ -1,7 +1,7 @@
 ---
 articol: 25
 titlu: "Libera circulație"
-cale: ["Titlul 2", "Capitolul 2"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 25 - Libera circulație

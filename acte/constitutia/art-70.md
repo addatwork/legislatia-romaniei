@@ -1,9 +1,11 @@
 ---
 articol: 70
-titlu: "Independența opiniilor"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 2-a"]
+titlu: "Mandatul deputaților și al senatorilor"
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 70 - Independența opiniilor
+# Articolul 70 - Mandatul deputaților și al senatorilor
 
-Deputații și senatorii nu pot fi trași la răspundere juridică pentru voturile sau pentru opiniile politice exprimate în exercitarea mandatului.
+(1) Deputații și senatorii intră în exercițiul mandatului la data întrunirii legale a Camerei din care fac parte, sub condiția validării alegerii și a depunerii jurământului. Jurământul se stabilește prin lege organică.
+
+(2) Calitatea de deputat sau de senator încetează la data întrunirii legale a Camerelor nou alese sau în caz de demisie, de pierdere a drepturilor electorale, de incompatibilitate ori de deces.

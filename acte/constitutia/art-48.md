@@ -1,13 +1,13 @@
 ---
 articol: 48
-titlu: "Dreptul persoanei vătămate de o autoritate publică"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Familia"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 48 - Dreptul persoanei vătămate de o autoritate publică
+# Articolul 48 - Familia
 
-(1) Persoana vătămată într-un drept al său de o autoritate publică, printr-un act administrativ sau prin nesoluționarea în termenul legal a unei cereri, este îndreptățită să obțină recunoașterea dreptului pretins, anularea actului și repararea pagubei.
+(1) Familia se întemeiază pe căsătoria liber consimțită între soți, pe egalitatea acestora și pe dreptul și îndatorirea părinților de a asigura creșterea, educația și instruirea copiilor.
 
-(2) Condițiile și limitele exercitării acestui drept se stabilesc prin lege organică.
+(2) Condițiile de încheiere, de desfacere și de nulitate a căsătoriei se stabilesc prin lege. Căsătoria religioasă poate fi celebrată numai după căsătoria civilă.
 
-(3) Statul răspunde patrimonial, potrivit legii, pentru prejudiciile cauzate prin erorile judiciare săvîrșite în procesele penale.
+(3) Copiii din afara căsătoriei sunt egali în fața legii cu cei din căsătorie.

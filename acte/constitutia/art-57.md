@@ -1,9 +1,9 @@
 ---
 articol: 57
-titlu: "Raportul în fața Parlamentului"
-cale: ["Titlul 2", "Capitolul 4"]
+titlu: "Exercitarea drepturilor și a libertăților"
+cale: ["Titlul II", "Capitolul III"]
 ---
 
-# Articolul 57 - Raportul în fața Parlamentului
+# Articolul 57 - Exercitarea drepturilor și a libertăților
 
-Avocatul Poporului prezintă celor două Camere ale Parlamentului rapoarte, anual sau la cererea acestora. Rapoartele pot conține recomandări privind legislația sau măsuri de altă natură, pentru ocrotirea drepturilor și a libertăților cetățenilor.
+Cetățenii români, cetățenii străini și apatrizii trebuie să-și exercite drepturile și libertățile constituționale cu bună-credință, fără să încalce drepturile și libertățile celorlalți.

@@ -1,17 +1,11 @@
 ---
 articol: 61
-titlu: "Organizarea internă"
-cale: ["Titlul 3", "Capitolul 1", "Secțiunea 1"]
+titlu: "Rolul și structura"
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 61 - Organizarea internă
+# Articolul 61 - Rolul și structura
 
-(1) Organizarea și funcționarea fiecărei Camere se stabilesc prin regulament propriu. Resursele financiare ale Camerelor sînt prevăzute în bugetele aprobate de acestea.
+(1) Parlamentul este organul reprezentativ suprem al poporului român și unica autoritate legiuitoare a țării.
 
-(2) Fiecare Cameră își alege un birou permanent. Președintele Camerei Deputaților și Președintele Senatului se aleg pe durata mandatului Camerelor. Ceilalți membri ai birourilor permanente sînt aleși la începutul fiecărei sesiuni. Membrii birourilor permanente pot fi revocați înainte de expirarea mandatului.
-
-(3) Deputații și senatorii se pot organiza în grupuri parlamentare, potrivit regulamentului fiecărei Camere.
-
-(4) Fiecare Cameră își constituie comisii permanente și poate institui comisii de anchetă sau alte comisii speciale. Camerele își pot constitui comisii comune.
-
-(5) Birourile permanente și comisiile parlamentare se alcătuiesc potrivit configurației politice a fiecărei Camere.
+(2) Parlamentul este alcătuit din Camera Deputaților și Senat.

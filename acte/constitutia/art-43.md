@@ -1,11 +1,11 @@
 ---
 articol: 43
-titlu: "Nivelul de trai"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Dreptul la grevă"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 43 - Nivelul de trai
+# Articolul 43 - Dreptul la grevă
 
-(1) Statul este obligat să ia măsuri de dezvoltare economică și de protecție socială, de natură să asigure cetățenilor un nivel de trai decent.
+(1) Salariații au dreptul la grevă pentru apărarea intereselor profesionale, economice și sociale.
 
-(2) Cetățenii au dreptul la pensie, la concediu de maternitate plătit, la asistență medicală în unitățile sanitare de stat, la ajutor de șomaj și la alte forme de asistență socială prevăzute de lege.
+(2) Legea stabilește condițiile și limitele exercitării acestui drept, precum și garanțiile necesare asigurării serviciilor esențiale pentru societate.

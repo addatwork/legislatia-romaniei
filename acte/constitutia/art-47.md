@@ -1,15 +1,11 @@
 ---
 articol: 47
-titlu: "Dreptul de petiționare"
-cale: ["Titlul 2", "Capitolul 2"]
+titlu: "Nivelul de trai"
+cale: ["Titlul II", "Capitolul II"]
 ---
 
-# Articolul 47 - Dreptul de petiționare
+# Articolul 47 - Nivelul de trai
 
-(1) Cetățenii au dreptul să se adreseze autorităților publice prin petiții formulate numai în numele semnatarilor.
+(1) Statul este obligat să ia măsuri de dezvoltare economică și de protecție socială, de natură să asigure cetățenilor un nivel de trai decent.
 
-(2) Organizațiile legal constituite au dreptul să adreseze petiții exclusiv în numele colectivelor pe care le reprezintă.
-
-(3) Exercitarea dreptului de petiționare este scutită de taxă.
-
-(4) Autoritățile publice au obligația să răspundă la petiții în termenele și în condițiile stabilite potrivit legii.
+(2) Cetățenii au dreptul la pensie, la concediu de maternitate plătit, la asistență medicală în unitățile sanitare de stat, la ajutor de șomaj și la alte forme de asigurări sociale publice sau private, prevăzute de lege. Cetățenii au dreptul și la măsuri de asistență socială, potrivit legii.

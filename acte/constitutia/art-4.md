@@ -1,11 +1,11 @@
 ---
 articol: 4
 titlu: "Unitatea poporului și egalitatea între cetățeni"
-cale: ["Titlul 1"]
+cale: ["Titlul I"]
 ---
 
 # Articolul 4 - Unitatea poporului și egalitatea între cetățeni
 
-(1) Statul are ca fundament unitatea poporului român.
+(1) Statul are ca fundament unitatea poporului român și solidaritatea cetățenilor săi.
 
 (2) România este patria comună și indivizibilă a tuturor cetățenilor săi, fără deosebire de rasă, de naționalitate, de origine etnică, de limbă, de religie, de sex, de opinie, de apartenență politică, de avere sau de origine socială.
