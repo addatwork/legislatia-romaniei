@@ -6,4 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 45
 
-În termen de 15 zile de la data intrării în vigoare a prezentei ordonanțe Ministerul de Interne și Ministerul Finanțelor Publice vor elabora și vor supune spre aprobare Guvernului norme metodologice privind regimul tichetelor de înscriere a contravențiilor, prevăzute la art. 16 alin. (2) și (4).
+Abrogat.

@@ -6,6 +6,6 @@ cale: ["Capitolul I"]
 
 # Articolul 9
 
-(1) Închisoarea contravențională și obligarea la prestarea unei activități în folosul comunității pot fi stabilite numai prin lege și numai pe o durată ce nu poate depăși 6 luni, respectiv 300 de ore.
+(1) Prestarea unei activități în folosul comunității poate fi stabilită numai prin lege și numai pe o durata ce nu poate depăși 300 de ore.
 
-(2) Sancțiunile prevăzute la alin. (1) se stabilesc totdeauna alternativ cu amendă.
+(2) Sancțiunea prevăzută la alin. (1) se stabilește alternativ cu amenda.

@@ -6,6 +6,6 @@ cale: ["Capitolul I"]
 
 # Articolul 6
 
-(1) Avertismentul, amenda contravențională și obligarea la prestarea unei activități în folosul comunității se pot aplica oricărui contravenient persoana fizica ori juridică.
+(1) Avertismentul și amenda contravențională se pot aplica oricărui contravenient persoana fizica sau juridică.
 
-(2) Sancțiunea închisorii contravenționale se poate aplica numai persoanelor fizice.
+(2) Prestarea unei activități în folosul comunității se poate aplica numai contravenienților persoane fizice.

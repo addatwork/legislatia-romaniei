@@ -14,9 +14,9 @@ a) avertismentul;
 
 b) amenda contravențională;
 
-c) obligarea contravenientului la prestarea unei activități în folosul comunității;
+c) prestarea unei activități în folosul comunității.
 
-d) închisoarea contravențională, dacă nu exista consimțământul contravenientului pentru aplicarea sancțiunii prevăzute la lit. c).
+d) abrogată;
 
 (3) Sancțiunile contravenționale complementare sunt:
 

@@ -12,6 +12,6 @@ cale: ["Capitolul I"]
 
 (3) Pentru contravențiile săvârșite de minorii care au împlinit 14 ani minimul și maximul amenzii stabilite în actul normativ pentru fapta săvârșită se reduc la jumătate.
 
-(4) Minorul care nu a împlinit vârsta de 16 ani nu poate fi sancționat cu închisoare contravențională sau cu obligarea la prestarea unei activități în folosul comunității.
+(4) Minorul care nu a împlinit vârsta de 16 ani nu poate fi sancționat cu prestarea unei activități în folosul comunității.
 
 (5) Cauzele care înlătură caracterul contravențional al faptei se constată numai de instanța de judecată.
