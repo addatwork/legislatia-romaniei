@@ -1,0 +1,11 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 23
+
+(1) În cazul în care prin săvârșirea contravenției s-a cauzat o pagubă și există tarife de evaluare a acesteia, persoana împuternicită să aplice sancțiunea stabilește și despăgubirea, cu acordul expres al persoanei vătămate, făcând mențiunea corespunzătoare în procesul-verbal.
+
+(2) Dacă nu există tarif de evaluare a pagubei persoana vătămată își va putea valorifica pretențiile potrivit dreptului comun.

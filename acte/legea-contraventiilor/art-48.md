@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 48
+
+Ori de câte ori într-o lege specială sau în alt act normativ anterior se face trimitere la Legea nr. 32/1968 privind stabilirea și sancționarea contravențiilor, trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta ordonanță.

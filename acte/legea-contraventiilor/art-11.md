@@ -1,0 +1,17 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 11
+
+(1) Caracterul contravențional al faptei este înlăturat în cazul legitimei apărări, stării de necesitate, constrângerii fizice sau morale, cazului fortuit, iresponsabilității, beției involuntare complete, erorii de fapt, precum și infirmității, dacă are legătura cu fapta săvârșită.
+
+(2) Minorul sub 14 ani nu răspunde contravențional.
+
+(3) Pentru contravențiile săvârșite de minorii care au împlinit 14 ani minimul și maximul amenzii stabilite în actul normativ pentru fapta săvârșită se reduc la jumătate.
+
+(4) Minorul care nu a împlinit vârsta de 16 ani nu poate fi sancționat cu închisoare contravențională sau cu obligarea la prestarea unei activități în folosul comunității.
+
+(5) Cauzele care înlătură caracterul contravențional al faptei se constată numai de instanța de judecată.

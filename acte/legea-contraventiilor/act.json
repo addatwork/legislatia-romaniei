@@ -1,0 +1,42 @@
+{
+  "cod": "legea-contraventiilor",
+  "titlu": "Regimul contravențiilor (OG nr. 2/2001)",
+  "in_vigoare_din": "2001-08-24",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 410 din 25 iulie 2001",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/29779",
+  "articole": 51,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Constatarea contravenției"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Aplicarea sancțiunilor contravenționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Căile de atac"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Executarea sancțiunilor contravenționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dispoziții speciale și tranzitorii"
+    }
+  ]
+}

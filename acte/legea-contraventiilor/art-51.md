@@ -1,0 +1,11 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 51
+
+(1) Prezenta ordonanță va intra în vigoare în termen de 30 de zile de la data publicării ei în Monitorul Oficial al României, Partea I.
+
+(2) Pe aceeași data se abroga Legea nr. 32/1968 privind stabilirea și sancționarea contravențiilor, publicată în Buletinul Oficial, Partea I, nr. 148 din 14 noiembrie 1968, cu modificările și completările ulterioare, precum și orice alte dispoziții contrare.

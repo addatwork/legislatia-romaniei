@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 42
+
+În scopul executării despăgubirii stabilite pe baza de tarif actele prevăzute la art. 39 alin. (2) se comunică și părții vătămate, care va proceda potrivit dispozițiilor legale referitoare la executarea silită a creanțelor.

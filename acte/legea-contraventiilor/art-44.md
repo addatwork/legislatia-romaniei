@@ -1,0 +1,11 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 44
+
+(1) Sancțiunile prevăzute în prezenta ordonanță nu se aplică în cazul contravențiilor săvârșite de militarii în termen. Procesul-verbal de constatare se trimite comandantului unității din care face parte contravenientul, pentru a i se aplică măsuri disciplinare, dacă se constată că acesta este întemeiat.
+
+(2) Dacă prin contravenția săvârșită de un militar în termen s-a produs o pagubă sau dacă sunt bunuri supuse confiscării, organul competent potrivit legii va stabili despăgubirea pe bază de tarif și va dispune asupra confiscării. Câte o copie de pe procesul-verbal se comunică contravenientului, părții vătămate și celui căruia îi aparțin bunurile confiscate.

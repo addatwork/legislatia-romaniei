@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 37
+
+Procesul-verbal neatacat în termenul prevăzut la art. 31, precum și hotărârea judecătorească irevocabilă prin care s-a soluționat plângerea constituie titlu executoriu, fără vreo altă formalitate.

@@ -1,0 +1,13 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 7
+
+(1) Avertismentul constă în atenționarea verbală sau scrisă a contravenientului asupra pericolului social al faptei săvârșite, însoțită de recomandarea de a respecta dispozițiile legale.
+
+(2) Avertismentul se aplică în cazul în care fapta este de gravitate redusă.
+
+(3) Avertismentul se poate aplica și în cazul în care actul normativ de stabilire și sancționare a contravenției nu prevede această sancțiune.

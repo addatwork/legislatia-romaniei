@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Constituie contravenție fapta săvârșită cu vinovăție, stabilită și sancționată ca atare prin lege, prin hotărâre a Guvernului ori prin hotărâre a consiliului local al comunei, orașului, municipiului sau al sectorului municipiului București, a consiliului județean ori a Consiliului General al Municipiului București.
