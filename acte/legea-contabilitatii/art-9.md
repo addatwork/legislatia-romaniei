@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) Reevaluarea activelor imobilizate se face, cu excepțiile prevăzute de reglementările legale, la valoarea justă a acestora. Valoarea justă se determină pe baza unor evaluări efectuate, de regulă, de evaluatori autorizați.
 
-(3) Plusul sau minusul rezultat din reevaluare se recunoaște în contabilitate potrivit reglementărilor contabile elaborate în acest sens.
+(3) Abrogat.

@@ -6,12 +6,12 @@ cale: ["Capitolul II"]
 
 # Articolul 18
 
-(1) În contabilitate profitul sau pierderea se stabilește lunar, cumulat de la începutul anului.
+(1) În contabilitate, profitul sau pierderea se stabilește cumulat de la începutul exercițiului financiar. Închiderea conturilor de venituri și cheltuieli se efectuează, de regulă, la sfârșitul exercițiului financiar.
 
 (2) Rezultatul definitiv al exercițiului financiar se stabilește la închiderea acestuia.
 
-(3) Repartizarea profitului se înregistrează în contabilitate pe destinațiile prevăzute de lege.
+(3) Repartizarea profitului se înregistrează în contabilitate pe destinații, după aprobarea situațiilor financiare anuale.
 
-(4) Pierderea contabila se acoperă din profitul exercițiului financiar și cel reportat, din rezerve, capital social și din alte resurse financiare proprii, potrivit hotărârii adunării generale a acționarilor sau asociaților și în conformitate cu metodologia emisă de Ministerul Finanțelor Publice.
+(4) Pierderea contabilă reportată se acoperă din profitul exercițiului financiar și cel reportat, din rezerve și capital social, potrivit hotărârii adunării generale a acționarilor sau asociaților.
 
 (5) La instituțiile publice rezultatul execuției bugetare se stabilește anual prin închiderea conturilor de cheltuieli efective și a conturilor de surse din care au fost efectuate.

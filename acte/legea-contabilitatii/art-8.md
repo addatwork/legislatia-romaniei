@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) Ministerul Finanțelor Publice poate aproba excepții de la regula inventarierii anuale pentru unele bunuri cu caracter special aflate în administrarea instituțiilor publice, la propunerea ordonatorilor principali de credite.
 
-(3) Rezultatul inventarierii se înregistrează în contabilitate potrivit reglementărilor contabile elaborate în acest sens de către Ministerul Finanțelor Publice.
+(3) Rezultatul inventarierii se înregistrează în contabilitate potrivit reglementărilor contabile aplicabile.

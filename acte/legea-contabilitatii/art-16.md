@@ -10,4 +10,4 @@ cale: ["Capitolul II"]
 
 (2) Contabilitatea veniturilor se ține pe feluri de venituri, după natura sau sursa lor, după caz.
 
-(3) Contabilitatea veniturilor bugetare, fondurilor speciale și veniturilor extrabugetare se ține pe subdiviziunile clasificației bugetare.
+(3) Contabilitatea veniturilor și cheltuielilor bugetului general consolidat se ține pe subdiviziunile clasificației bugetare.

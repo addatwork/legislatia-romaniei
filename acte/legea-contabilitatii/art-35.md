@@ -24,4 +24,6 @@ e) întocmirea și depunerea situațiilor financiare periodice stabilite de Mini
 
 f) nedepunerea declarației din care să rezulte ca persoanele prevăzute la art. 1 nu au desfășurat activitate;
 
+g) publicarea situațiilor financiare anuale, potrivit legii.
+
 3. prezentarea de situații financiare care conțin date eronate sau necorelate, inclusiv cu privire la identificarea persoanei raportoare.

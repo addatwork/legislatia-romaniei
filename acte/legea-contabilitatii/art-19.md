@@ -6,4 +6,4 @@ cale: ["Capitolul III"]
 
 # Articolul 19
 
-Registrele de contabilitate obligatorii sunt: Registrul-jurnal, Registrul-inventar și Cartea mare.
+Registrele de contabilitate obligatorii sunt: Registrul-jurnal, Registrul-inventar și Cartea mare. Întocmirea, editarea și păstrarea registrelor de contabilitate se efectuează conform normelor elaborate de Ministerul Finanțelor Publice.

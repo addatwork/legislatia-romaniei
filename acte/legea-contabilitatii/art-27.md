@@ -12,4 +12,4 @@ cale: ["Capitolul IV"]
 
 (3) Persoanele juridice prevăzute la art. 26 alin. (3) au obligația auditării situațiilor financiare anuale pe perioada premergătoare aplicării reglementărilor armonizate, în condițiile stabilite de Ministerul Finanțelor Publice și instituțiile prevăzute la art. 4 alin. (2), după caz.
 
-(4) Persoanele juridice prevăzute la art. 26 alin. (4), (5) și (6) nu au obligații legale privind auditarea situațiilor financiare anuale.
+(4) Criteriile în funcție de care situațiile financiare anuale ale persoanelor juridice prevăzute la art. 26 alin. (4) sunt supuse auditului financiar se stabilesc prin ordin al ministrului finanțelor publice. Verificarea de către cenzori a situațiilor financiare anuale se efectuează potrivit legii.

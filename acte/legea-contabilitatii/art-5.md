@@ -8,4 +8,6 @@ cale: ["Capitolul I"]
 
 (1) Persoanele prevăzute la art. 1 au obligația să conducă contabilitatea în partidă dublă și să întocmească situații financiare anuale.
 
-(2) Categoriile de persoane fizice și juridice care pot ține contabilitatea în partida simpla, precum și sistemul de raportare al acestora se stabilesc prin ordin al ministrului finanțelor publice.
+(2) Categoriile de persoane care pot ține contabilitatea în partidă simplă se stabilesc prin ordin al ministrului finanțelor publice.
+
+(3) Pentru organizații patronale și sindicale, precum și pentru alte categorii de organizații fără scop patrimonial, care nu desfășoară activități economice, Ministerul Finanțelor Publice aprobă un sistem simplificat de raportare financiară, având în vedere și cerințele organismelor europene de profil.
