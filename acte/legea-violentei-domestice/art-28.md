@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 28
+
+Persoana cu privire la care s-a luat una dintre măsurile prevăzute la art. 26 poate cere oricând, în cursul procesului penal, instanței competente sa judece fondul cauzei revocarea măsurii când temeiurile care au impus luarea acesteia au încetat.

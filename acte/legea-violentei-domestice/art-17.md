@@ -1,0 +1,9 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 17
+
+Ministerul Sănătății și Familiei împreună cu Ministerul de Interne elaborează și difuzează materiale documentare privind cauzele și consecințele violenței în familie.

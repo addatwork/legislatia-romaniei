@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 4
+
+De efectele prezentei legi beneficiază și persoanele care au stabilit relații asemănătoare acelora dintre soți sau dintre părinți și copil, dovedite pe baza anchetei sociale.

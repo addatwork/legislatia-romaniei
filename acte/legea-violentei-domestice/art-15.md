@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 15
+
+Ministerul de Interne și agenția vor stabili împreună procedura de conlucrare a persoanelor desemnate și a asistenților familiali în prevenirea și monitorizarea cazurilor de violenta în familie.

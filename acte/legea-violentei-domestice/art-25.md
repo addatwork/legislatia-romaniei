@@ -1,0 +1,9 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 25
+
+Internarea victimelor sau a agresorilor în centre de tratament și reabilitare se face numai cu acordul acestora. Pentru minori acordul este dat de părinți sau de tutorele legal.
