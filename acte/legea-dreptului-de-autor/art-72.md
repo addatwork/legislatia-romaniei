@@ -1,0 +1,11 @@
+---
+articol: 72
+titlu: ""
+cale: ["Partea a II-a", "Capitolul IX"]
+---
+
+# Articolul 72
+
+(1) Prin prezenta lege, protecția programelor pentru calculator include orice expresie a unui program, programele de aplicație și sistemele de operare, exprimate în orice fel de limbaj, fie în cod-sursă sau cod-obiect, materialul de concepție pregătitor, precum și manualele.
+
+(2) Ideile, procedeele, metodele de funcționare, conceptele matematice și principiile care stau la baza oricărui element dintr-un program pentru calculator, inclusiv acelea care stau la baza interfețelor sale, nu sunt protejate.

@@ -1,0 +1,11 @@
+---
+articol: 6
+titlu: ""
+cale: ["Partea I", "Capitolul II"]
+---
+
+# Articolul 6
+
+(1) Este operă colectivă opera în care contribuțiile personale ale coautorilor formează un tot, fără a fi posibil, dată fiind natura operei, să se atribuie un drept distinct vreunuia dintre coautori asupra ansamblului operei create.
+
+(2) În lipsa unei convenții contrare, dreptul de autor asupra operei colective aparține persoanei fizice sau juridice din inițiativa, sub responsabilitatea și sub numele căreia a fost creată.

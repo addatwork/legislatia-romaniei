@@ -1,0 +1,17 @@
+---
+articol: 88
+titlu: ""
+cale: ["Partea a II-a", "Capitolul XI"]
+---
+
+# Articolul 88
+
+(1) Difuzarea unei opere care conține un portret necesita autorizarea persoanei reprezentate în acest portret. Autorul, proprietarul sau posesorul acesteia nu are dreptul sa o reproduca sau sa o comunice public fără consimțământul persoanei reprezentate sau al succesorilor acesteia, timp de 20 de ani după moartea sa.
+
+(2) În lipsa unei convenții contrare, autorizarea nu este cerută dacă persoana reprezentată în portret este de profesie model sau a primit o remunerație pentru a poza.
+
+(3) Autorizarea nu este necesară pentru difuzarea unei opere care conține portretul:
+
+a) unei persoane general cunoscute, dacă portretul a fost executat cu ocazia activităților sale publice;
+
+b) unei persoane a cărei reprezentare constituie numai un detaliu al unei opere ce prezintă o adunare, un peisaj sau o manifestare publică.

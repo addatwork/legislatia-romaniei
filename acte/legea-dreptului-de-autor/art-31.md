@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Partea I", "Capitolul V"]
+---
+
+# Articolul 31
+
+Modificările neesențiale, adăugările, tăieturile sau adaptările aduse în vederea selecției ori aranjării, precum și corectarea conținutului unei opere sau colecții, care sunt necesare pentru continuarea activității colecției în modul în care a intenționat autorul operei, nu vor extinde termenul de protecție a acestei opere sau colecții.

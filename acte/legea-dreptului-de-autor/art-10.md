@@ -1,0 +1,19 @@
+---
+articol: 10
+titlu: ""
+cale: ["Partea I", "Capitolul IV"]
+---
+
+# Articolul 10
+
+Autorul unei opere are următoarele drepturi morale:
+
+a) dreptul de a decide dacă, în ce mod și când va fi adusă opera la cunoștința publică;
+
+b) dreptul de a pretinde recunoașterea calității de autor al operei;
+
+c) dreptul de a decide sub ce nume va fi adusă opera la cunoștința publică;
+
+d) dreptul de a pretinde respectarea integrității operei și de a se opune oricărei modificări, precum și oricărei atingeri aduse operei, dacă prejudiciază onoarea sau reputația sa;
+
+e) dreptul de a retracta opera, despagubind, dacă este cazul, pe titularii drepturilor de exploatare, prejudiciați prin exercitarea retractarii.

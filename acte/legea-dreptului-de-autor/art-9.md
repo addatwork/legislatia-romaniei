@@ -1,0 +1,21 @@
+---
+articol: 9
+titlu: ""
+cale: ["Partea I", "Capitolul III"]
+---
+
+# Articolul 9
+
+Nu pot beneficia de protecția legală a dreptului de autor următoarele:
+
+a) ideile, teoriile, conceptele, descoperirile și inventiile, conținute într-o opera, oricare ar fi modul de preluare, de scriere, de explicare sau de exprimare;
+
+b) textele oficiale de natură politică, legislativă, administrativă, judiciară și traducerile oficiale ale acestora;
+
+c) simbolurile oficiale ale statului, ale autorităților publice și ale organizațiilor, cum ar fi: stema, sigiliul, drapelul, emblema, blazonul, insigna, ecusonul și medalia;
+
+d) mijloacele de plată;
+
+e) știrile și informațiile de presă;
+
+f) simplele fapte și date.

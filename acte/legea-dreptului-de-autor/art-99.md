@@ -1,0 +1,13 @@
+---
+articol: 99
+titlu: ""
+cale: ["Partea a II-a", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 99
+
+(1) Artiștii interpreți sau executanți care participa în mod colectiv la aceeași prestație, cum ar fi membrii unui grup muzical, unui cor, unei orchestre, unui corp de balet sau unei trupe teatrale, trebuie să își desemneze dintre ei un reprezentant pentru acordarea autorizației prevăzute la art. 98.
+
+(2) Reprezentantul este desemnat în scris, cu acordul majorității membrilor grupului.
+
+(3) Sunt exceptați de la prevederile alineatelor precedente regizorul, dirijorul și solistii.

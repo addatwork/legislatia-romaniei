@@ -1,0 +1,13 @@
+---
+articol: 57
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
+---
+
+# Articolul 57
+
+(1) În cazul distrugerii operei datorită forței majore, autorul este îndreptățit la o remunerație care îi va fi plătită numai dacă opera s-a publicat.
+
+(2) Dacă o editie pregatita este distrusa total datorită forței majore înainte de a fi pusă în circulație, editorul este îndreptățit să pregateasca o editie noua, iar autorul va avea drept de remunerație numai pentru una dintre aceste editii.
+
+(3) Dacă o editie pregatita este distrusa parțial datorită forței majore înainte de a fi pusă în circulație, editorul este îndreptățit să reproduca, fără plata remunerației către autor, numai atitea copii cite au fost distruse.

@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: ["Partea I", "Capitolul V"]
+---
+
+# Articolul 28
+
+Durata drepturilor patrimoniale asupra operelor colective este de 70 de ani de la data aducerii operelor la cunoștința publică. În cazul în care aceasta nu se realizează timp de 70 de ani de la crearea operelor, durata drepturilor patrimoniale expiră după trecerea a 70 de ani de la crearea operelor.

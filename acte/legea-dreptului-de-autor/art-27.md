@@ -1,0 +1,11 @@
+---
+articol: 27
+titlu: ""
+cale: ["Partea I", "Capitolul V"]
+---
+
+# Articolul 27
+
+(1) Durata drepturilor patrimoniale asupra operelor realizate în colaborare este de 70 de ani de la moartea ultimului coautor.
+
+(2) În cazul în care contribuțiile coautorilor sunt distincte, durata drepturilor patrimoniale pentru fiecare dintre acestea este de 70 de ani de la moartea fiecărui coautor.

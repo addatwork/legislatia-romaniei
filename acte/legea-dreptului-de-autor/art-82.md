@@ -1,0 +1,9 @@
+---
+articol: 82
+titlu: ""
+cale: ["Partea a II-a", "Capitolul X"]
+---
+
+# Articolul 82
+
+Persoana fizică sau juridică organizatoare a expozițiilor de artă răspunde de integritatea operelor expuse, luând toate măsurile pentru înlăturarea oricărui risc.

@@ -1,0 +1,11 @@
+---
+articol: 97
+titlu: ""
+cale: ["Partea a II-a", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 97
+
+(1) Drepturile prevăzute la art. 96 nu pot face obiectul vreunei renunțări sau înstrăinări.
+
+(2) După moartea artistului interpret sau executant, exercițiul drepturilor prevăzute la art. 96 se transmite prin moștenire, potrivit legislației civile, pe durata nelimitată.

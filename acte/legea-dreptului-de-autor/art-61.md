@@ -1,0 +1,11 @@
+---
+articol: 61
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea a III-a"]
+---
+
+# Articolul 61
+
+(1) Cesionarul este obligat să comunice periodic titularului dreptului de autor numărul de reprezentații sau de execuții muzicale, precum și situația încasărilor. În acest scop, contractul de reprezentare teatrală sau de execuție muzicală trebuie să prevadă și perioadele de comunicare, dar nu mai puțin de o dată pe an.
+
+(2) Cesionarul trebuie să plătească autorului, la termenele prevăzute în contract, sumele în cuantumul convenit.

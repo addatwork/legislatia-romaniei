@@ -1,0 +1,27 @@
+---
+articol: 51
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
+---
+
+# Articolul 51
+
+(1) Contractul de editare trebuie să cuprindă clauze cu privire la:
+
+a) durata cesiunii;
+
+b) natura exclusivă sau neexclusivă și întinderea teritorială a cesiunii;
+
+c) numărul maxim și minim al exemplarelor;
+
+d) remunerația autorului, stabilită în condițiile prezentei legi;
+
+e) numărul de exemplare rezervate autorului cu titlu gratuit;
+
+f) termenul pentru apariția și difuzarea exemplarelor fiecărei ediții sau, după caz, ale fiecărui tiraj;
+
+g) termenul de predare a originalului operei de către autor;
+
+h) procedura de control al numărului de exemplare produse de către editor.
+
+(2) Absența oricăreia dintre clauzele prevăzute la lit. a), b) și d) dă dreptul părții interesate de a cere anularea contractului.

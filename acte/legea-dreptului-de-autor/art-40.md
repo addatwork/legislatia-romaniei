@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
+---
+
+# Articolul 40
+
+În cazul cesiunii dreptului la reproducere a unei opere se prezuma ca dreptul la difuzarea copiilor unei astfel de opere a fost, de asemenea, cesionat, cu excepția dreptului la import, dacă nu se prevede altfel prin contract.

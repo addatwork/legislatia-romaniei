@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
+---
+
+# Articolul 49
+
+Titularul dreptului de autor poate ceda editorului și dreptul de a autoriza traducerea și adaptarea operei.

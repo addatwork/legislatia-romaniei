@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: ["Partea I", "Capitolul IV"]
+---
+
+# Articolul 12
+
+Autorul unei opere are dreptul patrimonial exclusiv de a decide dacă, în ce mod și când va fi utilizata sau exploatată opera sa, inclusiv de a consimți la utilizarea operei de către alții.

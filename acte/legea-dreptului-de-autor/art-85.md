@@ -1,0 +1,11 @@
+---
+articol: 85
+titlu: ""
+cale: ["Partea a II-a", "Capitolul X"]
+---
+
+# Articolul 85
+
+(1) Sunt considerate opere fotografice și fotogramele peliculelor cinematografice.
+
+(2) Nu pot beneficia de protecția legală a dreptului de autor fotografiile unor scrisori, acte, documente de orice fel, desene tehnice și altele asemenea.

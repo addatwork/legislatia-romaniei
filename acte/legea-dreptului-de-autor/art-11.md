@@ -1,0 +1,11 @@
+---
+articol: 11
+titlu: ""
+cale: ["Partea I", "Capitolul IV"]
+---
+
+# Articolul 11
+
+(1) Drepturile morale nu pot face obiectul vreunei renunțări sau înstrăinări.
+
+(2) După moartea autorului, exercițiul drepturilor prevăzute la art. 10 lit. b) și d) se transmite prin moștenire, potrivit legislației civile, pe durata nelimitată. Dacă nu exista moștenitori, exercițiul acestor drepturi revine Oficiului Roman pentru Drepturile de Autor.

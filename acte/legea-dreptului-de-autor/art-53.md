@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
+---
+
+# Articolul 53
+
+Editorul este obligat să permită autorului să aducă îmbunătățiri sau alte modificări operei în cazul unei ediții noi, cu condiția ca aceste îmbunătățiri sau modificări să nu mărească esențial costurile editorului și să nu schimbe caracterul operei, dacă în contract nu se prevede altfel.

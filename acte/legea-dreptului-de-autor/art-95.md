@@ -1,0 +1,9 @@
+---
+articol: 95
+titlu: ""
+cale: ["Partea a II-a", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 95
+
+În sensul prezentei legi, prin artiști interpreți sau executanți se înțelege: actorii, cântăreții, muzicienii, dansatorii și alte persoane care prezintă, cinta, danseaza, recita, declama, joaca, interpretează, regizeaza, dirijeaza ori executa în orice alta modalitate o opera literară sau artistică, un spectacol de orice fel, inclusiv folcloric, de varietati, de circ ori de marionete.

@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Partea I", "Capitolul V"]
+---
+
+# Articolul 29
+
+Durata drepturilor patrimoniale asupra operelor de arta aplicată este de 25 de ani de la data creării acestora.

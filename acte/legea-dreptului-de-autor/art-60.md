@@ -1,0 +1,11 @@
+---
+articol: 60
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea a III-a"]
+---
+
+# Articolul 60
+
+(1) Cesionarul este obligat să permită autorului să controleze reprezentarea sau executarea operei și să susțină în mod adecvat realizarea condițiilor tehnice pentru interpretarea lucrării. De asemenea, cesionarul trebuie să trimită autorului programul, afișele și alte materiale tipărite, recenzii publice despre spectacol, dacă nu este prevăzut altfel în contract.
+
+(2) Cesionarul este obligat să asigure reprezentarea sau executarea publică a operei în condiții tehnice adecvate, precum și respectarea drepturilor autorului.

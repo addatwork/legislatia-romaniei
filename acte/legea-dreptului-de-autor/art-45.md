@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: ""
+cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
+---
+
+# Articolul 45
+
+(1) În lipsa unei convenții contrare, titularul dreptului de autor asupra unei opere apărute într-o publicație periodică păstrează dreptul de a o utiliza sub orice formă, cu condiția să nu prejudicieze publicația în care a apărut opera.
+
+(2) În lipsa unei convenții contrare, titularul dreptului de autor poate dispune liber de operă, dacă aceasta nu a fost publicată în termen de o lună de la data acceptării, în cazul unui cotidian, sau în termen de 6 luni, în cazul altor publicații.

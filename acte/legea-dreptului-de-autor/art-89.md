@@ -1,0 +1,9 @@
+---
+articol: 89
+titlu: ""
+cale: ["Partea a II-a", "Capitolul XI"]
+---
+
+# Articolul 89
+
+Difuzarea unei corespondente adresate unei persoane necesita autorizarea destinatarului, iar după moartea acestuia, timp de 20 de ani, a succesorilor săi, dacă persoana destinatara nu și-a exprimat o alta dorința.

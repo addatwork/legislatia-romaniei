@@ -1,0 +1,11 @@
+---
+articol: 91
+titlu: ""
+cale: ["Partea a II-a", "Capitolul XI"]
+---
+
+# Articolul 91
+
+(1) Editorul sau producătorul, la cererea autorului, este obligat să păstreze secretul surselor de informații folosite în opere și să nu publice documentele referitoare la acestea.
+
+(2) Dezvăluirea secretului este permisă cu consimțământul persoanei care l-a încredințat sau în baza unei hotărâri judecătorești, definitive și irevocabile.

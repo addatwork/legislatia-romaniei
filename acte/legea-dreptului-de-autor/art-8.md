@@ -1,0 +1,13 @@
+---
+articol: 8
+titlu: ""
+cale: ["Partea I", "Capitolul III"]
+---
+
+# Articolul 8
+
+Fără a prejudicia drepturile autorilor operei originale, constituie, de asemenea, obiect al dreptului de autor operele derivate care au fost create plecind de la una sau mai multe opere preexistente, și anume:
+
+a) traducerile, adaptările, adnotările, lucrările documentare, aranjamentele muzicale și orice alte transformări ale unei opere literare, artistice sau științifice care reprezintă o muncă intelectuală de creație;
+
+b) culegerile de opere literare, artistice sau științifice, cum ar fi: enciclopediile și antologiile, colecțiile sau compilațiile de materiale sau date, protejate ori nu, inclusiv bazele de date, care, prin alegerea sau dispunerea materialului, constituie creații intelectuale.
