@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 10
+
+Organizarea, conducerea sau finanțarea faptelor prevăzute la art. 2-9 se pedepsește cu pedepsele prevăzute de lege pentru aceste fapte, limitele maxime ale acestora sporindu-se cu 3 ani.

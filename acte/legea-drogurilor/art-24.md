@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 24
+
+Percheziția se poate efectua în locurile în care sunt indicii ca s-a comis ori ca se pregătește săvârșirea uneia dintre infracțiunile prevăzute în prezenta lege, cu respectarea dispozițiilor Codului de procedura penală.

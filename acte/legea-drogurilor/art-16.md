@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 16
+
+Persoana care a comis una dintre infracțiunile prevăzute la art. 2-10, iar în timpul urmăririi penale denunta și facilitează identificarea și tragerea la răspundere penală a altor persoane care au săvârșit infracțiuni legate de droguri beneficiază de reducerea la jumătate a limitelor pedepsei prevăzute de lege.

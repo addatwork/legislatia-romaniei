@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 25
+
+(1) În cazul în care exista indicii temeinice ca o persoană transporta droguri ascunse în corpul sau, pe baza consimțământului scris, organul de urmărire penală dispune efectuarea unor examene medicale, în vederea depistării acestora. În caz de refuz se va solicita autorizarea procurorului, care va menționa și unitatea medicală ce urmează să efectueze aceste investigații medicale.
+
+(2) Actele consemnând rezultatul investigațiilor medicale, precum și cele privind modul în care acestea s-au efectuat se transmit de îndată procurorului sau, după caz, organului de urmărire penală care le-a solicitat.

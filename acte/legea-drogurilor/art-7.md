@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 7
+
+Administrarea de droguri de mare risc unei persoane, în afară condițiilor legale, se pedepsește cu închisoare de la 6 luni la 4 ani.

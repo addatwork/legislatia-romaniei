@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 8
+
+Furnizarea, în vederea consumului, de inhalanti chimici toxici unui minor se pedepsește cu închisoare de la 6 luni la 2 ani sau cu amendă.

@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 20
+
+Parchetul de pe lângă Curtea Suprema de Justiție poate autoriza, la solicitarea instituțiilor sau organelor legal abilitate, efectuarea de livrări supravegheate, cu sau fără substituirea totală a drogurilor ori a precursorilor.

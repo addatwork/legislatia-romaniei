@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 5
+
+Punerea la dispoziție, cu știința, cu orice titlu, a unui local, a unei locuințe sau a oricărui alt loc amenajat, în care are acces publicul, pentru consumul ilicit de droguri ori tolerarea consumului ilicit în asemenea locuri se pedepsește cu închisoare de la 3 la 5 ani și interzicerea unor drepturi.

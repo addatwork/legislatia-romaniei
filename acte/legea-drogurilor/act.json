@@ -1,0 +1,38 @@
+{
+  "cod": "legea-drogurilor",
+  "titlu": "Legea drogurilor (Legea nr. 143/2000)",
+  "in_vigoare_din": "2000-08-03",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 362 din 3 august 2000",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/23629",
+  "articole": 32,
+  "anexe_lipsa": 3,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Sancționarea traficului și a altor operațiuni ilicite cu substanțe aflate sub control național"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții procedurale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Măsuri împotriva consumului ilicit de droguri"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

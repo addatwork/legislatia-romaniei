@@ -1,0 +1,17 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 27
+
+(1) Consumul ilicit de droguri aflate sub control național, fără prescripție medicală, este interzis pe teritoriul României.
+
+(2) Persoana care consuma ilicit droguri aflate sub control național este supusă, după caz, uneia dintre următoarele măsuri: cura de dezintoxicare sau supravegherea medicală.
+
+(3) Măsurile prevăzute la alin. (2) sunt dispuse de una dintre unitățile medicale stabilite de Ministerul Sănătății, pe baza unei expertize medico-legale.
+
+(4) Decizia unității medicale poate fi atacată cu plângere, în termen de 10 zile de la comunicare, la judecătoria în a cărei rază teritorială își are sediul unitatea medicală.
+
+(5) Hotărârea judecătoriei poate fi atacată cu recurs.

@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 13
+
+(1) Tentativa la infracțiunile prevăzute la art. 2-7, la art. 9 și 10 se pedepsește.
+
+(2) Se consideră tentativă și producerea sau procurarea mijloacelor ori instrumentelor, precum și luarea de măsuri în vederea comiterii infracțiunilor prevăzute la alin. (1).

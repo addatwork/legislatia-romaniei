@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 4
+
+Cultivarea, producerea, fabricarea, experimentarea, extragerea, prepararea, transformarea, cumpărarea sau deținerea de droguri pentru consum propriu, fără drept, se pedepsește cu închisoare de la 2 la 5 ani.
