@@ -6,8 +6,6 @@ cale: ["Partea I", "Capitolul IV"]
 
 # Articolul 15
 
-(1) Utilizarea sau exploatarea unei opere în modurile prevăzute la art. 13 lit. d) și e), precum și în orice alt mod similar constituie comunicare publică.
+(1) Se consideră comunicare publică orice comunicare a unei opere, direct sau prin orice mijloace tehnice, făcută într-un loc deschis publicului sau în orice loc în care se aduna un număr de persoane care depășește cercul normal al membrilor unei familii și al cunoștințelor acesteia, inclusiv reprezentarea scenica, recitarea sau orice altă modalitate publică de execuție sau de prezentare directă a operei, expunerea publică a operelor de artă plastica, de artă aplicată, fotografica și de arhitectură, proiectia publică a operelor cinematografice și a altor opere audiovizuale, inclusiv a operelor de artă digitală, prezentarea într-un loc public, prin intermediul înregistrărilor sonore sau audiovizuale, precum și prezentarea într-un loc public, prin intermediul oricăror mijloace, a unei opere radiodifuzate. De asemenea, se consideră publică orice comunicare a unei opere prin mijloace cu fir sau fără fir, inclusiv prin punerea la dispoziția publicului a operelor, astfel încât orice membru al publicului să poată avea acces, din orice loc sau în orice moment ales în mod individual.
 
-(2) Se consideră publică orice comunicare a unei opere, făcută într-un loc deschis publicului sau în orice loc în care se aduna un număr de persoane care depășește cercul normal al membrilor unei familii și al cunoștințelor acesteia, indiferent dacă membrii care compun acel public susceptibil de a receptiona astfel de comunicări pot sau nu sa o facă în același loc sau în locuri diferite ori în același timp sau în momente diferite.
-
-(2) Redifuzarea copiilor unei opere nu mai necesita autorizarea titularului dreptului de autor decît pentru închirierea și importul acestora.
+(2) Dreptul de a autoriza sau de a interzice comunicarea publică sau punerea la dispoziția publicului a operelor nu se consideră epuizat prin nici un act de comunicare publică sau de punere la dispoziția publicului.

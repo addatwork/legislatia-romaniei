@@ -6,4 +6,4 @@ cale: ["Partea a II-a", "Capitolul VIII"]
 
 # Articolul 64
 
-Opera audiovizuala este opera cinematografica sau opera exprimată printr-un procedeu similar cinematografiei, care utilizează imaginea sau combinarea sunetului cu imaginea.
+Opera audiovizuală este opera cinematografică, opera exprimată printr-un procedeu similar cinematografiei sau orice altă operă constând dintr-o succesiune de imagini în mișcare, însoțite sau nu de sunete.

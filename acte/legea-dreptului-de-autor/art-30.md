@@ -6,4 +6,4 @@ cale: ["Partea I", "Capitolul V"]
 
 # Articolul 30
 
-Drepturile patrimoniale asupra programelor pentru calculator durează tot timpul vieții autorului, iar după moartea acestuia se transmit prin moștenire, potrivit legislației civile, pe o perioadă de 50 de ani.
+Drepturile patrimoniale asupra programelor pentru calculator durează tot timpul vieții autorului, iar după moartea acestuia se transmit prin moștenire, potrivit legislației civile, pe o perioadă de 70 de ani.

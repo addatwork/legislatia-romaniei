@@ -6,8 +6,12 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 # Articolul 44
 
-(1) În lipsa unei clauze contractuale contrare, pentru operele create în cadrul unui contract individual de muncă, drepturile patrimoniale aparțin autorului operei create. Dacă o asemenea clauza exista, aceasta urmează sa cuprindă termenul pentru care au fost cesionate drepturile patrimoniale de autor. În absenta precizarii termenului, acesta este de 3 ani de la data predării operei.
+(1) În lipsa unei clauze contractuale contrare, pentru operele create în îndeplinirea atribuțiilor de serviciu precizate în contractul individual de muncă, drepturile patrimoniale aparțin autorului operei create. În acest caz, autorul poate autoriza utilizarea operei de către terți, numai cu consimțământul angajatorului și cu recompensarea acestuia pentru contribuția la costurile creației. Utilizarea operei de către angajator, în cadrul obiectului de activitate, nu necesită autorizarea angajatului autor.
 
-(2) La expirarea termenului menționat în alin. (1) drepturile patrimoniale revin autorului.
+(2) În cazul în care clauza prevăzută la alin. (1) există, aceasta urmează să cuprindă termenul pentru care au fost cesionate drepturile patrimoniale de autor. În absența precizării termenului, acesta este de trei ani de la data predării operei.
 
-(3) Autorul unei opere create în cadrul unui contract individual de muncă își păstrează dreptul exclusiv de utilizare a operei, ca parte din ansamblul creației sale.
+(3) După expirarea termenelor prevăzute la alin. (2), în lipsa unei clauze contrare, angajatorul este îndreptățit să îi pretindă autorului plata unei cote rezonabile din veniturile obținute din utilizarea operei sale, pentru a compensa costurile suportate de angajator pentru crearea operei de către angajat, în cadrul atribuțiilor de serviciu.
+
+(4) La expirarea termenului menționat la alin. (2) drepturile patrimoniale revin autorului.
+
+(5) Autorul unei opere create în cadrul unui contract individual de muncă își păstrează dreptul exclusiv de utilizare a operei, ca parte din ansamblul creației sale.

@@ -6,4 +6,4 @@ cale: ["Partea I", "Capitolul IV"]
 
 # Articolul 20
 
-Dreptul de difuzare secundară reprezintă dreptul exclusiv al autorului de a autoriza comunicarea către public a operei sale, ulterior primei difuzari, prin oricare dintre mijloacele prevăzute la art. 13 lit. g), h), i), j) și l).
+Abrogat.

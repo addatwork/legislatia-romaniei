@@ -6,4 +6,4 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 # Articolul 76
 
-În lipsa unei convenții contrare, nu sunt supuse autorizării titularului dreptului de autor actele prevăzute la art. 73 lit. a) și b), dacă acestea sunt necesare pentru a permite dobânditorului sa utilizeze programul pentru calculator într-un mod corespunzător destinației sale, inclusiv pentru corectarea erorilor.
+În lipsa unei clauze contrare, nu sunt supuse autorizării titularului dreptului de autor actele prevăzute la art. 73 lit. a) și b), dacă acestea sunt necesare pentru a permite dobânditorului legitim să utilizeze programul pentru calculator într-un mod corespunzător destinației sale, inclusiv pentru corectarea erorilor.

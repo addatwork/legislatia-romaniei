@@ -6,8 +6,8 @@ cale: ["Partea a II-a", "Titlul II", "Capitolul II"]
 
 # Articolul 99
 
-(1) Artiștii interpreți sau executanți care participa în mod colectiv la aceeași prestație, cum ar fi membrii unui grup muzical, unui cor, unei orchestre, unui corp de balet sau unei trupe teatrale, trebuie să își desemneze dintre ei un reprezentant pentru acordarea autorizației prevăzute la art. 98.
+(1) În sensul prezentei legi, execuția sau interpretarea unei opere este colectivă, în cazul în care interpretările ori execuțiile individuale formează un tot, fără a fi posibil, dată fiind natura interpretării sau execuției, să se atribuie un drept distinct vreunuia dintre artiștii participanți asupra ansamblului interpretării sau execuției.
 
-(2) Reprezentantul este desemnat în scris, cu acordul majorității membrilor grupului.
+(2) În vederea exercitării drepturilor exclusive privind autorizarea prevăzută la art. 98, artiștii interpreți sau executanți care participa, în mod colectiv, la aceeași interpretare ori execuție, cum ar fi membrii unui grup muzical, ai unui cor, ai unei orchestre, ai unui corp de balet sau ai unei trupe teatrale, trebuie să mandateze, în scris, dintre ei, un reprezentant, cu acordul majorității membrilor.
 
-(3) Sunt exceptați de la prevederile alineatelor precedente regizorul, dirijorul și solistii.
+(3) Sunt exceptați de la prevederile alin. (2) regizorul, dirijorul și soliștii.

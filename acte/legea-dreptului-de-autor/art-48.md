@@ -6,8 +6,8 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
 
 # Articolul 48
 
-(1) Prin contractul de editare, titularul dreptului de autor cedează editorului, în schimbul unei remunerații, dreptul de a reproduce și de a difuza opera.
+(1) Prin contractul de editare, titularul dreptului de autor cedează editorului, în schimbul unei remunerații, dreptul de a reproduce și de a distribui opera.
 
-(2) Nu constituie contract de editare convenția prin care titularul dreptului de autor împuternicește, pe cheltuiala sa, pe un editor pentru a reproduce și, eventual, a difuza opera.
+(2) Nu constituie contract de editare convenția prin care titularul dreptului de autor îl împuternicește, pe cheltuiala sa, pe un editor, pentru a reproduce și, eventual, a distribui opera.
 
 (3) În situația prevăzută la alin. (2) se aplică prevederile de drept comun referitoare la contractul de antrepriză.

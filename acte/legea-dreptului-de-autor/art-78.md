@@ -6,7 +6,7 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 # Articolul 78
 
-Autorizarea titularului dreptului de autor este obligatorie atunci când reproducerea codului sau traducerea formei acestui cod este indispensabila pentru obținerea informațiilor necesare interoperabilității unui program pentru calculator cu alte programe pentru calculator, dacă sunt îndeplinite următoarele condiții:
+Autorizarea titularului dreptului de autor nu este obligatorie atunci când reproducerea codului sau traducerea formei acestui cod este indispensabilă pentru obținerea informațiilor necesare interoperabilității unui program pentru calculator cu alte programe pentru calculator, dacă sunt îndeplinite următoarele condiții:
 
 a) actele de reproducere și de traducere sunt îndeplinite de o persoana care deține dreptul de utilizare a unei copii a programului sau de o persoana care îndeplinește aceste acțiuni în numele cele dinții, fiind abilitată în acest scop;
 

@@ -6,4 +6,4 @@ cale: ["Partea I", "Capitolul IV"]
 
 # Articolul 19
 
-Dreptul de comunicare publică prin intermediul înregistrărilor sonore sau audiovizuale reprezintă dreptul exclusiv al autorului de a autoriza comunicarea către public a unor lecturi, interpretări muzicale sau scenice ori a altor forme de fixare a operei sale în înregistrări sonore sau audiovizuale.
+Abrogat.

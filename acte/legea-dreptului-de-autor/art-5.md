@@ -10,8 +10,8 @@ cale: ["Partea I", "Capitolul II"]
 
 (2) Dreptul de autor asupra operei comune aparține coautorilor acesteia, între care unul poate fi autorul principal, în condițiile prezentei legi.
 
-(3) În lipsa unei convenții contrare, coautorii nu pot exploata opera decît de comun acord. Refuzul consimtamintului din partea oricăruia dintre coautori trebuie să fie temeinic justificat.
+(3) În lipsa unei convenții contrare, coautorii nu pot utiliza opera decât de comun acord. Refuzul consimțământului din partea oricăruia dintre coautori trebuie să fie temeinic justificat.
 
-(4) În cazul în care contribuția fiecărui coautor este distinctă, aceasta poate fi exploatată separat, cu condiția sa nu se prejudicieze exploatarea operei comune sau drepturile celorlalți coautori.
+(4) În cazul în care contribuția fiecărui coautor este distinctă, aceasta poate fi utilizată separat, cu condiția să nu se prejudicieze utilizarea operei comune sau drepturile celorlalți coautori.
 
 (5) În cazul utilizării operei create în colaborare, remunerația se cuvine coautorilor în proporțiile pe care aceștia le-au convenit. În lipsa unei convenții, remunerația se împarte proporțional cu părțile de contribuție ale autorilor sau în mod egal, dacă acestea nu se pot stabili.

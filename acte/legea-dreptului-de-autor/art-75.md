@@ -6,7 +6,7 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 # Articolul 75
 
-(1) În lipsa unei convenții contrare, printr-un contract de utilizare a unui program pentru calculator se prezuma ca:
+(1) În lipsa unei clauze contrare, printr-un contract de utilizare a unui program pentru calculator se prezumă că:
 
 a) utilizatorului i se acordă dreptul neexclusiv de utilizare a programului pentru calculator;
 

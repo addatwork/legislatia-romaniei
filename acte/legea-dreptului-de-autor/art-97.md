@@ -8,4 +8,4 @@ cale: ["Partea a II-a", "Titlul II", "Capitolul II"]
 
 (1) Drepturile prevăzute la art. 96 nu pot face obiectul vreunei renunțări sau înstrăinări.
 
-(2) După moartea artistului interpret sau executant, exercițiul drepturilor prevăzute la art. 96 se transmite prin moștenire, potrivit legislației civile, pe durata nelimitată.
+(2) După moartea artistului interpret sau executant, exercițiul drepturilor prevăzute la art. 96 se transmite prin moștenire, potrivit legislației civile, pe durată nelimitată. Dacă nu există moștenitori, exercițiul acestor drepturi revine organismului de gestiune colectivă care a administrat drepturile artistului interpret sau executant ori, după caz, organismului cu cel mai mare număr de membri, din domeniul respectiv.

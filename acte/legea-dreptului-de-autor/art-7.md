@@ -20,8 +20,10 @@ e) operele cinematografice, precum și orice alte opere audiovizuale;
 
 f) operele fotografice, precum și orice alte opere exprimate printr-un procedeu analog fotografiei;
 
-g) operele de arta plastica, cum ar fi: operele de sculptura, pictura, grafica, gravura, litografie, arta monumentala, scenografie, tapiserie, ceramica, plastica sticlei și a metalului, precum și operele de arta aplicată produselor destinate unei utilizări practice;
+g) operele de artă grafică sau plastică, cum ar fi: operele de sculptură, pictură, gravură, litografie, artă monumentală, scenografie, tapiserie, ceramică, plastica sticlei și a metalului, desene, design, precum și alte opere de artă aplicată produselor destinate unei utilizări practice;
 
 h) operele de arhitectură, inclusiv planșele, machetele și lucrările grafice ce formează proiectele de arhitectură;
 
-l) lucrările plastice, hărțile și desenele din domeniul topografiei, geografiei și științei în general.
+i) lucrările plastice, hărțile și desenele din domeniul topografiei, geografiei și științei în general.
+
+j) operele de arta digitala.

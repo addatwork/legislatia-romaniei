@@ -6,10 +6,10 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea a III-a"]
 
 # Articolul 59
 
-(1) Contractul de reprezentare teatrala sau de execuție muzicala se încheie în scris, pe o durată determinata ori pentru un număr determinat de comunicări către public.
+(1) Contractul de reprezentare teatrală sau de execuție muzicală se încheie în scris, pe o durată determinată ori pentru un număr determinat de comunicări publice.
 
-(2) Contractul trebuie să prevadă termenul în care va avea loc premiera sau singura comunicare a operei, după caz, caracterul exclusiv sau neexclusiv al cesiunii, teritoriul, precum și remunerația autorului.
+(2) Contractul trebuie să prevadă termenul în care va avea loc premiera sau singura reprezentare ori execuție a operei, după caz, caracterul exclusiv sau neexclusiv al cesiunii, teritoriul, precum și remunerația autorului.
 
-(3) Întreruperea reprezentarilor timp de 2 ani consecutiv, dacă nu s-a prevăzut un alt termen prin contract, da dreptul autorului de a solicita desființarea contractului și daune pentru neexecutare, potrivit dreptului comun.
+(3) Întreruperea reprezentarilor sau executiilor, timp de dou ani consecutivi, dacă nu s-a prevăzut un alt termen prin contract, da dreptul autorului de a solicita desființarea contractului și daune pentru neexecutare, potrivit dreptului comun.
 
-(4) Beneficiarul unui contract de reprezentare teatrala sau execuția muzicala nu îl poate ceda unui terț, organizator de spectacole, fără consimțământul scris al autorului sau al reprezentantului sau, în afară de cazul cesiunii concomitente, totale sau parțiale, a acestei activități.
+(4) Beneficiarul unui contract de reprezentare teatrala sau execuția muzicala nu îl poate ceda unui terț, organizator de spectacole, fără consimtamintul scris al autorului sau al reprezentantului sau, în afară de cazul cesiunii concomitente, totale sau parțiale, a acestei activități.

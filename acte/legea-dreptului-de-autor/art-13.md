@@ -6,30 +6,22 @@ cale: ["Partea I", "Capitolul IV"]
 
 # Articolul 13
 
-Utilizarea sau exploatarea unei opere da naștere la drepturi distincte și exclusive ale autorului de a autoriza:
+Utilizarea unei opere dă naștere la drepturi patrimoniale, distincte și exclusive, ale autorului de a autoriza sau de a interzice:
 
-a) reproducerea integrală sau parțială a operei;
+a) reproducerea integrală sau parțială, directa ori indirecta, temporara sau permanenta, prin orice mijloace și sub orice formă a operei;
 
-b) difuzarea operei;
+b) distribuirea operei;
 
-c) importul în vederea comercializării pe teritoriul României a copiilor de pe opera, realizate cu consimțământul autorului;
+c) importul în vederea comercializării pe piața internă a copiilor realizate, cu consimțământul autorului, după operă;
 
-d) reprezentarea scenica, recitarea sau orice alta modalitate publică de execuție sau de prezentare directa a operei;
+d) închirierea operei;
 
-e) expunerea publică a operelor de arta plastica, de arta aplicată, fotografice și de arhitectura;
+e) împrumutul operei;
 
-f) proiectia publică a operelor cinematografice și a altor opere audiovizuale;
+f) comunicarea publică, direct sau indirect a operei, prin orice mijloace, inclusiv prin punerea operei la dispoziția publicului, astfel încât să poată fi accesată în orice loc și în orice moment ales, în mod individual, de către public;
 
-g) emiterea unei opere prin orice mijloc ce servește la propagarea fără fir a semnelor, sunetelor sau imaginilor, inclusiv prin satelit;
+g) radiodifuzarea operei;
 
-h) transmiterea unei opere către public prin fir, prin cablu, prin fibra optica sau prin orice alt procedeu;
+h) retransmiterea prin cablu a operei;
 
-i) comunicarea publică prin intermediul înregistrărilor sonore și audiovizuale;
-
-j) retransmiterea nealterata, simultană și integrală a unei opere prin oricare dintre mijloacele citate la lit. g) și h), de către un organism de emisie, diferit de organismul de origine a operei radiodifuzate sau televizate;
-
-k) difuzarea secundară;
-
-l) prezentarea într-un loc public, prin intermediul oricăror mijloace, a unei opere radiodifuzate sau televizate;
-
-m) accesul public la bazele de date pe calculator, în cazul în care aceste baze de date conțin sau constituie opere protejate.
+i) realizarea de opere derivate.

@@ -6,6 +6,6 @@ cale: ["Partea I", "Capitolul V"]
 
 # Articolul 26
 
-(1) Durata drepturilor patrimoniale asupra operelor aduse la cunoștința publică sub pseudonim sau fără indicarea autorului este de 70 de ani de la data aducerii la cunoștința publică a acestora.
+(1) Durata drepturilor patrimoniale asupra operelor aduse la cunoștința publică, în mod legal, sub pseudonim sau fără indicarea autorului este de 70 de ani de la data aducerii la cunoștința publică a acestora.
 
-(2) Când identitatea autorului este adusă la cunoștința publică înainte de expirarea termenului prevăzut la alin. (1), se aplică dispozițiilor art. 25 alin. (1).
+(2) În cazul în care identitatea autorului este adusă la cunoștința publică înainte de expirarea termenului prevăzut la alin. (1) sau pseudonimul adoptat de autor nu lasă nici o îndoială asupra identității autorului, se aplică dispozițiile art. 25 alin. (1).

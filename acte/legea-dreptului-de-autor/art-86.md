@@ -6,7 +6,7 @@ cale: ["Partea a II-a", "Capitolul X"]
 
 # Articolul 86
 
-(1) Dreptul autorului unei opere fotografice de a exploata propria opera nu trebuie să prejudicieze drepturile autorului operei de arta reproduse în opera fotografica.
+(1) Dreptul autorului unei opere fotografice de a utiliza propria operă nu trebuie să prejudicieze drepturile autorului operei de artă reproduse în opera fotografică.
 
 (2) Drepturile patrimoniale asupra operei fotografice, care a fost creată în executarea unui contract individual de muncă sau la comandă, se prezumă că aparțin, pentru o perioadă de 3 ani, celui care angajează sau persoanei care a făcut comanda, dacă prin contract nu s-a prevăzut altfel.
 

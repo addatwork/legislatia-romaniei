@@ -8,4 +8,4 @@ cale: ["Partea a II-a", "Titlul II", "Capitolul I"]
 
 (1) Drepturile conexe dreptului de autor nu aduc atingere drepturilor autorilor. Nici o dispoziție a prezentului titlu nu trebuie interpretată în sensul unei limitări a exercițiului dreptului de autor.
 
-(2) Drepturile patrimoniale recunoscute în prezentul capitol pot fi transmise, în tot sau în parte, potrivit dreptului comun. Aceste drepturi pot să facă obiectul unei cesiuni exclusive sau neexclusive.
+(2) Drepturile patrimoniale recunoscute în prezentul titlu pot fi cesionate, în tot sau în parte, în condițiile prevăzute la art. 39-43, care se aplică prin analogie. Aceste drepturi pot să facă obiectul unei cesiuni exclusive sau neexclusive.

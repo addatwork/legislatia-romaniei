@@ -16,4 +16,4 @@ c) dreptul de a decide sub ce nume va fi adusă opera la cunoștința publică;
 
 d) dreptul de a pretinde respectarea integrității operei și de a se opune oricărei modificări, precum și oricărei atingeri aduse operei, dacă prejudiciază onoarea sau reputația sa;
 
-e) dreptul de a retracta opera, despagubind, dacă este cazul, pe titularii drepturilor de exploatare, prejudiciați prin exercitarea retractarii.
+e) dreptul de a retracta opera, despăgubind, dacă este cazul, pe titularii drepturilor de utilizare, prejudiciați prin exercitarea retractării.

@@ -14,4 +14,4 @@ b) dreptul de a pretinde ca numele sau pseudonimul său să fie indicat ori comu
 
 c) dreptul de a pretinde respectarea calității prestației sale și de a se opune oricărei deformări, falsificări sau altei modificări substanțiale a interpretării ori execuției sale sau oricărei încălcări a drepturilor sale, care ar prejudicia grav onoarea ori reputația sa;
 
-d) dreptul de a se opune oricărei utilizări a prestației sale, dacă prin aceasta utilizare se aduc prejudicii grave persoanei sale.
+d) abrogată;

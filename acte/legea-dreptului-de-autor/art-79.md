@@ -12,4 +12,4 @@ a) nu pot fi utilizate în alte scopuri decit realizarea interoperabilității p
 
 b) nu pot fi comunicate altor persoane, în afara cazului în care comunicarea se dovedește necesară interoperabilității programului pentru calculator, creat independent;
 
-c) nu pot fi utilizate pentru definitivarea, producerea ori comercializarea unui program pentru calculator, a cărui expresie este fundamental similară, sau pentru orice alt act ce aduce atingere drepturilor autorului.
+c) nu pot fi utilizate pentru definitivarea, producerea ori comercializarea unui program pentru calculator, a cărui expresie este fundamental similară, sau pentru orice alt act ce aduce atingere drepturilor titularului dreptului de autor.

@@ -6,8 +6,8 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 # Articolul 77
 
-(1) Utilizatorul autorizat al unui program pentru calculator poate face, fără autorizarea autorului, o copie de arhiva sau de siguranță, în măsura în care aceasta este necesară pentru asigurarea utilizării programului.
+(1) Utilizatorul autorizat al unui program pentru calculator poate face, fără autorizarea titularului dreptului de autor, o copie de arhivă sau de siguranță, în măsura în care aceasta este necesară pentru asigurarea utilizării programului.
 
-(2) Utilizatorul autorizat al copiei unui program pentru calculator poate, fără autorizarea titularului dreptului de autor, sa observe, sa studieze sau sa testeze funcționarea acestui program, în scopul de a determina ideile și principiile care stau la baza oricărui element al acestuia, cu ocazia efectuării oricăror operațiuni de încărcare în memorie, afișare, conversie, transmitere sau stocare a programului, operațiuni pe care este în drept să le efectueze.
+(2) Utilizatorul autorizat al copiei unui program pentru calculator poate, fără autorizarea titularului dreptului de autor, să analizeze, să studieze sau să testeze funcționarea acestui program, în scopul de a determina ideile și principiile care stau la baza oricărui element al acestuia, cu ocazia efectuării oricăror operațiuni de instalare, afișare, rulare sau executare, transmitere ori stocare a programului, operațiuni pe care este în drept să le efectueze.
 
 (3) Dispozițiile art. 10 lit. e) din prezenta lege nu se aplică programelor pentru calculator.

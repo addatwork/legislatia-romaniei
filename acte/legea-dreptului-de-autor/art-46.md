@@ -6,6 +6,8 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 # Articolul 46
 
-(1) Contractul de comanda a unei opere viitoare trebuie să cuprindă atât termenul de predare, cît și termenul de acceptare a operei de către utilizatori.
+(1) În cazul contractului de comandă pentru opere viitoare, în lipsa unei clauze contrare, drepturile patrimoniale aparțin autorului.
 
-(2) Persoana care comanda opera are dreptul sa denunțe contractul, dacă opera nu îndeplinește condițiile stabilite. În caz de denunțare a contractului, sumele încasate de autor rămân acestuia. Dacă, în vederea creării unei opere care a făcut obiectul unui contract de comanda, s-au executat lucrări pregătitoare, autorul are dreptul la restituirea cheltuielilor efectuate.
+(2) Contractul de comandă a unei opere viitoare trebuie să cuprindă atât termenul de predare, cât și termenul de acceptare a operei.
+
+(3) Persoana care comanda opera are dreptul să denunțe contractul, dacă opera nu îndeplinește condițiile stabilite. În caz de denunțare a contractului, sumele încasate de autor rămân acestuia. Dacă, în vederea creării unei opere care a făcut obiectul unui contract de comanda, s-au executat lucrări pregătitoare, autorul are dreptul la restituirea cheltuielilor efectuate.

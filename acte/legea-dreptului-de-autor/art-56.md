@@ -6,7 +6,7 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
 
 # Articolul 56
 
-(1) În lipsa unei convenții contrare, contractul de editare va înceta după expirarea duratei stabilite sau după epuizarea ultimei editii convenite.
+(1) În lipsa unei clauze contrare, contractul de editare va înceta după expirarea duratei stabilite sau după epuizarea ultimei ediții convenite.
 
 (2) Se consideră epuizate ediția sau tirajul al căror număr de exemplare nevândute este mai mic de 5% din numărul total de exemplare și, în orice caz, dacă este mai mic de 100 de exemplare.
 
@@ -14,4 +14,4 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
 
 (4) Dacă termenul pentru publicarea operei nu este prevăzut în contract, editorul este obligat să o publice în termen de cel mult un an de la data acceptării acesteia.
 
-(5) În cazul în care editorul intenționează sa distruga copiile operei, rămase în stoc după o perioadă de 2 ani de la data publicării, și dacă în contract nu se prevede o alta perioada, acesta este obligat să le ofere mai întâi autorului la prețul pe care l-ar fi obținut prin vânzarea pentru distrugere.
+(5) În cazul în care editorul intenționează să distruga copiile operei, rămase în stoc după o perioadă de doi ani de la data publicării, și dacă în contract nu se prevede o altă perioada, acesta este obligat să le ofere mai întâi autorului la prețul pe care l-ar fi obținut prin vânzarea pentru distrugere.

@@ -6,14 +6,14 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 # Articolul 47
 
-(1) Autorul poate solicita desființarea contractului de cesiune a dreptului patrimonial în cazul în care cesionarul nu îl exploatează sau îl exploatează într-o măsura insuficienta și dacă, prin aceasta, interesele justificate ale autorului sunt afectate considerabil.
+(1) Autorul poate solicita desființarea contractului de cesiune a dreptului patrimonial în cazul în care cesionarul nu îl utilizează sau îl utilizează într-o măsură insuficientă și dacă, prin aceasta, interesele justificate ale autorului sunt afectate considerabil.
 
-(2) Autorul nu poate solicita desființarea contractului de cesiune, dacă motivele de neexploatare sau de exploatare insuficienta se datorează propriei culpe, faptei unui terț, unui caz fortuit sau de forta majoră.
+(2) Autorul nu poate solicita desființarea contractului de cesiune, dacă motivele de neutilizare sau de utilizare insuficientă se datorează propriei culpe, faptei unui terț, unui caz fortuit sau de forță majoră.
 
-(3) Desființarea contractului de cesiune, menționată la alin. (1), nu poate fi solicitată înainte de expirarea a 2 ani de la data cesionarii dreptului patrimonial unei opere. În cazul operelor cedate pentru publicațiile cotidiene, acest termen va fi de 3 luni, iar în cazul publicațiilor periodice, de un an.
+(3) Desființarea contractului de cesiune, menționată la alin. (1), nu poate fi solicitată înainte de expirarea a doi ani de la data cesionării dreptului patrimonial asupra unei opere. În cazul operelor cedate pentru publicațiile cotidiene, acest termen va fi de trei luni, iar în cazul publicațiilor periodice, de un an.
 
 (4) Proprietarul originalului unei opere de artă plastică sau fotografică are dreptul să o expună public, chiar dacă aceasta nu a fost adusă la cunoștința publică, în afara cazului în care autorul a exclus în mod expres acest drept prin actul de înstrăinare a originalului.
 
 (5) Autorul nu poate renunța anticipat la exercitarea dreptului său de a solicita desființarea contractului de cesiune menționat la alin. (1).
 
-(6) Dobindirea proprietății asupra suportului material al operei nu conferă prin ea însăși un drept de exploatare asupra operei.
+(6) Dobândirea proprietății asupra suportului material al operei nu conferă prin ea însăși un drept de utilizare asupra operei.

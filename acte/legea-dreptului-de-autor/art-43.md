@@ -6,9 +6,9 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 # Articolul 43
 
-(1) Remunerația cuvenită în temeiul unui contract de cesiune a drepturilor patrimoniale se stabilește prin acordul părților. Cuantumul remunerației se calculează fie proporțional cu încasările provenite din exploatarea operei, fie în suma fixa sau în orice alt mod.
+(1) Remunerația cuvenită în temeiul unui contract de cesiune a drepturilor patrimoniale se stabilește prin acordul părților. Cuantumul remunerației se calculează fie proporțional cu încasările provenite din utilizarea operei, fie în sumă fixă sau în orice alt mod.
 
-(2) Când remunerația nu a fost stabilită prin contract, autorul poate solicita organelor jurisdicționale competente, potrivit legii, stabilirea remunerației. Aceasta se va face având în vedere sumele plătite uzual pentru aceeași categorie de opere, destinația și durata exploatării, precum și alte circumstanțe ale cazului.
+(2) Când remunerația nu a fost stabilită prin contract, autorul poate solicita organelor jurisdicționale competente, potrivit legii, stabilirea remunerației. Aceasta se va face avându-se în vedere sumele plătite uzual pentru aceeași categorie de opere, destinația și durata utilizării, precum și alte circumstanțe ale cazului.
 
 (3) În cazul unei disproporții evidente între remunerația autorului operei și beneficiile celui care a obținut cesiunea drepturilor patrimoniale, autorul poate solicita organelor jurisdicționale competente revizuirea contractului sau mărirea convenabilă a remunerației.
 

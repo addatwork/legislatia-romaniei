@@ -6,6 +6,6 @@ cale: ["Partea I", "Capitolul I"]
 
 # Articolul 1
 
-(1) Dreptul de autor asupra unei opere literare, artistice sau științifice, precum și asupra oricăror asemenea opere de creație intelectuală, este recunoscut și garantat în condițiile prezentei legi. Acest drept este legat de persoana autorului și comporta atribute de ordin moral și patrimonial.
+(1) Dreptul de autor asupra unei opere literare, artistice sau științifice, precum și asupra altor opere de creație intelectuală este recunoscut și garantat în condițiile prezentei legi. Acest drept este legat de persoana autorului și comportă atribute de ordin moral și patrimonial.
 
 (2) Opera de creație intelectuală este recunoscută și protejata, independent de aducerea la cunoștința publică, prin simplul fapt al realizării ei, chiar neterminata.

@@ -8,7 +8,7 @@ cale: ["Partea I", "Capitolul III"]
 
 Nu pot beneficia de protecția legală a dreptului de autor următoarele:
 
-a) ideile, teoriile, conceptele, descoperirile și inventiile, conținute într-o opera, oricare ar fi modul de preluare, de scriere, de explicare sau de exprimare;
+a) ideile, teoriile, conceptele, descoperirile științifice, procedeele, metodele de funcționare sau conceptele matematice ca atare și invențiile, conținute într-o operă, oricare ar fi modul de preluare, de scriere, de explicare sau de exprimare;
 
 b) textele oficiale de natură politică, legislativă, administrativă, judiciară și traducerile oficiale ale acestora;
 
