@@ -6,6 +6,8 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 20
 
+Publicitate imobiliară
+
 Publicitatea imobiliară întemeiată pe sistemul de evidenta al cadastrului general are ca obiect înscrierea în cartea funciară a actelor și faptelor juridice referitoare la imobilele din aceeași localitate. Ea se efectuează de către birourile de carte funciară ale judecătoriilor, pentru imobilele situate în raza teritorială de activitate a acestora.
 
 Unul sau mai multe imobile alipite, de pe teritoriul unei localități, aparținând aceluiași proprietar, formează corpul de proprietate ce se înscrie în cartea funciară.

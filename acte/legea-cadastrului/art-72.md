@@ -6,7 +6,9 @@ cale: ["Titlul III", "Capitolul III"]
 
 # Articolul 72
 
-Prezenta lege intră în vigoare la 90 de zile de la publicarea ei în Monitorul Oficial al României. la data finalizării lucrărilor cadastrale și a registrelor de publicitate imobiliară pentru întreg teritoriul administrativ al unui județ își încetează aplicabilitatea, pentru județul respectiv, următoarele dispoziții legale:
+Prezenta lege intră în vigoare la 90 de zile de la publicarea ei în Monitorul Oficial al României.
+
+La data finalizării lucrărilor cadastrale și a registrelor de publicitate imobiliară pentru întreg teritoriul administrativ al unui județ își încetează aplicabilitatea, pentru județul respectiv, următoarele dispoziții legale:
 
 - art. 1.801, 1.802 și 1.816-1.823 din Codul civil;
 
@@ -30,7 +32,7 @@ După definitivarea cadastrului la nivelul întregii țări, se abrogă:
 
 - Legea nr. 242 din 12 iulie 1947 pentru transformarea cărților funciare provizorii din vechiul Regat în cărți de publicitate funciară, publicată în Monitorul Oficial nr. 157 din 12 iulie 1947, cu modificările ulterioare;
 
-- Decretul nr. 2.142 din 12 iunie 1930 pentru funcționarea cărților funduare centrale pentru căile ferate și canaluri;
+- Decretul nr. 2.142 din 12 iunie 1938 pentru funcționarea cărților funduare centrale pentru căile ferate și canaluri;
 
 - Legea LX din anul 1881 privitoare la executarea silită imobiliară, cu modificările ulterioare.
 

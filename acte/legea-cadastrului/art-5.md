@@ -23,3 +23,7 @@ f) avizează conținutul topografic al hărților, planurilor, atlaselor, ghidur
 g) pune la dispoziția autorităților publice și a altor instituții interesate, în condițiile legii, situații statistice de sinteza privind terenurile și construcțiile;
 
 h) îndeplinește sarcinile ce rezultă din angajamentele internaționale în domeniul sau de activitate.
+
+i) întocmește lucrările de cadastru agricol și organizează sistemul informațional al teritoriului agricol;
+
+j) organizeaza, coordonează și executa masuratorile pentru punerea în posesie a titularilor prevăzuți de Legea fondului funciar nr. 18/1991, republicată, cu modificările și completările ulterioare, și de Legea nr. 1/2000 pentru reconstituirea dreptului de proprietate asupra terenurilor agricole și celor forestiere, solicitate potrivit prevederilor Legii fondului funciar nr. 18/1991 și ale Legii nr. 169/1997.

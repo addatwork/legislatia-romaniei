@@ -1,11 +1,22 @@
 {
   "cod": "legea-cadastrului",
   "titlu": "Legea cadastrului (Legea nr. 7/1996)",
-  "in_vigoare_din": "1996-06-24",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2002-03-04",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 61 din 26 martie 1996",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/7798",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 78/2002",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 154 din 4 martie 2002",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/34332"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 70/2001",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 266 din 23 mai 2001",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/28599"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/38501",
   "articole": 72,
   "cuprins": [
     {

@@ -8,4 +8,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 În cadrul funcției economice a cadastrului general se evidentiaza valoarea economică a bunurilor imobile, potrivit legii.
 
-Oficiul Național de Cadastru, Geodezie și Cartografie și oficiile județene din subordinea sa, precum și titularii cadastrelor de specialitate au obligația de a furniza organelor Ministerului Finanțelor evidențele necesare impunerii contribuabililor.
+Oficiul Național de Cadastru, Geodezie și Cartografie și oficiile județene din subordinea sa, precum și titularii cadastrelor de specialitate au obligația de a furniza organelor Ministerului Finanțelor Publice evidențele necesare impunerii contribuabililor.

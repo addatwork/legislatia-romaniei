@@ -6,8 +6,8 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 6
 
-Oficiile județene de cadastru, geodezie și cartografie realizează, la nivelul unităților administrativ-teritoriale, atribuțiile prevăzute la art. 5 lit. a), f) și g) din prezenta lege.
+(1) Oficiile județene de cadastru, geodezie și cartografie realizează, la nivelul unităților administrativ-teritoriale, atribuțiile prevăzute la art. 5 lit. a), f), g), i) și j).
 
-Recepția lucrărilor de cadastru, executate de persoanele fizice și juridice autorizate în condițiile art. 5 lit. c), se realizează de către oficiile județene de cadastru, geodezie și cartografie.
+(2) Recepția lucrărilor de cadastru, executate de persoanele fizice și juridice autorizate în condițiile art. 5 lit. c), se realizează de către oficiile județene de cadastru, geodezie și cartografie.
 
-În cadrul oficiilor județene de cadastru, geodezie și cartografie se organizează și funcționează baza de date a cadastrului.
+(3) În cadrul oficiilor județene de cadastru, geodezie și cartografie se organizează și funcționează baza de date a cadastrului.
