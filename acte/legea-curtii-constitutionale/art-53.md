@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 53
+
+Refuzul unei autorități publice sau oricărei organizații de a comunică informațiile, documentele și actele pe care le deține, cerute de Curtea Constituțională, se sancționează cu o amenda de 10.000 lei pentru fiecare zi de întîrziere.

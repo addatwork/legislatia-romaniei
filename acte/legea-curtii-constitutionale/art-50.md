@@ -1,0 +1,11 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 50
+
+(1) Curtea Constituțională are buget propriu, care face parte integrantă din bugetul de stat.
+
+(2) Proiectul de buget se aproba cu votul majorității judecătorilor Curții și se înaintează Guvernului, pentru a fi verificat și inclus în bugetul de stat.

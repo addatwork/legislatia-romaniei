@@ -1,0 +1,13 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 9
+
+(1) Curtea Constituțională are un președinte ales prin vot secret, pentru o perioadă de 3 ani, cu majoritatea voturilor judecătorilor, în termen de 5 zile de la înnoirea Curții.
+
+(2) Pentru alegerea președintelui, fiecare grupa de judecători numiți de Camera Deputaților, de Senat și de Președintele României poate propune o singura candidatura. Dacă la primul tur de scrutin nici un candidat nu întrunește majoritatea voturilor, se va proceda la al doilea tur de scrutin între primii doi clasați sau trași la sorți, dacă toți candidații obțin același număr de voturi. Operațiunile de alegere a președintelui sînt conduse de judecătorul cel mai în vîrsta.
+
+(3) Președintele numește un judecător care îi va ține locul în timpul absenței.

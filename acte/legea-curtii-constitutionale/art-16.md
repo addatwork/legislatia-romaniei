@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 16
+
+Procedura jurisdicțională prevăzută de prezenta lege se completează cu regulile procedurii civile, în măsura în care ele sînt compatibile cu natura procedurii în fața Curții Constituționale. Compatibilitatea se hotărăște exclusiv de Curte.

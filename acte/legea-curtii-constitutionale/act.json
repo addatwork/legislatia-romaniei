@@ -1,0 +1,57 @@
+{
+  "cod": "legea-curtii-constitutionale",
+  "titlu": "Legea Curții Constituționale (Legea nr. 47/1992)",
+  "in_vigoare_din": "1992-05-22",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 101 din 22 mai 1992",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/2248",
+  "articole": 55,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea Curții Constituționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Competența Curții Constituționale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Procedura jurisdicțională 1. Controlul constituționalității legilor înainte de promulgare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Alte dispoziții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Judecătorii Curții Constituționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Personalul de specialitate și administrativ"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Sancțiuni, dispoziții finale și tranzitorii"
+    }
+  ]
+}

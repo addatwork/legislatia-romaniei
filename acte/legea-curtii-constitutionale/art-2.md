@@ -1,0 +1,11 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+(1) Curtea Constituțională asigura controlul constituționalității legilor, a regulamentelor Parlamentului și a ordonanțelor Guvernului.
+
+(2) Sînt neconstituționale prevederile actelor normative prevăzute la alin. (1), care încalcă dispozițiile sau principiile Constituției.

@@ -1,0 +1,11 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+(1) Competența Curții Constituționale nu poate fi contestată de nici o autoritate publică.
+
+(2) Curtea Constituțională este singura în drept sa hotărască asupra competenței sale, potrivit art. 144 din Constituție.

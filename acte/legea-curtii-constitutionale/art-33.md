@@ -1,0 +1,13 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 33
+
+(1) Avizul cu privire la suspendarea din funcție a Președintelui României se emite de plenul Curții Constituționale, cu votul majorității judecătorilor Curții, pe baza dezbaterii raportului prezentat de cei 3 judecători desemnați în acest scop, a propunerii de suspendare, a dovezilor și a investigațiilor făcute.
+
+(2) Președintele României va fi încunoștințat asupra datei fixate pentru dezbatere și poate da explicații cu privire la faptele ce i se impută.
+
+(3) Avizul Curții Constituționale se comunică președinților celor două Camere și Președintelui României.

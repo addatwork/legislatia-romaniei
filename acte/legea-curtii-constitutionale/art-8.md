@@ -1,0 +1,11 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 8
+
+(1) Curtea Constituțională își desfășoară activitatea în plen sau în complete de jurisdicție, alcătuite în condițiile prezentei legi.
+
+(2) Cvorumul pentru plenul Curții Constituționale este de două treimi din numărul judecătorilor Curții.

@@ -1,0 +1,13 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Curtea Constituțională este unica autoritate de jurisdicție constituțională în România.
+
+(2) Curtea Constituțională este independenta față de orice alta autoritate publică și se supune numai Constituției și prezentei legi.
+
+(3) Scopul Curții Constituționale este garantarea supremației Constituției.

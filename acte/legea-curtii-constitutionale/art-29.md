@@ -1,0 +1,13 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 29
+
+(1) Curtea Constituțională decide asupra contestațiilor care au ca obiect constituționalitatea unui partid politic.
+
+(2) Contestația privind constituționalitatea unui partid politic poate fi formulată de președintele uneia dintre Camerele Parlamentului sau de Guvern. Președintele Camerei poate formula contestația numai pe baza unei hotărîri adoptate de Camera cu votul majorității membrilor săi.
+
+(3) Contestația trebuie motivată și va fi însoțită de dovezile pe care se întemeiază.
