@@ -6,8 +6,16 @@ cale: ["Capitolul IV"]
 
 # Articolul 40
 
-(1) Judecătorii Curții Constituționale vor depune, în fața Președintelui României și a președinților celor două Camere ale Parlamentului, următorul jurămînt:
+Judecătorii Curții Constituționale sunt obligați:
 
-"Jur să respect și să apăr Constituția, îndeplinindu-mi cu bună-credință și fără părtinire obligațiile de judecător al Curții Constituționale. Așa să-mi ajute Dumnezeu!"
+a) să-și îndeplinească funcția încredințată cu imparțialitate și în respectul Constituției;
 
-(2) Jurămîntul se depune individual. Judecătorii Curții își vor exercita funcția de la data depunerii jurămîntului.
+b) să păstreze secretul deliberărilor și al voturilor și să nu ia poziție publică sau să dea consultații în probleme de competența Curții Constituționale;
+
+c) în adoptarea actelor Curții Constituționale să-și exprime votul afirmativ sau negativ, abținerea de la vot nefiind permisă;
+
+d) să comunice președintelui Curții Constituționale orice activitate care ar putea atrage incompatibilitatea cu mandatul pe care îl exercită;
+
+e) să nu permită folosirea funcției pe care o îndeplinesc în scop de reclamă comercială sau propagandă de orice fel;
+
+f) să se abțină de la orice activitate sau manifestări contrare independenței și demnității funcției lor.

@@ -6,4 +6,4 @@ cale: ["Capitolul I"]
 
 # Articolul 5
 
-Autoritățile publice, instituțiile, regiile autonome, societățile comerciale și orice alte organizații sînt obligate sa comunice informațiile, documentele și actele pe care le dețin, cerute de Curtea Constituțională pentru realizarea atribuțiilor sale.
+Autoritățile publice, instituțiile, regiile autonome, societățile comerciale și orice alte organizații sunt obligate să comunice informațiile, documentele și actele pe care le dețin, cerute de Curtea Constituțională pentru realizarea atribuțiilor sale.

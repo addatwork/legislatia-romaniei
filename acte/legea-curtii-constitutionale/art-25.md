@@ -6,10 +6,10 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 25
 
-(1) Decizia poate fi atacată de părți numai cu recurs, în termen de 10 zile de la comunicare.
+(1) Decizia prin care se constată neconstituționalitatea unei legi sau ordonanțe ori a unei dispoziții dintr-o lege sau dintr-o ordonanță în vigoare este definitivă și obligatorie.
 
-(2) Recursul se judecă de un complet alcătuit din 5 judecători, din care unul este președintele Curții Constituționale sau înlocuitorul sau, care îl va prezida.
+(2) În caz de admitere a excepției, Curtea se va pronunța și asupra constituționalității altor prevederi din actul atacat, de care, în mod necesar și evident, nu pot fi disociate prevederile menționate în sesizare.
 
-(3) Dacă recursul este admis, instanța de recurs se pronunța, prin aceeași decizie, și asupra excepției de neconstituționalitate.
+(3) Deciziile sunt obligatorii de la data publicării lor în Monitorul Oficial al României și produc efecte numai pentru viitor.
 
-(4) Decizia primei instanțe, cît și decizia instanței de recurs se iau cu majoritate de voturi.
+(4) Deciziile pronunțate în condițiile alin. (1) se comunică celor două Camere ale Parlamentului și Guvernului.

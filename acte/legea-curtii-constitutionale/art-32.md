@@ -6,8 +6,8 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 32
 
-(1) Curtea Constituțională dă aviz consultativ pentru propunerea de suspendare din funcție a Președintelui României.
+(1) Avizul cu privire la suspendarea din funcție a Președintelui României se emite de plenul Curții Constituționale, cu votul majorității judecătorilor Curții, pe baza dezbaterii raportului prezentat de cei 3 judecători desemnați în acest scop, a propunerii de suspendare, a dovezilor și a investigațiilor făcute.
 
-(2) Propunerea de suspendare din funcție a Președintelui României, împreună cu dovezile pe care se întemeiază se trimit în copie Curții Constituționale, de președintele care a condus ședința comuna a celor două Camere.
+(2) Președintele României va fi încunoștințat asupra datei fixate pentru dezbatere și poate da explicații cu privire la faptele ce i se impută.
 
-(3) Președintele Curții Constituționale, primind cererea, va desemna 3 judecători ca raportori, cîte unul dintre judecătorii numiți de Camera Deputaților, Senat și Președintele României, care vor efectua toate investigațiile necesare.
+(3) Avizul Curții Constituționale se comunică președinților celor două Camere și Președintelui României.

@@ -1,15 +1,11 @@
 ---
 articol: 37
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 3-a"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 37
 
-(1) Înainte de sesizarea Parlamentului pentru inițierea procedurii legislative de revizuire a Constituției, proiectul de lege sau propunerea legislativă se depune la Curtea Constituțională, care este obligată ca în termen de 10 zile să se pronunțe asupra constituționalității sale.
+(1) Judecătorii Curții Constituționale trebuie să aibă pregătire juridică superioară, înaltă competența profesională și o vechime de cel puțin 18 ani în activitatea juridică sau în învățământul juridic superior.
 
-(2) Decizia Curții Constituționale se pronunța în plen, cu votul a două treimi din judecătorii Curții, și se comunică celor ce au inițiat proiectul de lege sau propunerea legislativă ori, după caz, reprezentantului acestora.
-
-Decizia se publică în Monitorul Oficial al României.
-
-(3) Proiectul de lege sau propunerea legislativă poate fi prezentată Parlamentului numai împreună cu decizia Curții Constituționale comunicată potrivit alin. (2).
+(2) Funcția de judecător este incompatibilă cu oricare alta funcție publică sau privată, cu excepția funcțiilor didactice din învățământul juridic superior.

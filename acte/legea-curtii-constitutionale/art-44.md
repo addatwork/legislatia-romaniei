@@ -6,14 +6,8 @@ cale: ["Capitolul IV"]
 
 # Articolul 44
 
-(1) Mandatul de judecător al Curții Constituționale încetează:
+(1) Cu 3 luni înainte de expirarea mandatului fiecărui judecător, președintele Curții sesizează pe președintele Camerei Parlamentului care a numit judecătorul sau, după caz, pe Președintele României, solicitându-l să numească un altul în locul lui; numirea trebuie efectuată cu cel puțin o lună înainte de încetarea mandatului judecătorului predecesor.
 
-a) la expirarea termenului pentru care a fost numit sau în caz de demisie, de pierdere a drepturilor electorale, de excludere de drept ori de deces;
+(2) În cazul în care mandatul a încetat înainte de expirarea duratei pentru care judecătorul a fost numit, iar perioada rămasă depășește 6 luni, președintele va sesiza autoritatea publică prevăzută la alin. (1), în termen de cel mult 3 zile de la data încetării mandatului, în vederea numirii unui nou judecător. Mandatul judecătorului astfel numit încetează la expirarea duratei mandatului pe care l-a avut judecătorul înlocuit.
 
-b) în situațiile de incompatibilitate sau de imposibilitate a exercitării funcției de judecător mai mult de 6 luni;
-
-c) în caz de încălcare a prevederilor art. 16 alin. (3) sau art. 37 alin.
-
-(3) din Constituție sau pentru încălcarea grava a obligațiilor prevăzute la art. 41.
-
-(2) Constatarea încetării mandatului, potrivit lit. a), se face de președintele Curții Constituționale, iar în celelalte cazuri, încetarea mandatului se hotărăște în plen, cu votul majorității judecătorilor Curții.
+(3) În cazul în care perioada pentru care a fost numit noul judecător, potrivit alin. (2), este mai mică de 3 ani, acesta va putea fi numit, la reînnoirea Curții Constituționale, pentru un mandat complet de 9 ani.

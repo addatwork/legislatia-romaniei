@@ -6,8 +6,10 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 33
 
-(1) Avizul cu privire la suspendarea din funcție a Președintelui României se emite de plenul Curții Constituționale, cu votul majorității judecătorilor Curții, pe baza dezbaterii raportului prezentat de cei 3 judecători desemnați în acest scop, a propunerii de suspendare, a dovezilor și a investigațiilor făcute.
+(1) Curtea Constituțională constată existența împrejurărilor care justifică interimatul în exercitarea funcției de Președinte al României și comunică cele constatate Parlamentului și Guvernului.
 
-(2) Președintele României va fi încunoștințat asupra datei fixate pentru dezbatere și poate da explicații cu privire la faptele ce i se impută.
+(2) Vacanța funcției de Președinte al României se constată la cererea președintelui uneia dintre Camerele Parlamentului sau a președintelui interimar care exercită atribuțiile Președintelui României în perioada cât acesta este suspendat din funcție.
 
-(3) Avizul Curții Constituționale se comunică președinților celor două Camere și Președintelui României.
+(3) În cazul în care Președintele României a fost suspendată din funcție, cererea pentru constatarea existenței împrejurărilor care justifica interimatul se face de președintele care a condus lucrările ședinței comune a celor două Camere ale Parlamentului, pe baza hotărârii adoptate în ședința comuna.
+
+(4) Dacă interimatul funcției de Președinte al României se datorează imposibilității temporare de a-și exercită atribuțiile, cererea se face de Președintele României sau de președintele uneia dintre Camerele Parlamentului.

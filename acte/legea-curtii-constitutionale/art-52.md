@@ -6,4 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 52
 
-Cînd Curtea Constituțională constata ca excepția de neconstituționalitate este neîntemeiată și ca a fost ridicată cu rea-credință, pentru a intirzia rezolvarea procesului, ea poate sancționa partea care a invocat excepția cu o amendă de 10.000-100.000 lei.
+Refuzul unei autorități publice sau al oricărei organizații, de a comunică informațiile, documentele și actele pe care le deține, cerute de Curtea Constituțională, se sancționează cu o amenda de 10.000 lei pentru fiecare zi de întârziere.

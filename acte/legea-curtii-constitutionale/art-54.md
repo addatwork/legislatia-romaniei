@@ -6,6 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 54
 
-(1) Amenzile prevăzute la art. 52 și art. 53 se aplică de președintele Curții Constituționale sau de președintele completului de judecată, prin încheiere motivată.
-
-(2) Împotriva încheierii se poate face plîngere în termen de 30 de zile de la comunicare și se soluționează de organul care a aplicat amenda. Încheierea este definitivă și executorie. Sumele de bani se fac venit la bugetul de stat.
+Pentru anul 1992, sumele necesare funcționării Curții Constituționale se asigură de Guvern, din rezerva bugetară aflată la dispoziția acestuia.

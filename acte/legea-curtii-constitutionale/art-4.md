@@ -6,6 +6,6 @@ cale: ["Capitolul I"]
 
 # Articolul 4
 
-(1) Judecătorii Curții Constituționale sînt independenți în exercitarea atribuțiilor lor și inamovibili pe durata mandatului.
+(1) Judecătorii Curții Constituționale sunt independenți în exercitarea atribuțiilor lor și inamovibili pe durata mandatului.
 
 (2) Judecătorii Curții Constituționale nu pot fi trași la răspundere pentru opiniile și voturile exprimate la adoptarea soluțiilor.

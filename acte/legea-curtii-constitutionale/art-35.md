@@ -1,9 +1,9 @@
 ---
 articol: 35
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 2-a"]
+cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
 # Articolul 35
 
-Cererea pentru constatarea existenței împrejurărilor care justifica interimatul funcției de Președinte al României va fi însoțită de dovezile necesare, iar constatarea acestor împrejurări se face de plenul Curții Constituționale, cu votul majorității judecătorilor.
+Procedura pentru verificarea îndeplinirii condițiilor de exercitare a inițiativei legislative de către cetățeni, pentru verificarea respectării regulilor de organizare și desfășurare a referendumului și de confirmare a rezultatului acestuia se stabilește prin legile privind reglementarea acestor activități.

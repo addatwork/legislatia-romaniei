@@ -16,6 +16,6 @@ c) reprezintă Curtea Constituțională în fața autorităților publice și a 
 
 d) constata cazurile de încetare a mandatului judecătorilor, prevăzute în prezenta lege, și sesizează autoritățile publice care i-au numit, pentru ocuparea postului devenit vacant;
 
-e) îndeplinește alte atribuții prevăzute de lege sau de regulamentul de organizare și funcționare al Curții Constituționale.
+e) îndeplinește alte atribuții prevăzute de lege sau de Regulamentul de organizare și funcționare a Curții Constituționale.
 
-(2) Președintele este ordonator de credite.
+(2) Președintele supraveghează activitatea de ordonator de credite a secretarului general al Curții Constituționale.

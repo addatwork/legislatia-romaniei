@@ -6,6 +6,6 @@ cale: ["Capitolul II"]
 
 # Articolul 10
 
-(1) În caz de vacanta a funcției, se alege un președinte pînă la încheierea perioadei de 3 ani prevăzute la art. 9 alin. (1).
+(1) În caz de vacanta a funcției, se alege un președinte până la încheierea perioadei de 3 ani prevăzute la art. 9 alin. (1).
 
 (2) Alegerea are loc în termen de 5 zile de la constatarea vacanței, potrivit procedurii prevăzute la art. 9 alin. (2).

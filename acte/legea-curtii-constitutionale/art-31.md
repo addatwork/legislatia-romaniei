@@ -6,6 +6,8 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 31
 
-(1) Partidele politice pot fi declarate neconstituționale în cazurile prevăzute de art. 37 alin. (2) din Constituie.
+(1) Curtea Constituțională dă aviz consultativ pentru propunerea de suspendare din funcție a Președintelui României.
 
-(2) Decizia de admitere a contestației se comunică Tribunalului Municipiului București, pentru radierea partidului politic neconstituțional din evidenta partidelor politice legal constituite.
+(2) Propunerea de suspendare din funcție a Președintelui României împreună cu dovezile pe care se întemeiază se trimit în copie Curții Constituționale, de președintele care a condus ședința comună a celor două Camere.
+
+(3) Președintele Curții Constituționale, primind cererea, va desemna 3 judecători ca raportori, câte unul dintre judecătorii numiți de Camera Deputaților, Senat și Președintele României, care vor efectua toate investigațiile necesare.

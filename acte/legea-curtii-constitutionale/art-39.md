@@ -6,4 +6,8 @@ cale: ["Capitolul IV"]
 
 # Articolul 39
 
-Numirea judecătorilor, în condițiile prezentei legi, se poate face numai cu acordul prealabil, exprimat în scris, al candidatului. În cazul în care candidatul ocupă o funcție incompatibilă cu aceea de judecător al Curții Constituționale sau face parte dintr-un partid politic, acordul trebuie să cuprindă angajamentul candidatului de a demisiona, la data numirii, din acea funcție sau din partidul politic al cărui membru este.
+(1) Judecătorii Curții Constituționale vor depune, în fața Președintelui României și a președinților celor două Camere ale Parlamentului, următorul jurământ:
+
+"Jur să respect și să apăr Constituția, îndeplinindu-mi cu bună-credință și fără părtinire obligațiile de judecător al Curții Constituționale. Așa să-mi ajute Dumnezeu!"
+
+(2) Jurământul se depune individual. Judecătorii Curții își vor exercita funcția de la data depunerii jurământului.

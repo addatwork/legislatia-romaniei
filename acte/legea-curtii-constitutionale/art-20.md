@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 20
 
-(1) Dezbaterea are loc în plenul Curții Constituționale, cu participarea judecătorilor Curții, pe baza sesizării, a documentelor și a punctelor de vedere primite, atît asupra prevederilor menționate în sesizare, cît și asupra celor de care, în mod necesar și evident, nu pot fi disociate.
+(1) Dezbaterea are loc în plenul Curții Constituționale, cu participarea judecătorilor Curții, pe baza sesizării, a documentelor și a punctelor de vedere primite, atât asupra prevederilor menționate în sesizare cât și asupra celor de care, în mod necesar și evident, nu pot fi disociate.
 
 (2) Decizia se pronunța, în urma deliberării, cu votul majorității judecătorilor și se comunică Președintelui României. Decizia prin care se constata neconstituționalitatea legii se comunică și președinților celor două Camere ale Parlamentului, în scopul deschiderii procedurii prevăzute de art. 145 alin. (1) din Constituție.
 
