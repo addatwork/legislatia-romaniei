@@ -1,0 +1,27 @@
+---
+articol: 3
+titlu: ""
+cale: []
+---
+
+# Articolul 3
+
+(1) În sensul dispozițiilor art. 1 alin. (1), aparate de marcat electronice fiscale sunt: casele de marcat, precum și alte sisteme ce includ dispozitive cu funcții de case de marcat, care înglobează constructiv un modul fiscal, prin intermediul căruia controlează memoria fiscală, dispozitivul dublu de imprimare și afișajul client.
+
+(2) Aparatele de marcat electronice fiscale trebuie să îndeplinească cumulativ cel puțin următoarele funcții esențiale:
+
+a) conservarea datelor prin acumulări progresive;
+
+b) imprimarea și emiterea de: bonuri fiscale, role jurnal, rapoarte fiscale de închidere zilnică, rapoarte fiscale periodice;
+
+c) înregistrarea în memoria fiscală a datelor de sinteză cu caracter fiscal provenite din rapoartele fiscale de închidere zilnică și a oricăror modificări de parametri care afectează interpretarea datelor stocate și evenimente care afectează continuitatea înregistrării datelor;
+
+d) blocarea automată a funcționarii aparatului atunci când sunt inactive memoria fiscală, dispozitivul dublu de imprimare sau afișajul client;
+
+e) asigurarea continuității funcționării și înregistrării datelor, coerenței structurii de date și a documentelor emise, precum și asigurarea procedurilor de recuperare din stări de eroare generate de manipulări greșite sau de erori de sistem.
+
+(3) Memoria fiscală este un dispozitiv unic inscriptibil din modulul fiscal, care trebuie să permită obligatoriu acumulări progresive ale datelor fără ca acestea să poată fi modificate sau șterse, precum și conservarea în timp a acestora pe o perioadă de minimum 10 ani.
+
+(4) În memoria fiscală se vor stoca următoarele date: denumirea, adresa, codul fiscal ale emitentului, logotipul și seria aparatului, precum și datele prevăzute la alin. (2) lit. c).
+
+(5) Aparatele de marcat electronice fiscale vor fi sigilate prin aplicarea unui sigiliu fiscal de către persoane autorizate în acest scop de Ministerul Finanțelor.

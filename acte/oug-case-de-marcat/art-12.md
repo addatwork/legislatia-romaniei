@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: []
+---
+
+# Articolul 12
+
+În cazul repetarii faptei prevăzute la art. 9 lit. f), o dată cu aplicarea amenzii contravenționale organele de control vor dispune și retragerea definitivă a avizului eliberat distribuitorului pentru distribuția și comercializarea aparatelor de marcat electronice fiscale.

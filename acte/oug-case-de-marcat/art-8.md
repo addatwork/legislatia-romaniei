@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: []
+---
+
+# Articolul 8
+
+Clienții vor solicita, vor prelua și vor păstra bonurile fiscale asupra lor până la ieșirea din unitatea de livrare a bunurilor sau de prestare a serviciilor, în vederea prezentării acestora la un eventual control.

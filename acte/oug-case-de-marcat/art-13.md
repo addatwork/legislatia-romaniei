@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: []
+---
+
+# Articolul 13
+
+Neîndeplinirea obligației agenților economici prevăzuți la art. 1 de a se dota și de a utiliza aparate de marcat electronice fiscale la termenele prevăzute la art. 6 atrage suspendarea activității unității până în momentul înlăturării cauzelor care au generat aceasta.
