@@ -6,12 +6,10 @@ cale: ["Capitolul II"]
 
 # Articolul 14
 
-Membrii cooperatori care, după caz, au părăsit cooperativa, nu au muncit în cooperativă sau nu locuiesc în localitatea respectivă, precum și moștenitorii acestora pot primi terenurile din extravilan aduse sau preluate în orice mod în patrimoniul cooperativei.
+(1) Terenurile cooperativelor agricole de producție situate în extravilanul localităților devin proprietatea cooperatorilor sau, după caz, a moștenitorilor acestora, corespunzător suprafețelor aduse sau preluate în orice mod în patrimoniul cooperativei.
 
-Dispozițiile alineatului precedent se aplică și persoanelor ale căror terenuri au trecut, cu sau fără titlu, în patrimoniul cooperativei, fără ca ele să fi dobîndit calitatea de cooperatori, precum și, după caz, moștenitorilor acestora.
+(2) Atribuirea efectivă a terenurilor se face, în zona colinară, de regula, pe vechile amplasamente, iar în zonele de câmpie, pe sole stabilite de comisie și nu neapărat pe vechile amplasamente ale proprietății, în cadrul perimetrelor actuale ale cooperativelor agricole de producție.
 
-De prevederile alin. 2 beneficiază și persoanele deținătoare ale titlurilor de Cavaler al Ordinului "Mihai Viteazul cu spade" și moștenitorii lor, care au optat și li s-a atribuit la data împroprietăririi teren arabil și care nu au în proprietate alte terenuri, cu excepția celor care l-au înstrăinat.
+(3) În cazul în care intre suprafața de teren a cooperativei agricole de producție, rezultată prin însumarea suprafețelor de teren aduse de cooperatori sau preluate în orice alt mod de cooperativa, și suprafața de teren actuala au intervenit modificări atât în ce privește suprafața totală, cât și pe categorii de folosință, stabilirea proprietății cooperatorilor sau a moștenitorilor acestora se face prin reducerea unei cote proporționale rezultate din scăderea suprafețelor legal folosite în alte scopuri din suprafața totala inițială și proporțional cu categoriile de folosință agricolă existente. Nu vor fi afectați deținătorii de suprafețe care au proprietăți mai mici de 1 ha.
 
-Dispozițiile art. 13 alin. 2 și 3 se aplica în mod corespunzător.
-
-Se vor atribui, la cerere, persoanelor care și-au pierdut total sau parțial capacitatea de muncă și moștenitorilor celor care au decedat - ca urmare a participării la lupta pentru victoria Revoluției din decembrie 1989 - în proprietate, terenuri în suprafața de 10.000 mp. în echivalent arabil. Pentru terenurile atribuite, acești beneficiari nu datorează taxe sau impozite.
+(4) Suprafețele ocupate de plantații pomicole, viticole, sere, heleșteie, amenajări piscicole, pepiniere, construcții administrative și agrozootehnice, precum și cele necesare bazei furajere aferente capacităților de producție zootehnice existente în cooperativele agricole de producție pot reprezenta, pe baza opțiunii proprietarilor, aport la constituirea unor forme de asociere de tip privat, cu sau fără personalitate juridică.

@@ -1,9 +1,9 @@
 ---
 articol: 85
 titlu: ""
-cale: ["Capitolul VIII"]
+cale: ["Capitolul VI"]
 ---
 
 # Articolul 85
 
-Încălcarea prevederilor prezentei legi atrage răspunderea civilă, contravențională sau penală, după caz.
+Terenurile degradate și poluate, incluse în perimetrul de ameliorare, sunt scutite de taxe și impozite către stat, județ sau comuna, pe timpul cât durează ameliorarea lor.

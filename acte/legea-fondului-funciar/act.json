@@ -1,12 +1,12 @@
 {
   "cod": "legea-fondului-funciar",
   "titlu": "Legea fondului funciar (Legea nr. 18/1991)",
-  "in_vigoare_din": "1991-02-20",
-  "forma": "forma inițială",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 37 din 20 februarie 1991",
+  "in_vigoare_din": "1998-01-05",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1 din 5 ianuarie 1998",
   "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/1459",
-  "articole": 102,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/1461",
+  "articole": 123,
   "anexe": 2,
   "cuprins": [
     {
@@ -27,31 +27,36 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul IV",
-      "denumire": "Circulația juridică a terenurilor"
+      "denumire": "Dispoziții procedurale"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul V",
-      "denumire": "Folosirea terenului pentru producția agricolă și silvică"
+      "denumire": "Circulația juridică a terenurilor"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VI",
-      "denumire": "Folosirea temporară sau definitivă a terenurilor în alte scopuri decît producția agricolă și silvică"
+      "denumire": "Folosirea terenului pentru producția agricolă și silvică"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VII",
-      "denumire": "Organizarea și amenajarea teritoriului agricol"
+      "denumire": "Folosirea temporară sau definitivă a terenurilor în alte scopuri decât producția agricolă și silvică"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VIII",
-      "denumire": "Sancțiuni"
+      "denumire": "Organizarea și amenajarea teritoriului agricol"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul IX",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul X",
       "denumire": "Dispoziții tranzitorii și finale"
     }
   ]

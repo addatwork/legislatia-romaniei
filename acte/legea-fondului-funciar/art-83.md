@@ -1,17 +1,15 @@
 ---
 articol: 83
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul VI"]
 ---
 
 # Articolul 83
 
-Organizarea și amenajarea teritoriului agricol are ca sarcina crearea condițiilor pentru o mai bună folosire a terenurilor în scopul producției agricole și se execută pe baza de studii și proiecte la cererea proprietarilor, rezolvîndu-se următoarele probleme:
+(1) Deținătorii sunt obligați să pună la dispoziție terenurile din perimetrul de ameliorare în vederea aplicării măsurilor și lucrărilor prevăzute în proiectul de ameliorare, păstrând dreptul de proprietate.
 
-a) corelarea dezvoltării agriculturii din zona cu celelalte activități economice și sociale, stabilind măsuri care să conducă la creșterea producției agricole și exploatarea în ansamblu a teritoriului;
+(2) Includerea de către primărie a unui anumit teren în categoria menționată la alin. (1) se poate face cu acordul proprietarului. Dacă proprietarul nu este de acord, primăria face propuneri motivate prefecturii, care va decide.
 
-b) gruparea prin comasare a terenurilor pe proprietari și destinații în concordanță cu structurile de proprietate și cu formele de cultivare a pămîntului, rezultate în urma asocierilor, stabilirea perimetrelor fiecărei proprietăți, comasînd terenurile dispersate și rectificînd hotarele nerațional amplasate;
+(3) Dacă prefectul decide includerea terenului prevăzut la alin. (2) în perimetrul de ameliorare, consiliul local este obligat să-i atribuie în folosință, titularului terenului în cauza, o suprafață de teren corespunzătoare, pe toată durata realizării lucrărilor de ameliorare.
 
-c) elaborarea de studii și proiecte de organizare și amenajare a exploatațiilor agricole;
-
-d) stabilirea rețelei drumurilor agricole ca o completare a rețelei de drumuri de interes general, integrate în organizarea și amenajarea de ansamblu a teritoriului, în scopul efectuării transportului producției și accesului mașinilor agricole necesare procesului de producție.
+(4) În cazul în care statul nu dispune în localitatea respectiva de un alt teren asemănător pentru rezolvarea situației menționate la alin. (1), iar proprietarul nu este de acord să primească un alt teren la distanta mai mare, se va aplica procedura de expropriere pentru cauza de utilitate publică, prevăzută de Legea nr. 33/1994.

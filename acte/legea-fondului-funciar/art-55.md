@@ -1,13 +1,11 @@
 ---
 articol: 55
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 55
 
-Toți deținătorii de terenuri atribuite în folosință în condițiile prezentei legi, care nu își îndeplinesc obligațiile prevăzute de art. 53, vor fi somați în condițiile art. 54 alin. 1.
+(1) Poate face obiectul plângerii modificarea sau anularea propriei hotărâri de către comisie.
 
-Pentru cei care nu dau curs somației și nu își îndeplinesc obligațiile se va proceda conform art. 54 alin. 2.
-
-După o perioada de 2 ani pierd dreptul de folosință.
+(2) Dispozițiile alin. (1) se aplică și în cazul în care comisia județeană a emis, după încheierea procedurii de definitivare a activității sale, acte administrative contrare propriei hotărâri, dispozițiile art. 53 alin. (2) rămânând aplicabile.

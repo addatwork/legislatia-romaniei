@@ -6,12 +6,20 @@ cale: ["Capitolul II"]
 
 # Articolul 29
 
-Asociațiile intercooperatiste sau de stat și cooperatiste de orice profil se pot reorganiza în societăți comerciale pe acțiuni în termen de 90 de zile de la publicarea legii.
+(1) Construcțiile agrozootehnice, atelierele de industrie mică, mașinile, utilajele și alte asemenea mijloace fixe, ce au aparținut cooperativei agricole de producție desființate, precum și terenurile de sub acestea, ca și cele necesare utilizării lor normale, plantațiile de vii și pomi și animalele devin proprietatea membrilor asociațiilor de tip privat, cu personalitate juridica, dacă se vor înființa.
 
-Terenurile și celelalte bunuri aduse de cooperativa în asociație, precum și bunurile dobîndite de aceasta, devin proprietatea societății, iar cooperatorii și celelalte persoane îndreptățite a-și reconstitui proprietatea asupra terenurilor ce aparțin societății, precum și salariații acesteia, pot deveni acționari în condițiile legii.
+(2) Drepturile foștilor cooperatori asupra bunurilor prevăzute la alin. (1) se vor stabili în cota valorică, proporțional cu suprafața de teren adusă sau preluată în orice mod în cooperativa agricolă de producție și cu volumul muncii prestate. Membrii asociați vor constitui aceste drepturi ca aport în natura la noua asociație.
 
-În cazul în care unii cooperatori sau alte persoane îndreptățite prevăzute la alin. 2 nu vor opta pentru a deveni acționari ai societății comerciale, li se va stabili dreptul de proprietate, conform prevederilor art. 13 și 14 din prezenta lege, din terenurile care nu au fost aduse de cooperativa în asociație.
+(3) Foștilor cooperatori care nu devin membri ai acestei asociații li se vor stabili drepturi de creanță proporțional cu cota valorică ce li se cuvine din patrimoniul cooperativei agricole de producție, dacă nu au fost acoperite în alta modalitate. Plata creanțelor se va face de către asociație, în natura sau în bani, potrivit hotărârii comisiei de lichidare.
 
-În localitățile în care nu există aceste posibilități, se vor putea desființa unele ferme neeficiente ale asociației. Decizia în aceasta privință se adoptă de către comisia județeană la propunerea comisiilor comunale, orășenești sau municipale, după caz.
+(4) În cazul în care nu s-au constituit asemenea asociații, bunurile și animalele prevăzute la alin. (1) se vor vinde prin licitație publică persoanelor fizice sau juridice, urmând ca din prețul realizat să se achite datoriile de orice fel ale fostei cooperative agricole de producție. Fac excepție bovinele și ovinele, precum și plantațiile de vii și pomi, care vor fi atribuite foștilor cooperatori.
 
-Dispozițiile art. 33 se aplica în mod corespunzător.
+(5) În termen de 9 luni de la desființarea cooperativei agricole de producție, se vor stabili drepturile bănești ce revin fiecărui fost membru cooperator de către comisia de lichidare constituită potrivit art. 27 alin. (6).
+
+(6) Foștii membri cooperatori vor primi cota cuvenită din valorificarea prin licitație a bunurilor comune, proporțional cu suprafața de teren adusă în cooperativa agricolă de producție, în echivalent arabil, și volumul valoric de muncă efectuat.
+
+(7) Bunurile prevăzute la alin. (1), care nu se vând în termen de un an de la data desființării cooperativei agricole de producție, trec în proprietatea privată a comunelor, orașelor și a municipiilor unde acestea sunt situate, fără nici o despăgubire, și în administrarea primăriilor.
+
+(8) Demolarea construcțiilor agrozootehnice, a atelierelor de întreținere, a instalațiilor și a anexelor gospodărești și de industrie mica, care fac obiectul alin. (1), este interzisă. Prin excepție, dacă sunt degradate sau din orice alt motiv nu pot fi utilizate, ele pot fi desființate cu autorizația prefecturii, iar materialele vor fi valorificate de primarii, urmând ca sumele rezultate să intre în activul operațiunilor de lichidare.
+
+(9) Construcțiile afectate unei utilizări sociale sau culturale trec fără plata, în regim de drept public, în proprietatea comunelor, orașelor sau a municipiilor și în administrarea primăriilor.

@@ -1,9 +1,11 @@
 ---
 articol: 53
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 53
 
-Toți deținătorii de terenuri agricole sînt obligați să asigure cultivarea acestora și protecția solului.
+(1) Hotărârile comisiei județene asupra contestațiilor persoanelor care au cerut reconstituirea sau constituirea dreptului de proprietate privată asupra terenului, conform dispozițiilor cuprinse în cap. II, și cele asupra măsurilor stabilite de comisiile locale se comunică celor interesați prin scrisoare recomandată cu confirmare de primire.
+
+(2) Împotriva hotărârii comisiei județene se poate face plângere la judecătoria în a cărei rază teritorială este situat terenul, în termen de 30 de zile de la comunicare.

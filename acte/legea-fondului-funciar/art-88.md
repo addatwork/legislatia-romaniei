@@ -1,25 +1,13 @@
 ---
 articol: 88
 titlu: ""
-cale: ["Capitolul VIII"]
+cale: ["Capitolul VI"]
 ---
 
 # Articolul 88
 
-Constituie contravenții la normele privind evidenta, protecția, folosirea și ameliorarea terenurilor agricole sau silvice următoarele fapte, dacă nu sînt săvîrșite în astfel de condiții încît, potrivit legii penale, constituie infracțiuni:
+(1) Fondurile necesare pentru cercetarea, proiectarea și executarea lucrărilor prevăzute în proiectele de amenajare, ameliorare și punere în valoare a terenurilor degradate și poluate, cuprinse în perimetru, se asigura, în funcție de specificul lucrărilor, de Ministerul Agriculturii și Alimentatiei împreună cu Ministerul Apelor, Pădurilor și Protecției Mediului și cu alte ministere interesate, din Fondul de ameliorare a fondului funciar și prin alocațiile bugetare.
 
-a) efectuarea de schimburi de terenuri și a schimbării categoriei de folosința a terenurilor de la superioară la inferioară, precum și folosirea definitiva sau temporară a terenurilor agricole și silvice în alte scopuri decît pentru producția agricolă și silvică;
+(2) Fondurile necesare pot fi sporite prin participarea comunelor, orașelor, municipiilor și a județelor, prin contribuția în muncă sau în bani a tuturor celor interesați la aceste lucrări, deținătorii terenurilor, locuitorii care trag foloase directe sau indirecte de pe urma acestor ameliorări și instituțiile, societățile comerciale sau regiile autonome ale căror lucrări de artă, drumuri, poduri, cai ferate, construcții și altele asemenea beneficiază de avantajele lucrărilor de amenajare și ameliorare a terenurilor.
 
-b) nedeclararea la organele județene de cadastru funciar de către posesori, în termen de 30 de zile de la aprobare, a schimburilor de terenuri și a schimbării categoriei de folosință a acestora, precum și a datelor cu privire la mărimea suprafețelor și categoria de folosință a acestora;
-
-c) neluarea măsurilor de către posesorii de terenuri și de către persoanele autorizate pentru păstrarea în bune condiții a bornelor geodezice, topografice, a reperelor metalice de nivelment, a piramidelor și balizelor de semnalizare a punctelor geodezice, precum și degradarea și distrugerea lor din culpa;
-
-d) nedecopertarea de către beneficiarii de investiții a stratului fertil de sol înainte de executarea lucrărilor de amplasare a unor obiective și nedepozitarea acestui strat pe suprafețele stabilite de organele agricole, precum și neluarea măsurilor de amenajare și nivelare a terenurilor rămase în urma excavării de cărbune, caolin, argilă, pietriș, sonde abandonate și altele asemenea;
-
-e) amplasarea obiectivelor de orice fel, cu excepția celor prevăzute la art. 71 din prezenta lege, pe terenurile situate în extravilan, fără avizele și aprobările prevăzute de lege;
-
-f) ocuparea și folosirea terenurilor aprobate a fi scoase definitiv sau temporar din producția agricolă, înainte de a fi delimitate, bornate și predate;
-
-g) degradarea terenurilor și culturilor prin depozitarea de materiale ori deșeuri de pietriș, moloz, nisip, prefabricate, construcții metalice, reziduuri, resturi menajere, gunoaie și altele asemenea;
-
-h) neluarea unor măsuri corespunzătoare de către persoane juridice sau fizice pentru evitarea afectării terenurilor limitrofe prin reziduurile provenite din activitatea de producție și prin scurgeri de orice fel.
+(3) În cazul în care se constata că anumite suprafețe au fost scoase din producția agricolă sau silvică prin degradare sau poluare a solului, datorita faptei culpabile a unor persoane fizice sau juridice, proprietarii, primăria sau organul agricol ori silvic pot cere suportarea de către cel vinovat a cheltuielilor necesitate de lucrările de refacere și de ameliorare a solului.

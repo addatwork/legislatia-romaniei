@@ -1,9 +1,15 @@
 ---
 articol: 94
 titlu: ""
-cale: ["Capitolul IX"]
+cale: ["Capitolul VII"]
 ---
 
 # Articolul 94
 
-Pe perioada cît funcționează comisiile comunale, orășenești și municipale, precum și comisiile de lichidare, membrii acestora încadrați cu contract de munca se considera delegați, iar ceilalți membri ai comisiilor primesc o indemnizație ce se va stabili prin regulamentul de aplicare a legii.
+Folosirea definitivă sau temporară a terenurilor agricole în alte scopuri decât producția agricolă se aproba după cum urmează:
+
+a) de organele agricole județene, prin oficiul de cadastru agricol și organizarea teritoriului agricol județean sau al municipiului București, pentru terenurile agricole de până la 1 ha. Aprobarea pentru orice extindere a acestei suprafețe de teren se da de către Ministerul Agriculturii și Alimentatiei;
+
+b) de Ministerul Agriculturii și Alimentatiei, pentru terenurile agricole în suprafața de până la 100 ha;
+
+c) de Guvern, pentru terenurile agricole a căror suprafață depășește 100 ha.

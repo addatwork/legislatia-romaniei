@@ -6,8 +6,4 @@ cale: ["Capitolul IV"]
 
 # Articolul 51
 
-Schimbul de terenuri între persoane fizice se face prin acordul acestora, prin act autentic, dispozițiile art. 46 fiind aplicabile.
-
-Schimbul de terenuri între persoane juridice care au în administrare terenuri asupra cărora statul are majoritatea acțiunilor sau între acestea și persoanele fizice se face numai cu avizul Ministerului Agriculturii și Alimentației sau al Ministerului Mediului, după caz.
-
-Prin schimburile efectuate, fiecare teren dobîndește situația juridică a terenului pe care îl înlocuiește, cu respectarea drepturilor reale.
+Comisia judeteana este competența sa soluționeze contestațiile și să valideze ori să invalideze măsurile stabilite de comisiile locale.

@@ -1,9 +1,9 @@
 ---
 articol: 95
 titlu: ""
-cale: ["Capitolul IX"]
+cale: ["Capitolul VII"]
 ---
 
 # Articolul 95
 
-Personalul de specialitate prevăzut la art. 8 din Decretul-lege nr. 43/1990 privind unele măsuri pentru stimularea țărănimii și activității economice a unităților agricole cooperatiste și de stat, care și-a desfășurat activitatea în unitățile agricole cooperatiste desființate sau reorganizate în societăți comerciale, beneficiază cu prioritate de dispozițiile art. 18 alin. 1 ori art. 20 din prezenta lege.
+Folosirea definitivă sau folosirea temporară a terenurilor forestiere în alte scopuri decât silvice se aprobă de organul silvic județean, până la 1 ha, de Ministerul Apelor, Pădurilor și Protecției Mediului, pentru terenurile în suprafața de până la 100 ha, și de Guvern, pentru cele ce depășesc aceasta suprafața.

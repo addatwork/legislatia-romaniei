@@ -1,9 +1,9 @@
 ---
 articol: 50
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III"]
 ---
 
 # Articolul 50
 
-Terenurile agricole din extravilan nu pot face obiectul unei executări silite sau voluntare decît în cazurile prevăzute de lege.
+Delimitarea teritorială a noilor proprietăți, rezultate din aplicarea prezentei legi, pornește de la actuala organizare a teritoriului și se face pe baza unor proiecte de parcelare întocmite de către organele de specialitate.

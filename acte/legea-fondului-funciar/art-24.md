@@ -6,6 +6,6 @@ cale: ["Capitolul II"]
 
 # Articolul 24
 
-În cazul în care cooperativa agricolă de producție a atribuit loturi în folosința unor cooperatori, în grădinile din intravilan ale foștilor proprietari, asemenea terenuri revin de drept în proprietatea deținătorilor inițiali.
+(1) Terenurile situate în intravilanul localităților, care au fost atribuite de cooperativele agricole de producție, potrivit legii, cooperatorilor sau altor persoane îndreptățite, pentru construcția de locuințe și anexe gospodărești, pe care le-au edificat, rămân și se înscriu în proprietatea actualilor deținători, chiar dacă atribuirea s-a făcut din terenurile preluate în orice mod de la foștii proprietari.
 
-Persoanele care au primit terenuri în condițiile alineatului precedent și pe care au efectuat investiții au dreptul la o despăgubire egală cu contravaloarea acestora, dacă nu pot fi ridicate.
+(2) Foștii proprietari vor fi compensați cu o suprafața de teren echivalenta în intravilan sau, în lipsa, cu teren situat în extravilan, în imediata vecinătate.

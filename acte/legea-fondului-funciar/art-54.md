@@ -1,13 +1,11 @@
 ---
 articol: 54
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 54
 
-Proprietarii de terenuri care nu își îndeplinesc obligațiile prevăzute la art. 53 vor fi somați în scris de către primăriile comunale, orășenești sau municipale, după caz, să execute aceste obligații.
+(1) Dispozițiile art. 53 alin. (1) se aplică și în cazul în care plângerea este îndreptată împotriva ordinului prefectului sau oricărui act administrativ al unui organ administrativ care a refuzat atribuirea terenului sau propunerile de atribuire a terenului, în condițiile prevăzute în cap. III.
 
-Aceia care nu dau curs somației și nu execută obligațiile în termenul stabilit de primărie din motive imputabile lor vor fi sancționați, anual, cu plata unei sume de la 5.000 la 10.000 lei pe ha, în raport cu categoria de folosința a terenului.
-
-Obligarea la plata sumei se face prin decizia motivată a primăriei și sumele se fac venit la bugetul local.
+(2) Dispozițiile art. 53 alin. (2) rămân aplicabile.

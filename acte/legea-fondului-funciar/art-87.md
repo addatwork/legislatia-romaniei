@@ -1,9 +1,11 @@
 ---
 articol: 87
 titlu: ""
-cale: ["Capitolul VIII"]
+cale: ["Capitolul VI"]
 ---
 
 # Articolul 87
 
-Ocuparea în întregime sau în parte a terenurilor de orice fel, înființarea sau mutarea semnelor de hotar și a reperelor de marcare, fără aprobare primită în condițiile legii, constituie infracțiuni de tulburare de posesie și se pedepsesc potrivit prevederilor Codului penal.
+(1) Deținătorilor de terenuri degradate, chiar dacă nu sunt cuprinse într-un perimetru de ameliorare, care, în mod individual sau asociați, vor să facă din proprie inițiativă înierbări, împăduriri, corectare a reacției solului sau alte lucrări de ameliorare pe terenurile lor, statul le va pune la dispoziție gratuit materialul necesar - sămânță de ierburi, puieți, amendamente și asistența tehnică la executarea lucrărilor.
+
+(2) Deținătorii care au primit materiale pentru înierbări, împăduriri și amenajări și nu le-au întrebuințat în vederea scopului pentru care le-au cerut sunt obligați să plătească valoarea lor.

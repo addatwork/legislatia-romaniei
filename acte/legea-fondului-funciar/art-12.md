@@ -6,8 +6,8 @@ cale: ["Capitolul II"]
 
 # Articolul 12
 
-Calitatea de moștenitor se stabilește pe baza certificatului de moștenitor sau a hotărîrii judecătorești definitive ori, în lipsa acestora, prin orice probe din care rezultă acceptarea moștenirii.
+(1) În scopul stabilirii dreptului de proprietate prin reconstituirea sau constituirea acestuia, atribuirii efective a terenurilor celor îndreptățiți și eliberării titlurilor de proprietate, în fiecare comuna, oraș sau municipiu, se constituie, prin ordinul prefectului, o comisie condusă de primar.
 
-Moștenitorii care nu-și pot dovedi această calitate, întrucît terenurile nu s-au găsit în circuitul civil, sînt socotiți repuși de drept în termenul de acceptare cu privire la cota ce li se cuvine din terenurile ce au aparținut autorului lor. Ei sînt considerați ca au acceptat moștenirea prin cererea pe care o fac comisiei.
+(2) Comisiile comunale, orășenești sau municipale vor funcționa sub îndrumarea unei comisii județene, numita prin ordinul prefectului și condusă de acesta.
 
-Titlul de proprietate se emite cu privire la suprafața de teren determinată pe numele tuturor moștenitorilor, urmînd ca ei să procedeze potrivit dreptului comun.
+(3) Procedura de constituire și modul de funcționare a comisiilor, precum și modelul și modul de atribuire a noilor titluri de proprietate se vor stabili prin hotărâre a Guvernului în termen de 15 zile de la data publicării prezentei legi. Din comisii vor face parte cetățeni desemnați de obste din toate categoriile îndreptățite, specialiști și funcționari publici. În comunele constituite din mai multe sate, cetățenii vor fi desemnați proporțional cu ponderea numerica a locuitorilor din fiecare sat.

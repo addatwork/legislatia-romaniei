@@ -1,9 +1,9 @@
 ---
 articol: 59
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 59
 
-Pentru realizarea coordonată a lucrărilor de interes comun, potrivit cu nevoile agriculturii, silviculturii, gospodăririi apelor, căilor de comunicație, așezărilor omenești sau altor obiective economice și sociale, documentațiile tehnico-economice și ecologice se vor elabora în comun de părțile interesate. Prin documentații se vor stabili contribuția părților interesate și ordinea de execuție a lucrărilor.
+Sentința civilă pronunțată de instanța menționată la art. 58 este supusă căilor de atac prevăzute în Codul de procedură civilă, cu respectarea dispozițiilor legale în materie.

@@ -1,13 +1,11 @@
 ---
 articol: 96
 titlu: ""
-cale: ["Capitolul IX"]
+cale: ["Capitolul VII"]
 ---
 
 # Articolul 96
 
-Monumentele istorice, vestigiile și obiectivele arheologice, tezaurele care se vor descoperi la fata solului sau în subsol sînt sub protecția legii.
+(1) Aprobarea prevăzută la art. 94 și 95 este condiționată de acordul prealabil al deținătorilor de terenuri. De asemenea, pentru obținerea aprobării prevăzute la art. 94 lit. b) și c) și art. 95 este necesar avizul organelor agricole sau silvice județene și al municipiului București, după caz.
 
-Proprietarii și deținătorii de terenuri sînt obligați să asigure integritatea acestora, să sesizeze organele de stat și să permită efectuarea lucrărilor de cercetare și conservare.
-
-Proprietarii terenurilor vor fi despăgubiți pentru daunele suferite și terenurile preluate în domeniul public, în bani, sau cu teren echivalent, după caz.
+(2) Refuzul nejustificat al deținătorului terenului de a-și da acordul prevăzut la alin. (1) va putea fi soluționat de instanța de judecata, hotărârea acesteia înlocuind consimțământul celui în cauză.
