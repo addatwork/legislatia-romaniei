@@ -1,0 +1,13 @@
+---
+articol: 14
+titlu: "Reguli privind cheltuielile bugetare"
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 14 - Reguli privind cheltuielile bugetare
+
+(1) Cheltuielile bugetare au destinație precisă și limitată și sunt determinate de autorizările conținute în legi specifice și în legile bugetare anuale.
+
+(2) Nici o cheltuiala nu poate fi înscrisă în bugetele prevăzute la art. 1 alin. (2) și nici angajată și efectuată din aceste bugete, dacă nu exista baza legală pentru respectiva cheltuiala.
+
+(3) Nici o cheltuiala din fonduri publice nu poate fi angajată, ordonanța și plătită dacă nu este aprobată potrivit legii și nu are prevederi bugetare.

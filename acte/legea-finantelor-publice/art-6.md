@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: "Legile de rectificare"
+cale: ["Capitolul I"]
+---
+
+# Articolul 6 - Legile de rectificare
+
+Legile bugetare anuale pot fi modificate în cursul exercițiului bugetar prin legi de rectificare, elaborate cel mai târziu până la data de 30 noiembrie. Legilor de rectificare li se vor aplica aceleași proceduri ca și legilor bugetare anuale inițiale, cu excepția termenelor din calendarul bugetar.

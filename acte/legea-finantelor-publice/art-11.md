@@ -1,0 +1,11 @@
+---
+articol: 11
+titlu: "Principiul anualității"
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 11 - Principiul anualității
+
+(1) Veniturile și cheltuielile bugetare sunt aprobate prin lege pe o perioada de un an, care corespunde exercițiului bugetar.
+
+(2) Toate operațiunile de încasări și plăți efectuate în cursul unui an bugetar în contul unui buget aparțin exercițiului corespunzător de execuție a bugetului respectiv.

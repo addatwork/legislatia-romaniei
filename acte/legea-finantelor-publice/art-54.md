@@ -1,0 +1,13 @@
+---
+articol: 54
+titlu: "Regimul creditelor bugetare neutilizate de ordonatorii de credite"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 54 - Regimul creditelor bugetare neutilizate de ordonatorii de credite
+
+(1) Ordonatorii principali de credite au obligația de a analiza lunar necesitatea menținerii unor credite bugetare pentru care, în baza unor dispoziții legale sau a altor cauze, sarcinile au fost desființate sau amânate, și de a propune Ministerului Finanțelor Publice anularea creditelor respective.
+
+(2) Pentru ultima luna a anului bugetar termenul limita pentru transmiterea propunerilor ordonatorilor principali de credite, prevăzute la alin. (1), este 10 decembrie.
+
+(3) Cu creditele bugetare anulate la ordonatorii principali de credite, finanțați din bugetul de stat în condițiile alin. (1), se majorează Fondul de rezerva bugetară la dispoziția Guvernului prevăzut în bugetul de stat.

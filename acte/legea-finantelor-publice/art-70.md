@@ -1,0 +1,13 @@
+---
+articol: 70
+titlu: "Execuția de casa a bugetelor instituțiilor publice"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 70 - Execuția de casa a bugetelor instituțiilor publice
+
+(1) Instituțiile publice, indiferent de sistemul de finanțare și de subordonare, inclusiv activitățile de pe lângă unele instituții publice, finanțate integral din venituri proprii, efectuează operațiunile de încasări și plăți prin unitățile teritoriale ale trezoreriei statului în a căror rază își au sediul și la care au deschise conturile de venituri, cheltuieli și disponibilități.
+
+(2) Este interzis instituțiilor publice de a efectua operațiunile de mai sus prin băncile comerciale.
+
+(3) Instituțiile publice au obligația de a transmite bugetul aprobat potrivit prevederilor prezentei legi unității teritoriale a trezoreriei statului.

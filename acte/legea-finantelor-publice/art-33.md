@@ -1,0 +1,11 @@
+---
+articol: 33
+titlu: "Scrisoarea-cadru"
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 33 - Scrisoarea-cadru
+
+(1) Ministrul finanțelor publice va transmite ordonatorilor principali de credite, până la data de 1 iunie a fiecărui an, o scrisoare-cadru care va specifică contextul macroeconomic pe baza căruia vor fi întocmite proiectele de buget, metodologiile de elaborare a acestora, precum și limitele de cheltuieli aprobate de Guvern.
+
+(2) În cazul în care schimbarea cadrului macroeconomic impune modificarea limitelor de cheltuieli, acestea vor fi adaptate de către Guvern, la propunerea Ministerului Finanțelor Publice. Până la data de 15 iunie Ministerul Finanțelor Publice comunică ordonatorilor principali de credite limitele de cheltuieli, astfel redimensionate, în vederea definitivării proiectelor de buget.

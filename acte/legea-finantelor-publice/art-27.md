@@ -1,0 +1,17 @@
+---
+articol: 27
+titlu: "Anexele legilor bugetare"
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 27 - Anexele legilor bugetare
+
+Anexele legilor bugetare cuprind:
+
+a) sintezele bugetelor prevăzute la art. 16 alin. (1) lit. a);
+
+b) bugetele ordonatorilor principali de credite și anexele la acestea;
+
+c) sumele defalcate din unele venituri ale bugetului de stat și criteriile de repartizare a acestora;
+
+d) alte anexe specifice.

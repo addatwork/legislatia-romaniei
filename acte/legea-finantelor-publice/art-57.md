@@ -1,0 +1,13 @@
+---
+articol: 57
+titlu: "Structura conturilor anuale de execuție a bugetului"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 57 - Structura conturilor anuale de execuție a bugetului
+
+Conturile anuale de execuție a bugetului de stat, bugetului asigurărilor sociale de stat, bugetelor fondurilor speciale, ale ordonatorilor de credite, inclusiv anexele acestora, vor cuprinde:
+
+a) la venituri: prevederi bugetare inițiale: prevederi bugetare definitive; încasări realizate;
+
+b) la cheltuieli: credite bugetare inițiale; credite bugetare definitive; plati efectuate.

@@ -1,0 +1,13 @@
+---
+articol: 5
+titlu: "Legile bugetare anuale"
+cale: ["Capitolul I"]
+---
+
+# Articolul 5 - Legile bugetare anuale
+
+În cadrul legilor bugetare anuale se includ următoarele:
+
+a) legea bugetului de stat, legea de rectificare a bugetului de stat;
+
+b) legea bugetului asigurărilor sociale de stat, legea de rectificare a bugetului asigurărilor sociale de stat.

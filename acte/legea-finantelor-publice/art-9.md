@@ -1,0 +1,17 @@
+---
+articol: 9
+titlu: "Principiul publicității"
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 9 - Principiul publicității
+
+Sistemul bugetar este deschis și transparent, acestea realizându-se prin:
+
+a) dezbaterea publică a proiectelor de buget, cu prilejul aprobării acestora;
+
+b) dezbaterea publică a conturilor generale anuale de execuție a bugetelor, cu prilejul aprobării acestora;
+
+c) publicarea în Monitorul Oficial al României, Partea I, a actelor normative de aprobare a bugetelor și conturilor anuale de execuție a acestora;
+
+d) mijloacele de informare în masa, pentru difuzarea informațiilor asupra conținutului bugetului, exceptând informațiile și documentele nepublicabile, prevăzute de lege.

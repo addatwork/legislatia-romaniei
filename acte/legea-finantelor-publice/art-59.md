@@ -1,0 +1,11 @@
+---
+articol: 59
+titlu: "Excedentul/deficitul bugetar"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 59 - Excedentul/deficitul bugetar
+
+(1) Excedentul sau deficitul bugetului de stat, al bugetului asigurărilor sociale de stat și al bugetelor fondurilor speciale se stabilește ca diferența între veniturile încasate și plățile efectuate până la încheierea exercițiului bugetar.
+
+(2) Cu excedentele definitive rezultate după încheierea exercițiului bugetar și cu alte surse prevăzute de lege se diminuează deficitele din anii precedenți, respectiv și datoria publică în situația bugetului de stat.

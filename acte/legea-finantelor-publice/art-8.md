@@ -1,0 +1,11 @@
+---
+articol: 8
+titlu: "Principiul universalității"
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 8 - Principiul universalității
+
+(1) Veniturile și cheltuielile se includ în buget în totalitate, în sume brute.
+
+(2) Veniturile bugetare nu pot fi afectate direct unei cheltuieli bugetare anume, cu excepția donațiilor și sponsorizărilor, care au stabilite destinații distincte.

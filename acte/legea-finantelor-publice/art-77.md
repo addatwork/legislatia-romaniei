@@ -1,0 +1,11 @@
+---
+articol: 77
+titlu: "Regimul sumelor rezultate din valorificarea mijloacelor fixe și a unor bunuri materiale"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 77 - Regimul sumelor rezultate din valorificarea mijloacelor fixe și a unor bunuri materiale
+
+(1) Sumele încasate din vânzarea ca atare sau din valorificarea materialelor rezultate în urma demolării, dezmembrării sau dezafectării, în condițiile prevăzute de lege, a unor mijloace fixe sau din vânzarea unor bunuri materiale, care aparțin instituțiilor publice finanțate în condițiile art. 62 alin. (1) lit. a), constituie venituri ale bugetului de stat, bugetului asigurărilor sociale de stat sau bugetelor fondurilor speciale, după caz, și se vărsa la acestea.
+
+(2) Sumele obținute potrivit alin. (1) de către celelalte instituții publice se rețin de către acestea în vederea realizării de investiții.

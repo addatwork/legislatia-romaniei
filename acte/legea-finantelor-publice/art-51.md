@@ -1,0 +1,11 @@
+---
+articol: 51
+titlu: "Fondurile externe nerambursabile"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 51 - Fondurile externe nerambursabile
+
+(1) Creditele bugetare aferente fondurilor externe nerambursabile au caracter previzional și se derulează conform acordurilor încheiate cu partenerii externi.
+
+(2) Fondurile externe nerambursabile vor fi acumulate într-un cont distinct și vor fi cheltuite numai în limita disponibilităților existente în acest cont și în scopul în care au fost acordate.

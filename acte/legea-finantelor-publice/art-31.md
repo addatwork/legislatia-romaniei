@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: "Elaborarea indicatorilor macroeconomici"
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 31 - Elaborarea indicatorilor macroeconomici
+
+Indicatorii macroeconomici și sociali prevăzuți la art. 28 lit. a), pentru anul bugetar pentru care se elaborează proiectul de buget, precum și pentru următorii 3 ani, vor fi elaborați de organele abilitate până la data de 31 martie a anului curent. Acești indicatori vor fi actualizati pe parcursul desfășurării procesului bugetar.

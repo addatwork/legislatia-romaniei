@@ -1,0 +1,21 @@
+---
+articol: 61
+titlu: "Principii ale încheierii execuției bugetare"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 61 - Principii ale încheierii execuției bugetare
+
+(1) Execuția bugetară se încheie la data de 31 decembrie a fiecărui an.
+
+(2) Orice venit neîncasat și orice cheltuiala angajată, lichidată și ordonanțată, în cadrul prevederilor bugetare, și neplătită până la data de 31 decembrie se vor încasa sau se vor plăti, după caz, în contul bugetului pe anul următor.
+
+(3) Creditele bugetare neutilizate până la închiderea anului sunt anulate de drept.
+
+(4) Disponibilitățile din fondurile externe nerambursabile și cele din fondurile publice destinate cofinanțării contribuției financiare a Comunității Europene, rămase la finele exercițiului bugetar în conturile structurilor de implementare, se reportează în anul următor.
+
+(5) Fondurile prevăzute la alin. (4) se utilizează în condițiile prevederilor prezentei legi și potrivit acordurilor încheiate cu partenerii externi.
+
+(6) În cazul bugetului asigurărilor sociale de stat și bugetelor fondurilor speciale echilibrate prin subvenții de la bugetul de stat, sub forma transferurilor consolidabile, excedentele rezultate din execuția acestora se regularizează la sfârșitul exercițiului bugetar cu bugetul de stat, în limita subvențiilor primite.
+
+(7) Prevederile legilor bugetare anuale și ale celor de rectificare acționează numai pentru anul bugetar respectiv.

@@ -1,0 +1,21 @@
+---
+articol: 29
+titlu: "Structura bugetelor"
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 29 - Structura bugetelor
+
+(1) Veniturile și cheltuielile se grupează în buget pe baza clasificației bugetare.
+
+(2) Veniturile sunt structurate pe capitole și subcapitole, iar cheltuielile pe părți, capitole, subcapitole, titluri, articole, precum și alineate, după caz.
+
+(3) Cheltuielile prevăzute în capitole și articole au destinație precisă și limitată.
+
+(4) Numărul de salariați, permanenți și temporari, și fondul salariilor de baza se aproba distinct, prin anexa la bugetul fiecărui ordonator principal de credite. Numărul de salariați aprobat fiecărei instituții publice nu poate fi depășit.
+
+(5) Cheltuielile de capital se cuprind la fiecare capitol bugetar, în conformitate cu creditele de angajament și duratele de realizare a investițiilor.
+
+(6) Programele se aproba ca anexe la bugetele ordonatorilor principali de credite.
+
+(7) Fondurile externe nerambursabile se cuprind în anexe la bugetele ordonatorilor principali de credite și se aproba o data cu acestea.

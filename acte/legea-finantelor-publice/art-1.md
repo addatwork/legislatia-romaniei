@@ -1,0 +1,29 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Prezenta lege stabilește principiile, cadrul general și procedurile privind formarea, administrarea, angajarea și utilizarea fondurilor publice, precum și responsabilitățile instituțiilor publice implicate în procesul bugetar.
+
+(2) Dispozițiile prezentei legi se aplica în domeniul elaborării, aprobării, executării și raportării:
+
+a) bugetului de stat;
+
+b) bugetului asigurărilor sociale de stat;
+
+c) bugetelor fondurilor speciale;
+
+d) bugetului trezoreriei statului;
+
+e) bugetelor instituțiilor publice autonome;
+
+f) bugetelor instituțiilor publice finanțate integral sau parțial din bugetul de stat, bugetul asigurărilor sociale de stat și bugetele fondurilor speciale, după caz;
+
+g) bugetelor instituțiilor publice finanțate integral din venituri proprii;
+
+h) bugetului fondurilor provenite din credite externe contractate sau garantate de stat și ale căror rambursare, dobânzi și alte costuri se asigura din fonduri publice;
+
+i) bugetului fondurilor externe nerambursabile.

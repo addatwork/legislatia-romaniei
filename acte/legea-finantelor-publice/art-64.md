@@ -1,0 +1,9 @@
+---
+articol: 64
+titlu: "Finanțarea unor instituții publice"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 64 - Finanțarea unor instituții publice
+
+Finanțarea cheltuielilor unor instituții publice, indiferent de subordonare, se asigura atât din bugetul de stat, cât și din bugetele locale, numai în cazurile în care, prin legea bugetară anuala sau prin legi speciale, se stabilesc categoriile de cheltuieli care se finanțează prin fiecare buget.
