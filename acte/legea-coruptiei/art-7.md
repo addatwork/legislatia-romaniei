@@ -10,4 +10,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (2) Fapta de dare de mită săvârșită față de una dintre persoanele prevăzute la alin. (1) sau față de un funcționar cu atribuții de control se sancționează cu pedeapsa prevăzută la art. 255 din Codul penal, al cărei maxim se majorează cu 2 ani.
 
-(3) Infracțiunile de primire de foloase necuvenite și trafic de influența, dacă au fost săvârșite de una dintre persoanele menționate la alin. (1) și (2), se sancționează cu pedeapsa prevăzută la art. 256 din Codul penal, respectiv la art. 257 din Codul penal, al cărei maxim se majorează cu 2 ani.
+(3) Dacă infracțiunile prevăzute la art. 256 și 257 din Codul penal, precum și infracțiunile prevăzute la art. 6^1 și 8^2 din prezenta lege au fost săvârșite de una dintre persoanele menționate la alin. (1) și (2), maximul special al pedepsei se majorează cu 2 ani.

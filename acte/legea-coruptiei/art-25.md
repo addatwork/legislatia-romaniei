@@ -10,6 +10,6 @@ cale: ["Capitolul IV", "Secțiunea a 2-a"]
 
 (2) Dispozițiile prevăzute la alin. (1) se aplică chiar dacă cercetarea sau judecarea faptelor semnalate a condus la neînceperea sau încetarea urmăririi penale ori la achitare.
 
-(3) Sesizările anonime nu pot fi luate în considerare.
+(3) Abrogat.
 
 (4) Neîndeplinirea cu rea-credința a obligațiilor prevăzute la art. 23 și 24 constituie infracțiuni și se pedepsesc potrivit art. 262 din Codul penal.
