@@ -1,0 +1,11 @@
+---
+articol: 24
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 24
+
+(1) Adunarea alege un președinte și doi sau mai mulți secretari. Participarea acceptanților se va constata prin liste de prezență, semnate de fiecare dintre ei și vizate de președinte și de unul dintre secretari.
+
+(2) Oricare acceptant are dreptul să facă observații asupra listei afișate de fondatori, înainte de a se intra în ordinea de zi a adunării, care va decide asupra observațiilor.

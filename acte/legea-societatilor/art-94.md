@@ -1,0 +1,11 @@
+---
+articol: 94
+titlu: ""
+cale: ["Titlul III", "Capitolul IV", "Secțiunea I"]
+---
+
+# Articolul 94
+
+(1) Acțiunile trebuie să fie de o egală valoare; ele acordă posesorilor drepturi egale.
+
+(2) Se pot emite totuși în condițiile actului constitutiv categorii de acțiuni care conferă titularilor drepturi diferite, potrivit dispozițiilor art. 95 și 96.

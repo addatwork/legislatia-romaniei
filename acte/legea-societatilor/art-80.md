@@ -1,0 +1,9 @@
+---
+articol: 80
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 80
+
+Asociatul care, fără consimțământul scris al celorlalți asociați, întrebuințează capitalul, bunurile sau creditul societății în folosul său sau în acela al unei alte persoane este obligat să restituie societății beneficiile ce au rezultat și să plătească despăgubiri pentru daunele cauzate.

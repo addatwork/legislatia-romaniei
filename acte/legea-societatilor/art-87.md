@@ -1,0 +1,15 @@
+---
+articol: 87
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 87
+
+(1) Cesiunea aportului de capital social este posibilă dacă a fost permisă prin actul constitutiv.
+
+(2) Cesiunea nu liberează pe asociatul cedent de ceea ce mai datorează societății din aportul său de capital.
+
+(3) Față de terți, cedentul rămâne răspunzător potrivit art. 225.
+
+(4) Când actul constitutiv prevede cazurile de retragere a unui asociat, se vor aplica dispozițiile art. 225 și 229.

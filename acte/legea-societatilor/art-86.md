@@ -1,0 +1,9 @@
+---
+articol: 86
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 86
+
+Pentru aprobarea situației financiare anuale și pentru deciziile referitoare la introducerea acțiunii în răspunderea administratorilor este necesar votul asociaților reprezentând majoritatea capitalului social.

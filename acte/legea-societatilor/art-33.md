@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 33
+
+În caz de dizolvare anticipată a societății, fondatorii au dreptul să ceară daune de la societate, dacă dizolvarea s-a făcut în frauda drepturilor lor.

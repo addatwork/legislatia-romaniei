@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 15
+
+Contractele între societatea cu răspundere limitată și persoana fizică sau persoana juridică, asociat unic al celei dintâi, se încheie în formă scrisă, sub sancțiunea nulității absolute.

@@ -1,0 +1,13 @@
+---
+articol: 71
+titlu: ""
+cale: ["Titlul III", "Capitolul I"]
+---
+
+# Articolul 71
+
+(1) Administratorii care au dreptul de a reprezenta societatea nu îl pot transmite decât dacă această facultate li s-a acordat în mod expres.
+
+(2) În cazul încălcării prevederilor alin. (1), societatea poate pretinde de la cel substituit beneficiile rezultate din operațiune.
+
+(3) Administratorul care, fără drept, își substituie altă persoană răspunde solidar cu aceasta pentru eventualele pagube produse societății.

@@ -1,0 +1,21 @@
+---
+articol: 73
+titlu: ""
+cale: ["Titlul III", "Capitolul I"]
+---
+
+# Articolul 73
+
+(1) Administratorii sunt solidar răspunzători față de societate pentru:
+
+a) realitatea vărsămintelor efectuate de asociați;
+
+b) existența reală a dividendelor plătite;
+
+c) existența registrelor cerute de lege și corecta lor ținere;
+
+d) exacta îndeplinire a hotărârilor adunărilor generale;
+
+e) stricta îndeplinire a îndatoririlor pe care legea, actul constitutiv le impun.
+
+(2) Acțiunea în răspundere împotriva administratorilor aparține și creditorilor societății, care o vor putea exercita numai în caz de deschidere a procedurii reglementate de Legea nr. 64/1995 privind procedura reorganizării judiciare și a falimentului, republicată.

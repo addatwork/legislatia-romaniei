@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 45
+
+(1) Reprezentanții societății sunt obligați să depună la oficiul registrului comerțului semnăturile lor, la data depunerii cererii de înregistrare, dacă au fost numiți prin actul constitutiv, iar cei aleși în timpul funcționării societății, în termen de 15 zile de la alegere.
+
+(2) Dispoziția alineatului precedent se aplică în mod corespunzător și conducătorilor sucursalelor.

@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 20
+
+Cel mai târziu în termen de 15 zile de la data închiderii subscrierii, fondatorii vor convoca adunarea constitutivă, printr-o înștiințare publicată în Monitorul Oficial al României, Partea a IV-a, și în două ziare cu largă răspândire, cu 15 zile înainte de data fixată pentru adunare. Înștiințarea va cuprinde locul și data adunării, care nu poate depăși două luni de la data închiderii subscrierii, și precizarea problemelor care vor face obiectul discuțiilor.

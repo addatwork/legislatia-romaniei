@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 22
+
+Dacă subscrierile publice depășesc capitalul social prevăzut în prospectul de emisiune sau sunt mai mici decât acesta, fondatorii sunt obligați să supună aprobării adunării constitutive majorarea sau, după caz, reducerea capitalului social la nivelul subscripției.

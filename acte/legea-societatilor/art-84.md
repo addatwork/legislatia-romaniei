@@ -1,0 +1,11 @@
+---
+articol: 84
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 84
+
+(1) Asociatul care a depus ca aport una sau mai multe creanțe nu este liberat cât timp societatea nu a obținut plata sumei pentru care au fost aduse.
+
+(2) Dacă plata nu s-a putut obține prin urmărirea debitorului cedat, asociatul, în afară de daune, răspunde de suma datorată, cu dobânda legală din ziua scadenței creanțelor.

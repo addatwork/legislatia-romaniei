@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Titlul I"]
+---
+
+# Articolul 2
+
+Societățile comerciale se vor constitui în una dintre următoarele forme: a) societate în nume colectiv; b) societate în comandită simplă; c) societate pe acțiuni; d) societate în comandită pe acțiuni și e) societate cu răspundere limitată.

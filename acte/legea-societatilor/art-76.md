@@ -1,0 +1,11 @@
+---
+articol: 76
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 76
+
+(1) Dacă actul constitutiv dispune ca administratorii să lucreze împreună, decizia trebuie luată în unanimitate; în caz de divergență între administratori, vor decide asociații care reprezintă majoritatea absolută a capitalului social.
+
+(2) Pentru actele urgente, a căror neîndeplinire ar cauza o pagubă mare societății, poate decide un singur administrator în lipsa celorlalți, care se găsesc în imposibilitate, chiar momentană, de a lua parte la administrație.

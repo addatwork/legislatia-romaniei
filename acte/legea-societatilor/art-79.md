@@ -1,0 +1,11 @@
+---
+articol: 79
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 79
+
+(1) Asociatul care, într-o operațiune determinată, are, pe cont propriu sau pe contul altuia, interese contrare acelora ale societății, nu poate lua parte la nici o deliberare sau decizie privind această operațiune.
+
+(2) Asociatul care contravine dispozițiilor alin. (1) este răspunzător de daunele cauzate societății, dacă, fără votul său, nu s-ar fi obținut majoritatea cerută.

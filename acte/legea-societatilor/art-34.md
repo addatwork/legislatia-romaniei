@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 34
+
+Dreptul la acțiunea în daune se prescrie prin trecerea a 6 luni de la data publicării în Monitorul Oficial al României, Partea a IV-a, a hotărârii adunării generale a acționarilor care a decis dizolvarea anticipată.

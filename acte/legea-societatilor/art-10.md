@@ -1,0 +1,11 @@
+---
+articol: 10
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 10
+
+(1) Capitalul social al societății pe acțiuni și al societății în comandită pe acțiuni nu poate fi mai mic de 25.000.000 lei.
+
+(2) Numărul acționarilor în societatea pe acțiuni nu poate fi mai mic de 5.

@@ -1,0 +1,13 @@
+---
+articol: 13
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 13
+
+(1) În cazul în care, într-o societate cu răspundere limitată, părțile sociale sunt ale unei singure persoane, aceasta, în calitate de asociat unic, are drepturile și obligațiile ce revin, potrivit prezentei legi, adunării generale a asociaților.
+
+(2) Dacă asociatul unic este administrator, îi revin și obligațiile prevăzute de lege pentru această calitate.
+
+(3) În societatea care se înființează de către un asociat unic, valoarea aportului în natură va fi stabilită pe baza unei expertize de specialitate.

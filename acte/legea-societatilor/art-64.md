@@ -1,0 +1,9 @@
+---
+articol: 64
+titlu: ""
+cale: ["Titlul II", "Capitolul V"]
+---
+
+# Articolul 64
+
+Citarea părților în fața judecătorului delegat și comunicarea actelor sale se fac, de către oficiul registrului comerțului, prin poștă, cu scrisoare recomandată, atașându-se recipisa la dosar, sau prin agenți ai oficiului registrului comerțului, ori în condițiile Codului de procedură civilă.

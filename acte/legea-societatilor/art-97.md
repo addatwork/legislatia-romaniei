@@ -1,0 +1,9 @@
+---
+articol: 97
+titlu: ""
+cale: ["Titlul III", "Capitolul IV", "Secțiunea I"]
+---
+
+# Articolul 97
+
+În cazul în care nu a emis și nu a eliberat acțiuni în formă materială, societatea, din oficiu sau la cererea acționarilor, le va elibera câte un certificat de acționar cuprinzând datele prevăzute la art. 93 alin. (2) și (3) și, în plus, numărul, categoria și valoarea nominală a acțiunilor, proprietate a acționarului, poziția la care acesta este înscris în registrul acționarilor și, după caz, numărul de ordine al acțiunilor.

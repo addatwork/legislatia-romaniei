@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 42
+
+Filialele sunt societăți comerciale cu personalitate juridică și se înființează în una dintre formele de societate enumerate la art. 2 și în condițiile prevăzute pentru acea formă. Ele vor avea regimul juridic al formei de societate în care s-au constituit.

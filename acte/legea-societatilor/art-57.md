@@ -1,0 +1,9 @@
+---
+articol: 57
+titlu: ""
+cale: ["Titlul II", "Capitolul IV"]
+---
+
+# Articolul 57
+
+Nulitatea nu poate fi declarată în cazul în care cauza ei, invocată în cererea de anulare, a fost înlăturată înainte de a se pune concluzii în fond la tribunal.

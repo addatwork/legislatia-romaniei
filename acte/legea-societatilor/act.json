@@ -1,0 +1,177 @@
+{
+  "cod": "legea-societatilor",
+  "titlu": "Legea societăților (Legea nr. 31/1990)",
+  "in_vigoare_din": "2004-11-17",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/56732",
+  "articole": 294,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Constituirea societăților comerciale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Actul constitutiv al societății"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Formalități specifice pentru constituirea societății pe acțiuni prin subscripție publică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Înmatricularea societății"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Efectele încălcării cerințelor legale de constituire a societății"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Unele dispoziții procedurale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Funcționarea societăților comerciale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Societățile în nume colectiv"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Societățile în comandită simplă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Societățile pe acțiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea I",
+      "denumire": "Despre acțiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a II-a",
+      "denumire": "Despre adunările generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a III-a",
+      "denumire": "Despre administrația societății"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a IV-a",
+      "denumire": "Auditul financiar, auditul intern și cenzorii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a V-a",
+      "denumire": "Despre emiterea de obligațiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a VI-a",
+      "denumire": "Despre registrele societății și despre situațiile financiare anuale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Societățile în comandită pe acțiuni"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Societățile cu răspundere limitată"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Modificarea actului constitutiv"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Reducerea sau majorarea capitalului social"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Excluderea și retragerea asociaților"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Dizolvarea, fuziunea și divizarea societăților comerciale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dizolvarea societăților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Fuziunea și divizarea societăților"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VII",
+      "denumire": "Lichidarea societăților comerciale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Lichidarea societăților în nume colectiv, în comandită simplă sau cu răspundere limitată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Lichidarea societăților pe acțiuni și în comandită pe acțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VIII",
+      "denumire": "Infracțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IX",
+      "denumire": "Dispoziții finale și tranzitorii"
+    }
+  ]
+}

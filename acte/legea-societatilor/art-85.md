@@ -1,0 +1,11 @@
+---
+articol: 85
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 85
+
+(1) Asociații sunt obligați nelimitat și solidar pentru operațiunile îndeplinite în numele societății de persoanele care o reprezintă.
+
+(2) Hotărârea judecătorească obținută împotriva societății este opozabilă fiecărui asociat.

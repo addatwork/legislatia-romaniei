@@ -1,0 +1,11 @@
+---
+articol: 30
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 30
+
+(1) Fondatorii iau asupra lor consecințele actelor și ale cheltuielilor necesare constituirii societății, iar dacă, din orice cauză, aceasta nu se va constitui, ei nu se pot îndrepta împotriva acceptanților.
+
+(2) Fondatorii sunt obligați să predea administratorilor documentele și corespondența referitoare la constituirea societății.

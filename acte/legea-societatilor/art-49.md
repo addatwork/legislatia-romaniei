@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Titlul II", "Capitolul IV"]
+---
+
+# Articolul 49
+
+Fondatorii, reprezentanții societății, precum și primii membri ai organelor de conducere, de administrare și de control ale societății răspund nelimitat și solidar pentru prejudiciul cauzat prin neregularitățile la care se referă art. 46-48.
