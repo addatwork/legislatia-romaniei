@@ -8,7 +8,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 (1) Angajatorii care încadrează în muncă pe perioadă nedeterminată șomeri în vârstă de peste 45 de ani sau șomeri întreținători unici de familie primesc lunar, pe o perioadă de 12 luni, pentru fiecare persoană angajată din aceste categorii, o sumă egală cu un salariu de bază minim brut pe țară în vigoare, cu obligația menținerii raporturilor de muncă sau de serviciu cel puțin 2 ani.
 
-(2) De facilitățile prevăzute la alin. (1) beneficiază și angajatorii care au sub 100 de angajați și încadrează în muncă pe durată nedeterminată persoane cu handicap, cu obligația menținerii raporturilor de muncă sau de serviciu cel puțin 2 ani.
+(2) De facilitățile prevăzute la alin. (1) beneficiază și angajatorii care, în raport cu numărul de angajați, nu au obligația, potrivit legii, de a încadra în muncă persoane cu handicap, dacă încadrează în muncă pe durată nedeterminată persoane cu handicap și le mențin raporturile de muncă sau de serviciu cel puțin 2 ani.
 
 (3) Subvenționarea locurilor de muncă vacante pentru încadrarea în muncă, în condițiile alin. (2), a persoanelor cu handicap nu poate depăși 60% din costurile salariale ale angajatorului, pe o perioadă de un an de la angajare, aferente persoanelor cu handicap încadrate în muncă.
 
