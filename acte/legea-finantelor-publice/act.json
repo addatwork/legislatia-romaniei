@@ -1,11 +1,15 @@
 {
   "cod": "legea-finantelor-publice",
   "titlu": "Legea finanțelor publice (Legea nr. 500/2002)",
-  "in_vigoare_din": "2003-01-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2003-07-14",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 597 din 13 august 2002",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/37954",
+  "act_modificator": {
+    "titlu": "Legea nr. 314/2003",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 506 din 14 iulie 2003",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/44937"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/47764",
   "articole": 80,
   "cuprins": [
     {
