@@ -1,29 +1,19 @@
 ---
 articol: 35
 titlu: ""
-cale: ["Capitolul VI"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 35
 
-Constituie contravenții la prevederile prezentei legi următoarele fapte, dacă nu sunt săvârșite în astfel de condiții încât, potrivit legii, să fie considerate infracțiuni:
+(1) Pentru asigurarea informațiilor destinate sistemului instituțional al statului, un exemplar al situațiilor financiare anuale se depune la direcția generală a finanțelor publice județeană, respectiv a municipiului București, sau, după caz, la Direcția generală de administrare a marilor contribuabili, astfel:
 
-1. deținerea, cu orice titlu, de bunuri materiale, titluri de valoare, numerar și alte drepturi și obligații, precum și efectuarea de operațiuni economice, fără să fie înregistrate în contabilitate;
+a) persoanele prevăzute la art. 28 alin. (3), în termen de 150 de zile de la încheierea exercițiului financiar;
 
-2. nerespectarea reglementărilor emise de Ministerul Finanțelor Publice cu privire la:
+b) persoanele prevăzute la art. 28 alin. (4) și (6), în termen de 120 de zile de la încheierea exercițiului financiar;
 
-a) utilizarea și ținerea registrelor de contabilitate;
+c) persoanele care, de la constituire, nu au desfășurat activitate vor depune o declarație în acest sens, în termen de 60 de zile de la încheierea exercițiului financiar. Prevederile prezentului alineat se aplică până la data de 31 decembrie 2006, inclusiv pentru situațiile financiare aferente exercițiului financiar al anului 2006.
 
-b) întocmirea și utilizarea documentelor justificative și contabile pentru toate operațiunile efectuate, înregistrarea în contabilitate a acestora în perioada la care se referă, păstrarea și arhivarea acestora, precum și reconstituirea documentelor pierdute, sustrase sau distruse;
+(2) Instituțiile publice și celelalte persoane juridice, ai căror conducători au calitatea de ordonator de credite, depun un exemplar din situațiile financiare trimestriale și anuale la organul ierarhic superior, la termenele stabilite de acesta.
 
-c) efectuarea inventarierii;
-
-d) întocmirea și auditarea situațiilor financiare anuale;
-
-e) întocmirea și depunerea situațiilor financiare periodice stabilite de Ministerul Finanțelor Publice;
-
-f) nedepunerea declarației din care să rezulte ca persoanele prevăzute la art. 1 nu au desfășurat activitate;
-
-g) publicarea situațiilor financiare anuale, potrivit legii.
-
-3. prezentarea de situații financiare care conțin date eronate sau necorelate, inclusiv cu privire la identificarea persoanei raportoare.
+(3) Ministerele, celelalte organe de specialitate ale administației publice centrale, alte autorități publice, instituțiile publice autonome și unitățile administrativ-teritoriale, ai căror conducători au calitatea de ordonator principal de credite, depun la Ministerul Finanțelor Publice un exemplar din situațiile financiare trimestriale și anuale, potrivit normelor și la termenele stabilite de acesta.

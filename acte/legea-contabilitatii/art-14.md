@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 14
 
-Valoarea acțiunilor emise sau a altor titluri, precum și vărsămintele efectuate în contul capitalului subscris se reflectă distinct în contabilitate.
+Creanțele și datoriile se înregistrează în contabilitate la valoarea nominală.

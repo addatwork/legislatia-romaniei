@@ -1,0 +1,9 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 46
+
+Prezenta lege intră în vigoare la data de 1 ianuarie 1992.

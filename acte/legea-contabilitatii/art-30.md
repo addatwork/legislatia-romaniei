@@ -1,21 +1,15 @@
 ---
 articol: 30
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 30
 
-(1) Contabilitatea Trezoreriei Statului se organizează și funcționează pe principiul execuției de casă și asigură înregistrarea operațiunilor de încasări și plăți în conturi de venituri și cheltuieli deschise pe bugete, ordonatori de credite și subdiviziunile clasificației bugetare stabilite de Ministerul Finanțelor Publice.
+Situațiile financiare anuale vor fi însoțite de o declarație scrisă a persoanelor prevăzute la art. 10 alin. (1) prin care își asumă răspunderea pentru întocmirea situațiilor financiare anuale și confirmă că:
 
-(2) În contabilitatea Trezoreriei Statului se deschid, pe seama ordonatorilor de credite, conturi distincte pentru creditele deschise și repartizate și pentru cheltuielile efectuate din bugetul de stat, bugetul asigurărilor sociale de stat, bugetul Fondului național unic de asigurări sociale de sănătate, bugetul asigurărilor pentru șomaj, bugetele locale, precum și conturi de disponibilități din care se pot efectua plăți.
+a) politicile contabile utilizate la întocmirea situațiilor financiare anuale sunt în conformitate cu reglementările contabile aplicabile;
 
-(3) Contabilitatea Trezoreriei Statului asigură informații cu privire la derularea execuției bugetare în condiții de echilibru financiar, aprobată anual prin lege pentru fiecare buget, precum și în limita disponibilităților aflate în conturi.
+b) situațiile financiare anuale oferă o imagine fidelă a poziției financiare, performanței financiare și a celorlalte informații referitoare la activitatea desfășurată;
 
-(4) În contabilitatea Trezoreriei Statului se reflectă, în conturi distincte, împrumuturile de stat interne și externe primite pentru finanțarea deficitelor bugetare, precum și pentru alte acțiuni prevăzute de lege, plasamentele financiare efectuate din contul curent general al Trezoreriei Statului, precum și depozitele atrase de la instituțiile financiare și de la persoane fizice.
-
-(5) Contabilitatea Trezoreriei Statului se organizează în cadrul Ministerului Finanțelor Publice și al unităților sale subordonate și cuprinde operațiunile privind execuția de casă a bugetului de stat, bugetului asigurărilor sociale de stat, bugetului Fondului național unic de asigurări sociale de sănătate, bugetului asigurărilor pentru șomaj și bugetelor locale, gestiunea datoriei publice interne și externe, precum și alte operațiuni financiare efectuate în contul organelor administrației publice centrale și locale.
-
-(6) Organizarea și conducerea contabilității Trezoreriei Statului se efectuează potrivit normelor emise de Ministerul Finanțelor Publice.
-
-(7) Ministerele, celelalte organe de specialitate ale administrației publice centrale, alte autorități publice, instituțiile publice autonome, precum și instituțiile din subordinea acestora, ai căror conducători au calitatea de ordonator de credite, organizează și conduc contabilitatea drepturilor constatate și a veniturilor încasate, precum și a angajamentelor și a plăților efectuate, potrivit bugetului aprobat.
+c) persoana juridică își desfășoară activitatea în condiții de continuitate.
