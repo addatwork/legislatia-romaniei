@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 29
+
+(1) Copilul are dreptul să depună singur plângeri referitoare la încălcarea drepturilor sale fundamentale.
+
+(2) Copilul este informat asupra drepturilor sale, precum și asupra modalităților de exercitare a acestora.

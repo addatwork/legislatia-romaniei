@@ -1,0 +1,11 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea a 3-a"]
+---
+
+# Articolul 89
+
+(1) Prin abuz asupra copilului se înțelege orice acțiune voluntară a unei persoane care se află într-o relație de răspundere, încredere sau de autoritate față de acesta, prin care este periclitată viața, dezvoltarea fizică, mentală, spirituală, morală sau socială, integritatea corporală, sănătatea fizică sau psihică a copilului.
+
+(2) Prin neglijarea copilului se înțelege omisiunea, voluntară sau involuntară, a unei persoane care are responsabilitatea creșterii, îngrijirii sau educării copilului de a lua orice măsură subordonată acestei responsabilități, fapt care pune în pericol viața, dezvoltarea fizică, mentală, spirituală, morală sau socială, integritatea corporală, sănătatea fizică sau psihică a copilului.

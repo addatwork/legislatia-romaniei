@@ -1,0 +1,9 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 57
+
+Părinții, precum și copilul care a împlinit vârsta de 14 ani au dreptul să atace în instanță măsurile de protecție specială instituite de prezenta lege, beneficiind de asistență juridică gratuită, în condițiile legii.

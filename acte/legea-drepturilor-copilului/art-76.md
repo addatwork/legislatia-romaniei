@@ -1,0 +1,11 @@
+---
+articol: 76
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 76
+
+(1) Copiii afectați de conflicte armate beneficiază de protecție și asistență în condițiile prezentei legi.
+
+(2) În caz de conflicte armate, instituțiile statului iau măsurile necesare pentru dezvoltarea de mecanisme speciale menite să asigure monitorizarea măsurilor adoptate pentru protejarea drepturilor copilului.

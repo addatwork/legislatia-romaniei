@@ -1,0 +1,13 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 30
+
+(1) Copilul are dreptul să crească alături de părinții săi.
+
+(2) Părinții au obligația să asigure copilului, de o manieră corespunzătoare capacităților în continuă dezvoltare ale copilului, orientarea și sfaturile necesare exercitării corespunzătoare a drepturilor prevăzute în prezenta lege.
+
+(3) Părinții copilului au dreptul să primească informațiile și asistența de specialitate necesare în vederea îngrijirii, creșterii și educării acestuia.

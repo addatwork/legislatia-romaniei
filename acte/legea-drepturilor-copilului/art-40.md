@@ -1,0 +1,11 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 40
+
+(1) Tutela se instituie în situația în care ambii părinți sunt decedați, necunoscuți, decăzuți din exercițiul drepturilor părintești sau li s-a aplicat pedeapsa interzicerii drepturilor părintești, puși sub interdicție, declarați judecătorește morți sau dispăruți, precum și în cazul în care, la încetarea adopției, instanța judecătorească hotărăște că este în interesul copilului instituirea unei tutele.
+
+(2) Tutela se instituie conform legii de către instanța judecătorească în a cărei circumscripție teritorială domiciliază sau a fost găsit copilul.

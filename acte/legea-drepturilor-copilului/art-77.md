@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 77
+
+Nici un copil nu va fi folosit ca spion, călăuză sau curier în timpul conflictelor armate.

@@ -1,0 +1,9 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 50
+
+Protecția specială a copilului reprezintă ansamblul măsurilor, prestațiilor și serviciilor destinate îngrijirii și dezvoltării copilului lipsit, temporar sau definitiv, de ocrotirea părinților săi sau a celui care, în vederea protejării intereselor sale, nu poate fi lăsat în grija acestora.

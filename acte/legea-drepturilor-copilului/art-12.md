@@ -1,0 +1,11 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 12
+
+(1) În situația copilului găsit, precum și a celui părăsit de părinți în alte unități sanitare, a cărui naștere nu a fost înregistrată, obligația de a realiza demersurile prevăzute de lege pentru înregistrarea nașterii copilului revine serviciului public de asistență socială în a cărui rază administrativ-teritorială a fost găsit sau părăsit copilul.
+
+(2) Expertiza medico-legală necesară pentru înregistrarea nașterii copilului este gratuită.

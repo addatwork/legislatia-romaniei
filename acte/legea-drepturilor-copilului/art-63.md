@@ -1,0 +1,9 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 63
+
+Comisia pentru protecția copilului sau, după caz, instanța care a dispus plasamentul copilului va stabili, dacă este cazul, și cuantumul contribuției lunare a părinților la întreținerea acestuia, în condițiile stabilite de Codul familiei. Sumele astfel încasate se constituie venit la bugetul județului, respectiv la cel al sectorului municipiului București de unde provine copilul.

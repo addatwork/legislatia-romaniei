@@ -1,0 +1,9 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 21
+
+În vederea aplicării prevederilor art. 19 și 20 se încheie tratatele necesare cu statele sau cu autoritățile statelor vizate, pe baza propunerilor Autorității Naționale pentru Protecția Drepturilor Copilului și ale Ministerului Afacerilor Externe, precum și a altor instituții interesate.

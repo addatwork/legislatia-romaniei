@@ -1,0 +1,11 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 67
+
+(1) Măsura de supraveghere specializată se dispune în condițiile prezentei legi față de copilul care a săvârșit o faptă penală și care nu răspunde penal.
+
+(2) În cazul în care există acordul părinților sau al reprezentantului legal, măsura supravegherii specializate se dispune de către comisia pentru protecția copilului, iar, în lipsa acestui acord, de către instanța judecătorească.

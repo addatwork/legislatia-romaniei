@@ -1,0 +1,9 @@
+---
+articol: 97
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea a 3-a"]
+---
+
+# Articolul 97
+
+În instituțiile publice sau private, precum și în serviciile de tip rezidențial, publice sau private, care asigură protecția, creșterea, îngrijirea sau educarea copiilor, este interzisă angajarea persoanei împotriva căreia a fost pronunțată o hotărâre judecătorească definitivă și irevocabilă pentru săvârșirea, cu intenție, a unei infracțiuni.
