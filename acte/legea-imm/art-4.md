@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 a) până la 9 salariați - microîntreprinderi;
 
-b) între 10 și 40 de salariați - întreprinderi mici;
+b) între 10 și 49 de salariați - întreprinderi mici;
 
 c) între 50 și 249 de salariați - întreprinderi mijlocii.
 
