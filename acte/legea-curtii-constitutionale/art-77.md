@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 77
+
+Autoritățile publice, instituțiile, regiile autonome, societățile comerciale și orice alte organizații sunt obligate să comunice informațiile, documentele și actele pe care le dețin, cerute de Curtea Constituțională pentru realizarea atribuțiilor sale.

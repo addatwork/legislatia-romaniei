@@ -1,11 +1,11 @@
 ---
 articol: 10
 titlu: ""
-cale: ["Capitolul II"]
+cale: ["Capitolul III", "Secțiunea 1"]
 ---
 
 # Articolul 10
 
-(1) În caz de vacanta a funcției, se alege un președinte până la încheierea perioadei de 3 ani prevăzute la art. 9 alin. (1).
+(1) Curtea Constituțională poate fi sesizată în cazurile expres prevăzute de art. 146 din Constituție, republicată, sau de legea sa organică.
 
-(2) Alegerea are loc în termen de 5 zile de la constatarea vacanței, potrivit procedurii prevăzute la art. 9 alin. (2).
+(2) Sesizările trebuie făcute în formă scrisă și motivate.

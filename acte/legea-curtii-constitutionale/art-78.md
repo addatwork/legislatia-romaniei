@@ -1,0 +1,9 @@
+---
+articol: 78
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 78
+
+Pentru anul 1992, sumele necesare funcționării Curții Constituționale se asigură de Guvern, din rezerva bugetară aflată la dispoziția acestuia.

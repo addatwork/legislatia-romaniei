@@ -6,8 +6,8 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 28
 
-(1) Curtea Constituțională decide asupra contestațiilor care au ca obiect constituționalitatea unui partid politic.
+(1) Dezbaterea are loc în plenul Curții Constituționale, pe baza sesizării și a punctelor de vedere primite.
 
-(2) Contestația privind constituționalitatea unui partid politic poate fi formulată de președintele uneia dintre Camerele Parlamentului sau de Guvern. Președintele Camerei poate formula contestația numai pe baza unei hotărâri adoptate de Cameră cu votul majorității membrilor săi.
+(2) Decizia se pronunță cu votul majorității judecătorilor Curții și se aduce la cunoștință Camerei al cărei regulament a fost dezbătut.
 
-(3) Contestația trebuie motivată și va fi însoțită de dovezile pe care se întemeiază.
+(3) Dacă prin decizie se constată neconstituționalitatea unor dispoziții ale regulamentului, Camera sesizată va reexamina, în termen de 45 de zile, aceste dispoziții, pentru punerea lor de acord cu prevederile Constituției. Pe durata acestui termen, dispozițiile din regulament declarate neconstituționale sunt suspendate. La expirarea termenului de 45 de zile, dispozițiile regulamentare declarate neconstituționale își încetează efectele juridice.

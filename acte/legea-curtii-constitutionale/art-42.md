@@ -1,13 +1,13 @@
 ---
 articol: 42
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 42
 
-(1) Judecătorii Curții Constituționale nu pot fi arestați sau trimiși în judecata penală ori contravențională decât cu aprobarea Biroului permanent al Camerei Deputaților, al Senatului sau a Președintelui României, după caz, și la cererea procurorului general al Parchetului de pe lângă Curtea Suprema de Justiție.
+(1) Curtea Constituțională dă aviz consultativ pentru propunerea de suspendare din funcție a Președintelui României.
 
-(2) Competența de judecată, pentru infracțiunile săvârșite de judecătorii Curții Constituționale, aparțin Curții Supreme de Justiție, Secția penală.
+(2) Propunerea de suspendare din funcție a Președintelui României împreună cu dovezile pe care se întemeiază se trimit în copie Curții Constituționale, de președintele care a condus ședința comună a celor două Camere.
 
-(3) De la data trimiterii în judecată penală, judecătorul Curții Constituționale este suspendat de drept din funcția sa. În caz de condamnare definitivă, el este exclus de drept, iar în caz de achitare, suspendarea încetează.
+(3) Președintele Curții Constituționale, primind cererea, va desemna judecătorul-raportor.

@@ -1,21 +1,15 @@
 ---
 articol: 40
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 40
 
-Judecătorii Curții Constituționale sunt obligați:
+(1) Pentru soluționarea contestației, președintele Curții Constituționale va desemna judecătorul-raportor, care este obligat să o comunice, împreună cu actele doveditoare, partidului politic la care se referă contestația, precizându-i data până la care poate depune un memoriu în apărare, însoțit de dovezile corespunzătoare.
 
-a) să-și îndeplinească funcția încredințată cu imparțialitate și în respectul Constituției;
+(2) Contestația se judecă, pe baza raportului prezentat de judecătorul desemnat în acest scop și a probelor administrate, cu citarea contestatorului, a partidului politic a cărui constituționalitate este contestată și a Ministerului Public.
 
-b) să păstreze secretul deliberărilor și al voturilor și să nu ia poziție publică sau să dea consultații în probleme de competența Curții Constituționale;
+(3) Camera Parlamentului care a depus contestația poate fi reprezentată de persoana desemnată de aceasta, iar Guvernul, de Ministerul Justiției. Partidul politic poate fi reprezentat și prin avocat cu drept de a pleda în fața Înaltei Curți de Casație și Justiție.
 
-c) în adoptarea actelor Curții Constituționale să-și exprime votul afirmativ sau negativ, abținerea de la vot nefiind permisă;
-
-d) să comunice președintelui Curții Constituționale orice activitate care ar putea atrage incompatibilitatea cu mandatul pe care îl exercită;
-
-e) să nu permită folosirea funcției pe care o îndeplinesc în scop de reclamă comercială sau propagandă de orice fel;
-
-f) să se abțină de la orice activitate sau manifestări contrare independenței și demnității funcției lor.
+(4) Decizia Curții nu este supusă căilor de atac.

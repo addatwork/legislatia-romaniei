@@ -1,21 +1,39 @@
 ---
 articol: 11
 titlu: ""
-cale: ["Capitolul II"]
+cale: ["Capitolul III", "Secțiunea 1"]
 ---
 
 # Articolul 11
 
-(1) Președintele Curții Constituționale are următoarele atribuții:
+(1) Curtea Constituțională pronunță decizii, hotărâri și emite avize, după cum urmează:
 
-a) coordonează activitatea Curții Constituționale și repartizează cauzele spre rezolvare;
+A. Decizii, în cazurile în care:
 
-b) convoacă și prezidează ședințele în plen ale Curții Constituționale;
+a) se pronunță asupra constituționalității legilor, înainte de promulgarea acestora, la sesizarea Președintelui României, a unuia dintre președinții celor două Camere, a Guvernului, a Înaltei Curți de Casație și Justiție, a Avocatului Poporului, a unui număr de cel puțin 50 de deputați sau de cel puțin 25 de senatori, precum și, din oficiu, asupra inițiativelor de revizuire a Constituției;
 
-c) reprezintă Curtea Constituțională în fața autorităților publice și a altor organizații, române sau străine;
+b) se pronunță asupra constituționalității tratatelor sau altor acorduri internaționale, înainte de ratificarea acestora de Parlament, la sesizarea unuia dintre președinții celor două Camere, a unui număr de cel puțin 50 de deputați sau de cel puțin 25 de senatori;
 
-d) constata cazurile de încetare a mandatului judecătorilor, prevăzute în prezenta lege, și sesizează autoritățile publice care i-au numit, pentru ocuparea postului devenit vacant;
+c) se pronunță asupra constituționalității regulamentelor Parlamentului, la sesizarea unuia dintre președinții celor două Camere, a unui grup parlamentar sau a unui număr de cel puțin 50 de deputați sau de cel puțin 25 de senatori;
 
-e) îndeplinește alte atribuții prevăzute de lege sau de Regulamentul de organizare și funcționare a Curții Constituționale.
+d) hotărăște asupra excepțiilor de neconstituționalitate privind legile și ordonanțele, ridicate în fața instanțelor judecătorești sau de arbitraj comercial, precum și a celor ridicate direct de Avocatul Poporului;
 
-(2) Președintele supraveghează activitatea de ordonator de credite a secretarului general al Curții Constituționale.
+e) soluționează conflictele juridice de natură constituțională dintre autoritățile publice, la cererea Președintelui României, a unuia dintre președinții celor două Camere, a primului-ministru sau a președintelui Consiliului Superior al Magistraturii;
+
+f) hotărăște asupra contestațiilor care au ca obiect constituționalitatea unui partid politic.
+
+B. Hotărâri, în cazurile în care:
+
+a) veghează la respectarea procedurii pentru alegerea Președintelui României și confirmă rezultatele sufragiului;
+
+b) constată existența împrejurărilor care justifică interimatul în exercitarea funcției de Președinte al României și comunică cele constatate Parlamentului și Guvernului;
+
+c) veghează la respectarea procedurii pentru organizarea și desfășurarea referendumului și confirmă rezultatele acestuia;
+
+d) verifică îndeplinirea condițiilor pentru exercitarea inițiativei legislative de către cetățeni.
+
+C. Avize consultative pentru propunerea de suspendare din funcție a Președintelui României.
+
+(2) Deciziile și hotărârile se pronunță în numele legii.
+
+(3) Deciziile, hotărârile și avizele Curții Constituționale se publică în Monitorul Oficial al României, Partea I. Deciziile și hotărârile Curții Constituționale sunt general obligatorii și au putere numai pentru viitor.

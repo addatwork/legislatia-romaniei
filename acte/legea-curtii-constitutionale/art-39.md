@@ -1,13 +1,13 @@
 ---
 articol: 39
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 39
 
-(1) Judecătorii Curții Constituționale vor depune, în fața Președintelui României și a președinților celor două Camere ale Parlamentului, următorul jurământ:
+(1) Curtea Constituțională decide asupra contestațiilor care au ca obiect constituționalitatea unui partid politic.
 
-"Jur să respect și să apăr Constituția, îndeplinindu-mi cu bună-credință și fără părtinire obligațiile de judecător al Curții Constituționale. Așa să-mi ajute Dumnezeu!"
+(2) Contestația privind constituționalitatea unui partid politic poate fi formulată de președintele uneia dintre Camerele Parlamentului sau de Guvern. Președintele Camerei poate formula contestația numai pe baza unei hotărâri adoptate de Cameră cu votul majorității membrilor săi.
 
-(2) Jurământul se depune individual. Judecătorii Curții își vor exercita funcția de la data depunerii jurământului.
+(3) Contestația trebuie motivată și va fi însoțită de dovezile pe care se întemeiază.

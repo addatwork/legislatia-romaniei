@@ -1,12 +1,12 @@
 {
   "cod": "legea-curtii-constitutionale",
   "titlu": "Legea Curții Constituționale (Legea nr. 47/1992)",
-  "in_vigoare_din": "1997-08-07",
+  "in_vigoare_din": "2004-07-16",
   "forma": "republicată, cu textele renumerotate",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 187 din 7 august 1997",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 643 din 16 iulie 2004",
   "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/2250",
-  "articole": 54,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/53577",
+  "articole": 78,
   "cuprins": [
     {
       "nivel": 0,
@@ -34,24 +34,29 @@
       "denumire": "Procedura jurisdicțională 1. Controlul constituționalității legilor înainte de promulgare"
     },
     {
-      "nivel": 1,
-      "eticheta": "Secțiunea a 3-a",
-      "denumire": "Alte dispoziții"
-    },
-    {
       "nivel": 0,
       "eticheta": "Capitolul IV",
-      "denumire": "Judecătorii Curții Constituționale"
+      "denumire": "Plenul Curții Constituționale"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul V",
-      "denumire": "Personalul de specialitate și administrativ"
+      "denumire": "Reguli procedurale specifice activității Curții Constituționale"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VI",
-      "denumire": "Sancțiuni, dispoziții finale și tranzitorii"
+      "denumire": "Statutul judecătorilor Curții Constituționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Personalul Curții Constituționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Dispoziții tranzitorii și finale"
     }
   ]
 }

@@ -1,9 +1,9 @@
 ---
 articol: 54
 titlu: ""
-cale: ["Capitolul VI"]
+cale: ["Capitolul V"]
 ---
 
 # Articolul 54
 
-Pentru anul 1992, sumele necesare funcționării Curții Constituționale se asigură de Guvern, din rezerva bugetară aflată la dispoziția acestuia.
+În timpul ședințelor publice, judecătorii, magistrații-asistenți, procurorii și avocații poartă robă.

@@ -1,0 +1,9 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 70
+
+Președintele Curții Constituționale este egal în grad cu președintele Înaltei Curți de Casație și Justiție, iar judecătorii Curții Constituționale, cu vicepreședintele Înaltei Curți de Casație și Justiție, beneficiind de indemnizație egală cu a acestora, majorată cu 15%, precum și de celelalte drepturi.

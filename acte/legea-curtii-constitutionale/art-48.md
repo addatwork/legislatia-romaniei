@@ -1,17 +1,15 @@
 ---
 articol: 48
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 48
 
-(1) Secretariatul Curții Constituționale este condus de un secretar general, asimilat funcției de secretar de stat, numit și revocat de plenul Curții dintre juristii cu o vechime în activitatea juridică de cel puțin 10 ani și activitate meritorie.
+Curtea Constituțională, din oficiu sau pe baza sesizării președintelui Camerei Parlamentului la care s-a înregistrat inițiativa legislativă a cetățenilor, se pronunță asupra:
 
-(2) Nomenclatorul funcțiilor Secretariatului Curții și numărul de personal de specialitate și administrativ se aproba de plenul Curții. În cadrul secretariatului funcționează un compartiment de documentare, cercetare și informatica și alte compartimente necesare activității Curții.
+a) caracterului constituțional al propunerii legislative ce face obiectul inițiativei cetățenilor;
 
-(3) Secretarul general își desfășoară activitatea sub supravegherea președintelui Curții Constituționale. El asigura pregătirea, organizarea și coordonarea lucrărilor Curții și este ordonator de credite, în condițiile art. 11 alin. (2).
+b) îndeplinirii condițiilor referitoare la publicarea acestei propuneri și dacă listele de susținători sunt atestate de către primarii unităților administrativ-teritoriale ori de către împuterniciții acestora;
 
-(4) Atribuțiile secretarului general și cele ale personalului Secretariatului Curții Constituționale se stabilesc prin Regulamentul de organizare și funcționare a Curții.
-
-(5) Salarizarea personalului Secretariatului Curții se face potrivit legii privitoare la salarizarea personalului Curții Supreme de Justiție.
+c) întrunirii numărului minim de susținători pentru promovarea inițiativei, prevăzut la art. 74 alin. (1) sau, după caz, la art. 150 alin. (1) din Constituție, republicată, precum și asupra respectării dispersiei teritoriale în județe și în municipiul București, prevăzută de aceleași articole.

@@ -1,11 +1,11 @@
 ---
 articol: 37
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 37
 
-(1) Judecătorii Curții Constituționale trebuie să aibă pregătire juridică superioară, înaltă competența profesională și o vechime de cel puțin 18 ani în activitatea juridică sau în învățământul juridic superior.
+(1) Curtea Constituțională veghează la respectarea procedurii pentru alegerea Președintelui României și confirmă rezultatele sufragiului.
 
-(2) Funcția de judecător este incompatibilă cu oricare alta funcție publică sau privată, cu excepția funcțiilor didactice din învățământul juridic superior.
+(2) Rezultatul alegerilor pentru funcția de Președinte al României este validat de Curtea Constituțională.

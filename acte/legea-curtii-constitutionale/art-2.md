@@ -6,8 +6,8 @@ cale: ["Capitolul I"]
 
 # Articolul 2
 
-(1) Curtea Constituțională asigura controlul constituționalității legilor, a regulamentelor Parlamentului și a ordonanțelor Guvernului.
+(1) Curtea Constituțională asigură controlul constituționalității legilor, a tratatelor internaționale, a regulamentelor Parlamentului și a ordonanțelor Guvernului.
 
-(2) Sunt neconstituționale prevederile actelor normative prevăzute la alin. (1), care încalcă dispozițiile sau principiile Constituției.
+(2) Sunt neconstituționale prevederile actelor prevăzute la alin. (1), care încalcă dispozițiile sau principiile Constituției.
 
-(3) În exercitarea controlului, Curtea Constituțională se pronunța numai asupra problemelor de drept, fără a putea modifica sau completa prevederea legală supusă controlului. De asemenea, Curtea Constituțională nu se poate pronunța asupra modului de interpretare și aplicare a legii, ci numai asupra înțelesului sau contrar Constituției.
+(3) Curtea Constituțională se pronunță numai asupra constituționalității actelor cu privire la care a fost sesizată, fără a putea modifica sau completa prevederile supuse controlului.

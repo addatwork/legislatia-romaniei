@@ -6,6 +6,8 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 12
 
-(1) Curtea Constituțională poate fi sesizată pentru cazurile expres și limitativ prevăzute de art. 144 din Constituție și în condițiile stabilite potrivit prezentei legi.
+(1) Ședințele de judecată sunt publice, în afară de cazul în care, din motive întemeiate, Curtea hotărăște altfel.
 
-(2) Sesizările trebuie făcute în formă scrisă și motivate.
+(2) Părțile au acces la lucrările dosarului.
+
+(3) Actele și lucrările Curții Constituționale, pe baza cărora aceasta pronunță deciziile și hotărârile ori emite avizele prevăzute la art. 11, nu sunt destinate publicității.

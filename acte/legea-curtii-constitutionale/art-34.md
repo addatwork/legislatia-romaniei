@@ -6,4 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 34
 
-Cererea pentru constatarea existenței împrejurărilor care justifica interimatul funcției de Președinte al României va fi însoțită de dovezile necesare, iar constatarea acestor împrejurări se face de plenul Curții Constituționale, cu votul majorității judecătorilor.
+(1) Curtea Constituțională soluționează conflictele juridice de natură constituțională dintre autoritățile publice, la cererea Președintelui României, a unuia dintre președinții celor două Camere, a primului-ministru sau a președintelui Consiliului Superior al Magistraturii.
+
+(2) Cererea de soluționare a conflictului va menționa autoritățile publice aflate în conflict, textele legale asupra cărora poartă conflictul, prezentarea poziției părților și opinia autorului cererii.

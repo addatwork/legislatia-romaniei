@@ -1,0 +1,9 @@
+---
+articol: 65
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 65
+
+Stabilirea abaterilor disciplinare ale judecătorilor, a sancțiunilor și a modului de aplicare a acestora este de competența exclusivă a Plenului Curții Constituționale.

@@ -1,0 +1,11 @@
+---
+articol: 75
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 75
+
+(1) Curtea Constituțională are un buget propriu, care face parte integrantă din bugetul de stat.
+
+(2) Proiectul de buget se aprobă de către Plenul Curții Constituționale și se înaintează Guvernului pentru a fi inclus distinct în proiectul bugetului de stat supus legiferării.

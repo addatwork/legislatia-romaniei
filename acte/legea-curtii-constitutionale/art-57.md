@@ -1,0 +1,9 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 57
+
+În cazul în care Curtea Constituțională rămâne în pronunțare, președintele anunță ziua stabilită pentru aceasta. Amânarea pronunțării nu va depăși, de regulă, 30 de zile. În condica de ședință se va trece în momentul pronunțării și termenul la care au avut loc dezbaterile.

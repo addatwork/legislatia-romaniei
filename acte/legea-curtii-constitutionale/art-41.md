@@ -1,9 +1,11 @@
 ---
 articol: 41
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 41
 
-Stabilirea abaterilor disciplinare ale judecătorilor, a sancțiunilor și a modului de aplicare a acestora este de competența exclusivă a Plenului Curții Constituționale.
+(1) Partidele politice pot fi declarate neconstituționale în cazurile prevăzute de art. 40 alin. (2) din Constituție, republicată.
+
+(2) Decizia de admitere a contestației se comunică Tribunalului București în vederea radierii partidului politic neconstituțional din Registrul partidelor politice.
