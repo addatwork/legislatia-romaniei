@@ -22,10 +22,22 @@ f) inhalanți chimici toxici - substanțele stabilite ca atare prin ordin al min
 
 g) consum ilicit de droguri - consumul de droguri aflate sub control național, fără prescripție medicală;
 
-h) toxicoman - persoana care se afla în stare de dependenta fizica și/sau psihică cauzată de consumul de droguri, constatată de una dintre unitățile sanitare stabilite în acest sens de Ministerul Sănătății;
+h) consumator - persoana care își administrează sau permite să i se administreze droguri, în mod ilicit, prin înghițire, fumat, injectare, prizare, inhalare sau alte căi prin care drogul poate ajunge în organism;
 
-i) cura de dezintoxicare și supravegherea medicală - măsurile ce pot fi luate pentru înlăturarea dependentei fizice și/sau psihice față de droguri;
+h^1) consumator dependent - consumatorul care, ca urmare a administrării drogului în mod repetat și sub necesitate ori nevoie, prezintă consecințe fizice și psihice conform criteriilor medicale și sociale;
+
+h^2) program integrat de asistența a consumatorilor și a consumatorilor dependenti de droguri - totalitatea serviciilor de sănătate și a serviciilor de asistența psihologică și socială asigurate în mod integrat și coordonat persoanelor consumatoare de droguri, prin unitățile medicale, psihologice și sociale, publice, private și mixte;
+
+h^3) circuit integrat de asistența a consumatorilor și a consumatorilor dependenti de droguri - totalitatea programelor integrate de asistența asigurate consumatorilor și consumatorilor dependenti în vederea ameliorării stării de sănătate în sensul bunăstării fizice, psihice și sociale a individului.
+
+i) program terapeutic - totalitatea serviciilor și a măsurilor medicale și psihologice integrate, individualizate prin evaluare, planificare, monitorizare și adaptare continua pentru fiecare consumator dependent, în vederea întreruperii consumului, a înlăturării dependentei psihice și/sau fizice și/sau a reducerii riscurilor asociate consumului;
 
 j) livrarea supravegheată - metoda folosită de instituțiile sau organele legal abilitate, cu autorizarea și sub controlul procurorului, care constă în permiterea trecerii sau circulației pe teritoriul țării de droguri ori precursori, suspecți de a fi expediati ilegal, sau de substanțe care au înlocuit drogurile ori precursorii, în scopul descoperirii activităților infracționale și al identificării persoanelor implicate în aceste activități;
 
-k) investigatori acoperiți - politisti special desemnați să efectueze, cu autorizarea procurorului, investigații în vederea strangerii datelor privind existenta infracțiunii și identificarea faptuitorilor și acte premergătoare, sub o alta identitate decât cea reală, atribuită pentru o perioadă determinata.
+k) investigatori acoperiți - polițiștii special desemnați să efectueze, cu autorizarea procurorului, activități specifice, în vederea strangerii datelor privind existenta infracțiunii și identificarea faptuitorilor, și acte premergătoare, sub o alta identitate decât cea reală, atribuită pentru o perioadă determinata;
+
+l) program psihologic și social - totalitatea serviciilor de evaluare, consiliere și psihoterapie individuală sau de grup și a serviciilor și măsurilor sociale, individualizate prin evaluare, planificare, monitorizare și adaptare continua pentru fiecare consumator în vederea înlăturării dependentei, reabilitării și reinsertiei lui sociale;
+
+m) circuit terapeutic - ansamblul de programe terapeutice aplicate consumatorului dependent de droguri în mod complex, multidisciplinar, multisectorial și continuu, având ca scop ameliorarea stării de sănătate;
+
+n) evaluare - determinarea caracteristicilor psihologice și sociale ale consumatorului de către centrele de prevenire, evaluare și consiliere antidrog, în vederea includerii și supravegherii consumatorului într-un program psihologic și social de către managerul de caz.

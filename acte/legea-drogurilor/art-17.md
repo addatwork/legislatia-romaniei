@@ -9,3 +9,5 @@ cale: ["Capitolul II"]
 (1) Drogurile și alte bunuri care au făcut obiectul infracțiunilor prevăzute la art. 2-10 se confisca, iar dacă acestea nu se găsesc, condamnatul este obligat la plata echivalentului lor în bani.
 
 (2) Se confiscă, de asemenea, banii, valorile sau orice alte bunuri dobândite prin valorificarea drogurilor și a altor bunuri prevăzute la alin. (1).
+
+(3) Sumele rezultate din valorificarea bunurilor confiscate și banii confiscați, conform alin. (1) și (2), constituie venituri ale bugetului de stat și se evidențiază în cont separat în bugetul de stat.

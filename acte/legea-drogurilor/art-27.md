@@ -6,12 +6,14 @@ cale: ["Capitolul IV"]
 
 # Articolul 27
 
-(1) Consumul ilicit de droguri aflate sub control național, fără prescripție medicală, este interzis pe teritoriul României.
+(1) Consumul de droguri aflate sub control național, fără prescripție medicală, este interzis pe teritoriul României.
 
-(2) Persoana care consuma ilicit droguri aflate sub control național este supusă, după caz, uneia dintre următoarele măsuri: cura de dezintoxicare sau supravegherea medicală.
+(2) Persoana care consumă ilicit droguri aflate sub control național poate fi inclusă, cu acordul său, într-un program integrat de asistență a persoanelor consumatoare de droguri. Manifestarea acordului de includere în circuitul integrat de asistență a persoanelor consumatoare de droguri se face prin semnarea unui document, potrivit regulamentului pentru aplicarea dispozițiilor prezentei legi.
 
-(3) Măsurile prevăzute la alin. (2) sunt dispuse de una dintre unitățile medicale stabilite de Ministerul Sănătății, pe baza unei expertize medico-legale.
+(3) Stabilirea programului psihologic și social individualizat se face de către centrul de prevenire, evaluare și consiliere antidrog, pe baza evaluării psihologice și sociale, și în concordanta cu rezultatele examinării medicale solicitate unei unități medicale, conform criteriilor prevăzute în regulamentul de aplicare a prezentei legi.
 
-(4) Decizia unității medicale poate fi atacată cu plângere, în termen de 10 zile de la comunicare, la judecătoria în a cărei rază teritorială își are sediul unitatea medicală.
+(4) Stabilirea programului terapeutic individualizat se face conform protocoalelor de practică, elaborate de Ministerul Sănătății, prin structurile sale specializate și Colegiul Medicilor din România.
 
-(5) Hotărârea judecătoriei poate fi atacată cu recurs.
+(5) Unitățile medicale, în care se desfășoară programe terapeutice pentru consumatorii dependenti, transmit centrelor de prevenire, evaluare și consiliere antidrog datele necesare în vederea menținerii continuității programului integrat de asistența a persoanelor consumatoare de droguri, pe baza unui raport medical.
+
+(6) Programul terapeutic și programul psihologic și social se desfășoară integrat, astfel încât consumatorul și consumatorul dependent să poată beneficia de o asistență medicală, psihologică și socială concomitentă și continuă, cu respectarea drepturilor omului și a drepturilor pacientului, potrivit legii.

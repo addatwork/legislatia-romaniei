@@ -6,6 +6,12 @@ cale: ["Capitolul IV"]
 
 # Articolul 29
 
-(1) Toxicomanii care se prezintă din proprie inițiativă la o unitate medicală specializată sau la un dispensar, pentru a beneficia de tratament, pot cere confidențialitate.
+(1) Datele personale ale consumatorilor dependenți de consumul de droguri, incluși în programul integrat de asistență a consumatorilor și a consumatorilor dependenți de droguri, beneficiază de confidențialitate, conform normelor în vigoare.
 
-(2) Toxicomanii care au beneficiat de un tratament în condițiile prevăzute la alin. (1) primesc, la cererea lor, câte un certificat nominal, în care se vor menționa unitatea emitenta, datele de identificare a persoanei în cauza, durata și obiectul tratamentului, starea sănătății la terminarea sau la întreruperea tratamentului.
+(2) Evidența centralizată a consumatorilor incluși în circuitul terapeutic se ține de Observatorul Român de Droguri și Toxicomanii din cadrul Agenției Naționale Antidrog, în Registrul unic codificat privind consumatorii de droguri, pe baza datelor comunicate de Ministerul Sănătății și de alte instituții care coordonează programe terapeutice, psihologice și sociale, precum și de centrele stabilite, publice sau private.
+
+(3) Ministerul Sănătății, prin direcțiile desemnate, are acces la datele din evidența prevăzută la alin. (2).
+
+(4) Persoanei căreia i s-au aplicat măsurile prevăzute la art. 27 și 28 i se va elibera un certificat nominal sau o legitimație în format electronic codificata, în care se vor menționa: unitatea emitentă, datele de identificare a persoanei în cauza, durata, obiectul și rezultatul tratamentului, motivul terminării tratamentului, starea sănătății persoanei în cauza la începutul și terminarea tratamentului.
+
+(5) Toate datele referitoare la persoanele supuse programului integrat de asistență a consumatorilor și a consumatorilor dependenți de droguri vor fi distruse după 10 ani de la încetarea supravegherii medicale. În cazul persoanelor supuse de mai multe ori programelor integrate de asistență a consumatorilor și a consumatorilor dependenți de droguri, datele vor fi distruse după 10 ani de la încetarea ultimei perioade de supraveghere medicală.

@@ -12,7 +12,7 @@ a) persoana care a comis infracțiunea îndeplinea o funcție ce implică exerci
 
 b) fapta a fost comisă de un cadru medical sau de o persoană care are, potrivit legii, atribuții în lupta împotriva drogurilor;
 
-c) drogurile au fost trimise și livrate, distribuite sau oferite unui minor, unui bolnav psihic, unei persoane aflate în cura de dezintoxicare sau sub supraveghere medicală ori s-au efectuat alte asemenea activități interzise de lege cu privire la una dintre aceste persoane ori dacă fapta a fost comisă într-o instituție sau unitate medicală, de învățământ, militară, loc de detenție, centre de asistența socială, de reeducare sau instituție medical-educativă, locuri în care elevii, studenții și ținerii desfășoară activități educative, sportive, sociale ori în apropierea acestora;
+c) drogurile au fost trimise sau livrate, distribuite sau oferite unui minor, unui bolnav psihic, unei persoane aflate într-un program terapeutic ori s-au efectuat alte asemenea activități interzise de lege cu privire la una dintre aceste persoane ori dacă fapta a fost comisă într-o instituție sau unitate medicală, de învățământ, militară, loc de detenție, centre de asistență socială, de reeducare sau instituție medical-educativă, locuri în care elevii, studenții și tinerii desfășoară activități educative, sportive, sociale ori în apropierea acestora;
 
 d) folosirea minorilor în săvârșirea faptelor prevăzute la art. 2-11;
 
