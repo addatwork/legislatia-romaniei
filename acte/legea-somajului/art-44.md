@@ -33,3 +33,5 @@ k) la expirarea termenelor prevăzute la art. 45 alin. (2) și (3);
 l) la expirarea termenelor prevăzute la art. 39 alin. (1), respectiv la art. 40 alin. (1);
 
 m) la data admiterii într-o formă de învățământ.
+
+> Lit. m) nu mai produce efecte din 17 iunie 2003: declarat neconstituțional prin Decizia Curții Constituționale nr. 217/2003 (Monitorul Oficial nr. 425 din 17 iunie 2003).
