@@ -28,7 +28,7 @@ i) modalitățile de contestare a deciziei autorității sau a instituției publ
 
 (2) Autoritățile și instituțiile publice au obligația să publice și să actualizeze anual un buletin informativ care va cuprinde informațiile prevăzute la alin. (1).
 
-(3) Autoritățile publice sunt obligate sa dea din oficiu publicității un raport periodic de activitate, cel puțin anual, care va fi publicat în Monitorul Oficial al României, Partea a II-a.
+(3) Autoritățile publice sunt obligate să dea din oficiu publicității un raport periodic de activitate, cel puțin anual, care va fi publicat în Monitorul Oficial al României, Partea a III-a.
 
 (4) Accesul la informațiile prevăzute la alin. (1) se realizează prin:
 
