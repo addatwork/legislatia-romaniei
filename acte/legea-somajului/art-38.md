@@ -14,7 +14,7 @@ b) încetării raporturilor de serviciu;
 
 c) încetării mandatului pentru care au fost numite sau alese;
 
-d) desfacerii contractului militarilor angajați pe bază de contract;
+d) expirării duratei sau desfacerii contractului militarilor angajați pe bază de contract.
 
 e) încetării calității de membru cooperator;
 

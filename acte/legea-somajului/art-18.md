@@ -10,7 +10,7 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (2) Asigurații pot fi:
 
-a) cetățeni români care sunt încadrați în muncă sau realizează venituri în România, în condițiile legii;
+a) cetățenii români care sunt încadrați în muncă sau realizează venituri în România, în condițiile legii, cu excepția persoanelor care au calitatea de pensionari;
 
 b) cetățeni români care lucrează în străinătate, în condițiile legii;
 

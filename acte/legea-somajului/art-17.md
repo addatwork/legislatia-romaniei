@@ -14,7 +14,7 @@ b) le-au încetat raporturile de serviciu din motive neimputabile lor;
 
 c) le-a încetat mandatul pentru care au fost numiți sau aleși, dacă anterior nu au fost încadrați în muncă sau dacă reluarea activității nu mai este posibilă din cauza încetării definitive a activității angajatorului;
 
-d) militari angajați pe bază de contract cărora li s-a desfăcut contractul înaintea expirării duratei pentru care a fost încheiat;
+d) a expirat durata pentru care militarii au fost angajați pe bază de contract sau li s-a desfăcut contractul din motive neimputabile lor;
 
 e) le-a încetat raportul de muncă în calitate de membru cooperator, din motive neimputabile lor;
 
