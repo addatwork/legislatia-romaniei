@@ -12,7 +12,7 @@ a) de către organul din care face parte agentul constatator, ori de câte ori n
 
 b) de către instanța judecătorească, în celelalte cazuri.
 
-(2) În vederea executării amenzii organele prevăzute la alin. (1) vor comunică din oficiu organelor de specialitate ale direcțiilor generale ale finanțelor publice județene, respectiv a municipiului București, și unităților subordonante acestora, în a căror rază teritorială domiciliază sau își are sediul contravenientul, procesul-verbal de constatare și sancționare a contravenției sau, după caz, dispozitivul hotărârii judecătorești prin care s-a soluționat plângerea.
+(2) În vederea executării amenzii organele prevăzute la alin. (1) vor comunică din oficiu organelor de specialitate, conform prevederilor legale privind executarea creanțelor bugetare, în a căror rază teritorială domiciliază sau își are sediul contravenientul, procesul-verbal de constatare a contravenției și de aplicare a sancțiunii, neatacat în termen de 15 zile de la data înmânării sau comunicării acestuia, ori, după caz, dispozitivul hotărârii judecătorești irevocabile prin care s-a soluționat plângerea.
 
 (3) Executarea se face în condițiile prevăzute de dispozițiile legale privind executarea silită a creanțelor bugetare.
 
