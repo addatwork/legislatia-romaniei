@@ -14,7 +14,7 @@ b) asocierea în vederea săvârșirii unei infracțiuni prevăzute în secțiun
 
 c) falsul și uzul de fals săvârșite în scopul de a ascunde comiterea uneia dintre infracțiunile prevăzute în secțiunile a 2-a și a 3-a sau săvârșite în realizarea scopului urmărit printr-o asemenea infracțiune;
 
-d) abuzul în serviciu contra intereselor publice, săvârșit în realizarea scopului urmărit printr-o infracțiune prevăzută în secțiunile a 2-a și a 3-a;
+d) abuzul în serviciu contra intereselor publice, abuzul în serviciu contra intereselor persoanelor și abuzul în serviciu prin îngrădirea unor drepturi, săvârșite în realizarea scopului urmărit, printr-o infracțiune prevăzută în secțiunile a 2-a și a 3-a;
 
 d^1) șantajul, săvârșit în legătură cu infracțiunile prevăzute în secțiunile a 2-a și a 3-a;
 
