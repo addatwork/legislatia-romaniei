@@ -1,9 +1,9 @@
 ---
 articol: 78
-titlu: "Temeiul legal"
+titlu: "Obiectul de reglementare"
 cale: ["Capitolul IX"]
 ---
 
-# Articolul 78 - Temeiul legal
+# Articolul 78 - Obiectul de reglementare
 
-În formula introductivă a proiectului de act normativ adoptat sau emis de autoritățile administrației publice locale se menționează, pe lângă temeiurile juridice, prevăzute la art. 39 alin. (4), și temeiul legal din Legea administrației publice locale nr. 215/2001, cu modificările și completările ulterioare.
+Actele normative ale autorităților administrației publice locale se adoptă ori se emit pentru reglementarea unor activități de interes local, în limitele stabilite prin Constituție și prin lege și numai în domeniile în care acestea au atribuții legale.

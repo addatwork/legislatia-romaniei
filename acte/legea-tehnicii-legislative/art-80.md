@@ -1,9 +1,9 @@
 ---
 articol: 80
-titlu: "Regulamentele proprii de aplicare"
-cale: ["Capitolul X"]
+titlu: "Temeiul legal"
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 80 - Regulamentele proprii de aplicare
+# Articolul 80 - Temeiul legal
 
-Parlamentul, Guvernul și celelalte autorități ale administrației publice centrale și locale stabilesc, în aplicarea normelor de tehnică legislativă prevăzute în prezenta lege, regulamente proprii cuprinzând măsurile metodologice, organizatorice, termenele și circulația proiectelor de acte normative în cadrul sferei lor de competență.
+În formula introductiva a proiectului de act normativ adoptat sau emis de autoritățile administrației publice locale se menționează, pe lângă temeiurile juridice, prevăzute la art. 40 alin. (4), și temeiul legal din Legea administrației publice locale nr. 215/2001, cu modificările și completările ulterioare.

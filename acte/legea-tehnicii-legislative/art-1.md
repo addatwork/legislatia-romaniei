@@ -8,4 +8,4 @@ cale: ["Capitolul I"]
 
 (1) Reglementarea relațiilor sociale prin lege și prin celelalte categorii de acte normative se realizează cu respectarea principiilor generale de legiferare proprii sistemului dreptului românesc.
 
-(2) Actele normative se inițiază, se elaborează, se adoptă și se aplică în conformitate cu prevederile Constituției României, cu dispozițiile prezentei legi, precum și cu principiile ordinii de drept.
+(2) Actele normative se inițiază, se elaborează, se adoptă și se aplică în conformitate cu prevederile Constituției României, republicată, cu dispozițiile prezentei legi, precum și cu principiile ordinii de drept.

@@ -1,9 +1,9 @@
 ---
 articol: 81
-titlu: "Abrogarea"
-cale: ["Capitolul X"]
+titlu: "Publicarea"
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 81 - Abrogarea
+# Articolul 81 - Publicarea
 
-La data intrării în vigoare a prezentei legi se abrogă Decretul nr. 16/1976 pentru aprobarea Metodologiei generale de tehnică legislativă privind pregătirea și sistematizarea proiectelor de acte normative, publicat în Buletinul Oficial, Partea I, nr. 14 din 13 februarie 1976.
+În vederea intrării lor în vigoare, actele normative adoptate de autoritățile administrației publice locale se aduc la cunoștința publică, în condițiile Legii nr. 215/2001, prin afișare în locuri autorizate și prin publicare într-un cotidian local de mare tiraj.

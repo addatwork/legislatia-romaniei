@@ -1,19 +1,13 @@
 ---
 articol: 53
-titlu: "Anexele"
+titlu: "Dispozițiile finale"
 cale: ["Capitolul V", "Secțiunea a 2-a"]
 ---
 
-# Articolul 53 - Anexele
+# Articolul 53 - Dispozițiile finale
 
-(1) La redactarea textului unui proiect de act normativ se pot folosi, ca părți componente ale acestuia, anexe care conțin prevederi ce cuprind exprimări cifrice, desene, tabele, planuri sau altele asemenea.
+(1) Dispozițiile finale cuprind măsurile necesare pentru punerea în aplicare a actului normativ, data intrării în vigoare a acestuia conform art. 11, implicatiile asupra altor acte normative, ca: abrogari, modificări, completări, precum și dispoziția de republicare, dacă este cazul.
 
-(2) Pot constitui anexe la un act normativ reglementările ce trebuie aprobate de autoritatea publică competentă, cum sunt: regulamente, statute, metodologii sau norme cu caracter predominant tehnic.
+(2) La actul normativ cu caracter temporar se prevede și perioada de aplicare sau data încetării aplicării sale.
 
-(3) Anexa trebuie să aibă un temei-cadru în corpul actului normativ și să se refere exclusiv la obiectul determinat prin textul de trimitere.
-
-(4) Textul-cadru de trimitere trebuie să facă, în finalul său, mențiunea că anexa face parte integrantă din actul normativ; dacă sunt mai multe anexe, în finalul actului normativ se include un articol distinct, cuprinzând aceeași mențiune, însoțită de nominalizarea expresă a tuturor anexelor.
-
-(5) Titlul anexei cuprinde exprimarea sintetică a ideii din textul de trimitere.
-
-(6) Dacă sunt mai multe anexe, acestea se numerotează cu cifre arabe, în ordinea în care au fost enunțate în textul proiectului.
+(3) Pentru legile prevăzute de art. 115 alin. (8) din Constituția României, republicată, în cadrul dispozițiilor finale se prevăd, dacă este cazul, măsurile necesare cu privire la efectele juridice produse pe perioada de aplicare a ordonanței.

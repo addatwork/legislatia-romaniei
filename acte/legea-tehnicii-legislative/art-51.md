@@ -1,13 +1,13 @@
 ---
 articol: 51
-titlu: "Dispozițiile finale"
+titlu: "Dispozițiile de fond"
 cale: ["Capitolul V", "Secțiunea a 2-a"]
 ---
 
-# Articolul 51 - Dispozițiile finale
+# Articolul 51 - Dispozițiile de fond
 
-(1) Dispozițiile finale finale cuprind măsurile necesare pentru punerea în aplicare a actului normativ, data intrării în vigoare a acestuia conform art. 10^1, implicatiile asupra altor acte normative, ca: abrogări, modificări, completări, precum și dispoziția de republicare, dacă este cazul.
+(1) Dispozițiile de fond cuprind reglementarea propriu-zisă a relațiilor sociale ce fac obiectul actului normativ.
 
-(2) La actul normativ cu caracter temporar se prevede și perioada de aplicare sau data încetării aplicării sale.
+(2) Succesiunea și gruparea dispozițiilor de fond cuprinse în actul normativ se fac în ordinea logică a desfășurării activității reglementate, asigurându-se ca prevederile de drept material să preceadă pe cele de ordin procedural, iar în caz de instituire de sancțiuni, aceste norme să fie plasate înaintea dispozițiilor tranzitorii și finale.
 
-(3) Pentru legile prevăzute de art. 115 alin. (8) din Constituția României, republicată, în cadrul dispozițiilor finale se prevăd, dacă este cazul, măsurile necesare cu privire la efectele juridice produse pe perioada de aplicare a ordonanței.
+(3) Textele care reglementează similar ipoteze cuprinse în mai multe subdiviziuni ale actului normativ pot fi grupate în structuri distincte, denumite dispoziții comune.

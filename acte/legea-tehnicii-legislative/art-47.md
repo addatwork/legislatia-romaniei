@@ -1,21 +1,13 @@
 ---
 articol: 47
-titlu: "Sistematizarea conținutului actului normativ"
-cale: ["Capitolul V", "Secțiunea a 2-a"]
+titlu: "Enumerările în text"
+cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 47 - Sistematizarea conținutului actului normativ
+# Articolul 47 - Enumerările în text
 
-(1) Conținutul proiectului de act normativ se sistematizează în următoarea ordine de prezentare a ideilor:
+(1) Dacă textul unui articol sau alineat conține enumerări prezentate distinct, acestea se identifică prin utilizarea literelor alfabetului românesc și nu prin liniuțe sau alte semne grafice.
 
-a) dispoziții generale sau principii generale;
+(2) O enumerare distinctă, marcată cu o literă, nu poate cuprinde, la rândul ei, o altă enumerare și nici alineate noi.
 
-b) dispoziții privind fondul reglementării;
-
-c) dispoziții tranzitorii;
-
-d) dispoziții finale.
-
-(2) În cazul unor reglementări de mică întindere se poate redacta textul fără a se marca distinct elementele prevăzute la alin. (1), urmând însă această ordine de prezentare.
-
-(3) În cadrul structurii prevăzute la alin. (1) articolele pot fi grupate pe capitole, care se pot împărți în secțiuni, iar acestea, după caz, în paragrafe. La coduri și la alte legi de mare întindere, capitolele pot fi grupate - în ordine ascendentă - în titluri și, după caz, în părți, care, la rândul lor, se pot constitui în cărți; gruparea se face, în toate cazurile, în funcție de legătura organică dintre reglementările pe care le cuprind.
+(3) Dacă ipoteza marcată cu o literă necesită o dezvoltare sau o explicare separată, aceasta se va face printr-un alineat distinct care să urmeze ultimei enumerări.

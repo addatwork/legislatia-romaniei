@@ -1,9 +1,9 @@
 ---
 articol: 72
-titlu: "Publicarea actelor de ratificare sau de aprobare"
+titlu: "Titlul actului"
 cale: ["Capitolul VII"]
 ---
 
-# Articolul 72 - Publicarea actelor de ratificare sau de aprobare
+# Articolul 72 - Titlul actului
 
-Actele de ratificare sau de aprobare se publică însoțite de textele tratatelor internaționale ratificate și ale înțelegerilor aprobate.
+Titlul proiectului de act normativ va cuprinde denumirea integrală a înțelegerii internaționale, data și locul semnării acesteia; în funcție de situație, prin titlu se exprimă ideea de ratificare, aderare sau aprobare a înțelegerii internaționale respective.

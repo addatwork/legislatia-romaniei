@@ -1,9 +1,9 @@
 ---
 articol: 27
-titlu: "Adoptarea codurilor și a legilor complexe"
+titlu: "Aprobarea tezelor prealabile"
 cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 27 - Adoptarea codurilor și a legilor complexe
+# Articolul 27 - Aprobarea tezelor prealabile
 
-Proiectul de act normativ întocmit în condițiile prevăzute la art. 25 și 26, însoțit de un raport, va fi înaintat Parlamentului sau, după caz, Guvernului, pentru declanșarea procedurii legislative.
+Tezele prealabile, definitivate potrivit prevederilor art. 26, se supun aprobării Guvernului. După aprobarea tezelor de către Guvern comisia de elaborare va proceda la redactarea textului viitorului act normativ.

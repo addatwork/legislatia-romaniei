@@ -1,9 +1,9 @@
 ---
 articol: 16
-titlu: "Sistematizarea și concentrarea legislației în coduri"
+titlu: "Asanarea legislației"
 cale: ["Capitolul II"]
 ---
 
-# Articolul 16 - Sistematizarea și concentrarea legislației în coduri
+# Articolul 16 - Asanarea legislației
 
-În vederea sistematizării și concentrării legislației, reglementările dintr-un anumit domeniu sau dintr-o anumită ramură de drept, subordonate unor principii comune, pot fi reunite într-o structură unitară, sub formă de coduri.
+În vederea asanării legislației active, în procesul de elaborare a proiectelor de acte normative se va urmări abrogarea expresă a dispozițiilor legale căzute în desuetudine sau care înregistrează aspecte de contradictorialitate cu reglementarea preconizată.

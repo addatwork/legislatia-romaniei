@@ -1,15 +1,9 @@
 ---
 articol: 33
-titlu: "Stilul actelor normative"
+titlu: "Sistematizarea ideilor în text"
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 33 - Stilul actelor normative
+# Articolul 33 - Sistematizarea ideilor în text
 
-(1) Actele normative trebuie redactate într-un limbaj și stil juridic specific normativ, concis, sobru, clar și precis, care să excludă orice echivoc, cu respectarea strictă a regulilor gramaticale și de ortografie.
-
-(2) Este interzisă folosirea neologismelor, dacă există un sinonim de largă răspândire în limba română. În cazurile în care se impune folosirea unor termeni și expresii străine, se va alătura, după caz, corespondentul lor în limba română.
-
-(3) Termenii de specialitate pot fi utilizați numai dacă sunt consacrați în domeniul de activitate la care se referă reglementarea.
-
-(4) Redactarea textelor se face prin folosirea cuvintelor în înțelesul lor curent din limba română modernă, cu evitarea regionalismelor. Redactarea este subordonată dezideratului înțelegerii cu ușurință a textului de către destinatarii acestuia.
+Pentru asigurarea unei succesiuni logice a soluțiilor legislative preconizate și realizarea unei armonii interioare a actului normativ redactarea textului proiectului trebuie precedată de întocmirea unui plan de grupare a ideilor în funcție de conexiunile și de raportul firesc dintre ele, în cadrul concepției generale a reglementării.

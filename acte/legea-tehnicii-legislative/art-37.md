@@ -1,9 +1,11 @@
 ---
 articol: 37
-titlu: "Părțile constitutive ale actului normativ"
-cale: ["Capitolul V", "Secțiunea 1"]
+titlu: "Referirea la alt act normativ"
+cale: ["Capitolul IV"]
 ---
 
-# Articolul 37 - Părțile constitutive ale actului normativ
+# Articolul 37 - Referirea la alt act normativ
 
-Actul normativ are constitutive următoarele părți constitutive: titlul și, ale actului dacă este cazul, preambulul, formula normativ introductivă, partea dispozitiva, formula de atestare a autenticității actului.
+(1) Referirea într-un act normativ la alt act normativ se face prin precizarea categoriei juridice a acestuia, a numărului său, a titlului și a datei publicării acelui act sau numai a categoriei juridice și a numărului, dacă astfel orice confuzie este exclusă.
+
+(2) Referirea la un tratat internațional trebuie să cuprindă atât denumirea completă a acestuia, cât și a actului de ratificare sau de aprobare.

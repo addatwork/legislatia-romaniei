@@ -1,9 +1,9 @@
 ---
 articol: 24
-titlu: "Soluții pentru situații tranzitorii"
+titlu: "Determinarea conceptelor și noțiunilor"
 cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
-# Articolul 24 - Soluții pentru situații tranzitorii
+# Articolul 24 - Determinarea conceptelor și noțiunilor
 
-Proiectul de act normativ trebuie să cuprindă soluții legislative pentru situații tranzitorii, în cazul în care prin noua reglementare sunt afectate raporturi sau situații juridice născute sub vechea reglementare, dar care nu și-au produs în întregime efectele până la data intrării în vigoare a noii reglementări.
+În cadrul soluțiilor legislative preconizate trebuie să se realizeze o configurare explicită a conceptelor și noțiunilor folosite în noua reglementare, care au un alt înțeles decât cel comun, pentru a se asigura astfel înțelegerea lor corectă și a se evita interpretările greșite.

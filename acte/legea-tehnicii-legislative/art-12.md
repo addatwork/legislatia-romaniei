@@ -1,11 +1,15 @@
 ---
 articol: 12
-titlu: "Unicitatea reglementării în materie"
+titlu: "Integrarea proiectului în ansamblul legislației"
 cale: ["Capitolul II"]
 ---
 
-# Articolul 12 - Unicitatea reglementării în materie
+# Articolul 12 - Integrarea proiectului în ansamblul legislației
 
-(1) Reglementările de același nivel și având același obiect se cuprind, de regulă, într-un singur act normativ.
+Actul normativ trebuie să se integreze organic în sistemul legislației, scop în care:
 
-(2) Un act normativ poate cuprinde reglementări și din alte materii conexe numai în măsura în care sunt indispensabile realizării scopului urmărit prin acest act.
+a) proiectul de act normativ trebuie corelat cu prevederile actelor normative de nivel superior sau de același nivel, cu care se află în conexiune;
+
+b) proiectul de act normativ, întocmit pe baza unui act de nivel superior, nu poate depăși limitele competenței instituite prin acel act și nici nu poate contraveni principiilor și dispozițiilor acestuia;
+
+c) proiectul de act normativ trebuie să fie corelat cu reglementările comunitare și cu tratatele internaționale la care România este parte.

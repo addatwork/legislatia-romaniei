@@ -1,11 +1,13 @@
 ---
 articol: 21
-titlu: "Stabilirea soluțiilor legislative"
-cale: ["Capitolul III", "Secțiunea a 2-a"]
+titlu: "Raportul cu legislația comunitară și cu tratatele internaționale"
+cale: ["Capitolul III", "Secțiunea 1"]
 ---
 
-# Articolul 21 - Stabilirea soluțiilor legislative
+# Articolul 21 - Raportul cu legislația comunitară și cu tratatele internaționale
 
-(1) Pentru alegerea unor soluții judicioase și durabile se pot elabora mai multe variante posibile, evaluându-se efectele previzibile ale soluțiilor preconizate.
+(1) Soluțiile legislative preconizate prin noua reglementare trebuie să aibă în vedere reglementările în materie ale Uniunii Europene, asigurând compatibilitatea cu acestea.
 
-(2) Soluțiile legislative avute în vedere trebuie să prezinte suplețe pentru a realiza îmbinarea caracterului de stabilitate a reglementării cu cerințele de perspectivă ale dezvoltării sociale.
+(2) Prevederile alin. (1) se aplică în mod corespunzător și în ceea ce privește dispozițiile cuprinse în tratatele internaționale la care România este parte.
+
+(3) Când este cazul, se vor face propuneri de modificare și completare a actelor normative interne ale căror dispoziții nu sunt concordante cu cele ale actelor internaționale la care România este parte sau nu asigură compatibilitatea cu dreptul comunitar.

@@ -1,29 +1,17 @@
 ---
 articol: 29
-titlu: "Cuprinsul motivării"
+titlu: "Instrumentele de prezentare și motivare"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 29 - Cuprinsul motivării
+# Articolul 29 - Instrumentele de prezentare și motivare
 
-(1) Motivarea actelor normative se referă, în principal, la:
+(1) Proiectele de acte normative trebuie însoțite de următoarele documente de motivare:
 
-a) cerințele care reclama intervenția normativa, cu referire specială la insuficientele reglementărilor în vigoare, la existența unor neconcordanțe legislative sau a unui vid legislativ;
+a) expuneri de motive - în cazul proiectelor de legi și al propunerilor legislative;
 
-b) principiile de bază și finalitatea reglementării propuse, cu evidențierea elementelor noi;
+b) note de fundamentare - în cazul ordonanțelor și al hotărârilor Guvernului; ordonanțele care trebuie supuse aprobării Parlamentului, potrivit legii de abilitare, precum și ordonanțele de urgență se transmit Parlamentului însoțite de expunerea de motive la proiectul legii de aprobare a acestora;
 
-c) efectele avute în vedere, în funcție de obiectul reglementării;
+c) referate de aprobare - pentru celelalte acte normative.
 
-d) implicatiile pe care noua reglementare le are asupra legislației în vigoare;
-
-e) implicatiile asupra legislației interne, în cazul ratificării sau aprobării unor tratate ori acorduri internaționale, precum și măsurile de adaptare necesare;
-
-f) fazele parcurse în pregătirea proiectului și rezultatele obținute, evidentiindu-se studiile, cercetările, evaluările statistice, specialiștii consultați, preocuparile de armonizare legislativa;
-
-g) pentru ordonanțele de urgenta vor fi prezentate distinct împrejurările obiective și stringente ce au determinat cazul excepțional care justifica aceasta procedura de legiferare.
-
-(2) Pentru fiecare proiect de act normativ motivarea trebuie să cuprindă o mențiune expresă cu privire la compatibilitatea acestuia cu reglementările comunitare și, dacă este cazul, măsurile viitoare de armonizare care se impun.
-
-(3) În situația în care reglementarea propusă se elaborează în executarea unui act normativ, motivarea va cuprinde referiri la actul pe baza și în executarea căruia se emite.
-
-(4) Documentele de motivare a proiectelor de acte normative trebuie să cuprindă referiri la avizul Consiliului Legislativ.
+(2) Expunerile de motive, notele de fundamentare și referatele de aprobare constituie instrumentele de prezentare și motivare ale noilor reglementări propuse.

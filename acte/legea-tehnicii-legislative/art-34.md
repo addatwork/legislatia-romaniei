@@ -1,13 +1,15 @@
 ---
 articol: 34
-titlu: "Unitatea terminologică"
+titlu: "Stilul actelor normative"
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 34 - Unitatea terminologică
+# Articolul 34 - Stilul actelor normative
 
-(1) În limbajul normativ aceleași noțiuni se exprimă numai prin aceiași termeni.
+(1) Actele normative trebuie redactate într-un limbaj și stil juridic specific normativ, concis, sobru, clar și precis, care să excludă orice echivoc, cu respectarea strictă a regulilor gramaticale și de ortografie.
 
-(2) Dacă o noțiune sau un termen nu este consacrat sau poate avea înțelesuri diferite, semnificația acestuia în context se stabilește prin actul normativ ce le instituie, în cadrul dispozițiilor generale sau într-o anexă destinată lexicului respectiv, și devine obligatoriu pentru actele normative din aceeași materie.
+(2) Este interzisă folosirea neologismelor, dacă există un sinonim de largă răspândire în limba română. În cazurile în care se impune folosirea unor termeni și expresii străine, se va alătura, după caz, corespondentul lor în limba română.
 
-(3) Exprimarea prin abrevieri a unor denumiri sau termeni se poate face numai prin explicitare în text, la prima folosire.
+(3) Termenii de specialitate pot fi utilizați numai dacă sunt consacrați în domeniul de activitate la care se referă reglementarea.
+
+(4) Redactarea textelor se face prin folosirea cuvintelor în înțelesul lor curent din limba română modernă, cu evitarea regionalismelor. Redactarea este subordonată dezideratului înțelegerii cu ușurință a textului de către destinatarii acestuia.

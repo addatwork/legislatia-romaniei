@@ -1,9 +1,15 @@
 ---
 articol: 41
-titlu: "Partea dispozitivă"
+titlu: "Preambulul"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 41 - Partea dispozitivă
+# Articolul 41 - Preambulul
 
-Partea dispozitivă a actului normativ reprezintă conținutul propriu-zis al reglementării, alcătuit din totalitatea normelor juridice instituite pentru sfera raporturilor sociale ce fac obiectul acestuia.
+(1) Preambulul enunță, în sinteză, scopul și, după caz, motivarea reglementării. El nu poate cuprinde nici directive, nici reguli de interpretare. Preambulul precedă formula introductivă.
+
+(2) Includerea preambulului în cuprinsul actului normativ se apreciază de la caz la caz.
+
+(3) La ordonanțele de urgență preambulul este obligatoriu și cuprinde prezentarea elementelor de fapt și de drept ale situației extraordinare ce impune recurgerea la această cale de reglementare.
+
+(4) În cazul actelor normative ale administrației publice centrale de specialitate sau ale administrației publice locale, în preambul se menționează și avizele prevăzute de lege.

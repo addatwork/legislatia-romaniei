@@ -1,13 +1,13 @@
 ---
 articol: 63
-titlu: "Evenimentele legislative implicite"
+titlu: "Condițiile de formă și de fond ale abrogării"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 63 - Evenimentele legislative implicite
+# Articolul 63 - Condițiile de formă și de fond ale abrogării
 
-(1) În cazuri deosebite, în care la elaborarea și adoptarea unei reglementări nu a fost posibilă identificarea tuturor normelor contrare, se poate prezuma că acestea au făcut obiectul modificării, completării ori abrogării lor implicite.
+(1) Abrogarea poate fi dispusă, de regulă, printr-o dispoziție distinctă în finalul unui act normativ care reglementează o anumită problematică, dacă aceasta afectează dispoziții normative anterioare, conexe cu ultima reglementare.
 
-(2) În cadrul atribuțiilor sale Consiliul Legislativ are obligația să identifice toate dispozițiile legale care au suferit evenimentele legislative implicite și să propună Parlamentului și, respectiv, Guvernului măsurile necesare de modificare, completare sau abrogare expresă a acestora.
+(2) În cadrul operațiunilor de sistematizare și unificare a legislației se pot elabora și adopta acte normative de abrogare distincte, având ca obiect exclusiv abrogarea mai multor acte normative.
 
-(3) Evenimentele legislative implicite nu sunt recunoscute în cazul actelor normative speciale ale căror dispoziții nu pot fi socotite modificate, completate sau abrogate nici prin reglementarea generală a materiei, decât dacă acest lucru este exprimat expres.
+(3) În vederea abrogării, dispozițiile normative vizate trebuie determinate expres, începând cu legile și apoi cu celelalte acte normative, prin menționarea tuturor datelor de identificare a acestora.

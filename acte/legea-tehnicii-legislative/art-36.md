@@ -1,11 +1,13 @@
 ---
 articol: 36
-titlu: "Referirea la alt act normativ"
+titlu: "Exprimarea conținutului normativ"
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 36 - Referirea la alt act normativ
+# Articolul 36 - Exprimarea conținutului normativ
 
-(1) Referirea într-un act normativ la alt act normativ se face prin precizarea categoriei juridice a acestuia, a numărului său, a titlului și a datei publicării acelui act sau numai a categoriei juridice și a numărului, dacă astfel orice confuzie este exclusă.
+(1) Textul articolelor trebuie să aibă caracter dispozitiv, să prezinte norma instituită fără explicații sau justificări.
 
-(2) Referirea la un tratat internațional trebuie să cuprindă atât denumirea completă a acestuia, cât și a actului de ratificare sau de aprobare.
+(2) În redactarea actului normativ, de regulă, verbele se utilizează la timpul prezent, forma afirmativă, pentru a se accentua caracterul imperativ al dispoziției respective.
+
+(3) Utilizarea unor explicații prin norme interpretative este permisă numai în măsura în care ele sunt strict necesare pentru înțelegerea textului. Nu este permisă prezentarea unor explicații prin folosirea parantezelor.

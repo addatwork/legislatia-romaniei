@@ -1,13 +1,11 @@
 ---
 articol: 67
-titlu: "Rectificări"
+titlu: "Interpretarea legală"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 67 - Rectificări
+# Articolul 67 - Interpretarea legală
 
-(1) În cazul în care după publicarea actului normativ se descoperă erori materiale în cuprinsul său, se procedează la publicarea unei note cuprinzând rectificările necesare.
+(1) Intervențiile legislative pentru clarificarea sensului unor norme legale se realizează printr-un act normativ interpretativ de același nivel cu actul vizat, prin dispoziții interpretative cuprinse într-un nou act normativ sau prin modificarea dispoziției al cărui sens trebuie clarificat.
 
-(2) Se interzice modificarea prevederilor unor acte normative prin recurgerea la operațiunea de rectificare, care trebuie limitată numai la erorile materiale.
-
-(3) Rectificarea se face la cererea organului emitent, cu avizul Consiliului Legislativ.
+(2) Interpretarea legală intervenită potrivit alin. (1) poate confirma sau, după caz, infirma ori modifica interpretările judiciare, arbitrale sau administrative, adoptate până la acea dată, cu respectarea drepturilor câștigate.

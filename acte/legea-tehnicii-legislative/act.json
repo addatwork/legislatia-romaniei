@@ -1,31 +1,27 @@
 {
   "cod": "legea-tehnicii-legislative",
   "titlu": "Legea tehnicii legislative (Legea nr. 24/2000)",
-  "in_vigoare_din": "2004-05-31",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 139 din 31 martie 2000",
-  "act_modificator": {
-    "titlu": "Legea nr. 189/2004",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 463 din 24 mai 2004",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/52129"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/52552",
+  "in_vigoare_din": "2004-08-25",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 777 din 25 august 2004",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/54722",
   "articole": 83,
   "cuprins": [
     {
       "nivel": 0,
       "eticheta": "Capitolul I",
-      "denumire": "DISPOZIȚII GENERALE"
+      "denumire": "Dispoziții generale"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul II",
-      "denumire": "SISTEMATIZAREA ȘI UNIFICAREA LEGISLAȚIEI"
+      "denumire": "Sistematizarea și unificarea legislației"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul III",
-      "denumire": "ELABORAREA ACTELOR NORMATIVE"
+      "denumire": "Elaborarea actelor normative"
     },
     {
       "nivel": 1,
@@ -50,12 +46,12 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul IV",
-      "denumire": "REDACTAREA ACTELOR NORMATIVE"
+      "denumire": "Redactarea actelor normative"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul V",
-      "denumire": "STRUCTURA ACTULUI NORMATIV"
+      "denumire": "Structura actului normativ"
     },
     {
       "nivel": 1,
@@ -70,27 +66,27 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul VI",
-      "denumire": "MODIFICAREA, COMPLETAREA, ABROGAREA ȘI ALTE EVENIMENTE LEGISLATIVE"
+      "denumire": "Modificarea, completarea, abrogarea și alte evenimente legislative"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VII",
-      "denumire": "NORME PRIVIND PREGĂTIREA ȘI ELABORAREA PROIECTELOR DE ACTE NORMATIVE PRIN CARE SE RATIFICA SAU SE APROBA ÎNȚELEGERI INTERNAȚIONALE"
+      "denumire": "Norme privind pregătirea și elaborarea proiectelor de acte normative prin care se ratifică sau se aprobă înțelegeri internaționale"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VIII",
-      "denumire": "NORME CU PRIVIRE LA ORDINELE, INSTRUCȚIUNILE ȘI CELELALTE ACTE NORMATIVE EMISE DE CONDUCĂTORII MINISTERELOR ȘI AI ALTOR ORGANE ALE ADMINISTRAȚIEI PUBLICE CENTRALE DE SPECIALITATE SAU DE AUTORITĂȚILE ADMINISTRATIVE AUTONOME"
+      "denumire": "Norme cu privire la ordinele, instrucțiunile și celelalte acte normative emise de conducătorii ministerelor și ai altor organe ale administrației publice centrale de specialitate sau de autoritățile administrative autonome"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul IX",
-      "denumire": "NORME CU PRIVIRE LA ACTELE NORMATIVE ADOPTATE DE AUTORITĂȚILE ADMINISTRAȚIEI PUBLICE LOCALE"
+      "denumire": "Norme cu privire la actele normative adoptate de autoritățile administrației publice locale"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul X",
-      "denumire": "DISPOZIȚII FINALE"
+      "denumire": "Dispoziții finale"
     }
   ]
 }

@@ -1,13 +1,13 @@
 ---
 articol: 35
-titlu: "Exprimarea conținutului normativ"
+titlu: "Unitatea terminologică"
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 35 - Exprimarea conținutului normativ
+# Articolul 35 - Unitatea terminologică
 
-(1) Textul articolelor trebuie să aibă caracter dispozitiv, să prezinte norma instituită fără explicații sau justificări.
+(1) În limbajul normativ aceleași noțiuni se exprimă numai prin aceiași termeni.
 
-(2) În redactarea actului normativ, de regulă, verbele se utilizează la timpul prezent, forma afirmativă, pentru a se accentua caracterul imperativ al dispoziției respective.
+(2) Dacă o noțiune sau un termen nu este consacrat sau poate avea înțelesuri diferite, semnificația acestuia în context se stabilește prin actul normativ ce le instituie, în cadrul dispozițiilor generale sau într-o anexă destinată lexicului respectiv, și devine obligatoriu pentru actele normative din aceeași materie.
 
-(3) Utilizarea unor explicații prin norme interpretative este permisă numai în măsura în care ele sunt strict necesare pentru înțelegerea textului. Nu este permisă prezentarea unor explicații prin folosirea parantezelor.
+(3) Exprimarea prin abrevieri a unor denumiri sau termeni se poate face numai prin explicitare în text, la prima folosire.

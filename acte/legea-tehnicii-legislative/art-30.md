@@ -1,11 +1,29 @@
 ---
 articol: 30
-titlu: "Redactarea motivării"
+titlu: "Cuprinsul motivării"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 30 - Redactarea motivării
+# Articolul 30 - Cuprinsul motivării
 
-(1) Documentele de motivare se redactează într-un stil explicativ, clar, folosindu-se terminologia proiectului de act normativ pe care îl prezintă.
+(1) Motivarea actelor normative se referă, în principal, la:
 
-(2) Motivarea trebuie să se refere la forma finală a proiectului de act normativ; dacă pe parcurs s-au adus unele modificări proiectului, ca urmare a propunerilor și observațiilor primite de la organele de avizare, motivarea inițială trebuie reconsiderată în mod corespunzător.
+a) cerințele care reclama intervenția normativa, cu referire specială la insuficientele reglementărilor în vigoare, la existența unor neconcordanțe legislative sau a unui vid legislativ;
+
+b) principiile de bază și finalitatea reglementării propuse, cu evidențierea elementelor noi;
+
+c) efectele avute în vedere, în funcție de obiectul reglementării;
+
+d) implicatiile pe care noua reglementare le are asupra legislației în vigoare;
+
+e) implicatiile asupra legislației interne, în cazul ratificării sau aprobării unor tratate ori acorduri internaționale, precum și măsurile de adaptare necesare;
+
+f) fazele parcurse în pregătirea proiectului și rezultatele obținute, evidentiindu-se studiile, cercetările, evaluările statistice, specialiștii consultați, preocuparile de armonizare legislativa;
+
+g) pentru ordonanțele de urgență vor fi prezentate distinct elementele obiective ale situației extraordinare care impune reglementare imediata, nefiind suficienta utilizarea procedurii parlamentare de urgență, precum și eventualele consecințe care s-ar produce în lipsa luării măsurilor legislative propuse.
+
+(2) Pentru fiecare proiect de act normativ, motivarea trebuie să cuprindă o mențiune expresă cu privire la compatibilitatea acestuia cu reglementările comunitare în materie, determinarea exacta a acestora și, dacă este cazul, măsurile viitoare de armonizare care se impun.
+
+(3) În situația în care reglementarea propusă se elaborează în executarea unui act normativ, motivarea trebuie să cuprindă referiri la actul pe baza și în executarea căruia se emite.
+
+(4) Documentele de motivare a proiectelor de acte normative trebuie să cuprindă obligatoriu referiri la avizul Consiliului Legislativ și, după caz, al Consiliului Suprem de Apărare a Țării, Curții de Conturi sau Consiliului Economic și Social.

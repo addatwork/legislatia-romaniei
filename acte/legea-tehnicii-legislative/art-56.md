@@ -1,11 +1,11 @@
 ---
 articol: 56
-titlu: "Completarea"
+titlu: "Evenimentele legislative"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 56 - Completarea
+# Articolul 56 - Evenimentele legislative
 
-(1) Completarea actului normativ consta în introducerea unor dispoziții noi, cuprinzând soluții legislative și ipoteze suplimentare, exprimate în texte care se adauga elementelor structurale existente, prin utilizarea unei formule de exprimare cum ar fi: "După articolul... se introduce un nou articol,......, cu următorul cuprins:".
+(1) După intrarea în vigoare a unui act normativ, pe durata existenței acestuia pot interveni diferite evenimente legislative, cum sunt: modificarea, completarea, abrogarea, republicarea, suspendarea sau altele asemenea.
 
-(2) Dacă actul de completare nu dispune renumerotarea actului completat, structurile, inclusiv articolele sau alineatele nou-introduse, vor dobândi numărul structurilor corespunzătoare celor din textul vechi, după care se introduc, însoțite de un indice cifric, pentru diferențiere.
+(2) Evenimentele legislative pot fi dispuse prin acte normative ulterioare de același nivel sau de nivel superior, având ca obiect exclusiv evenimentul respectiv, dar și prin alte acte normative ulterioare care, în principal, reglementează o anumită problematica, iar ca măsura conexa dispun asemenea evenimente pentru a asigura corelarea celor două acte normative interferente.

@@ -1,9 +1,17 @@
 ---
 articol: 32
-titlu: "Sistematizarea ideilor în text"
-cale: ["Capitolul IV"]
+titlu: "Semnarea instrumentelor de prezentare și motivare"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 32 - Sistematizarea ideilor în text
+# Articolul 32 - Semnarea instrumentelor de prezentare și motivare
 
-Pentru asigurarea unei succesiuni logice a soluțiilor legislative preconizate și realizarea unei armonii interioare a actului normativ redactarea textului proiectului trebuie precedată de întocmirea unui plan de grupare a ideilor în funcție de conexiunile și de raportul firesc dintre ele, în cadrul concepției generale a reglementării.
+(1) Expunerile de motive la proiectele de legi pentru care inițiativa legislativă se exercită de Guvern, precum și expunerile de motive la proiectele de legi de aprobare a unor ordonanțe sau ordonanțe de urgență se semnează de primul-ministru după adoptarea formei finale a proiectului în ședință a Guvernului.
+
+(2) Expunerile de motive la propunerile legislative întocmite de deputați sau de senatori se semnează de inițiatorii respectivi.
+
+(3) În cazul în care inițiativa legislativă este exercitată de cetățeni, expunerea de motive trebuie însoțită de punctul de vedere al Curții Constituționale, întocmit potrivit prevederilor art. 146 lit. j) din Constituția României, republicată.
+
+(4) Notele de fundamentare la proiectele de ordonanțe și de hotărâri ale Guvernului se semnează de ministrul sau de miniștrii inițiatori, precum și de cei care le-au avizat.
+
+(5) Expunerile de motive la legi și notele de fundamentare la ordonanțe și hotărâri ale Guvernului, elaborate de inițiator, se publică împreună cu actul normativ în cauză în Monitorul Oficial al României, Partea I, sau se prezintă pe internet de către autoritatea emitentă. Dacă în cursul dezbaterilor parlamentare proiectul de lege sau propunerea legislativă a suferit modificări de fond, expunerea de motive va fi refăcută, după promulgarea legii, de către inițiator, la sesizarea secretarului general al Camerei Deputaților.
