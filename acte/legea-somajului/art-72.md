@@ -1,0 +1,9 @@
+---
+articol: 72
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 72
+
+Persoanele care primesc indemnizația de șomaj în perioadă prevăzută de lege și care se angajează, potrivit legii, pentru program normal de lucru beneficiază, din momentul angajării până la sfârșitul perioadei pentru care erau îndreptățite să primească indemnizație de șomaj, de o sumă lunară, neimpozabilă, acordată din bugetul asigurărilor pentru șomaj, în cuantum de 30% din indemnizația de șomaj primită în luna anterioară încadrării.

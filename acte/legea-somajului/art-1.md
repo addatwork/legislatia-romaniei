@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+În România fiecărei persoane îi sunt garantate dreptul de a-și alege liber profesia și locul de muncă, precum și dreptul la asigurările pentru șomaj.

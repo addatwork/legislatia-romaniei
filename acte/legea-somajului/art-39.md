@@ -1,0 +1,17 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 39
+
+(1) Indemnizația de șomaj se acordă șomerilor prevăzuți la art. 17 alin. (1) pe perioade stabilite diferențiat, în funcție de stagiul de cotizare, după cum urmează:
+
+a) 6 luni, pentru persoanele cu un stagiu de cotizare de până la 5 ani, dar nu mai puțin de 1 an;
+
+b) 9 luni, pentru persoanele cu un stagiu de cotizare cuprins între 5 și 10 ani;
+
+c) 12 luni, pentru persoanele cu un stagiu de cotizare mai mare de 10 ani.
+
+(2) Cuantumul indemnizației de șomaj prevăzute la alin. (1) este o sumă fixă, neimpozabilă, lunară, reprezentând 75% din salariul de bază minim brut pe țară, în vigoare la data stabilirii acestuia.

@@ -1,0 +1,9 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 54
+
+Măsurile pentru stimularea ocupării forței de muncă se adresează atât persoanelor în căutarea unui loc de muncă, cât și angajatorilor și sunt realizate prin servicii specializate, furnizate de agențiile pentru ocuparea forței de muncă ori de alți furnizori de servicii din sectorul public sau privat.

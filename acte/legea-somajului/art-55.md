@@ -1,0 +1,15 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 55
+
+(1) Furnizorii de servicii specializate pentru stimularea ocupării forței de muncă pot să presteze, pe bază de contracte încheiate cu agențiile pentru ocuparea forței de muncă, servicii finanțate din bugetul asigurărilor pentru șomaj, numai dacă sunt acreditați.
+
+(2) Acreditarea furnizorilor de servicii prevăzuți la alin. (1) se face de către Agenția Națională pentru Ocuparea Forței de Muncă.
+
+(3) În vederea acreditării, Agenția Națională pentru Ocuparea Forței de Muncă percepe o taxă al cărei cuantum este stabilit anual de către Ministerul Muncii și Solidarității Sociale, la propunerea acesteia, pentru fiecare tip de serviciu prestat.
+
+(4) Sumele rezultate din încasarea taxelor de acreditare constituie venit la bugetul asigurărilor pentru șomaj.

@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 25
+
+(1) Constituirea resurselor și efectuarea cheltuielilor bugetului asigurărilor pentru șomaj se realizează prin trezoreria statului.
+
+(2) Disponibilitățile bănești înregistrate la finele anului de bugetul asigurărilor pentru șomaj se reportează și se utilizează în anul următor cu aceeași destinație.

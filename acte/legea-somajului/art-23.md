@@ -1,0 +1,13 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 23
+
+(1) Bugetul asigurărilor pentru șomaj cuprinde veniturile și cheltuielile sistemului asigurărilor pentru șomaj.
+
+(2) Ministerul Muncii și Solidarității Sociale fundamentează anual, pe baza propunerilor Agenției Naționale pentru Ocuparea Forței de Muncă, proiectul bugetului asigurărilor pentru șomaj.
+
+(3) Bugetul asigurărilor pentru șomaj se aprobă prin legea bugetului asigurărilor sociale de stat.

@@ -1,0 +1,9 @@
+---
+articol: 74
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 74
+
+Persoanele care în perioada în care beneficiază de indemnizație de șomaj se încadrează, potrivit legii, într-o localitate situată la o distanță mai mare de 50 km de localitatea în care își au domiciliul stabil, beneficiază de o primă de încadrare neimpozabilă, acordată din bugetul asigurărilor pentru șomaj, egală cu nivelul a două salarii minime brute pe țară în vigoare la data acordării.

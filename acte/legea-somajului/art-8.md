@@ -1,0 +1,13 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 8
+
+(1) Pentru realizarea atribuțiilor prevăzute la art. 7 Agenția Națională pentru Ocuparea Forței de Muncă asigură condițiile materiale, organizatorice și manageriale corespunzătoare, elaborează și administrează sistemul documentelor primare, constituie și exploatează baza proprie de date.
+
+(2) Pentru realizarea unor analize, studii și cercetări statistice speciale de natura celor prevăzute la art. 7 alin. (2) Agenția Națională pentru Ocuparea Forței de Muncă poate angaja și serviciile unor prestatori specializați.
+
+(3) Metodologia de realizare a cercetărilor statistice speciale va fi avizată, potrivit legii, de Institutul Național de Statistică.

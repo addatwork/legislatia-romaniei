@@ -1,0 +1,9 @@
+---
+articol: 95
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 4-a"]
+---
+
+# Articolul 95
+
+Procedurile privind accesul la măsurile pentru stimularea ocupării forței de muncă, modalitățile de finanțare și instrucțiunile de implementare a acestora vor fi elaborate de Agenția Națională pentru Ocuparea Forței de Muncă, vor fi avizate de Ministerul Muncii și Solidarității Sociale și vor fi aprobate prin hotărâre a Guvernului.

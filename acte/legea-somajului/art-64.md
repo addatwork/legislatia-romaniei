@@ -1,0 +1,11 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 64
+
+(1) Accesul la programele de formare profesională se face în urma activității de informare și consiliere profesională sau de mediere.
+
+(2) Programele de formare profesională a persoanelor în căutarea unui loc de muncă se organizează în mod distinct pe niveluri de pregătire și specializări, precum și pe categorii și grupuri de persoane.

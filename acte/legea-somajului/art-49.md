@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 49
+
+În cazul unor restructurări ale activității care pot conduce la modificări substanțiale ale numărului și structurii profesionale a personalului, angajatorii au obligația să înștiințeze agențiile pentru ocuparea forței de muncă în vederea adoptării unor măsuri pentru combaterea șomajului și prevenirea efectelor sociale nefavorabile ale acestor restructurări.

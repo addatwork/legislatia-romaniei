@@ -1,0 +1,11 @@
+---
+articol: 80
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 3-a"]
+---
+
+# Articolul 80
+
+(1) Angajatorii care încadrează în muncă pe durată nedeterminată absolvenți ai unor instituții de învățământ primesc, pe o perioadă de 12 luni, pentru fiecare absolvent, o sumă lunară reprezentând un salariu minim brut pe țară în vigoare.
+
+(2) Angajatorii care încadrează în muncă pe durata nedeterminată absolvenți din rândul persoanelor cu handicap primesc, pe o perioadă de 18 luni, pentru fiecare absolvent, o sumă lunară reprezentând 1,5 salarii minime brute pe țară în vigoare.

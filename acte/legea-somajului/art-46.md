@@ -1,0 +1,9 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 46
+
+Drepturile bănești prevăzute la art. 43 fac obiectul executării silite pentru debite provenite din plata necuvenită a acestora, precum și pentru cazurile prevăzute de Codul de procedură civilă ori de alte dispoziții legale speciale.

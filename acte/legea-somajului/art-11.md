@@ -1,0 +1,9 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 11
+
+În vederea elaborării strategiilor și politicilor, precum și pentru adoptarea unor măsuri pe piața muncii, la nivel național, pe domenii de activitate, ramuri, sectoare economice sau zone, Ministerul Muncii și Solidarității Sociale inițiază reglementări privind obligativitatea angajatorilor de a comunica informațiile necesare cu privire la forța de muncă.

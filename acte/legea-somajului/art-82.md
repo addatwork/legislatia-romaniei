@@ -1,0 +1,9 @@
+---
+articol: 82
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 3-a"]
+---
+
+# Articolul 82
+
+În sensul prezentei legi, prin absolvent al unei instituții de învățământ se înțelege persoana care a obținut o diplomă sau un certificat de studii, în condițiile legii, în una dintre instituțiile de învățământ gimnazial, profesional, special, liceal, postliceal sau superior, de stat ori particular, autorizat sau acreditat în condițiile legii.

@@ -1,0 +1,13 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 53
+
+Măsurile pentru stimularea ocupării forței de muncă vizează:
+
+a) creșterea șanselor de ocupare a persoanelor în căutarea unui loc de muncă;
+
+b) stimularea angajatorilor pentru încadrarea în muncă a șomerilor și crearea de noi locuri de muncă.

@@ -1,0 +1,17 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 51
+
+În sensul prezentei legi, constituie servicii de preconcediere, în principal, următoarele activități:
+
+a) informarea privind prevederile legale referitoare la protecția șomerilor și acordarea serviciilor de ocupare și de formare profesională;
+
+b) plasarea pe locurile de muncă vacante existente pe plan local și instruirea în modalități de căutare a unui loc de muncă;
+
+c) reorientarea profesională în cadrul unității sau prin cursuri de formare de scurtă durată;
+
+d) sondarea opiniei salariaților și consilierea acestora cu privire la măsurile de combatere a șomajului.

@@ -1,0 +1,9 @@
+---
+articol: 87
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 3-a"]
+---
+
+# Articolul 87
+
+Suma totală care poate fi utilizată pentru acordarea de credite și cuantumul maxim al creditului ce poate fi acordat se vor stabili prin legea bugetului asigurărilor sociale de stat.

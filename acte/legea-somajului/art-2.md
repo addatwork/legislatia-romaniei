@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Prevederile prezentei legi reglementează măsurile pentru realizarea strategiilor și politicilor elaborate în vederea protecției persoanelor pentru riscul de șomaj, asigurării unui nivel ridicat al ocupării și adaptării forței de muncă la cerințele pieței muncii.

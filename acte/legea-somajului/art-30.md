@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 30
+
+Veniturile din alte surse ale bugetului asigurărilor pentru șomaj se constituie, în principal, din dobânzi, majorări pentru neplata la termen a contribuțiilor, restituiri ale creditelor acordate în baza legii, taxe încasate de Agenția Națională pentru Ocuparea Forței de Muncă din activitatea de formare profesională și cele pentru acreditarea furnizorilor de servicii de ocupare, penalități, amenzi și orice alte sume încasate potrivit legii la bugetul asigurărilor pentru șomaj.

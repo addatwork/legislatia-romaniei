@@ -1,0 +1,11 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 7
+
+(1) Agenția Națională pentru Ocuparea Forței de Muncă, pe baza documentelor primare de înregistrare a șomerilor, a comunicărilor făcute de furnizorii de servicii de ocupare acreditați și de angajatori privind locurile de muncă vacante, calculează indicatorii statistici prevăzuți la art. 6 alin. (1) lit. d)-h) și alți indicatori specifici pieței muncii.
+
+(2) Agenția Națională pentru Ocuparea Forței de Muncă elaborează, în funcție de necesități, analize, studii și cercetări statistice speciale privind situația și evoluția șomajului și a ocupării, la nivel național și teritorial, pe domenii de activitate.

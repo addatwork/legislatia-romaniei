@@ -1,0 +1,13 @@
+---
+articol: 61
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 61
+
+(1) Pentru șomerii care beneficiază de indemnizații de șomaj, în condițiile prevăzute de prezenta lege, participarea la serviciile de mediere, la solicitarea agențiilor pentru ocuparea forței de muncă la care sunt înregistrați, este obligatorie.
+
+(2) Șomerii care nu beneficiază de indemnizații de șomaj trebuie să depună o cerere la agențiile pentru ocuparea forței de muncă pentru a fi luați în evidenta în vederea medierii și, în cazul neîncadrării în muncă, să reînnoiască cererea la 6 luni.
+
+(3) De servicii de mediere gratuite beneficiază, la cerere, și persoanele prevăzute la art. 16 lit. c), d) și f).

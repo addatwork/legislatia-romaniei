@@ -1,0 +1,19 @@
+---
+articol: 59
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 59
+
+(1) Medierea muncii este activitatea prin care se realizează punerea în legătură a angajatorilor cu persoanele în căutarea unui loc de muncă, în vederea stabilirii de raporturi de muncă sau de serviciu.
+
+(2) Agențiile pentru ocuparea forței de muncă au obligația de a identifica locurile de muncă vacante la angajatori și a le face cunoscute persoanelor în căutarea unui loc de muncă.
+
+(3) Serviciile de mediere pentru persoanele în căutarea unui loc de muncă se acordă gratuit de către agențiile pentru ocuparea forței de muncă și constau în:
+
+a) informații privind locurile de muncă vacante și condițiile de ocupare a acestora prin publicarea, afișarea, organizarea de burse ale locurilor de muncă;
+
+b) mediere electronică având ca scop punerea automată în corespondență a cererilor și ofertelor de locuri de muncă prin intermediul tehnicii de calcul;
+
+c) preselecția candidaților corespunzător cerințelor locurilor de muncă oferite și în concordanță cu pregătirea, aptitudinile, experiența și cu interesele acestora.

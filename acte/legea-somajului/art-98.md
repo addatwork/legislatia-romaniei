@@ -1,0 +1,21 @@
+---
+articol: 98
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 98
+
+Instituțiile implicate în realizarea prevederilor prezentei legi sunt:
+
+a) Ministerul Muncii și Solidarității Sociale;
+
+b) Agenția Națională pentru Ocuparea Forței de Muncă;
+
+c) ministere și alte organe de specialitate ale administrației publice centrale;
+
+d) organizațiile sindicale și asociațiile patronale reprezentative la nivel național;
+
+e) prefecturile și autoritățile administrației publice locale;
+
+f) Comisia Națională de Promovare a Ocupării Forței de Muncă.

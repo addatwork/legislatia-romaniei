@@ -1,0 +1,11 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 14
+
+(1) Modificarea conținutului Clasificării ocupațiilor din România se aprobă prin hotărâre a Guvernului, la propunerea Ministerului Muncii și Solidarității Sociale și cu avizul Institutului Național de Statistică.
+
+(2) Înscrierea de noi ocupații în Clasificarea ocupațiilor din România se aprobă, la solicitarea celor interesați sau în baza unor reglementări speciale, prin ordin al ministrului muncii și solidarității sociale, care se publică în Monitorul Oficial al României, Partea I.
