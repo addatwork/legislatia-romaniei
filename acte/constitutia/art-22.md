@@ -1,0 +1,13 @@
+---
+articol: 22
+titlu: "Dreptul la viață și la integritatea fizică și psihică"
+cale: ["Titlul 2", "Capitolul 2"]
+---
+
+# Articolul 22 - Dreptul la viață și la integritatea fizică și psihică
+
+(1) Dreptul la viață, precum și dreptul la integritate fizică și psihică ale persoanei sînt garantate.
+
+(2) Nimeni nu poate fi supus torturii și nici unui fel de pedeapsă sau de tratament inuman ori degradant.
+
+(3) Pedeapsa cu moartea este interzisă.

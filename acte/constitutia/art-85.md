@@ -1,0 +1,11 @@
+---
+articol: 85
+titlu: "Numirea Guvernului"
+cale: ["Titlul 3", "Capitolul 2"]
+---
+
+# Articolul 85 - Numirea Guvernului
+
+(1) Președintele României desemnează un candidat pentru funcția de prim-ministru și numește Guvernul pe baza votului de încredere acordat de Parlament.
+
+(2) În caz de remaniere guvernamentală sau de vacanță a postului, Președintele revocă și numește, la propunerea primului-ministru, pe unii membri ai Guvernului.

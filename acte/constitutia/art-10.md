@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: "Relații internaționale"
+cale: ["Titlul 1"]
+---
+
+# Articolul 10 - Relații internaționale
+
+România întreține și dezvoltă relații pașnice cu toate statele și, în acest cadru, relații de bună vecinătate, întemeiate pe principiile și pe celelalte norme general admise ale dreptului internațional.

@@ -1,0 +1,11 @@
+---
+articol: 21
+titlu: "Accesul liber la justiție"
+cale: ["Titlul 2", "Capitolul 1"]
+---
+
+# Articolul 21 - Accesul liber la justiție
+
+(1) Orice persoană se poate adresa justiției pentru apărarea drepturilor, a libertăților și a intereselor sale legitime.
+
+(2) Nici o lege nu poate îngrădi exercitarea acestui drept.

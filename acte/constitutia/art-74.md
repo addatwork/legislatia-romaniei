@@ -1,0 +1,13 @@
+---
+articol: 74
+titlu: "Adoptarea legilor și a hotărîrilor"
+cale: ["Titlul 3", "Capitolul 1", "Secțiunea a 3-a"]
+---
+
+# Articolul 74 - Adoptarea legilor și a hotărîrilor
+
+(1) Legile organice și hotărîrile privind regulamentele Camerelor se adoptă cu votul majorității membrilor fiecărei Camere.
+
+(2) Legile ordinare și hotărîrile se adoptă cu votul majorității membrilor prezenți din fiecare Cameră.
+
+(3) La cererea Guvernului sau din proprie inițiativă, Parlamentul poate adopta proiecte de legi sau propuneri legislative cu procedură de urgență, stabilită potrivit regulamentului fiecărei Camere.

@@ -1,0 +1,13 @@
+---
+articol: 53
+titlu: "Contribuții financiare"
+cale: ["Titlul 2", "Capitolul 3"]
+---
+
+# Articolul 53 - Contribuții financiare
+
+(1) Cetățenii au obligația să contribuie, prin impozite și prin taxe, la cheltuielile publice.
+
+(2) Sistemul legal de impuneri trebuie să asigure așezarea justă a sarcinilor fiscale.
+
+(3) Orice alte prestații sînt interzise, în afara celor stabilite prin lege, în situații excepționale.

@@ -1,0 +1,9 @@
+---
+articol: 98
+titlu: "Răspunderea președintelui interimar"
+cale: ["Titlul 3", "Capitolul 2"]
+---
+
+# Articolul 98 - Răspunderea președintelui interimar
+
+Dacă persoana care asigură interimatul funcției de Președinte al României săvîrșește fapte grave, prin care se încalcă prevederile Constituției, se aplică articolul 95 și articolul 97.

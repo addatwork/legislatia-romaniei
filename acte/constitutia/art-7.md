@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: "Românii din străinătate"
+cale: ["Titlul 1"]
+---
+
+# Articolul 7 - Românii din străinătate
+
+Statul sprijină întărirea legăturilor cu românii din afara frontierelor țării și acționează pentru păstrarea, dezvoltarea și exprimarea identității lor etnice, culturale, lingvistice și religioase, cu respectarea legislației statului ai cărui cetățeni sînt.

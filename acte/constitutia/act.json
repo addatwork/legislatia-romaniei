@@ -1,0 +1,137 @@
+{
+  "cod": "constitutia",
+  "titlu": "Constituția României",
+  "in_vigoare_din": "1991-12-08",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 233 din 21 noiembrie 1991",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/1413",
+  "articole": 152,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 1",
+      "denumire": "Principii generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 2",
+      "denumire": "Drepturile, libertățile și îndatoririle fundamentale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 2",
+      "denumire": "Drepturile și libertățile fundamentale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 3",
+      "denumire": "Îndatoririle fundamentale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 4",
+      "denumire": "Avocatul Poporului"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 3",
+      "denumire": "Autoritățile publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 1",
+      "denumire": "Parlamentul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Organizarea și funcționarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Statutul deputaților și al senatorilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Legiferarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 2",
+      "denumire": "Președintele României"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 3",
+      "denumire": "Guvernul"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 4",
+      "denumire": "Raporturile Parlamentului cu Guvernul"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 5",
+      "denumire": "Administrația publică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Administrația publică centrală de specialitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Administrația publică locală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul 6",
+      "denumire": "Autoritatea judecătorească"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Instanțele judecătorești"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Ministerul Public"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Consiliul Superior al Magistraturii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 4",
+      "denumire": "Economia și finanțele publice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 5",
+      "denumire": "Curtea Constituțională"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 6",
+      "denumire": "Revizuirea Constituției"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul 7",
+      "denumire": "Dispoziții finale și tranzitorii"
+    }
+  ]
+}

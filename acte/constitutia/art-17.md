@@ -1,0 +1,9 @@
+---
+articol: 17
+titlu: "Cetățenii români în străinătate"
+cale: ["Titlul 2", "Capitolul 1"]
+---
+
+# Articolul 17 - Cetățenii români în străinătate
+
+Cetățenii români se bucură în străinătate de protecția statului român și trebuie să-și îndeplinească obligațiile, cu excepția acelora ce nu sînt compatibile cu absența lor din țară.

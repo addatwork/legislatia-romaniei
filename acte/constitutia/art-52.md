@@ -1,0 +1,13 @@
+---
+articol: 52
+titlu: "Apărarea țării"
+cale: ["Titlul 2", "Capitolul 3"]
+---
+
+# Articolul 52 - Apărarea țării
+
+(1) Cetățenii au dreptul și obligația să apere România.
+
+(2) Serviciul militar este obligatoriu pentru bărbații, cetățeni români, care au împlinit vîrsta de 20 de ani, cu excepția cazurilor prevăzute de lege.
+
+(3) Pentru pregătirea în cadrul serviciului militar activ, cetățenii pot fi încorporați pînă la vîrsta de 35 de ani.

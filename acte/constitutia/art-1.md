@@ -1,0 +1,13 @@
+---
+articol: 1
+titlu: "Statul român"
+cale: ["Titlul 1"]
+---
+
+# Articolul 1 - Statul român
+
+(1) România este stat național, suveran și independent, unitar și indivizibil.
+
+(2) Forma de guvernămînt a statului român este republica.
+
+(3) România este stat de drept, democratic și social, în care demnitatea omului, drepturile și libertățile cetățenilor, libera dezvoltare a personalității umane, dreptatea și pluralismul politic reprezintă valori supreme și sînt garantate.

@@ -1,0 +1,11 @@
+---
+articol: 80
+titlu: "Rolul Președintelui"
+cale: ["Titlul 3", "Capitolul 2"]
+---
+
+# Articolul 80 - Rolul Președintelui
+
+(1) Președintele României reprezintă statul român și este garantul independenței naționale, al unității și al integrității teritoriale a țării.
+
+(2) Președintele României veghează la respectarea Constituției și la buna funcționare a autorităților publice. În acest scop, Președintele exercită funcția de mediere între puterile statului, precum și între stat și societate.

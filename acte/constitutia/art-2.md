@@ -1,0 +1,11 @@
+---
+articol: 2
+titlu: "Suveranitatea"
+cale: ["Titlul 1"]
+---
+
+# Articolul 2 - Suveranitatea
+
+(1) Suveranitatea națională aparține poporului român, care o exercită prin organele sale reprezentative și prin referendum.
+
+(2) Nici un grup și nici o persoană nu pot exercita suveranitatea în nume propriu.

@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: "Sindicatele"
+cale: ["Titlul 1"]
+---
+
+# Articolul 9 - Sindicatele
+
+Sindicatele se constituie și își desfășoară activitatea potrivit cu statutele lor, în condițiile legii. Ele contribuie la apărarea drepturilor și la promovarea intereselor profesionale, economice și sociale ale salariaților.

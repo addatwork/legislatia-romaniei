@@ -1,0 +1,13 @@
+---
+articol: 19
+titlu: "Extrădarea și expulzarea"
+cale: ["Titlul 2", "Capitolul 1"]
+---
+
+# Articolul 19 - Extrădarea și expulzarea
+
+(1) Cetățeanul român nu poate fi extrădat sau expulzat din România.
+
+(2) Cetățenii străini și apatrizii pot fi extrădați numai în baza unei convenții internaționale sau în condiții de reciprocitate.
+
+(3) Expulzarea sau extrădarea se hotărăște de justiție.

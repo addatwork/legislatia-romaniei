@@ -1,0 +1,23 @@
+---
+articol: 30
+titlu: "Libertatea de exprimare"
+cale: ["Titlul 2", "Capitolul 2"]
+---
+
+# Articolul 30 - Libertatea de exprimare
+
+(1) Libertatea de exprimare a gîndurilor, a opiniilor sau a credințelor și libertatea creațiilor de orice fel, prin viu grai, prin scris, prin imagini, prin sunete sau prin alte mijloace de comunicare în public, sînt inviolabile.
+
+(2) Cenzura de orice fel este interzisă.
+
+(3) Libertatea presei implică și libertatea de a înființa publicații.
+
+(4) Nici o publicație nu poate fi suprimată.
+
+(5) Legea poate impune mijloacelor de comunicare în masă obligația de a face publică sursa finanțării.
+
+(6) Libertatea de exprimare nu poate prejudicia demnitatea, onoarea, viața particulară a persoanei și nici dreptul la propria imagine.
+
+(7) Sînt interzise de lege defăimarea țării și a națiunii, îndemnul la război de agresiune, la ură națională, rasială, de clasă sau religioasă, incitarea la discriminare, la separatism teritorial sau la violență publică, precum și manifestările obscene, contrare bunelor moravuri.
+
+(8) Răspunderea civilă pentru informația sau pentru creația adusă la cunoștință publică revine editorului sau realizatorului, autorului, organizatorului manifestării artistice, proprietarului mijlocului de multiplicare, al postului de radio sau de televiziune, în condițiile legii. Delictele de presă se stabilesc prin lege.

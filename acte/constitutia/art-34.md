@@ -1,0 +1,11 @@
+---
+articol: 34
+titlu: "Dreptul de vot"
+cale: ["Titlul 2", "Capitolul 2"]
+---
+
+# Articolul 34 - Dreptul de vot
+
+(1) Cetățenii au drept de vot de la vîrsta de 18 ani, împliniți pînă în ziua alegerilor inclusiv.
+
+(2) Nu au drept de vot debilii sau alienații mintal, puși sub interdicție, și nici persoanele condamnate, prin hotărîre judecătorească definitivă, la pierderea drepturilor electorale.
