@@ -1,0 +1,9 @@
+---
+articol: 69
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 69
+
+Folosirea temporară sau definitivă a unor terenuri din producția agricolă și silvică, în alte scopuri decît producția agricolă și silvică, se face numai în condițiile prevăzute de lege.

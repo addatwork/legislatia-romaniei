@@ -1,0 +1,11 @@
+---
+articol: 91
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 91
+
+Constatarea contravențiilor și aplicarea sancțiunilor se fac de către specialiștii împuterniciți în acest scop de Ministerul Agriculturii și Alimentației și Ministerul Mediului, de împuterniciții prefecturilor și ai organelor agricole și silvice județene și al municipiului București, precum și de către primari.
+
+Prin actul de constatare a contravenției se restabilesc situația anterioară și suportarea pagubelor de către cei vinovați.

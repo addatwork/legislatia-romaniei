@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Terenurile de orice fel, indiferent de destinație, de titlul pe baza căruia sînt deținute sau de domeniul public ori privat din care fac parte, constituie fondul funciar al României.

@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 7
+
+Fondul funciar și, în mod corespunzător, dreptul de proprietate și celelalte drepturi reale trebuie înregistrate în documentele de evidență funciară și de publicitate imobiliară prevăzute de lege.

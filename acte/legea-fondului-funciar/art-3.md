@@ -1,0 +1,9 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+În sensul prezentei legi, prin deținători de terenuri se înțeleg titularii dreptului de proprietate, ai altor drepturi reale asupra acestora sau cei care, potrivit legii civile, au calitatea de posesori ori deținători precari.

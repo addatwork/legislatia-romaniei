@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 49
+
+Actul de înstrăinare încheiat cu încălcarea dreptului de preemțiune prevăzut la art. 48 este anulabil.

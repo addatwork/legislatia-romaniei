@@ -1,0 +1,9 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 63
+
+În interesul lucrărilor de corectare a torenților și de gospodărire a apelor, statul poate face schimburi echivalente de terenuri cu proprietarii din perimetru, cînd pe terenul acestora urmează a se executa lucrări de amenajare cu caracter permanent. Schimbul se face numai cu acordul proprietarilor, prin act autentic, înregistrat în documentele de cadastru funciar.

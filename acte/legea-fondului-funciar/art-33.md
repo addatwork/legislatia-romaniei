@@ -1,0 +1,11 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 33
+
+Persoanele care au primit terenuri în condițiile prezentei legi, pe care sînt executate plantații de vii și pomi, vor rambursa diferența de credit rămasă de plată, corespunzător suprafeței primite. Rambursarea se face în bani sau produse agricole, în termenul de rambursare la care este obligată cooperativa agricolă de producție.
+
+Lucrările de îmbunătățiri funciare care se afla pe terenurile primite, inclusiv zonele de protecție aferente, trec în proprietatea unităților specializate de exploatare a unor astfel de lucrări, în condițiile legii.

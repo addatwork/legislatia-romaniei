@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 44
+
+Delimitarea teritorială a noilor proprietăți, rezultate din aplicarea prezentei legi, pornește de la actuala organizare a teritoriului și se face pe baza unor proiecte de parcelare întocmite de către organele de specialitate.

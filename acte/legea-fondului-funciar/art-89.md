@@ -1,0 +1,13 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 89
+
+Contravențiile prevăzute la art. 88 din prezenta lege se sancționează astfel:
+
+a) cele de la lit. a)-c), cu amenda de la 10.000 la 20.000 lei;
+
+b) cele de la lit. d)-h), cu amenda de la 20.000 la 50.000 lei.

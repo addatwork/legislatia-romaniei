@@ -1,0 +1,9 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 50
+
+Terenurile agricole din extravilan nu pot face obiectul unei executări silite sau voluntare decît în cazurile prevăzute de lege.

@@ -1,0 +1,9 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 52
+
+Punerea în posesie a noilor deținători potrivit art. 51 alin. 2 se face de către delegatul oficiului județean de cadastru și organizare a teritoriului, în prezenta părților interesate, operîndu-se în documentele cadastrale și în registrul agricol modificările survenite.

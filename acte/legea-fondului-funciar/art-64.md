@@ -1,0 +1,9 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 64
+
+Terenurile degradate și poluate, incluse în perimetrul de ameliorare, sînt scutite de taxe și impozite către stat, județ sau comuna, pe timpul cît durează ameliorarea lor.

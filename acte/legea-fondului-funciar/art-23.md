@@ -1,0 +1,11 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 23
+
+Terenurile din intravilan care au fost atribuite de cooperative, potrivit legii, cooperatorilor sau altor persoane îndreptățite, pentru construcția de locuințe și anexe gospodărești, rămîn și se înscriu în proprietatea actualilor deținători, chiar dacă atribuirea s-a făcut din terenurile preluate, indiferent în ce mod, de la foștii proprietari.
+
+Foștii proprietari vor fi compensați cu o suprafață de teren echivalenta, în intravilan, sau, în lipsă, cu teren extravilan în imediata vecinătate.

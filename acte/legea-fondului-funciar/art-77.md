@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 77
+
+Intravilanul localităților este cel existent la data de 1 ianuarie 1990, evidențiat în cadastrul funciar; el poate fi modificat numai în condițiile legii.

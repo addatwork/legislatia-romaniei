@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 45
+
+Terenurile proprietate privată, indiferent de titularul lor, sînt și rămîn în circuitul civil. Ele pot fi dobîndite și înstrăinate prin oricare din modurile stabilite de legislația civilă, cu respectarea dispozițiilor din prezenta lege.

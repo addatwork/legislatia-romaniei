@@ -1,0 +1,11 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 30
+
+Terenurile proprietatea statului aflate în exploatarea cooperativelor sînt la dispoziția comisiilor prevăzute la art. 11, în vederea atribuirii lor în proprietatea celor îndreptățiți, conform legii.
+
+Terenurile neatribuite, rămase la dispoziția comisiei, se vor prelua de către primării în vederea închirierii sau concesionarii lor la persoanele care doresc să le exploateze.

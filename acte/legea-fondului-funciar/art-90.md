@@ -1,0 +1,11 @@
+---
+articol: 90
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 90
+
+Sancțiunile se pot aplica și persoanelor juridice.
+
+La aplicarea sancțiunilor, pe lîngă împrejurările prevăzute de lege, se vor mai avea în vedere și mărimea suprafeței, categoria de folosință și clasa de fertilitate a terenului afectat.

@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 53
+
+Toți deținătorii de terenuri agricole sînt obligați să asigure cultivarea acestora și protecția solului.
