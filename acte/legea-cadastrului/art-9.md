@@ -22,7 +22,11 @@ e) dobânzi aferente disponibilităților din conturi și din depozite;
 
 f) alte venituri.
 
-Tarifele se stabilesc, se modifica și se actualizează prin hotărâre a consiliului de administrație al Agenției Naționale, cu avizul Ministerului Administrației și Internelor.
+Tarifele și încasările prevăzute la alin. 2 lit. a) și b) nu sunt purtătoare de T.V.A., fiind incluse în cazul operațiunilor de publicitate imobiliara în taxa notariala de timbru. Aceste tarife nu pot depăși 30% din valoarea taxei notariale de timbru.
+
+Taxele de publicitate imobiliară pot fi încasate de notarii publici în numele Agenției Naționale și pe chitantierele puse la dispoziție de către aceasta pe baza unei negocieri între Agenția Națională de Cadastru și Publicitate Imobiliară și Uniunea Națională a Notarilor Publici și care va face obiectul protocolului de colaborare.
+
+Tarifele se stabilesc, se modifica și se actualizează prin ordin al ministrului administrației și internelor, la propunerea Consiliului de administrație al Agenției Naționale.
 
 Veniturile încasate se virează în contul Agenției Naționale deschis la Trezoreria Statului.
 

@@ -8,7 +8,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 Se înființează Agenția Națională de Cadastru și Publicitate Imobiliară, denumită în continuare Agenția Națională, ca instituție publică cu personalitate juridică, unica autoritate în domeniu, aflată în subordinea Ministerului Administrației și Internelor, prin reorganizarea Oficiului Național de Cadastru, Geodezie și Cartografie și preluarea activității privind publicitatea imobiliară de la Ministerul Justiției.
 
-La nivelul fiecărui județ și în municipiul București se înființează oficiile de cadastru și publicitate imobiliară ca unități cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea actualelor oficii județene de cadastru, geodezie și cartografie și al municipiului București și a birourilor de carte funciară de pe lângă judecătorii.
+La nivelul fiecărui județ și în municipiul București se înființează oficiile de cadastru și publicitate imobiliară ca unități cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea actualelor oficii județene de cadastru, geodezie și cartografie și al municipiului București și a birourilor de carte funciară de pe lângă judecătorii. În circumscripția fiecărei judecătorii se înființează câte un birou de carte funciară, ca unitate subordonata Oficiului de Cadastru și Publicitate Imobiliară, care va prelua activitatea actualelor birouri de carte funciară ale judecatoriilor.
 
 Se înființează Centrul Național de Geodezie, Cartografie, Fotogrammetrie și Teledetectie ca unitate cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea Institutului de Cadastru, Geodezie, Fotogrammetrie și Cartografie.
 

@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 66
 
-Constituie contravenții următoarele fapte, dacă nu au fost săvârșite în astfel de condiții încât, potrivit legii penale, sa constituie infracțiuni:
+Constituie contravenții următoarele fapte, dacă nu au fost savirsite în astfel de condiții incit, potrivit legii penale, sa constituie infracțiuni:
 
 a) folosirea, în documente oficiale, a altor date cu privire la proprietari, terenuri sau construcții decit cele înscrise în documentația cadastrului;
 

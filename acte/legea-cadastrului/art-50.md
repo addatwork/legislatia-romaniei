@@ -6,9 +6,9 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 50
 
-(1) În cazul în care registratorul admite cererea, dispune înscrierea prin încheiere, dacă înscrisul îndeplinește din punct de vedere formal următoarele condiții:
+(1) În cazul în care registratorul admite cererea, dispune înscrierea prin încheiere, dacă înscrisul îndeplinește următoarele condiții:
 
-a) cerințele de validitate a actului juridic încheiat în forma autentică sau, după caz, a certificatului de moștenitor;
+a) este încheiat în forma autentică sau emana de la o autoritate publică;
 
 b) indică numele părților;
 

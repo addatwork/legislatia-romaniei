@@ -12,17 +12,17 @@ Publicitate imobiliară
 
 (1^1) Activitatea de publicitate imobiliara în cadrul oficiilor de cadastru și publicitate imobiliara este în responsabilitatea unui registrator asimilat consilierului juridic.
 
-(1^2) Ocuparea postului de registrator se va face în urma susținerii unui concurs organizat de Agenția Națională.
+(1^2) Ocuparea postului de registrator se va face în urma susținerii unui concurs organizat de către Agenția Națională. Candidații trebuie să fie licențiați ai unei facultăți de drept acreditate și să aibă o vechime de cel puțin 5 ani în activitatea juridică.
 
-(1^3) Prin excepție de la prevederile alin. 1^2, până la data organizării concursului, registratorii pot fi numiți din cadrul angajaților birourilor de carte funciară, care nu îndeplinesc condițiile de studii, dar au cel puțin 5 ani experienta în domeniul publicității imobiliare.
+(1^3) Prin excepție de la prevederile alin. 1^2, până la data organizării concursului, registratorii pot fi numiți din cadrul angajaților birourilor de carte funciară care nu îndeplinesc condițiile de studii, dar au cel puțin 5 ani de experienta în domeniul publicității imobiliare.
 
 (1^4) Registratorul răspunde pentru activitatea sa în condițiile legii.
 
 (1^5) În cadrul Agenției Naționale se va înființa Direcția de publicitate imobiliară care va coordona activitatea birourilor de carte funciară din cadrul oficiilor de cadastru și publicitate imobiliară, în vederea respectării legilor și reglementărilor în materie.
 
-(2) Unul sau mai multe imobile alipite, de pe teritoriul unei localități, aparținând aceluiași proprietar, formează corpul de proprietate ce se înscrie în cartea funciară.
+(2) Unul sau mai multe imobile alipite, de pe teritoriul unei localități, apartinind aceluiași proprietar, formează corpul de proprietate ce se înscrie în cartea funciară.
 
-(3) Mai multe corpuri de proprietăți, de pe teritoriul aceleași localități, aparținând unui proprietar, formează partida sa cadastrala ce se înscrie în aceeași carte funciară.
+(3) Mai multe corpuri de proprietăți, de pe teritoriul aceleași localități, apartinind unui proprietar, formează partida sa cadastrala ce se înscrie în aceeași carte funciară.
 
 (4) Cărțile funciare întocmite și numerotate pe teritoriul administrativ al fiecărei localități alcătuiesc, împreună, registrul cadastral de publicitate imobiliară al acestui teritoriu, ce se ține de către biroul de carte funciară al judecătoriei în a cărei rază teritorială de activitate este situat bunul respectiv.
 
