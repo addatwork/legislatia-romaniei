@@ -10,16 +10,32 @@ cale: []
 
 (2) Rola jurnal este documentul pe care se înscriu toate datele din bonurile fiscale și se păstrează în arhiva agenților economici timp de 2 ani de la data încheierii exercițiului financiar în cursul căruia a fost întocmit.
 
-(3) Raportul fiscal de închidere zilnica este documentul care conține: denumirea și codul fiscal ale agentului economic emitent; adresa de la locul de instalare a aparatului de marcat electronic fiscal; logotipul și seria fiscală ale aparatului; numărul de ordine numerotat progresiv; data și ora emiterii; numărul bonurilor emise în ziua respectiva; valoarea totală a operațiunilor efectuate și totalul taxei pe valoarea adăugată, cu precizarea nivelului cotei, valoarea totală a operațiunilor scutite de taxa pe valoarea adăugată, precum și valoarea taxelor care nu se cuprind în baza de impozitare a taxei pe valoarea adăugată. Raportul fiscal de închidere zilnica reprezintă documentul pe baza căruia se înregistrează veniturile din activitatea de comerț sau de prestări de servicii în evidența contabilă a utilizatorului.
+(3) Raportul fiscal de închidere zilnică este documentul care conține: denumirea și codul fiscal ale agentului economic emitent; adresa de la locul de instalare a aparatului de marcat electronic fiscal; logotipul și seria fiscală ale aparatului; numărul de ordine numerotat progresiv; data și ora emiterii; numărul bonurilor emise în ziua respectivă; valoarea totală a operațiunilor efectuate și totalul taxei pe valoarea adăugată, cu precizarea nivelului cotei, valoarea totală a operațiunilor scutite de taxa pe valoarea adăugată, precum și valoarea taxelor care nu se cuprind în baza de impozitare a taxei pe valoarea adăugată.
 
-(4) Registrul special prevăzut la art. 1 alin. (5) și raportul fiscal de închidere zilnica sunt documente avute în vedere de către organele fiscale cu ocazia verificării veniturilor care stau la baza determinării impozitelor și taxelor datorate bugetului de stat. Aceste documente se arhiveaza și se păstrează pe o perioadă de 10 ani.
+(4) Registrul special prevăzut la art. 1 alin. (5) și raportul fiscal de închidere zilnica sunt documente avute în vedere de către organele fiscale cu ocazia verificării veniturilor care stau la baza determinării impozitelor și taxelor datorate bugetului de stat. Registrul special prevăzut la art. 1 alin. (5) se arhiveaza și se păstrează pe o perioadă de 10 ani, iar raportul fiscal de închidere zilnica, pe o perioadă de 5 ani.
 
 (5) Agenții economici care utilizează aparate de marcat electronice fiscale, la umplerea memoriei fiscale, atunci când aceasta trebuie înlocuită ca urmare a defectării, ori când nu mai poate fi folosită de către utilizatori din diverse motive, precum și în cazul în care aceștia își încetează activitatea, sunt obligați ca, după citirea memoriei și preluarea rolei pe care sunt înregistrate datele din aceasta de către organul fiscal teritorial, să predea memoria fiscală spre păstrare și arhivare direcțiilor generale ale finanțelor publice județene sau a municipiului București, după caz. Păstrarea și arhivarea memoriilor fiscale se asigură pentru o perioadă de minimum 10 ani.
 
-(6) Agenții economici care utilizează aparate de marcat electronice fiscale sunt obligați sa folosească numai consumabile furnizate de către distribuitorii autorizați care asigura menținerea lizibilitatii datelor pe perioada de arhivare prevăzută.
+(6) Utilizatorii de aparate de marcat electronice fiscale sunt obligați:
 
-(7) Consumabilele pentru aparatele de marcat electronice fiscale livrate utilizatorilor de către distribuitorii autorizați vor fi personalizate prin marcarea acestora cu datele necesare identificării lor.
+a) să folosească numai consumabile de tipul și cu caracteristicile tehnice prevăzute în manualul de utilizare a aparatului respectiv;
 
-(8) Agenții economici prevăzuți la art. 1 alin. (1) au obligația ca lunar, o dată cu Declarația privind obligațiile de plată la bugetul de stat, sa predea organului fiscal teritorial raportul memoriei fiscale pe perioada de raportare.
+b) să folosească numai consumabile care asigură menținerea lizibilității datelor pe perioada de arhivare prevăzută de prezenta ordonanță de urgență;
 
-(9) Investițiile efectuate pentru achiziționarea aparatelor de marcat electronice fiscale sunt sume deductibile fiscal integral în luna înregistrării achiziției, cu condiția instalării și utilizării aparatelor în aceasta luna.
+c) să solicite distribuitorului autorizat de la care a cumpărat aparatul sau unității acreditate de către acesta completarea manualului de utilizare cu informații privind tipul și caracteristicile tehnice ale consumabilelor, dacă manualul de utilizare a aparatului respectiv nu conține astfel de informații;
+
+d) să încheie cu furnizorii consumabilelor contracte ferme conținând clauze de livrare numai a consumabilelor de tipul și cu caracteristicile tehnice prevăzute în manualul de utilizare, care să asigure menținerea lizibilității datelor pe perioada de arhivare prevăzută de prezenta ordonanță de urgență, precum și clauze privind daunele la care sunt îndreptățiți utilizatorii în cazul nerespectării clauzelor contractuale de către furnizori.
+
+(6^1) Distribuitorii autorizați sunt obligați ca, în mod direct sau prin unitățile acreditate de către aceștia, sa completeze, la cererea utilizatorilor, manualul de utilizare cu informații privind tipul și caracteristicile tehnice ale consumabilelor, dacă manualul de utilizare a aparatului respectiv nu conține astfel de informații.
+
+(6^2) Furnizorii consumabilelor destinate aparatelor de marcat electronice fiscale, agenți economici producători, importatori sau comercianți, sunt obligați să livreze utilizatorilor numai consumabilele prevăzute în contractele ferme încheiate conform alin. (6) lit. d).
+
+(7) Utilizatorii și furnizorii consumabilelor răspund solidar pentru nerespectarea prevederilor prezentei ordonanțe de urgență referitoare la tipul și caracteristicile tehnice ale consumabilelor folosite și, respectiv, furnizate, precum și la condiția privind menținerea lizibilitatii datelor pe perioada de arhivare stabilită.
+
+(7^1) Abrogat.
+
+(7^2) Abrogat.
+
+(8) Agenții economici prevăzuți la art. 1 alin. (1) au obligația ca lunar, până la data de 25 inclusiv a lunii următoare, să predea organului fiscal teritorial raportul memoriei fiscale pe perioada de raportare.
+
+(9) Abrogat.

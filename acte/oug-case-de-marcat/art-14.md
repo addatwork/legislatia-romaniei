@@ -6,4 +6,6 @@ cale: []
 
 # Articolul 14
 
-Neîndeplinirea obligației agenților economici prevăzuți la art. 1 de a se dota și de a utiliza aparate de marcat electronice fiscale la termenele prevăzute la art. 6 atrage suspendarea activității unității până în momentul înlăturării cauzelor care au generat aceasta.
+(1) Neîndeplinirea obligației agenților economici prevăzuți la art. 1 de a se dota cu aparate de marcat electronice fiscale la termenele prevăzute la art. 6 atrage și suspendarea activității unității până la momentul înlăturării cauzelor care au generat aceasta.
+
+(2) Nerespectarea de către agenții economici a prevederilor art. 10 lit. b), referitoare la neutilizarea aparatelor de marcat electronice fiscale, neemiterea bonurilor fiscale pentru toate bunurile livrate sau serviciile prestate, emiterea de bonuri cu o valoare inferioara celei reale și nereintroducerea datelor înscrise pe rola jurnal privind tranzacțiile efectuate de la ultima închidere zilnica până în momentul stergerii memoriei operative, atrage și suspendarea activității unității pe o perioadă de 3 luni.

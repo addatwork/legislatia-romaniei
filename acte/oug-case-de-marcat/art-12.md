@@ -6,8 +6,8 @@ cale: []
 
 # Articolul 12
 
-(1) Constatarea contravențiilor, precum și aplicarea sancțiunilor se fac de către organele de specialitate din Ministerul Finanțelor Publice, precum și din unitățile sale teritoriale.
+(1) Constatarea contravențiilor, precum și aplicarea sancțiunilor se fac de către organele de specialitate din Ministerul Finanțelor Publice și din unitățile sale teritoriale, precum și de către comisarii Gărzii Financiare.
 
-(2) Contestarea actelor de control întocmite de organele prevăzute la alin. (1) și soluționarea contestațiilor, cu excepția celor formulate împotriva deciziei de retragere a avizului de distribuție și utilizare a aparatelor de marcat electronice fiscale, se efectuează potrivit legislației în vigoare privind soluționarea contestațiilor împotriva măsurilor dispuse prin actele de control sau de impunere întocmite de Ministerul Finanțelor Publice.
+(2) Contestarea actelor de control întocmite de organele prevăzute la alin. (1) și soluționarea contestațiilor, cu excepția celor formulate împotriva deciziei de retragere a avizului de distribuție și utilizare a aparatelor de marcat electronice fiscale, se efectuează potrivit legislației privind regimul juridic al contravențiilor.
 
 (3) Prevederile prezentei ordonanțe de urgență se completează cu dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor.

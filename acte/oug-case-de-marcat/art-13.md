@@ -8,4 +8,4 @@ cale: []
 
 (1) În cazul repetarii faptei prevăzute la art. 10 lit. h), o dată cu aplicarea amenzii contravenționale organele de control vor propune comisiei prevăzute la art. 5 alin. (1) și retragerea avizului eliberat distribuitorului pentru distribuția și comercializarea aparatelor de marcat electronice fiscale.
 
-(2) În cazul repetarii faptei prevăzute la art. 10 lit. a), referitoare la comercializarea aparatelor de marcat electronice fiscale neavizate de comisia prevăzută la art. 5 alin. (1), o dată cu aplicarea amenzii contravenționale organele de control vor dispune și confiscarea încasărilor obținute de agentul economic contravenient din aceasta activitate, sumele făcându-se venit la bugetul de stat.
+(2) Încălcarea dispozițiilor art. 10 lit. a), referitoare la comercializarea aparatelor de marcat electronice fiscale neavizate de comisia prevăzută la art. 5 alin. (1), atrage și confiscarea încasărilor obținute de agentul economic din această activitate, sumele făcându-se venit la bugetul de stat.
