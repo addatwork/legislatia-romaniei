@@ -6,4 +6,4 @@ cale: ["Capitolul I"]
 
 # Articolul 1
 
-Constituie contravenție fapta săvârșită cu vinovăție, stabilită și sancționată ca atare prin lege, prin hotărâre a Guvernului ori prin hotărâre a consiliului local al comunei, orașului, municipiului sau al sectorului municipiului București, a consiliului județean ori a Consiliului General al Municipiului București.
+Legea contravențională apără valorile sociale, care nu sunt ocrotite prin legea penală. Constituie contravenție fapta săvârșită cu vinovăție, stabilită și sancționată prin lege, ordonanța, prin hotărâre a Guvernului sau, după caz, prin hotărâre a consiliului local al comunei, orașului, municipiului sau al sectorului municipiului București, a consiliului județean ori a Consiliului General al Municipiului București.

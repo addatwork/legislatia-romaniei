@@ -6,7 +6,7 @@ cale: ["Capitolul III"]
 
 # Articolul 22
 
-(1) În cazul contravențiilor pentru care legea prevede sancțiunea închisorii contravenționale alternativ cu amendă, dacă agentul constatator apreciază ca sancțiunea amenzii nu este îndestulătoare, încheie procesul-verbal de constatare și îl înaintează în cel mult 48 de ore judecătoriei în a cărei rază teritorială a fost săvârșită contravenția, pentru aplicarea sancțiunii corespunzătoare.
+(1) În cazul contravențiilor pentru care legea prevede sancțiunea închisorii contravenționale alternativ cu amendă, dacă agentul constatator apreciază ca sancțiunea amenzii nu este îndestulătoare, încheie procesul-verbal de constatare și îl înaintează în cel mult 48 de ore judecătoriei în a cărei rază teritorială a fost săvârșită contravenția, pentru aplicarea sancțiunii corespunzătoare. Judecata se face cu participarea procurorului.
 
 (2) În cazul în care se apreciază ca se impune aplicarea închisorii contravenționale, instanța va dispune înlocuirea închisorii cu sancțiunea obligării la prestarea unei activități în folosul comunității, dacă persoana care a săvârșit contravenția este de acord.
 

@@ -36,4 +36,8 @@ g) desființarea lucrărilor și aducerea terenului în starea inițială.
 
 (4) Prin legi speciale se pot stabili și alte sancțiuni principale sau complementare.
 
-(5) Sancțiunea stabilită trebuie să fie proporțională cu gradul de pericol social al faptei săvârșite. Sancțiunile complementare se aplică în funcție de natura și de gravitatea faptei și pot fi cumulate.
+(5) Sancțiunea stabilită trebuie să fie proporțională cu gradul de pericol social al faptei săvârșite.
+
+(6) Sancțiunile complementare se aplică în funcție de natura și de gravitatea faptei.
+
+(7) Pentru una și aceeași contravenție se poate aplica numai o sancțiune contravențională principala și una sau mai multe sancțiuni complementare.
