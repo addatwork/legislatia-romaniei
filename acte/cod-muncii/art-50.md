@@ -16,7 +16,7 @@ c) carantină;
 
 d) efectuarea serviciului militar obligatoriu;
 
-e) exercitarea unei funcții în cadrul unei autorități executive, legislative ori judecătorești, pe toată durata mandatului;
+e) exercitarea unei funcții în cadrul unei autorități executive, legislative ori judecătorești, pe toată durata mandatului, dacă legea nu prevede altfel;
 
 f) îndeplinirea unei funcții de conducere salarizate în sindicat;
 

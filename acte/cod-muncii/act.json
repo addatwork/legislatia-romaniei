@@ -1,11 +1,15 @@
 {
   "cod": "cod-muncii",
   "titlu": "Codul muncii (Legea nr. 53/2003)",
-  "in_vigoare_din": "2003-03-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2003-11-21",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 72 din 5 februarie 2003",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/41627",
+  "act_modificator": {
+    "titlu": "Legea nr. 480/2003",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 814 din 18 noiembrie 2003",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/47812"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/49193",
   "articole": 298,
   "cuprins": [
     {
