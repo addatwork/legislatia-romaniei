@@ -14,4 +14,4 @@ cale: ["Capitolul III"]
 
 (4) Plafoanele de cheltuieli aferente serviciilor de redactare a programelor de dezvoltare a întreprinderilor mici și mijlocii, serviciilor de conducere a programelor și cele complementare acestora, de monitorizare, evaluare și control, vor fi stabilite la aprobarea bugetului fiecărui program, dar nu mai mult de 10% din valoarea sumelor alocate pentru programul propriu-zis.
 
-(5) Sumele alocate potrivit prezentului articol pot fi utilizate și pentru acoperirea unor cheltuieli proprii de funcționare ale ordonatorilor de credite, numai în măsura în care activitățile acestora, consacrate stimulării întreprinderilor mici și mijlocii, și cheltuielile proprii aferente pot fi evidențiate și urmărite distinct.
+(5) Abrogat.
