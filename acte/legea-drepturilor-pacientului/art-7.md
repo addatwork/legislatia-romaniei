@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 7
+
+Pacientul are dreptul de a decide dacă mai dorește să fie informat în cazul în care informațiile prezentate de către medic i-ar cauza suferință.

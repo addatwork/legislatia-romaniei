@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 31
+
+Pacientul are dreptul la îngrijiri terminale pentru a putea muri în demnitate.

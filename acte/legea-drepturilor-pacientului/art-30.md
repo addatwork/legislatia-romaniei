@@ -1,0 +1,11 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 30
+
+(1) Intervențiile medicale asupra pacientului se pot efectua numai dacă există condițiile de dotare necesare și personal acreditat.
+
+(2) Se exceptează de la prevederile alin. (1) cazurile de urgență apărute în situații extreme.

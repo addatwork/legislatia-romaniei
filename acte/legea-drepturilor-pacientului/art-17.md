@@ -1,0 +1,11 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 17
+
+(1) În cazul în care furnizorii de servicii medicale consideră că intervenția este în interesul pacientului, iar reprezentantul legal refuză să își dea consimțământul, decizia este declinată unei comisii de arbitraj de specialitate.
+
+(2) Comisia de arbitraj este constituită din 3 medici pentru pacienții internați în spitale și din 2 medici pentru pacienții din ambulator.

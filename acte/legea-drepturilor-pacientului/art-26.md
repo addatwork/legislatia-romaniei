@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 26
+
+Dreptul femeii la viață prevalează în cazul în care sarcina reprezintă un factor de risc major și imediat pentru viața mamei.

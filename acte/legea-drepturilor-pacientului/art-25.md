@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 25
+
+(1) Orice amestec în viața privată, familială a pacientului este interzis, cu excepția cazurilor în care aceasta imixtiune influențează pozitiv diagnosticul, tratamentul ori îngrijirile acordate și numai cu consimțământul pacientului.
+
+(2) Sunt considerate excepții cazurile în care pacientul reprezintă pericol pentru sine sau pentru sănătatea publică.

@@ -1,0 +1,9 @@
+---
+articol: 32
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 32
+
+Pacientul poate beneficia de sprijinul familiei, al prietenilor, de suport spiritual, material și de sfaturi pe tot parcursul îngrijirilor medicale. La solicitarea pacientului, în măsura posibilităților, mediul de îngrijire și tratament va fi creat cât mai aproape de cel familial.

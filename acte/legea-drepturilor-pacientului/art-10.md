@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 10
+
+Rudele și prietenii pacientului pot fi informați despre evoluția investigațiilor, diagnostic și tratament, cu acordul pacientului.

@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 9
+
+Pacientul are dreptul de a cere în mod expres să nu fie informat și de a alege o altă persoană care să fie informată în locul său.

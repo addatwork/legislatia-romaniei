@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Pacienții au dreptul la îngrijiri medicale de cea mai înaltă calitate de care societatea dispune, în conformitate cu resursele umane, financiare și materiale.

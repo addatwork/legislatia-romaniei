@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 22
+
+Informațiile cu caracter confidențial pot fi furnizate numai în cazul în care pacientul își dă consimțământul explicit sau dacă legea o cere în mod expres.

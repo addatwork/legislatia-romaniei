@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 18
+
+Consimțământul pacientului este obligatoriu pentru recoltarea, păstrarea, folosirea tuturor produselor biologice prelevate din corpul său, în vederea stabilirii diagnosticului sau a tratamentului cu care acesta este de acord.

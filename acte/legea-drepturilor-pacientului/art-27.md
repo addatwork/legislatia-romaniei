@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 27
+
+Pacientul are dreptul la informații, educație și servicii necesare dezvoltării unei vieți sexuale normale și sănătății reproducerii, fără nici o discriminare.

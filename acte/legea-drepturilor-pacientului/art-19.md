@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 19
+
+Consimțământul pacientului este obligatoriu în cazul participării sale în învățământul medical clinic și la cercetarea științifică. Nu pot fi folosite pentru cercetare științifică persoanele care nu sunt capabile să își exprime voința, cu excepția obținerii consimțământului de la reprezentantul legal și dacă cercetarea este făcută și în interesul pacientului.

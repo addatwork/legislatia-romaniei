@@ -1,0 +1,52 @@
+{
+  "cod": "legea-drepturilor-pacientului",
+  "titlu": "Legea drepturilor pacientului (Legea nr. 46/2003)",
+  "in_vigoare_din": "2003-02-28",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 51 din 29 ianuarie 2003",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/41483",
+  "articole": 40,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Dreptul pacientului la informația medicală"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Consimțământul pacientului privind intervenția medicală"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dreptul la confidențialitatea informațiilor și viața privată a pacientului"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturile pacientului în domeniul reproducerii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Drepturile pacientului la tratament și îngrijiri medicale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 20
+
+Pacientul nu poate fi fotografiat sau filmat într-o unitate medicală fără consimțământul său, cu excepția cazurilor în care imaginile sunt necesare diagnosticului sau tratamentului și evitării suspectării unei culpe medicale.

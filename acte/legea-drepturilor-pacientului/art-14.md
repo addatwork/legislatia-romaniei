@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 14
+
+Când pacientul nu își poate exprima voința, dar este necesară o intervenție medicală de urgență, personalul medical are dreptul sa deducă acordul pacientului dintr-o exprimare anterioară a voinței acestuia.

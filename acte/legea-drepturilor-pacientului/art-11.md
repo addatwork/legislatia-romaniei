@@ -1,0 +1,9 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 11
+
+Pacientul are dreptul de a cere și de a obține o altă opinie medicală.

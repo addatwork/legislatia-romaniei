@@ -1,0 +1,9 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 21
+
+Toate informațiile privind starea pacientului, rezultatele investigațiilor, diagnosticul, prognosticul, tratamentul, datele personale sunt confidențiale chiar și după decesul acestuia.

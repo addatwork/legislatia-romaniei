@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 16
+
+În cazul în care se cere consimțământul reprezentantului legal, pacientul trebuie să fie implicat în procesul de luare a deciziei atât cât permite capacitatea lui de înțelegere.
