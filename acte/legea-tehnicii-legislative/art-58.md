@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: "Efectele dispozițiilor de modificare și de completare"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 58 - Efectele dispozițiilor de modificare și de completare
+
+Dispozițiile de modificare și de completare se încorporează, de la data intrării lor în vigoare, în actul de bază, identificându-se cu acesta. Intervențiile ulterioare de modificare sau de completare a acestora trebuie raportate tot la actul de bază.

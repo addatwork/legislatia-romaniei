@@ -1,0 +1,15 @@
+---
+articol: 44
+titlu: "Alineatul"
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 44 - Alineatul
+
+(1) În cazul în care din dispoziția normativă primară a unui articol decurg, în mod organic, mai multe ipoteze juridice, acestea vor fi prezentate în alineate distincte, asigurându-se articolului o succesiune logică a ideilor și o coerență a reglementării.
+
+(2) Alineatul, ca subdiviziune a articolului, este constituit, de regulă, dintr-o singură propoziție sau frază, prin care se reglementează o ipoteză juridică specifică ansamblului articolului; dacă dispoziția nu poate fi exprimată într-o singură propoziție sau frază, se pot adăuga noi propoziții sau fraze, separate prin punct și virgulă. Alineatul se evidențiază printr-o ușoară retragere de la alinierea textului pe verticală.
+
+(3) Dacă în cuprinsul unui articol se utilizează un termen sau o expresie care are în contextul actului normativ un alt înțeles decât cel obișnuit, înțelesul specific al acesteia trebuie definit în cadrul unui alineat subsecvent. În cazul în care frecvența unor astfel de termeni și expresii este mare, actul normativ trebuie să cuprindă în structura sa un grupaj de definiții sau o anexă cu un index de termeni.
+
+(4) În actele normative cu o anumită întindere, dacă un articol are două sau mai multe alineate, acestea se numerotează la începutul fiecăruia cu cifre arabe cuprinse în paranteză. Pentru claritatea, concizia și caracterul unitar al textului unui articol se recomandă ca acesta să nu fie format dintr-un număr prea mare de alineate.

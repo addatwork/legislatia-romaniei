@@ -1,0 +1,13 @@
+---
+articol: 61
+titlu: "Condițiile de formă și de fond ale abrogării"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 61 - Condițiile de formă și de fond ale abrogării
+
+(1) Abrogarea poate fi dispusă, de regulă, printr-o dispoziție distinctă în finalul unui act normativ care reglementează o anumită problematică, dacă aceasta afectează dispoziții normative anterioare, conexe cu ultima reglementare.
+
+(2) În cadrul operațiunilor de sistematizare și unificare a legislației se pot elabora și adopta acte normative de abrogare distincte, având ca obiect exclusiv abrogarea mai multor acte normative.
+
+(3) În vederea abrogării, dispozițiile normative vizate trebuie determinate expres, începând cu legile și apoi cu celelalte acte normative, prin menționarea tuturor datelor de identificare a acestora.

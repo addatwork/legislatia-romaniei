@@ -1,0 +1,11 @@
+---
+articol: 1
+titlu: "Activitatea de legiferare"
+cale: ["Capitolul I"]
+---
+
+# Articolul 1 - Activitatea de legiferare
+
+(1) Reglementarea relațiilor sociale prin lege și prin celelalte categorii de acte normative se realizează cu respectarea principiilor generale de legiferare proprii sistemului dreptului românesc.
+
+(2) Actele normative se inițiază, se elaborează, se adoptă și se aplică în conformitate cu prevederile Constituției României, cu dispozițiile prezentei legi, precum și cu principiile ordinii de drept.

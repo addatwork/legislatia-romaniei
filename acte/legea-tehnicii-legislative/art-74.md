@@ -1,0 +1,9 @@
+---
+articol: 74
+titlu: "Sfera reglementării"
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 74 - Sfera reglementării
+
+Ordinele, instrucțiunile și alte asemenea acte trebuie să se limiteze strict la cadrul stabilit de actele pe baza și în executarea cărora au fost emise și nu pot conține soluții care să contravină prevederilor acestora.

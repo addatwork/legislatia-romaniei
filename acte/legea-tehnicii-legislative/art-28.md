@@ -1,0 +1,17 @@
+---
+articol: 28
+titlu: "Instrumentele de prezentare și motivare"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 28 - Instrumentele de prezentare și motivare
+
+(1) Proiectele de acte normative trebuie însoțite de următoarele documente de motivare:
+
+a) expuneri de motive - în cazul proiectelor de legi și al propunerilor legislative;
+
+b) note de fundamentare - în cazul ordonanțelor și al hotărârilor Guvernului; ordonanțele care trebuie supuse aprobării Parlamentului, potrivit legii de abilitare, precum și ordonanțele de urgență se transmit Parlamentului însoțite de expunerea de motive la proiectul legii de aprobare a acestora;
+
+c) referate de aprobare - pentru celelalte acte normative.
+
+(2) Expunerile de motive, notele de fundamentare și referatele de aprobare constituie instrumentele de prezentare și motivare ale noilor reglementări propuse.

@@ -1,0 +1,9 @@
+---
+articol: 69
+titlu: "Aplicarea normelor de tehnică legislativă"
+cale: ["Capitolul VII"]
+---
+
+# Articolul 69 - Aplicarea normelor de tehnică legislativă
+
+Normele de tehnică legislativă sunt aplicabile în mod corespunzător și proiectelor de acte normative prin care se ratifică sau se aprobă tratate sau alte înțelegeri internaționale.

@@ -1,0 +1,13 @@
+---
+articol: 4
+titlu: "Ierarhia actelor normative"
+cale: ["Capitolul I"]
+---
+
+# Articolul 4 - Ierarhia actelor normative
+
+(1) Actele normative se elaborează în funcție de ierarhia lor, de categoria acestora și de autoritatea publică competentă să le adopte.
+
+(2) Categoriile de acte normative și normele de competența privind adoptarea acestora sunt stabilite prin Constituție și prin celelalte legi.
+
+(3) Actele normative date în executarea legilor, ordonanțelor sau a hotărârilor Guvernului se emit în limitele și potrivit normelor care le ordonă.

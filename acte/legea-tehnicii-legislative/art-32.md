@@ -1,0 +1,9 @@
+---
+articol: 32
+titlu: "Sistematizarea ideilor în text"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 32 - Sistematizarea ideilor în text
+
+Pentru asigurarea unei succesiuni logice a soluțiilor legislative preconizate și realizarea unei armonii interioare a actului normativ redactarea textului proiectului trebuie precedată de întocmirea unui plan de grupare a ideilor în funcție de conexiunile și de raportul firesc dintre ele, în cadrul concepției generale a reglementării.

@@ -1,0 +1,19 @@
+---
+articol: 42
+titlu: "Atestarea autenticității actului normativ"
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 42 - Atestarea autenticității actului normativ
+
+(1) Actul normativ adoptat se semnează de reprezentantul legal al emitentului, se datează și se numerotează.
+
+(2) Data legii este aceea la care i se dă număr, după promulgare. Pentru actele normative ale Parlamentului, care, potrivit legii, nu se supun promulgării, data actului este aceea a adoptării.
+
+(3) Actele Guvernului poartă data ședinței Guvernului în care actul a fost aprobat. Data celorlalte acte normative este aceea la care au fost semnate.
+
+(4) Numerotarea actelor normative se face în ordinea datării lor, separat pe fiecare an calendaristic.
+
+(5) La legi este obligatoriu ca în finalul actului să se facă mențiunea despre îndeplinirea dispoziției constituționale privind legalitatea adoptării de către cele două Camere ale Parlamentului.
+
+(6) Formula de atestare a legalității adoptării legii, utilizata de fiecare Cameră în ordinea adoptării, este: "Această lege a fost adoptată de... în ședința din..., cu respectarea prevederilor art. 74 alin. (1)" sau, după caz, "art. 74 alin. (2) din Constituția României". Formula este urmată de semnatura președintelui Camerei respective.

@@ -1,0 +1,13 @@
+---
+articol: 64
+titlu: "Actele normative cu aplicare limitată"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 64 - Actele normative cu aplicare limitată
+
+(1) Actele normative pot avea aplicare limitată în timp, în spațiu sau privind obiectul reglementării.
+
+(2) Prin acte normative ulterioare se poate prelungi, extinde sau restrânge durata actelor normative temporare, precum și a celor cu aplicare limitată în spațiu sau privind obiectul reglementării.
+
+(3) Dispoziția de prelungire a termenului de aplicare a actului normativ temporar trebuie să intervină înainte de expirarea termenului și să indice, când este cazul, noul termen.

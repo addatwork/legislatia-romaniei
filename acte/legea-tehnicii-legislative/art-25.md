@@ -1,0 +1,15 @@
+---
+articol: 25
+titlu: "Teze prealabile"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 25 - Teze prealabile
+
+(1) În cazul proiectelor de coduri sau al altor legi complexe, anume determinate, la inițiativa Parlamentului ori a Guvernului se pot constitui la Consiliul Legislativ sau sub coordonarea acestuia comisii de specialitate pentru elaborarea proiectelor respective.
+
+(2) În cazul proiectelor de coduri și al altor legi complexe, care interesează domeniul de activitate al justiției, comisiile de elaborare se instituie de Ministerul Justiției. În componența comisiei constituite se include un reprezentant al Consiliului Legislativ, desemnat de președintele acestuia.
+
+(3) Comisiile de specialitate vor întocmi, pe baza unor studii și documentări științifice, teze prealabile care să reflecte concepția generală, principiile, noile orientări și principalele soluții ale reglementărilor preconizate.
+
+(4) Înainte de definitivarea tezelor, concluziile studiilor, cuprinzând liniile directoare ale concepției de ansamblu a viitoarei reglementări, se înaintează, pentru exprimarea punctului de vedere, ministerelor și celorlalte autorități publice interesate.

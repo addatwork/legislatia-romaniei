@@ -1,0 +1,17 @@
+---
+articol: 60
+titlu: "Abrogarea"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 60 - Abrogarea
+
+(1) Prevederile cuprinse într-un act normativ, contrare unei noi reglementări de același nivel sau de nivel superior, trebuie abrogate. Abrogarea poate fi totală sau parțială.
+
+(2) În cazul unor abrogări parțiale intervenite succesiv, ultima abrogare se va referi la întregul act normativ, nu numai la textele rămase în vigoare.
+
+(3) Abrogarea unei dispoziții sau a unui act normativ are totdeauna caracter definitiv. Nu este admis ca prin abrogarea unui act de abrogare anterior să se repuna în vigoare actul normativ inițial.
+
+(4) Dacă o normă de nivel inferior, cu același obiect, nu a fost abrogată expres de actul normativ de nivel superior, această obligație îi revine autorității care a emis prima actul.
+
+(5) Abrogările parțiale sunt asimilate modificărilor de acte normative, actul normativ abrogat parțial rămânând în vigoare prin dispozițiile sale neabrogate.

@@ -1,0 +1,11 @@
+---
+articol: 5
+titlu: "Inițierea actelor normative"
+cale: ["Capitolul I"]
+---
+
+# Articolul 5 - Inițierea actelor normative
+
+(1) Proiectele de legi se elaborează ca urmare a exercitării, potrivit Constituției, a dreptului de inițiativă legislativă.
+
+(2) Proiectele celorlalte categorii de acte normative se elaborează de autoritățile competente să le inițieze, potrivit legii.

@@ -1,0 +1,13 @@
+---
+articol: 17
+titlu: "Încorporarea actelor normative în codexuri pe materii"
+cale: ["Capitolul II"]
+---
+
+# Articolul 17 - Încorporarea actelor normative în codexuri pe materii
+
+(1) Pe măsura consolidării sistemului legislativ, reglementările legale în vigoare privind același domeniu sau domenii conexe, cuprinse în legi, ordonanțe și hotărâri ale Guvernului, pot fi încorporate prin alăturarea textelor acestora într-o structură omogenă, prezentată sub formă de codex, care să înlesnească cunoașterea și aplicarea lor.
+
+(2) Codexul se elaborează de Consiliul Legislativ, cu aprobarea prealabilă a birourilor permanente ale celor două Camere ale Parlamentului.
+
+(3) Consiliul Legislativ stabilește denumirea actului rezultat din încorporare, structura și succesiunea dispozițiilor legale avute în vedere, cu specificarea actelor normative din care provin și a elementelor necesare de identificare. În cadrul operațiunii de încorporare în codexuri actele normative incluse vor fi prezentate prin luarea în considerare a tuturor modificărilor și completărilor ulterioare, a abrogărilor parțiale, exprese ori implicite, precum și prin actualizarea denumirilor instituțiilor și localităților.

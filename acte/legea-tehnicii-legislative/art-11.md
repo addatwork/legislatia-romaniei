@@ -1,0 +1,15 @@
+---
+articol: 11
+titlu: "Integrarea proiectului în ansamblul legislației"
+cale: ["Capitolul II"]
+---
+
+# Articolul 11 - Integrarea proiectului în ansamblul legislației
+
+Actul normativ trebuie să se integreze organic în sistemul legislației, scop în care:
+
+a) proiectul de act normativ trebuie corelat cu prevederile actelor normative de nivel superior sau de același nivel, cu care se află în conexiune;
+
+b) proiectul de act normativ, întocmit pe baza unui act de nivel superior, nu poate depăși limitele competenței instituite prin acel act și nici nu poate contraveni principiilor și dispozițiilor acestuia;
+
+c) proiectul de act normativ trebuie să fie corelat cu reglementările comunitare și cu tratatele internaționale la care România este parte.

@@ -1,0 +1,11 @@
+---
+articol: 30
+titlu: "Redactarea motivării"
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 30 - Redactarea motivării
+
+(1) Documentele de motivare se redactează într-un stil explicativ, clar, folosindu-se terminologia proiectului de act normativ pe care îl prezintă.
+
+(2) Motivarea trebuie să se refere la forma finală a proiectului de act normativ; dacă pe parcurs s-au adus unele modificări proiectului, ca urmare a propunerilor și observațiilor primite de la organele de avizare, motivarea inițială trebuie reconsiderată în mod corespunzător.

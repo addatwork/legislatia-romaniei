@@ -1,0 +1,11 @@
+---
+articol: 3
+titlu: "Respectarea normelor de tehnică legislativă"
+cale: ["Capitolul I"]
+---
+
+# Articolul 3 - Respectarea normelor de tehnică legislativă
+
+(1) Normele de tehnica legislativă sunt obligatorii la elaborarea proiectelor de lege și a propunerilor legislative, în cadrul exercitării inițiativei legislative, la elaborarea și adoptarea ordonanțelor și hotărârilor Guvernului, precum și la elaborarea și adoptarea actelor normative ale autorităților administrative autonome.
+
+(2) Normele de tehnică legislativă se aplică, în mod corespunzător, și la elaborarea și adoptarea proiectelor de ordine, instrucțiuni și de alte acte normative emise de conducătorii organelor administrației publice centrale de specialitate, precum și la elaborarea și adoptarea actelor cu caracter normativ emise de autoritățile administrației publice locale.

@@ -1,0 +1,13 @@
+---
+articol: 63
+titlu: "Evenimentele legislative implicite"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 63 - Evenimentele legislative implicite
+
+(1) În cazuri deosebite, în care la elaborarea și adoptarea unei reglementări nu a fost posibilă identificarea tuturor normelor contrare, se poate prezuma că acestea au făcut obiectul modificării, completării ori abrogării lor implicite.
+
+(2) În cadrul atribuțiilor sale Consiliul Legislativ are obligația să identifice toate dispozițiile legale care au suferit evenimentele legislative implicite și să propună Parlamentului și, respectiv, Guvernului măsurile necesare de modificare, completare sau abrogare expresă a acestora.
+
+(3) Evenimentele legislative implicite nu sunt recunoscute în cazul actelor normative speciale ale căror dispoziții nu pot fi socotite modificate, completate sau abrogate nici prin reglementarea generală a materiei, decât dacă acest lucru este exprimat expres.

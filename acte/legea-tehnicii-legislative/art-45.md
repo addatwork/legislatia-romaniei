@@ -1,0 +1,13 @@
+---
+articol: 45
+titlu: "Enumerările în text"
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 45 - Enumerările în text
+
+(1) Dacă textul unui articol sau alineat conține enumerări prezentate distinct, acestea se identifică prin utilizarea literelor alfabetului românesc și nu prin liniuțe sau alte semne grafice.
+
+(2) O enumerare distinctă, marcată cu o literă, nu poate cuprinde, la rândul ei, o altă enumerare și nici alineate noi.
+
+(3) Dacă ipoteza marcată cu o literă necesită o dezvoltare sau o explicare separată, aceasta se va face printr-un alineat distinct care să urmeze ultimei enumerări.

@@ -1,0 +1,9 @@
+---
+articol: 71
+titlu: "Ratificarea ori aprobarea mai multor tratate sau înțelegeri printr-un singur act"
+cale: ["Capitolul VII"]
+---
+
+# Articolul 71 - Ratificarea ori aprobarea mai multor tratate sau înțelegeri printr-un singur act
+
+În cazul în care două sau mai multe înțelegeri internaționale se ratifică sau se aprobă printr-un singur act, măsura ratificării ori aprobării se va exprima, pentru fiecare înțelegere, printr-un articol distinct.

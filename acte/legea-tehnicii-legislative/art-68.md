@@ -1,0 +1,15 @@
+---
+articol: 68
+titlu: "Actele de ratificare, aprobare"
+cale: ["Capitolul VII"]
+---
+
+# Articolul 68 - Actele de ratificare, aprobare
+
+(1) Pentru ratificarea tratatelor internaționale încheiate de România se întocmesc, potrivit Constituției și legii în materie, proiecte de legi.
+
+(2) În cazul acordurilor, convențiilor și al altor înțelegeri internaționale, pentru care competența de aprobare revine, potrivit legii, Guvernului, se vor elabora proiecte de hotărâri.
+
+(3) Proiectul de lege sau de hotărâre se supune spre adoptare, însoțit de textul actului internațional în limba originală și în traducere oficială sau autorizată.
+
+(4) Textele actelor cu caracter internațional ce se supun ratificării sau aprobării se vor ștampila pe fiecare pagină, iar pe ultima pagină se va atesta, prin semnătura persoanei autorizate și prin aplicarea ștampilei, conformitatea documentului cu originalul.

@@ -1,0 +1,11 @@
+---
+articol: 57
+titlu: "Condițiile de fond pentru modificarea și completarea actelor normative"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 57 - Condițiile de fond pentru modificarea și completarea actelor normative
+
+(1) Modificarea sau completarea unui act normativ este admisă numai dacă nu se afectează concepția generală ori caracterul unitar al acelui act sau dacă nu privește întreaga ori cea mai mare parte a reglementării în cauză; în caz contrar actul se înlocuiește cu o nouă reglementare, urmând să fie în întregime abrogat.
+
+(2) Prevederile modificate sau care completează actul normativ trebuie să se integreze armonios în actul supus modificării ori completării, asigurându-se unitatea de stil și de terminologie, precum și succesiunea normală a articolelor.

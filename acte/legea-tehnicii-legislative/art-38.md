@@ -1,0 +1,19 @@
+---
+articol: 38
+titlu: "Titlul actului normativ"
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 38 - Titlul actului normativ
+
+(1) Titlul actului normativ cuprinde denumirea generică a actului, în funcție de categoria sa juridică și de autoritatea emitentă, precum și obiectul reglementării exprimat sintetic.
+
+(2) Categoria juridică a actului normativ este determinată de regimul competențelor stabilit prin Constituție, legi și prin alte acte normative prin care se acordă prerogative de reglementare juridică autorităților publice.
+
+(3) Autoritatea publică este aceea învestită prin Constituție sau printr-un alt act normativ.
+
+(4) Se interzice ca denumirea proiectului unui act normativ să fie aceeași cu cea a altui act normativ în vigoare.
+
+(5) În cazul actelor normative prin care se modifică ori se completează un alt act normativ, titlul actului va exprima operațiunea de modificare sau de completare a actului normativ avut în vedere.
+
+(6) Ca element de identificare, titlul se întregește, după adoptarea actului normativ, cu un număr de ordine, la care se adaugă anul în care a fost adoptat acesta.

@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: "Aprobarea tezelor prealabile"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 26 - Aprobarea tezelor prealabile
+
+Tezele prealabile, definitivate potrivit prevederilor art. 25, se supun aprobării Guvernului. După aprobarea tezelor de către Guvern comisia de elaborare va proceda la redactarea textului viitorului act normativ.

@@ -1,0 +1,11 @@
+---
+articol: 22
+titlu: "Sfera de cuprindere a soluțiilor preconizate"
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 22 - Sfera de cuprindere a soluțiilor preconizate
+
+(1) Soluțiile legislative preconizate prin proiectul de act normativ trebuie să acopere întreaga problematică a relațiilor sociale ce reprezintă obiectul de reglementare pentru a se evita lacunele legislative.
+
+(2) Pentru ca soluțiile să fie pe deplin acoperitoare se vor lua în considerare diferitele ipoteze ce se pot ivi în activitatea de aplicare a actului normativ, folosindu-se fie enumerarea situațiilor avute în vedere, fie formulări sintetice sau formulări-cadru de principiu, aplicabile oricăror situații posibile.

@@ -1,0 +1,9 @@
+---
+articol: 59
+titlu: "Norma derogatorie"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 59 - Norma derogatorie
+
+Pentru instituirea unei norme derogatorii se va folosi formula "prin derogare de la...", urmată de menționarea reglementării de la care se derogă. Derogarea se poate face numai printr-un act normativ de nivel cel puțin egal cu cel al reglementării de bază.

@@ -1,0 +1,13 @@
+---
+articol: 34
+titlu: "Unitatea terminologică"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 34 - Unitatea terminologică
+
+(1) În limbajul normativ aceleași noțiuni se exprimă numai prin aceiași termeni.
+
+(2) Dacă o noțiune sau un termen nu este consacrat sau poate avea înțelesuri diferite, semnificația acestuia în context se stabilește prin actul normativ ce le instituie, în cadrul dispozițiilor generale sau într-o anexă destinată lexicului respectiv, și devine obligatoriu pentru actele normative din aceeași materie.
+
+(3) Exprimarea prin abrevieri a unor denumiri sau termeni se poate face numai prin explicitare în text, la prima folosire.

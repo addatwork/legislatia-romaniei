@@ -1,0 +1,13 @@
+---
+articol: 67
+titlu: "Rectificări"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 67 - Rectificări
+
+(1) În cazul în care după publicarea actului normativ se descoperă erori materiale în cuprinsul său, se procedează la publicarea unei note cuprinzând rectificările necesare.
+
+(2) Se interzice modificarea prevederilor unor acte normative prin recurgerea la operațiunea de rectificare, care trebuie limitată numai la erorile materiale.
+
+(3) Rectificarea se face la cererea organului emitent, cu avizul Consiliului Legislativ.

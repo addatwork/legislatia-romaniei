@@ -1,0 +1,13 @@
+---
+articol: 49
+titlu: "Dispozițiile de fond"
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 49 - Dispozițiile de fond
+
+(1) Dispozițiile de fond cuprind reglementarea propriu-zisă a relațiilor sociale ce fac obiectul actului normativ.
+
+(2) Succesiunea și gruparea dispozițiilor de fond cuprinse în actul normativ se fac în ordinea logică a desfășurării activității reglementate, asigurându-se ca prevederile de drept material să preceadă pe cele de ordin procedural, iar în caz de instituire de sancțiuni, aceste norme să fie plasate înaintea dispozițiilor tranzitorii și finale.
+
+(3) Textele care reglementează similar ipoteze cuprinse în mai multe subdiviziuni ale actului normativ pot fi grupate în structuri distincte, denumite "dispoziții comune".

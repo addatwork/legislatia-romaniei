@@ -1,0 +1,13 @@
+---
+articol: 6
+titlu: "Conținutul și fundamentarea soluțiilor legislative"
+cale: ["Capitolul I"]
+---
+
+# Articolul 6 - Conținutul și fundamentarea soluțiilor legislative
+
+(1) Proiectul de act normativ trebuie să instituie reguli necesare, suficiente și posibile care să conducă la o cât mai mare stabilitate și eficiență legislativă. Soluțiile pe care le cuprinde trebuie să fie temeinic fundamentate, luându-se în considerare interesul social, politica legislativă a statului român și cerințele corelării cu ansamblul reglementărilor interne, precum și ale armonizării legislației naționale cu legislația comunitară și cu tratatele internaționale la care România este parte.
+
+(2) Pentru fundamentarea noii reglementări se va porni de la dezideratele sociale prezente și de perspectivă, precum și de la insuficiențele legislației în vigoare.
+
+(3) Proiectele de acte normative se supun spre adoptare însoțite de o expunere de motive, o notă de fundamentare sau un referat de aprobare.

@@ -1,0 +1,15 @@
+---
+articol: 7
+titlu: "Forma de redactare a actelor normative"
+cale: ["Capitolul I"]
+---
+
+# Articolul 7 - Forma de redactare a actelor normative
+
+(1) Proiectele de legi, propunerile legislative și celelalte proiecte de acte normative se redactează în forma prescriptivă proprie normelor juridice.
+
+(2) Prin modul de exprimare actul normativ trebuie să asigure dispozițiilor sale un caracter obligatoriu.
+
+(3) Dispozițiile cuprinse în actul normativ pot fi, după caz, imperative, supletive, permisive, alternative, derogatorii, facultative, tranzitorii, temporare, de recomandare sau altele asemenea; aceste situații trebuie să rezulte expres din redactarea normelor.
+
+(4) Textul legislativ trebuie să fie formulat clar, fluent și inteligibil, fără dificultăți sintactice și pasaje obscure sau echivoce. Nu se folosesc termeni cu încărcătură afectivă. Forma și estetica exprimării nu trebuie să prejudicieze stilul juridic, precizia și claritatea dispozițiilor.

@@ -1,0 +1,13 @@
+---
+articol: 62
+titlu: "Suspendarea actului normativ"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 62 - Suspendarea actului normativ
+
+(1) În cazuri speciale aplicarea unui act normativ poate fi suspendată printr-un alt act normativ de același nivel sau de nivel superior. În această situație se vor prevedea, în mod expres, data la care se produce suspendarea, precum și durata ei determinată.
+
+(2) La expirarea duratei de suspendare actul normativ sau dispoziția afectată de suspendare reintră de drept în vigoare.
+
+(3) Prelungirea suspendării ori modificarea sau abrogarea actului normativ ori a dispoziției suspendate poate face obiectul unui act normativ sau al unei dispoziții exprese, cu aplicare de la data expirării suspendării.

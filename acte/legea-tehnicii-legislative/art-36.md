@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: "Referirea la alt act normativ"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 36 - Referirea la alt act normativ
+
+(1) Referirea într-un act normativ la alt act normativ se face prin precizarea categoriei juridice a acestuia, a numărului său, a titlului și a datei publicării acelui act sau numai a categoriei juridice și a numărului, dacă astfel orice confuzie este exclusă.
+
+(2) Referirea la un tratat internațional trebuie să cuprindă atât denumirea completă a acestuia, cât și a actului de ratificare sau de aprobare.

@@ -1,0 +1,13 @@
+---
+articol: 55
+titlu: "Modificarea"
+cale: ["Capitolul VI"]
+---
+
+# Articolul 55 - Modificarea
+
+(1) Modificarea unui act normativ constă în schimbarea expresă a textului unora sau mai multor articole ori alineate ale acestuia și în redarea lor într-o nouă formulare.
+
+(2) Pentru exprimarea normativă a intenției de modificare a unui act normativ se nominalizează expres textul vizat, cu toate elementele de identificare necesare, iar dispoziția propriu-zisă se formulează utilizându-se sintagma "se modifică și va avea următorul cuprins:", urmată de redarea noului text.
+
+(3) Procedeul de a se menționa generic, în finalul unui act normativ, că un alt act normativ conex sau texte din acel act "se modifică corespunzător" trebuie evitat. De asemenea, nu se utilizează, pentru a exprima o modificare, redarea doar a unor fragmente ori sintagme dintr-un text. Modificarea trebuie să cuprindă în întregime textul vizat, cuprins în articol, alineat sau în elementul marcat al unei enumerări.

@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: "Soluții pentru situații tranzitorii"
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 24 - Soluții pentru situații tranzitorii
+
+Proiectul de act normativ trebuie să cuprindă soluții legislative pentru situații tranzitorii, în cazul în care prin noua reglementare sunt afectate raporturi sau situații juridice născute sub vechea reglementare, dar care nu și-au produs în întregime efectele până la data intrării în vigoare a noii reglementări.

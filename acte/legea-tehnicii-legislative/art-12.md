@@ -1,0 +1,11 @@
+---
+articol: 12
+titlu: "Unicitatea reglementării în materie"
+cale: ["Capitolul II"]
+---
+
+# Articolul 12 - Unicitatea reglementării în materie
+
+(1) Reglementările de același nivel și având același obiect se cuprind, de regulă, într-un singur act normativ.
+
+(2) Un act normativ poate cuprinde reglementări și din alte materii conexe numai în măsura în care sunt indispensabile realizării scopului urmărit prin acest act.
