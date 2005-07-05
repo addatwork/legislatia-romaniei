@@ -10,6 +10,6 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (2) Suspendarea contractului individual de muncă are ca efect suspendarea prestării muncii de către salariat și a plății drepturilor de natură salarială de către angajator.
 
-(3) Pe durata suspendării pot continua să existe alte drepturi și obligații ale părților decât cele prevăzute la alin. (2), dacă prin legi speciale, prin contractul colectiv de muncă aplicabil, prin contracte individuale de muncă sau regulamente interne nu se prevede altfel.
+(3) Pe durata suspendării pot continua să existe alte drepturi și obligații ale părților decât cele prevăzute la alin. (2), dacă acestea sunt prevăzute prin legi speciale, prin contractul colectiv de muncă aplicabil, prin contracte individuale de muncă sau prin regulamente interne.
 
 (4) În cazul suspendării contractului individual de muncă din cauza unei fapte imputabile salariatului, pe durata suspendării acesta nu va beneficia de nici un drept care rezultă din calitatea sa de salariat.

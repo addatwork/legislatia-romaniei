@@ -14,13 +14,13 @@ b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a 
 
 c) ca urmare a dizolvării angajatorului persoană juridică, de la data la care persoana juridică își încetează existența;
 
-d) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare sau, după caz, la data comunicării deciziei de pensionare pentru limită de vârsta ori invaliditate a salariatului, potrivit legii;
+d) la data comunicării deciziei de pensionare pentru limită de vârsta, pensionare anticipată, pensionare anticipată parțială sau pensionare pentru invaliditate a salariatului, potrivit legii;
 
 e) ca urmare a constatării nulității absolute a contractului individual de muncă, de la data la care nulitatea a fost constatată prin acordul părților sau prin hotărâre judecătorească definitivă;
 
 f) ca urmare a admiterii cererii de reintegrare în funcția ocupată de salariat a unei persoane concediate nelegal sau pentru motive neîntemeiate, de la data rămânerii definitive a hotărârii judecătorești de reintegrare;
 
-g) ca urmare a condamnării penale cu executarea pedepsei la locul de muncă, de la data emiterii mandatului de executare;
+g) ca urmare a condamnării penale la executarea unei pedepse privative de libertate, de la data rămânerii definitive a hotărârii judecătorești;
 
 h) de la data retragerii de către autoritățile sau organismele competente a avizelor, autorizațiilor ori atestărilor necesare pentru exercitarea profesiei;
 

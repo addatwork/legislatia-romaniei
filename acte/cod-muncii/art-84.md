@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul VI"]
 
 # Articolul 84
 
-(1) La expirarea contractului individual de muncă pe durată determinată, pe locul de muncă respectiv va fi angajat un salariat cu contract individual de muncă pe durată nedeterminată.
+(1) La încetarea celui de-al treilea contract individual de muncă pe durată determinata succesiv, prevăzut la art. 80 alin. (4), sau la expirarea termenului prevăzut la art. 82 alin. (1), pe postul respectiv va fi angajat un salariat cu contract individual de muncă pe durată nedeterminată.
 
 (2) Dispozițiile alin. (1) nu sunt aplicabile:
 

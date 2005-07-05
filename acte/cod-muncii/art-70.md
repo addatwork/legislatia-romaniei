@@ -6,9 +6,9 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea a 5-a"]
 
 # Articolul 70
 
-(1) Angajatorul are obligația să notifice în scris sindicatului sau, după caz, reprezentanților salariaților intenția de concediere colectivă, cu cel puțin 45 de zile calendaristice anterioare emiterii deciziilor de concediere.
+(1) Angajatorul are obligația sa notifice în scris sindicatului sau, după caz, reprezentanților salariaților intenția de concediere colectivă, cu cel puțin 30 de zile calendaristice anterioare emiterii deciziilor de concediere.
 
-(2) Notificarea intenției de concediere colectivă se face sub forma unui proiect de concediere colectivă, care trebuie să cuprindă:
+(2) Notificarea intenției de concediere colectivă trebuie să cuprindă:
 
 a) numărul total și categoriile de salariați;
 
@@ -20,10 +20,10 @@ d) criteriile avute în vedere, potrivit legii și/sau contractelor colective de
 
 e) măsurile avute în vedere pentru limitarea numărului concedierilor;
 
-f) măsurile pentru atenuarea consecințelor concedierii și compensațiile ce urmează să fie acordate salariaților supuși concedierii, conform dispozițiilor legale și contractului colectiv de muncă aplicabil;
+f) măsurile pentru atenuarea consecințelor concedierii și compensațiile ce urmează să fie acordate salariaților supuși concedierii, conform dispozițiilor legale și/sau contractului colectiv de muncă aplicabil;
 
 g) data de la care sau perioada în care vor avea loc concedierile;
 
 h) termenul înăuntrul căruia sindicatul sau, după caz, reprezentanții salariaților pot face propuneri pentru evitarea ori diminuarea numărului salariaților concediați.
 
-(3) Angajatorul are obligația să notifice proiectul de concediere inspectoratului teritorial de muncă și agenției teritoriale de ocupare a forței de muncă la aceeași dată la care l-a notificat sindicatului sau, după caz, reprezentanților salariaților.
+(3) Angajatorul are obligația să comunice notificarea prevăzută la alin. (2) inspectoratului teritorial de muncă și agenției teritoriale de ocupare a forței de muncă la aceeași dată la care a comunicat-o sindicatului sau, după caz, reprezentanților salariaților.

@@ -8,7 +8,7 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea a 5-a"]
 
 Prin concediere colectivă se înțelege concedierea, într-o perioadă de 30 de zile calendaristice, dispusă din unul sau mai multe motive dintre cele prevăzute la art. 65 alin. (1), a unui număr de:
 
-a) cel puțin 5 salariați, dacă angajatorul care disponibilizează are încadrați mai mult de 20 de salariați și mai puțin de 100 de salariați;
+a) cel puțin 10 salariați, dacă angajatorul care disponibilizează are încadrați mai mult de 20 de salariați și mai puțin de 100 de salariați;
 
 b) cel puțin 10% din salariați, dacă angajatorul care disponibilizează are încadrați cel puțin 100 de salariați, dar mai puțin de 300 de salariați;
 

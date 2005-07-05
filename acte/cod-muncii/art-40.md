@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 a) să stabilească organizarea și funcționarea unității;
 
-b) să stabilească atribuțiile corespunzătoare pentru fiecare salariat, în condițiile legii;
+b) să stabilească atribuțiile corespunzătoare pentru fiecare salariat, în condițiile legii și/sau în condițiile contractului colectiv de muncă încheiat la nivel național sau la nivel de ramura de activitate aplicabil;
 
 c) să dea dispoziții cu caracter obligatoriu pentru salariat, sub rezerva legalității lor;
 
@@ -26,7 +26,7 @@ b) să asigure permanent condițiile tehnice și organizatorice avute în vedere
 
 c) să acorde salariaților toate drepturile ce decurg din lege, din contractul colectiv de muncă aplicabil și din contractele individuale de muncă;
 
-d) să comunice periodic salariaților situația economică și financiară a unității;
+d) să comunice periodic salariaților situația economică și financiară a unității. Periodicitatea comunicărilor se stabilește prin negociere în contractul colectiv de muncă aplicabil;
 
 e) să se consulte cu sindicatul sau, după caz, cu reprezentanții salariaților în privința deciziilor susceptibile să afecteze substanțial drepturile și interesele acestora;
 

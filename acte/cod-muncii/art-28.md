@@ -10,7 +10,7 @@ Certificatul medical este obligatoriu și în următoarele situații:
 
 a) la reînceperea activității după o întrerupere mai mare de 6 luni, pentru locurile de muncă având expunere la factori nocivi profesionali, și de un an, în celelalte situații;
 
-b) în cazul detașării sau trecerii în alt loc de muncă ori în altă activitate;
+b) în cazul detașării sau trecerii în alt loc de muncă ori în altă activitate, dacă se schimbă condițiile de muncă;
 
 c) la începerea misiunii, în cazul salariaților încadrați cu contract de muncă temporară;
 

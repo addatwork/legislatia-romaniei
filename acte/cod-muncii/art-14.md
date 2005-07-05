@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Persoana juridică poate încheia contracte individuale de muncă, în calitate de angajator, din momentul dobândirii personalității juridice.
 
-(3) Persoana fizică poate încheia contracte individuale de muncă, în calitate de angajator, din momentul dobândirii capacității de exercițiu.
+(3) Persoana fizică dobândește capacitatea de a încheia contracte individuale de muncă în calitate de angajator, din momentul dobândirii capacității depline de exercițiu.

@@ -6,10 +6,10 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 21
 
-(1) Clauza de neconcurență îl obligă pe salariat sa nu presteze, în interesul propriu sau al unui terț, o activitate care se află în concurență cu cea prestată la angajatorul său ori să nu presteze o activitate în favoarea unui terț care se află în relații de concurență cu angajatorul său și îl obligă pe angajator să îi plătească salariatului o indemnizație lunară.
+(1) La încheierea contractului individual de muncă sau pe parcursul executării acestuia, părțile pot negocia și cuprinde în contract o clauză de neconcurență prin care salariatul să fie obligat ca după încetarea contractului să nu presteze, în interesul sau propriu sau al unui terț, o activitate care se află în concurență cu cea prestată la angajatorul sau, în schimbul unei indemnizații de neconcurență lunare pe care angajatorul se obligă să o plătească pe toată perioada de neconcurență.
 
-(2) Clauza de neconcurență își produce efectele numai dacă în cuprinsul contractului individual de muncă sunt prevăzute în mod concret activitățile ce sunt interzise salariatului pe durata contractului.
+(2) Clauza de neconcurență își produce efectele numai dacă în cuprinsul contractului individual de muncă sunt prevăzute în mod concret activitățile ce sunt interzise salariatului la data încetării contractului, cuantumul indemnizației de neconcurență lunare, perioada pentru care își produce efectele clauza de neconcurență, terții în favoarea cărora se interzice prestarea activității, precum și aria geografică unde salariatul poate fi în reală competiție cu angajatorul.
 
-(3) Indemnizația datorată salariatului se negociază și este de cel puțin 25% din salariu. Indemnizația trebuie plătită întocmai și la timp.
+(3) Indemnizația de neconcurență lunară datorată salariatului nu este de natură salarială, se negociază și este de cel puțin 50% din media veniturilor salariale brute ale salariatului din ultimele 6 luni anterioare datei încetării contractului individual de muncă sau, în cazul în care durata contractului individual de muncă a fost mai mică de 6 luni, din media veniturilor salariale lunare brute cuvenite acestuia pe durata contractului.
 
-(4) Clauza de neconcurență nu poate fi stabilită pe durata perioadei de probă.
+(4) Indemnizația de neconcurență reprezintă o cheltuială efectuată de angajator, este deductibilă la calculul profitului impozabil și se impozitează la persoana fizică beneficiară, potrivit legii.

@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul IV"]
 
 # Articolul 51
 
-Contractul individual de muncă poate fi suspendat din inițiativa salariatului, în următoarele situații:
+(1) Contractul individual de muncă poate fi suspendat din inițiativa salariatului, în următoarele situații:
 
 a) concediu pentru creșterea copilului în vârstă de până la 2 ani sau, în cazul copilului cu handicap, până la împlinirea vârstei de 3 ani;
 
@@ -20,4 +20,4 @@ e) exercitarea unor funcții elective în cadrul organismelor profesionale const
 
 f) participarea la grevă;
 
-g) absențe nemotivate.
+(2) Contractul individual de muncă poate fi suspendat în situația absențelor nemotivate ale salariatului, în condițiile stabilite prin contractul colectiv de muncă aplicabil, contractul individual de muncă, precum și prin regulamentul intern.

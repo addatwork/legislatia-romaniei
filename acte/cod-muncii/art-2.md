@@ -10,7 +10,7 @@ Dispozițiile cuprinse în prezentul cod se aplică:
 
 a) cetățenilor români încadrați cu contract individual de muncă, care prestează muncă în România;
 
-b) cetățenilor români încadrați cu contract individual de muncă în străinătate, în baza unor contracte încheiate cu un angajator român, cu excepția cazului în care legislația statului pe al cărui teritoriu se execută contractul individual de muncă este mai favorabilă;
+b) cetățenilor români încadrați cu contract individual de muncă și care prestează activitatea în străinătate, în baza unor contracte încheiate cu un angajator român, cu excepția cazului în care legislația statului pe al cărui teritoriu se execută contractul individual de muncă este mai favorabilă;
 
 c) cetățenilor străini sau apatrizi încadrați cu contract individual de muncă, care prestează muncă pentru un angajator român pe teritoriul României;
 

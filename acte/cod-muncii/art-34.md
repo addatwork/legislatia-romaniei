@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Registrul general de evidență a salariaților se va înregistra în prealabil la autoritatea publică competentă, potrivit legii, în a cărei rază teritorială se află domiciliul, respectiv sediul angajatorului, dată de la care devine document oficial.
 
-(3) Registrul general de evidență a salariaților se completează în ordinea angajării și cuprinde elementele de identificare a tuturor salariaților, elementele ce caracterizează contractele de muncă ale acestora, precum și toate situațiile care intervin pe parcursul desfășurării relațiilor de muncă în legătură cu executarea, modificarea, suspendarea sau încetarea contractului individual de muncă.
+(3) Registrul general de evidență a salariaților se completează în ordinea angajării și cuprinde elementele de identificare ale tuturor salariaților, data angajării, funcția/ocupația conform specificației Clasificării ocupațiilor din România sau altor acte normative, tipul contractului individual de muncă și data încetării contractului individual de muncă.
 
 (4) Registrul general de evidență a salariaților este păstrat la domiciliul, respectiv sediul angajatorului, urmând să fie pus la dispoziție inspectorului de muncă sau oricărei alte autorități care îl solicită, în condițiile legii.
 

@@ -12,8 +12,6 @@ a) motivele care determină concedierea;
 
 b) durata preavizului;
 
-c) criteriile de stabilire a ordinii de prioritate, conform art. 70 alin (2) lit. d);
+c) criteriile de stabilire a ordinii de priorități, conform art. 70 alin. (2) lit. d), numai în cazul concedierilor colective;
 
 d) lista tuturor locurilor de muncă disponibile în unitate și termenul în care salariații urmează să opteze pentru a ocupa un loc de muncă vacant, în condițiile art. 64.
-
-(2) În situația în care în perioada de preaviz contractul individual de muncă este suspendat, termenul de preaviz va fi suspendat corespunzător.
