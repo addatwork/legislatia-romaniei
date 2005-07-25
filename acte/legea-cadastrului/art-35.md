@@ -6,6 +6,8 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 35
 
-În cazul în care cuprinsul cărții funciare nu corespunde, în privința înscrierii, cu situația juridică reală, se poate cere rectificarea acesteia.
+Efectul de opozabilitate al înscrierilor este inoperant cu referire la:
 
-Prin rectificare se înțelege radierea, îndreptarea sau menționarea înscrierii oricărei operațiuni, susceptibila a face obiectul unei înscrieri în cartea funciară.
+a) suprafața terenurilor, destinația, categoria de folosință, valoarea sau alte asemenea aspecte;
+
+b) restricții aduse dreptului de proprietate prin raporturile de vecinătate, expropriere sau prin prevederi legale privind protecția ecologică, sistematizarea localităților și alte asemenea aspecte.

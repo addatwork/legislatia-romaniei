@@ -6,6 +6,6 @@ cale: ["Titlul III", "Capitolul III"]
 
 # Articolul 71
 
-Informațiile cuprinse în cadastrul general și publicitatea imobiliară și în cadastrele de specialitate reprezintă bun proprietate publică a statului. Aceste informații sunt accesibile celor interesați, cu excepția cazurilor privind siguranța națională sau alte cazuri reglementate prin lege.
+(1) Informațiile referitoare la rețeaua geodezică națională, hărțile oficiale, cadastrul general și publicitatea imobiliară sunt informații publice și reprezintă bun proprietate publică a statului și sunt în administrarea Agenției Naționale prin unitățile subordonate. Aceste informații se pot consulta și sunt accesibile oricăror persoane fizice sau juridice contra cost, cu excepția informațiilor privind siguranța națională.
 
-Instituțiile și autoritățile administrației publice centrale și locale au acces gratuit la informațiile prevăzute la alin. 1 pentru îndeplinirea atribuțiilor stabilite prin actele normative de organizare și funcționare sau prin alte reglementări, iar persoanele fizice și juridice private le pot solicita și obține contra cost.
+(2) Informațiile menționate mai sus pot fi consultate gratuit de către autoritățile publice centrale și locale în vederea realizării proiectelor de interes național.

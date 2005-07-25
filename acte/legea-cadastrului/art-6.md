@@ -8,6 +8,6 @@ cale: ["Titlul I", "Capitolul II"]
 
 (1) Atribuțiile și răspunderile oficiilor de cadastru și publicitate imobiliară, precum și ale Centrului Național de Geodezie, Cartografie, Fotogrammetrie și Teledetectie se stabilesc prin regulamentele de organizare și funcționare ale acestora, aprobate prin ordin al directorului general al Agenției Naționale.
 
-(2) Recepția lucrărilor de cadastru, executate de persoanele fizice și juridice autorizate în condițiile art. 5 lit. c), se realizează de către oficiile județene de cadastru, geodezie și cartografie.
+(2) Recepția lucrărilor, executate de persoanele fizice și juridice autorizate în condițiile ari 5 lit. c), se realizează de către Agenția Naționala, sau de oficiile teritoriale, după caz.
 
-(3) În cadrul oficiilor județene de cadastru, geodezie și cartografie se organizează și funcționează baza de date a cadastrului.
+(3) În cadrul oficiilor teritoriale funcționează baza de date a cadastrului.

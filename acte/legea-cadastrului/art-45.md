@@ -6,6 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 45
 
-În caz de alipire sau dezlipire, se vor efectua transcrieri, dacă o parcela trece dintr-o carte funciară în alta, sau reinscrierii, dacă, dezlipindu-se o parcela, aceasta se va trece în aceeași carte funciară ca un corp de proprietate de sine stătător sau ca o parcela a unui alt corp de proprietate.
+(1) În caz de alipire sau dezlipire, se vor efectua transcrieri, dacă o parcelă trece dintr-o carte funciară în alta, sau reînscrieri, dacă, dezlipindu-se o parcelă, aceasta se va trece în aceeași carte funciară ca un imobil de sine stătător.
 
-Dacă se transcrie o parte din parcela într-o altă carte funciară, restul se înscrie în vechea carte funciară, cu menționarea noului număr și a întinderii, iar dacă toate parcelele înscrise într-o carte funciară au fost transcrise, aceasta se va închide și nu va mai putea fi redeschisa pentru noi înscrieri.
+(2) Dacă se transcrie o parte din parcela într-o alta carte funciară, se va forma un imobil distinct cu număr cadastral nou, iar restul se înscrie în vechea carte funciară, cu menționarea noului număr cadastral și a suprafeței imobilului, iar dacă toate imobilele înscrise într-o carte funciară au fost transcrise, aceasta se va închide și nu va mai putea fi redescrisă pentru noi înscrieri.

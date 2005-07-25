@@ -6,8 +6,12 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 1
 
-Cadastrul general este sistemul unitar și obligatoriu de evidenta tehnică, economică și juridică prin care se realizează identificarea, înregistrarea, reprezentarea pe hărți și planuri cadastrale a tuturor terenurilor, precum și a celorlalte bunuri imobile de pe întreg teritoriul țării, indiferent de destinația lor și de proprietar.
+(1) Cadastrul general este sistemul unitar și obligatoriu de evidență tehnică, economică și juridică a tuturor imobilelor de pe întreg teritoriul țării.
 
-Entitățile de bază ale acestui sistem sunt parcela, construcția și proprietarul.
+(2) Entitățile de bază ale acestui sistem sunt parcela, construcția și proprietarul.
 
-Prin imobil, în sensul prezentei legi, se înțelege parcela de teren, cu sau fără construcții.
+(3) Prin imobil, în sensul prezentei legi, se înțelege una sau mai multe parcele alăturate, cu sau fără construcții, aparținând aceluiași proprietar.
+
+(4) Prin parcelă se înțelege suprafața de teren cu aceeași categorie de folosință.
+
+(5) Sistemul de evidență al cadastrului general are ca finalitate înscrierea în registrul de publicitate imobiliară.

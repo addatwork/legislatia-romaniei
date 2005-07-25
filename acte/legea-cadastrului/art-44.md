@@ -6,6 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 44
 
-Corpul de proprietăți constituit prin înscrierile în cartea funciară se va putea modifica prin alipiri, dacă mai multe parcele se unesc într-un singur corp sau dacă se adaugă o nouă parcela la un corp de proprietate ori se mărește întinderea unei parcele.
+(1) Imobilul înscris în cartea funciară se poate modifica prin alipiri, dezlipiri sau prin mărirea sau micșorarea întinderii acestuia.
 
-De asemenea, corpul de proprietate se modifica și prin dezlipiri, dacă se desparte o parcela de un corp sau se micsoreaza întinderea unei parcele. Dezlipirea unei parcele sau a unei părți dintr-o parcela, care face parte dintr-un corp de proprietate, se face împreună cu sarcinile care o greveaza. Parcela care este grevata cu sarcini nu poate fi alipita la un alt corp de proprietate, ci va forma, în caz de dezlipire, un corp de proprietate separat.
+(2) Imobilul se modifica prin dezlipiri, dacă se desparte o parcela de un imobil. Dezlipirea unui imobil sau a unei părți dintr-un imobil, se face împreună cu sarcinile care grevează imobilul. Imobilul grevat cu sarcini nu poate fi alipit la un alt imobil, ci va forma, în caz de dezlipire, un imobil separat.

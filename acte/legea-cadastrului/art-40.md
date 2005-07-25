@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 40
 
-Actele și faptele juridice, privitoare la drepturile personale, la starea și capacitatea persoanelor în legătură cu imobilele cuprinse în cartea funciară, vor putea fi înscrise la cerere, cu efect de informare pentru terțe persoane.
+Actele și faptele juridice, privitoare la drepturile personale, la starea și capacitatea persoanelor în legătură cu imobilele cuprinse în cartea funciară, vor putea fi înscrise la cerere, cu efect de opozabilitate pentru terțe persoane.

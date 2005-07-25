@@ -6,10 +6,24 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 49
 
-Cererea de înscriere în cartea funciară se va depune la biroul de carte funciară al judecătoriei și va fi însoțită de înscrisul original sau de copia legalizată de pe acesta, prin care se constata actul sau faptul juridic a cărui înscriere se cere. Copia legalizată se va păstra în mapa biroului cu carte funciară.
+(1) Cererea de înscriere în cartea funciară se va depune la birourile teritoriale ale oficiului teritorial și va fi însoțită de înscrisul original sau de copia legalizată de pe acesta, prin care se constată actul sau faptul juridic a cărui înscriere se cere; copia legalizată se va păstra în mapa biroului de cadastru și publicitate imobiliară.
 
-În cazul hotărârii judecătorești, se va prezenta o copie legalizata, cu mențiunea ca este definitivă și irevocabila.
+(2) În cazul hotărârii judecătorești, se va prezenta o copie legalizată, cu mențiunea că este definitivă și irevocabilă.
 
-Cererile de înscriere se vor înregistra de îndată în registrul de intrare, cu menționarea datei și a numărului care rezultă din ordinea cronologica a depunerii lor.
+(3) Cererile de înscriere se vor înregistra de îndată în registrul de intrare, cu menționarea datei și a numărului care rezultă din ordinea cronologică a depunerii lor.
 
-Dacă mai multe cereri au fost depuse deodata la același birou de carte funciară, drepturile de ipotecă și privilegiile vor avea același rang, iar celelalte drepturi vor primi numai provizoriu rang egal, urmind ca prin judecata să se hotarasca asupra rangului și asupra radierii încheierii nevalabile.
+(4) Dacă mai multe cereri au fost depuse deodată la același birou teritorial, drepturile de ipotecă și privilegiile vor avea același rang, iar celelalte drepturi vor primi numai provizoriu rang egal, urmând ca prin judecată să se hotărască asupra rangului și asupra radierii încheierii nevalabile.
+
+(5) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se îndreaptă la biroul unde se află cartea funciară în care urmează să se facă înscrierea.
+
+(6) Intabularea sau înscrierea provizorie poate fi cerută de orice persoană care, potrivit înscrisului original, hotărârii judecătorești sau hotărârii autorității administrative, urmează să strămute, să constituie, să modifice, să dobândească sau să stingă un drept tabular.
+
+(7) Înscrierea unui drept sau radierea unei sarcini pot fi cerute:
+
+a) de mandatarul general al celui îndrituit;
+
+b) de oricare dintre titularii aceluiași drept.
+
+(8) Creditorul a cărui creanță certă și exigibilă este dovedită printr-un înscris sau printr-o hotărâre judecătorească, ori în cazurile anume prevăzute de lege printr-o decizie a autorității administrative, va putea cere instanței, în numele și în folosul debitorului său, înscrierea unui drept tabular sau radierea unei sarcini.
+
+(9) Debitorul care a plătit valabil creanța ipotecară a unui cesionar neînscris în cartea funciară poate cere radierea ipotecii, dacă înfățișează înscrisul original al cesiunii și chitanța doveditoare a plății.

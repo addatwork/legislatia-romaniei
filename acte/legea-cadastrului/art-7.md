@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 7
 
-Ministerul Apărării Naționale, Ministerul Administrației și Internelor și Serviciul Roman de Informații executa, cu mijloace proprii, lucrări de cadastru, geodezice, gravimetrice, topografice, fotogrammetrice și cartografice necesare apărării țării și păstrării ordinii publice, precum și altor nevoi proprii, conform normelor tehnice ale Oficiului Național de Cadastru, Geodezie și Cartografie.
+Instituțiile din domeniul apărării, ordinii publice și al siguranței naționale pot executa, cu mijloace proprii, lucrările de cadastru, geodezie, gravimetrie, topografie, fotogrammetrie și cartografie necesare apărării țării și păstrării ordinii publice, conform, normelor tehnice ale Agenției Naționale.

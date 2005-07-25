@@ -6,4 +6,4 @@ cale: ["Titlul III", "Capitolul I"]
 
 # Articolul 59
 
-Actul juridic privind constituirea sau transmiterea unui drept imobiliar, valabil, încheiat anterior intrării în vigoare a prezentei legi, netranscris în registrul de transcriptiuni și inscriptiuni ori, după caz, neinscris în cartea funciară, își produce efectele la data înscrierii în cartea funciară, potrivit regimului juridic la data încheierii lui. Actul sub semnătură privată, valabil încheiat, va fi luat în considerare, dacă are data certă anterioară intrării în vigoare a Legii fondului funciar nr. 18/1991.
+Actul juridic privind constituirea sau transmiterea unui drept real imobiliar, valabil încheiat anterior intrării în vigoare a prezentei legi, netranscris în registrul de transcripțiuni și inscriptiuni or, după caz, neînscris în cartea funciară, își produce efectele la data înscrierii în cartea funciară, potrivit prevederilor prezentei legi. Actul sub semnatura privată, valabil încheiat, va fi luat în considerare dacă are data certa anterioară intrării în vigoare a Legii fondului funciar nr. 18/1991.

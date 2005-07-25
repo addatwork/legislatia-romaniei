@@ -6,8 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 47
 
-Dacă o construcție face obiectul proprietății pe etaje sau pe apartamente, se va întocmi o carte funciară colectivă pentru întreaga construcție și cite o carte funciară individuală pentru fiecare etaj sau apartament având proprietari diferiți.
+(1) Dacă un imobil cu construcție - condominiu -, din care unele părți sunt comune indivize iar restul sunt individuale, se întocmește o carte funciară colectivă pentru întreaga construcție, și câte o carte funciară individuală pentru fiecare proprietate individuală care poate fi reprezentată din apartamente sau spații cu altă destinație decât cea de locuință; prin asimilare, poate fi definit condominiu și un tronson cu una sau mai multe scări, din cadrul clădirii de locuit, în condițiile în care se poate delimita proprietatea comună.
 
-Imobilul va fi indicat în cartea funciară colectivă cu un număr de parcele nefractionat. În cărțile funciare individuale, fiecare etaj sau apartament se va indica cu un număr fractionat, al cărui numarator va fi numărul de parcela arătat în cartea funciară colectivă, iar numitorul va fi, după caz, numărul etajului sau al apartamentului.
-
-Înscrierile care privesc întreaga clădire se vor face în ambele cărți funciare.
+(2) Dreptul de proprietate comună forțată și perpetuă pe părțile comune ale unui imobil se valorifică numai împreună cu dreptul de proprietate exclusivă care poartă asupra acestuia sau a unei părți determinate din acesta.

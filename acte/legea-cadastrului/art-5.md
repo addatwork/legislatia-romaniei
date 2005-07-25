@@ -10,17 +10,19 @@ Oficiul Național de Cadastru, Geodezie și Cartografie are următoarele atribu�
 
 a) coordonează și controlează executarea lucrărilor de cadastru și asigură înscrierea imobilelor în registrul de publicitate imobiliară la nivelul întregii țări;
 
-a^1) coordonează, controlează și executa, după caz, lucrări de cartografie, topografie, geodezie, fotogrammetrie și teledetectie la nivelul întregii țări;
+a^1) controlează executarea lucrărilor de cartografie, topografie, geodezie, fotogrammetrie și teledetectie la nivelul întregii țări;
 
-b) elaborează norme, promovează tehnici, procedee și metodologii de specialitate conform progreselor științifice și tehnice în domeniul cadastrului;
+b) elaborează regulamente și norme, promovează tehnici, procedee și metodologii de specialitate compatibile cu cele ale Uniunii Europene conform progreselor științifice și tehnice în domeniul cadastrului, geodeziei, cartografiei și publicității imobiliare;
 
-c) autorizeaza persoanele fizice și juridice care pot executa lucrări tehnice de cadastru;
+c) autorizeaza persoanele fizice și juridice care pot executa lucrări de specialitate din domeniile cadastrului, geodeziei și cartografiei, pe teritoriul României, în condițiile legii speciale care reglementează înființarea uniunii profesionale a acestora;
 
-d) organizeaza fondul național de geodezie și cartografie, precum și banca de date a sistemului unitar de cadastru;
+d) organizează și administrează fondul național de geodezie și cartografie, precum și baza de date a sistemului de cadastru general;
 
-e) asigura, în condițiile legii, în colaborare cu Ministerul Apărării Naționale, executarea, completarea, modernizarea și menținerea în stare de utilizare a rețelei geodezice naționale;
+e) asigura, în condițiile legii, executarea, completarea, modernizarea și menținerea în stare de utilizare a rețelei geodezice naționale;
 
-f) avizează conținutul topografic al hărților, planurilor, atlaselor, ghidurilor și al altor documente cartografice necesare uzului public;
+e^1) asigura executarea și actualizarea hărților oficiale;
+
+f) avizează conținutul topografic al hărților, planurilor, atlaselor, ghidurilor și al altor documente cartografice destinate uzului public;
 
 g) pune la dispoziția autorităților publice și a altor instituții interesate, în condițiile legii, situații statistice de sinteza privind terenurile și construcțiile;
 
@@ -28,14 +30,16 @@ h) îndeplinește sarcinile ce rezultă din angajamentele internaționale în do
 
 i) abrogată;
 
-j) organizeaza, coordonează și executa masuratorile pentru punerea în posesie a titularilor prevăzuți de Legea fondului funciar nr. 18/1991, republicată, cu modificările și completările ulterioare, și de Legea nr. 1/2000 pentru reconstituirea dreptului de proprietate asupra terenurilor agricole și celor forestiere, solicitate potrivit prevederilor Legii fondului funciar nr. 18/1991 și ale Legii nr. 169/1997;
+j) participa la organizarea și coordonarea măsurătorilor în vederea aplicării legilor funciare;
 
-k) avizează expertizele efectuate de către experții judiciari în specialitatea topografie, geodezie și cadastru cu privire la corectitudinea datelor topografice utilizate, înainte de depunerea acestora la instanțele de judecată. Avizele menționate mai sus vor fi date de către specialiști în domeniu ai oficiului de cadastru și publicitate imobiliară;
+k) avizează tehnic expertizele efectuate de către experții judiciari în specialitatea topografie, geodezie și cadastru cu privire la corectitudinea datelor topografice utilizate, la solicitarea instanțelor de judecată. Avizele menționate mai sus vor fi date de oficiul teritorial în baza unui regulament comun, elaborat de Agenția Naționala și Ministerul Justiției;
 
 l) asigura înscrierea drepturilor reale ce se constituie, se transmit, se modifica sau se sting, la cererea notarului public sau a titularului dreptului ori a celorlalte persoane interesate;
 
 m) asigura înscrierea căilor de atac împotriva înregistrărilor de carte funciară;
 
 n) asigura înscrierea altor raporturi juridice, drepturi personale, interdicții, incapacități și litigii judiciare în legătură cu bunul imobil;
+
+n^1) asigura formarea și specializarea personalului de specialitate în publicitate imobiliară prin intermediul Institutului Național al Registratorilor; structura, organizarea și modul de administrare ale institutului se stabilesc și se aproba prin hotărâre de Guvern, în termen de 90 de zile de la intrarea în vigoare a prezentei legi.
 
 o) îndeplinește și alte atribuții ce au legătură cu activitatea specifică.

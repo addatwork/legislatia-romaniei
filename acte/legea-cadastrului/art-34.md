@@ -6,4 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 34
 
-Cuprinsul cărților funciare se consideră exact, în folosul acelei persoane care a dobândit, prin act juridic cu titlu oneros, un drept real, dacă în momentul dobindirii dreptului n-a fost înscrisă în cartea funciară vreo acțiune prin care se contesta cuprinsul ei sau dacă nu a fost cunoscut, pe altă cale, aceasta inexactitate.
+(1) Cuprinsul cărții funciare, în afară ingradirilor și excepțiilor legale, se considera exact numai în folosul acelei persoane care, în virtutea unui act juridic cu titlu legal, a dobândit cu buna-credința un drept real înscris în cartea funciară.
+
+(2) Dobânditorul este considerat de buna-credință dacă, la data înregistrării cererii de înscriere a dreptului în folosul său, nu a fost notată nici o acțiune prin care se contesta cuprinsul cărții funciare, sau dacă din titlul transmițătorului și din cuprinsul cărții funciare nu reiese vreo neconcordanta între aceasta și situația juridică reală.

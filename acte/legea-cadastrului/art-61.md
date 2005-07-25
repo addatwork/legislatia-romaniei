@@ -6,8 +6,8 @@ cale: ["Titlul III", "Capitolul I"]
 
 # Articolul 61
 
-Actele și faptele privind terenurile și construcțiile situate pe un teritoriu administrativ pentru care nu s-au definitivat documentele cadastrului general se vor înscrie cu caracter nedefinitiv, în cite o carte funciară, urmind ca înscrierea definitivă să fie efectuată la punerea în aplicare a cadastrului general și pe acel teritoriu. În aceleași condiții se vor înscrie și titlurile de proprietate emise în temeiul Legii fondului funciar nr. 18/1991. La cererea de înscriere se va atașa schita de plan a terenului sau a construcției la care se referă înscrierea, întocmită de un cadrul tehnic de specialitate autorizat de oficiul județean de cadastru, geodezie și cartografie. Schita de plan va cuprinde configurația parcelelor de teren sau a construcțiilor, suprafețele, categoriile de folosință, caracteristicile calitative ale terenului, elementele pentru precizarea locului unde este situat imobilul, data întocmirii și numele celui care a întocmit schita.
+(1) Actele și faptele juridice privind imobilele situate pe un teritoriu administrativ, pentru care nu s-au definitivat documentele cadastrului general, se vor înscrie în câte o carte funciară. În aceleași condiții, se vor înscrie și titlurile de proprietate emise în temeiul legilor funciare. La cererea de înscriere se va atașa documentația cadastrala la care se referă înscrierea, întocmită de o persoană fizica sau juridică autorizata de Agenția Naționala sau de oficiile teritoriale, după caz. Conținutul documentației cadastrale și modul de întocmire al acesteia se stabilesc de către Agenția Naționala.
 
-Masuratorile cadastrale efectuate în cadrul acțiunilor de aplicare a Legii fondului funciar nr. 18/1991 și evidențiate ca atare în documentele cadastrale și în titlurile de proprietate se preiau ca date definitive ale cadastrului pentru teritoriul administrativ respectiv, dacă acestea corespund normelor metodologice de cadastru elaborate de către Oficiul Național de Cadastru, Geodezie și Cartografie.
+(2) Abrogat.
 
-Lucrările tehnice de cadastru vor sta la baza eliberării titlurilor de proprietate, emise în baza Legii fondului funciar nr. 18/1991, acolo unde acestea n-au fost întocmite și inminate.
+(3) Abrogat.

@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 46
 
-În cazul proprietății imobiliare comune ori în indiviziune vor fi înscriși în aceeași carte funciară toți proprietarii. În ceea ce privește proprietatea indiviza, se va indica cota fiecărui coproprietar.
+Mai mulți proprietari nu pot fi înscriși în aceeași carte funciară decât dacă se găsesc în cazul coproprietății, caz în care se va arăta partea indiviză a fiecărui proprietar.

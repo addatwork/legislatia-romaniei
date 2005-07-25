@@ -6,9 +6,9 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 9
 
-Finanțarea cheltuielilor curente și de capital ale Agenției Naționale și ale unităților subordonate se asigura integral din venituri proprii.
+(1) Finanțarea cheltuielilor curente și de capital ale Agenției Naționale și ale unităților subordonate se asigură integral din venituri proprii.
 
-Veniturile proprii se constituie din:
+(2) Veniturile proprii se constituie din:
 
 a) încasări din servicii prestate;
 
@@ -22,22 +22,30 @@ e) dobânzi aferente disponibilităților din conturi și din depozite;
 
 f) alte venituri.
 
-Tarifele și încasările prevăzute la alin. 2 lit. a) și b) nu sunt purtătoare de T.V.A., fiind incluse în cazul operațiunilor de publicitate imobiliara în taxa notariala de timbru. Aceste tarife nu pot depăși 30% din valoarea taxei notariale de timbru.
+(3) Tarifele și încasările prevăzute la alin. (2) lit. a) și b) nu sunt purtătoare de T.V.A. și se deduc din taxa notarială de timbru, fiind incluse în cazul operațiunilor de publicitate imobiliară în taxa notarială de timbru, pentru actele translative ale dreptului de proprietate sau constitutive ale dezmembrămintelor acestuia; aceste tarife nu pot depăși 80% din valoarea taxei notariale de timbru.
 
-Taxele de publicitate imobiliară pot fi încasate de notarii publici în numele Agenției Naționale și pe chitantierele puse la dispoziție de către aceasta pe baza unei negocieri între Agenția Națională de Cadastru și Publicitate Imobiliară și Uniunea Națională a Notarilor Publici și care va face obiectul protocolului de colaborare.
+(3^1) În cazul serviciilor de publicitate imobiliară pentru care nu se percepe taxa de timbru, tarifele se vor stabili prin ordinul ministrului administrației și internelor cu avizul Ministerului Finanțelor Publice.
 
-Tarifele se stabilesc, se modifica și se actualizează prin ordin al ministrului administrației și internelor, la propunerea Consiliului de administrație al Agenției Naționale.
+(4) Taxele de publicitate imobiliară pot fi încasate de notarii publici în numele Agenției Naționale și pe chitantierele puse la dispoziție de către aceasta pe baza unei negocieri între Agenția Naționala de Cadastru și Publicitate Imobiliară și Uniunea Naționala a Notarilor Publici și care va face obiectul protocolului de colaborare.
 
-Veniturile încasate se virează în contul Agenției Naționale deschis la Trezoreria Statului.
+(4^1) Tarifele pentru servicii de publicitate imobiliară pot fi încasate și de alte instituții sau persoane, în baza protocoalelor de colaborare încheiate cu Agenția Naționala.
 
-Agenția Națională poate colabora cu persoane fizice și juridice române sau străine de specialitate, în condițiile legii, pentru realizarea unor obiective de interes comun, corespunzătoare domeniului sau de activitate.
+(5) Tarifele se stabilesc, se modifica și se actualizează prin ordin al ministrului administrației și internelor, la propunerea Consiliului de administrație al Agenției Naționale.
 
-Agenția Națională poate contracta credite bancare în condițiile prevăzute de lege.
+(6) Veniturile încasate se virează în contul Agenției Naționale deschis la Trezoreria Statului.
 
-Agenția Națională întocmește anual bugetul de venituri și cheltuieli, în conformitate cu prevederile legale în vigoare.
+(7) Agenția Naționala poate colabora cu persoane fizice și juridice române sau străine de specialitate, în condițiile legii, pentru realizarea unor obiective de interes comun, corespunzătoare domeniului sau de activitate.
 
-Excedentele anuale se reporteaza în anul bugetar următor.
+(8) Agenția Naționala poate contracta credite bancare în condițiile prevăzute de lege.
 
-Ministerul Administrației și Internelor, prin Agenția Națională, își va asuma întreaga responsabilitate în implementarea Proiectului cadastrului și publicității imobiliare, finanțat prin împrumut de la Banca Internațională pentru Reconstrucție și Dezvoltare (BIRD), și a celorlalte acorduri internaționale ce implica împrumuturi nerambursabile sau garanții de la stat, asumate anterior de Oficiul Național de Cadastru, Geodezie și Cartografie, inclusiv pentru partea preluata de la Ministerul Justiției.
+(9) Agenția Naționala întocmește anual bugetul de venituri și cheltuieli, în conformitate cu prevederile legale în vigoare.
 
-Agenția Națională va face toate demersurile necesare amendarii acordurilor de împrumut internaționale pentru a se realiza înlocuirea Oficiului Național de Cadastru, Geodezie și Cartografie și a Ministerului Justiției cu Agenția Națională.
+(10) Excedentele anuale se reportează în anul bugetar următor.
+
+(11) Ministerul Administrației și Internelor, prin Agenția Națională, își va asuma întreaga responsabilitate în implementarea Proiectului cadastrului și publicității imobiliare, finanțat prin împrumut de la Banca Internațională pentru Reconstrucție și Dezvoltare (BIRD), și a celorlalte acorduri internaționale ce implica împrumuturi nerambursabile sau garanții de la stat, asumate anterior de Oficiul Național de Cadastru, Geodezie și Cartografie, inclusiv pentru partea preluată de la Ministerul Justiției.
+
+(12) Agenția Naționala va face toate demersurile necesare amendării acordurilor de împrumut internaționale pentru a se realiza înlocuirea Oficiului Național de Cadastru, Geodezie și Cartografie și a Ministerului Justiției cu Agenția Naționala.
+
+(13) Cadastrul general se realizează pe baza planului anual propus de Agenția Naționala împreună cu ministerele interesate și aprobat de Guvern; sumele destinate introducerii lucrărilor de cadastru general reprezintă subvenții de la bugetul de stat prevăzute în bugetul Ministerului Administrației și Internelor și virate în contul Agenției Naționale cu unica destinație.
+
+(14) Organele și autoritățile administrației publice centrale și locale precum și alte persoane fizice și juridice interesate, care au fonduri disponibile pentru introducerea lucrărilor de cadastru general în afară planului anual aprobat de Guvern, vor încheia un acord de colaborare cu Agenția Naționala privind caietul de sarcini, modalitățile de verificare, recepție, și înscriere în sistemul de publicitate imobiliară și folosirea acestor informații.

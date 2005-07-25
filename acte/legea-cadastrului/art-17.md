@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 17
 
-Oficiul județean de cadastru, geodezie și cartografie este împuternicit să execute lucrările de geodezie și topografie, de cadastru și cartografie, direct sau prin persoane fizice ori juridice autorizate.
+Oficiul teritorial controlează avizează și receptioneaza după caz, lucrările de geodezie, topografie, cadastru și cartografie.

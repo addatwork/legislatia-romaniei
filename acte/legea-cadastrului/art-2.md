@@ -6,14 +6,14 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 2
 
-Cadastrul general se organizează la nivelul fiecărei unități administrativ-teritoriale: comuna, oraș, municipiu, județ și la nivelul întregii țări.
+(1) Cadastrul general se organizează la nivelul fiecărei unități administrativ-teritoriale: comună, oraș, municipiu, județ și la nivelul întregii țări.
 
-Prin sistemul de cadastru general se realizează:
+(2) Prin sistemul de cadastru general se realizează:
 
-a) identificarea, înregistrarea și descrierea, în documentele cadastrale, a terenurilor și a celorlalte bunuri imobile prin natura lor, măsurarea și reprezentarea acestora pe hărți și planuri cadastrale, precum și stocarea datelor pe suporturi informatice;
+a) identificarea, descrierea și înregistrarea în documentele cadastrale, a imobilelor prin natura lor, măsurarea și reprezentarea acestora pe hărți și planuri cadastrale, precum și stocarea datelor pe suporturi informatice;
 
-b) asamblarea și integrarea datelor furnizate de cadastrele de specialitate;
+b) abrogată;
 
-c) identificarea și înregistrarea tuturor proprietarilor și a altor deținători legali de terenuri și de alte bunuri imobile, în vederea asigurării publicității și opozabilitatii drepturilor acestora față de terți;
+c) identificarea și înregistrarea tuturor proprietarilor și a altor deținători legali de imobile, în vederea înscrierii în cartea funciară cu caracter definitiv;
 
-d) furnizarea datelor necesare sistemului de impozite și taxe pentru stabilirea corecta a obligațiilor fiscale ale contribuabililor.
+d) furnizarea datelor necesare sistemului de impozite și taxe pentru stabilirea corecta a obligațiilor fiscale ale contribuabililor, solicitate de organismele abilitate.

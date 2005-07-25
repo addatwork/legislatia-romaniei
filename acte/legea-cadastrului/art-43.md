@@ -6,10 +6,10 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 43
 
-Orice persoană interesată va putea cerceta cartea funciară și celelalte evidente care alcătuiesc registrul cadastral de publicitate imobiliară, cu excepția evidențelor care privesc siguranța națională.
+(1) Orice persoană poate cerceta cartea funciară și celelalte evidențe care alcătuiesc registrul cadastral de publicitate imobiliară, cu excepția evidențelor care privesc siguranța națională.
 
-La cerere, se vor elibera extrase, certificate sau copii legalizate de pe cărțile funciare, cu plata taxelor legale.
+(2) La cerere, se vor elibera extrase, certificate sau copii certificate conform cu originalul de pe cărțile funciare, planuri sau înscrisuri, cu dovada plății tarifelor legale.
 
-Nici o autoritate nu va putea cere trimiterea originalului cărții funciare sau a planurilor de identificare a imobilelor.
+(3) Nici o autoritate nu va putea cere trimiterea originalului cărții funciare sau a planurilor de identificare a imobilelor.
 
-Mapa înscrisurilor privind înscrierea atacată va putea fi cerută de către instanța judecătorească.
+(4) Mapa înscrisurilor privind înscrierea atacată poate fi cercetată de către instanța de judecată și organele de cercetare penală, în condițiile legii.

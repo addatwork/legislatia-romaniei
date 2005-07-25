@@ -10,13 +10,13 @@ Cartea funciară este alcătuită din titlu, indicind numărul ei și numele loc
 
 A. partea I, referitoare la descrierea imobilelor, care va cuprinde:
 
-a) numărul de ordine și cel cadastral al fiecărui imobil;
+a) numărul de ordine și cel cadastral al imobilului;
 
-b) suprafața terenului, categoria de folosință și, după caz, construcțiile;
+b) suprafața imobilului, destinația, categoriile de folosință și, după caz, construcțiile;
 
-c) amplasamentul și vecinătățile;
+c) planul imobilului cu vecinătățile, descrierea imobilului și inventarul de coordonate al amplasamentului, pentru fiecare imobil în parte, constituie anexa la partea I, întocmită conform regulamentului aprobat prin ordin al directorului general al Agenției Naționale.
 
-d) valoarea impozabila.
+d) Abrogată.
 
 B. Partea a II-a, referitoare la înscrierile privind dreptul de proprietate, care cuprinde:
 

@@ -6,16 +6,18 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 50
 
-(1) În cazul în care registratorul admite cererea, dispune înscrierea prin încheiere, dacă înscrisul îndeplinește următoarele condiții:
+(1) În cazul în care registratorul admite cererea, dispune intabularea sau înscrierea provizorie prin încheiere, dacă înscrisul îndeplinește următoarele condiții:
 
-a) este încheiat în forma autentică sau emana de la o autoritate publică;
+a) este încheiat cu respectarea formelor prescrise de lege;
 
 b) indică numele părților;
 
 c) individualizează imobilul printr-un identificator unic;
 
-d) este însoțit de o traducere legalizată, dacă actul nu este întocmit în limba română.
+d) este însoțit de o traducere legalizată, dacă actul nu este întocmit în limba română;
 
-(2) Încheierea va cuprinde determinarea dreptului sau a faptului, indicarea numărului parcelei și a cărții funciare, precum și a părții cărții funciare în care urmează a se face înscrierea.
+e) este însoțit, după caz, de o copie a extrasului de carte funciară pentru autentificare sau a certificatului de sarcini ce a stat la baza întocmirii actului.
 
-(3) În cazul în care identificarea cadastrala a parcelei nu este posibilă, pe baza datelor existente, vor fi folosite schite de plan vizate de oficiul județean de cadastru, geodezie și cartografie.
+(2) Încheierea va cuprinde determinarea dreptului sau a faptului, indicarea numărului cadastral al imobilului și al cărții funciare, precum și a părții cărții funciare în care urmează a se face înscrierea. De asemenea, se vor indica pozițiile ce au fost radiate și numele celui în favoarea sau împotriva căruia s-au făcut înscrierile, indiferent de felul lor.
+
+(3) În cazul, în care identificarea cadastrala a imobilului nu este posibila, pe baza datelor existente, vor fi folosite documentații cadastrale întocmite și recepționate conform prevederilor prezentei legi.

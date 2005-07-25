@@ -6,6 +6,6 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 53
 
-Înscrierile și radierile efectuate în cărțile funciare nu pot fi rectificate decit pe baza hotărârii instanței judecătorești rămase definitivă și irevocabila.
+(1) Înscrierile și radierile efectuate în cărțile funciare nu pot fi rectificate decât pe baza hotărârii instanței judecătorești definitivă și irevocabilă sau pe cale amiabila, în baza unei declarații date în forma autentică, de titularul tabular, respectiv de titular, în baza unei documentații cadastrale.
 
-Prevederile art. 52 se vor aplica în mod corespunzător.
+(2) Prevederile art. 52 se vor aplica în mod corespunzător.

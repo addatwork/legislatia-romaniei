@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 18
 
-Unitățile de specialitate sau, după caz, agenții economici care dețin sau executa, pentru nevoi proprii, planuri topografice utilizabile și la lucrările de cadastru general sunt obligate să pună la dispoziție gratuit oficiilor județene de cadastru, geodezie și cartografie copiile de pe acestea sau, după caz, planurile originale pe termen determinat.
+Abrogat.

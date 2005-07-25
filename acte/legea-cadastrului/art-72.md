@@ -6,9 +6,9 @@ cale: ["Titlul III", "Capitolul III"]
 
 # Articolul 72
 
-Prezenta lege intră în vigoare la 90 de zile de la publicarea ei în Monitorul Oficial al României.
+(1) Prezenta lege intră în vigoare la 90 de zile de la publicarea ei în Monitorul Oficial al României.
 
-La data finalizării lucrărilor cadastrale și a registrelor de publicitate imobiliară pentru întreg teritoriul administrativ al unui județ își încetează aplicabilitatea, pentru județul respectiv, următoarele dispoziții legale:
+(2) La data finalizării lucrărilor de cadastru general și a registrelor de publicitate imobiliară pentru întreg teritoriul administrativ al unei unități administrativ-teritoriale își încetează aplicabilitatea, pentru teritoriul respectiv, următoarele dispoziții legale:
 
 - art. 1.801, 1.802 și 1.816-1.823 din Codul civil;
 
@@ -22,7 +22,7 @@ La data finalizării lucrărilor cadastrale și a registrelor de publicitate imo
 
 - Legea LX din anul 1881 privitoare la executarea silită imobiliară, cu modificările ulterioare.
 
-După definitivarea cadastrului la nivelul întregii țări, se abrogă:
+(3) După definitivarea cadastrului la nivelul întregii țări, se abrogă:
 
 - art. 1.801, 1.802 și 1.816-1.823 din Codul civil;
 
@@ -36,7 +36,7 @@ După definitivarea cadastrului la nivelul întregii țări, se abrogă:
 
 - Legea LX din anul 1881 privitoare la executarea silită imobiliară, cu modificările ulterioare.
 
-La data intrării în vigoare a prezentei legi se abrogă:
+(4) La data intrării în vigoare a prezentei legi se abrogă:
 
 - art. 37-43 din Legea fondului funciar nr. 59 din 29 octombrie 1974, publicată în Buletinul Oficial nr. 138 din 5 noiembrie 1974, cu modificările ulterioare;
 

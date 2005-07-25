@@ -6,12 +6,12 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 13
 
-Planul cadastral conține reprezentarea grafica a datelor din registrele cadastrale, referitoare la terenurile și construcțiile din cadrul unităților administrativ-teritoriale - comune, orașe și municipii - și se păstrează la oficiul județean de cadastru, geodezie și cartografie.
+(1) Planul cadastral conține reprezentarea grafica a datelor din registrele cadastrale, referitoare la imobilele din cadrai unităților administrativ-teritoriale - comune, orașe și municipii - și se păstrează la oficiul teritorial.
 
-Registrele și planurile cadastrale vor sta la baza completării sau, după caz, a întocmirii evidenței privind publicitatea imobiliară. O copie a acestora se păstrează la biroul de carte funciară.
+(2) Registrele, planurile cadastrale și anexele la partea I a cărții funciare vor sta la baza completării sau, după caz, a întocmirii din oficiu a cărților funciare, la finalizarea măsurătorilor cadastrale la nivelul unităților administrativ-teritoriale. O copie a acestora se păstrează în arhiva oficiilor teritoriale. Un exemplar din planurile și registrele cadastrale se transmite cu titlul gratuit la consiliile locale.
 
-Planurile și registrele cadastrale se țin la zi, în concordanță cu situația de pe teren, în baza cererilor și comunicărilor făcute potrivit legii, precum și prin întreținerea lucrărilor de cadastru, cu o periodicitate de cel mult 6 ani, când se va parcurge în mod obligatoriu întregul teritoriu administrativ și se va confrunta conținutul planurilor și al registrelor cadastrale cu situația reală din teren și se vor înregistra toate elementele modificatoare.
+(3) Planurile, registrele cadastrale și anexele la partea I a cărții funciare se țin la zi, în concordanță cu documentațiile cadastrale întocmite pentru înscrierea actelor și faptelor juridice, în baza cererilor și comunicărilor făcute potrivit legii.
 
-Studiile pedologice necesare elaborării părții economice a cadastrului de specialitate se actualizează cu o periodicitate de 10 ani, iar cele agrochimice cu o periodicitate de 4 ani. Pe parcelele de teren unde s-au executat lucrări de îmbunătățiri funciare sau au avut loc procese de degradare ori de poluare a solului, actualizarea se poate face ori de cite ori este cazul.
+(4) Abrogat.
 
-Actualizarea cadastrelor de specialitate prevăzute în prezenta lege se face conform specificului fiecărui domeniu în parte.
+(5) Abrogat.

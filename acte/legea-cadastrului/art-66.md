@@ -6,16 +6,28 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 66
 
-Constituie contravenții următoarele fapte, dacă nu au fost savirsite în astfel de condiții incit, potrivit legii penale, sa constituie infracțiuni:
+(1) Ministerul Administrației și Internelor, prin Agenția Națională, este împuternicit să controleze activitatea tuturor persoanelor fizice și juridice, care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei.
 
-a) folosirea, în documente oficiale, a altor date cu privire la proprietari, terenuri sau construcții decit cele înscrise în documentația cadastrului;
+(2) Constituie contravenții următoarele fapte:
 
-b) refuzul proprietarilor imobilelor de a permite accesul personalului de specialitate pentru executarea lucrărilor de cadastru, a celor geodezice, topografice și fotogrammetrice;
+a) folosirea în documente oficiale a datelor cu privire la proprietari, terenuri sau construcții, altele decât cele înscrise în documentele cadastrale realizate în condițiile prezentei legi;
 
-c) refuzul de a pune la dispoziția organelor cadastrale a bazei topografice și a altor date, precum și a documentelor necesare lucrărilor de cadastru de către cei care le dețin, cu excepția Ministerului Apărării Naționale, Ministerului Administrației și Internelor, Serviciului Roman de Informații, Serviciului de Informații Externe și Serviciului de Protecție și Paza;
+b) refuzul proprietarilor de imobile de a permite accesul personalului de execuție pentru realizarea lucrărilor de cadastru, a celor geodezice, topografice și fotogrammetrice, cu excepția Ministerului Apărării Naționale, Ministerului Administrației și Internelor, Serviciului Român de Informații, Serviciului de Informații Externe, Serviciului de Protecție și Pază și persoanelor juridice din sectorul de apărare;
 
-d) publicarea sau difuzarea de materiale cartografice de orice fel, fără avizul Oficiului Național de Cadastru, Geodezie și Cartografie și al ministerelor interesate, care executa lucrări de cadastru de specialitate.
+c) refuzul de a pune la dispoziția Agenției Naționale sau instituțiilor subordonate a documentațiilor de specialitate utilizabile la lucrările de cadastru de către cei care le dețin, cu excepția Ministerului Apărării Naționale, Ministerului Administrației și Internelor, Serviciului Român de Informații, Serviciului de Informații Externe, Serviciului de Protecție și Pază și persoanelor juridice din sectorul de apărare;
 
-Faptele prevăzute la lit. a) și b) se sancționează cu amendă de la 400.000 la 750.000 lei, iar cele prevăzute la lit. c) și d) cu amendă de la 750.000 la 1.500.000 lei.
+d) publicarea, difuzarea sau utilizarea cu bună știință a datelor, documentelor și informațiilor de specialitate elaborate sau aflate în administrarea Agenției Naționale ori unităților subordonate fără acordul acestora, după caz;
 
-Amenzile se aplică persoanelor fizice și juridice.
+e) executarea lucrărilor de geodezie, cartografie, cadastru, fotogrammetrie și teledetecție fără avizele de execuție eliberate de Agenția Națională sau de oficiile de cadastru și publicitate imobiliară, după caz;
+
+f) realizarea și verificarea lucrărilor de specialitate din domeniile cadastrului, geodeziei și cartografiei, fără autorizație legală;
+
+g) nerespectarea sau încălcarea regulamentelor, normelor, metodologiilor și standardelor din domeniile cadastrului, geodeziei și cartografiei, precum și din domeniul publicității imobiliare;
+
+h) nerespectarea prevederilor legale cu privire la întocmirea, evidența, multiplicarea și păstrarea datelor și documentelor cu caracter secret;
+
+i) întocmirea de acte translative de proprietate fără extras de carte funciară.
+
+(3) Faptele prevăzute la lit. a) și b) se sancționează cu amendă de la 2.000.000 lei la 5.000.000 lei, iar cele prevăzute la lit. c) - i) cu amendă de la 10.000.000 lei la 20.000.000 lei și/sau suspendarea autorizației.
+
+(4) Amenzile se aplică persoanelor fizice și juridice, după caz, și se vor actualiza prin ordin al ministrului administrației și internelor, pe baza indicilor de inflație stabiliți de Institutul Național de Statistică.

@@ -6,16 +6,14 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 11
 
-La nivelul unităților administrativ-teritoriale - comuna, oraș și municipiu - lucrările tehnice de cadastru constau în:
+(1) La nivelul unităților administrativ-teritoriale - comună, oraș și municipiu - lucrările tehnice de cadastru constau în:
 
-a) stabilirea, potrivit legii, și marcarea pe teren, prin borne, a hotarelor unității administrativ-teritoriale respective;
+a) stabilirea, potrivit legii, a hotarelor unității administrativ-teritoriale și a limitelor intravilane componente;
 
-b) marcarea pe teren, prin borne, a limitei intravilanului localităților, potrivit legii;
+b) identificarea amplasamentelor imobilelor pe baza actelor de proprietate sau, în lipsa acestora, pe baza posesiei exercitate sub nume de proprietar și determinarea formei și dimensiunilor tuturor imobilelor din cuprinsul fiecărei unități administrativ-teritoriale;
 
-c) identificarea bunurilor imobile pe baza actelor de proprietate sau, în lipsa acestora, pe baza posesiei exercitate sub nume de proprietar; măsurarea tuturor parcelelor de teren din cuprinsul fiecărei unități administrativ-teritoriale, specificându-se destinația, categoria de folosință și proprietarul sau, după caz, posesorul acestora. Pentru terenurile ocupate de construcții, curți, precum și pentru terenurile cu alte destinații, situate în intravilan sau în extravilan, se vor specifică, pe baza datelor furnizate de cadastrele de specialitate, categoriile de folosință a terenurilor, încadrarea acestora pe zone în cadrul localității, respectiv pe clase de calitate;
+c) consemnarea litigiilor de hotare aflate pe rolul instanțelor judecătorești;
 
-d) înregistrarea litigiilor de hotare, în cazul neintelegerilor între proprietarii și/sau posesorii invecinati;
+d) întocmirea documentelor tehnice cadastrale.
 
-e) măsurători pentru realizarea și actualizarea planurilor cadastrale.
-
-Delimitarea și marcarea hotarelor administrative ale comunelor, orașelor și municipiilor, precum și limitele intravilanelor localităților se vor face, potrivit legii, de către comisia stabilită în acest scop prin ordinul prefectului. Din comisie vor face parte primarul, secretarul consiliului local, delegatul oficiului județean de cadastru, geodezie și cartografie și, după caz, delegatul direcției generale amenajarea teritoriului și urbanism.
+(2) Delimitarea și marcarea hotarelor administrative ale unităților administrativ-teritoriale prevăzute la alin.(1) precum și limitele intravilanelor localităților se face de către comisia stabilită în acest scop prin ordinul prefectului; regulamentul de organizare și funcționare a comisiei de delimitare se aproba prin ordin al ministrului administrației și internelor.

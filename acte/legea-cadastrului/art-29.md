@@ -6,6 +6,16 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 29
 
-Cel care a transmis sau a constituit, în folosul altuia, un drept real asupra unui imobil, este obligat să predea înscrisul translativ sau constitutiv al dreptului, pentru înscrierea în cartea funciară, dacă acest înscris este în posesia sa și este singurul exemplar doveditor, afară de cazul în care s-a procedat, din oficiu, în înscriere.
+(1) Cel care s-a obligat sa strămute sau sa constituie în folosul altuia un drept real asupra unui imobil, este dator să-i predea toate înscrisurile necesare pentru înscrierea acelui drept.
 
-În cazul în care cel obligat refuza predarea înscrisului, se va cere instanței judecătorești să dispună înscrierea.
+(2) Dacă un drept înscris în cartea funciară se stinge, titularul este obligat să predea celui îndreptățit înscrisurile necesare radierii.
+
+(3) În situația în care cel obligat nu preda înscrisurile, persoana interesată va putea solicita instanței sa dispună înscrierea în cartea funciară. Hotărârea instanței de judecată va suplini consimțământul la înscriere al părții care are obligația, de a preda înscrisurile necesare înscrierii.
+
+(4) Dreptul la acțiunea în prestație tabulară este imprescriptibil
+
+(5) Acțiunea în prestație tabulară se va îndrepta și împotriva terțului dobânditor înscris în cartea funciară, dacă simt întrunite cumulativ următoarele condiții:
+
+a) actul juridic în baza căruia se solicită prestația tabulară să fie încheiat anterior celui în baza căruia a fost înscris dreptul terțului în cartea funciară;
+
+b) terțul sa fi dobândit imobilul cu titlu gratuit sau, dacă l-a dobândit cu titlu oneros, să fie de rea credința.
