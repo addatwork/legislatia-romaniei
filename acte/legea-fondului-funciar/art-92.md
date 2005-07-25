@@ -10,11 +10,11 @@ cale: ["Capitolul VII"]
 
 (2) Se exceptează de la prevederile alineatului precedent construcțiile care servesc activitățile agricole, cu destinație militară, căile ferate, șoselele de importanta deosebita, liniile electrice de înaltă tensiune, forarea și echiparea sondelor, lucrările aferente exploatării țițeiului și gazului, conductele magistrale de transport gaze sau petrol, lucrările de gospodărire a apelor și realizarea de surse de apa.
 
-(3) Scoaterea definitivă din circuitul agricol a terenurilor agricole din extravilan, de clasa I și a II-a de calitate, a celor amenajate cu lucrări de îmbunătățiri funciare, precum și a celor plantate cu vii și livezi, prin extinderea intravilanului localităților, se face la propunerea consiliilor locale, prin hotărâre a Guvernului și cu avizul Ministerul Agriculturii și Alimentației.
+(3) Scoaterea definitivă din circuitul agricol a terenurilor agricole din extravilan, de clasa I și clasa a II-a de calitate, a celor amenajate cu lucrări de îmbunătățiri funciare, precum și a celor plantate cu vii și livezi, prin extinderea intravilanului localităților, se face la propunerea consiliilor locale, prin ordin al directorului Direcției Agricole și de Dezvoltare Rurala, cu avizul Ministerului Agriculturii, Pădurilor și Dezvoltării Rurale.
 
 (4) Scoaterea definitivă din circuitul agricol și silvic a terenurilor situate în extravilanul localităților se face cu plata, de către persoanele fizice sau juridice solicitante, a taxelor prevăzute în anexele nr. 1 și 2 la prezenta lege. Din aceste taxe se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Alimentatiei și, respectiv, a Ministerului Apelor, Pădurilor și Protecției Mediului.
 
-(5) Dispozițiile alin. (4) se aplică și în cazul terenurilor agricole care au fost trecute, potrivit legii, în intravilanul localității, în vederea realizării construcțiilor de orice fel.
+(5) Abrogat.
 
 (6) Pentru terenurile scoase definitiv din circuitul agricol și silvic pentru construcții care deservesc activitățile agricole și silvice, lucrările de îmbunătățiri funciare, regularizarea cursurilor de apa, realizarea de surse de apa potabila și obiective meteorologice nu se datorează taxele prevăzute la alin. 4.
 

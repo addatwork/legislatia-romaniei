@@ -10,4 +10,4 @@ cale: ["Capitolul II"]
 
 (2) Toate terenurile cooperativei agricole de producție care nu sunt atribuite conform art. 14-17, precum și terenurile extravilane proprietatea statului aflate în folosința cooperativei, rămân, de asemenea, la dispoziția comisiei, urmând a fi atribuite altor persoane îndreptățite, potrivit prevederilor prezentei legi.
 
-(3) Terenurile neatribuite, rămase la dispoziția comisiei, trec în domeniul privat al comunei, orașului sau al municipiului, urmând a fi puse la dispoziția celor care doresc sa întemeieze sau sa dezvolte exploatații agricole, prin închiriere, concesionare sau vânzare, în condițiile legii.
+(3) Terenurile neatribuite, rămase la dispoziția comisiei, după încheierea integrală a reconstituirii drepturilor de proprietate, trec în domeniul privat al comunei, orașului sau al municipiului, urmând a fi puse la dispoziția celor care doresc sa intemeieze sau să dezvolte exploatatii agricole, prin închiriere, concesionare sau vânzare, în condițiile legii sau puse la dispoziție pentru obiective de interes social.
