@@ -1,0 +1,9 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 11
+
+În cazul în care s-a săvârșit o infracțiune prevăzută de prezenta lege, luarea măsurilor asiguratorii este obligatorie.

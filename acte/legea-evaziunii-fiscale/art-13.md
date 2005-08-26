@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 13
+
+(1) La data rămânerii definitive a hotărârii judecătorești de condamnare pentru vreuna dintre infracțiunile prevăzute de prezenta lege, instanța va comunica Oficiului Național al Registrului Comerțului o copie a dispozitivului hotărârii judecătorești definitive.
+
+(2) La primirea dispozitivului hotărârii judecătorești definitive de condamnare, Oficiul Național al Registrului Comerțului va face mențiunile corespunzătoare în registrul comerțului.

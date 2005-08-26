@@ -1,0 +1,32 @@
+{
+  "cod": "legea-evaziunii-fiscale",
+  "titlu": "Legea evaziunii fiscale (Legea nr. 241/2005)",
+  "in_vigoare_din": "2005-08-26",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 672 din 27 iulie 2005",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/63590",
+  "articole": 16,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Cauze de nepedepsire și cauze de reducere a pedepselor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

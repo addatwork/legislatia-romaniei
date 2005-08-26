@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 12
+
+Nu pot fi fondatori, administratori, directori sau reprezentanți legali ai societății comerciale, iar dacă au fost alese, sunt decăzute din drepturi, persoanele care au fost condamnate pentru infracțiunile prevăzute de prezenta lege.

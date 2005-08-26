@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 6
+
+Constituie infracțiune și se pedepsește cu închisoare de la un an la 3 ani sau cu amendă reținerea și nevărsarea, cu intenție, în cel mult 30 de zile de la scadenta, a sumelor reprezentând impozite sau contribuții cu reținere la sursa.

@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 14
+
+În cazul în care, ca urmare a săvârșirii unei infracțiuni, nu se pot stabili, pe baza evidențelor contribuabilului, sumele datorate bugetului general consolidat, acestea vor fi determinate de organul competent potrivit legii, prin estimare, în condițiile Codului de procedură fiscală.

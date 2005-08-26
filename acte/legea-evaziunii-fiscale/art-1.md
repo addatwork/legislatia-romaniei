@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Prezenta lege instituie măsuri de prevenire și combatere a infracțiunilor de evaziune fiscală și a unor infracțiuni aflate în legătură cu acestea.
