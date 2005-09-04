@@ -1,11 +1,15 @@
 {
   "cod": "oug-case-de-marcat",
   "titlu": "Casele de marcat (OUG nr. 28/1999)",
-  "in_vigoare_din": "2005-01-21",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2005-09-04",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 75 din 21 ianuarie 2005",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/58763",
+  "act_modificator": {
+    "titlu": "Ordonanța Guvernului nr. 53/2005",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 796 din 1 septembrie 2005",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/64687"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/66109",
   "articole": 15,
   "cuprins": []
 }
