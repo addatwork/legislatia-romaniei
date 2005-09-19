@@ -36,8 +36,8 @@ c) de scurte fragmente ale operelor, în cadrul informațiilor privind eveniment
 
 d) de opere, în cazul utilizării exclusiv pentru ilustrare în învățământ sau pentru cercetare științifică;
 
-e) de opere, în cazul utilizării în beneficiul persoanelor cu handicap, care sunt direct legate de acel handicap și în limita cerută de handicapul respectiv.
+e) de opere, în cazul utilizării de natura necomerciala în beneficiul persoanelor cu handicap, care sunt direct legate de acel handicap și în limita cerută de handicapul respectiv.
 
-(3) Sunt exceptate de la dreptul de reproducere actele provizorii de reproducere care sunt tranzitorii sau accesorii și constituie o parte integrantă și esențială a unui proces tehnic și al căror scop unic este să permită transmiterea, în cadrul unei rețele între terți, de către un intermediar sau utilizarea licita a unei opere ori a altui obiect protejat, și care nu au o semnificație economică de sine stătătoare.
+(3) Sunt exceptate de la dreptul de reproducere, în condițiile prevăzute la alin. (1), actele provizorii de reproducere care sunt tranzitorii sau accesorii și constituie o parte integrantă și esențială a unui proces tehnic și al căror scop unic este să permită transmiterea, în cadrul unei rețele între terți, de către un intermediar, sau utilizarea licită a unei opere ori a altui obiect protejat și care nu au o semnificație economică de sine stătătoare.
 
 (4) În toate cazurile prevăzute la alin. (1) lit. b), c), e), f), i) și la alin. (2) trebuie să se menționeze sursa și numele autorului, cu excepția cazului în care acest lucru se dovedește a fi imposibil; în cazul operelor de artă plastică, fotografică sau de arhitectură trebuie să se menționeze și locul unde se găsește originalul.

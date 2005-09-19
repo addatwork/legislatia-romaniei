@@ -9,3 +9,5 @@ cale: ["Partea a II-a", "Capitolul VIII"]
 (1) Regizorul sau realizatorul operei audiovizuale este persoana fizică ce își asumă conducerea creării și realizării operei audiovizuale, în calitate de autor principal.
 
 (2) Producătorul unei opere audiovizuale este persoana fizică sau juridică ce își asumă responsabilitatea producerii operei și, în această calitate, organizează realizarea operei și furnizează mijloacele necesare tehnice și financiare.
+
+(3) Pentru realizarea unei opere audiovizuale, forma scrisă a contractului dintre producător și autorul principal este obligatorie.

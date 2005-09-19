@@ -8,7 +8,7 @@ cale: ["Partea I", "Capitolul IV"]
 
 Utilizarea unei opere dă naștere la drepturi patrimoniale, distincte și exclusive, ale autorului de a autoriza sau de a interzice:
 
-a) reproducerea integrală sau parțială, directa ori indirecta, temporara sau permanenta, prin orice mijloace și sub orice formă a operei;
+a) reproducerea operei;
 
 b) distribuirea operei;
 

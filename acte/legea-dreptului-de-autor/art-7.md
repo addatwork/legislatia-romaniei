@@ -6,7 +6,7 @@ cale: ["Partea I", "Capitolul III"]
 
 # Articolul 7
 
-Constituie obiect al dreptului de autor operele originale de creație intelectuală în domeniul literar, artistic sau științific, oricare ar fi modalitatea de creație, modul sau forma concreta de exprimare și independent de valoarea și destinația lor, cum sunt:
+Constituie obiect al dreptului de autor operele originale de creație intelectuală în domeniul literar, artistic sau științific, oricare ar fi modalitatea de creație, modul sau forma de exprimare și independent de valoarea și destinația lor, cum sunt:
 
 a) scrierile literare și publicistice, conferințele, predicile, pledoariile, prelegerile și orice alte opere scrise sau orale, precum și programele pentru calculator;
 
@@ -26,4 +26,4 @@ h) operele de arhitectură, inclusiv planșele, machetele și lucrările grafice
 
 i) lucrările plastice, hărțile și desenele din domeniul topografiei, geografiei și științei în general.
 
-j) operele de arta digitala.
+j) abrogată;
