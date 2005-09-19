@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 # Articolul 17
 
-În înțelesul prezentei legi, următoarele infracțiuni sunt în legătură directa cu infracțiunile de corupție sau cu infracțiunile asimilate acestora, prevăzute la art. 10-13:
+În înțelesul prezentei legi, următoarele infracțiuni sunt în legătură directa cu infracțiunile de corupție, cu infracțiunile asimilate acestora sau cu infracțiunile împotriva intereselor financiare ale Comunităților Europene:
 
 a) tăinuirea bunurilor provenite din săvârșirea unei infracțiuni prevăzute în secțiunile a 2-a și a 3-a, precum și favorizarea persoanelor care au comis o astfel de infracțiune;
 
