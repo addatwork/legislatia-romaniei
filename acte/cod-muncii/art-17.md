@@ -8,9 +8,9 @@ cale: ["Titlul II", "Capitolul I"]
 
 (1) Anterior încheierii sau modificării contractului individual de muncă, angajatorul are obligația de a informa persoana selectată în vederea angajării ori, după caz, salariatul cu privire la clauzele generale pe care intenționează să le înscrie în contract sau să le modifice.
 
-(1^1) Obligația de informare a persoanei selectate în vederea angajării sau a salariatului se consideră îndeplinită de către angajator la momentul comunicării ofertei sale privind conținutul contractului individual de muncă sau al actului adițional, după caz.
+(1^1) Obligația de informare a persoanei selectate în vederea angajării sau a salariatului se consideră îndeplinită de către angajator la momentul semnării contractului individual de muncă sau a actului adițional, după caz.
 
-(2) Persoana selectată în vederea angajării ori, după caz, salariatul va fi informat cu privire la cel puțin următoarele elemente:
+(2) Persoana selectată în vederea angajării ori salariatul, după caz, va fi informată cu privire la cel puțin următoarele elemente:
 
 a) identitatea părților;
 
@@ -36,12 +36,12 @@ k) durata normală a muncii, exprimată în ore/zi și ore/săptămâna;
 
 l) indicarea contractului colectiv de muncă ce reglementează condițiile de muncă ale salariatului;
 
-m) durata perioadei de proba, după caz;
+m) durata perioadei de probă;
 
 (3) Elementele din informarea prevăzută la alin. (2) trebuie să se regăsească și în conținutul contractului individual de muncă.
 
 (4) Orice modificare a unuia dintre elementele prevăzute la alin. (2) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, într-un termen de 15 zile de la data încunoștințării în scris a salariatului, cu excepția situațiilor în care o asemenea modificare rezultă ca posibila din lege sau din contractul colectiv de muncă aplicabil.
 
-(4^1) La negocierea, încheierea sau modificarea contractului individual de muncă, oricare dintre părți poate fi asistată de către terți, conform propriei opțiuni, cu respectarea confidențialității prevăzute la alin. (5).
+(4^1) La negocierea, încheierea sau modificarea contractului individual de muncă, oricare dintre părți poate fi asistată de terți, conform propriei opțiuni, cu respectarea prevederilor alin. (5).
 
 (5) Cu privire la informațiile furnizate salariatului, prealabil încheierii contractului individual de muncă, între părți poate interveni un contract de confidențialitate.

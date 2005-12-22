@@ -20,7 +20,7 @@ d) criteriile avute în vedere, potrivit legii și/sau contractelor colective de
 
 e) măsurile avute în vedere pentru limitarea numărului concedierilor;
 
-f) măsurile pentru atenuarea consecințelor concedierii și compensațiile ce urmează să fie acordate salariaților supuși concedierii, conform dispozițiilor legale și/sau contractului colectiv de muncă aplicabil;
+f) măsurile pentru atenuarea consecințelor concedierii și compensațiile ce urmează să fie acordate salariaților concediați, conform dispozițiilor legale și/sau contractului colectiv de muncă aplicabil;
 
 g) data de la care sau perioada în care vor avea loc concedierile;
 

@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 19
 
-În situația în care angajatorul nu își execută obligația de informare prevăzută la art. 17 și 18, salariatul este în drept sa sesizeze, în termen de 30 de zile de la data neîndeplinirii acestei obligații, instanța judecătorească competentă și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutării de către angajator a obligației de informare.
+În situația în care angajatorul nu își execută obligația de informare prevăzută la art. 17 și 18, persoana selectată în vederea angajării ori salariatul, după caz, are dreptul să sesizeze, în termen de 30 de zile de la data neîndeplinirii acestei obligații, instanța judecătorească competentă și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutării de către angajator a obligației de informare.

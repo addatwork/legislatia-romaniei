@@ -16,7 +16,7 @@ c) desfășurarea unor activități cu caracter sezonier;
 
 d) în situația în care este încheiat în temeiul unor dispoziții legale emise cu scopul de a favoriza temporar anumite categorii de persoane fără loc de muncă;
 
-d^1) angajarea unei persoane aflate în căutarea unui loc de muncă, care în termen de 5 ani de la data angajării îndeplinește condițiile de pensionare pentru limită de vârsta;
+d^1) angajarea unei persoane care, în termen de 5 ani de la data angajării, îndeplinește condițiile de pensionare pentru limită de vârsta;
 
 d^2) ocuparea unei funcții eligibile în cadrul organizațiilor sindicale, patronale sau al organizațiilor neguvernamentale, pe perioada mandatului;
 

@@ -14,6 +14,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 (4) Absolvenții instituțiilor de învățământ se încadrează, la debutul lor în profesie, pe baza unei perioade de probă de cel mult 6 luni.
 
-(4^1) Pe durata sau la sfârșitul perioadei de probă, contractul individual de muncă poate înceta, printr-o notificare scrisă, la inițiativa oricăreia dintre părți.
+(4^1) Pe durata sau la sfârșitul perioadei de probă, contractul individual de muncă poate înceta numai printr-o notificare scrisă, la inițiativa oricăreia dintre părți.
 
 (5) Pe durata perioadei de probă salariatul se bucură de toate drepturile și are toate obligațiile prevăzute în legislația muncii, în contractul colectiv de muncă aplicabil, în regulamentul intern, precum și în contractul individual de muncă.

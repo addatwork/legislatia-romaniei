@@ -20,7 +20,7 @@ e) ca urmare a constatării nulității absolute a contractului individual de mu
 
 f) ca urmare a admiterii cererii de reintegrare în funcția ocupată de salariat a unei persoane concediate nelegal sau pentru motive neîntemeiate, de la data rămânerii definitive a hotărârii judecătorești de reintegrare;
 
-g) ca urmare a condamnării penale la executarea unei pedepse privative de libertate, de la data rămânerii definitive a hotărârii judecătorești;
+g) ca urmare a condamnării la executarea unei pedepse privative de libertate, de la data rămânerii definitive a hotărârii judecătorești;
 
 h) de la data retragerii de către autoritățile sau organismele competente a avizelor, autorizațiilor ori atestărilor necesare pentru exercitarea profesiei;
 
