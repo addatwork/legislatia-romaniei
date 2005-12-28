@@ -22,4 +22,4 @@ cale: ["Capitolul I"]
 
 (8) În condițiile prezentei legi, acțiunile în contencios administrativ pot fi introduse de prefect și de Agenția Națională a Funcționarilor Publici, precum și de orice persoană de drept public vătămată într-un drept sau, după caz, când s-a vătămat un interes legitim.
 
-(9) Participarea în instanță a reprezentantului Ministerului Public este obligatorie. Pentru situația prevăzută la alin. (5), instanța, din oficiu sau la cerere, poate introduce în cauză organismele sociale cu personalitate juridică interesate.
+(9) Cererile în contencios administrativ se soluționează fără participarea reprezentantului Ministerului Public. Pentru situația prevăzută la alin. (5), instanța, din oficiu sau la cerere, poate introduce în cauză organismele sociale cu personalitate juridică interesate.

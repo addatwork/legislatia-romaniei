@@ -1,11 +1,15 @@
 {
   "cod": "legea-contenciosului-administrativ",
   "titlu": "Legea contenciosului administrativ (Legea nr. 554/2004)",
-  "in_vigoare_din": "2005-01-06",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2005-12-28",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.154 din 7 decembrie 2004",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/57426",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 190/2005",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.179 din 28 decembrie 2005",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/67324"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/67802",
   "articole": 31,
   "cuprins": [
     {
