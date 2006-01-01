@@ -1,10 +1,14 @@
 {
   "cod": "legea-contabilitatii",
   "titlu": "Legea contabilității (Legea nr. 82/1991)",
-  "in_vigoare_din": "2005-01-14",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2006-01-01",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 48 din 14 ianuarie 2005",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Ordonanța Guvernului nr. 70/2004",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 773 din 24 august 2004",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/54642"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/58588",
   "articole": 49,
   "cuprins": [
