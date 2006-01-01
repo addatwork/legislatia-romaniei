@@ -1,0 +1,9 @@
+---
+articol: 61
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 61
+
+Prevederile prezentei ordonanțe de urgență sunt aplicabile și persoanelor care își desfășoară activitatea în ministerele și instituțiile din sectorul de apărare, ordine publică și siguranță națională, cu excepția cadrelor militare în activitate și a funcționarilor publici cu statut special.

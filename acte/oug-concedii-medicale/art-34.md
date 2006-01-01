@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 34
+
+Durata concediilor pentru tuberculoză, neoplazii, precum și a concediilor pentru sarcină, lăuzie și îngrijirea copilului bolnav nu diminuează numărul zilelor de concediu medical acordate unui asigurat pentru celelalte afecțiuni.

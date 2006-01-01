@@ -1,0 +1,9 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 62
+
+Se autorizează Ministerul Finanțelor Publice, la propunerea ordonatorilor principali de credite, să introducă modificările ce decurg din aplicarea prevederilor prezentei ordonanțe de urgență în volumul și în structura bugetului Fondului național unic de asigurări sociale de sănătate, respectiv ale bugetului asigurărilor sociale de stat pe anul 2006, cu menținerea echilibrului bugetar.

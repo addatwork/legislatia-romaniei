@@ -1,0 +1,62 @@
+{
+  "cod": "oug-concedii-medicale",
+  "titlu": "Concediile medicale (OUG nr. 158/2005)",
+  "in_vigoare_din": "2006-01-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1.074 din 29 noiembrie 2005",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/66305",
+  "articole": 62,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Concediul și indemnizația pentru incapacitate temporară de muncă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Concediile și indemnizațiile pentru prevenirea îmbolnăvirilor și recuperarea capacității de muncă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Concediul și indemnizația de maternitate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Concediul și indemnizația pentru îngrijirea copilului bolnav"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Concediul și indemnizația de risc maternal"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Alte dispoziții privind indemnizațiile de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Contravenții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IX",
+      "denumire": "Control și jurisdicție"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul X",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

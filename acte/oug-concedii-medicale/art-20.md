@@ -1,0 +1,11 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 20
+
+(1) Concediul și indemnizația pentru carantină se acordă asiguraților cărora li se interzice continuarea activității din cauza unei boli contagioase, pe durata stabilită prin certificatul eliberat de direcția de sănătate publică.
+
+(2) Cuantumul brut lunar al indemnizației pentru carantină reprezintă 75% din baza de calcul stabilită conform art. 10.

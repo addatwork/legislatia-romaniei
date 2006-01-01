@@ -1,0 +1,9 @@
+---
+articol: 56
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 56
+
+În aplicarea prezentei ordonanțe de urgență, în termen de 60 de zile de la data publicării în Monitorul Oficial al României, Partea I, se vor elabora norme de aplicare, aprobate prin ordin comun al ministrului sănătății și al președintelui CNAS.

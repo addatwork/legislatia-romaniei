@@ -1,0 +1,9 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+Dreptul la concediile și indemnizațiile prevăzute la art. 2 alin. (1) este condiționat de plată contribuției de asigurări sociale de sănătate destinată suportării acestor indemnizații, denumită în continuare contribuție pentru concedii și indemnizații.

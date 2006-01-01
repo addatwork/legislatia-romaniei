@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 58
+
+Necesarul de personal pentru realizarea activităților de evidență și control rezultate din aplicarea prevederilor prezentei ordonanțe de urgență se asigură în cadrul numărului de posturi aprobat pentru CNAS.

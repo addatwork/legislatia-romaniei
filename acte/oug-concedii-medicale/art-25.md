@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 25
+
+(1) Cuantumul brut lunar al indemnizației de maternitate este de 85% din baza de calcul stabilită conform art. 10.
+
+(2) Indemnizația de maternitate se suportă integral din bugetul Fondului național unic de asigurări sociale de sănătate.

@@ -1,0 +1,9 @@
+---
+articol: 59
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 59
+
+Prezenta ordonanță de urgență intră în vigoare pe data de 1 ianuarie 2006.

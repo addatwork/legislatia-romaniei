@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 37
+
+Cuantumul indemnizațiilor acordate pe o perioadă mai mare de 90 de zile se poate indexa, în condițiile stabilite prin hotărâre a Guvernului.

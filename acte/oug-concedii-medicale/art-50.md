@@ -1,0 +1,9 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 50
+
+Dispozițiile prezentei ordonanțe de urgență, referitoare la stabilirea și sancționarea contravențiilor, se completează cu prevederile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

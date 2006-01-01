@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 49
+
+Constatarea contravențiilor prevăzute la art. 47 și aplicarea amenzilor corespunzătoare se fac de către organele de control ale CNAS și ale caselor de asigurări de sănătate.

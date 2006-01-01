@@ -1,0 +1,9 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 52
+
+Litigiile care au ca obiect modul de calcul și de plată a indemnizațiilor prevăzute de prezenta ordonanță de urgență se soluționează de către instanțele judecătorești competente, potrivit jurisdicției asigurărilor sociale.
