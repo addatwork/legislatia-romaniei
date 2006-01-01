@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 # Articolul 57
 
-Creșterea șanselor de ocupare a persoanelor în căutarea unui loc de muncă se realizează, în principal, prin:
+(1) Creșterea șanselor de ocupare a persoanelor în căutarea unui loc de muncă se realizează de către Agenția Națională pentru Ocuparea Forței de Muncă, în principal, prin:
 
 a) informarea și consilierea profesională;
 
@@ -21,3 +21,7 @@ e) completarea veniturilor salariale ale angajaților;
 f) stimularea mobilității forței de muncă.
 
 1. Informarea și consilierea profesională
+
+(2) Creșterea șanselor de ocupare a persoanelor în căutarea unui loc de muncă se poate realiza de către Agenția Națională pentru Ocuparea Forței de Muncă și prin promovarea unor programe speciale în parteneriat cu alte persoane juridice de drept public sau privat.
+
+(3) Măsurile care vizează creșterea șanselor de ocupare a persoanelor în căutarea unui loc de muncă, prevăzute la alin. (1) lit. a)-d), se pot realiza și contra cost de către furnizori de servicii din sectorul public sau privat acreditați și/sau autorizați în condițiile legii.

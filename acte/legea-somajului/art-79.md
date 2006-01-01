@@ -10,6 +10,6 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 (2) Cuantumul lunar al subvenției acordate pentru fiecare persoană încadrată cu contract individual de muncă din rândul șomerilor este:
 
-a) în perioada 1 aprilie-31 octombrie, 70% din salariul de bază minim brut pe țară;
+a) în perioada 1 aprilie-31 octombrie, 70% din salariul de bază minim brut pe țară garantat în plată;
 
-b) în perioada 1 noiembrie-31 martie, un salariu de bază minim brut pe țară, la care se adaugă contribuțiile de asigurări sociale datorate de angajatori, aferente acestuia.
+b) în perioada 1 noiembrie-31 martie, un salariu de bază minim brut pe țară garantat în plată, la care se adaugă contribuțiile de asigurări sociale datorate de angajatori, aferente acestuia.

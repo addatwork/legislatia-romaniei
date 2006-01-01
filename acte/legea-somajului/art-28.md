@@ -6,4 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 28
 
-Persoanele asigurate în baza contractului de asigurare pentru șomaj, prevăzute la art. 20, au obligația de a plăti lunar o contribuție la bugetul asigurărilor pentru șomaj, în cotă de 4%, aplicată asupra venitului lunar declarat în contractul de asigurare pentru șomaj.
+Persoanele asigurate în baza contractului de asigurare pentru șomaj, prevăzute la art. 20, au obligația de a plăti lunar o contribuție la bugetul asigurărilor pentru șomaj, în cotă de 3,5%, aplicată asupra venitului lunar declarat în contractul de asigurare pentru șomaj.

@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 # Articolul 66
 
-(1) Persoanele prevăzute la art. 16 lit. a), b), d), e) și f), precum și persoanele care desfășoară activități în mediul rural și nu realizează venituri lunare sau realizează venituri lunare mai mici decât indemnizația de șomaj și care sunt înregistrate la agențiile pentru ocuparea forței de muncă beneficiază, în mod gratuit, de servicii de formare profesională.
+(1) Persoanele prevăzute la art. 16 lit. a), b), d), e) și f), precum și persoanele care desfășoară activități în mediul rural și nu realizează venituri lunare sau realizează venituri lunare mai mici decât salariul de bază minim brut pe țară garantat în plată și care sunt înregistrate la agențiile pentru ocuparea forței de muncă beneficiază, în mod gratuit, de servicii de formare profesională.
 
 (2) Serviciile de formare profesională se asigură, gratuit, la cererea persoanelor angajate, cu acordul angajatorului, sau la cererea angajatorului, și pentru persoanele aflate în următoarele situații:
 

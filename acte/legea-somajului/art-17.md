@@ -18,7 +18,7 @@ d) a expirat durata pentru care militarii au fost angajați pe bază de contract
 
 e) le-a încetat raportul de muncă în calitate de membru cooperator, din motive neimputabile lor;
 
-f) au încheiat contract de asigurare pentru șomaj și nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât indemnizația de șomaj ce li s-ar fi cuvenit potrivit legii;
+f) au încheiat contract de asigurare pentru șomaj și nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât salariul de bază minim brut pe țară garantat în plată ce li s-ar fi cuvenit potrivit legii;
 
 g) au încetat activitatea ca urmare a pensionării pentru invaliditate și care, ulterior, au redobândit capacitatea de muncă și nu au reușit să se încadreze în muncă;
 

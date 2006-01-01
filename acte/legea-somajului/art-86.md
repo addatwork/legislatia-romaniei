@@ -24,7 +24,7 @@ a) să aibă cel mult 249 de angajați și/sau membri cooperatori cu raporturi d
 
 b) activitatea de bază să se realizeze în producție, servicii sau în turism;
 
-c) pe cel puțin 50% din numărul locurilor de muncă nou-create prin înființarea sau dezvoltarea de întreprinderi mici și mijlocii sau de unități cooperatiste să fie încadrat personal provenind din rândul șomerilor înregistrați la agențiile pentru ocuparea forței de muncă;
+c) pe cel puțin 60% din numărul locurilor de muncă nou-create prin înființarea sau dezvoltarea de întreprinderi mici și mijlocii ori de unități cooperatiste să fie încadrat personal provenind din rândul șomerilor înregistrați la agențiile pentru ocuparea forței de muncă;
 
 d) personalul încadrat în condițiile prevăzute la lit. c) să fie menținut în activitate cel puțin 3 ani;
 

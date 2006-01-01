@@ -12,7 +12,7 @@ I. angajator - persoană juridică sau persoană fizică cu sediul, respectiv do
 
 II. loc de muncă - cadrul în care se desfășoară o activitate din care se obține un venit și în care se materializează raporturile juridice de muncă sau raporturile juridice de serviciu;
 
-III. persoană în căutarea unui loc de muncă - persoana înregistrată la Agenția Națională pentru Ocuparea Forței de Muncă sau la alt furnizor de servicii de ocupare, acreditat în condițiile legii, pentru a fi sprijinita în ocuparea unui loc de muncă;
+III. persoană în căutarea unui loc de muncă - persoana care face demersuri pentru a-și găsi un loc de muncă, prin mijloace proprii sau prin înregistrare la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința ori la alt furnizor de servicii de ocupare, acreditat în condițiile legii;
 
 IV. șomer - persoana care îndeplinește cumulativ următoarele condiții:
 
@@ -20,11 +20,11 @@ a) este în căutarea unui loc de muncă de la vârsta de minimum 16 ani și pâ
 
 b) starea de sănătate și capacitățile fizice și psihice o fac aptă pentru prestarea unei munci;
 
-c) nu are loc de muncă, nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât indemnizația de șomaj ce i s-ar cuveni potrivit prezentei legi;
+c) nu are loc de muncă, nu realizează venituri sau realizează, din activități autorizate potrivit legii, venituri mai mici decât salariul de bază minim brut pe țară garantat în plată, în vigoare;
 
-d) este disponibilă să înceapă lucrul în perioada imediat următoare dacă s-ar găsi un loc de muncă;
+d) este disponibilă să înceapă lucrul în perioada imediat următoare, dacă s-ar găsi un loc de muncă.
 
-e) este înregistrată la Agenția Națională pentru Ocuparea Forței de Muncă sau la alt furnizor de servicii de ocupare, care funcționează în condițiile prevăzute de lege;
+IV^1. șomer înregistrat - persoana care îndeplinește cumulativ condițiile prevăzute la pct. IV și se înregistrează la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința ori la alt furnizor de servicii de ocupare, care funcționează în condițiile prevăzute de lege, în vederea obținerii unui loc de muncă.
 
 V. stagiu de cotizare - perioada în care s-a plătit contribuția de asigurări pentru șomaj atât de către asigurat, cât și de angajator sau, după caz, numai de către asigurat;
 
