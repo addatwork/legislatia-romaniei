@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 25
+
+(1) Transportul internațional și tranzitul substanțelor și preparatelor periculoase se realizează conform acordurilor și convențiilor privind transportul internațional al mărfurilor periculoase, la care România este parte.
+
+(2) Importul și exportul substanțelor și preparatelor periculoase restricționate sau interzise la utilizare de către anumite state sau de către România se realizează în conformitate cu prevederile acordurilor și convențiilor internaționale la care România este parte.

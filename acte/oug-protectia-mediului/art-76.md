@@ -1,0 +1,11 @@
+---
+articol: 76
+titlu: ""
+cale: ["Capitolul XIV", "Secțiunea 1"]
+---
+
+# Articolul 76
+
+(1) Agenția Națională pentru Protecția Mediului, instituție publică cu personalitate juridică, finanțată integral de la bugetul de stat, este organul de specialitate pentru implementarea politicilor și legislației în domeniul protecției mediului, în subordinea autorității publice centrale pentru protecția mediului.
+
+(2) Structura organizatorică, numărul de personal, atribuțiile și competențele Agenției Naționale pentru Protecția Mediului sunt stabilite prin hotărâre a Guvernului, la propunerea autorității publice centrale pentru protecția mediului.

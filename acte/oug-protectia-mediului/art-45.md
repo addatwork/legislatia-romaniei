@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 45
+
+Activitățile în domeniul nuclear se desfășoară în conformitate cu dispozițiile prezentei ordonanțe de urgență și a reglementărilor naționale și internaționale specifice la care România este parte.

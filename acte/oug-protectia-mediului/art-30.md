@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 30
+
+Controlul gestionării deșeurilor revine autorităților publice competente pentru protecția mediului și celorlaltor autorități cu competente stabilite de legislația în vigoare.

@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 13
+
+(1) Măsurile privind prevenirea și controlul integrat al poluării și lista activităților supuse procedurii de emitere a autorizației integrate de mediu sunt stabilite prin lege.
+
+(2) Procedura de emitere a autorizației integrate de mediu și normele metodologice de aplicare a acestei proceduri sunt stabilite prin ordin al conducătorului autorității publice centrale pentru protecția mediului.

@@ -1,0 +1,21 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul XIV", "Secțiunea a 2-a"]
+---
+
+# Articolul 89
+
+Autoritatea publică centrală în domeniul administrației și internelor are următoarele atribuții și răspunderi:
+
+a) elaborează strategiile în domeniile gospodăririi comunale și al producerii și distribuției energiei termice în conformitate cu legislația privind protecția mediului;
+
+b) elaborează norme și instrucțiuni specifice, în concordanță cu respectarea principiilor prezentei ordonanțe de urgență, pentru domeniile sale de activitate;
+
+c) supraveghează respectarea de către personalul aflat în subordine a normelor de protecție a mediului pentru activitățile proprii;
+
+d) aplică sancțiuni pentru încălcarea de către personalul din domeniul internelor a legislației de protecție a mediului;
+
+e) sprijină autoritățile competente pentru protecția mediului în exercitarea controlului transporturilor de substanțe și materiale supuse unui regim special, pe baza normelor avizate de autoritatea publică centrală pentru protecția mediului;
+
+f) participa, potrivit competențelor, la acțiunile de prevenire, protecție și intervenție în caz de accidente ecologice prin Inspectoratele pentru Situații de Urgență.

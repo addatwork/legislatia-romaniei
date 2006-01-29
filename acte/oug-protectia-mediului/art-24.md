@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 24
+
+Activitățile privind fabricarea, introducerea pe piață, utilizarea, depozitarea temporară sau definitivă, transportul intern, manipularea, eliminarea, precum și introducerea și scoaterea din țară a substanțelor și preparatelor periculoase sunt supuse unui regim special de reglementare și gestionare.

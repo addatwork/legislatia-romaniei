@@ -1,0 +1,9 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 35
+
+Regimul special de reglementare a îngrășămintelor chimice și a produselor de protecție a plantelor se aplica activităților privind fabricarea, plasarea pe piața, utilizarea, precum și importul și exportul acestora.

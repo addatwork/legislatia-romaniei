@@ -1,0 +1,9 @@
+---
+articol: 78
+titlu: ""
+cale: ["Capitolul XIV", "Secțiunea 1"]
+---
+
+# Articolul 78
+
+Pentru exercitarea atribuțiilor sale, autoritatea competenta pentru protecția mediului solicită informațiile necesare altor autorități publice centrale, autorităților administrației publice locale, persoanelor fizice și juridice.

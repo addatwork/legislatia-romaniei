@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 42
+
+Autoritatea vamală permite importul/exportul organismelor modificate genetic și colaborează cu autoritățile publice centrale pentru protecția mediului, agricultură, siguranța alimentelor, sănătate și alte autorități implicate, în conformitate cu legislația specifică.

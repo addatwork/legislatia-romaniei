@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 31
+
+Autoritățile administrației publice locale, precum și persoanele fizice și juridice care desfășoară activități de gestionare a deșeurilor au atribuții și obligații în conformitate cu prevederile prezentei ordonanțe de urgență și a celor specifice din domeniul gestionării deșeurilor.

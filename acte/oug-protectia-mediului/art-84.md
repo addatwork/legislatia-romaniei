@@ -1,0 +1,19 @@
+---
+articol: 84
+titlu: ""
+cale: ["Capitolul XIV", "Secțiunea a 2-a"]
+---
+
+# Articolul 84
+
+Autoritățile publice centrale în domeniul securității naționale au următoarele atribuții și răspunderi:
+
+a) realizează activitatea de protecție a mediului prin structuri proprii care desfășoară acțiuni de control, îndrumare și coordonare, în scopul păstrării și menținerii echilibrului ecologic în domeniile sale de activitate;
+
+b) elaborează norme și instrucțiuni specifice, în concordanță cu respectarea principiilor prezentei ordonanțe de urgență, în domeniile sale de activitate;
+
+c) supraveghează respectarea de către personalul aflat în subordine a normelor de protecție a mediului, pentru activitățile proprii;
+
+d) controlează și aplică sancțiuni pentru încălcarea de către personalul propriu a legislației de protecție a mediului în domeniul său de activitate;
+
+e) asigura evaluarea impactului asupra mediului a obiectivelor și activităților proprii prin structuri specializate, certificate de către autoritatea publica centrala pentru protecția mediului.

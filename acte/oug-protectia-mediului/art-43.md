@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 43
+
+Titularii acordurilor de import pentru organisme modificate genetic și ai autorizațiilor privind activitățile cu organisme modificate genetic au obligația să se conformeze cerințelor legale privind asigurarea trasabilității, etichetării, monitorizării și să raporteze autorității publice centrale pentru protecția mediului și altor autorități, după caz, rezultatele activității, conform legislației specifice în vigoare.

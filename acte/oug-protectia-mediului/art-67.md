@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul XI"]
+---
+
+# Articolul 67
+
+Controlul respectării reglementărilor legale privind protecția, conservarea, amenajarea și folosirea judicioasă a solului, a subsolului și a ecosistemelor terestre se organizează și se exercită de autoritățile competente pentru protecția mediului, precum și, după caz, de alte autorități ale administrației publice competente, potrivit dispozițiilor legale.

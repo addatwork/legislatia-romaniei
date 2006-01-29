@@ -1,0 +1,9 @@
+---
+articol: 65
+titlu: ""
+cale: ["Capitolul XI"]
+---
+
+# Articolul 65
+
+Protecția solului, a subsolului și a ecosistemelor terestre, prin măsuri adecvate de gospodărire, conservare, organizare și amenajare a teritoriului, este obligatorie pentru toți deținătorii, cu titlu sau fără titlu.

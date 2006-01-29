@@ -1,0 +1,21 @@
+---
+articol: 85
+titlu: ""
+cale: ["Capitolul XIV", "Secțiunea a 2-a"]
+---
+
+# Articolul 85
+
+Autoritatea publică centrală pentru educație și cercetare asigură:
+
+a) adaptarea planurilor și programelor de învățământ la toate nivelurile, în scopul însușirii noțiunilor și principiilor de protecție a mediului, pentru conștientizarea, instruirea și educația în acest domeniu;
+
+b) promovarea tematicilor de studii și programe de cercetare care răspund priorităților stabilite de autoritatea publică centrală pentru protecția mediului;
+
+c) elaborarea programelor educaționale în scopul formării unui comportament responsabil față de mediu;
+
+d) elaborarea programelor și studiilor specifice de cercetare științifică privind controlul produselor și procedeelor biotehnologice și de prevenire, reducere/eliminare a riscurilor implicate de obținerea și utilizarea organismelor modificate genetic prin tehnicile biotehnologiei moderne;
+
+e) colaborează cu autoritatea publica centrala pentru protecția mediului în autorizarea activităților prevăzute la art. 39, din domeniul sau de activitate;
+
+f) exercita controlul de specialitate pentru activitățile prevăzute de art. 39, din domeniul sau de activitate, pentru a preveni orice efect advers asupra stării de sănătate a populației, a lucrătorilor și a mediului și transmite autorităților competente rezultatele controalelor și măsurile adoptate.

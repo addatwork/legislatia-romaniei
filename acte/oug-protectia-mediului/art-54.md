@@ -1,0 +1,9 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 54
+
+Orice activitate de cultivare sau testare a plantelor superioare modificate genetic în ariile naturale protejate, legal constituite, precum și la o distanță mai mică de 15 km față de limita acestora, este strict interzisă.

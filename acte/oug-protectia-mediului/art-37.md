@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 37
+
+Autoritatea publică centrală pentru protecția mediului, împreună cu autoritățile publice centrale pentru agricultură, silvicultură, sănătate și cele din domeniul transporturilor sau serviciile descentralizate ale acestora, după caz, supraveghează și controlează aplicarea reglementărilor privind îngrășămintele chimice și produsele de protecție a plantelor, astfel încât sa se evite poluarea mediului de către acestea.
