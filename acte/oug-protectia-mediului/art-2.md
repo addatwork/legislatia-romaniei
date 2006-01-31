@@ -114,7 +114,19 @@ c) prezintă eșantioane reprezentative cu caracteristici tipice pentru una sau 
 
 37. habitat al unei specii - mediul natural sau seminatural definit prin factori abiotici și biotici în care trăiește o specie în oricare stadiu al ciclului sau biologic;
 
-38. informația privind mediul - orice informație scrisă, vizuală, audio, electronică sau sub orice formă materială despre:
+38. - informația privind mediul - orice informație scrisă, vizuală, audio, electronică sau sub orice formă materială despre:
+
+a) starea elementelor de mediu, cum sunt aerul și atmosfera, apa, solul, suprafața terestră, peisajul și ariile naturale, inclusiv zonele umede, marine și costiere, diversitatea biologică și componentele sale, inclusiv organismele modificate genetic, precum și interacțiunea dintre aceste elemente;
+
+b) factorii, cum sunt substanțele, energia, zgomotul, radiațiile sau deșeurile, inclusiv deșeurile radioactive, emisiile, deversările și alte evacuări în mediu, ce afectează sau pot afecta elementele de mediu prevăzute la lit. a);
+
+c) măsurile, inclusiv măsurile administrative, cum sunt politicile, legislația, planurile, programele, convențiile încheiate între autoritățile publice și persoanele fizice și/sau juridice privind obiectivele de mediu, activitățile care afectează sau pot afecta elementele și factorii prevăzuți la lit. a) și, respectiv, b), precum și măsurile sau activitățile destinate să protejeze elementele prevăzute la lit. a);
+
+d) rapoartele referitoare la implementarea legislației privind protecția mediului;
+
+e) analizele cost-beneficiu sau alte analize și prognoze economice folosite în cadrul măsurilor și activităților prevăzute la lit. c);
+
+f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câte ori este relevantă, a lanțului trofic, condițiile de viață umană, siturile arheologice, monumentele istorice și orice construcții, în măsura în care acestea sunt sau pot fi afectate de starea elementelor de mediu prevăzute la lit. a), sau, prin intermediul acestor elemente, de factorii, măsurile și activitățile prevăzute la lit. b) și, respectiv, c).
 
 39. infrastructura pentru informații spațiale - metadate, seturi de date spațiale și servicii de date spațiale; servicii și tehnologii de rețea; acorduri privind folosirea în comun, accesul și utilizarea; procedurile, procesele și mecanismele de monitorizare și coordonare stabilite, operate sau puse la dispoziție în conformitate cu prevederile legale;
 
