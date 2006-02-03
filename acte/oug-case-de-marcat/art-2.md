@@ -20,7 +20,7 @@ e) transportul public de călători pe bază de bilete sau abonamente tipărite 
 
 f) activitățile pentru care încasările se realizează pe bază de bonuri cu valoare fixă tipărite conform legii - bilete de acces la spectacole, muzee, expoziții, târguri și oboare, grădini zoologice și grădini botanice, biblioteci, locuri de parcare pentru autovehicule, bilete de participare la jocuri de noroc și altele similare;
 
-g) activitățile de asigurări și ale caselor de pensii, precum și activitățile de intermedieri financiare, inclusiv activitățile auxiliare acestora, cu excepția activităților de schimb valutar cu numerar și substitute de numerar pentru persoane fizice, altele decât operațiunile efectuate prin intermediul automatelor de schimb valutar;
+g) activitățile de asigurări și ale caselor de pensii, precum și activitățile de intermedieri financiare, inclusiv activitățile auxiliare acestora. Nu sunt exceptate activitățile de schimb valutar cu numerar și substitute de numerar pentru persoane fizice, altele decât operațiunile efectuate de punctele de schimb valutar din incinta instituțiilor de credit, aparținând acestor instituții, precum și cele efectuate prin intermediul automatelor de schimb valutar;
 
 h) activitățile desfășurate ca profesii libere sub toate formele de organizare care nu implică crearea unei societăți comerciale, precum și activitățile economice desfășurate în mod independent de persoanele fizice autorizate potrivit legii, cu excepția activităților de taximetrie auto pentru mărfuri și persoane;
 
@@ -40,6 +40,6 @@ o) efectuarea lucrărilor de construcții, reparații, amenajări și întrețin
 
 p) serviciile medicale cu plată prestate la domiciliul sau la locul de muncă al clientului;
 
-r) vânzările de bunuri și prestările de servicii care nu se încasează integral cu numerar și/sau substituite de numerar;
+r) vânzările de bunuri și prestările de servicii care nu se încasează integral cu numerar și/sau substitute de numerar;
 
 s) vânzările de bunuri și prestările de servicii care nu se încasează integral în momentul livrării bunului sau prestării serviciului.
