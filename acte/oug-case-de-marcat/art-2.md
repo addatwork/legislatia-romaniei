@@ -12,8 +12,6 @@ a) comerțul ocazional cu produse agricole efectuat de producătorii agricoli in
 
 b) serviciile de alimentație publică efectuate în mijloace de transport public de călători;
 
-c) vânzarea de pâine și produse de panificație în magazine sau în raioane specializate;
-
 d) vânzarea de ziare și reviste prin distribuitori specializați;
 
 e) transportul public de călători pe bază de bilete sau abonamente tipărite conform legii, precum și cu metroul;
