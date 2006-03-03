@@ -6,8 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 35
 
-Efectul de opozabilitate al înscrierilor este inoperant cu referire la:
+(1) Acțiunea în rectificare, sub rezerva prescripției dreptului material la acțiunea în fond, va fi imprescriptibilă.
 
-a) suprafața terenurilor, destinația, categoria de folosință, valoarea sau alte asemenea aspecte;
-
-b) restricții aduse dreptului de proprietate prin raporturile de vecinătate, expropriere sau prin prevederi legale privind protecția ecologică, sistematizarea localităților și alte asemenea aspecte.
+(2) Față de terțele persoane care au dobândit cu bună-credință un drept real prin donație sau legat, acțiunea în rectificare nu se va putea porni decât în termen de 10 ani, socotiți din ziua când s-a înregistrat cererea lor de înscriere, cu excepția cazului în care dreptul material la acțiunea în fond nu s-a prescris mai înainte.

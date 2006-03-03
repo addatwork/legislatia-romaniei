@@ -6,4 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 46
 
-Mai mulți proprietari nu pot fi înscriși în aceeași carte funciară decât dacă se găsesc în cazul coproprietății, caz în care se va arăta partea indiviză a fiecărui proprietar.
+(1) Imobilele ce aparțin domeniului public și domeniului privat al statului sau, după caz, al unității administrativ-teritoriale se vor înscrie în cărți funciare speciale ale unității administrativ-teritoriale pe care sunt situate, cu excepțiile prevăzute de lege.
+
+(2) Cărțile funciare speciale se țin de către birourile teritoriale ale oficiului de cadastru și publicitate imobiliară.

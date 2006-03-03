@@ -10,10 +10,8 @@ cale: ["Titlul I", "Capitolul I"]
 
 (2) Prin sistemul de cadastru general se realizează:
 
-a) identificarea, descrierea și înregistrarea în documentele cadastrale, a imobilelor prin natura lor, măsurarea și reprezentarea acestora pe hărți și planuri cadastrale, precum și stocarea datelor pe suporturi informatice;
+a) identificarea, descrierea și înregistrarea în documentele cadastrale a imobilelor prin natura lor, măsurarea și reprezentarea acestora pe hărți și planuri cadastrale, precum și stocarea datelor pe suporturi informatice;
 
-b) abrogată;
+b) identificarea și înregistrarea tuturor proprietarilor și a altor deținători legali de imobile, în vederea înscrierii în cartea funciară cu caracter definitiv;
 
-c) identificarea și înregistrarea tuturor proprietarilor și a altor deținători legali de imobile, în vederea înscrierii în cartea funciară cu caracter definitiv;
-
-d) furnizarea datelor necesare sistemului de impozite și taxe pentru stabilirea corecta a obligațiilor fiscale ale contribuabililor, solicitate de organismele abilitate.
+c) furnizarea datelor necesare sistemului de impozite și taxe pentru stabilirea corectă a obligațiilor fiscale ale contribuabililor, solicitate de organismele abilitate.

@@ -6,6 +6,10 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 41
 
-Proprietarul unui imobil poate cere ca intenția sa de a înstrăina sau de a ipoteca să fie înscrisă, aratind, în acest din urmă caz, suma ce urmează să se garanteze prin ipoteca.
+(1) Orice persoană poate cerceta cartea funciară și celelalte evidențe care alcătuiesc registrul cadastral de publicitate imobiliară, cu excepția evidențelor care privesc siguranța națională.
 
-Dacă se săvârșește înstrăinarea sau ipotecarea, dreptul înscris va avea rangul înscrierii intenției.
+(2) La cerere, se vor elibera extrase, certificate sau copii certificate conform cu originalul de pe cărțile funciare, planuri sau înscrisuri, cu dovada plății tarifelor legale.
+
+(3) Nici o autoritate nu va putea cere trimiterea originalului cărții funciare sau a planurilor de identificare a imobilelor.
+
+(4) Mapa înscrisurilor privind înscrierea atacată poate fi cercetată de către instanța de judecată și organele de cercetare penală, în condițiile legii.

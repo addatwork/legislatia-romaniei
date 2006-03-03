@@ -1,33 +1,11 @@
 ---
 articol: 66
 titlu: ""
-cale: ["Titlul III", "Capitolul II"]
+cale: ["Titlul III", "Capitolul III"]
 ---
 
 # Articolul 66
 
-(1) Ministerul Administrației și Internelor, prin Agenția Națională, este împuternicit să controleze activitatea tuturor persoanelor fizice și juridice, care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei.
+(1) În termen de 10 zile de la data definitivării lucrărilor de introducere sau întreținere a cadastrului general pe o unitate administrativ-teritorială - comună, oraș sau municipiu -, oficiul teritorial transmite birourilor teritoriale documentele tehnice cadastrale de pe teritoriul fiecărei unități administrativ-teritoriale, în vederea întocmirii din oficiu a cărților funciare ale imobilelor.
 
-(2) Constituie contravenții următoarele fapte:
-
-a) folosirea în documente oficiale a datelor cu privire la proprietari, terenuri sau construcții, altele decât cele înscrise în documentele cadastrale realizate în condițiile prezentei legi;
-
-b) refuzul proprietarilor de imobile de a permite accesul personalului de execuție pentru realizarea lucrărilor de cadastru, a celor geodezice, topografice și fotogrammetrice, cu excepția Ministerului Apărării Naționale, Ministerului Administrației și Internelor, Serviciului Român de Informații, Serviciului de Informații Externe, Serviciului de Protecție și Pază și persoanelor juridice din sectorul de apărare;
-
-c) refuzul de a pune la dispoziția Agenției Naționale sau instituțiilor subordonate a documentațiilor de specialitate utilizabile la lucrările de cadastru de către cei care le dețin, cu excepția Ministerului Apărării Naționale, Ministerului Administrației și Internelor, Serviciului Român de Informații, Serviciului de Informații Externe, Serviciului de Protecție și Pază și persoanelor juridice din sectorul de apărare;
-
-d) publicarea, difuzarea sau utilizarea cu bună știință a datelor, documentelor și informațiilor de specialitate elaborate sau aflate în administrarea Agenției Naționale ori unităților subordonate fără acordul acestora, după caz;
-
-e) executarea lucrărilor de geodezie, cartografie, cadastru, fotogrammetrie și teledetecție fără avizele de execuție eliberate de Agenția Națională sau de oficiile de cadastru și publicitate imobiliară, după caz;
-
-f) realizarea și verificarea lucrărilor de specialitate din domeniile cadastrului, geodeziei și cartografiei, fără autorizație legală;
-
-g) nerespectarea sau încălcarea regulamentelor, normelor, metodologiilor și standardelor din domeniile cadastrului, geodeziei și cartografiei, precum și din domeniul publicității imobiliare;
-
-h) nerespectarea prevederilor legale cu privire la întocmirea, evidența, multiplicarea și păstrarea datelor și documentelor cu caracter secret;
-
-i) întocmirea de acte translative de proprietate fără extras de carte funciară.
-
-(3) Faptele prevăzute la lit. a) și b) se sancționează cu amendă de la 2.000.000 lei la 5.000.000 lei, iar cele prevăzute la lit. c) - i) cu amendă de la 10.000.000 lei la 20.000.000 lei și/sau suspendarea autorizației.
-
-(4) Amenzile se aplică persoanelor fizice și juridice, după caz, și se vor actualiza prin ordin al ministrului administrației și internelor, pe baza indicilor de inflație stabiliți de Institutul Național de Statistică.
+(2) Oficiile teritoriale și birourile teritoriale realizează, păstrează și asigură conservarea copiilor de siguranță de pe documentele de cadastru, geodezie, cartografie și publicitate imobiliară, inclusiv de pe microfilme sau suporturi informatice.

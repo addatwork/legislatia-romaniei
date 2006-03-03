@@ -6,6 +6,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 14
 
-(1) Abrogat.
-
-(2) Agenția Națională și oficiile teritoriale din subordine au obligația de a furniza, la cerere, organelor abilitate, evidențele necesare stabilirii valorii de impunere.
+Completarea, modernizarea și menținerea în stare de utilizare a rețelei geodezice naționale necesare întocmirii și ținerii la zi a planurilor cadastrale și hărților topografice se realizează sub coordonarea Agenției Naționale.

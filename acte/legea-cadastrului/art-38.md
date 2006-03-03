@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 38
 
-Acțiunea în rectificare, întemeiată pe nevalabilitatea înscrierii, a titlului ce a stat la baza acesteia sau pe gresita calificare a dreptului înscris, se va putea îndrepta și împotriva terțelor persoane care și-au înscris un drept real, dobândit cu bună credință și prin act juridic cu titlu oneros, bazându-se pe cuprinsul cărții funciare, în termen de trei ani de la data înregistrării cererii de înscriere formulată de dobânditorul nemijlocit al dreptului a cărui rectificare se cere, afară de cazul când dreptul material la acțiunea de fond nu s-a prescris.
+Actele și faptele juridice, privitoare la drepturile personale, la starea și capacitatea persoanelor în legătură cu imobilele cuprinse în cartea funciară, vor putea fi înscrise, la cerere, cu efect de opozabilitate pentru terțe persoane.

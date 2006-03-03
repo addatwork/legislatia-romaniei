@@ -10,14 +10,14 @@ cale: ["Titlul I", "Capitolul I"]
 
 (2) La nivelul fiecărui județ și în municipiul București se înființează oficiile de cadastru și publicitate imobiliară, denumite în continuare oficii teritoriale, ca unități cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea actualelor oficii județene de cadastru, geodezie și cartografie și al municipiului București și a birourilor de carte funciară.
 
-(2^1) La nivelul unităților administrativ-teritoriale, se înființează birouri de cadastru și publicitate imobiliară, denumite în continuare birouri teritoriale, în subordonarea oficiilor teritoriale. Modul de organizare și funcționare, numărul precum și arondarea birourilor teritoriale pe unități administrativ-teritoriale, se stabilesc prin ordin cu caracter normativ al directorului general al Agenției Naționale.
+(3) La nivelul unităților administrativ-teritoriale se înființează birouri de cadastru și publicitate imobiliară, denumite în continuare birouri teritoriale, în subordonarea oficiilor teritoriale. Modul de organizare și funcționare, numărul, precum și arondarea birourilor teritoriale pe unități administrativ-teritoriale se stabilesc prin ordin cu caracter normativ al directorului general al Agenției Naționale.
 
-(3) Se înființează Centrul Național de Geodezie, Cartografie, Fotogrammetrie și Teledetectie ca unitate cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea Institutului de Cadastru, Geodezie, Fotogrammetrie și Cartografie.
+(4) Se înființează Centrul Național de Geodezie, Cartografie, Fotogrammetrie și Teledetecție ca unitate cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea Institutului de Cadastru, Geodezie, Fotogrammetrie și Cartografie.
 
-(4) Agenția Naționala este condusă de un consiliu de administrație format din 9 membri, incluzând reprezentanți din sectorul public și privat, numiți exclusiv pe criterii de competența profesională, dintre care unul este directorul general al Agenției Naționale și președinte al consiliului de administrație.
+(5) Agenția Națională este condusă de un consiliu de administrație format din 9 membri, incluzând reprezentanți din sectorul public și privat, numiți exclusiv pe criterii de competență profesională, dintre care unul este directorul general al Agenției Naționale și președinte al consiliului de administrație.
 
-(5) Membrii consiliului de administrație și directorul general sunt numiți și revocați din funcție de ministrul administrației și internelor.
+(6) Membrii consiliului de administrație și directorul general sunt numiți și revocați din funcție de ministrul administrației și internelor.
 
-(6) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se vor stabili prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin ordin al ministrului administrației și internelor.
+(7) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se vor stabili prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin ordin al ministrului administrației și internelor.
 
-(7) Directorul general îndeplinește atribuțiile și responsabilitățile ordonatorului principal de credite, prin emiterea de ordine cu caracter individual și normativ. Ordinele cu caracter normativ se publică în Monitorul Oficial al României, Partea I, și reprezintă Agenția Naționala pe plan intern și internațional.
+(8) Directorul general îndeplinește atribuțiile și responsabilitățile ordonatorului principal de credite, prin emiterea de ordine cu caracter individual și normativ. Ordinele cu caracter normativ se publică în Monitorul Oficial al României, Partea I, și reprezintă Agenția Națională pe plan intern și internațional.

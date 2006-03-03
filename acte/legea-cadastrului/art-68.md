@@ -6,6 +6,6 @@ cale: ["Titlul III", "Capitolul III"]
 
 # Articolul 68
 
-(1) În termen de 10 zile de la data definitivării lucrărilor de introducere sau întreținere a cadastrului general pe o unitate administrativ-teritorială - comuna, oraș sau municipiu, oficiul teritorial transmite birourilor teritoriale documentele tehnice cadastrale de pe teritoriul fiecărei unități administrativ-teritoriale, în vederea întocmirii din oficiu a cărților funciare ale imobilelor.
+(1) Informațiile referitoare la rețeaua geodezică națională, hărțile oficiale, cadastrul general și publicitatea imobiliară sunt informații publice și reprezintă bun proprietate publică a statului și sunt în administrarea Agenției Naționale prin unitățile subordonate. Aceste informații se pot consulta și sunt accesibile oricăror persoane fizice sau juridice contra cost, cu excepția informațiilor privind siguranța națională.
 
-(2) Oficiile teritoriale și birourile teritoriale realizează, păstrează și asigură conservarea copiilor de siguranță de pe documentele de cadastru, geodezie, cartografie și publicitate imobiliară, inclusiv de pe microfilme sau suporturi informatice.
+(2) Informațiile menționate mai sus pot fi consultate gratuit de către autoritățile publice centrale și locale în vederea realizării proiectelor de interes național.

@@ -6,4 +6,4 @@ cale: ["Titlul III", "Capitolul I"]
 
 # Articolul 62
 
-Modul de înscriere a imobilelor aparținând instituțiilor din domeniul apărării, ordinii publice și al siguranței naționale se va stabili de către aceste organe, împreună cu Agenția Națională.
+Orice neînțelegeri cu privire la identificarea și măsurarea parcelelor de teren, precum și cu privire la proprietarii acestora, se vor soluționa de către instanțele judecătorești.

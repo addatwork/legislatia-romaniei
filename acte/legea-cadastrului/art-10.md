@@ -6,8 +6,14 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 10
 
-(1) Funcția tehnică a cadastrului general se realizează prin determinarea, pe bază de măsurători, a poziției configurației și mărimii suprafețelor terenurilor pe destinații, categorii de folosință și pe proprietari, precum și ale construcțiilor.
+(1) La nivelul unităților administrativ-teritoriale - comună, oraș și municipiu - lucrările tehnice de cadastru constau în:
 
-(2) În cadrul funcției economice a cadastrului general se evidențiază elementele tehnice necesare stabilirii valorii de impozitare a imobilelor și calculării impozitelor asupra veniturilor realizate din tranzacții imobiliare.
+a) stabilirea, potrivit legii, a hotarelor unității administrativ-teritoriale și a limitelor intravilane componente;
 
-(3) Funcția juridică a cadastrului general se realizează prin identificarea proprietarului pe baza actului de proprietate și prin înscrierea în cartea funciară.
+b) identificarea amplasamentelor imobilelor pe baza actelor de proprietate sau, în lipsa acestora, pe baza posesiei exercitate sub nume de proprietar și determinarea formei și dimensiunilor tuturor imobilelor din cuprinsul fiecărei unități administrativ-teritoriale;
+
+c) consemnarea litigiilor de hotare aflate pe rolul instanțelor judecătorești;
+
+d) întocmirea documentelor tehnice cadastrale.
+
+(2) Delimitarea și marcarea hotarelor administrative ale unităților administrativ-teritoriale prevăzute la alin. (1), precum și limitele intravilanelor localităților se fac de către comisia stabilită în acest scop prin ordin al prefectului; regulamentul de organizare și funcționare a comisiei de delimitare se aprobă prin ordin al ministrului administrației și internelor.

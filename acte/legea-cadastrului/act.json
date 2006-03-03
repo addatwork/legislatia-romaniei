@@ -1,21 +1,17 @@
 {
   "cod": "legea-cadastrului",
   "titlu": "Legea cadastrului (Legea nr. 7/1996)",
-  "in_vigoare_din": "2005-07-25",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 61 din 26 martie 1996",
-  "act_modificator": {
-    "titlu": "Legea nr. 247/2005",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 653 din 22 iulie 2005",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/63447"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/63719",
-  "articole": 76,
+  "in_vigoare_din": "2006-03-03",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 201 din 3 martie 2006",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/69491",
+  "articole": 69,
   "cuprins": [
     {
       "nivel": 0,
       "eticheta": "Titlul I",
-      "denumire": "Regimul general al cadastrului"
+      "denumire": "Regimul general al cadastrului și publicității imobiliare"
     },
     {
       "nivel": 1,
@@ -35,12 +31,12 @@
     {
       "nivel": 0,
       "eticheta": "Titlul II",
-      "denumire": "Publicitate imobiliară"
+      "denumire": "Publicitatea imobiliară"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul I",
-      "denumire": "Evidenta cadastral-juridică"
+      "denumire": "Evidența cadastral-juridică"
     },
     {
       "nivel": 1,
