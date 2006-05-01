@@ -1,0 +1,19 @@
+---
+articol: 75
+titlu: ""
+cale: ["Titlul III", "Capitolul IV"]
+---
+
+# Articolul 75
+
+(1) Serviciile medicale esențiale sunt acele servicii, definitorii pentru domeniul de competență al asistenței medicale primare, care sunt oferite de toți medicii de familie în cadrul consultației medicale.
+
+(2) Serviciile prevăzute la alin. (1) sunt următoarele:
+
+a) intervenții de primă necesitate în urgențele medico-chirurgicale;
+
+b) asistența curentă a solicitărilor acute;
+
+c) monitorizarea bolilor cronice, care cuprinde: supraveghere medicală activă pentru cele mai frecvente boli cronice, prescripții de tratament medicamentos și/sau igieno-dietetic, coordonarea evaluărilor periodice efectuate de către medici de altă specialitate decât cea de medicină de familie;
+
+d) servicii medicale preventive, precum: imunizări, monitorizarea evoluției sarcinii și lăuziei, depistare activă a riscului de îmbolnăvire pentru afecțiuni selecționate conform dovezilor științifice, supraveghere medicală activă, la adulți și copii asimptomatici cu risc normal sau ridicat, pe grupe de vârstă și sex.

@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 31
+
+Asistența medicală de urgență se asigură de unități specializate de urgență și transport sanitar publice sau private, precum și prin structurile de primire a urgențelor, organizate în acest scop.

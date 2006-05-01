@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 12
+
+Autoritățile de sănătate publică județene și a municipiului București sunt servicii publice deconcentrate ale Ministerului Sănătății Publice, cu personalitate juridică, reprezentând autoritatea de sănătate publică la nivel local. În mod similar se pot organiza autorități de sănătate publică în cadrul ministerelor care colaborează cu unitățile deconcentrate ale Ministerului Sănătății Publice.

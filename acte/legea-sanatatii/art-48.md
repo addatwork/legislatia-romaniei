@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 48
+
+Programele naționale de sănătate, respectiv subprogramele de sănătate, se aproba anual prin ordin comun al ministrului sănătății publice și al președintelui Casei Naționale de Asigurări de Sănătate. În ordin sunt precizate obiectivele, activitățile, indicatorii specifici, unitățile sanitare prin care se derulează programele și subprogramele naționale de sănătate, precum și normele metodologice de organizare, finanțare și monitorizare a acestora.

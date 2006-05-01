@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 67
+
+Asistența medicală primară se poate asigura prin practica individuală a medicilor de familie sau prin diferite forme de asociere a cabinetelor în grupuri de practică, în locații comune sau prin integrarea funcțională a unor cabinete cu locații distincte.

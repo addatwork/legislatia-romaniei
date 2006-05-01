@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 34
+
+Activitățile de asistență de sănătate publică se finanțează de la bugetul de stat, de la bugetul Fondului național unic de asigurări sociale de sănătate, de la bugetele locale, din venituri proprii, fonduri externe rambursabile și nerambursabile, contracte cu terții, precum și din contribuții personale și plăți directe, după caz, potrivit legii.

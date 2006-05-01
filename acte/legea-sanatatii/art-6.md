@@ -1,0 +1,91 @@
+---
+articol: 6
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 6
+
+Principalele domenii de intervenție ale asistenței de sănătate publică sunt următoarele:
+
+a) prevenirea, supravegherea și controlul bolilor transmisibile și netransmisibile prin:
+
+1. asigurarea imunizărilor;
+
+2. controlul epidemiilor;
+
+3. supravegherea bolilor;
+
+4. supravegherea factorilor de risc comportamentali;
+
+5. prevenirea accidentelor;
+
+b) monitorizarea stării de sănătate prin:
+
+1. monitorizarea indicatorilor stării de sănătate;
+
+2. monitorizarea determinanților stării de sănătate;
+
+3. monitorizarea eficacității și eficienței activităților din domeniul sănătății publice;
+
+4. evaluarea nevoilor populației privind serviciile de sănătate publică;
+
+c) promovarea sănătății și educația pentru sănătate prin:
+
+1. campanii de informare-educare-comunicare;
+
+2. programe de educație pentru sănătate și promovare a sănătății în comunități;
+
+3. dezvoltarea și implicarea comunităților locale;
+
+4. pledoaria pentru sănătatea publică;
+
+d) sănătatea ocupațională prin:
+
+1. definirea standardelor de sănătate ocupațională;
+
+2. controlul aplicării reglementărilor sănătății în muncă;
+
+e) sănătatea în relație cu mediul prin:
+
+1. monitorizarea factorilor de mediu în relație cu sănătatea;
+
+2. reglementarea calității principalilor factori de mediu;
+
+3. stabilirea normelor de igienă și sănătate publică comunitare;
+
+4. controlul aplicării reglementărilor referitoare la calitatea factorilor de mediu;
+
+f) reglementarea primară și secundară în domeniul sănătății publice prin:
+
+1. elaborarea, revizuirea, adaptarea și implementarea legislației din domeniul sănătății publice;
+
+2. reglementarea circulației bunurilor și serviciilor cu potențial impact asupra sănătății publice;
+
+g) managementul sănătății publice bazat pe:
+
+1. managementul politicilor, planificării și dezvoltării sistemului de sănătate publică;
+
+2. formularea și implementarea politicilor de sănătate publică pe baze științifice;
+
+3. cercetarea în domeniul sănătății publice și al sistemelor de sănătate;
+
+4. colaborarea și cooperarea internațională în domeniul sănătății publice;
+
+h) servicii de sănătate publică specifice:
+
+1. servicii de sănătate școlară;
+
+2. servicii de urgență în caz de dezastre și calamități;
+
+3. servicii de laborator în domeniul sănătății publice;
+
+4. servicii de planificare familială;
+
+5. servicii de screening pentru depistarea precoce a bolilor;
+
+6. servicii prenatale și postnatale;
+
+7. servicii de consiliere în domeniul sănătății publice;
+
+8. servicii de sănătate publică în transporturi.

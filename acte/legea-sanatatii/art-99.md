@@ -1,0 +1,13 @@
+---
+articol: 99
+titlu: ""
+cale: ["Titlul IV", "Capitolul II"]
+---
+
+# Articolul 99
+
+(1) Serviciile publice de urgență prespitalicească nu pot fi subcontractate de serviciile private în vederea acoperirii lipsei de mijloace ale serviciilor private. Ele nu pot acorda prioritate clienților serviciilor private sau unor clienți proprii și nu pot rezerva echipaje de urgență pentru înlocuirea unor echipaje ale unor servicii private.
+
+(2) Societățile comerciale care au în proprietatea lor servicii private de ambulanță nu pot acorda donații sau sponsorizări serviciilor publice de urgență prespitalicească.
+
+(3) Serviciile publice de urgență pot presta servicii contra cost unor societăți comerciale, altele decât serviciile de ambulanță private, cluburi sportive sau instituții, în vederea asigurării asistenței de urgență în cazul unor manifestări sportive sau de altă natură, pe durata limitată, cu condiția ca personalul și mijloacele folosite în asigurarea evenimentului să nu fie retrase din resursele necesare asigurării asistenței de urgență a populației în intervalul respectiv.

@@ -1,0 +1,11 @@
+---
+articol: 94
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 4-a"]
+---
+
+# Articolul 94
+
+(1) Asistența medicală privată de urgență în faza prespitalicească este asigurată de serviciile private de ambulanță, pe baza unui contract direct cu beneficiarul, cu asigurătorul privat al acestuia sau la solicitarea directă a beneficiarului ori a oricărei alte persoane, cu consimțământul acestuia.
+
+(2) Personalul medical, precum și personalul nemedical care participă la acordarea asistenței medicale private de urgență în faza prespitaliceasca sunt pregatite în centre de formare acreditate și autorizate de Ministerul Sănătății Publice. Programele de formare prevăd condițiile de certificare a personalului medical, necesitățile de formare continuă și recertificarea acestuia.

@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 33
+
+Asistența medicală preventivă din colectivitățile de copii preșcolari, școlari și studenți se asigură prin cabinetele medicale organizate, conform legii, în unitățile de învățământ preșcolar, școlar sau universitar, publice ori private, sau prin cabinetele individuale ale medicilor de familie, după caz.

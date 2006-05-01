@@ -1,0 +1,11 @@
+---
+articol: 88
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 2-a"]
+---
+
+# Articolul 88
+
+(1) Persoanele fără pregătire medicală care acordă primul ajutor de bază în mod voluntar, pe baza indicațiilor furnizate de un dispecerat medical sau a unor cunoștințe în domeniul primului ajutor de bază, acționând cu bună-credință și cu intenția de a salva viața sau sănătatea unei persoane, nu răspund penal sau civil.
+
+(2) Personalul paramedical nu răspunde penal ori civil, după caz, dacă se constată, potrivit legii, îndeplinirea de către acesta, cu bună-credință, a oricărui act în legătură cu acordarea primului ajutor calificat, cu respectarea competenței acordate, protocoalelor și procedurilor stabilite în condițiile legii.

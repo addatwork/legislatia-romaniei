@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 27
+
+Activitatea de avizare, autorizare și notificare a activităților și produselor cu impact asupra sănătății populației are ca scop certificarea conformării cu normele de sănătate publică a produselor, serviciilor și activităților, în scopul protejării sănătății populației.

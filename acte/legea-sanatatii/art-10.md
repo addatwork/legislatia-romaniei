@@ -1,0 +1,41 @@
+---
+articol: 10
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 10
+
+(1) Autoritatea centrală în domeniul sănătății publice elaborează proiecte de acte normative în domeniul sănătății publice și avizează reglementări ale altor ministere și instituții referitoare la activități cu impact asupra sănătății publice.
+
+(2) Principalele domenii pentru care autoritatea centrală de sănătate publică elaborează sau participă la elaborarea, după caz, a unor proiecte de acte normative sunt:
+
+a) calitatea principalilor factori de mediu: apa potabilă și de îmbăiere, aerul ambiant și interior, zgomot, locuință și habitat, substanțe chimice, produse cosmetice, radiații ionizante, vectori, deșeuri etc.;
+
+b) monitorizarea stării de sănătate;
+
+c) promovarea sănătății;
+
+d) calitatea alimentului;
+
+e) calitatea unităților și serviciilor turistice;
+
+f) calitatea mediului de muncă și sănătatea în muncă;
+
+g) colectivitățile de copii și tineri;
+
+h) evaluarea efectelor factorilor de mediu asupra sănătății populației;
+
+i) asigurarea condițiilor de igienă în unități sanitare;
+
+j) servicii de laborator;
+
+k) planificare familială;
+
+l) siguranța transfuziei sanguine;
+
+m) norme privind alte domenii ale sănătății publice;
+
+n) prevenirea consumului ilegal de droguri.
+
+(3) Ministerul Sănătății Publice, prin aparatul propriu și prin autoritățile de sănătate publică județene și a municipiului București și ale ministerelor și instituțiilor cu rețea sanitară proprie, verifica respectarea reglementărilor în domeniul sănătății publice, iar în caz de nereguli sau neconformitate, aplica măsuri conform legii.

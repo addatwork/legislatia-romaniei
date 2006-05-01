@@ -1,0 +1,9 @@
+---
+articol: 96
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 4-a"]
+---
+
+# Articolul 96
+
+Publicitatea și reclama pentru asistența medicală privată de urgență cu scop comercial vor specifica întotdeauna, în mod clar, că numerele de apel nu sunt gratuite și că serviciile se prestează contra cost.

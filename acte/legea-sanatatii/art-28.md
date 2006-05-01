@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 28
+
+Activitatea de evaluare a impactului asupra sănătății în relație cu programe, strategii, politici ale altor sectoare de activitate cu efecte conexe asupra sănătății populației reprezintă instrumentul de integrare a priorităților de sănătate publică în dezvoltarea durabilă a societății.

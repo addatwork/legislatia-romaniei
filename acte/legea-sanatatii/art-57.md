@@ -1,0 +1,9 @@
+---
+articol: 57
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 57
+
+Ministerul Sănătății Publice, respectiv Casa Națională de Asigurări de Sănătate, asigură fondurile pentru finanțarea programelor naționale de sănătate, respectiv a subprogramelor, pe baza cererilor fundamentate ale ordonatorilor de credite secundari și terțiari, care vor solicita finanțarea în funcție de realizarea indicatorilor.

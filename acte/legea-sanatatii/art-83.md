@@ -1,0 +1,25 @@
+---
+articol: 83
+titlu: ""
+cale: ["Titlul III", "Capitolul VI"]
+---
+
+# Articolul 83
+
+Obligațiile personalului și cabinetelor de medicină de familie se reglementează prin acte normative, după cum urmează:
+
+a) obligațiile de etică și deontologie profesională - prin legile și codurile de deontologie profesională care guvernează exercitarea profesiilor reglementate în sistemul sanitar;
+
+b) obligațiile privind sănătatea publică - conform reglementărilor legale în vigoare și dispozițiilor autorităților de sănătate publică;
+
+c) obligațiile față de sistemul asigurărilor sociale de sănătate - prin contractul-cadru, normele anuale de aplicare și contractele cu casele de asigurări;
+
+d) obligațiile privind relațiile de muncă - prin contractul de muncă anual la nivel de ramură sanitară și contractele individuale/colective de muncă ale angajaților, precum și prin alte prevederi legale speciale;
+
+e) obligațiile față de pacienți - prin îndeplinirea prevederilor specifice din actele normative prevăzute la lit. a) și c), precum și din legislația privind drepturile pacientului;
+
+f) obligațiile privind managementul evidenței medicale primare și a informației medicale gestionate - prin reglementările legale în vigoare;
+
+g) obligațiile privind protecția mediului și gestionarea deșeurilor rezultate din activitatea medicală - prin reglementările legale în vigoare;
+
+h) obligația de educație/formare continuă și de dezvoltare profesională a resursei umane din asistența medicală primară - prin reglementările legale în vigoare.

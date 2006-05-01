@@ -1,0 +1,11 @@
+---
+articol: 18
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 18
+
+(1) În subordinea autorităților de sănătate publică funcționează unități sanitare publice de pe raza teritoriului arondat, cu excepția unităților sanitare publice de interes național sau a celor aparținând ministerelor ori instituțiilor cu rețele sanitare proprii.
+
+(2) Autoritățile de sănătate publică județene și a municipiului București coordonează serviciile de ambulanta județene și al municipiului București, organizează și coordonează asistența medicală în caz de calamități, catastrofe și situații deosebite.

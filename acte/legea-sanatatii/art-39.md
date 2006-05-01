@@ -1,0 +1,21 @@
+---
+articol: 39
+titlu: ""
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 39
+
+(1) Informațiile privind sănătatea persoanelor se păstrează la autoritățile de sănătate publică teritoriale, la autoritățile de sănătate publică ale ministerelor cu rețea sanitară proprie, precum și la instituțiile desemnate și pot fi folosite în scopul întocmirii rapoartelor statistice nenominalizate, în vederea evaluării stării de sănătate a populației.
+
+(2) Folosirea în alte scopuri a informațiilor înregistrate se poate admite numai dacă este îndeplinită una dintre următoarele condiții:
+
+a) există o dispoziție legală în acest sens;
+
+b) există acordul persoanei în cauză;
+
+c) datele sunt necesare pentru prevenirea îmbolnăvirii unei persoane sau a comunității, după caz;
+
+d) datele sunt necesare pentru efectuarea urmăririi penale.
+
+(3) Păstrarea confidențialității informațiilor referitoare la persoane este obligatorie pentru toți salariații care prin activitatea pe care o desfășoară au acces la acestea în mod direct sau indirect.

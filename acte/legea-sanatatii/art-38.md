@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 38
+
+Cetățenii români și orice altă persoană aflată pe teritoriul României, precum și unitățile și agenții economici au obligația să se supună măsurilor de prevenire și combatere a bolilor transmisibile, să respecte întocmai normele de igienă și sănătate publică, să ofere informațiile solicitate și să aplice măsurile stabilite privind instituirea condițiilor pentru prevenirea îmbolnăvirilor și pentru promovarea sănătății individului și a populației.

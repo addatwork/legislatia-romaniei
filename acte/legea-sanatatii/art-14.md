@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 14
+
+Se înființează Centrul național pentru organizarea și asigurarea sistemului informațional și informatic în domeniul sănătății, instituție publică de specialitate, cu personalitate juridică, în subordinea Ministerului Sănătății Publice.

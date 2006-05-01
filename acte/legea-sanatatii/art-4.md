@@ -1,0 +1,23 @@
+---
+articol: 4
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 4
+
+(1) În înțelesul prezentului titlu, termenii și noțiunile folosite au următoarea semnificație:
+
+a) sănătatea publică - starea de sănătate a populației în raport cu determinanții stării de sănătate: socio-economici, biologici, de mediu, stil de viață, asigurarea cu servicii de sănătate, calitatea și accesibilitatea serviciilor de sănătate;
+
+b) promovarea sănătății - procesul care oferă individului și colectivităților posibilitatea de a-și controla și îmbunătăți sănătatea sub raport fizic, psihic și social și de a contribui la reducerea inechităților în sănătate;
+
+c) supravegherea - activitatea de colectare sistematică și continuă, analiza, interpretarea și diseminarea datelor privind starea de sănătate a populației, bolile transmisibile și netransmisibile, pe baza cărora sunt identificate prioritățile de sănătate publică și sunt instituite măsurile de prevenire și control;
+
+d) evaluarea riscurilor pentru sănătate - estimarea gradului în care expunerea la factorii de risc din mediul natural, de viață și de muncă și la cei rezultați din stilul de viață individual și comunitar influențează starea de sănătate a populației;
+
+e) inspecția sanitară - exercitarea controlului aplicării prevederilor legale de sănătate publică;
+
+f) principiul precautiei - instrumentul prin care autoritatea de sănătate publică decide și intervine în situații în care se apreciază că există un potențial risc pentru sănătatea populației, în condițiile unei argumentatii științifice insuficiente.
+
+(2) În sensul prevederilor prezentului titlu, precum și al prevederilor din cuprinsul prezentei legi, prin ministere și instituții cu rețele sanitare proprii se înțelege autoritățile și instituțiile care au în subordine unități sanitare, altele decât Ministerul Sănătății Publice, respectiv Ministerul Apărării Naționale, Ministerul Administrației și Internelor, Ministerul Justiției, Ministerul Transporturilor, Construcțiilor și Turismului, Serviciul Roman de Informații, Serviciul de Informații Externe, Serviciul de Telecomunicații Speciale și Academia Română.

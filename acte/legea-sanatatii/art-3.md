@@ -1,0 +1,9 @@
+---
+articol: 3
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 3
+
+Protecția sănătății publice constituie o obligație a autorităților administrației publice centrale și locale, precum și a tuturor persoanelor fizice și juridice.

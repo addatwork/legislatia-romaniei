@@ -1,0 +1,9 @@
+---
+articol: 65
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 65
+
+Pentru medicii de medicină generală cu drept de liberă practică, care la data intrării în vigoare a prezentei legi nu sunt confirmați rezidenți în specialitatea medicină de familie, dar furnizează în regim salarial sau independent servicii de medicină de familie în cabinete acreditate în cadrul sistemului de asigurări sociale de sănătate, sau care au întrerupt temporar, în condițiile legii, exercitarea profesiei, vor fi organizate modalități flexibile de formare în specialitatea medicină de familie.

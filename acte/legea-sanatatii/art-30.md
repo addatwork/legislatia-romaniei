@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 30
+
+Activitatea medicală de recuperare se asigură prin unități medicale de specialitate cu personalitate juridică, secții, compartimente și laboratoare de recuperare, unități ambulatorii de recuperare, publice sau private, precum și prin societăți de turism balnear și de recuperare, constituite conform legii.

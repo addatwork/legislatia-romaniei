@@ -1,0 +1,27 @@
+---
+articol: 7
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 7
+
+Principiile care stau la baza asistenței de sănătate publică sunt următoarele:
+
+a) responsabilitatea societății pentru sănătatea publică;
+
+b) focalizarea pe grupurile populaționale și prevenirea primară;
+
+c) preocuparea pentru determinanții stării de sănătate: sociali, de mediu, comportamentali și servicii de sănătate;
+
+d) abordarea multidisciplinară și intersectorială;
+
+e) parteneriat activ cu populația și cu autoritățile publice centrale și locale;
+
+f) decizii bazate pe cele mai bune dovezi științifice existente la momentul respectiv (sănătate publică bazată pe dovezi);
+
+g) în condiții specifice, decizii fundamentate conform principiului precauției;
+
+h) descentralizarea sistemului de sănătate publică;
+
+i) existența unui sistem informațional și informatic integrat pentru managementul sănătății publice.

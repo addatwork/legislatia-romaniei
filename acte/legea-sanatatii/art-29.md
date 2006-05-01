@@ -1,0 +1,13 @@
+---
+articol: 29
+titlu: ""
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 29
+
+Asistența medicală profilactică și curativă se asigura prin:
+
+a) cabinete medicale ambulatorii ale medicilor de familie și de alte specialități, centre de diagnostic și tratament, centre medicale, centre de sănătate, laboratoare, precum și prin alte unități sanitare publice și private;
+
+b) unități sanitare publice și private cu paturi.

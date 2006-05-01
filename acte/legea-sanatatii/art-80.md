@@ -1,0 +1,33 @@
+---
+articol: 80
+titlu: ""
+cale: ["Titlul III", "Capitolul V"]
+---
+
+# Articolul 80
+
+Cabinetul de medicină de familie poate realiza venituri din:
+
+a) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, pentru serviciile esențiale definite în prezenta lege, decontate din fondul destinat asistenței medicale primare;
+
+b) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, pentru serviciile extinse și adiționale definite în prezenta lege și decontate din fondurile destinate acestora;
+
+c) contracte încheiate cu societățile de asigurări private de sănătate;
+
+d) contracte pentru servicii furnizate în cadrul programelor de sănătate publică;
+
+e) contracte încheiate cu autoritățile teritoriale de sănătate publică, pentru servicii de medicină comunitară;
+
+f) contracte încheiate cu terți, pentru servicii aferente unor competențe suplimentare;
+
+g) plata directă de la consumatori, pentru serviciile necontractate cu terți plătitori;
+
+h) coplata aferentă unor activități medicale;
+
+i) contracte de cercetare;
+
+j) contracte pentru activitatea didactică în educația universitară și postuniversitară;
+
+k) donații, sponsorizări;
+
+l) alte surse, conform dispozițiilor legale, inclusiv din valorificarea aparaturii proprii, uzată fizic sau moral.

@@ -1,0 +1,55 @@
+---
+articol: 16
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 16
+
+Ministerul Sănătății Publice, ca autoritate centrala în domeniul asistenței de sănătate publică, are următoarele atribuții și responsabilități:
+
+a) asigura fundamentarea, elaborarea și implementarea politicii naționale de sănătate publică;
+
+b) elaborează sau avizează reglementări pentru protecția sănătății în relație cu mediul natural, alimentul, condițiile de viață și de muncă și pentru promovarea sănătății publice;
+
+c) elaborează și avizează reglementări privind organizarea și funcționarea serviciilor de asistența medicală și de sănătate publică;
+
+d) autorizeaza și controlează condițiile de funcționare a furnizorilor de servicii medicale prin autoritățile locale de sănătate publică;
+
+e) stabilește prioritățile naționale de sănătate publică, elaborează programele naționale de sănătate publică finanțate de la bugetul de stat, coordonează și monitorizează implementarea acestora;
+
+f) elaborează normele privind înființarea, organizarea și funcționarea unităților de distribuție a medicamentelor, autorizeaza și controlează activitatea și condițiile de funcționare a acestora;
+
+g) autorizeaza și controlează condițiile de funcționare a farmaciilor de stat și private și, respectiv, avizează Nomenclatorul medicamentelor și produselor biologice de uz uman, în condițiile legii;
+
+h) elaborează împreună cu Casa Națională de Asigurări de Sănătate, denumită în continuare CNAS, cu consultarea Colegiului Farmacistilor din România, lista medicamentelor de care beneficiază asigurații, cu sau fără contribuție personală;
+
+i) elaborează normele de organizare și funcționare a unităților care asigură asistența de sănătate publică, autorizeaza și controlează activitatea instituțiilor de sănătate publică și asigura finanțarea unităților din subordine;
+
+j) asigura controlul calității serviciilor medicale prin autoritățile locale de sănătate publică;
+
+k) evaluează periodic indicatorii stării de sănătate a populației și ai programelor de sănătate publică, indicatorii de performanță ai unităților sanitare și prezintă informări periodice Guvernului;
+
+l) stabilește care sunt instituțiile sau organismele care pot fi delegate pentru realizarea de atribuții și responsabilități specifice în domeniul sănătății publice, pe bază de selecție de oferta și recomandare profesională;
+
+m) stabilește sau avizează liste de substanțe ori produse destinate sau folosite pentru uz uman și controlează respectarea condițiilor legale prin care produsele pot fi oferite spre consum sau folosință populației;
+
+n) avizeaza codurile deontologice profesionale și ghidurile de practica în domeniul sănătății publice;
+
+o) reprezintă statul român în relațiile cu organismele internaționale din domeniul sănătății publice;
+
+p) organizeaza și coordonează sistemul național de supraveghere și control al bolilor;
+
+q) organizează și coordonează rețeaua națională de promovare a sănătății, în scopul adoptării de către populație a comportamentelor favorabile sănătății;
+
+r) avizeaza și controlează activitatea de supraveghere a stării de sănătate a personalului expus profesional;
+
+s) participa la activitățile de promovare și protecție a sănătății familiilor și categoriilor de populație defavorizate;
+
+t) participa la activitățile de protecție familiala, planificare familiala și protecția copilului;
+
+u) organizeaza și coordonează activitatea de inspecție sanitara de stat;
+
+v) organizează și coordonează Sistemul național informațional și informatic privind sănătatea publică;
+
+w) organizează și coordonează implementarea unor activități de protecție a mediului, conform reglementărilor legale.

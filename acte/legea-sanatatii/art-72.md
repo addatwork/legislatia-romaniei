@@ -1,0 +1,29 @@
+---
+articol: 72
+titlu: ""
+cale: ["Titlul III", "Capitolul IV"]
+---
+
+# Articolul 72
+
+Cabinetul de medicină de familie poate desfășura următoarele activități:
+
+a) intervenții de primă necesitate în urgențele medico-chirurgicale;
+
+b) activități de medicină preventivă;
+
+c) activități medicale curative;
+
+d) activități de îngrijire la domiciliu;
+
+e) activități de îngrijiri paliative;
+
+f) activități de consiliere;
+
+g) alte activități medicale, în conformitate cu atestatele de studii complementare;
+
+h) activități de învățământ în specialitatea medicină de familie, în cabinetele medicilor instructori formatori;
+
+i) activități de cercetare științifică;
+
+j) activități de suport.

@@ -1,0 +1,17 @@
+---
+articol: 46
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 46
+
+Elaborarea programelor naționale de sănătate are la bază următoarele obiective:
+
+a) rezolvarea cu prioritate a problemelor de sănătate, în conformitate cu Strategia naționala de sănătate a Ministerului Sănătății Publice;
+
+b) utilizarea eficientă a resurselor alocate pentru îndeplinirea obiectivelor și indicatorilor aprobați;
+
+c) fundamentarea programelor pe nevoile populației, evidențiate din date obiective;
+
+d) asigurarea concordanței cu politicile, strategiile și recomandările instituțiilor și organizațiilor internaționale în domeniu.

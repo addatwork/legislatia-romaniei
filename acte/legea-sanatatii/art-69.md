@@ -1,0 +1,11 @@
+---
+articol: 69
+titlu: ""
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 69
+
+(1) Autorizarea înființării unui nou cabinet de medicina de familie într-o localitate se realizează în conformitate cu prevederile legale. Începând cu data aderării României la Uniunea Europeană, autorizarea înființării unui nou cabinet de medicina de familie se va face numai pentru medicii specialiști de medicina de familie. Metodologia se stabilește prin norme aprobate prin hotărâre a Guvernului.
+
+(2) Preluarea activității unui praxis existent de către un alt medic de familie, în condițiile încetării activității medicului titular, se face prin vânzarea patrimoniului de afectațiune profesională. Noul titular va aduce la cunoștința autorităților de sănătate publică teritoriale, caselor de asigurări de sănătate, respectiv pacientilor, preluarea praxisului. Criteriile și metodologia de preluare se stabilesc prin norme aprobate prin ordin al ministrului sănătății publice.

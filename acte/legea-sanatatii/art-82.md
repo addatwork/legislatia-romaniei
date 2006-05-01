@@ -1,0 +1,9 @@
+---
+articol: 82
+titlu: ""
+cale: ["Titlul III", "Capitolul VI"]
+---
+
+# Articolul 82
+
+În procesul de furnizare de servicii cabinetele medicilor de familie colaborează cu toate celelalte specialități medicale, cu respectarea specificului specialității și asigurarea transmiterii reciproce a tuturor datelor relevante cu privire la starea pacientului.

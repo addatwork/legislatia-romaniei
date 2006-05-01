@@ -1,0 +1,13 @@
+---
+articol: 59
+titlu: ""
+cale: ["Titlul III", "Capitolul I"]
+---
+
+# Articolul 59
+
+(1) Obiectul prezentului titlu îl constituie reglementarea domeniului asistenței medicale primare, asigurată prin serviciile de medicină de familie.
+
+(2) Termenul asistență medicală primară definește furnizarea îngrijirilor de sănătate cuprinzătoare, de prim-contact, indiferent de natura problemei de sănătate, în contextul unei relații continue cu pacienții, în prezența bolii sau în absența acesteia.
+
+(3) Domeniul definit la alin. (2) face obiectul specialității medicină de familie.

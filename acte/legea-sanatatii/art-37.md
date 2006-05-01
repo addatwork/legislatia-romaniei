@@ -1,0 +1,15 @@
+---
+articol: 37
+titlu: ""
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 37
+
+Orice persoană fizică sau juridică, având calitatea de angajator, este obligată să asigure fondurile și condițiile necesare pentru:
+
+a) efectuarea controlului medical periodic, conform normelor de sănătate publică și securitate în muncă;
+
+b) aplicarea măsurilor de igienă, dezinfecție, dezinsecție și deratizare periodică;
+
+c) vaccinarea și profilaxia specifică impusă de riscurile de la locul de muncă.
