@@ -1,11 +1,15 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2006-05-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2006-05-05",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 372 din 28 aprilie 2006",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/71139",
+  "act_modificator": {
+    "titlu": "Rectificarea din Monitorul Oficial nr. 391/2006",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 391 din 5 mai 2006",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/71279"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/75566",
   "articole": 863,
   "cuprins": [
     {
