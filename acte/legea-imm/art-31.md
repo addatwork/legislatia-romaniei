@@ -11,3 +11,5 @@ cale: ["Capitolul V"]
 (2) Prin ordin al președintelui Agenției Naționale pentru Întreprinderi Mici și Mijlocii și Cooperație se stabilesc atribuțiile și se aprobă Regulamentul de organizare și funcționare al oficiilor teritoriale.
 
 (3) Oficiile teritoriale ale Agenției Naționale pentru Întreprinderi Mici și Mijlocii și Cooperație vor alcătui o bază de date cu întreprinderile mici și mijlocii din județul în care își desfășoară activitatea, care cuprinde și prezentarea detaliată a obiectului de activitate al fiecăreia.
+
+(4) În vederea constituirii bazei de date prevăzute la alin. (3), Agenția Națională pentru Întreprinderi Mici și Mijlocii și Cooperație și Oficiul Național al Registrului Comerțului vor încheia un protocol de colaborare având ca obiect schimbul de informații cu titlu gratuit privind întreprinderile mici și mijlocii înregistrate.

@@ -10,10 +10,12 @@ cale: ["Capitolul I"]
 
 (2) Numărul mediu de salariați reprezintă media aritmetică simplă rezultată din suma efectivelor zilnice de salariați din luna respectivă - inclusiv zilele de repaus săptămânal și sărbătorile legale -, împărțită la numărul total de zile calendaristice. Pentru fiecare zi de repaus săptămânal sau sărbătoare legală se vor lua în calcul efectivele de salariați din ziua lucrătoare precedentă, cu excepția persoanelor al căror contract individual de muncă a încetat în acea zi.
 
-(3) În efectivele zilnice de salariați avute în vedere la calcularea numărului mediu de salariați se includ salariații temporari care lucrează în baza unui contract de punere la dispoziție încheiat între întreprindere și un agent de muncă temporară, pe durata acestui contract.
+(3) În efectivele zilnice de salariați avute în vedere la calcularea numărului mediu anual de salariați se includ salariații angajați pe durată nedeterminată, salariații temporari care lucrează în baza unui contract de punere la dispoziție încheiat între întreprindere și un agent de muncă temporară, pe durata acestui contract, proprietarii-directori, partenerii care desfășoară o activitate permanentă în întreprindere și care beneficiază de avantaje financiare oferite de întreprindere.
 
 (4) Salariații cu program de lucru corespunzător unei fracțiuni de normă vor fi incluși în numărul mediu, proporțional cu timpul de lucru prevăzut în contractul individual de muncă cu timp parțial.
 
-(5) La calcularea numărului mediu anual de salariați nu se au în vedere salariații pentru perioada în care contractul individual de muncă al acestora este suspendat conform prevederilor legale.
+(5) La calcularea numărului mediu anual de salariați nu se vor avea în vedere salariații al căror contract individual de muncă este suspendat pentru perioada luată în calcul, conform prevederilor legale, și ucenicii și elevii sau studenții care urmează o formă de pregătire profesională pe bază de contract de ucenicie sau de formare profesională.
 
-(6) Nu vor fi introduse în numărul mediu scriptic salariatele aflate în concediu de maternitate.
+(6) Nu vor fi introduse/introduși în numărul mediu anual de salariați salariatele/salariații aflate/aflați în concediu de maternitate sau parental.
+
+(7) Numărul mediu anual de salariați se determină pe baza Registrului general de evidență a salariaților, întocmit și completat conform prevederilor legale în vigoare.

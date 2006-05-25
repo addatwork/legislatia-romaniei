@@ -10,7 +10,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 (2) Întreprinderile mici și mijlocii beneficiază de reduceri cu 50% pentru criteriile legate de cifra de afaceri, de garanția pentru participare și de garanția de bună execuție, cerute în achizițiile publice de produse, lucrări și servicii.
 
-(3) Întreprinderile mici și mijlocii beneficiază de asistență tehnică gratuită pentru facilitarea accesului la servicii de formare de specialitate în domeniul achizițiilor publice prin programe gestionate de Agenția Națională pentru Întreprinderi Mici și Mijlocii și Cooperație.
+(3) Întreprinderile mici și mijlocii pot beneficia de asistență tehnică pentru facilitarea accesului la servicii de formare de specialitate în domeniul achizițiilor publice.
 
 (4) Întreprinderile mici și mijlocii beneficiază de acces la servicii electronice de informare prin centrele Euro Info, referitoare la legislația în domeniu.
 

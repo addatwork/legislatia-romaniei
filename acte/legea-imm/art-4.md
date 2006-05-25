@@ -6,12 +6,12 @@ cale: ["Capitolul I"]
 
 # Articolul 4
 
-(1) Întreprinderile mici și mijlocii se clasifică, în funcție de numărul mediu anual de salariați, în următoarele categorii:
+(1) Întreprinderile mici și mijlocii se clasifică, în funcție de numărul mediu anual de salariați și de cifra de afaceri anuală netă sau de activele totale pe care le dețin, în următoarele categorii:
 
-a) până la 9 salariați - microîntreprinderi;
+a) microîntreprinderi - au până la 9 salariați și realizează o cifră de afaceri anuală netă sau dețin active totale de până la 2 milioane euro, echivalent în lei;
 
-b) între 10 și 49 de salariați - întreprinderi mici;
+b) întreprinderi mici - au între 10 și 49 de salariați și realizează o cifră de afaceri anuală netă sau dețin active totale de până la 10 milioane euro, echivalent în lei;
 
-c) între 50 și 249 de salariați - întreprinderi mijlocii.
+c) întreprinderi mijlocii - au între 50 și 249 de salariați și realizează o cifră de afaceri anuală netă de până la 50 milioane euro, echivalent în lei, sau dețin active totale care nu depășesc echivalentul în lei a 43 milioane euro.
 
 (2) Termenii microîntreprindere, întreprindere mică și întreprindere mijlocie, precum și termenul derivat întreprinderi mici și mijlocii vor fi utilizați în toate reglementările, statisticile și alte documente oficiale emise de către autorități sau instituții publice.
