@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 45
+
+(1) Drepturile legal datorate când ia naștere o datorie vamală se determină pe baza Tarifului vamal al României.
+
+(2) Dispozițiile prevăzute în alte acte normative care reglementează domenii specifice schimbului de mărfuri se aplică, după caz, potrivit clasificării tarifare a acelor mărfuri.

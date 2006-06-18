@@ -1,0 +1,9 @@
+---
+articol: 68
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 68
+
+Mărfurile pot, cu acordul autorității vamale, să fie examinate sau să se preleveze mostre din acestea, la cerere, în scopul acordării unei destinații vamale.

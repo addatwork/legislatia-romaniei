@@ -1,0 +1,13 @@
+---
+articol: 50
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 50
+
+La stabilirea originii nepreferențiale a mărfurilor se au în vedere următoarele criterii:
+
+a) criteriul mărfurilor produse în întregime într-o țară, când numai o țară se ia în considerare la atribuirea originii;
+
+b) criteriul transformării substanțiale, când două sau mai multe țări iau parte la producerea mărfurilor.

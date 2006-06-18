@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 47
+
+Când aplicarea măsurilor menționate la art. 46 lit. d), e) și f) este limitată la un anumit volum de import, aplicarea lor încetează, în cazul contingentelor tarifare, imediat ce este atins plafonul stabilit.

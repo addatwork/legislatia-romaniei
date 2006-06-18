@@ -1,0 +1,13 @@
+---
+articol: 7
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 7
+
+(1) Direcțiile regionale vamale și birourile vamale sunt unități subordonate Autorității Naționale a Vămilor.
+
+(2) Deschiderea de noi birouri vamale de frontieră sau închiderea celor existente se face prin hotărâre a Guvernului.
+
+(3) Direcțiile regionale vamale, birourile vamale de interior și punctele vamale se înființează prin decizie a Autorității Naționale a Vămilor.

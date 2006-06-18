@@ -1,0 +1,11 @@
+---
+articol: 3
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 3
+
+(1) Teritoriul vamal al României cuprinde teritoriul statului român, delimitat de frontieră de stat a României, precum și marea teritorială a României, delimitată conform normelor dreptului internațional și legislației române în materie.
+
+(2) Teritoriul vamal al României include și spațiul aerian al teritoriului țării și al mării teritoriale.

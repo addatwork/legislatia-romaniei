@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Titlul I", "Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 43
+
+Cursurile pieței valutare utilizate în scopul aplicării legislației vamale sunt cele stabilite și publicate de Banca Națională a României. Modalitatea de utilizare a acestora se stabilește prin regulamentul vamal.

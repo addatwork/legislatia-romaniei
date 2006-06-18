@@ -1,0 +1,9 @@
+---
+articol: 59
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 59
+
+Dispozițiile prezentului capitol se aplică în mod corespunzător la determinarea valorii în vamă a mărfurilor puse în liberă circulație după ce au fost plasate sub un alt regim vamal sau au avut o altă destinație vamală.

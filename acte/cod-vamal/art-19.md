@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 19
+
+Autoritatea Națională a Vămilor și direcțiile regionale vamale exercită coordonarea, îndrumarea și controlul efectuării operațiunilor realizate de birourile vamale, asigurând aplicarea uniformă a reglementărilor vamale.

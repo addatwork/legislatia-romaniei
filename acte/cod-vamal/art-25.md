@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 25
+
+(1) Personalul vamal își exercită atribuțiile în cadrul operațiunilor de control și supraveghere vamală numai pe baza legitimațiilor de serviciu, în care sunt înscrise competențele conferite prin normele legale.
+
+(2) Organele de poliție sunt obligate să acorde, la cerere, sprijin autorității vamale în exercitarea atribuțiilor care le revin.

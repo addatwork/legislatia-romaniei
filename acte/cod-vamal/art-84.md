@@ -1,0 +1,15 @@
+---
+articol: 84
+titlu: ""
+cale: ["Titlul IV", "Capitolul II"]
+---
+
+# Articolul 84
+
+Declarația vamală se face:
+
+a) fie în scris;
+
+b) fie utilizându-se un procedeu informatic aprobat de autoritatea vamală;
+
+c) fie printr-o declarație verbală sau orice altă acțiune prin care deținătorul mărfurilor își manifestă voința de a le plasa sub un regim vamal, în cazurile și condițiile prevăzute în regulamentul vamal.

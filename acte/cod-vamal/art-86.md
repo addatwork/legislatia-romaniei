@@ -1,0 +1,9 @@
+---
+articol: 86
+titlu: ""
+cale: ["Titlul IV", "Capitolul III"]
+---
+
+# Articolul 86
+
+Declarația care respectă condițiile prevăzute la art. 85 este acceptată imediat de către autoritatea vamală, cu condiția ca mărfurile la care se referă să fie prezentate biroului vamal. Această declarație se înregistrează în registrul de evidență a biroului vamal.

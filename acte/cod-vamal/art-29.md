@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 29
+
+Personalul vamal este obligat să fie loial instituției, să aibă o atitudine corectă și integră, acționând cu competență și fermitate pentru prevenirea, combaterea și sancționarea încălcării reglementărilor vamale.
