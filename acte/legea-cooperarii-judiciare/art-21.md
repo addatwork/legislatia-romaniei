@@ -1,17 +1,17 @@
 ---
 articol: 21
-titlu: "Remiterea de obiecte și de valori"
+titlu: "Remiterea de obiecte și bunuri"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 21 - Remiterea de obiecte și de valori
+# Articolul 21 - Remiterea de obiecte și bunuri
 
-(1) În cazul în care cererea de asistență are ca obiect sau implică remiterea de obiecte sau de alte valori, acestea pot fi predate atunci când nu sunt indispensabile dovedirii unei fapte penale a cărei urmărire și judecată ține de competența autorităților judiciare române.
+(1) În cazul în care cererea are ca obiect sau implică remiterea de obiecte sau de alte bunuri, acestea pot fi predate atunci când nu sunt indispensabile dovedirii unei fapte penale a cărei urmărire și judecată ține de competența autorităților judiciare române.
 
-(2) Remiterea obiectelor și a altor valori poate fi amânată sau efectuată sub condiția restituirii.
+(2) Remiterea obiectelor și a altor bunuri poate fi amânată sau efectuată sub condiția restituirii.
 
-(3) Dispozițiile alin. (1) și (2) nu aduc atingere drepturilor terților de bună-credință și drepturilor statului român atunci când aceste obiecte și valori pot reveni acestuia.
+(3) Dispozițiile alin. (1) și (2) nu aduc atingere drepturilor terților de bună-credință și drepturilor statului român atunci când aceste obiecte și bunuri pot reveni acestuia.
 
-(4) Obiectele și valorile nu vor fi predate decât în temeiul unei hotărâri definitive pronunțate în acest sens de autoritatea judiciară competentă.
+(4) Obiectele și bunurile nu vor fi predate decât în temeiul unei hotărâri definitive pronunțate în acest sens de autoritatea judiciară competentă.
 
-(5) În cazul cererilor de extrădare, predarea obiectelor și valorilor prevăzute la alin. (1) se poate efectua chiar dacă nu se acordă extrădarea, în special din cauza fugii sau decesului persoanei extrădabile.
+(5) În cazul cererilor de extrădare, predarea obiectelor și a bunurilor prevăzute la alin. (1) se poate efectua chiar dacă nu se acordă extrădarea, în special din cauza fugii sau decesului persoanei extrădabile.

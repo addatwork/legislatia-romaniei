@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 6 - Asigurarea de reciprocitate
 
-În cazul în care statul român solicită asistență judiciară în baza curtoaziei internaționale, asigurarea reciprocității va fi dată de către ministrul justiției, pentru fiecare caz, ori de câte ori va fi necesar, la cererea motivată a autorității judiciare române competente.
+În cazul în care statul român formulează o cerere în condițiile prezentei legi, în baza curtoaziei internaționale, asigurarea reciprocității va fi dată de către ministrul justiției, pentru fiecare caz, ori de câte ori va fi necesar, la cererea motivată a autorității judiciare române competente.

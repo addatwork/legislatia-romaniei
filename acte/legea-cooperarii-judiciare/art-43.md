@@ -6,8 +6,6 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 # Articolul 43 - Reprezentarea statului solicitant
 
-(1) Autorităților judiciare ale statului solicitant li se poate permite, la cerere, să asiste la etapa judiciară a procedurii de extrădare din România, prin intermediul unui reprezentant desemnat în acest scop.
+(1) În procedura de extrădare pasivă, statul solicitant este reprezentat de autoritatea centrală și de Ministerul Public din România. La cererea expresă a statului solicitant, reprezentanți ai acestuia pot participa, cu aprobarea instanței competente, la soluționarea cererii de extrădare.
 
-(2) Atunci când cererea prevăzută la alin. (1) nu însoțește cererea de extrădare, ea este adresată curții de apel competente, prin intermediul autorității centrale.
-
-(3) Cererea este examinată de președintele secției penale a curții de apel competente, care se pronunță în camera de consiliu.
+(2) Dispozițiile alin. (1) se aplică în mod corespunzător și în cazul procedurii de extrădare activă.

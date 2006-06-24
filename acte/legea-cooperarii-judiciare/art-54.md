@@ -26,4 +26,6 @@ c) să constate, prin sentință, dacă sunt sau nu sunt întrunite condițiile 
 
 (7) Dacă instanța constată că nu sunt îndeplinite condițiile pentru extrădare, respinge cererea și dispune punerea în libertate a persoanei extrădabile. Hotărârea se motivează în 24 de ore și este transmisă procurorului general al parchetului de pe lângă curtea de apel, care o remite, de îndată, compartimentului de specialitate al Ministerului Justiției.
 
-(8) Hotărârea asupra extrădării poate fi atacată cu recurs de procurorul general competent și de persoana extrădabilă, în termen de 5 zile de la pronunțare, la Secția penală a Înaltei Curți de Casație și Justiție. Recursul declarat împotriva hotărârii prin care s-a respins cererea de extrădare este suspensiv de executare. Recursul declarat împotriva hotărârii prin care s-a dispus extrădarea este suspensiv de executare, cu excepția dispozițiilor referitoare la starea de arest provizoriu în vederea predării.
+(8) Hotărârea asupra extrădării poate fi atacată cu recurs de procurorul general competent și de persoana extrădabilă, în termen de 5 zile de la pronunțare, la Secția penală a Înaltei Curți de Casație și Justiție. Procurorul general competent poate declara recurs din oficiu sau la cererea ministrului justiției.
+
+(9) Recursul declarat împotriva hotărârii prin care s-a respins cererea de extrădare este suspensiv de executare. Recursul declarat împotriva hotărârii prin care s-a dispus extrădarea este suspensiv de executare, cu excepția dispozițiilor referitoare la starea de arest provizoriu în vederea extrădării.

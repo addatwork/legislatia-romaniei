@@ -8,34 +8,40 @@ cale: ["Titlul I", "Capitolul I"]
 
 În sensul prezentei legi, termenii și expresiile următoare se definesc astfel:
 
-a) cerere de asistență judiciară internațională în materie penală - cererea prin care se solicită cooperarea într-o cauză penală, în una din formele prevăzute la art. 1;
+a) stat solicitant - statul care formulează o cerere în domeniile reglementate de prezenta lege;
 
-b) stat solicitant - statul care formulează cererea de asistență judiciară internațională;
+b) stat solicitat - statul căruia îi este adresată o cerere în domeniile reglementate de prezenta lege;
 
-c) stat solicitat - statul căruia îi este adresată cererea de asistență judiciară internațională;
+c) autoritate centrală - acea autoritate astfel desemnată de statul solicitant sau de statul solicitat, în aplicarea dispozițiilor unor convenții internaționale;
 
-d) autoritate centrală - acea autoritate astfel desemnată de statul solicitant sau de statul solicitat, în scopul transmiterii cererilor de asistență judiciară internațională;
+d) autoritate judiciară - instanțele judecătorești și parchetele de pe lângă acestea, stabilite potrivit legii române, precum și autoritățile care au această calitate în statul solicitant, conform declarațiilor acestuia din urmă la instrumentele internaționale aplicabile;
 
-e) autoritate judiciară - instanțele judecătorești și parchetele de pe lângă acestea, stabilite potrivit legii române, precum și autoritățile care au această calitate în statul solicitant, conform declarațiilor acestuia din urmă la instrumentele internaționale aplicabile;
+e) persoană urmărită - persoana care formează obiectul unui mandat de urmărire internațională;
 
-f) persoană urmărită - persoana care formează obiectul unui ordin sau mandat de urmărire internațională;
+f) persoană extrădabilă - persoana care formează obiectul unei proceduri de extrădare;
 
-g) persoană extrădabilă - persoana care formează obiectul unei proceduri de extrădare;
+g) extrădat sau persoană extrădată - persoana a cărei extrădare a fost aprobată;
 
-h) extrădat sau persoană extrădată - persoana a cărei extrădare a fost aprobată;
+h) extrădare activă - procedura de extrădare în care România are calitatea de stat solicitant;
 
-i) condamnare - orice pedeapsă sau măsură de siguranță, pronunțată de către o instanță de judecată, ca urmare a săvârșirii unei infracțiuni;
+i) extrădare pasivă - procedura de extrădare în care România are calitatea de stat solicitat;
 
-j) măsură de siguranță - orice măsură privativă de libertate care a fost dispusă pentru completarea sau înlocuirea unei pedepse printr-o hotărâre penală;
+j) persoana solicitată - persoana care face obiectul unui mandat european de arestare;
 
-k) hotărâre - o hotărâre judecătorească prin care se pronunță o condamnare;
+k) condamnare - orice pedeapsă sau măsură de siguranță aplicată ca urmare a săvârșirii unei infracțiuni;
 
-l) stat de condamnare - statul în care a fost condamnată persoana care poate fi transferată sau care deja a fost transferată;
+l) măsură de siguranță - orice măsură privativă sau restrictivă de libertate care a fost dispusă pentru completarea sau înlocuirea unei pedepse printr-o hotărâre penală;
 
-m) stat de executare - statul către care condamnatul poate fi transferat sau a fost deja transferat în vederea executării condamnării sale;
+m) hotărâre - o hotărâre judecătorească prin care se pronunță o condamnare;
 
-n) resortisant al unui stat de condamnare sau de executare, în cazul României, este cetățeanul român;
+n) stat de condamnare - statul în care a fost condamnată persoana care poate fi transferată sau care deja a fost transferată;
 
-o) în sensul titlului III din prezenta lege, autoritate judiciară emitentă este autoritatea judiciară a unui stat membru al Uniunii Europene competentă să emită un mandat european de arestare potrivit legii acelui stat;
+o) stat de executare - statul către care condamnatul poate fi transferat sau a fost deja transferat în vederea executării pedepsei sau a măsurii de siguranță aplicate;
 
-p) în sensul titlului III din prezenta lege, autoritate judiciară de executare este autoritatea judiciară a unui stat membru al Uniunii Europene competentă să execute un mandat european de arestare potrivit legii acelui stat.
+p) resortisant al unui stat de condamnare sau de executare, în cazul României, este cetățeanul român;
+
+r) în sensul titlului III din prezenta lege, autoritate judiciară emitentă este autoritatea judiciară a unui stat membru al Uniunii Europene, competentă să emită un mandat european de arestare, potrivit legii acelui stat;
+
+s) în sensul titlului III din prezenta lege, autoritate judiciara de executare este autoritatea judiciara a unui stat membru al Uniunii Europene, competența să execute un mandat european de arestare, potrivit legii acelui stat; s,) în sensul titlului III din prezenta lege, stat membru emitent este statul membru al Uniunii Europene în care s-a emis un mandat european de arestare;
+
+t) în sensul titlului III din prezenta lege, stat membru de executare este statul membru al Uniunii Europene căruia îi este adresat un mandat european de arestare.

@@ -13,3 +13,5 @@ a) printr-o hotărâre definitivă s-a dispus achitarea sau încetarea procesulu
 b) pedeapsa aplicată în cauză, printr-o hotărâre definitivă de condamnare, a fost executată sau a format obiectul unei grațieri sau amnistii, în totalitatea ei ori asupra părții neexecutate.
 
 (2) Dispozițiile alin. (1) nu se aplică dacă asistența este solicitată în scopul revizuirii hotărârii definitive, pentru unul din motivele care justifică promovarea uneia din căile extraordinare de atac prevăzute de Codul de procedură penală al României.
+
+(3) Dispozițiile alin. (1) nu se aplică în cazul în care un tratat internațional la care România este parte conține dispoziții mai favorabile sub aspectul principiului non bis in idem.

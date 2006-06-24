@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 20 - Cheltuieli
 
-(1) Cheltuielile ocazionate de îndeplinirea unei cereri de asistență judiciară în materie penală sunt suportate, de regulă, de statul solicitat.
+(1) Cheltuielile ocazionate de îndeplinirea unei cereri reglementate de prezenta lege sunt suportate, de regulă, de statul solicitat.
 
 (2) Cu toate acestea, sunt în sarcina statului sau a autorității judiciare solicitante:
 
@@ -23,3 +23,5 @@ e) cheltuielile ocazionate de recurgerea la o videoconferință pentru îndeplin
 f) alte cheltuieli considerate drept extraordinare de statul solicitat în funcție de mijloacele umane și tehnologice utilizate pentru îndeplinirea cererii.
 
 (3) Ca urmare a unui acord între autoritățile române solicitate și autoritățile străine solicitante, se poate deroga, în cazuri excepționale, de la dispozițiile alin. (2).
+
+(4) Cheltuielile care revin statului român se suportă de la bugetul de stat și sunt cuprinse, după caz, în bugetul Ministerului Justiției, Ministerului Public și Ministerului Administrației și Internelor.

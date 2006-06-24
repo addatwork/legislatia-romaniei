@@ -12,9 +12,9 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 
 (3) Tranzitul este acordat la cererea statului interesat, formulată și transmisă pe calea prevăzută la art. 38 alin. (1), la care se anexează cel puțin mandatul de arestare preventivă sau mandatul de executare a pedepsei închisorii care a justificat acordarea extradarii.
 
-(4) Cererea de tranzit se transmite de îndată Curții de Apel București, care, în aceeași zi, în complet format din doi judecători ai Secției Penale, se pronunță asupra acesteia prin încheiere dată în camera de consiliu.
+(4) Hotărârea asupra tranzitului este luată de Ministerul Justiției.
 
-(5) Încheierea este definitivă și se comunică imediat Ministerului Justiției, care informează de îndată statul solicitant și Ministerul Administrației și Internelor.
+(5) Ministerul Justiției comunică de îndată hotărârea luată autorității competente a statului solicitant și Ministerului Administrației și Internelor.
 
 (6) În cazul tranzitului aerian, atunci când nu este prevăzută o aterizare pe teritoriul statului român, este suficientă o notificare transmisă de autoritatea competentă a statului solicitant Ministerului Justiției al României. În caz de aterizare forțată, această notificare va produce efectele cererii de arestare provizorie în vederea extrădării, iar statul solicitant va adresa de îndată o cerere formală de tranzit. Dispozițiile alin. (3) se aplică în mod corespunzător.
 

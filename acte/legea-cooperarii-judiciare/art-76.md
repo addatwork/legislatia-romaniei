@@ -1,11 +1,11 @@
 ---
 articol: 76
-titlu: "Extrădarea aparentă"
+titlu: "Reprezentarea statului solicitant în procedura de extradare"
 cale: ["Titlul II", "Capitolul III"]
 ---
 
-# Articolul 76 - Extrădarea aparentă
+# Articolul 76 - Reprezentarea statului solicitant în procedura de extradare
 
-(1) Când cererea de predare este formulată în baza unor acte internaționale speciale, cum sunt statutele tribunalelor penale internaționale, remiterea pentru urmărire și judecată a persoanelor învinuite de săvârșirea unor crime grave se examinează printr-o procedură legală distinctă.
+(1) În procedura de extrădare pasivă, statul solicitant este reprezentat de autoritatea centrală și de Ministerul Public din România. La cererea expresă a statului solicitant, reprezentanți ai acestuia pot participa, cu aprobarea instanței competente, la soluționarea cererii de extrădare.
 
-(2) De asemenea, începând cu data la care România va fi membră a Uniunii Europene, dispozițiile prezentului titlu nu se vor mai aplica în raporturile cu celelalte state membre ale acesteia, fiind înlocuite cu dispozițiile titlului III.
+(2) Dispozițiile alineatului precedent se aplică în mod corespunzător și în cazul procedurii de extradare activa.

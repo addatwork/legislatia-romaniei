@@ -1,9 +1,9 @@
 ---
 articol: 16
-titlu: "Competența internă în domeniul cooperării judiciare internaționale în materie penală"
+titlu: "Competența internă"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 16 - Competența internă în domeniul cooperării judiciare internaționale în materie penală
+# Articolul 16 - Competența internă
 
-Competența autorităților române pentru a formula o cerere de asistență judiciară internațională în materie penală sau a executa o asemenea cerere adresată României este stabilită de dispozițiile titlurilor următoare ale prezentei legi, precum și de alte acte normative pertinente.
+Competența autorităților române pentru a formula o cerere în domeniile reglementate de prezenta lege sau de a executa o asemenea cerere este stabilită de dispozițiile titlurilor următoare ale prezentei legi, precum și de alte acte normative pertinente.

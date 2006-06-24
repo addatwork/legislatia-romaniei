@@ -6,6 +6,6 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 18 - Computarea arestării
 
-(1) Durata arestului efectuat în străinătate în îndeplinirea unei cereri de asistență judiciară internațională în materie penală formulate de autoritățile române în temeiul prezentei legi este luată în calcul în cadrul procedurii penale române și se compută din durata pedepsei aplicate de instanțele române.
+(1) Durata arestului efectuat în străinătate în îndeplinirea unei cereri formulate de autoritățile române în temeiul prezentei legi este luată în calcul în cadrul procedurii penale române și se compută din durata pedepsei aplicate de instanțele române.
 
-(2) Autoritățile române solicitate sunt obligate să comunice autorităților competente ale statului solicitant informațiile necesare computării duratei arestului executat în România, în baza unei cereri de asistență judiciară internațională adresate autorităților judiciare române.
+(2) Autoritățile române solicitate sunt obligate să comunice autorităților competente ale statului solicitant informațiile necesare computării duratei arestului executat în România, în baza unei cereri adresate autorităților judiciare române.

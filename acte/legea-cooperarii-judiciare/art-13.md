@@ -1,10 +1,12 @@
 ---
 articol: 13
-titlu: "Autoritățile centrale române"
+titlu: ""
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 13 - Autoritățile centrale române
+# Articolul 13
+
+Cererile formulate în domeniile reglementate de titlurile II și IV-VII din prezenta lege se transmit prin intermediul următoarelor autorități centrale:
 
 Cererile de asistența judiciară internațională în materie penală vor fi transmise prin intermediul următoarelor autorități centrale:
 

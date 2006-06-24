@@ -6,12 +6,16 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 
 # Articolul 24 - Extrădarea cetățenilor români
 
-Cetățenii români pot fi extrădați din România în baza convențiilor internaționale la care aceasta este parte și pe bază de reciprocitate, numai dacă este îndeplinită cel puțin una din următoarele condiții:
+(1) Cetățenii români pot fi extrădați din România în baza convențiilor internaționale multilaterale la care aceasta este parte și pe bază de reciprocitate, dacă este îndeplinită cel puțin una dintre următoarele condiții:
 
-a) în vederea efectuării urmăririi penale și a judecății, dacă statul solicitant dă asigurări considerate ca suficiente că, în cazul condamnării la o pedeapsă privativă de libertate printr-o hotărâre judecătorească definitivă, persoana extrădată va fi transferată în vederea executării pedepsei în România;
+a) persoana extrădabilă domiciliază pe teritoriul statului solicitant la data formulării cererii de extrădare;
 
-b) persoana extrădabilă domiciliază pe teritoriul statului solicitant la data formulării cererii de extrădare;
+b) persoana extrădabilă are și cetățenia statului solicitant;
 
-c) persoana extrădabilă are și cetățenia statului solicitant;
+c) persoana extrădabilă a comis fapta pe teritoriul sau împotriva unui cetățean al unui stat membru al Uniunii Europene, dacă statul solicitant este membru al Uniunii Europene.
 
-d) persoana extrădabilă a comis fapta pe teritoriul sau împotriva unui cetățean al unui stat membru al Uniunii Europene, dacă statul solicitant este membru al Uniunii Europene.
+(2) În cazul prevăzut la alin. (1) lit. a) și c), atunci când extrădarea se solicită în vederea efectuării urmăririi penale sau a judecății, o condiție suplimentară este ca statul solicitant să dea asigurări considerate ca suficiente că, în cazul condamnării la o pedeapsă privativă de libertate printr-o hotărâre judecătorească definitivă, persoana extrădată va fi transferată în vederea executării pedepsei în România.
+
+(3) Cetățenii români pot fi extrădați în baza dispozițiilor tratatelor bilaterale și pe bază de reciprocitate.
+
+(4) În scopul constatării îndeplinirii condițiilor prevăzute la alin. (1)-(3), Ministerul Justiției poate solicita prezentarea unui act emis de autoritatea competentă a statului solicitant.

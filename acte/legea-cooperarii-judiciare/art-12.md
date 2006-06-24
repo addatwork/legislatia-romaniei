@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 12 - Confidențialitatea
 
-Statul român are obligația de a asigura, pe cât posibil, la cererea statului solicitant, confidențialitatea cererilor de asistență judiciară internațională și a actelor anexate acestora. În cazul în care condiția păstrării confidențialității nu ar putea fi asigurată, statul român va înștiința statul străin, care va decide.
+Statul român are obligația de a asigura, pe cât posibil, la cererea statului solicitant confidențialitatea cererilor care îi sunt adresate în domeniile reglementate de prezenta lege și a actelor anexate acestora. În cazul în care condiția păstrării confidențialității nu ar putea fi asigurată, statul român va înștiința statul străin, care va decide.

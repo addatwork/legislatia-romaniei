@@ -18,4 +18,4 @@ d) persoanele străine citate din străînătate în vederea audierii ca părți
 
 (2) Calitatea de cetățean român sau de refugiat politic în România se apreciază la data rămânerii definitive a hotărârii asupra extrădării. Dacă această calitate este recunoscută între data rămânerii definitive a hotărârii de extrădare și data convenită pentru predare, se va pronunța o nouă hotărâre în cauză.
 
-(3) Extrădarea oricărei alte persoane străine poate fi refuzată sau amânată, dacă predarea acesteia este susceptibilă să aibă consecințe de o gravitate deosebită pentru ea, în special din cauza vârstei sau a stării sale de sănătate. În caz de refuz al extrădării, prevederile art. 25 alin. (1) se aplică în mod corespunzător, iar în caz de amânare a extrădării, prescripția răspunderii penale sau a executării pedepsei se suspendă.
+(3) Abrogat.

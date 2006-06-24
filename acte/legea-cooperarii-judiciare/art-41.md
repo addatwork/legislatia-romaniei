@@ -1,29 +1,11 @@
 ---
 articol: 41
-titlu: "Procedura de extrădare din România"
+titlu: "Concursul de cereri"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 41 - Procedura de extrădare din România
+# Articolul 41 - Concursul de cereri
 
-(1) Extrădarea din România se hotărăște de justiție.
+(1) Dacă extrădarea este cerută de mai multe state fie pentru aceeași faptă, fie pentru fapte diferite, statul român hotărăște, ținând seama de toate împrejurările și, în mod deosebit, de gravitatea și de locul săvârșirii infracțiunilor, de data depunerii cererilor respective, de cetățenia persoanei extrădabile, de existența reciprocității de extrădare în raport cu statul român și de posibilitatea unei extrădări ulterioare către alt stat solicitant.
 
-(2) Procedura de extrădare pasivă are un caracter urgent și se desfășoară și în timpul vacanței judecătorești.
-
-(3) Procedura de extrădare pasivă cuprinde o etapă administrativă și una judiciară.
-
-(4) Etapa administrativă se referă, în esență, la îndeplinirea de către Ministerul Justiției, prin compartimentul de specialitate, a următoarelor activități:
-
-a) primirea cererii de extrădare;
-
-b) examinarea cererii de extrădare și a actelor anexate acesteia din punctul de vedere al regularității internaționale, în condițiile prevăzute la art. 39;
-
-c) transmiterea cererii de extradare și a actelor anexate acesteia procurorului general competent, în condițiile prevăzute la art. 42;
-
-d) restituirea motivată a cererii de extrădare și a actelor anexate acesteia, în cazurile prevăzute la art. 39 alin. (1) lit. a) și b);
-
-e) punerea în executare, în colaborare cu Ministerul Administrației și Internelor, a hotărârii definitive prin care s-a dispus extrădarea;
-
-f) comunicarea către autoritatea centrală a statului solicitant a soluției de respingere a cererii de extrădare sau a cererii de arestare preventivă în vederea extrădării, pronunțată de autoritatea judiciară competentă.
-
-(5) Etapa judiciară este cuprinsă între momentul primirii cererii de extrădare sau a cererii de arestare provizorie în vederea extrădării de către procurorul general competent și momentul rămânerii definitive a hotărârii judecătorești asupra cererii de extrădare.
+(2) Despre existența concursului de cereri Ministerul Justiției va înștiința de urgență autoritățile competente ale statelor solicitante.

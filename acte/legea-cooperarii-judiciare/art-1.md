@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 1 - Domeniul de aplicare
 
-Prezenta lege se aplică următoarelor forme de cooperare judiciară internațională în materie penală:
+(1) Prezenta lege se aplică următoarelor forme de cooperare judiciară internațională în materie penală:
 
 a) extrădarea;
 
@@ -14,14 +14,12 @@ b) predarea în baza unui mandat european de arestare;
 
 c) transferul de proceduri în materie penală;
 
-d) recunoașterea și executarea hotărârilor în materie penală;
+d) recunoașterea și executarea hotărârilor;
 
 e) transferarea persoanelor condamnate;
 
-f) comisiile rogatorii;
+f) asistența judiciară în materie penală;
 
-g) înfățișarea martorilor, experților și a persoanelor urmărite;
+g) alte forme de cooperare judiciară internațională în materie penală.
 
-h) notificarea actelor de procedură care se întocmesc ori se depun într-un proces penal;
-
-i) cazierul judiciar.
+(2) Prezenta lege nu se aplică modalităților specifice de cooperare polițienească internațională, dacă, potrivit legii, acestea nu se află sub control judiciar.

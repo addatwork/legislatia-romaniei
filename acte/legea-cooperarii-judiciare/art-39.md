@@ -1,17 +1,27 @@
 ---
 articol: 39
-titlu: "Examenul de regularitate internațională"
+titlu: "Procedura extrădării pasive"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 39 - Examenul de regularitate internațională
+# Articolul 39 - Procedura extrădării pasive
 
-(1) Direcția de specialitate a Ministerului Justiției va face de urgență un examen de regularitate internațională al cererii de extrădare, spre a constata îndeosebi dacă:
+(1) Extrădarea din România se hotărăște de justiție.
 
-a) între România și statul solicitant există norme convenționale ori o înțelegere privind declarația de reciprocitate pentru extrădare;
+(2) Procedura de extrădare pasivă are un caracter urgent și se desfășoară și în timpul vacanței judecătorești.
 
-b) există vreun alt impediment dirimant în angajarea procedurii, cum ar fi existența unuia din cazurile de refuz al asistenței judiciare prevăzute la art. 3 sau neidentificarea pe teritoriul României ori decesul persoanei extrădabile;
+(3) Rolul Ministerului Justiției constă în îndeplinirea atribuțiilor care îi sunt conferite, în calitate de autoritate centrală, prin lege și tratatele internaționale la care România este parte.
 
-c) cererea și actele privitoare la extrădare în vederea judecății sau pentru executarea pedepsei sunt însoțite de traduceri, conform prevederilor art. 17.
+(4) În exercitarea atribuțiilor de autoritate centrală, Ministerul Justiției, prin direcția de specialitate, îndeplinește, cu precădere, următoarele activități:
 
-(2) În cazul neîndeplinirii condiției prevăzute la alin. (1) lit. a), precum și în cazul prevăzut la lit. b) a alin. (1), Ministerul Justiției restituie cererea și actele anexe, explicând motivele. În situația în care cererea de extrădare și documentele anexe nu sunt însoțite de traduceri în limba română, urmează ca parchetul competent să ia măsuri pentru efectuarea unei traduceri cât mai urgente.
+a) primirea cererii de extrădare;
+
+b) examinarea cererii de extradare și a actelor anexate acesteia din punctul de vedere al regularitatii internaționale, în condițiile prevăzute la art. 40;
+
+c) transmiterea cererii de extradare și a actelor anexate acesteia procurorului general competent, în condițiile prevăzute la art. 42;
+
+d) restituirea motivata a cererii de extradare și a actelor anexate acesteia, în cazurile prevăzute la art. 40 alin. (4);
+
+e) punerea în executare, în colaborare cu Ministerul Administrației și Internelor, a hotărârii definitive prin care s-a dispus extrădarea;
+
+f) comunicarea către autoritatea centrală a statului solicitant a soluției date cererii de extrădare sau a cererii de arestare provizorie în vederea extrădării, pronunțată de autoritatea judiciară competentă.

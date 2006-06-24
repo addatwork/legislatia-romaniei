@@ -16,4 +16,4 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (5) Dosarul cauzei se restituie curții de apel în cel mult trei zile de la soluționarea recursului.
 
-(6) Hotărârea definitivă asupra extrădării se comunică procurorului general de pe lângă curtea de apel care a judecat cauza în primă instanță, care o remite, de îndată, ministrului justiției/compartimentului de specialitate din Ministerul Justiției.
+(6) Hotărârea definitivă asupra extrădării se comunică procurorului general al parchetului de pe lângă curtea de apel care a judecat cauza în primă instanță și direcției de specialitate din Ministerul Justiției.

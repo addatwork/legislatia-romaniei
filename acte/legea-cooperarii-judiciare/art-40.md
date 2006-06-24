@@ -1,11 +1,25 @@
 ---
 articol: 40
-titlu: "Concursul de cereri"
+titlu: "Examenul de regularitate internațională"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 40 - Concursul de cereri
+# Articolul 40 - Examenul de regularitate internațională
 
-(1) Dacă extrădarea este cerută de mai multe state fie pentru aceeași faptă, fie pentru fapte diferite, statul român hotărăște, ținând seama de toate împrejurările și, în mod deosebit, de gravitatea și de locul săvârșirii infracțiunilor, de datele depunerii cererilor respective, de naționalitatea persoanei reclamate, de existența reciprocității de extrădare în raport cu statul român și de posibilitatea unei extrădări ulterioare către alt stat solicitant.
+(1) Examenul de regularitate internațională are ca scop verificarea conformității cererii de extrădare și a actelor anexate acesteia cu dispozițiile tratatelor internaționale aplicabile, inclusiv cu declarațiile formulate de România în baza dispozițiilor unor convenții multilaterale.
 
-(2) Despre existența concursului de cereri, Ministerul Justiției va înștiința de urgență autoritățile competente ale statelor solicitante.
+(2) Ministerul Justiției, prin direcția de specialitate, efectuează, în termen de 3 zile lucrătoare de la data primirii cererii, examenul de regularitate internațională prevăzut la alin. (1), spre a constata dacă:
+
+a) între România și statul solicitant există norme convenționale ori reciprocitate pentru extrădare;
+
+b) la cererea de extrădare sunt anexate actele prevăzute de tratatul internațional aplicabil;
+
+c) cererea și actele anexate acesteia sunt însoțite de traduceri, conform prevederilor art. 17;
+
+d) există una dintre limitele acordării cooperării judiciare prevăzute la art. 3.
+
+(3) De asemenea, în cadrul examenului de regularitate internațională, Ministerul Justiției verifică existența reciprocității în privința extrădării propriilor cetățeni, în cazul în care se solicită extrădarea unui cetățean român.
+
+(4) În cazul în care constată neîndeplinirea condițiilor de regularitate internațională menționate la alin. (2) lit. a) și b) și la alin. (3), precum și în cazul în care se constată existența situației prevăzute la alin. (2) lit. d), Ministerul Justiției restituie cererea și actele anexe, explicând motivele. În situația în care cererea de extrădare și documentele anexe nu sunt însoțite de traduceri în limba română, urmează ca parchetul competent să ia măsuri pentru efectuarea unei traduceri cât mai urgente.
+
+(5) În cazul cererilor de arestare provizorie în vederea extrădării, examenul de regularitate internațională se efectuează în termen de 24 de ore de la primirea cererii.

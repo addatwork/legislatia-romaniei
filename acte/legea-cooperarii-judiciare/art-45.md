@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (2) După identificare, procurorul general competent sesizează de îndată curtea de apel competentă, pentru a aprecia asupra luării măsurii arestării provizorii în vederea extrădării a persoanei extrădabile și continuarea procedurii judiciare de soluționare a cererii de extrădare.
 
-(3) Arestarea provizorie în vederea extrădării se dispune și este prelungită de același complet învestit cu soluționarea cererii de extrădare, printr-o încheiere dată în camera de consiliu și care nu poate fi atacată cu recurs decât împreună cu hotărârea pronunțată asupra cererii de extrădare.
+(3) Arestarea provizorie în vederea extradarii se dispune și este prelungită de același complet învestit cu soluționarea cererii de extradare, printr-o încheiere dată în camera de consiliu. Încheierea poate fi atacată separat cu recurs, în termen de 24 de ore de la pronunțare. Dosarul va fi înaintat instanței de recurs în termen de 24 de ore, iar recursul se judecă în 24 de ore. Recursul declarat împotriva încheierii prin care s-a dispus arestarea nu este suspensiv de executare.
 
 (4) Persoana extrădabilă cu privire la care s-a luat măsura arestării provizorii va fi depusă în arestul poliției.
 

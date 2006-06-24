@@ -1,12 +1,16 @@
 {
   "cod": "legea-cooperarii-judiciare",
   "titlu": "Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004)",
-  "in_vigoare_din": "2004-08-30",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2006-06-24",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 594 din 1 iulie 2004",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/53158",
-  "articole": 157,
+  "act_modificator": {
+    "titlu": "Legea nr. 224/2006",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 534 din 21 iunie 2006",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/72813"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/73127",
+  "articole": 164,
   "anexe": 1,
   "cuprins": [
     {
