@@ -8,4 +8,4 @@ cale: ["Capitolul IV", "Secțiunea a 2-a"]
 
 (1) Pentru judecarea în prima instanța a infracțiunilor prevăzute în prezenta lege, se constituie complete specializate.
 
-(2) La judecătorii, tribunale și curțile de apel, completele specializate sunt formate din 2 judecători.
+(2) Abrogat.
