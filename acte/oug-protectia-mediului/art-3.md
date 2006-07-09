@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 Principiile și elementele strategice ce stau la baza prezentei ordonanțe de urgență sunt:
 
-a) principiul integrării politicii de mediu în celelalte politici sectoriale;
+a) principiul integrării cerințelor de mediu în celelalte politici sectoriale;
 
 b) principiul precauției în luarea deciziei;
 

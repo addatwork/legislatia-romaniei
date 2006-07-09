@@ -6,7 +6,7 @@ cale: ["Capitolul XV"]
 
 # Articolul 96
 
-(1) Constituie contravenții și se sancționează cu amendă de la 6500 lei (RON) la 7000 lei (RON) pentru persoane fizice, și de la 25000 lei (RON) la 30000 lei (RON) pentru persoane juridice, încălcarea următoarelor prevederi legale:
+(1) Constituie contravenții și se sancționează cu amendă de la 3.000 lei (RON) la 6.000 lei (RON), pentru persoane fizice, și de la 25.000 lei (RON) la 50.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
 
 1. obligațiile persoanelor juridice de a realiza sisteme de automonitorizare și de a raporta autorității publice teritoriale de protecție a mediului rezultatele automonitorizării și/sau alte date solicitate, precum și accidentele și incidentele care pot conduce la pericole de accidente;
 
@@ -30,7 +30,7 @@ cale: ["Capitolul XV"]
 
 11. obligațiile deținătorilor cu orice titlu ai suprafețelor de teren de a proteja flora și fauna sălbatică existente pe acestea, în sensul menținerii echilibrului ecologic și conservării biodiversității, precum și exploatării durabile a resurselor în baza prevederilor legale în vigoare, pentru a nu crea prejudicii mediului înconjurător și sănătății umane;
 
-12. obligațiile autorităților administrației publice locale, precum și ale persoanelor fizice și juridice, după caz, să adopte și/sau să aplice măsuri obligatorii cu privire la întreținerea și înfrumusețarea clădirilor, a curților și împrejurimilor acestora, a spațiilor verzi din curți și dintre clădiri, a arborilor și arbuștilor decorativi;
+12. obligațiile autorităților administrației publice locale, precum și ale persoanelor fizice și juridice, după caz, de a adopta și/sau aplica măsuri obligatorii cu privire la întreținerea și înfrumusețarea clădirilor, a curților și împrejurimilor acestora, a spațiilor verzi din curți și dintre clădiri, a arborilor și arbuștilor decorativi, în conformitate cu planurile de urbanism;
 
 13. obligațiile autorităților administrației publice locale, precum și ale persoanelor juridice, după caz, să prevadă la elaborarea planurilor de urbanism și amenajarea teritoriului, măsuri de menținere și ameliorare a fondului peisagistic natural și antropic al fiecărei zone și localități, condiții de refacere peisagistică și ecologică a zonelor deteriorate și măsuri de dezvoltare a spațiilor verzi, de protecție sanitară a captărilor de apă potabilă și lucrări de apărare împotriva inundațiilor;
 
@@ -38,9 +38,7 @@ cale: ["Capitolul XV"]
 
 15. obligația autorităților administrației publice locale, precum și a persoanelor fizice și juridice, după caz, de a nu degrada mediul prin depozitări necontrolate de deșeuri de orice fel;
 
-16. obligația desfășurării pe suprafața ariilor naturale protejate și în vecinătatea acestora numai a acelor activități conforme prevederilor planurilor de management și regulamentelor ariilor naturale protejate;
-
-17. obligația obținerii acordurilor aferente ariei naturale protejate;
+16. obligația desfășurării pe suprafața ariilor naturale protejate numai a acelor activități conforme prevederilor planurilor de management și regulamentelor ariilor naturale protejate;
 
 18. obligația de a nu distruge sau degrada panourile informative și indicatoare, construcțiile, împrejmuirile, barierele, plăcile, stâlpii, semnele de marcaj sau orice alte amenajări de teritoriul ariilor naturale protejate, din inventarul ariilor naturale protejate;
 
@@ -58,11 +56,13 @@ cale: ["Capitolul XV"]
 
 25. obligația de a permite accesul în aria protejată a administratorilor sau custozilor precum și a împuterniciților acestora pe terenurile deținute cu orice titlu.
 
-(2) Constituie contravenții și se sancționează cu amendă de la 10000 lei (RON) la 15000 lei (RON) pentru persoane fizice, și de la 35000 lei (RON) la 40000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
+26. obligația persoanelor fizice de a nu deversa în apele de suprafață sau subterane ape uzate, fecaloid menajere;
 
-1. obligația persoanelor juridice de solicitare și obținere a actelor de reglementare conform prevederilor legale, precum și a acordului de import/export și a autorizațiilor privind organismele modificate genetic, conform prevederilor legale;
+27. cultivarea fără autorizare a plantelor superioare modificate genetic.
 
-2. obligația efectuării bilanțului de mediu, în procedura de obținere a autorizației de mediu și, respectiv, a efectuării raportului de amplasament în procedura de obținere a autorizației integrate de mediu, conform deciziei autorității competente pentru protecția mediului;
+(2) Constituie contravenții și se sancționează cu amendă de la 5.000 lei (RON) la 10.000 lei (RON), pentru persoane fizice, și de la 30.000 lei (RON) la 60.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
+
+1. obligația persoanelor fizice și juridice de solicitare și obținere a actelor de reglementare conform prevederilor legale, precum și a acordului de import/export și a autorizațiilor privind organismele modificate genetic, conform prevederilor legale, în termenele stabilite de autoritate;
 
 3. obligațiile autorităților administrației publice locale privind îmbunătățirea microclimatului urban, prin amenajarea și întreținerea izvoarelor și a luciilor de apă din interiorul localităților și din zonele limitrofe acestora, de a înfrumuseța și proteja peisajul, de a menține curățenia localităților;
 
@@ -76,7 +76,7 @@ cale: ["Capitolul XV"]
 
 8. obligațiile autorităților administrației publice locale de a supraveghea operatorii economici din subordine pentru prevenirea eliminării accidentale de poluanți sau depozitării necontrolate de deșeuri și de a dezvolta sisteme de colectare a deșeurilor refolosibile;
 
-9. obligațiile autorităților administrației publice locale de a avea servicii specializate pentru protecția mediului și de a colabora în acest scop cu autoritățile pentru protecția mediului;
+9. obligațiile autorităților administrației publice locale de a avea personal specializat pentru protecția mediului și de a colabora în acest scop cu autoritățile pentru protecția mediului;
 
 10. obligațiile autorităților administrației publice locale de a asigura, prin serviciile publice și operatorii economici responsabili, salubrizarea stradală, a spațiilor verzi, piețelor și parcurilor publice, și întreținerea acestora;
 
@@ -91,8 +91,6 @@ cale: ["Capitolul XV"]
 15. obligațiile persoanelor fizice și juridice de a livra, manipula, transporta și de comercializa îngrășămintele chimice și produsele de protecție a plantelor ambalate cu inscripții de identificare, avertizare, prescripții de siguranță și folosire, în condiții în care să nu provoace contaminarea mijloacelor de transport și a mediului;
 
 16. obligațiile persoanelor juridice de a stoca temporar îngrășămintele chimice și produsele de protecție a plantelor numai ambalate și în locuri unde s-au prevăzut toate măsurile de securitate;
-
-17. obligația persoanelor fizice și juridice de a nu cultiva sau testa, după caz, plantele superioare modificate genetic, la o distanță mai mică de 15 km față de limita ariilor naturale protejate;
 
 18. obligațiile persoanelor fizice și juridice de a nu folosi îngrășămintele chimice și produsele de protecție a plantelor în zonele sau pe suprafețele unde sunt instituite măsuri speciale de protecție;
 
@@ -112,7 +110,7 @@ cale: ["Capitolul XV"]
 
 26. desfășurarea de activități de recoltare, capturare și/sau de achiziție și comercializare pe piața internă a plantelor și animalelor din flora și fauna sălbatică, terestră și acvatică, sau a unor părți ori produse ale acestora, în stare vie, proaspătă ori semiprelucrată, de persoane fizice sau juridice neautorizate de autoritățile publice teritoriale pentru protecția mediului;
 
-27. obligațiile persoanelor fizice și juridice care prospectează, explorează sau exploatează resursele naturale de a remedia zonele în care solul, subsolul și ecosistemele terestre au fost afectate;
+27. obligațiile persoanelor fizice și juridice, care prospectează, explorează sau exploatează resursele naturale, de a remedia zonele în care solul, subsolul și ecosistemele terestre au fost afectate;
 
 28. obligațiile persoanelor fizice și juridice de a executa în termen toate lucrările de asigurare a migrării faunei acvatice și de ameliorare a calității apei prevăzute în actele de reglementare;
 
@@ -122,15 +120,15 @@ cale: ["Capitolul XV"]
 
 31. obligațiile persoanelor juridice de a amenaja porturile cu instalații de colectare, prelucrare, reciclare sau neutralizare a deșeurilor petroliere, menajere sau de altă natură, stocate pe navele fluviale și maritime, și de a constitui echipe de intervenție în caz de poluare accidentală a apelor și a zonelor de coastă;
 
-32. obligația persoanelor fizice și juridice să nu spele obiecte, produse, ambalaje, materiale care pot produce poluarea apelor de suprafață;
+32. obligația persoanelor fizice și juridice de a nu produce poluarea apelor de suprafață prin spălarea de obiecte, produse, ambalaje, materiale;
 
-33. obligația persoanelor fizice și juridice să nu deverseze în apele de suprafață sau subterane ape uzate, fecaloid menajere, substanțe petroliere sau periculoase, ape care conțin substanțe periculoase;
+33. obligația persoanelor juridice de a nu deversa în apele de suprafață sau subterane ape uzate, fecaloid menajere;
 
 34. obligațiile persoanelor fizice și juridice de a nu arunca și de a nu depozita pe maluri, în albiile râurilor, apele de suprafața și în zonele umede deșeuri de orice fel;
 
 35. obligația persoanelor fizice și juridice de a nu introduce în apele de suprafață și în zonele umede substanțe explozive, tensiune electrică, narcotice sau alte substanțe periculoase,
 
-(3) Constituie contravenții și se sancționează cu amendă de la 25000 lei (RON) la 30000 lei (RON) pentru persoane fizice și de la 75000 lei (RON) la 80000 lei (RON) pentru persoane juridice, încălcarea următoarelor prevederi legale:
+(3) Constituie contravenții și se sancționează cu amendă de la 7.500 lei (RON) la 15.000 lei (RON), pentru persoane fizice, și de la 50.000 lei (RON) la 100.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
 
 1. obligația persoanelor fizice de a funcționa cu respectarea prevederilor autorizației de mediu și a persoanelor juridice de a funcționa cu respectarea prevederilor autorizației/autorizației integrate de mediu pentru activitățile care fac obiectul procedurilor de reglementare din punct de vedere al protecției mediului;
 
@@ -138,7 +136,7 @@ cale: ["Capitolul XV"]
 
 3. obligația persoanelor fizice și juridice de a obține acordul structurii de administrare a ariei naturale protejate sau al custodelui, după caz, și al Comisiei de Ocrotire a Monumentelor Naturii din cadrul Academiei Române, pentru amplasarea proiectelor și/sau desfășurarea oricărei activități susceptibile să genereze un impact negativ asupra ariilor naturale protejate;
 
-4. obligațiile persoanelor fizice și juridice de a diminua, modifica sau înceta activitățile generatoare de poluare la cererea autorităților pentru protecția mediului;
+4. obligațiile persoanelor fizice și juridice de a diminua, modifica sau înceta activitățile generatoare de poluare la cererea motivată a autorităților pentru protecția mediului;
 
 5. obligațiile persoanelor fizice și juridice de a asista persoanele împuternicite cu activități de verificare, inspecție și control, punându-le la dispoziție evidența măsurătorilor proprii și toate celelalte documente relevante;
 
@@ -148,7 +146,7 @@ cale: ["Capitolul XV"]
 
 8. obligațiile persoanelor fizice și juridice de a asigura accesul persoanelor împuternicite la instalațiile tehnologice generatoare de impact asupra mediului, la echipamentele și instalațiile de depoluare a mediului, precum și în spațiile sau în zonele potențial generatoare de impact asupra mediului;
 
-9. obligațiile persoanelor fizice și juridice de a realiza în totalitate și la termen măsurile impuse de persoanele împuternicite cu verificarea, inspecția și controlul în domeniul protecției mediului;
+9. obligațiile persoanelor fizice și juridice de a realiza în totalitate și la termen măsurile impuse, în conformitate cu actele de reglementare și prevederile legale, de persoanele împuternicite cu verificarea, inspecția și controlul în domeniul protecției mediului;
 
 10. obligațiile persoanelor juridice de a acoperi costurile măsurilor necesare pentru prevenirea și/sau reducerea consecințelor efectelor adverse ale activităților cu organisme modificate genetic;
 
@@ -159,5 +157,7 @@ cale: ["Capitolul XV"]
 13. obligațiile persoanelor fizice și juridice de a îmbunătăți performanțele tehnologice în scopul reducerii emisiilor și de a nu pune în exploatare instalațiile ale căror emisii depășesc limitele stabilite prin actele de reglementare;
 
 14. obligațiile persoanelor fizice și juridice de a suporta costul pentru repararea unui prejudiciu și de a înlătura urmările produse de acesta, restabilind condițiile anterioare producerii prejudiciului, potrivit principiului "poluatorul plătește".
+
+15. obligația persoanelor fizice și juridice să nu deverseze în apele de suprafață sau subterane ape uzate, substanțe petroliere sau periculoase, ape care conțin substanțe periculoase.
 
 (4) Amenzile aplicate în temeiul unei legi, ordonanțe de urgență, ordonanțe sau hotărâri ale Guvernului din domeniul protecției mediului și gospodăririi apelor se fac 100% venit la bugetul de stat, din care o cotă de 25%, aferentă fondului de stimulare a personalului, se virează de către unitățile Trezoreriei Statului în contul autorității din care face parte agentul constatator, pe baza situațiilor financiare lunare întocmite și prezentate de către autoritățile competente pentru protecția mediului, în termen de cinci zile lucrătoare de la primirea acestora, și este evidențiată într-un cont distinct care se gestionează în regim extrabugetar.

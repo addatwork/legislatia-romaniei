@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 4
 
-Modalitățile de implementare a principiilor și a obiectivelor strategice sunt:
+Modalitățile de implementare a principiilor și a elementelor strategice sunt:
 
 a) prevenirea și controlul integrat al poluării prin utilizarea celor mai bune tehnici disponibile pentru activitățile cu impact semnificativ asupra mediului;
 

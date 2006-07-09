@@ -8,15 +8,15 @@ cale: ["Capitolul VIII"]
 
 (1) Respectarea prevederilor din regulamentele și planurile de management ale ariilor naturale protejate, aprobate conform prevederilor legale, este obligatorie.
 
-(2) În ariile naturale protejate și în vecinătatea acestora este interzisă:
+(2) În ariile naturale protejate sunt interzise:
 
-a) desfășurarea programelor, proiectelor și activităților care contravin planurilor de management sau regulamentelor ariilor naturale protejate sau care sunt susceptibile să genereze un impact asupra acestora;
+a) desfășurarea programelor, proiectelor și activităților care contravin planurilor de management sau regulamentelor ariilor naturale protejate;
 
-b) schimbarea destinației terenurilor;
+b) schimbarea destinației terenurilor fără aprobarea structurilor de administrare;
 
-c) pășunatul și amplasarea de stâne și locuri de târlire;
+c) pășunatul și amplasarea de stâne și locuri de târlire fără aprobarea structurilor de administrare;
 
-d) activități comerciale de tip comerț ambulant.
+d) activități comerciale de tip comerț ambulant, fără aprobarea structurilor de administrare.
 
 (3) Pe teritoriul ariilor naturale protejate, pe lângă interdicțiile prevăzute în planurile de management și regulamente, sunt interzise:
 
@@ -26,7 +26,7 @@ b) aprinderea și folosirea focului deschis în afară vetrelor special amenajat
 
 c) abandonarea deșeurilor în afară locurilor special amenajate și semnalizate pentru colectare dacă există;
 
-d) accesul pe suprafața ariilor naturale protejate și practicarea de sporturi în afara drumurilor permise accesului public cu mijloace motorizate care utilizează carburanți fosili;
+d) accesul cu mijloace motorizate care utilizează carburanți fosili pe suprafața ariilor naturale protejate, în scopul practicării de sporturi, în afară drumurilor permise accesului public și a terenurilor special amenajate;
 
 e) exploatarea oricăror resurse minerale neregenerabile din parcurile naționale, rezervațiile naturale, rezervațiile științifice, monumentele naturii și din zonele de conservare specială ale parcurilor naturale. În parcurile naturale în afară zonelor de conservare specială, exploatarea oricăror resurse minerale neregenerabile este permisă numai dacă acest lucru este prevăzut în mod explicit în planurile de management și regulamentele acestora.
 

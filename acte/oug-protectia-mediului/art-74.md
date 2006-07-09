@@ -14,6 +14,8 @@ a) un reprezentant al autorității publice centrale pentru protecția mediului;
 
 b) un reprezentant al Agenției Naționale pentru Protecția Mediului;
 
+b^1) un reprezentant al Agenției Naționale pentru Ariile Naturale Protejate și Conservarea Biodiversității;
+
 c) un reprezentant al agenției regionale pentru protecția mediului;
 
 d) un reprezentant al agențiilor județene pentru protecția mediului din regiunea respectivă, desemnat de către Agenția Națională pentru Protecția Mediului;
@@ -37,6 +39,8 @@ l) un reprezentant al operatorilor din regiunea respectivă, desemnat de agenți
 m) un reprezentant al autorității publice centrale în domeniul transporturilor, construcțiilor și turismului;
 
 n) un reprezentant ales de organizațiile neguvernamentale cu sediul în regiunea respectivă.
+
+o) un primar de municipiu reședință de județ, nominalizat de primării celorlalte municipii reședință de județ din regiunea respectivă.
 
 (3) Reprezentanții autorităților publice sunt desemnați de conducătorii autorităților respective.
 

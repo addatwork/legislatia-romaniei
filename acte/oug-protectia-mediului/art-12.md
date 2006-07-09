@@ -14,7 +14,7 @@ cale: ["Capitolul II"]
 
 (4) Procedura de realizare a bilanțului de mediu este stabilită prin ordin al conducătorului autorității publice centrale pentru protecția mediului.
 
-(5) Autoritatea competentă pentru protecția mediului negociază cu titularul activității programul pentru conformare, pe baza concluziilor și recomandărilor bilanțului de mediu.
+(5) Autoritatea competentă pentru protecția mediului stabilește cu titularul activității programul pentru conformare, pe baza concluziilor și recomandărilor bilanțului de mediu.
 
 (6) Este obligatorie îndeplinirea măsurilor cuprinse în programul pentru conformare la termenele stabilite.
 

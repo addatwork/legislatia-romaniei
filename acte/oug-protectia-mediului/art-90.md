@@ -14,7 +14,7 @@ b) urmăresc respectarea legislației de protecția mediului de către operatori
 
 c) adoptă programe și proiecte pentru dezvoltarea infrastructurii localităților, cu respectarea prevederilor prezentei ordonanțe de urgență;
 
-d) organizează structuri proprii pentru protecția mediului, colaborează cu autoritățile competente pentru protecția mediului și le informează asupra activității desfășurate;
+d) să aibă personal specializat pentru protecția mediului și să colaboreze în acest scop cu autoritățile pentru protecția mediului;
 
 e) promovează o atitudine corespunzătoare a comunităților locale în legătură cu importanța protecției mediului;
 
@@ -24,4 +24,4 @@ g) conservă și protejează spațiile verzi urbane și/sau rurale, astfel înc�
 
 h) supraveghează operatorii economici din subordine pentru prevenirea eliminării accidentale de poluanți sau depozitării necontrolate de deșeuri și dezvoltarea sistemelor de colectare a deșeurilor refolosibile;
 
-i) organizează servicii specializate pentru protecția mediului și colaborează, în acest scop, cu autoritățile pentru protecția mediului.
+i) abrogată.

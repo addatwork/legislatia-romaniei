@@ -14,7 +14,7 @@ b) inițiază proiecte de acte normative privind volumul de masă lemnoasă ce s
 
 c) asigură autorizarea cultivatorilor de plante superioare modificate genetic;
 
-d) aprobă locațiile și suprafețele în care urmează să fie cultivate plante superioare modificate genetic, în vederea autorizării de către autoritatea publică centrală pentru protecția mediului;
+d) aprobă locațiile și suprafețele pe care urmează să fie cultivate plante superioare modificate genetic, în vederea autorizării de către autoritatea publică centrală pentru protecția mediului;
 
 e) colaborează cu autoritatea centrală pentru protecția mediului în autorizarea și controlul activităților prevăzute la art. 39;
 

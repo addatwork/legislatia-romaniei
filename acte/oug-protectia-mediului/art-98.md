@@ -6,13 +6,13 @@ cale: ["Capitolul XV"]
 
 # Articolul 98
 
-(1) Constituie infracțiuni și se pedepsesc cu închisoare de la 3 luni la 1 an sau cu amendă penală de la 55000 lei (RON) la 60000 lei (RON), următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
+(1) Constituie infracțiuni și se pedepsesc cu închisoare de la 3 luni la un an sau cu amendă penală de la 30.000 lei (RON) la 60.000 lei (RON) următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
 1. arderea miriștilor, stufului, tufărișurilor și vegetației ierboase din ariile protejate și de pe terenurile supuse refacerii ecologice;
 
 2. poluarea accidentală datorită nesupravegherii executării lucrărilor noi, funcționării instalațiilor, echipamentelor tehnologice și de tratare și neutralizare, menționate în prevederile acordului de mediu și/sau autorizației/autorizației integrate de mediu.
 
-(2) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani sau cu amendă penală de la 65000 lei (RON) la 70000 lei (RON), următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
+(2) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani sau cu amendă penală de la 50.000 lei (RON) la 100.000 lei (RON) următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
 1. poluarea prin evacuarea, cu știință, în apă, în atmosferă sau pe sol a unor deșeuri sau substanțe periculoase;
 
@@ -41,8 +41,6 @@ cale: ["Capitolul XV"]
 13. producerea, livrarea și utilizarea îngrășămintelor chimice și a produselor de protecție a plantelor neautorizate;
 
 14. desfășurarea de către persoanele juridice de activități cu organisme modificate genetic sau produse ale acestora, fără a solicita și obține acordul de import/export și/sau autorizațiile prevăzute de reglementările specifice;
-
-15. cultivarea plantelor superioare modificate genetic de către persoanele fizice și juridice tară autorizație din partea autorității publice competente pentru agricultura și fără contract cu titularii autorizațiilor de introducere deliberata în mediu și pe piața a organismelor modificate genetic.
 
 (3) Constituie infracțiuni și se pedepsesc cu închisoare de la 1 la 5 ani, următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 

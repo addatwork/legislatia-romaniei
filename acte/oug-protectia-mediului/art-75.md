@@ -34,7 +34,7 @@ l) numește comisii de experți pentru evaluarea prejudiciului adus mediului pri
 
 m) asigură, contra cost, consultarea organismelor științifice și a experților interni și externi, după caz;
 
-n) elaborează și implementează programe și elaborează materiale educative privind importanța protecției mediului;
+n) elaborează și implementează programe și elaborează materiale educative privind protecția mediului;
 
 o) urmărește, în sfera sa de competență, respectarea obligațiilor asumate prin convențiile internaționale la care România este parte;
 
@@ -48,7 +48,7 @@ s) colaborează cu autoritățile publice și alte persoane juridice, în scopul
 
 t) pune la dispoziție publicului date privind starea mediului, programele și politica de protecție a mediului;
 
-ț) se consultă periodic cu reprezentanții organizațiilor neguvernamentale și cu alți reprezentanți ai societății civile pentru stabilirea strategiei protecției mediului;
+ț) se consultă cel puțin o dată pe an cu reprezentanții organizațiilor neguvernamentale și cu alți reprezentanți ai societății civile pentru stabilirea strategiei protecției mediului;
 
 u) identifică, în colaborare cu Ministerul Finanțelor Publice, noi instrumente financiare care favorizează protecția și îmbunătățirea calității elementelor de mediu;
 
@@ -58,4 +58,6 @@ w) colaborează cu autoritățile publice de protecție civilă pentru elaborare
 
 x) elaborează Programul Operațional Sectorial Mediu având responsabilitatea managementului, implementării și gestionării asistenței financiare alocate acestui program;
 
-y) declară, cu informarea Guvernului, în situații speciale constatate pe baza datelor obținute din supravegherea mediului, zone de risc înalt de poluare în anumite regiuni ale țării și elaborează, împreună cu alte autorități publice centrale și locale, programe speciale pentru înlăturarea riscului survenit în aceste zone. După eliminarea factorilor de risc înalt de poluare, pe baza noilor date rezultate din supravegherea evoluției stării mediului, zona respectivă este declarată reintrată în normalitate.
+y) propune, în situații speciale constatate pe baza datelor obținute din supravegherea mediului, declararea prin hotărâre a Guvernului de zone de risc înalt de poluare în anumite regiuni ale țării și elaborează, împreună cu alte autorități publice centrale și locale, programe speciale pentru înlăturarea riscului survenit în aceste zone, care se aprobă prin hotărâre a Guvernului. După eliminarea factorilor de risc înalt de poluare, pe baza noilor date rezultate din supravegherea evoluției stării mediului, zona respectivă este declarată reintrată în normalitate;
+
+z) autorizarea laboratoarelor pentru controlul calității mediului.

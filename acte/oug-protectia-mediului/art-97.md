@@ -6,9 +6,15 @@ cale: ["Capitolul XV"]
 
 # Articolul 97
 
-(1) Constatarea contravențiilor și aplicarea amenzilor prevăzute la art. 96 se realizează de comisari și persoane împuternicite din cadrul Gărzii Naționale de Mediu, Comisiei Naționale pentru Controlul Activităților Nucleare, cadre de poliție, jandarmi și personalul Ministerului Apărării Naționale, împuternicit în domeniile sale de activitate, conform atribuțiilor stabilite prin lege.
+(1) Constatarea contravențiilor și aplicarea sancțiunilor prevăzute la art. 96 se realizează de:
 
-(2) Constatarea contravențiilor prevăzute la art. 96 se realizează și de personalul structurilor de administrare și custozii ariilor naturale protejate, numai pe teritoriul ariei naturale protejate administrate.
+a) comisari și persoane împuternicite din cadrul Gărzii Naționale de Mediu și Administrației Rezervației Biosferei „Delta Dunării”;
+
+b) autoritățile administrației publice locale și personalul împuternicit al acestora;
+
+c) Comisia Națională pentru Controlul Activităților Nucleare, Ministerul Apărării Naționale și Ministerul Administrației și Internelor prin personalul împuternicit, în domeniile lor de activitate, conform atribuțiilor stabilite prin lege.
+
+(2) Constatarea contravențiilor și aplicarea sancțiunilor prevăzute la art. 96 se realizează și de personalul structurilor de administrare și custozii ariilor naturale protejate, numai pe teritoriul ariei naturale protejate administrate.
 
 (3) Dispozițiile art. 96 referitoare la contravenții se completează cu prevederile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
 
