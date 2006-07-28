@@ -10,7 +10,7 @@ cale: ["Capitolul III"]
 
 (2) Amenzile care se cuvin bugetului de stat pot fi achitate la Casa de Economii și Consemnațiuni - C.E.C. S.A. sau la unitățile Trezoreriei Statului, iar amenzile cuvenite bugetelor locale se achită la Casa de Economii și Consemnațiuni - C.E.C. - S.A. sau la casieriile autorităților administrației publice locale ori ale altor instituții publice abilitate să administreze veniturile bugetelor locale, indiferent de localitatea pe a cărei rază acestea funcționează, de cetățenia, domiciliul sau de reședința contravenientului ori de locul săvârșirii contravenției, precum și la ghișeul unic din punctele de trecere a frontierei de stat a României. O copie de pe chitanță se predă de către contravenient agentului constatator sau se trimite prin poștă organului din care acesta face parte, potrivit dispozițiilor alin. (1).
 
-(3) Amenzile contravenționale pot fi achitate și prin intermediul instrumentelor de plată electronică în cadrul Ghișeului virtual de plăți. În acest caz:
+(3) Amenzile contravenționale pot fi achitate și prin intermediul instrumentelor de plată electronică în cadrul Ghișeului virtual de plăți, proiect-pilot coordonat de Ministerul Comunicațiilor și Tehnologiei Informației, parte a Sistemului e-guvernare, din cadrul Sistemului Electronic Național. În acest caz:
 
 a) achitarea unei amenzi contravenționale se dovedește prin prezentarea extrasului de cont al plătitorului sau a dovezii de plată emise de Ghișeul virtual de plăți, această specificând data și ora efectuării plății;
 

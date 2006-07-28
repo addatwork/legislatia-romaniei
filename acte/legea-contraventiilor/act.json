@@ -1,16 +1,23 @@
 {
   "cod": "legea-contraventiilor",
   "titlu": "Regimul contravențiilor (OG nr. 2/2001)",
-  "in_vigoare_din": "2006-01-30",
+  "in_vigoare_din": "2006-07-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 410 din 25 iulie 2001",
-  "act_modificator": {
-    "titlu": "Ordonanța Guvernului nr. 8/2006",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 78 din 27 ianuarie 2006",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/68260"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/81578",
-  "articole": 52,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 353/2006",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 640 din 25 iulie 2006",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/73752"
+    },
+    {
+      "titlu": "Legea nr. 352/2006",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 640 din 25 iulie 2006",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/73749"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/81579",
+  "articole": 53,
   "cuprins": [
     {
       "nivel": 0,
