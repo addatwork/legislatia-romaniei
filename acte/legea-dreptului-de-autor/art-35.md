@@ -13,3 +13,5 @@ a) dacă este o transformare privată, care nu este destinată și nu este pusă
 b) dacă rezultatul transformării este o parodie sau o caricatură, cu condiția ca rezultatul să nu creeze confuzie în ce privește opera originală și autorul acesteia;
 
 c) dacă transformarea este impusă de scopul utilizării permise de autor.
+
+d) dacă rezultatul transformării este o prezentare rezumativă a operelor în scop didactic, cu menționarea autorului.

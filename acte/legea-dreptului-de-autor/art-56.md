@@ -14,4 +14,4 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
 
 (4) Dacă termenul pentru publicarea operei nu este prevăzut în contract, editorul este obligat să o publice în termen de cel mult un an de la data acceptării acesteia.
 
-(5) În cazul în care editorul intenționează să distruga copiile operei, rămase în stoc după o perioadă de 2 ani de la data publicării, și dacă în contract nu se prevede o altă perioada, acesta este obligat să le ofere mai întâi autorului la prețul pe care l-ar fi obținut prin vânzarea ca deșeuri.
+(5) În cazul în care editorul intenționează să distrugă copiile operei, rămase în stoc după o perioadă de 2 ani de la data publicării, și dacă în contract nu se prevede o altă perioadă, acesta este obligat să le ofere mai întâi autorului.

@@ -12,6 +12,6 @@ a) reproducerea permanentă sau temporară a unui program, integral sau parțial
 
 b) traducerea, adaptarea, aranjarea și orice alte transformări aduse unui program pentru calculator, precum și reproducerea rezultatului acestor operațiuni, fără a prejudicia drepturile persoanei care transformă programul pentru calculator;
 
-c) distribuirea și închirierea originalului sau a copiilor unui program pentru calculator sub orice formă.
+c) distribuirea și închirierea originalului sau ale copiilor, sub orice formă, ale unui program pentru calculator.
 
-(2) Prima vânzare a unei copii a unui program pentru calculator pe piața interna de către titularul drepturilor sau cu consimțământul acestuia epuizează dreptul exclusiv de autorizare a distribuirii acestei copii pe piața interna.
+(2) Prima vânzare a copiei unui program pentru calculator pe piața internă de către titularul drepturilor sau cea făcută cu consimțământul acestuia epuizează dreptul exclusiv de autorizare a distribuirii acestei copii pe piața internă.

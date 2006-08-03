@@ -16,7 +16,7 @@ c) utilizarea de articole izolate sau de scurte extrase din opere în publicați
 
 d) reproducerea pentru informare și cercetare de scurte extrase din opere, în cadrul bibliotecilor, muzeelor, filmotecilor, fonotecilor, arhivelor instituțiilor publice culturale sau științifice, care funcționează fără scop lucrativ; reproducerea integrală a exemplarului unei opere este permisă, pentru înlocuirea acestuia, în cazul distrugerii, al deteriorării grave sau al pierderii exemplarului unic din colecția permanentă a bibliotecii sau a arhivei respective;
 
-e) reproducerile specifice realizate de către biblioteci accesibile publicului, de către instituții de învățământ sau muzee ori de către arhive, care nu sunt realizate în scopul obținerii unui avantaj comercial sau economic direct ori indirect;
+e) reproducerile specifice realizate de bibliotecile accesibile publicului, de instituțiile de învățământ sau de muzee ori de către arhive, care nu sunt realizate în scopul obținerii unui avantaj comercial sau economic, direct ori indirect;
 
 f) reproducerea, cu excluderea oricăror mijloace care vin în contact direct cu opera, distribuirea sau comunicarea către public a imaginii unei opere de arhitectură, artă plastică, fotografică sau artă aplicată, amplasată permanent în locuri publice, în afara cazurilor în care imaginea operei este subiectul principal al unei astfel de reproduceri, distribuiri sau comunicări și dacă este utilizată în scopuri comerciale;
 
@@ -36,7 +36,7 @@ c) de scurte fragmente ale operelor, în cadrul informațiilor privind eveniment
 
 d) de opere, în cazul utilizării exclusiv pentru ilustrare în învățământ sau pentru cercetare științifică;
 
-e) de opere, în cazul utilizării de natura necomerciala în beneficiul persoanelor cu handicap, care sunt direct legate de acel handicap și în limita cerută de handicapul respectiv.
+e) de opere, în beneficiul persoanelor cu handicap, care sunt direct legate de acel handicap și în limita cerută de handicapul respectiv.
 
 (3) Sunt exceptate de la dreptul de reproducere, în condițiile prevăzute la alin. (1), actele provizorii de reproducere care sunt tranzitorii sau accesorii și constituie o parte integrantă și esențială a unui proces tehnic și al căror scop unic este să permită transmiterea, în cadrul unei rețele între terți, de către un intermediar, sau utilizarea licită a unei opere ori a altui obiect protejat și care nu au o semnificație economică de sine stătătoare.
 

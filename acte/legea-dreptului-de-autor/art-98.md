@@ -20,13 +20,15 @@ e) împrumutul interpretării sau al execuției fixate;
 
 f) importul în vederea comercializării pe piața internă a interpretării sau a execuției fixate;
 
-g) radiodifuzarea și comunicarea publică a interpretării sau a execuției sale, în afara cazului în care interpretarea ori execuția a fost deja fixată sau radiodifuzata ori realizată pe baza unei fixari, caz în care are dreptul numai la remunerație echitabila;
+g) radiodifuzarea și comunicarea publică ale interpretării sau ale execuției sale, cu excepția cazului în care interpretarea ori execuția a fost deja fixată sau radiodifuzată;
+
+g^1) în situația specificată la lit. g) au dreptul numai la remunerație echitabilă;
 
 h) punerea la dispoziția publicului a interpretării sau a execuției sale fixate, astfel încât să poată fi accesată, în orice loc și în orice moment ales, în mod individual, de către public;
 
 i) retransmiterea prin cablu a interpretării sau a execuției fixate.
 
-(2) În sensul prezentei legi, se consideră fixare încorporarea sunetelor, imaginilor ori a sunetelor și imaginilor sau a reprezentării digitale a acestora, într-un suport care permite perceperea, reproducerea ori comunicarea publică, cu ajutorul unui dispozitiv.
+(2) În sensul prezentei legi, se consideră fixare încorporarea sunetelor, imaginilor ori a sunetelor și imaginilor sau a reprezentării digitale a acestora pe suport care permite perceperea, reproducerea ori comunicarea publică a lor, cu ajutorul unui dispozitiv.
 
 (3) Remunerația echitabilă prevăzută la alin. (1) lit. g) se stabilește și se colectează conform procedurii prevăzute la art. 131, 131^1, 131^2 și 133.
 

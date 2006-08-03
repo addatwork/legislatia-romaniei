@@ -8,4 +8,4 @@ cale: ["Partea I", "Capitolul V"]
 
 (1) Dreptul de autor asupra unei opere literare, artistice sau științifice se naște din momentul creării operei, oricare ar fi modul sau forma concretă de exprimare.
 
-(2) Dacă opera este creata, într-o perioadă de timp, în părți, serii, volume și în orice alte forme de continuare, termenul de protecție va fi calculat, potrivit alin. (1), pentru fiecare dintre aceste componente.
+(2) Dacă opera este creată, într-o perioadă de timp, în părți, serii, volume și în orice alte forme de dezvoltare creativă, termenul de protecție va fi calculat, potrivit alin. (1), pentru fiecare dintre aceste componente.

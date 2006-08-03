@@ -8,4 +8,4 @@ cale: ["Partea a II-a", "Capitolul X"]
 
 (1) Fotografia unei persoane, atunci când este executată la comandă, poate fi publicată, reprodusă de persoana fotografiată sau de succesorii săi, fără consimțământul autorului, dacă nu s-a convenit altfel.
 
-(2) Dacă numele autorului figurează pe fotografia originara, el trebuie să fie menționat și pe reproduceri.
+(2) Dacă numele autorului figurează pe exemplarul original al fotografiei, el trebuie să fie menționat și pe reproduceri.

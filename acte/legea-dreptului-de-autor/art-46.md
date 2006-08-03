@@ -10,4 +10,4 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 (2) Contractul de comandă a unei opere viitoare trebuie să cuprindă atât termenul de predare, cât și termenul de acceptare a operei.
 
-(3) Persoana care comanda opera are dreptul să denunțe contractul, dacă opera nu îndeplinește condițiile stabilite. În caz de denunțare a contractului, sumele încasate de autor rămân acestuia. Dacă, în vederea creării unei opere care a făcut obiectul unui contract de comanda, s-au executat lucrări pregătitoare, autorul are dreptul la restituirea cheltuielilor efectuate.
+(3) Persoana care comanda opera are dreptul sa denunțe contractul dacă opera nu îndeplinește condițiile stabilite. În caz de denunțare a contractului, sumele încasate de autor îi rămân acestuia. Dacă, în vederea creării unei opere care a făcut obiectul unui contrat de comanda, s-au executat lucrări pregătitoare, autorul are dreptul la restituirea cheltuielilor efectuate.

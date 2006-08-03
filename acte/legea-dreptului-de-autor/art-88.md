@@ -6,7 +6,7 @@ cale: ["Partea a II-a", "Capitolul XI"]
 
 # Articolul 88
 
-(1) Utilizarea unei opere care conține un portret necesita consimțământul persoanei reprezentate în acest portret. Autorul, proprietarul sau posesorul acesteia nu are dreptul să o reproduca sau să o utilizeze fără consimțământul persoanei reprezentate sau al succesorilor acesteia, timp de 20 de ani după moartea sa.
+(1) Utilizarea unei opere care conține un portret necesita consimțământul persoanei reprezentate în acest portret. Autorul, proprietarul sau posesorul acesteia nu are dreptul sa o reproduca sau sa o utilizeze fără consimțământul persoanei reprezentate sau al succesorilor acesteia, timp de 20 de ani după moartea persoanei reprezentate.
 
 (2) În lipsa unei clauze contrare, consimțământul nu este necesar dacă persoana reprezentată în portret este de profesie model sau a primit o remunerație pentru a poza.
 

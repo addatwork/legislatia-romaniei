@@ -6,8 +6,8 @@ cale: ["Partea I", "Capitolul IV"]
 
 # Articolul 23
 
-(1) Proprietarul originalului unei opere nu are dreptul sa o distruga înainte de a o oferi autorului la prețul de cost al materialului.
+(1) Proprietarul originalului unei opere nu are dreptul să o distrugă înainte de a o oferi autorului ei la prețul de cost al materialului.
 
-(2) Dacă nu este posibilă returnarea originalului, proprietarul va permite autorului să facă o copie de pe opera într-o manieră corespunzătoare.
+(2) Dacă nu este posibilă returnarea originalului, proprietarul va permite autorului să facă o copie a operei, într-o manieră corespunzătoare.
 
-(3) În cazul unei structuri arhitecturale, autorul are numai dreptul de a face fotografii ale operei și de a solicita trimiterea reproducerii proiectelor.
+(3) În cazul unei structuri arhitecturale, autorul are numai dreptul de a face fotografii ale operei și de a solicita proprietarului trimiterea reproducerii proiectelor.

@@ -8,7 +8,7 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 Informațiile obținute prin aplicarea art. 78:
 
-a) nu pot fi utilizate în alte scopuri decit realizarea interoperabilității programului pentru calculator, creat independent;
+a) nu pot fi utilizate în alte scopuri decât la realizarea interoperabilității programului pentru calculator, creat independent;
 
 b) nu pot fi comunicate altor persoane, în afara cazului în care comunicarea se dovedește necesară interoperabilității programului pentru calculator, creat independent;
 

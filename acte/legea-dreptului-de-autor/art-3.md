@@ -8,6 +8,6 @@ cale: ["Partea I", "Capitolul II"]
 
 (1) Este autor persoana fizică sau persoanele fizice care au creat opera.
 
-(2) În cazurile expres prevăzute de lege, pot beneficia de protecția acordată autorului persoanele juridice și persoanele fizice altele decit autorul.
+(2) În cazurile expres prevăzute de lege, pot beneficia de protecția acordată autorului persoanele juridice și persoanele fizice, altele decât autorul.
 
 (3) Calitatea de subiect al dreptului de autor se poate transmite în condițiile legii.
