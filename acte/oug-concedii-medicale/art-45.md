@@ -10,4 +10,4 @@ cale: ["Capitolul VII"]
 
 (2) Contribuția de asigurări sociale prevăzută la alin. (1) se calculează prin aplicarea cotei stabilite prin Legea bugetului asigurărilor sociale de stat asupra valorii reprezentând un salariu de bază minim brut pe țară garantat în plată, se suportă din cuantumul brut al indemnizației stabilite conform prevederilor prezentei ordonanțe de urgență și se achită bugetului asigurărilor sociale de stat.
 
-(3) Calculul și plata contribuției individuale de asigurări sociale se efectuează lunar, de către plătitorii prevăzuți la art. 36 alin. (3), odată cu plata indemnizațiilor.
+(3) Calculul și plata contribuției individuale de asigurări sociale se efectuează lunar, de către plătitorii prevăzuți la art. 36 alin. (3).
