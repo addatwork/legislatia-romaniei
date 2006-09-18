@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 17
 
-(1) Anterior încheierii sau modificării contractului individual de muncă, angajatorul are obligația de a informa persoana selectată în vederea angajării ori, după caz, salariatul cu privire la clauzele generale pe care intenționează să le înscrie în contract sau să le modifice.
+(1) Anterior încheierii sau modificării contractului individual de muncă, angajatorul are obligația de a informa persoana selectată în vederea angajării ori, după caz, salariatul, cu privire la clauzele esențiale pe care intenționează să le înscrie în contract sau să le modifice.
 
 (1^1) Obligația de informare a persoanei selectate în vederea angajării sau a salariatului se consideră îndeplinită de către angajator la momentul semnării contractului individual de muncă sau a actului adițional, după caz.
 

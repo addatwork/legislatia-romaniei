@@ -14,6 +14,8 @@ a) în cazul în care contractul individual de muncă pe durată determinată es
 
 b) în cazul în care un nou contract individual de muncă pe durată determinată este încheiat în vederea executării unor lucrări urgente, cu caracter excepțional;
 
-c) în cazul în care încheierea unui nou contract individual de muncă pe durată determinată se impune pentru temeiurile prevăzute la art. 81 lit. e);
+c) în cazul în care încheierea unui nou contract individual de muncă pe durată determinată se impune datorită unor motive obiective prevăzute expres de legi speciale;
+
+c^1) în cazul în care încheierea unui nou contract individual de muncă pe durată determinată se impune datorită unor motive obiective cuprinse în contractul colectiv de muncă încheiat la nivel național și/sau la nivel de ramura, pentru desfășurarea unor lucrări, proiecte sau programe;
 
 d) în cazul în care contractul individual de muncă pe durată determinată a încetat din inițiativa salariatului sau din inițiativa angajatorului, pentru o abatere gravă sau abateri repetate ale salariatului.

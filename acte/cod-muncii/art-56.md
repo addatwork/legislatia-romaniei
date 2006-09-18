@@ -8,11 +8,9 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea 1"]
 
 Contractul individual de muncă încetează de drept:
 
-a) la data decesului salariatului sau angajatorului persoană fizică;
+a) la data decesului salariatului;
 
-b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului ori a angajatorului persoană fizică, dacă aceasta antrenează lichidarea afacerii;
-
-c) ca urmare a dizolvării angajatorului persoană juridică, de la data la care persoana juridică își încetează existența;
+b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului;
 
 d) la data comunicării deciziei de pensionare pentru limită de vârsta, pensionare anticipată, pensionare anticipată parțială sau pensionare pentru invaliditate a salariatului, potrivit legii;
 
