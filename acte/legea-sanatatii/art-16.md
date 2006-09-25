@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 16
 
-Ministerul Sănătății Publice, ca autoritate centrala în domeniul asistenței de sănătate publică, are următoarele atribuții și responsabilități:
+(1) Ministerul Sănătății Publice, ca autoritate centrala în domeniul asistenței de sănătate publică, are următoarele atribuții și responsabilități:
 
 a) asigura fundamentarea, elaborarea și implementarea politicii naționale de sănătate publică;
 
@@ -16,7 +16,7 @@ c) elaborează și avizează reglementări privind organizarea și funcționarea
 
 d) autorizeaza și controlează condițiile de funcționare a furnizorilor de servicii medicale prin autoritățile locale de sănătate publică;
 
-e) stabilește prioritățile naționale de sănătate publică, elaborează programele naționale de sănătate publică finanțate de la bugetul de stat, coordonează și monitorizează implementarea acestora;
+e) stabilește prioritățile naționale de sănătate publică, elaborează programele naționale de sănătate finanțate de la bugetul de stat și din venituri proprii ale Ministerului Sănătății Publice, precum și din bugetul Fondului național unic de asigurări sociale de sănătate;
 
 f) elaborează normele privind înființarea, organizarea și funcționarea unităților de distribuție a medicamentelor, autorizeaza și controlează activitatea și condițiile de funcționare a acestora;
 
@@ -53,3 +53,7 @@ u) organizeaza și coordonează activitatea de inspecție sanitara de stat;
 v) organizează și coordonează Sistemul național informațional și informatic privind sănătatea publică;
 
 w) organizează și coordonează implementarea unor activități de protecție a mediului, conform reglementărilor legale.
+
+x) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății Publice, rețeaua de asistența medicală.
+
+(2) Membrii comisiilor de specialitate prevăzuți la alin. (1) lit. x) beneficiază de o indemnizație lunară de 10% din indemnizația secretarului de stat, care se acordă proporțional cu numărul de participări efective la ședințe. Cheltuielile de deplasare ocazionate de participarea în comisiile de specialitate sunt suportate de instituțiile publice respective în care persoanele sunt încadrate sau unde acestea desfășoară activitate prin integrare clinica. Cheltuielile de deplasare din alte localități, ocazionate de participarea în comisia de specialitate de medicina de familie, sunt suportate de Ministerul Sănătății Publice. Regulamentul de organizare și funcționare și atribuțiile comisiilor de specialitate se stabilesc prin ordin al ministrului sănătății publice.

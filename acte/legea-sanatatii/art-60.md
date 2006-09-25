@@ -18,7 +18,7 @@ d) medicul de medicina generală - absolventul de învățământ medical superi
 
 e) medic de familie - medicul specialist de medicină de familie și, prin asimilare, medicul de medicină generală; acest termen nu constituie un titlu profesional;
 
-f) cabinetul de medicina de familie - cabinetul specializat în furnizarea de servicii medicale în asistența medicală primara și care are ca reprezentant legal/titular un medic de familie;
+f) cabinetul de medicina de familie - cabinet specializat în furnizarea de servicii medicale în asistența medicală primara, organizat în condițiile legii;
 
 g) grupul de practică - asocierea formală a doi sau mai mulți medici de familie titulari de cabinete de medicină de familie, în vederea furnizării de servicii și/sau a utilizării în comun a unor resurse;
 

@@ -8,13 +8,13 @@ cale: ["Titlul III", "Capitolul V"]
 
 Cabinetul de medicină de familie poate realiza venituri din:
 
-a) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, pentru serviciile esențiale definite în prezenta lege, decontate din fondul destinat asistenței medicale primare;
+a) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, în condițiile Contractului-cadru;
 
-b) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, pentru serviciile extinse și adiționale definite în prezenta lege și decontate din fondurile destinate acestora;
+b) contracte încheiate cu autoritățile teritoriale de sănătate publică, pentru servicii de planificare familială, servicii speciale de consiliere, servicii de îngrijiri medicale la domiciliu în fază terminală și postspitalicești;
 
 c) contracte încheiate cu societățile de asigurări private de sănătate;
 
-d) contracte pentru servicii furnizate în cadrul programelor de sănătate publică;
+d) contracte încheiate cu autoritățile teritoriale de sănătate publică pentru servicii furnizate în cadrul unor programe naționale de sănătate publică;
 
 e) contracte încheiate cu autoritățile teritoriale de sănătate publică, pentru servicii de medicină comunitară;
 

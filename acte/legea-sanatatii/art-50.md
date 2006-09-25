@@ -14,7 +14,7 @@ b) aproba obiectivele anuale ale programelor naționale de sănătate și ale su
 
 c) aproba structura programelor naționale de sănătate și a subprogramelor de sănătate;
 
-d) aproba necesarul de resurse financiare pentru realizarea programelor naționale de sănătate și a subprogramelor de sănătate;
+d) aproba necesarul de resurse financiare pentru realizarea programelor naționale de sănătate publică;
 
 e) aproba normele tehnice de implementare a programelor naționale de sănătate;
 
