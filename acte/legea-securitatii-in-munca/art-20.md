@@ -1,0 +1,29 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 7-a"]
+---
+
+# Articolul 20
+
+(1) Angajatorul trebuie să asigure condiții pentru ca fiecare lucrător să primească o instruire suficienta și adecvată în domeniul securității și sănătății în muncă, în special sub forma de informații și instrucțiuni de lucru, specifice locului de muncă și postului sau:
+
+a) la angajare;
+
+b) la schimbarea locului de muncă sau la transfer;
+
+c) la introducerea unui nou echipament de muncă sau a unor modificări ale echipamentului existent;
+
+d) la introducerea oricărei noi tehnologii sau proceduri de lucru;
+
+e) la executarea unor lucrări speciale.
+
+(2) Instruirea prevăzută la alin. (1) trebuie să fie:
+
+a) adaptată evoluției riscurilor sau apariției unor noi riscuri;
+
+b) periodică și ori de câte ori este necesar.
+
+(3) Angajatorul se va asigura ca lucrătorii din întreprinderi și/sau unități din exterior, care desfășoară activități în întreprinderea și/sau unitatea proprie, au primit instrucțiuni adecvate referitoare la riscurile legate de securitate și sănătate în munca, pe durata desfășurării activităților.
+
+(4) Reprezentanții lucrătorilor cu raspunderi specifice în domeniul securității și sănătății în munca au dreptul la instruire corespunzătoare.

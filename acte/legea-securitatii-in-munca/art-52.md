@@ -1,0 +1,11 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul XI"]
+---
+
+# Articolul 52
+
+(1) Activitățile de interes național în domeniul securității și sănătății în munca și sursele de acoperire a cheltuielilor necesare în vederea realizării acestora se aproba prin hotărâre a Guvernului, la propunerea Ministerului Muncii, Solidarității Sociale și Familiei.
+
+(2) Activitățile de interes național privind cercetarea științifică în domeniul securității și sănătății în munca se finanțează din fondurile prevăzute pentru acestea, potrivit legii.

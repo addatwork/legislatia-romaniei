@@ -1,0 +1,11 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Prezenta lege are ca scop instituirea de măsuri privind promovarea îmbunătățirii securității și sănătății în munca a lucrătorilor.
+
+(2) Prezenta lege stabilește principii generale referitoare la prevenirea riscurilor profesionale, protecția sănătății și securitatea lucrătorilor, eliminarea factorilor de risc și accidentare, informarea, consultarea, participarea echilibrata potrivit legii, instruirea lucrătorilor și a reprezentanților lor, precum și direcțiile generale pentru implementarea acestor principii.

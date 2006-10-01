@@ -1,0 +1,17 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 48
+
+(1) Asigurătorul, stabilit de lege, reprezintă autoritatea competentă în domeniul asigurării pentru accidente de muncă și boli profesionale.
+
+(2) Instituția prevăzută la alin. (1) are atribuții pentru:
+
+a) sprijinirea activității de prevenire în domeniul securității și sănătății în munca a angajatorilor;
+
+b) reabilitarea medicală și, după caz, psihologică, precum și compensarea victimelor accidentelor de muncă și ale bolilor profesionale;
+
+c) raportarea către Ministerul Muncii, Solidarității Sociale și Familiei a situațiilor deosebite care necesita îmbunătățirea reglementărilor din domeniul securității și sănătății în munca.

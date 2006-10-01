@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 40
+
+Constituie contravenție și se sancționează cu amendă de la 5.000 lei la 10.000 lei neprezentarea de către serviciile externe a raportului semestrial de activitate.

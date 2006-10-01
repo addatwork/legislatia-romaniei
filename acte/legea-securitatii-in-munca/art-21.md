@@ -1,0 +1,13 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 7-a"]
+---
+
+# Articolul 21
+
+(1) Instruirea prevăzută la art. 20 alin. (1), (2) și (4) nu poate fi realizată pe cheltuiala lucrătorilor și/sau a reprezentanților acestora.
+
+(2) Instruirea prevăzută la art. 20 alin. (1) și (2) trebuie să se realizeze în timpul programului de lucru.
+
+(3) Instruirea prevăzută la art. 20 alin. (4) trebuie să se efectueze în timpul programului de lucru, fie în interiorul, fie în afară întreprinderii și/sau unității.

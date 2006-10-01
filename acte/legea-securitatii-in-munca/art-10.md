@@ -1,0 +1,17 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 10
+
+(1) Angajatorul are următoarele obligații:
+
+a) sa ia măsurile necesare pentru acordarea primului ajutor, stingerea incendiilor și evacuarea lucrătorilor, adaptate naturii activităților și mărimii întreprinderii și/sau unității, ținând seama de alte persoane prezente;
+
+b) sa stabilească legăturile necesare cu serviciile specializate, îndeosebi în ceea ce privește primul ajutor, serviciul medical de urgenta, salvare și pompieri.
+
+(2) Pentru aplicarea prevederilor alin. (1), angajatorul trebuie să desemneze lucrătorii care aplica măsurile de prim ajutor, de stingere a incendiilor și de evacuare a lucrătorilor.
+
+(3) Numărul lucrătorilor menționați la alin. (2), instruirea lor și echipamentul pus la dispoziția acestora trebuie să fie adecvate mărimii și/sau riscurilor specifice întreprinderii și/sau unității.

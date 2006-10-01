@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Convențiile internaționale și contractele bilaterale încheiate de persoane juridice române cu parteneri străini, în vederea efectuării de lucrări cu personal român pe teritoriul altor țări, vor cuprinde clauze privind securitatea și sănătatea în muncă.

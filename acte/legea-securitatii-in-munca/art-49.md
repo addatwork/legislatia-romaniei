@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 49
+
+Institutul Național de Cercetare-Dezvoltare pentru Protecția Muncii fundamentează științific măsurile de îmbunătățire a activității de securitate și sănătate în munca și promovează politica stabilită pentru acest domeniu.

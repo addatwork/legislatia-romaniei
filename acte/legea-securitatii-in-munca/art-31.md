@@ -1,0 +1,17 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea a 2-a"]
+---
+
+# Articolul 31
+
+Accidentele de muncă se clasifica, în raport cu urmările produse și cu numărul persoanelor accidentate, în:
+
+a) accidente care produc incapacitate temporară de muncă de cel puțin 3 zile calendaristice;
+
+b) accidente care produc invaliditate;
+
+c) accidente mortale;
+
+d) accidente colective, când sunt accidentate cel puțin 3 persoane în același timp și din aceeași cauza.

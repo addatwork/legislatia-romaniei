@@ -1,0 +1,11 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 3
+
+(1) Prezenta lege se aplică în toate sectoarele de activitate, atât publice, cât și private.
+
+(2) Prevederile prezentei legi se aplică angajatorilor, lucrătorilor și reprezentanților lucrătorilor.

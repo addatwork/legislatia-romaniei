@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 24
+
+Măsurile prin care se asigura supravegherea corespunzătoare a sănătății lucrătorilor în funcție de riscurile privind securitatea și sănătatea în munca se stabilesc potrivit reglementărilor legale.

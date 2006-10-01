@@ -1,0 +1,13 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 6
+
+(1) Angajatorul are obligația de a asigura securitatea și sănătatea lucrătorilor în toate aspectele legate de muncă.
+
+(2) În cazul în care un angajator apelează la servicii externe, acesta nu este exonerat de responsabilitățile sale în acest domeniu.
+
+(3) Obligațiile lucrătorilor în domeniul securității și sănătății în munca nu aduc atingere principiului responsabilității angajatorului.

@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 44
+
+Angajatorii răspund patrimonial, potrivit legii civile, pentru prejudiciile cauzate victimelor accidentelor de muncă sau bolilor profesionale, în măsura în care daunele nu sunt acoperite integral prin prestațiile asigurărilor sociale de stat.

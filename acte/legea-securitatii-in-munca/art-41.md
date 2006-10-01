@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 41
+
+Sancțiunile contravenționale prevăzute la art. 39 alin. (2)-(9) și la art. 40 se aplică angajatorilor.

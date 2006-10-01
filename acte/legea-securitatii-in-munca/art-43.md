@@ -1,0 +1,11 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 43
+
+(1) Prevederile art. 39 alin. (2)-(9) și ale art. 40 se completează cu dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
+
+(2) Contravenientul poate achită pe loc sau în termen de cel mult 48 de ore de la data încheierii procesului-verbal ori, după caz, de la data comunicării acestuia jumătate din minimul amenzii prevăzute de lege, corespunzător faptei pentru care a fost sancționat, inspectorul de muncă făcând mențiune despre aceasta posibilitate în procesul-verbal.

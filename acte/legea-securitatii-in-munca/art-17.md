@@ -1,0 +1,15 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 17
+
+Angajatorul trebuie să ia măsuri corespunzătoare pentru ca lucrătorii desemnați sau reprezentanții lucrătorilor, cu raspunderi specifice în domeniul securității și sănătății lucrătorilor, în vederea îndeplinirii atribuțiilor și în conformitate cu prevederile prezentei legi, să aibă acces la:
+
+a) evaluarea riscurilor și măsurile de protecție, prevăzute la art. 12 alin. (1) lit. a) și b);
+
+b) evidenta și rapoartele prevăzute la art. 12 alin. (1) lit. c) și d);
+
+c) informații privind măsurile din domeniul securității și sănătății în munca, precum și informații provenind de la instituțiile de control și autoritățile competente în domeniu.

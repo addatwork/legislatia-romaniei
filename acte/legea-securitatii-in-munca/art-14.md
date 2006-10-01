@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 14
+
+Alimentația de protecție se acordă în mod obligatoriu și gratuit de către angajatori persoanelor care lucrează în condiții de muncă ce impun acest lucru și se stabilește prin contractul colectiv de muncă și/sau contractul individual de muncă.

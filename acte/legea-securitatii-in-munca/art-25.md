@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 25
+
+(1) Măsurile prevăzute la art. 24 vor fi stabilite astfel încât fiecare lucrător să poată beneficia de supravegherea sănătății la intervale regulate.
+
+(2) Supravegherea sănătății lucrătorilor este asigurata prin medicii de medicina a muncii.

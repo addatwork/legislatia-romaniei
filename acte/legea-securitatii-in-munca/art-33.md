@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea a 3-a"]
+---
+
+# Articolul 33
+
+În sensul prevederilor art. 5 lit. h), afecțiunile suferite de elevi și studenți în timpul efectuării instruirii practice sunt, de asemenea, boli profesionale.
