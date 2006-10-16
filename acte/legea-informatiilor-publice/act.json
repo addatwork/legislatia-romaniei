@@ -1,16 +1,23 @@
 {
   "cod": "legea-informatiilor-publice",
   "titlu": "Accesul la informații publice (Legea nr. 544/2001)",
-  "in_vigoare_din": "2002-02-26",
+  "in_vigoare_din": "2006-10-16",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 663 din 23 octombrie 2001",
-  "act_modificator": {
-    "titlu": "Rectificarea din Monitorul Oficial nr. 145/2002",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 145 din 26 februarie 2002",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/34243"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/69555",
-  "articole": 25,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 380/2006",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 846 din 13 octombrie 2006",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/75916"
+    },
+    {
+      "titlu": "Legea nr. 371/2006",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 837 din 11 octombrie 2006",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/75836"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/75966",
+  "articole": 26,
   "cuprins": [
     {
       "nivel": 0,

@@ -6,13 +6,13 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 12
 
-(1) Se exceptează de la accesul liber al cetățenilor, prevăzut la art. 1, următoarele informații:
+(1) Se exceptează de la accesul liber al cetățenilor, prevăzut la art. 1 și, respectiv, la art. 11^1, următoarele informații:
 
 a) informațiile din domeniul apărării naționale, siguranței și ordinii publice, dacă fac parte din categoriile informațiilor clasificate, potrivit legii;
 
 b) informațiile privind deliberările autorităților, precum și cele care privesc interesele economice și politice ale României, dacă fac parte din categoria informațiilor clasificate, potrivit legii;
 
-c) informațiile privind activitățile comerciale sau financiare, dacă publicitatea acestora aduce atingere principiului concurenței loiale, potrivit legii;
+c) informațiile privind activitățile comerciale sau financiare, dacă publicitatea acestora aduce atingere dreptului de proprietate intelectuală ori industrială, precum și principiului concurenței loiale, potrivit legii;
 
 d) informațiile cu privire la datele personale, potrivit legii;
 

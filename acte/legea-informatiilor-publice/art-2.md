@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 În sensul prezentei legi:
 
-a) prin autoritate sau instituție publică se înțelege orice autoritate sau instituție publică, precum și orice regie autonomă care utilizează resurse financiare publice și care își desfășoară activitatea pe teritoriul României, potrivit Constituției;
+a) prin autoritate sau instituție publică se înțelege orice autoritate ori instituție publică ce utilizează sau administrează resurse financiare publice, orice regie autonomă, companie națională, precum și orice societate comercială aflată sub autoritatea unei autorități publice centrale ori locale și la care statul român sau, după caz, o unitate administrativ-teritorială este acționar unic ori majoritar;
 
 b) prin informație de interes public se înțelege orice informație care privește activitățile sau rezulta din activitățile unei autorități publice sau instituții publice, indiferent de suportul ori de forma sau de modul de exprimare a informației;
 
