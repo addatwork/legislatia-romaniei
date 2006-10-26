@@ -1,0 +1,308 @@
+{
+  "cod": "regulament-rutier",
+  "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
+  "in_vigoare_din": "2006-10-26",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/76240",
+  "articole": 225,
+  "anexe": 5,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Vehiculele"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Starea tehnica a vehiculelor și controlul acesteia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Condițiile minime de iluminare, semnalizare luminoasa și avertizare sonora pe care trebuie să le îndeplinească autovehiculele, tramvaiele, remorcile, tractoarele folosite în exploatări agricole și forestiere și vehiculele pentru efectuarea de servicii sau lucrări"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Condițiile tehnice minime pe care trebuie să le îndeplinească bicicletele, mopedele, vehiculele cu tracțiune animala și cele trase sau impinse cu mana"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Înmatricularea și înregistrarea vehiculelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Înmatricularea și înregistrarea vehiculelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Numerele de înmatriculare sau de înregistrare, cele provizorii și de probe ale autovehiculelor sau tramvaielor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Obligațiile proprietarilor sau deținătorilor de vehicule"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Permisul de conducere"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Semnalizarea rutiera"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Semnalele luminoase"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Semnalele luminoase pentru dirijarea circulației vehiculelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Semnalele luminoase pentru pietoni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Alte semnale luminoase"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Indicatoarele"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Semnalizarea trecerilor la nivel cu calea ferată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Marcajele"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Semnalizarea limitelor laterale ale platformei drumului și a lucrărilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Semnalele politistilor și ale altor persoane care dirijeaza circulația"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Semnalele utilizate de conducătorii autovehiculelor cu regim de circulație prioritara și obligațiile celorlalți participanți la trafic"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Reguli de circulație"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Utilizarea părții carosabile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Reguli pentru circulația vehiculelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Poziții în timpul mersului și circulația pe benzi"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Semnalele conducătorilor de vehicule"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Depășirea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Viteza și distanta între vehicule"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§5",
+      "denumire": "Reguli referitoare la manevre"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§6",
+      "denumire": "Intersectii și obligația de a ceda trecerea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§7",
+      "denumire": "Trecerea la nivel cu calea ferată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§8",
+      "denumire": "Oprirea, staționarea și parcarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§9",
+      "denumire": "Alte obligații și interdicții pentru conducătorii de autovehicule și tramvaie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§10",
+      "denumire": "Circulația vehiculelor destinate transportului de mărfuri sau transportului public de persoane"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§11",
+      "denumire": "Remorcarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§12",
+      "denumire": "Zona rezidentiala și pietonala"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Reguli pentru alți participanți la trafic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Circulația bicicletelor și a mopedelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Insotirea animalelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Circulația vehiculelor cu tracțiune animala"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Circulația pietonilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Circulația pe autostrăzi"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Circulația autovehiculelor cu mase și/sau gabarite depășite ori care transporta mărfuri sau produse periculoase"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Circulația autovehiculelor cu mase și/sau dimensiuni de gabarit depășite"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Transportul mărfurilor sau produselor periculoase"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Sancțiuni contravenționale și măsuri tehnico-administrative"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Constatarea contravențiilor și aplicarea sancțiunilor contravenționale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Măsuri tehnico-administrative"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Reținerea sau retragerea permisului de conducere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Reținerea sau retragerea certificatului de înmatriculare ori de înregistrare și a plăcuțelor cu numărul de înmatriculare sau de înregistrare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Anularea permisului de conducere"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Sancțiuni contravenționale complementare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Aplicarea punctelor de penalizare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Suspendarea exercitării dreptului de a conduce autovehicule sau tramvaie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Confiscarea bunurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Imobilizarea vehiculului"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Restituirea permisului de conducere și reducerea perioadei de suspendare a exercitării dreptului de a conduce"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}
