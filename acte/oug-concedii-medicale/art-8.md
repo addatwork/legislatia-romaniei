@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 (1) Stagiul de cotizare în sistemul de asigurări sociale de sănătate, prevăzut la art. 7, se constituie din însumarea perioadelor:
 
-a) pentru care s-a achitat contribuția pentru concedii și indemnizații de către angajator sau, după caz, de către asigurat;
+a) pentru care s-a achitat contribuția pentru concedii și indemnizații de către angajator sau, după caz, de către asigurat, respectiv de către fondul de asigurare pentru accidente de muncă și boli profesionale sau bugetul asigurărilor pentru șomaj;
 
 b) pentru care plata contribuției de asigurări sociale de sănătate se suportă din alte surse, în condițiile prevăzute la art. 6 alin. (2) lit. a) din Ordonanța de urgență a Guvernului nr. 150/2002 privind organizarea și funcționarea sistemului de asigurări sociale de sănătate, cu modificările și completările ulterioare;
 

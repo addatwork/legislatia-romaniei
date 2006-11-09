@@ -22,6 +22,8 @@ b) administratori sau manageri care au încheiat contract de administrare ori de
 
 c) membri ai asociației familiale;
 
-d) autorizate să desfășoare activități independente.
+d) autorizate să desfășoare activități independente;
+
+e) persoane care încheie un contract de asigurări sociale pentru concedii și indemnizații pentru maternitate și concedii și indemnizații pentru îngrijirea copilului bolnav, în condițiile în care au început stagiul de cotizare până la data de 1 ianuarie 2006.
 
 (3) Persoanele prevăzute la alin. (2), care au calitatea de pensionari, nu sunt asigurate conform prezentei ordonanțe de urgență, cu excepția pensionarilor de invaliditate gradul III și a pensionarilor nevăzători, care se află în una dintre situațiile prevăzute la lit. c) și d).

@@ -6,9 +6,9 @@ cale: ["Capitolul II"]
 
 # Articolul 13
 
-(1) Durata de acordare a concediului și a indemnizației pentru incapacitate temporară de muncă, pentru fiecare tip de afecțiune, este de cel mult 183 de zile în interval de un an, socotit din prima zi de îmbolnăvire.
+(1) Durata de acordare a indemnizației pentru incapacitate temporară de muncă este de cel mult 183 de zile în interval de un an, socotită din prima zi de îmbolnăvire.
 
-(2) Începând cu a 90-a zi concediul se poate prelungi până la 183 de zile, cu avizul medicului expert al asigurărilor sociale.
+(2) Începând cu a 91-a zi, concediul se poate prelungi de către medicul specialist până la 183 de zile, cu aprobarea medicului expert al asigurărilor sociale.
 
 (3) Durata de acordare a concediului și a indemnizației pentru incapacitate temporară de muncă este mai mare în cazul unor boli speciale și se diferențiază după cum urmează:
 

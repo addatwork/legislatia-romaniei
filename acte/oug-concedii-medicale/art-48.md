@@ -6,4 +6,4 @@ cale: ["Capitolul VIII"]
 
 # Articolul 48
 
-Contravențiile prevăzute la art. 47 se sancționează cu amendă de la 1.000 lei (RON) la 2.500 lei (RON).
+Contravențiile prevăzute la art. 47 se sancționează cu amendă de la 1.000 lei la 2.500 lei și constituie venituri la Fondul național unic de asigurări sociale de sănătate.

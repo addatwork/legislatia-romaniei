@@ -8,13 +8,7 @@ cale: ["Capitolul II"]
 
 Indemnizația pentru incapacitate temporară de muncă se suportă după cum urmează:
 
-A. de către angajator, în funcție de numărul de angajați avut la data ivirii incapacității temporare de muncă a asiguratului, astfel:
-
-a) până la 20 de angajați, din prima zi până în a 7-a zi de incapacitate temporară de muncă;
-
-b) între 21-100 de angajați, din prima zi până în a 12-a zi de incapacitate temporară de muncă;
-
-c) peste 100 de angajați, din prima zi până în a 17-a zi de incapacitate temporară de muncă;
+A. de către angajator, din prima zi până în a 5-a zi de incapacitate temporară de muncă;
 
 B. din bugetul Fondului național unic de asigurări sociale de sănătate, începând cu:
 

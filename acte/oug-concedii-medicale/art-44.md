@@ -6,4 +6,6 @@ cale: ["Capitolul VII"]
 
 # Articolul 44
 
-Contribuția de asigurări sociale de sănătate nu se datorează asupra indemnizațiilor reglementate de prezenta ordonanță de urgență.
+(1) Contribuția de asigurări sociale de sănătate nu se datorează asupra indemnizațiilor reglementate de prezenta ordonanță de urgență, cu excepția contribuției de asigurări sociale de sănătate, datorată de angajatori pentru indemnizațiile de asigurări sociale de sănătate suportate din fondurile proprii ale acestora.
+
+(2) Contribuția pentru concedii și indemnizații nu se datorează asupra indemnizațiilor reglementate de prezenta ordonanță de urgență, cu excepția contribuției pentru concedii și indemnizații, datorată de angajatori pentru indemnizațiile de asigurări sociale de sănătate suportate din fondurile proprii ale acestora și, respectiv, a indemnizațiilor pentru accidente de muncă și boli profesionale.

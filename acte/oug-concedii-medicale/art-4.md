@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 4
 
-(1) La data intrării în vigoare a prevederilor prezentei ordonanțe de urgență, cotele de contribuții de asigurări sociale stabilite prin Legea bugetului asigurărilor sociale de stat se diminuează cu 0,75 puncte procentuale, prin deducere din:
+(1) La data intrării în vigoare a prevederilor prezentei ordonanțe de urgență, cotele de contribuții de asigurări sociale stabilite prin Legea bugetului asigurărilor sociale de stat se diminuează cu 0,85 puncte procentuale, prin deducere din:
 
 a) cota de contribuție de asigurări sociale datorată de angajator, în cazul persoanelor prevăzute la art. 1 alin. (1) lit. A și B;
 
@@ -14,7 +14,7 @@ b) cota de contribuție de asigurări sociale datorată de instituția care admi
 
 c) cota de contribuție de asigurări sociale datorată de persoanele prevăzute la art. 1 alin. (2).
 
-(2) Începând cu data de 1 ianuarie 2006, cota de contribuție pentru concedii și indemnizații, destinată exclusiv finanțării cheltuielilor cu plata drepturilor prevăzute de prezenta ordonanță de urgență, este de 0,75%, aplicată la fondul de salarii sau, după caz, la drepturile reprezentând indemnizație de șomaj ori asupra veniturilor supuse impozitului pe venit, și se achită la bugetul Fondului național unic de asigurări sociale de sănătate.
+(2) Începând cu data de 1 ianuarie 2006, cota de contribuție pentru concedii și indemnizații, destinată exclusiv finanțării cheltuielilor cu plata drepturilor prevăzute de prezenta ordonanță de urgență, este de 0,85%, aplicată la fondul de salarii sau, după caz, la drepturile reprezentând indemnizație de șomaj, asupra veniturilor supuse impozitului pe venit ori asupra veniturilor cuprinse în contractul de asigurări sociale încheiat de persoanele prevăzute la art. 1 alin. (2) lit. e), și se achită la bugetul Fondului național unic de asigurări sociale de sănătate.
 
 (3) Veniturile provenite din cota de contribuție pentru concedii și indemnizații prevăzută la alin. (2) se prevăd distinct la partea de venituri a bugetului Fondului național unic de asigurări sociale de sănătate.
 
@@ -22,7 +22,7 @@ c) cota de contribuție de asigurări sociale datorată de persoanele prevăzute
 
 (5) Excedentele anuale rezultate în cazul în care veniturile depășesc cheltuielile prevăzute de prezenta ordonanță de urgență se reportează în anul următor.
 
-(6) Eventualele deficite înregistrate pe parcursul execuției bugetare și deficitul anual rezultat în condițiile aplicării prevederilor prezentei ordonanțe de urgență se acoperă din disponibilitățile înregistrate în anii precedenți.
+(6) Eventualele deficite înregistrate pe parcursul execuției bugetare și deficitul anual rezultat în condițiile aplicării prevederilor prezentei ordonanțe de urgență se acoperă din disponibilitățile înregistrate în anii precedenți cu această destinație sau de la bugetul de stat, după caz.
 
 (7) Prevederile de cheltuieli aprobate pentru prestațiile prevăzute de prezenta ordonanță de urgență, care se realizează, potrivit dispozițiilor legale, direct de către angajator, prin deducerea acestora din contribuțiile datorate, se pot depăși, modificându-se corespunzător prevederilor bugetare atât la venituri, cât și la cheltuieli, cu menținerea echilibrului aprobat.
 
