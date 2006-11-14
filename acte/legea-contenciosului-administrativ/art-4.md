@@ -13,3 +13,5 @@ cale: ["Capitolul I"]
 (3) Soluția instanței de contencios administrativ este supusă recursului, care se declară în 48 de ore de la pronunțare ori de la comunicare și se judecă în 3 zile de la înregistrare, cu citarea părților prin publicitate.
 
 (4) În cazul în care instanța de contencios administrativ a constatat nelegalitatea actului, instanța în fața căreia s-a ridicat excepția va soluționa cauza, fără a ține seama de actul a cărui nelegalitate a fost constatată.
+
+> Alin. (3) este suspendat din 14 noiembrie 2006: declarat neconstituțional prin Decizia Curții Constituționale nr. 647/2006 (Monitorul Oficial nr. 921 din 14 noiembrie 2006).
