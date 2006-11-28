@@ -12,4 +12,4 @@ cale: ["Capitolul VII"]
 
 (3) Cota de contribuție de asigurări sociale datorată de angajator pentru indemnizațiile de asigurări sociale de sănătate cuvenite asiguraților se aplică asupra valorii reprezentând un salariu de bază minim brut pe țară garantat în plată, corespunzător numărului zilelor lucrătoare din concediul medical.
 
-(4) Calculul și plata contribuției individuale de asigurări sociale se efectuează lunar de către plătitorii prevăzuți la art. 36 alin. (3). Contribuția individuală de asigurări sociale se virează până la data de 25 a lunii următoare celei pentru care se efectuează plata drepturilor salariale și/sau a veniturilor de natură salarială.
+(4) Calculul și plata contribuției de asigurări sociale se efectuează lunar de către plătitorii prevăzuți la art. 36 alin. (3). Contribuția de asigurări sociale se virează până la data de 25 a lunii următoare celei pentru care se efectuează plata drepturilor salariale și/sau a veniturilor de natură salarială.

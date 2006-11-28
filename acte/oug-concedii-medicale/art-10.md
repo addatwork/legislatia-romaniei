@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 10
 
-(1) Baza de calcul a indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor lunare din ultimele 6 luni pe baza cărora se calculează, conform legii, contribuția pentru concedii și indemnizații, din cele 12 luni din care se constituie stagiul de cotizare.
+(1) Baza de calcul a indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor lunare din ultimele 6 luni din cele 12 luni din care se constituie stagiul de cotizare, până la limita a 12 salarii minime brute pe țară lunar, pe baza cărora se calculează contribuția pentru concedii și indemnizații.
 
 (2) În situația în care la stabilirea celor 6 luni din care, potrivit prevederilor alin. (1), se constituie baza de calcul a indemnizațiilor, se utilizează perioade asimilate stagiului de cotizare sau perioade dintre cele prevăzute la art. 8 alin. (1) lit. b) și c), veniturile ce se iau în considerare sunt:
 
@@ -16,7 +16,7 @@ b) salariul de bază minim brut pe țară, din perioadele respective, pentru sit
 
 (3) Prevederile alin. (1) se aplică și în cazul pensionarilor de invaliditate gradul III, al pensionarilor nevăzători, pe perioada în care se află în situațiile prevăzute la art. 1 alin. (1) lit. A și B și alin. (2) lit. c) și d).
 
-(4) În cazul în care stagiul de cotizare este mai mic de 6 luni, pentru situațiile prevăzute la art. 9 și 31, baza de calcul a indemnizațiilor o constituie media veniturilor lunare la care s-a calculat contribuția pentru concedii și indemnizații, din lunile respective sau, după caz, venitul lunar din prima lună de activitate pentru care s-a stabilit să se plătească contribuția, cu respectarea prevederilor alin. (2).
+(4) În cazul în care stagiul de cotizare este mai mic de o lună, pentru situațiile prevăzute la art. 9 și 31, baza de calcul a indemnizațiilor o constituie venitul lunar din prima lună de activitate pentru care s-a stabilit să se plătească contribuția, cu respectarea prevederilor alin. (2).
 
 (5) Din duratele de acordare a concediilor medicale, exprimate în zile calendaristice, se plătesc zilele lucrătoare.
 
