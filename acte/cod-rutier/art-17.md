@@ -1,0 +1,23 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 17
+
+(1) Radierea din evidența a vehiculelor se face de către autoritatea care a efectuat înmatricularea sau înregistrarea doar în cazul scoaterii definitive din circulație a acestora, la cererea proprietarului, în următoarele cazuri:
+
+a) proprietarul dorește retragerea definitivă din circulație a vehiculului și face dovada depozitării acestuia într-un spațiu adecvat, deținut în condițiile legii;
+
+b) proprietarul face dovada dezmembrării, casării sau predării vehiculului la unități specializate în vederea dezmembrării;
+
+c) la scoaterea definitivă din România a vehiculului respectiv;
+
+d) în cazul furtului vehiculului.
+
+(2) Radierea din evidența a vehiculelor înregistrate, la trecerea acestora în proprietatea altei persoane, se face de către autoritatea care a efectuat înregistrarea, la cererea proprietarului, în condițiile legii.
+
+(3) Este interzisă circulația pe drumurile publice a vehiculelor radiate din evidenta.
+
+(4) Vehiculele declarate, potrivit legii, prin dispoziție a autorității administrației publice locale, fără stăpân sau abandonate se radiază din oficiu în termen de 30 de zile de la primirea dispoziției respective.

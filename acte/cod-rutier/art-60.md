@@ -1,0 +1,13 @@
+---
+articol: 60
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a", "§8"]
+---
+
+# Articolul 60
+
+(1) Participanții la trafic trebuie să dea dovadă de prudență sporită la apropierea și traversarea liniilor de cale ferată curentă sau industrială, după caz.
+
+(2) La trecerea la nivel cu o cale ferată curentă, prevăzută cu bariere sau semibariere, conducătorii de vehicule sunt obligați să oprească în dreptul indicatorului ce obligă la oprire, dacă acestea sunt în curs de coborâre ori în poziție orizontală și/sau semnalele sonore și luminoase care anunță apropierea trenului sunt în funcțiune.
+
+(3) La trecerea la nivel cu o cale ferată industrială, semnalizată corespunzător, conducătorii de vehicule sunt obligați să se conformeze semnificației semnalelor agentului de cale ferată.

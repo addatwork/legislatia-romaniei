@@ -1,0 +1,11 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a", "§6"]
+---
+
+# Articolul 54
+
+(1) Conducătorul de vehicul care execută o manevră de schimbare a direcției de mers, de ieșire dintr-un rând de vehicule staționate sau de intrare într-un asemenea rând, de trecere pe o altă bandă de circulație sau de virare spre dreapta ori spre stânga sau care urmează să efectueze o întoarcere ori să meargă cu spatele este obligat să semnalizeze din timp și să se asigure că o poate face fără să perturbe circulația sau să pună în pericol siguranța celorlalți participanți la trafic.
+
+(2) Semnalizarea schimbării direcției de mers trebuie să fie menținută pe întreaga durată a manevrei.

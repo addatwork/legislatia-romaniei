@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 38
+
+Conducătorii vehiculelor, cu excepția celor trase sau împinse cu mâna, instructorii auto atestați să efectueze instruirea practică a persoanelor pentru obținerea permisului de conducere, precum și examinatorul autorității competente, în timpul desfășurării probelor practice ale examenului pentru obținerea permisului de conducere, sunt obligați să se supună testării aerului expirat și/sau recoltării probelor biologice în vederea stabilirii alcoolemiei ori a consumului de produse sau substanțe stupefiante ori a medicamentelor cu efecte similare acestora, la solicitarea polițistului rutier.

@@ -1,0 +1,11 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a", "§9"]
+---
+
+# Articolul 62
+
+(1) La intrarea în intersecțiile unde lumina roșie a semaforului este în funcțiune ori indicatoarele obligă la acordarea priorității de trecere, conducătorii autovehiculelor prevăzute la art. 61 alin. (1) trebuie să reducă viteza și să circule cu atenție sporită pentru evitarea producerii unor accidente de circulație, în caz contrar urmând să răspundă potrivit legii.
+
+(2) Când două autovehicule cu regim de circulație prioritară, care se deplasează în misiune având semnalele luminoase și sonore în funcțiune, se apropie de o intersecție, venind din direcții diferite, vehiculul care circulă din partea dreaptă are prioritate.

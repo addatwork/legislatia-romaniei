@@ -1,0 +1,9 @@
+---
+articol: 91
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 91
+
+Neîndeplinirea obligațiilor prevăzute la art. 22 alin. (5) de către medicul de familie, în cazul producerii unui accident de circulație care a avut ca rezultat uciderea sau vătămarea integrității corporale ori a sănătății uneia sau mai multor persoane, ca urmare a afecțiunilor medicale ale conducătorului de vehicul, se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.

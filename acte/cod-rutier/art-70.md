@@ -1,0 +1,13 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 3-a"]
+---
+
+# Articolul 70
+
+(1) Pentru a conduce un moped pe drumurile publice, conducătorul acestuia trebuie să aibă vârsta de cel puțin 16 ani.
+
+(2) Pentru a conduce o bicicletă pe drumurile publice, conducătorul acesteia trebuie să aibă vârsta de cel puțin 14 ani.
+
+(3) Bicicletele și mopedele care circulă pe drumurile publice trebuie să fie echipate cu mijloace de iluminare și dispozitive reflectorizant-fluorescente. Este interzisă circulația acestora pe timp de noapte fără aceste mijloace și dispozitive în stare de funcționare.

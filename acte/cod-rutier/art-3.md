@@ -1,0 +1,9 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+Circulația pe drumurile publice din zona de frontieră și din alte zone pentru care, potrivit legii, s-au stabilit restricții se face cu respectarea reglementărilor instituite pentru acele zone.

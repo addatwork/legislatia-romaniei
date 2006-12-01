@@ -1,0 +1,29 @@
+---
+articol: 32
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 32
+
+(1) Semnalele speciale de avertizare luminoase sunt emise intermitent de dispozitivele de iluminare montate pe autovehicule și au următoarele semnificații:
+
+a) lumina roșie obligă participanții la trafic să oprească în direcția de mers cât mai aproape de marginea drumului;
+
+b) lumina albastră obligă participanții la trafic să acorde prioritate de trecere;
+
+c) lumina galbenă obligă participanții la trafic să circule cu atenție.
+
+(2) Sunt autorizate să utilizeze semnale speciale de avertizare luminoase:
+
+a) pentru lumina roșie - autovehiculele aparținând poliției și pompierilor;
+
+b) pentru lumina albastră - autovehiculele aparținând poliției, jandarmeriei, poliției de frontieră, serviciului de ambulanță sau medicina legală, protecției civile, Ministerului Apărării care însoțesc coloane militare, unităților speciale ale Serviciului Român de Informații și ale Serviciului de Protecție și Paza, Administrației Naționale a Penitenciarelor din cadrul Ministerului Justiției, autovehiculele de serviciu ale procurorilor criminaliști din Ministerul Public, precum și cele aparținând Direcției Naționale Anticorupție, atunci când se deplasează în acțiuni de intervenție sau în misiuni care au caracter de urgență;
+
+c) pentru lumina galbenă - autovehiculele cu mase și/sau dimensiuni de gabarit depășite ori care însoțesc asemenea vehicule, cele care transportă anumite mărfuri sau substanțe periculoase, cele destinate întreținerii, reparării ori verificării unor lucrări efectuate în partea carosabilă sau executării unor lucrări de drumuri, curățeniei străzilor, deszăpezirii sau tractării, transportului și depanării autovehiculelor rămase în pană sau avariate, precum și tractoarele care tractează utilajele agricole și tehnologice agabaritice. Inspectoratul General al Poliției Române poate autoriza utilizarea dispozitivelor speciale luminoase de culoare galbenă pentru autovehiculele stabilite prin prezenta ordonanță de urgență.
+
+(3) Autovehiculele prevăzute la alin. (2) lit. a) și b) trebuie să fie echipate și cu mijloace speciale sonore de avertizare.
+
+(4) Pe autovehiculele aparținând poliției și pe cele prevăzute la alin. (2) lit. c) pot fi instalate și dispozitive luminoase cu mesaje variabile, destinate participanților la trafic.
+
+(5) Mijloacele speciale de avertizare, luminoase sau sonore, se certifică sau se omologhează de autoritatea competentă, potrivit legii. Condițiile de utilizare a acestora se stabilesc prin regulament.

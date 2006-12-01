@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 7
+
+Orice vehicul care circulă pe drumurile publice trebuie să corespundă normelor tehnice privind siguranța circulației rutiere, protecția mediului și utilizarea conform destinației.

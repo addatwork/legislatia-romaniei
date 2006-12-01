@@ -1,0 +1,9 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 39
+
+Proprietarul sau deținătorul unui vehicul este obligat să comunice poliției rutiere, la cererea acesteia și în termenul solicitat, identitatea persoanei căreia i-a încredințat vehiculul pentru a fi condus pe drumurile publice.

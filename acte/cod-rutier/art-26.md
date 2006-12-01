@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 26
+
+Proprietarii sau deținătorii mandatați de autovehicule care efectuează transport public de persoane sau de mărfuri periculoase sunt obligați să asigure testarea anuală a conducătorilor de autovehicule atestați profesional, în scopul însușirii corecte și al respectării de către aceștia a dispozițiilor legale care reglementează circulația pe drumurile publice.

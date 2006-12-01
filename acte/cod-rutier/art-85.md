@@ -1,0 +1,15 @@
+---
+articol: 85
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 85
+
+(1) Punerea în circulație sau conducerea pe drumurile publice a unui autovehicul sau tramvai, neînmatriculat sau neînregistrat, se pedepsește cu închisoare de la unu la 3 ani.
+
+(2) Punerea în circulație sau conducerea pe drumurile publice a unui autovehicul sau tramvai cu număr fals de înmatriculare sau de înregistrare se pedepsește cu închisoare de la unu la 5 ani.
+
+(3) Tractarea unei remorci neînmatriculate sau neînregistrate ori cu număr fals de înmatriculare sau de înregistrare se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
+
+(4) Conducerea pe drumurile publice a unui autovehicul sau tractarea unei remorci ale cărei plăcuțe cu numărul de înmatriculare sau de înregistrare au fost retrase sau a unui vehicul înmatriculat în alt stat, care nu are drept de circulație în România, se pedepsește cu închisoare de la 6 luni la 2 ani.

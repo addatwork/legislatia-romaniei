@@ -1,0 +1,15 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 20
+
+(1) Pentru a conduce un autovehicul pe drumurile publice, conducătorul acestuia trebuie să posede permis de conducere corespunzător și să aibă vârsta minimă de 18 ani împliniți, cu excepția celor care conduc autovehiculele din subcategoriile A1 și B1, care trebuie să aibă vârsta minimă de 16 ani împliniți.
+
+(2) Pentru a conduce pe drumurile publice tractoare, mașini și utilaje autopropulsate agricole, forestiere sau pentru lucrări, conducătorii acestora trebuie să posede permis de conducere valabil pentru categoriile sau subcategoriile prevăzute în regulament.
+
+(3) Conducătorii de tramvaie sau vehicule care efectuează transport public de persoane, precum și cei care conduc autovehicule cu masa maximă autorizată mai mare de 7,5 tone sau cu gabarite depășite ori care transportă produse sau substanțe periculoase trebuie să aibă vârsta minimă de 21 de ani împliniți.
+
+(4) Condițiile de obținere a permisului de conducere se stabilesc prin regulament.

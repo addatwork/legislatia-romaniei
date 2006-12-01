@@ -1,0 +1,29 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 22
+
+(1) Examinarea medicală și psihologică se realizează în scopul certificării stării de sănătate, a calităților fizice și a aptitudinilor necesare unui conducător de autovehicul sau tramvai.
+
+(2) Afecțiunile medicale incompatibile cu calitatea de conducător de autovehicule sau tramvaie se stabilesc de către Ministerul Sănătății Publice și se aprobă prin ordin al ministrului, care se publică în Monitorul Oficial al României, Partea I.
+
+(3) Examinarea medicală și psihologică se realizează în vederea:
+
+a) aprobării prezentării la examen pentru obținerea permisului de conducere;
+
+b) obținerii certificatului de atestare profesională pentru conducătorii de autovehicule și tramvaie;
+
+c) verificării periodice, conform reglementărilor în vigoare.
+
+(4) Examinarea medicală se realizează în instituții medicale autorizate, cu obligația luării în evidență a solicitantului sau a conducătorului de autovehicul sau tramvai de către medicul de familie, iar verificarea psihologică se realizează în laboratoare de specialitate autorizate din cadrul instituțiilor abilitate. Lista instituțiilor medicale și a laboratoarelor de specialitate autorizate se stabilește prin ordin comun al ministrului sănătății publice și al ministrului transporturilor, construcțiilor și turismului, care se publică în Monitorul Oficial al României, Partea I.
+
+(5) Lista unităților de asistență medicală ambulatorie de specialitate autorizate în acest sens se stabilește prin ordin al ministrului sănătății publice, care se publică în Monitorul Oficial al României, Partea I.
+
+(6) Medicul de familie, atunci când constată că o persoană din evidența sa, care poseda permis de conducere, prezintă afecțiuni medicale prevăzute în ordinul ministrului sănătății publice emis conform alin. (2), va solicita examenul de specialitate necesar, iar în cazul în care s-a stabilit că persoana este declarată inaptă medical sau psihologic pentru a conduce un autovehicul sau tramvai, va comunică aceasta imediat poliției rutiere pe raza căreia medicul își desfășoară activitatea.
+
+(7) Permisul de conducere al persoanei care este declarată inaptă medical sau psihologic pentru a conduce autovehicule ori tramvaie se retrage de către poliția rutieră și poate fi redobândit numai după încetarea motivului pentru care s-a luat această măsură.
+
+(8) Avizul de apt sau inapt medical poate fi contestat doar pe baza unei expertize efectuate de instituțiile medico-legale, la solicitarea și pe cheltuiala părților interesate.

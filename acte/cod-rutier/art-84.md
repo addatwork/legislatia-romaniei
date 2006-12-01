@@ -1,0 +1,9 @@
+---
+articol: 84
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 84
+
+Nerespectarea dispozițiilor privind circulația pe drumurile publice, care întrunește elementele constitutive ale unei infracțiuni, atrage răspunderea penală și se sancționează potrivit prezentei ordonanțe de urgență.

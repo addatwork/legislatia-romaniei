@@ -1,0 +1,11 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 10
+
+(1) Este interzisă circulația pe drumurile publice a vehiculelor care nu corespund din punct de vedere tehnic, a celor al căror termen de valabilitate a inspecției tehnice periodice a expirat, precum și a celor neasigurate pentru răspundere civilă pentru caz de pagube produse terților prin accidente de circulație.
+
+(2) Constatarea defecțiunilor tehnice ale vehiculelor se face de către poliția rutieră, iar verificarea stării tehnice a vehiculelor aflate în trafic pe drumurile publice se face de către poliția rutieră, împreună cu instituțiile abilitate de lege.

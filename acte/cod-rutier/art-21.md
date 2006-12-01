@@ -1,0 +1,11 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 21
+
+(1) Conducătorii de autovehicule sau tramvaie trebuie să aibă cunoștințele și îndemânarea necesare conducerii și să fie apți din punct de vedere medical și psihologic.
+
+(2) Conducătorii de autovehicule sau tramvaie vor fi verificați periodic din punct de vedere medical și psihologic, în condițiile stabilite prin reglementările în vigoare.

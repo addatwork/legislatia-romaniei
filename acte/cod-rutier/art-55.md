@@ -1,0 +1,13 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a", "§7"]
+---
+
+# Articolul 55
+
+Intersecțiile sunt:
+
+a) cu circulație nedirijată;
+
+b) cu circulație dirijată. În această categorie sunt incluse și intersecțiile în care circulația se desfășoară în sens giratoriu.

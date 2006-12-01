@@ -1,0 +1,17 @@
+---
+articol: 92
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 92
+
+(1) Fapta săvârșită cu intenție de a sustrage, distruge, degrada ori de a aduce în stare de neîntrebuințare indicatoarele, semafoarele, amenajările rutiere sau crearea de obstacole pe partea carosabilă se pedepsește cu închisoare de la 6 luni la 2 ani sau cu amendă.
+
+(2) Cu pedeapsa prevăzută la alin. (1) se sancționează instalarea de mijloace de semnalizare rutieră sau modificarea pozițiilor acestora, fără autorizație eliberată de autoritățile competente, de natură să inducă în eroare participanții la trafic.
+
+(3) Organizarea sau participarea, în calitate de conducător de vehicul sau de animale, la întreceri neautorizate pe drumurile publice se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
+
+(4) Cu pedeapsa prevăzută la alin. (3) se sancționează blocarea cu intenție a drumului public, dacă se pune în pericol siguranța circulației ori se aduce atingere dreptului la libera circulație a celorlalți participanți la trafic.
+
+(5) Lăsarea fără supraveghere pe partea carosabilă a drumurilor publice a unui vehicul care transportă produse sau substanțe periculoase se pedepsește cu închisoare de la 3 la 7 ani.

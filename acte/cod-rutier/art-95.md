@@ -1,0 +1,15 @@
+---
+articol: 95
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 95
+
+(1) Încălcarea dispozițiilor prezentei ordonanțe de urgență, altele decât cele care întrunesc elementele constitutive ale unei infracțiuni, constituie contravenție și se sancționează cu avertisment ori cu amendă ca sancțiune principală și, după caz, cu una dintre sancțiunile contravenționale complementare prevăzute la art. 96 alin. (2).
+
+(2) Avertismentul constă în atenționarea verbală sau scrisă a contravenientului, însoțită de recomandarea de a respecta dispozițiile legale.
+
+(3) Avertismentul se aplică în cazul în care prin încălcarea normei rutiere nu se pune în pericol siguranța circulației.
+
+(4) Sancțiunile contravenționale prevăzute la alin. (1) se stabilesc și se aplică contravenienților, persoane fizice ori juridice.

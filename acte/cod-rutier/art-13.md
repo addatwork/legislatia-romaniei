@@ -1,0 +1,17 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 13
+
+(1) Autovehiculele și remorcile se înmatriculează permanent sau temporar la autoritatea competentă în a cărei rază teritorială proprietarii își au domiciliul, reședința ori sediul, în condițiile stabilite prin reglementările în vigoare.
+
+(2) Autovehiculele din dotarea Ministerului Apărării, a Ministerului Administrației și Internelor, precum și cele ale Serviciului Român de Informații se înregistrează la aceste instituții și pot, după caz, să fie înmatriculate în condițiile prevăzute la alin. (1).
+
+(3) Până la înmatriculare, vehiculele prevăzute la alin. (1) pot circula cu numere provizorii, pe baza unei autorizații speciale eliberate de autoritatea competentă.
+
+(4) La cerere, persoanelor juridice care fabrică, asamblează, carosează ori testează autovehicule sau remorci li se poate elibera pentru acestea autorizații și numere pentru proba.
+
+(5) Evidența vehiculelor înmatriculate se ține la autoritatea competentă pe raza căreia proprietarul își are domiciliul, reședința sau sediul.

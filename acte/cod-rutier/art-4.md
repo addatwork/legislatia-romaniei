@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 4
+
+Controlul circulației vehiculelor aparținând instituțiilor din sistemul de apărare, ordine publică și siguranță națională se efectuează de către poliția rutieră, precum și de personalul desemnat de către aceste instituții.

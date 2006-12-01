@@ -1,0 +1,11 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 12
+
+(1) Pentru a circula pe drumurile publice, vehiculele, cu excepția celor trase sau împinse cu mâna și a bicicletelor, trebuie să fie înmatriculate ori înregistrate, după caz, și să poarte plăcuțe cu numărul de înmatriculare sau de înregistrare, cu forme, dimensiuni și conținut prevăzute de standardele în vigoare.
+
+(2) Vehiculele care nu sunt supuse înmatriculării sau înregistrării pot circula pe drumurile publice numai în condițiile prevăzute prin regulament.

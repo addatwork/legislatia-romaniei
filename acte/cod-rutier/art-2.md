@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Îndrumarea, supravegherea și controlul respectării normelor de circulație pe drumurile publice se fac de către poliția rutieră din cadrul Inspectoratului General al Poliției Române, care are obligația să ia măsurile legale în cazul în care constată încălcări ale acestora.

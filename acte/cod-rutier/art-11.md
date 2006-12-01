@@ -1,0 +1,33 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 11
+
+(1) Proprietarii de vehicule sau mandatarii acestora sunt obligați să le înmatriculeze sau să le înregistreze, după caz, înainte de a le pune în circulație, conform prevederilor legale.
+
+(2) Înmatricularea vehiculelor are ca scop admiterea în circulația pe drumurile publice doar a vehiculelor omologate, potrivit legii, care corespund normelor privind siguranța circulației și protecției mediului.
+
+(3) Înmatricularea vehiculelor este continuă, de la admiterea în circulație până la scoaterea definitivă din circulație a unui vehicul din categoria celor supuse acestei condiții, potrivit prevederilor prezentei ordonanțe de urgență, și presupune operațiunea de:
+
+a) înscriere în evidențele autorităților competente, potrivit legii, a dobândirii dreptului de proprietate asupra unui vehicul de către primul proprietar;
+
+b) transcriere în evidențele autorităților competente, potrivit legii, a tuturor transmiterilor ulterioare ale dreptului de proprietate asupra unui vehicul.
+
+(4) Operațiunile prevăzute la alin. (3) se realizează pe baza datelor de identificare ale vehiculului și ale proprietarului și se concretizează prin atribuirea unui număr de înmatriculare și prin eliberarea de către autoritățile competente, potrivit legii, a unui certificat de înmatriculare, precum și a plăcuțelor cu numărul de înmatriculare.
+
+(5) În cazul transmiterii dreptului de proprietate asupra unui vehicul, datele noului proprietar se înscriu în evidențele autorităților competente simultan cu menționarea încetării calității de titular al înmatriculării a fostului proprietar.
+
+(6) Solicitanții unei operațiuni de înmatriculare a unui vehicul în evidențele autorităților competente, potrivit legii, trebuie să facă dovada certificării autenticității vehiculului de către Registrul Auto Român în cazurile și condițiile stabilite prin ordin comun al ministrului transporturilor, construcțiilor și turismului și al ministrului administrației și internelor, care se publică în Monitorul Oficial al României, Partea I.
+
+(7) Prevederile alin. (6) nu se aplică în cazul vehiculelor noi, pentru solicitanții operațiunii prevăzute la alin. (3) lit. a).
+
+(8) Cu ocazia realizării oricărei operațiuni de înmatriculare a unui vehicul, verificarea efectuării inspecției tehnice periodice și a asigurării obligatorii de răspundere civilă, respectiv a valabilității acestora, se poate face și pe cale informatică, în condițiile stabilite prin protocol încheiat între autoritatea competentă din subordinea Ministerului Administrației și Internelor cu atribuții de organizare și coordonare a activității de evidență și eliberare a certificatelor de înmatriculare și a plăcuțelor cu numere de înmatriculare și Registrul Auto Român, respectiv Comisia de Supraveghere a Asigurărilor.
+
+(9) Autoritățile competente să realizeze operațiunile de înmatriculare a vehiculelor pot încasa toate taxele și tarifele stabilite potrivit legii, aferente acestor operațiuni, cu excepția primelor de asigurare, pe care le vor vira ulterior persoanelor juridice în drept în baza unor protocoale încheiate cu acestea. Aceste taxe și tarife pot fi încasate de la solicitanți de către persoanele juridice în drept, inclusiv prin mijloace electronice de plată în condițiile stabilite prin protocoale încheiate cu acestea de către autoritățile competente.
+
+(10) Societățile abilitate să comercializeze vehicule noi și societățile de leasing din România pot solicita, pe cale informatică, înmatricularea sau autorizarea provizorie pentru circulație a vehiculelor, prin intermediul unei aplicații informatice puse la dispoziție, în condițiile stabilite prin protocol, de către autoritatea competentă din subordinea Ministerului Administrației și Internelor cu atribuții de organizare și coordonare a activității de evidență și eliberare a certificatelor de înmatriculare și a plăcuțelor cu numere de înmatriculare.
+
+(11) Proprietarul sau deținătorul mandatat al unui vehicul este obligat să solicite autorității competente înscrierea în certificatul de înmatriculare sau de înregistrare a oricărei modificări a datelor de identificare a vehiculului respectiv.

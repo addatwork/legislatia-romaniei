@@ -1,0 +1,91 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 6
+
+În sensul prezentei ordonanțe de urgență, expresiile și termenii de mai jos au următorul înțeles:
+
+1. acordare a priorității - obligația oricărui participant la trafic de a nu își continua deplasarea sau de a nu efectua orice altă manevră, dacă prin acestea îi obligă pe ceilalți participanți la trafic care au prioritate de trecere să își modifice brusc direcția sau viteza de deplasare ori să oprească;
+
+2. acostament - fâșia laterală cuprinsă între limita părții carosabile și marginea platformei drumului;
+
+3. amenajări rutiere - totalitatea construcțiilor, dispozitivelor și oricăror mijloace tehnice, altele decât cele destinate semnalizării, amplasate pe drumul public în scopul asigurării securității rutiere;
+
+4. ansamblu de vehicule - vehiculul cu motor cuplat cu unul sau două vehicule, care circulă pe drum ca o unitate;
+
+5. autostradă - drumul național de mare capacitate și viteză, semnalizat special, rezervat exclusiv circulației autovehiculelor, cu sau fără remorci, care nu servește proprietății riverane, prevăzut cu două căi unidirecționale, separate printr-o zonă mediană sau, în mod excepțional, prin alte modalități, cu excepția unor locuri speciale sau cu caracter temporar, având cel puțin două benzi de circulație pe sens și bandă de urgență, intersecții denivelate și accese limitate, intrarea și ieșirea fiind permise numai prin locuri special amenajate;
+
+6. autovehicul - vehiculul echipat cu motor în scopul deplasării pe drum. Troleibuzele și tractoarele rutiere sunt considerate autovehicule. Mopedele, vehiculele care se deplasează pe șine, denumite tramvaie, tractoarele folosite în exploatările agricole și forestiere, precum și vehiculele pentru efectuarea de servicii sau lucrări, care se deplasează numai ocazional pe drumul public, nu sunt considerate autovehicule;
+
+7. bandă de circulație - subdiviziunea longitudinală a părții carosabile, materializată prin marcaje rutiere sau alte mijloace, dacă are o lățime corespunzătoare pentru circulația într-un sens a unui șir de vehicule, altele decât vehiculele care se deplasează pe două roți;
+
+8. bandă de urgență - subdiviziunea longitudinală suplimentară, situată la extremitatea din partea dreaptă a autostrăzii, în sensul de circulație, destinată exclusiv staționării autovehiculelor în cazuri justificate, precum și circulației autovehiculelor cu regim prioritar care se deplasează la intervenții sau în misiuni cu caracter de urgență;
+
+9. bandă reversibilă - banda de circulație, marcată și semnalizată, situată lângă axa drumului, destinată circulației autovehiculelor într-un sens sau în altul, în funcție de intensitatea traficului;
+
+10. bicicletă - vehiculul prevăzut cu două roți, propulsat exclusiv prin forța musculară, cu ajutorul pedalelor sau manivelelor;
+
+11. coloană oficială - unul sau mai multe vehicule care circulă pe drumul public și sunt însoțite de unul sau mai multe autovehicule ale poliției rutiere, care au în funcțiune semnale speciale de avertizare sonore și luminoase de culoare roșie;
+
+12. conducător - persoana care conduce pe drum un grup de persoane, un vehicul sau animale de tracțiune, animale izolate sau în turmă, de povară ori de călărie;
+
+13. conducător de autovehicul sau tramvai, atestat profesional - persoana fizică posesoare a unui permis de conducere și a unui certificat de atestare profesională, care conduce un autovehicul de o anumită categorie, cu sau fără remorcă, pentru transportul de mărfuri, persoane sau alte servicii;
+
+13^1. constatare amiabilă de accident - procedura prin care doi conducători de vehicule încheie o înțelegere în forma scrisă prin care convin cu privire la circumstanțele producerii unui accident de circulație în care aceștia sunt implicați și din care au rezultat numai pagube materiale, ce se înregistrează la societatea de asigurări care a emis polița de asigurare obligatorie de răspundere civilă pentru prejudicii produse prin accidente de autovehicule, a cărui titular este conducătorul de vehicul vinovat de producerea accidentului sau, după caz, proprietarul ori deținătorul acestuia;
+
+14. drum public - orice cale de comunicație terestră, cu excepția căilor ferate, special amenajată pentru traficul pietonal sau rutier, deschisă circulației publice; drumurile care sunt închise circulației publice sunt semnalizate la intrare cu inscripții vizibile;
+
+15. unități de asistență medicală ambulatorie de specialitate autorizate în acest sens - unitățile sanitare cu personal calificat și dotare corespunzătoare pentru examinarea medicală ambulatorie a candidaților la obținerea permisului de conducere și a conducătorilor de autovehicule sau tramvai, autorizate de autoritățile de sănătate publică județene sau a municipiului București, după caz;
+
+16. intersecție - orice încrucișare, joncțiune sau bifurcare de drumuri la nivel, inclusiv spațiile formate de acestea;
+
+17. localitate - cătunul, satul, comuna, orașul și municipiul ale căror intrări și ieșiri sunt semnalizate în conformitate cu prevederile legale;
+
+18. masă totală maximă autorizată - masa maximă a unui vehicul încărcat, declarată admisibilă în urma omologării de către autoritatea competentă;
+
+19. mijloc tehnic certificat - dispozitivul care dovedește consumul de produse ori substanțe stupefiante sau al medicamentelor cu efecte similare acestora sau prezența în aerul expirat a alcoolului;
+
+20. mijloc tehnic omologat și verificat metrologic - dispozitivul care stabilește concentrația de alcool în aerul expirat ori destinat măsurării vitezei sau prin care se probează încălcări ale unor reguli de circulație;
+
+21. moped - vehiculul cu două, trei sau patru roți, a cărui viteză maximă prin construcție nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală este de cel mult 4 kW;
+
+22. motocicletă - autovehiculul cu două roți, cu sau fără ataș, echipat cu un motor care are o capacitate cilindrică mai mare de 50 cmc și/sau a cărui viteză maximă, prin construcție, depășește 45 km/h;
+
+23. parte carosabilă - porțiunea din platforma drumului destinată circulației vehiculelor; un drum poate cuprinde mai multe părți carosabile complet separate una de cealaltă printr-o zonă despărțitoare sau prin diferență de nivel;
+
+24. participant la trafic - persoana fizică ce utilizează, la un moment dat, drumul public;
+
+25. pistă pentru biciclete - subdiviziunea părții carosabile, a trotuarului ori a acostamentului sau pistă separată de drum, special amenajată, semnalizată și marcată corespunzător, destinată numai circulației bicicletelor și mopedelor;
+
+26. prioritate de trecere - dreptul unui participant la trafic de a trece înaintea celorlalți participanți la trafic cu care se intersectează, în conformitate cu prevederile legale privind circulația pe drumurile publice;
+
+27. remorcă - vehiculul fără motor destinat a fi tractat de un autovehicul sau de un tractor;
+
+28. remorcă ușoară - remorca a cărei masă totală maximă autorizată nu depășește 750 kg;
+
+29. semiremorcă - remorca a cărei masă totală maximă autorizată este preluată în parte de către un autovehicul sau de către un tractor;
+
+30. tractor - vehiculul cu motor, pe roți sau pe șenile, conceput special pentru a trage sau a împinge anumite utilaje sau remorci folosite în exploatările agricole ori forestiere sau pentru alte lucrări, care se deplasează numai ocazional pe drumul public;
+
+31. tractor rutier - tractorul pe roți, cu cel puțin două axe, utilizat pentru executarea de lucrări, precum și pentru tractarea unor remorci folosite pentru transportul de persoane sau bunuri și care se deplasează, de regulă, pe drumul public;
+
+32. trecere la nivel - încrucișarea la nivel dintre un drum public și o cale ferată sau linie de tramvai, care dispune de o platformă independentă;
+
+33. trotuar - spațiul longitudinal situat în partea laterală a drumului, separat în mod vizibil de partea carosabilă prin diferență sau fără diferență de nivel, destinat circulației pietonilor;
+
+34. deținător - persoana fizică sau juridică care folosește un vehicul în baza unui contract de leasing sau contract de închiriere;
+
+35. vehicul - sistemul mecanic care se deplasează pe drum, cu sau fără mijloace de autopropulsare, utilizat în mod curent pentru transportul de persoane și/sau bunuri ori pentru efectuarea de servicii sau lucrări;
+
+36. vehicul cu mase sau dimensiuni de gabarit depășite - vehiculul care, datorită dimensiunilor sale ori mărfurilor transportate, depășește masele totale maxime admise sau dimensiunile de gabarit admise, prevăzute în reglementările legale;
+
+37. vehicul în circulație internațională sau în trafic internațional - vehiculul care, prin deplasarea sa, depășește cel puțin o frontieră de stat;
+
+38. zona drumului public cuprinde suprafața de teren ocupată de elementele constructive ale drumului, zona de protecție și zona de siguranță. Limitele zonelor drumurilor se stabilesc în conformitate cu prevederile legale;
+
+39. zonă pietonală - perimetrul care cuprinde una sau mai multe străzi rezervate circulației pietonilor, unde accesul vehiculelor este supus unor reguli speciale de circulație, având intrările și ieșirile semnalizate în conformitate cu prevederile legale;
+
+40. zonă rezidențială - perimetrul dintr-o localitate unde se aplică reguli speciale de circulație, având intrările și ieșirile semnalizate în conformitate cu prevederile legale.
