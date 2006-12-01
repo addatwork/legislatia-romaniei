@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul IV", "Secțiunea I"]
 
 # Articolul 93
 
-(1) Valoarea nominală a unei acțiuni nu va putea fi mai mică de 1.000 lei.
+(1) Valoarea nominală a unei acțiuni nu va putea fi mai mică de 0,1 lei.
 
 (2) Acțiunile vor cuprinde:
 
@@ -20,4 +20,4 @@ d) avantajele acordate fondatorilor.
 
 (3) Pentru acțiunile nominative se vor mai menționa: numele, prenumele, codul numeric personal și domiciliul acționarului persoană fizică; denumirea, sediul, numărul de înmatriculare și codul unic de înregistrare ale acționarului persoană juridică, după caz.
 
-(4) Acțiunile trebuie să poarte semnătura a doi administratori, când sunt mai mulți, sau a unicului administrator.
+(4) Acțiunile trebuie să poarte semnătura a 2 membri ai consiliului de administrație, respectiv ai directoratului, sau, după caz, semnătura administratorului unic, respectiv a directorului general unic.

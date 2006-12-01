@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 35
 
-Societățile comerciale pe acțiuni constituite prin subscripție publică sunt considerate societăți deținute public în sensul Ordonanței de urgență a Guvernului nr. 28/2002 privind valorile mobiliare, serviciile de investiții financiare și piețele reglementate, care se completează cu dispozițiile prezentei legi în ceea ce privește înmatricularea în registrul comerțului.
+Abrogat.

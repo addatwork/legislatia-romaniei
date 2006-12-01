@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 18
 
-(1) Când societatea pe acțiuni se constituie prin subscripție publică, fondatorii vor întocmi un prospect de emisiune, care va cuprinde datele prevăzute la art. 8, cu excepția celor privind pe administratori și cenzori, și în care se va stabili data închiderii subscripției.
+(1) Când societatea pe acțiuni se constituie prin subscripție publică, fondatorii vor întocmi un prospect de emisiune, care va cuprinde datele prevăzute la art. 8, cu excepția celor privind pe administratori și directori, respectiv pe membrii directoratului și ai consiliului de supraveghere, precum și pe cenzori sau, după caz, pe auditorul financiar, și în care se va stabili data închiderii subscripției.
 
 (2) Prospectul de emisiune semnat de fondatori în formă autentică va trebui depus, înainte de publicare, la oficiul registrului comerțului din județul în care se va stabili sediul societății.
 

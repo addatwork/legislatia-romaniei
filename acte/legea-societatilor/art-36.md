@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul III"]
 
 # Articolul 36
 
-(1) În termen de 15 zile de la data încheierii actului constitutiv, fondatorii sau administratorii societății ori un împuternicit al acestora vor cere înmatricularea societății în registrul comerțului în a cărui rază teritorială își va avea sediul societatea.
+(1) În termen de 15 zile de la data încheierii actului constitutiv, fondatorii, primii administratori sau, dacă este cazul, primii membri ai directoratului și ai consiliului de supraveghere ori un împuternicit al acestora vor cere înmatricularea societății în registrul comerțului în a cărui rază teritorială își va avea sediul societatea. Ei răspund în mod solidar pentru orice prejudiciu pe care îl cauzează prin neîndeplinirea acestei obligații.
 
 (2) Cererea va fi însoțită de:
 
@@ -16,10 +16,12 @@ b) dovada efectuării vărsămintelor în condițiile actului constitutiv;
 
 c) dovada sediului declarat și a disponibilității firmei;
 
-d) actele privind proprietatea asupra aporturilor în natură, iar în cazul în care printre ele figurează și imobile, certificatul constatator al sarcinilor de care sunt grevate;
+d) în cazul aporturilor în natură subscrise și vărsate la constituire, actele privind proprietatea, iar în cazul în care printre ele figurează și imobile, certificatul constatator al sarcinilor de care sunt grevate;
 
 e) actele constatatoare ale operațiunilor încheiate în contul societății și aprobate de asociați;
 
-f) declarația pe propria răspundere a fondatorilor, a administratorilor și a cenzorilor că îndeplinesc condițiile prevăzute de prezenta lege.
+f) declarația pe propria răspundere a fondatorilor, a primilor administratori, respectiv a primilor membri ai directoratului și ai consiliului de supraveghere, și, dacă este cazul, a cenzorilor, că îndeplinesc condițiile prevăzute de prezenta lege;
 
-(3) Toate avizele sau actele de autorizare, eliberate de către autoritățile publice în funcție de obiectul de activitate al unei societăți, vor fi solicitate de către oficiul registrului comerțului, în termen de 5 zile de la înregistrarea cererii, iar autoritățile competente vor trebui să emită avizele sau actele de autorizare în termen de 15 zile. Nu este necesar a se depune avizele sau autorizările tehnice și nici cele a căror eliberare este legal condiționată de înmatricularea societății.
+g) alte acte sau avize prevăzute de legi speciale în vederea constituirii.
+
+(3) Abrogat.

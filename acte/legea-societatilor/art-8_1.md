@@ -1,0 +1,13 @@
+---
+articol: 8^1
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 8^1
+
+Datele de identificare prevăzute la art. 7 lit. a), e) și e^1), respectiv la art. 8 lit. a), g) și h), includ:
+
+a) pentru persoanele fizice: numele, prenumele, codul numeric personal și, dacă este cazul, echivalentul acestuia, potrivit legislației naționale aplicabile, locul și data nașterii, domiciliul și cetățenia;
+
+b) pentru persoanele juridice: denumirea, sediul, naționalitatea, numărul de înregistrare în registrul comerțului sau codul unic de înregistrare, potrivit legii naționale aplicabile.

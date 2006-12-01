@@ -1,16 +1,16 @@
 {
   "cod": "legea-societatilor",
   "titlu": "Legea societăților (Legea nr. 31/1990)",
-  "in_vigoare_din": "2006-07-20",
+  "in_vigoare_din": "2006-12-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
   "act_modificator": {
-    "titlu": "Legea nr. 85/2006",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 359 din 21 aprilie 2006",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/71011"
+    "titlu": "Legea nr. 441/2006",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 955 din 28 noiembrie 2006",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/77185"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/74586",
-  "articole": 294,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/77356",
+  "articole": 366,
   "cuprins": [
     {
       "nivel": 0,
@@ -86,6 +86,31 @@
       "nivel": 2,
       "eticheta": "Secțiunea a III-a",
       "denumire": "Despre administrația societății"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea I",
+      "denumire": "Sistemul unitar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea a II-a",
+      "denumire": "Sistemul dualist"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "A",
+      "denumire": "Directoratul"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "B",
+      "denumire": "Consiliul de supraveghere"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea a III-a",
+      "denumire": "Dispoziții comune pentru sistemul unitar și sistemul dualist"
     },
     {
       "nivel": 2,
@@ -170,7 +195,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul VIII",
-      "denumire": "Infracțiuni"
+      "denumire": "Contravenții și infracțiuni"
     },
     {
       "nivel": 0,

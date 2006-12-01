@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 27
 
-(1) După ce experții au depus raportul de evaluare prevăzut la art. 38, fondatorii convoacă din nou adunarea constitutivă, conform dispozițiilor art. 20.
+(1) Abrogat.
 
 (2) Dacă valoarea aporturilor în natură, stabilită de experți, este inferioară cu o cincime aceleia prevăzute de fondatori în prospectul de emisiune, oricare acceptant se poate retrage, anunțându-i pe fondatori, până la data fixată pentru adunarea constitutivă.
 

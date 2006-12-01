@@ -1,0 +1,9 @@
+---
+articol: 9^1
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 9^1
+
+Societatea în nume colectiv, societatea în comandită simplă și societatea cu răspundere limitată sunt obligate să verse integral la data constituirii capitalul social subscris.

@@ -8,10 +8,12 @@ cale: ["Titlul II", "Capitolul II"]
 
 Adunarea constitutivă are următoarele obligații:
 
-- verifică existența vărsămintelor;
+a) verifică existența vărsămintelor;
 
-- examinează și validează raportul experților de evaluare a aporturilor în natură; aprobă participările la beneficii ale fondatorilor și operațiunile încheiate în contul societății;
+b) examinează și validează raportul experților de evaluare a aporturilor în natură;
 
-- discută și aprobă actul constitutiv al societății, membrii prezenți reprezentând, în acest scop, și pe cei absenți, și desemnează pe aceia care se vor prezenta pentru autentificarea actului și îndeplinirea formalităților cerute pentru constituirea societății;
+c) aprobă participările la profit ale fondatorilor și operațiunile încheiate în contul societății;
 
-- numește pe administratori și cenzori.
+d) discută și aprobă actul constitutiv al societății, membrii prezenți reprezentând, în acest scop, și pe cei absenți, și îi desemnează pe aceia care se vor prezenta pentru autentificarea actului și îndeplinirea formalităților cerute pentru constituirea societății;
+
+e) numește primii membri ai consiliului de administrație, respectiv ai consiliului de supraveghere, și primii cenzori sau, după caz, primul auditor financiar.

@@ -18,7 +18,7 @@ d) lipsește încheierea judecătorului delegat de înmatriculare a societății
 
 e) lipsește autorizarea legală administrativă de constituire a societății;
 
-f) actul constitutiv nu prevede denumirea, sediul societății, obiectul său de activitate, aporturile asociaților și capitalul social subscris și vărsat;
+f) actul constitutiv nu prevede denumirea societății, obiectul său de activitate, aporturile asociaților sau capitalul social subscris;
 
 g) s-au încălcat dispozițiile legale privind capitalul social minim, subscris și vărsat;
 
