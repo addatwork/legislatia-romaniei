@@ -14,4 +14,4 @@ cale: ["Capitolul I"]
 
 (4) În cazul în care instanța de contencios administrativ a constatat nelegalitatea actului, instanța în fața căreia s-a ridicat excepția va soluționa cauza, fără a ține seama de actul a cărui nelegalitate a fost constatată.
 
-> Alin. (3) este suspendat din 14 noiembrie 2006: declarat neconstituțional prin Decizia Curții Constituționale nr. 647/2006 (Monitorul Oficial nr. 921 din 14 noiembrie 2006).
+> Alin. (3) nu mai produce efecte din 29 decembrie 2006: declarat neconstituțional prin Decizia Curții Constituționale nr. 647/2006 (Monitorul Oficial nr. 921 din 14 noiembrie 2006).
