@@ -1,0 +1,93 @@
+{
+  "cod": "legea-finantelor-publice-locale",
+  "titlu": "Legea finanțelor publice locale (Legea nr. 273/2006)",
+  "in_vigoare_din": "2007-01-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 618 din 18 iulie 2006",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/82606",
+  "articole": 86,
+  "anexe": 2,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Principii, reguli și responsabilități"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Principii și reguli bugetare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Alte principii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Competențe și responsabilități în procesul bugetar"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Procesul bugetar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Proceduri privind elaborarea bugetelor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Calendarul bugetar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Prevederi referitoare la investiții publice locale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Execuția bugetară"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Împrumuturi"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Finanțarea instituțiilor publice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Criza financiară și insolvența unităților administrativ-teritoriale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții instituționale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IX",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

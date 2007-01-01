@@ -1,0 +1,9 @@
+---
+articol: 81
+titlu: "Regimul veniturilor bugetelor prevăzute la art. 1 alin. (2)"
+cale: ["Capitolul IX"]
+---
+
+# Articolul 81 - Regimul veniturilor bugetelor prevăzute la art. 1 alin. (2)
+
+Întocmirea și depunerea declarațiilor, stingerea obligațiilor bugetare, soluționarea contestațiilor, controlul fiscal, executarea creanțelor bugetare, precum și cele referitoare la evaziunea fiscala se supun legislației în domeniu.

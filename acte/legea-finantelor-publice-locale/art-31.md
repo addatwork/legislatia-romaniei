@@ -1,0 +1,13 @@
+---
+articol: 31
+titlu: "Activități de natură economică"
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 31 - Activități de natură economică
+
+(1) Serviciile publice de interes local care desfășoară activități de natură economică au obligația calculării, înregistrării și recuperării uzurii fizice și morale a mijloacelor fixe aferente acestor activități prin tarif sau preț, potrivit legii.
+
+(2) Sumele reprezentând amortizarea calculată pentru aceste mijloace fixe se colectează într-un cont distinct, deschis la unitățile Trezoreriei Statului, se utilizează exclusiv pentru realizarea de investiții în domeniul respectiv și se evidentiaza distinct în programul de investiții, ca sursa de finanțare a acestora, cu excepțiile prevăzute în acordurile de împrumut sau de garanție încheiate cu instituțiile financiare internaționale.
+
+(3) Activitățile de natură economică pentru care se calculează amortizarea mijloacelor fixe se stabilesc prin hotărâre a Guvernului.

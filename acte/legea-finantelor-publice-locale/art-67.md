@@ -1,0 +1,17 @@
+---
+articol: 67
+titlu: "Finanțarea instituțiilor publice"
+cale: ["Capitolul V"]
+---
+
+# Articolul 67 - Finanțarea instituțiilor publice
+
+(1) Finanțarea cheltuielilor curente și de capital ale instituțiilor publice se asigura astfel:
+
+a) integral din bugetul local;
+
+b) din venituri proprii și din subvenții acordate de la bugetul local;
+
+c) integral din venituri proprii.
+
+(2) Instituțiile publice, finanțate integral din bugetul local, varsă veniturile realizate la acest buget.

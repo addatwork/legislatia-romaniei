@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: "Propunerile bugetare ale ordonatorilor principali de credite"
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 38 - Propunerile bugetare ale ordonatorilor principali de credite
+
+Ordonatorii principali de credite, pe baza limitelor sumelor primite potrivit prevederilor art. 37, elaborează și depun la direcțiile generale ale finanțelor publice, până la data de 1 iulie a fiecărui an, proiectele bugetelor locale echilibrate și anexele la acestea pentru anul bugetar următor, precum și estimările pentru următorii 3 ani, urmând ca acestea să transmită proiectele bugetelor locale pe ansamblul județului și municipiului București la Ministerul Finanțelor Publice, până la data de 15 iulie a fiecărui an.

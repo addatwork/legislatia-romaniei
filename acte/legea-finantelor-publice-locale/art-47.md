@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: "Acordurile internaționale legate de investițiile publice locale"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 47 - Acordurile internaționale legate de investițiile publice locale
+
+Toate angajamentele legale din care rezultă o cheltuială pentru investiții publice și alte cheltuieli asimilate investițiilor, cofinanțate din surse externe, se vor efectua în conformitate cu prevederile acordului de finanțare.

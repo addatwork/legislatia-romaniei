@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: "Competente în stabilirea impozitelor și taxelor locale"
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 27 - Competente în stabilirea impozitelor și taxelor locale
+
+Impozitele și taxele locale se aprobă de consiliile locale, județene și de Consiliul General al Municipiului București, după caz, în limitele și în condițiile legii.

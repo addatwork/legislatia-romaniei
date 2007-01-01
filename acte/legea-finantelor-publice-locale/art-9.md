@@ -1,0 +1,11 @@
+---
+articol: 9
+titlu: "Principiul unității"
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 9 - Principiul unității
+
+(1) Veniturile și cheltuielile bugetare se înscriu într-un singur document, pentru a se asigura utilizarea eficientă și monitorizarea fondurilor publice locale.
+
+(2) Se interzic reținerea și utilizarea de venituri în regim extrabugetar, precum și constituirea de fonduri publice locale în afara bugetelor locale, dacă legea nu prevede altfel.

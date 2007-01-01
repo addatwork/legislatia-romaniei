@@ -1,0 +1,33 @@
+---
+articol: 42
+titlu: "Informații privind programele de investiții publice"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 42 - Informații privind programele de investiții publice
+
+(1) Ordonatorii principali de credite ai bugetelor locale întocmesc anual programul de investiții publice pe clasificația funcțională.
+
+(2) Pentru fiecare obiectiv inclus în programul de investiții sunt prezentate informații financiare și nefinanciare.
+
+(3) Informațiile financiare vor include:
+
+a) valoarea totala a proiectului;
+
+b) creditele de angajament;
+
+c) creditele bugetare;
+
+d) graficul de finanțare, pe surse și ani, corelat cu graficul de execuție;
+
+e) analiza cost-beneficiu, care va fi realizata și în cazul obiectivelor în derulare;
+
+f) costurile de funcționare și de întreținere după punerea în funcțiune.
+
+(4) Informațiile nefinanciare vor include:
+
+a) strategia în domeniul investițiilor, care va cuprinde în mod obligatoriu prioritățile investiționale și legătura dintre diferite proiecte, criteriile de analiza care determină introducerea în programul de investiții a obiectivelor noi, în detrimentul celor în derulare;
+
+b) descrierea proiectului;
+
+c) stadiul fizic al obiectivelor.

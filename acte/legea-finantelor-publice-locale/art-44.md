@@ -1,0 +1,15 @@
+---
+articol: 44
+titlu: "Aprobarea proiectelor de investiții publice locale"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 44 - Aprobarea proiectelor de investiții publice locale
+
+(1) Documentațiile tehnico-economice ale obiectivelor de investiții noi, a căror finanțare se asigura integral sau în completare din bugetele locale, precum și ale celor finanțate din împrumuturi interne și externe, contractate direct sau garantate de autoritățile administrației publice locale, se aprobă de către autoritățile deliberative.
+
+(2) Documentațiile tehnico-economice ale obiectivelor de investiții noi, care se finanțează din împrumuturi externe și, în completare, din transferuri de la bugetul de stat și din alte surse, precum și ale celor finanțate integral sau în completare din împrumuturi externe contractate ori garantate de stat, indiferent de valoarea acestora, se supun spre aprobare Guvernului.
+
+(3) Pentru investițiile destinate prevenirii sau înlăturării efectelor produse de acțiuni accidentale și de calamități naturale, documentațiile tehnico-economice, precum și notele de fundamentare privind celelalte cheltuieli de investiții cuprinse în poziția globală alte cheltuieli de investiții, elaborate și avizate potrivit dispozițiilor legale, se aprobă de ordonatorii principali de credite, cu informarea imediata a autorităților deliberative.
+
+(4) Ordonatorii principali de credite, pe propria răspundere, actualizează și aprobă valoarea fiecărui obiectiv de investiții nou sau în continuare, indiferent de sursele de finanțare ori de competenta de aprobare a acestora, în funcție de evoluția indicilor de prețuri. Aceasta operațiune este supusă controlului financiar preventiv propriu.

@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: "Condiții pentru includerea investițiilor în proiectul bugetului"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 45 - Condiții pentru includerea investițiilor în proiectul bugetului
+
+(1) Obiectivele de investiții și celelalte cheltuieli asimilate investițiilor se cuprind în programele de investiții anuale, anexe la buget, numai dacă, în prealabil, documentațiile tehnico-economice, respectiv notele de fundamentare privind necesitatea și oportunitatea efectuării cheltuielilor asimilate investițiilor, au fost elaborate și aprobate potrivit dispozițiilor legale.
+
+(2) Ordonatorii principali de credite stabilesc prioritățile în repartizarea sumelor pe fiecare obiectiv înscris în programul de investiții, în limita fondurilor cuprinse în proiectul de buget cu aceasta destinație, asigurând totodată realizarea obiectivelor de investiții în cadrul duratelor de execuție aprobate.

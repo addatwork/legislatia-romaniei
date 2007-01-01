@@ -1,0 +1,11 @@
+---
+articol: 15
+titlu: "Principiul solidarității"
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 15 - Principiul solidarității
+
+(1) Prin politicile bugetare locale se poate realiza ajutorarea unităților administrativ-teritoriale, precum și a persoanelor fizice aflate în situație de extrema dificultate, prin alocarea de sume din fondul de rezervă bugetară constituit în bugetul local.
+
+(2) Din fondul de rezervă bugetară constituit în bugetul local consiliile locale, județene sau Consiliul General al Municipiului București, după caz, pot aproba acordarea de ajutoare către unitățile administrativ-teritoriale aflate în situații de extrema dificultate, la cererea publică a primarilor acestor unități administrativ-teritoriale sau din proprie inițiativă.

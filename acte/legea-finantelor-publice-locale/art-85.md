@@ -1,0 +1,9 @@
+---
+articol: 85
+titlu: "Procedura crizei financiare și a insolvenței unităților administrativ-teritoriale"
+cale: ["Capitolul IX"]
+---
+
+# Articolul 85 - Procedura crizei financiare și a insolvenței unităților administrativ-teritoriale
+
+În termen de 6 luni de la intrarea în vigoare a prezentei legi, Ministerul Administrației și Internelor și Ministerul Finanțelor Publice elaborează proiectul de lege speciala privind procedura de aplicare a prevederilor art. 74 și 75.
