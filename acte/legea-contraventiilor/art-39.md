@@ -12,8 +12,12 @@ a) de către organul din care face parte agentul constatator, ori de câte ori n
 
 b) de către instanța judecătorească, în celelalte cazuri.
 
-(2) În vederea executării amenzii organele prevăzute la alin. (1) vor comunică din oficiu organelor de specialitate, conform prevederilor legale privind executarea creanțelor bugetare, în a căror rază teritorială domiciliază sau își are sediul contravenientul, procesul-verbal de constatare a contravenției și de aplicare a sancțiunii, neatacat în termen de 15 zile de la data înmânării sau comunicării acestuia, ori, după caz, dispozitivul hotărârii judecătorești irevocabile prin care s-a soluționat plângerea.
+(2) În vederea executării amenzii, organele prevăzute la alin. (1) vor comunica din oficiu procesul-verbal de constatare a contravenției și de aplicare a sancțiunii, neatacat cu plângere în termenul legal, în termen de 30 de zile de la data expirării acestui termen, ori, după caz, dispozitivul hotărârii judecătorești irevocabile prin care s-a soluționat plângerea, în termen de 30 de zile de la data la care hotărârea a devenit irevocabilă, astfel:
 
-(3) Executarea se face în condițiile prevăzute de dispozițiile legale privind executarea silită a creanțelor bugetare.
+a) pentru sumele care se fac venit integral la bugetele locale, organelor de specialitate ale unităților administrativ-teritoriale în a căror rază teritorială domiciliază contravenientul persoană fizică sau, după caz, își are domiciliul fiscal contravenientul persoană juridică;
+
+b) pentru sumele care se fac venit integral la bugetul de stat, organelor de specialitate ale unităților subordonate Ministerului Finanțelor Publice - Agenția Națională de Administrare Fiscală, în a căror rază teritorială își are domiciliul fiscal contravenientul persoană juridică.
+
+(3) Executarea se face în condițiile prevăzute de dispozițiile legale privind executarea silită a creanțelor fiscale.
 
 (4) Împotriva actelor de executare se poate face contestație la executare, în condițiile legii.

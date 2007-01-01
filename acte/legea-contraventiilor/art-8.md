@@ -18,4 +18,6 @@ c) 50 milioane lei, în cazul contravențiilor stabilite prin hotărâri ale con
 
 d) 25 milioane lei, în cazul contravențiilor stabilite prin hotărâri ale consiliilor locale ale comunelor, orașelor, municipiilor și ale sectoarelor municipiului București.
 
-(3) Sumele provenite din amenzile aplicate în conformitate cu legislația în vigoare se fac venit integral la bugetul de stat, cu excepția celor aplicate, potrivit legii, de către autoritățile administrației publice locale și amenzilor privind circulația pe drumurile publice, care se fac venit integral la bugetele locale.
+(3) Sumele provenite din amenzile aplicate persoanelor juridice în conformitate cu legislația în vigoare se fac venit integral la bugetul de stat, cu excepția celor aplicate, potrivit legii, de autoritățile administrației publice locale și amenzilor privind circulația pe drumurile publice, care se fac venit integral la bugetele locale.
+
+(4) Sumele provenite din amenzile aplicate persoanelor fizice în conformitate cu legislația în vigoare se fac venit integral la bugetele locale.
