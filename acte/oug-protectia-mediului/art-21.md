@@ -14,6 +14,10 @@ b) evaluarea impactului asupra mediului;
 
 c) bilanțul de mediu;
 
+d) raportul de amplasament;
+
+e) raportul de securitate.
+
 (2) Procedura de atestare a persoanelor fizice și juridice se stabilește prin ordin al conducătorului autorității publice centrale pentru protecția mediului în termen de 6 luni de la data intrării în vigoare a prezentei ordonanțe de urgență.
 
 (3) Cheltuielile pentru elaborarea evaluării de mediu, evaluării impactului asupra mediului, bilanțului de mediu, raportului de amplasament și raportului de securitate sunt suportate de titularul planului, programului, proiectului sau al activității.
