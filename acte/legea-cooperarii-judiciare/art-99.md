@@ -1,0 +1,15 @@
+---
+articol: 99
+titlu: "Concursul de cereri"
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 99 - Concursul de cereri
+
+(1) În cazul în care două sau mai multe state membre au emis un mandat european de arestare în legătură cu aceeași persoană, autoritatea judiciară de executare română va decide asupra priorității de executare, ținând seama de toate circumstanțele și, în special, de locul săvârșirii și gravitatea infracțiunii, de data emiterii mandatelor, precum și de împrejurarea că mandatul a fost emis în vederea urmăririi penale, a judecății sau în vederea executării unei pedepse sau a unei măsuri de siguranță. Autoritatea judiciară de executare română va putea solicita, dacă este cazul, avizul Eurojust cu privire la această hotărâre.
+
+(2) În cazul concurenței între un mandat european de arestare și o cerere de extrădare prezentată de către un stat terț, autoritatea judiciară de executare română va decide luând în considerare toate circumstanțele și în special cele prevăzute la alin. (1) și cele prevăzute în convenția de extrădare aplicabilă în relația cu statul terț. În cazul în care va da prioritate cererii de extrădare, se vor aplica dispozițiile titlului II.
+
+(3) În cazul în care decide să se acorde întâietate cererii de extrădare, autoritatea judiciară de executare română va aduce acest lucru la cunoștința autorității emitente a mandatului european de arestare.
+
+(4) Dispozițiile prezentului articol nu aduc atingere obligațiilor derivate din calitatea de parte la Statutul Curții Penale Internaționale.

@@ -1,0 +1,17 @@
+---
+articol: 96
+titlu: "Predarea persoanei urmărite"
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 96 - Predarea persoanei urmărite
+
+(1) Predarea se realizează de către poliție, după o informare prealabilă a autorității desemnate în acest scop de către autoritatea judiciară emitentă asupra locului și datei fixate, în termen de 10 zile de la pronunțarea hotărârii judecătorești de predare.
+
+(2) Dacă, din motive independente de voința unuia dintre statele emitente sau de executare, predarea nu se poate efectua în acest termen, autoritățile judiciare implicate vor intra imediat în contact pentru a fixa o nouă dată de predare. În acest caz, predarea va avea loc în termen de 10 zile de la noua dată convenită.
+
+(3) În mod excepțional, predarea poate fi amânată temporar, pentru motive umanitare serioase, cum ar fi existența unor temeiuri suficiente pentru a se crede că predarea va periclita, în mod evident, viața sau sănătatea persoanei solicitate. Executarea mandatului european de arestare va avea loc imediat ce aceste motive încetează să existe. În acest sens, autoritatea judiciară executoare va informa de îndată autoritatea judiciară emitentă și împreună vor conveni o nouă dată de predare. În acest caz, predarea va avea loc în termen de 10 zile de la noua dată astfel convenită.
+
+(4) În cazul în care sunt depășite termenele maxime pentru predare, fără ca persoana în cauză să fie primită de către statul emitent, se va proceda la punerea în libertate a persoanei urmărite, fără ca acest fapt să constituie un motiv de refuz al executării unui viitor mandat european de arestare, bazat pe aceleași fapte.
+
+(5) În toate cazurile, în momentul predării, autoritatea judiciară de executare română va aduce la cunoștința autorității judiciare emitente durata privării de libertate pe care a suferit-o persoană la care se referă mandatul european de arestare, cu scopul de a fi dedusă din pedeapsa sau din măsura de siguranță care se va aplica.

@@ -1,7 +1,7 @@
 {
   "cod": "legea-cooperarii-judiciare",
   "titlu": "Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004)",
-  "in_vigoare_din": "2006-06-24",
+  "in_vigoare_din": "2007-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 594 din 1 iulie 2004",
   "act_modificator": {
@@ -10,7 +10,7 @@
     "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/72813"
   },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/73127",
-  "articole": 164,
+  "articole": 216,
   "anexe": 1,
   "cuprins": [
     {
@@ -77,6 +77,31 @@
       "nivel": 1,
       "eticheta": "Capitolul III",
       "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Cooperarea cu statele membre ale Uniunii Europene în baza unui mandat european de arestare și predare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Emiterea unui mandat european de arestare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Executarea unui mandat european de arestare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Alte dispoziții"
     },
     {
       "nivel": 0,

@@ -1,0 +1,11 @@
+---
+articol: 97
+titlu: "Predarea amânată sau condiționată"
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 97 - Predarea amânată sau condiționată
+
+(1) Când persoana urmărită este urmărită penal sau judecată de autoritățile judiciare române pentru o faptă diferită de cea care motivează mandatul european de arestare, autoritatea judiciară de executare română, chiar dacă s-a dispus executarea mandatului, va putea amâna predarea până la terminarea judecății sau până la executarea pedepsei.
+
+(2) În situația prevăzută la alin. (1), dacă autoritatea judiciară emitentă o solicită, autoritatea judiciară de executare română poate dispune predarea temporară a persoanei urmărite, în condițiile stabilite printr-un acord încheiat în scris cu autoritatea judiciară emitentă.

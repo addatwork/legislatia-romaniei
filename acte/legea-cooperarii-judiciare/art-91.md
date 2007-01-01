@@ -1,0 +1,13 @@
+---
+articol: 91
+titlu: "Drepturile persoanei arestate în baza unui mandat european de arestare"
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 91 - Drepturile persoanei arestate în baza unui mandat european de arestare
+
+(1) Persoana arestată are dreptul să fie informată cu privire la conținutul mandatului european de arestare.
+
+(2) Persoana arestată are dreptul să fie asistată de un apărător ales sau numit din oficiu de instanță.
+
+(3) Persoana arestată care nu înțelege sau nu vorbește limba română are dreptul la interpret, asigurat gratuit de către instanță.
