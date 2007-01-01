@@ -1,0 +1,11 @@
+---
+articol: 85
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 85
+
+(1) Gradele de handicap sunt: ușor, mediu, accentuat și grav.
+
+(2) Tipurile de handicap sunt: fizic, vizual, auditiv, surdocecitate, somatic, mintal, psihic, HIV/SIDA, asociat, boli rare.

@@ -1,0 +1,17 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 31
+
+(1) Persoanele cu handicap beneficiază de servicii sociale acordate:
+
+a) la domiciliu;
+
+b) în comunitate;
+
+c) în centre de zi și centre rezidențiale, publice sau private.
+
+(2) Serviciile sociale destinate persoanelor cu handicap sunt proiectate și adaptate conform nevoilor individuale ale persoanei.

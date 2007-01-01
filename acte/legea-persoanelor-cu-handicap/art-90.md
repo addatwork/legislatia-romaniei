@@ -1,0 +1,9 @@
+---
+articol: 90
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 90
+
+În activitatea de protecție și promovare a drepturilor persoanelor cu handicap, Autoritatea Națională pentru Persoanele cu Handicap și autoritățile administrației publice centrale și locale întrețin relații de dialog, colaborare și parteneriat cu organizațiile neguvernamentale ale persoanelor cu handicap sau care reprezintă interesele acestora, precum și cu instituțiile de cult recunoscute de lege cu activitate în domeniu.

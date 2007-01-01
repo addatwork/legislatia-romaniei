@@ -1,0 +1,13 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 43
+
+Autoritățile administrației publice locale prevăzute la art. 42 alin. (2) au obligația:
+
+a) de a angaja și salariza asistentul personal al persoanei cu handicap grav, în condițiile legii;
+
+b) de a asigura și garanta plata indemnizației lunare, în cazul în care persoana cu handicap grav sau reprezentantul ei legal a optat pentru aceasta.

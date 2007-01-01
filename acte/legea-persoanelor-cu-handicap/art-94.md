@@ -1,0 +1,11 @@
+---
+articol: 94
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 94
+
+(1) Produsele și serviciile realizate de centrele pentru persoanele cu handicap, aflate în coordonarea Autorității Naționale pentru Persoanele cu Handicap, pot fi valorificate către persoane fizice și juridice.
+
+(2) Sumele obținute în condițiile prevăzute la alin. (1) se fac venit la bugetul local al unității administrativ-teritoriale în subordinea căreia funcționează centrul respectiv.

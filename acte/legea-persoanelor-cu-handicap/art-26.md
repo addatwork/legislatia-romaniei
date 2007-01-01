@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 7-a"]
+---
+
+# Articolul 26
+
+Persoanele cu handicap fizic grav și accentuat beneficiaza de scutire de la plata taxelor vamale și a accizelor, după caz, pentru introducerea în tara, o dată la 5 ani, la alegere, de motociclete, motorete sau autoturisme, adaptate special pentru transportul persoanelor cu handicap, pentru folosință proprie.

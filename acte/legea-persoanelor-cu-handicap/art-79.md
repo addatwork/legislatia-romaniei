@@ -1,0 +1,9 @@
+---
+articol: 79
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 79
+
+Persoanele cu handicap angajate la domiciliu beneficiază din partea angajatorului de transportul la și de la domiciliu al materiilor prime și materialelor necesare în activitate, precum și al produselor finite realizate.

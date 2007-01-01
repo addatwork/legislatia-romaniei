@@ -1,0 +1,19 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 7-a"]
+---
+
+# Articolul 24
+
+Persoanele cu handicap grav sau accentuat beneficiază de următoarele facilități fiscale:
+
+a) scutire de impozit pe veniturile din salarii;
+
+b) scutire de la plata impozitului pe clădire și teren;
+
+c) scutire de la plata taxei asupra autoturismelor, motocicletelor cu ataș și mototriciclurilor, adaptate handicapului;
+
+d) scutire de la plata taxei pentru eliberarea autorizației de funcționare pentru activități economice și viza anuală a acestora;
+
+e) scutire de la plata taxei hoteliere.

@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 49
+
+Neîndeplinirea sau îndeplinirea necorespunzătoare de către asistentul personal profesionist a obligațiilor prevăzute de dispozițiile legale în sarcina acestuia, precum și a celor prevăzute în contractul individual de muncă atrage răspunderea disciplinară, civilă, ori, după caz, penală a asistentului personal profesionist, în condițiile legii.

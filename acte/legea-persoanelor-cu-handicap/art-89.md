@@ -1,0 +1,9 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 89
+
+Lucrările de secretariat ale comisiei de evaluare sunt asigurate de un secretariat, care funcționează în cadrul direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.

@@ -1,0 +1,9 @@
+---
+articol: 87
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 87
+
+În vederea exercitării atribuțiilor ce revin comisiei de evaluare, se înființează serviciul de evaluare complexă a persoanelor adulte cu handicap, în cadrul direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.

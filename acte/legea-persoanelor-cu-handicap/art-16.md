@@ -1,0 +1,23 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 16
+
+(1) În cadrul procesului de învățământ, indiferent de nivelul acestuia, persoanele cu handicap au dreptul la:
+
+a) servicii educaționale de sprijin;
+
+b) dotarea cu echipament tehnic adaptat tipului și gradului de handicap și utilizarea acestuia;
+
+c) adaptarea mobilierului din sălile de curs;
+
+d) manuale școlare și cursuri în format accesibil pentru elevii și studenții cu deficiențe de vedere;
+
+e) utilizarea echipamentelor și softurilor asistive în susținerea examenelor de orice tip și nivel.
+
+(2) Preșcolarii, elevii și studenții cu handicap, împreună cu asistenții personali și asistenții personali profesioniști, după caz, au dreptul la locuri gratuite în tabere de odihnă, o dată pe an, indiferent de forma de învățământ.
+
+(3) Sumele aferente dreptului prevăzut la alin. (2) se asigură de la bugetul de stat prin bugetul Autorității Naționale pentru Tineret.
