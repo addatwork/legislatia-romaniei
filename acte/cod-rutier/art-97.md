@@ -18,7 +18,7 @@ c) anularea permisului de conducere.
 
 (3) Perioada în care titularului permisului de conducere i se interzice dreptul de a conduce un autovehicul sau tramvai se consideră suspendare, conform dispozițiilor art. 96 alin. (2) lit. b).
 
-(4) Retragerea permisului de conducere se dispune de către poliția rutieră dacă titularul acestuia a fost declarat inapt pentru a conduce vehicule pe drumurile publice de către o unitate de asistență medicală ambulatorie de specialitate autorizată în acest sens.
+(4) Retragerea permisului de conducere se dispune de către poliția rutieră dacă titularul acestuia a fost declarat inapt pentru a conduce vehicule pe drumurile publice de către o unitate de asistență medicală autorizată.
 
 (5) Anularea permisului de conducere se dispune de către poliția rutieră pe a cărei rază de competență s-a produs una dintre faptele prevăzute la art. 114.
 

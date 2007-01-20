@@ -6,7 +6,7 @@ cale: ["Capitolul VI"]
 
 # Articolul 88
 
-(1) Recoltarea probelor biologice se face în unitățile de asistență medicală ambulatorie de specialitate autorizate în acest sens sau în instituții medico-legale și se efectuează numai în prezenta unui reprezentant al poliției rutiere.
+(1) Recoltarea probelor biologice se face în unitățile de asistență medicală autorizate sau în instituții medico-legale și se efectuează numai în prezenta unui reprezentant al poliției rutiere.
 
 (2) Stabilirea concentrației de alcool sau a prezenței în organism de substanțe ori produse stupefiante sau a medicamentelor cu efecte similare acestora se face în instituțiile medico-legale autorizate, în conformitate cu normele metodologice elaborate de Ministerul Sănătății Publice.
 

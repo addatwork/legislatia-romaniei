@@ -14,15 +14,15 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 a) aprobării prezentării la examen pentru obținerea permisului de conducere;
 
-b) obținerii certificatului de atestare profesională pentru conducătorii de autovehicule și tramvaie;
+b) obținerii certificatului de atestare profesională pentru conducătorii de autovehicule și de tramvaie stabiliți prin prezenta ordonanță de urgență;
 
 c) verificării periodice, conform reglementărilor în vigoare.
 
-(4) Examinarea medicală se realizează în unități de asistență medicală ambulatorie de specialitate autorizate în acest sens, cu obligația luării în evidenta a solicitantului sau a conducătorului de autovehicul sau tramvai de către medicul de familie. Certificarea stării de sănătate, așa cum rezultă în urma examinării medicale efectuate în unitățile de asistență medicală ambulatorie de specialitate autorizate în acest sens, poate fi realizată și de către medicul de familie.
+(4) Examinarea medicală se realizează în unități de asistență medicală autorizate, existente la nivelul fiecărui județ, care au obligația luării în evidenta a solicitantului sau a conducătorului de autovehicul ori de tramvai de către medicul de familie.
 
-(5) Lista unităților de asistență medicală ambulatorie de specialitate autorizate în acest sens se stabilește prin ordin al ministrului sănătății publice, care se publică în Monitorul Oficial al României, Partea I.
+(5) Lista unităților de asistență medicală autorizate se stabilește și se actualizează prin ordin al ministrului sănătății publice, care se publică în Monitorul Oficial al României, Partea I.
 
-(6) Medicul de familie, atunci când constată că o persoană din evidența sa, care poseda permis de conducere, prezintă afecțiuni medicale prevăzute în ordinul ministrului sănătății publice emis conform alin. (2), va solicita examenul de specialitate necesar, iar în cazul în care s-a stabilit că persoana este declarată inaptă medical sau psihologic pentru a conduce un autovehicul sau tramvai, va comunică aceasta imediat poliției rutiere pe raza căreia medicul își desfășoară activitatea.
+(6) Medicul de familie, atunci când constată că o persoană din evidența sa, care poseda permis de conducere, prezintă afecțiuni medicale prevăzute în ordinul ministrului sănătății publice emis conform alin. (2), va solicita unității de asistență medicală autorizate examenul de specialitate necesar. În cazul în care unitatea de asistență medicală autorizată a stabilit că persoana este inaptă medical pentru a conduce un autovehicul sau tramvai, va comunică aceasta imediat poliției rutiere pe a cărei raza teritorială își desfășoară activitatea.
 
 (7) Verificarea medicală se efectuează în condițiile stabilite prin ordin al ministrului sănătății publice, care se publică în Monitorul Oficial al României, Partea I.
 

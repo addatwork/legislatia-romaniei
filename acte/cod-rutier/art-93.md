@@ -10,4 +10,4 @@ cale: ["Capitolul VI"]
 
 (2) Repararea autovehiculelor având urme de accident, fără autorizația eliberată de poliție, se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
 
-(3) Nu constituie infracțiunea prevăzută la alin. (2) repararea autovehiculelor având urme de accident, în baza atestării validității constatării amiabile de accident.
+(3) Abrogat.

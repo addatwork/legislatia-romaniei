@@ -12,15 +12,15 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (3) Pe parcursul activității de pregătire practică sau de examinare în vederea obținerii permisului de conducere, instructorul auto atestat ori, după caz, examinatorul împreună cu persoana pe care o supraveghează sau o examinează răspund pentru încălcarea de către aceasta a regulilor de circulație sau, după caz, pentru pagubele produse terților ca urmare a producerii unui accident de circulație.
 
-(3^1) Pregătirea teoretică și practică a persoanelor în vederea obținerii permisului de conducere este precedată de o evaluare obligatorie a capacităților psihologice solicitate în activitatea de conducere a autovehiculelor sau tramvaielor, ale cărei concluzii vor fi incluse în programe de consiliere și educație rutieră a candidaților și în perfecționarea modalităților de instruire a acestora. Evaluarea psihologică este obligatorie în vederea obținerii certificatului de atestare profesională pentru conducătorii de autovehicule și tramvaie.
+(3^1) Pregătirea teoretică și practică a persoanelor în vederea obținerii permisului de conducere este precedată de o evaluare obligatorie a capacităților psihologice solicitate în activitatea de conducere a autovehiculelor sau tramvaielor. Evaluarea psihologică este obligatorie în vederea obținerii certificatului de atestare profesională pentru conducătorii de autovehicule și de tramvaie stabiliți prin prezenta ordonanță de urgență.
 
-(3^2) Conducătorii de autovehicule sau tramvaie vor fi evaluați periodic din punct de vedere al capacităților psihologice solicitate în activitatea de conducere a autovehiculelor sau tramvaielor, în condițiile stabilite de reglementările în vigoare.
+(3^2) Conducătorii de autovehicule sau de tramvaie, deținători ai certificatului de atestare profesională, vor fi evaluați periodic din punct de vedere al capacităților psihologice solicitate în activitatea de conducere a autovehiculelor sau tramvaielor, în condițiile stabilite de reglementările în vigoare.
 
 (3^3) Evaluarea psihologică se efectuează în condițiile stabilite prin ordin al ministrului transporturilor, construcțiilor și turismului, în condițiile legii, care se publică în Monitorul Oficial al României, Partea I.
 
-(3^4) Evaluarea psihologică se realizează în laboratoare de specialitate autorizate din cadrul instituțiilor abilitate sau de către psihologi cu drept de liberă practică, autorizați în condițiile legii.
+(3^4) Evaluarea psihologică se realizează în laboratoare de specialitate autorizate din cadrul instituțiilor abilitate.
 
-(3^5) Lista laboratoarelor de specialitate autorizate și a psihologilor cu drept de liberă practică, autorizați în condițiile legii, se stabilește prin ordin al ministrului transporturilor, construcțiilor și turismului, care se publică în Monitorul Oficial al României, Partea I.
+(3^5) Lista laboratoarelor de specialitate autorizate se stabilește și se actualizează prin ordin al ministrului transporturilor, construcțiilor și turismului, care se publică în Monitorul Oficial al României, Partea I.
 
 (4) Persoanele care solicită prezentarea la examen pentru obținerea permisului de conducere sau a unor noi categorii ori subcategorii ale acestuia trebuie să îndeplinească, potrivit legii, condițiile de vârstă, să fie apte din punct de vedere medical și să facă dovada pregătirii teoretice și practice prin cursuri organizate de unități autorizate, potrivit legii.
 

@@ -6,9 +6,9 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 15
 
-(1) Odată cu realizarea operațiunilor de înmatriculare a vehiculului, autoritatea competentă eliberează proprietarului sau mandatarului acestuia un certificat de înmatriculare conform categoriei sau subcategoriei din care face parte vehiculul respectiv, precum și plăcuțe cu numărul de înmatriculare.
+(1) Odată cu realizarea operațiunilor de înmatriculare a vehiculului, autoritatea competentă eliberează proprietarului sau deținătorului mandatat un certificat de înmatriculare, conform categoriei sau subcategoriei din care face parte vehiculul respectiv, precum și plăcuțe cu numărul de înmatriculare.
 
-(1^1) La cererea scrisă a proprietarului unui vehicul, în certificatul de înmatriculare sau de înregistrare se poate înscrie și o altă persoană decât proprietarul, specificându-se calitatea în care aceasta poate utiliza vehiculul. În cazul în care proprietarul vehiculului este o societate de leasing, este obligatorie menționarea în certificatul de înmatriculare sau de înregistrare și a datelor de identificare a utilizatorului.
+(1^1) La cererea scrisă a proprietarului unui vehicul, în certificatul de înmatriculare sau de înregistrare se poate înscrie și o altă persoană decât proprietarul, specificîndu-se calitatea în care aceasta poate utiliza vehiculul, în virtutea unui drept legal. În cazul în care proprietarul vehiculului este o societate de leasing, este obligatorie menționarea în certificatul de înmatriculare sau de înregistrare și a datelor de identificare ale deținătorului mandatat.
 
 (2) Autovehiculele se încadrează în una dintre următoarele categorii: A, B, BE, C, CE, D, DE, Tr sau Tb ori în una dintre subcategoriile: A1, B1, C1, C1E, D1 sau D1E, iar tramvaiele, în categoria Tv, în condițiile stabilite în regulament.
 

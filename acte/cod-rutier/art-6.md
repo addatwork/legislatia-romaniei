@@ -34,13 +34,19 @@ cale: ["Capitolul I"]
 
 13. conducător de autovehicul sau tramvai, atestat profesional - persoana fizică posesoare a unui permis de conducere și a unui certificat de atestare profesională, care conduce un autovehicul de o anumită categorie, cu sau fără remorcă, pentru transportul de mărfuri, persoane sau alte servicii;
 
-13^1. constatare amiabilă de accident - procedura prin care doi conducători de vehicule încheie o înțelegere în forma scrisă prin care convin cu privire la circumstanțele producerii unui accident de circulație în care aceștia sunt implicați și din care au rezultat numai pagube materiale, ce se înregistrează la societatea de asigurări care a emis polița de asigurare obligatorie de răspundere civilă pentru prejudicii produse prin accidente de autovehicule, a cărui titular este conducătorul de vehicul vinovat de producerea accidentului sau, după caz, proprietarul ori deținătorul acestuia;
+13^1. Abrogat.
 
 14. drum public - orice cale de comunicație terestră, cu excepția căilor ferate, special amenajată pentru traficul pietonal sau rutier, deschisă circulației publice; drumurile care sunt închise circulației publice sunt semnalizate la intrare cu inscripții vizibile;
 
-15. unități de asistență medicală ambulatorie de specialitate autorizate în acest sens - unitățile sanitare cu personal calificat și dotare corespunzătoare pentru examinarea medicală ambulatorie a candidaților la obținerea permisului de conducere și a conducătorilor de autovehicule sau tramvai, autorizate de autoritățile de sănătate publică județene sau a municipiului București, după caz;
+15. unități de asistență medicală autorizate - unitățile sanitare cu personal calificat și cu dotare corespunzătoare pentru examinarea medicală ambulatorie a candidaților la obținerea permisului de conducere și a conducătorilor de autovehicule sau de tramvai, autorizate de autoritatea de sănătate publică județeană sau de cea a municipiului București, după caz;
 
 16. intersecție - orice încrucișare, joncțiune sau bifurcare de drumuri la nivel, inclusiv spațiile formate de acestea;
+
+16^1. înmatriculare/înregistrare - operațiunea administrativă prin care se atestă că un vehicul poate circula pe drumurile publice. Dovada atestării înmatriculării/înregistrării este certificatul de înmatriculare/înregistrare și numărul de înmatriculare/înregistrare atribuit;
+
+16^2. înmatriculare/înregistrare permanentă - operațiunea de înmatriculare/înregistrare prin care se atribuie certificat de înmatriculare/înregistrare și număr de înmatriculare/ înregistrare pentru o perioadă nedeterminată;
+
+16^3. înmatriculare temporară - operațiunea de înmatriculare prin care se acordă certificat de înmatriculare și număr de înmatriculare pentru o perioadă determinată;
 
 17. localitate - cătunul, satul, comuna, orașul și municipiul ale căror intrări și ieșiri sunt semnalizate în conformitate cu prevederile legale;
 
@@ -76,9 +82,11 @@ cale: ["Capitolul I"]
 
 33. trotuar - spațiul longitudinal situat în partea laterală a drumului, separat în mod vizibil de partea carosabilă prin diferență sau fără diferență de nivel, destinat circulației pietonilor;
 
-34. deținător - persoana fizică sau juridică care folosește un vehicul în baza unui contract de leasing sau contract de închiriere;
+34. deținător mandatat - persoana fizică sau juridică care folosește un vehicul în baza unui contract de leasing sau contract de închiriere;
 
 35. vehicul - sistemul mecanic care se deplasează pe drum, cu sau fără mijloace de autopropulsare, utilizat în mod curent pentru transportul de persoane și/sau bunuri ori pentru efectuarea de servicii sau lucrări;
+
+35^1. vehicul nou - vehicul care nu a mai fost niciodată înmatriculat;
 
 36. vehicul cu mase sau dimensiuni de gabarit depășite - vehiculul care, datorită dimensiunilor sale ori mărfurilor transportate, depășește masele totale maxime admise sau dimensiunile de gabarit admise, prevăzute în reglementările legale;
 
