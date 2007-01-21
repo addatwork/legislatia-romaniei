@@ -6,7 +6,9 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 45
 
-(1) Programele naționale de sănătate reprezintă un ansamblu de acțiuni organizate în scopul prevenirii și controlului bolilor cu impact major asupra stării de sănătate a populației.
+(1) Programele naționale de sănătate reprezintă un ansamblu de acțiuni organizate în scopul evaluării, prevenirii, tratamentului și controlului bolilor cu impact major asupra stării de sănătate a populației.
+
+(1^1) Programele naționale de sănătate cuprind programe naționale de evaluare, profilactice și cu scop curativ.
 
 (2) Ministerul Sănătății Publice asigura proiectarea și coordonarea realizării programelor naționale de sănătate, în acord cu politicile și strategiile naționale de sănătate.
 

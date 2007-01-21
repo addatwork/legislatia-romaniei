@@ -10,12 +10,8 @@ Ministerul Sănătății Publice, ca autoritate centrală în domeniul asistenț
 
 a) aprobă domeniile prioritare de acțiune și strategia programelor naționale de sănătate pe termen scurt, mediu și lung;
 
-b) aproba obiectivele anuale ale programelor naționale de sănătate și ale subprogramelor de sănătate;
+b) propune obiectivele anuale ale programelor naționale de sănătate și ale subprogramelor de sănătate, structura programelor naționale de sănătate și a subprogramelor de sănătate, necesarul de resurse financiare pentru realizarea programelor naționale de sănătate;
 
-c) aproba structura programelor naționale de sănătate și a subprogramelor de sănătate;
+c) aproba normele tehnice de implementare a programelor naționale de sănătate, după caz, împreună cu CNAS;
 
-d) aproba necesarul de resurse financiare pentru realizarea programelor naționale de sănătate publică;
-
-e) aproba normele tehnice de implementare a programelor naționale de sănătate;
-
-f) stabilește programele naționale de sănătate și subprogramele de sănătate pentru care se organizează licitații la nivel național și răspunde de organizarea acestora.
+d) propune programele naționale de sănătate și subprogramele de sănătate pentru care se organizează licitații la nivel național și răspunde de organizarea acestora.

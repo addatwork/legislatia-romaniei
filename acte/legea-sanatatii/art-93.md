@@ -14,4 +14,6 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 (4) În cadrul sumelor alocate de la bugetul de stat potrivit alin. (1), Ministerul Sănătății Publice va asigura în cadrul programelor de sănătate fonduri pentru spitalele regionale de urgență și spitalele județene de urgență de grad II, pentru îngrijirea cazurilor critice ale căror costuri nu pot fi acoperite din fondurile obținute pe baza contractelor cu casele de asigurări de sănătate.
 
-(5) Unitățile și compartimentele de primire a urgentelor din cadrul spitalelor de urgenta sunt finanțate din bugetul de stat și din venituri proprii ale Ministerului Sănătății Publice cu sumele aferente cheltuielilor de personal și cheltuielilor cu medicamentele și materialele sanitare. Sumele aferente acestor cheltuieli sunt prevăzute în mod distinct în bugetul spitalului.
+(5) Unitățile și compartimentele de primire a urgentelor din cadrul spitalelor de urgență sunt finanțate din bugetul de stat cu sumele aferente cheltuielilor de personal și cheltuielilor cu medicamentele și materialele sanitare. Sumele aferente acestor cheltuieli sunt prevăzute în mod distinct în bugetul spitalului.
+
+(6) Cheltuielile ocazionate de activitățile desfășurate în camera de garda din cadrul spitalelor sunt cuprinse în structura tarifului pe caz ponderat.
