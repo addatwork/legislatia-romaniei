@@ -11,3 +11,5 @@ cale: ["Capitolul IV"]
 (2) Plângerea împreună cu dosarul cauzei se trimit de îndată judecătoriei în a cărei circumscripție a fost săvârșită contravenția.
 
 (3) Plângerea suspendă executarea. Plângerea persoanelor prevăzute la art. 31 alin. (2) suspendă executarea numai în ceea ce privește despăgubirea sau, după caz, măsura confiscării.
+
+> Alin. (1) este suspendat din 23 ianuarie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 953/2006 (Monitorul Oficial nr. 53 din 23 ianuarie 2007).
