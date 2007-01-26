@@ -1,11 +1,15 @@
 {
   "cod": "regulament-rutier",
   "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
-  "in_vigoare_din": "2006-10-26",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2007-01-26",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/76240",
+  "act_modificator": {
+    "titlu": "Hotărârea Guvernului nr. 56/2007",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 64 din 26 ianuarie 2007",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/78967"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/79059",
   "articole": 225,
   "anexe": 5,
   "cuprins": [
