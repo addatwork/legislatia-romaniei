@@ -23,3 +23,5 @@ cale: ["Capitolul I"]
 (8) În condițiile prezentei legi, acțiunile în contencios administrativ pot fi introduse de prefect și de Agenția Națională a Funcționarilor Publici, precum și de orice persoană de drept public vătămată într-un drept sau, după caz, când s-a vătămat un interes legitim.
 
 (9) Cererile în contencios administrativ se soluționează fără participarea reprezentantului Ministerului Public. Pentru situația prevăzută la alin. (5), instanța, din oficiu sau la cerere, poate introduce în cauză organismele sociale cu personalitate juridică interesate.
+
+> Alin. (9) teza întâi este suspendat din 13 februarie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 65/2007 (Monitorul Oficial nr. 107 din 13 februarie 2007).
