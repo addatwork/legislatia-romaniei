@@ -12,4 +12,4 @@ cale: ["Capitolul IV"]
 
 (3) Plângerea suspendă executarea. Plângerea persoanelor prevăzute la art. 31 alin. (2) suspendă executarea numai în ceea ce privește despăgubirea sau, după caz, măsura confiscării.
 
-> Alin. (1) este suspendat din 23 ianuarie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 953/2006 (Monitorul Oficial nr. 53 din 23 ianuarie 2007).
+> Alin. (1) nu mai produce efecte din 9 martie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 953/2006 (Monitorul Oficial nr. 53 din 23 ianuarie 2007).
