@@ -22,4 +22,4 @@ f) să sprijine accesul la tratamentul balnear și de recuperare;
 
 g) să includă și să recunoască sportul ca mijloc de recuperare, dezvoltând programe specifice.
 
-(2) Persoanele cu handicap, familiile acestora sau reprezentanții lor legali au dreptul la toate informațiile referitoare la diagnosticul medical și de recuperare/ reabilitare, la serviciile și programele disponibile, în toate stadiile acestora, precum și la drepturile și obligațiile în domeniu.
+(2) Persoanele cu handicap, familiile acestora sau reprezentanții lor legali au dreptul la toate informațiile referitoare la diagnosticul medical și de recuperare/ reabilitare, la serviciile și programele disponibile, în toate stadiile acestora, precum și la drepturile și oblibațiile în domeniu.

@@ -8,4 +8,4 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (1) Personalul de specialitate care își desfășoară activitatea în centrele publice din mediul rural, de zi și rezidențiale pentru copiii și adulții cu handicap, beneficiază de decontarea cheltuielilor de transport dus-întors de la domiciliu, în condițiile legii.
 
-(2) Sumele necesare acordării drepturilor prevăzute la alin. (1) se asigură din bugetele locale ale autorităților administrației teritoriale pe a cărei rază funcționează centrul.
+(2) Sumele necesare acordării drepturilor prevăzute la alin. (1) se asigură din bugetele proprii ale județelor, respectiv ale sectoarelor municipiului București, pe a căror rază teritorială funcționează centrul.

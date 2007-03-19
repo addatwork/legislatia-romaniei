@@ -58,7 +58,7 @@ cale: ["Capitolul I"]
 
 25. program individual de reabilitare și integrare socială - documentul elaborat de comisia de evaluare a persoanelor adulte cu handicap, în care sunt precizate activitățile și serviciile de care adultul cu handicap are nevoie în procesul de integrare socială;
 
-26. reprezentant legal - părintele sau persoana desemnată, potrivit legii, să exercite drepturile și să îndeplinească obligațiile față de persoana cu handicap;
+26. reprezentant legal - părintele sau persoana desemnată, potrivit legii, să exercite drepturile și să îndeplinească oblibațiile față de persoana cu handicap;
 
 27. șanse egale - rezultatul procesului de egalizare a șanselor, prin care diferitele structuri ale societății și mediului sunt accesibile tuturor, inclusiv persoanelor cu handicap;
 

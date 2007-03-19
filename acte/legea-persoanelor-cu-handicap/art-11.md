@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (1) În vederea asigurării asistenței de recuperare/reabilitare, persoanele cu handicap au dreptul la:
 
-a) dispozitive de protezare în domeniul ORL, dispozitive pentru protezare stomii, dispozitive pentru incontinență urinară, proteze pentru membrul inferior, proteze pentru membrul superior, dispozitive de mers/deplasare, cărucioare, cadre de mers, triciclete de mers, trepiede, cârje, cotiere, bastane, orteze, încălțăminte ortopedică, dispozitive pentru handicap vizual, implanturi cardiace, dispozitive de adaptare a autovehiculelor și materiale igienico-sanitare pentru persoanele cu incontinență urinară - cateter lubrifiat, absorbante, conform Contractului-cadru privind condițiile acordării asistenței medicale în cadrul sistemului de asigurări sociale de sănătate;
+a) dispozitive medicale gratuite în ambulatoriu, conform listei și în condițiile prevăzute în Contractul-cadru privind condițiile acordării asistenței medicale în cadrul sistemului asigurărilor sociale de sănătate și a normelor sale de aplicare.
 
 b) servicii gratuite de cazare și masă și pentru însoțitorul copilului cu handicap grav sau accentuat ori al adultului cu handicap grav sau accentuat în unitățile sanitare cu paturi, sanatorii și stațiuni balneare, la recomandarea medicului de familie ori a medicului specialist, asigurate de la Fondul național unic de asigurări sociale de sănătate, conform Contractului-cadru privind condițiile acordării asistenței medicale în cadrul sistemului de asigurări sociale de sănătate;
 

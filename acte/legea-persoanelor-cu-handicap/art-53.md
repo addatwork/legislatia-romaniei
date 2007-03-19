@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (1) Persoana cu handicap are dreptul să fie îngrijită și protejată într-un centru din localitatea/județul în a cărei/cărui rază teritorială își are domiciliul sau reședința.
 
-(2) Finanțarea centrelor de zi și rezidențiale publice se face din bugetele locale ale unităților administrativ-teritoriale pe teritoriul cărora funcționează acestea.
+(2) Finanțarea centrelor publice se face din bugetele proprii ale județelor, respectiv ale sectoarelor municipiului București, pe teritoriul cărora funcționează acestea.
 
 (3) În cazul în care nevoile individuale ale persoanei cu handicap nu pot fi asigurate în condițiile prevăzute la alin. (1), persoana cu handicap poate fi îngrijită și protejată într-un centru aflat în altă unitate administrativ-teritorială.
 

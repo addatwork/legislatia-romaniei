@@ -18,4 +18,4 @@ a) părinții sau reprezentanții legali ai copilului cu handicap grav care se a
 
 b) adulții cu handicap grav sau reprezentanții lor legali pe perioada în care adulții cu handicap grav se află în centre rezidențiale publice, cu excepția centrului de tip respiro, ori în alte tipuri de instituții publice cu caracter social în care se asigură întreținere completă din partea autorității administrației publice;
 
-c) persoanele cu handicap grav care sunt reținute sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii ori a detenției.
+c) persoanele cu handicap grav care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției.

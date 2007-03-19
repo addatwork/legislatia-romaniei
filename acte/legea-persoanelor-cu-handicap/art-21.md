@@ -20,7 +20,7 @@ d) asistenții personali ai persoanelor cu handicap grav;
 
 e) asistenții personali profesioniști ai persoanelor cu handicap grav sau accentuat.
 
-(3) Legitimația pentru transportul urban cu mijloace de transport în comun de suprafață este valabilă pe întregul teritoriu al țării, fiind recunoscută de toate regiile de transport local.
+(3) Legitimația pentru transportul urban cu mijloace de transport în comun de suprafața este valabilă pe întregul teritoriu al țării, fiind recunoscută de toate regiile de transport local, și este eliberată de direcțiile generale de asistență socială și protecția copilului, costurile fiind suportate din bugetele județelor, respectiv ale sectoarelor municipiului București.
 
 (4) Sumele aferente dreptului prevăzut la alin. (1) și (2) se asigură din bugetele locale.
 

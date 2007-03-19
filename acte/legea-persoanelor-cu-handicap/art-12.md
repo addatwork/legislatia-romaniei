@@ -6,18 +6,30 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 12
 
-(1) Persoana care are în îngrijire, supraveghere și întreținere un copil cu handicap beneficiază de următoarele drepturi:
+(1) Persoana care are în îngrijire, supraveghere și întreținere un copil cu handicap beneficiază, după caz, de următoarele drepturi:
 
-a) concediu plătit pentru creșterea copilului cu handicap până la împlinirea de către acesta a vârstei de 7 ani și program de lucru redus la 4 ore pentru părintele care are în îngrijire copilul cu handicap care necesită tratament pentru afecțiuni intercurente, până la împlinirea de către copil a vârstei de 18 ani;
+a) concediu și indemnizație pentru creșterea copilului cu handicap sau, după caz, stimulent lunar, până la împlinirea de către acesta a vârstei de 3 ani, în condițiile de acordare prevăzute de Ordonanța de urgență a Guvernului nr. 148/2005 privind susținerea familiei în vederea creșterii copilului, aprobată cu modificări și completări prin Legea nr. 7/2007, cu modificările și completările ulterioare;
 
-b) concedii medicale pentru îngrijirea copilului cu handicap care necesită internare, tratament ambulatoriu sau la domiciliu pentru afecțiuni intercurente, până la împlinirea de către copil a vârstei de 18 ani;
+b) concediu și o indemnizație pentru creșterea copilului cu handicap în cuantum de 450 lei, pentru copilul cu handicap cu vârsta cuprinsă între 3 și 7 ani;
 
-c) indemnizație, prin Ministerul Muncii, Solidarității Sociale și Familiei, pentru creșterea copilului cu handicap, acordată femeii mamă deținătoare de certificat de persoană cu handicap, până la împlinirea de către copil a vârstei de 7 ani;
+c) program de lucru redus la 4 ore pentru părintele care are în îngrijire copilul cu handicap grav sau accentuat, până la împlinirea de către acesta a vârstei de 18 ani, la solicitarea părintelui;
 
-d) alocație de întreținere pentru copiii cu handicap, aflați în plasament familial sau încredințați, potrivit legii, unei familii ori persoane sau unui organism privat autorizat potrivit legii, în cuantumul prevăzut de lege, majorat cu 50%.
+d) concedii medicale, acordate în condițiile legii, pentru îngrijirea copilului cu handicap care necesită internare, tratament ambulatoriu sau la domiciliu pentru afecțiuni intercurente, precum și pentru recuperare/reabilitare, până la împlinirea de către copil a vârstei de 18 ani;
 
-(2) De drepturile prevăzute la alin. (1) beneficiază, la cerere, unul dintre părinți, tutorele, persoanele care au adoptat un copil cu handicap sau cărora li s-au încredințat copii cu handicap spre creștere și educare ori în plasament familial, dacă sunt asigurați pentru concedii și indemnizații de asigurări sociale de sănătate în cadrul sistemului de asigurări sociale de sănătate.
+e) indemnizație lunară pentru creșterea copilului cu handicap, în cuantum de 450 lei, acordată persoanei cu handicap care nu realizează alte venituri în afara celor prevăzute la art. 57 alin. (4) lit. a), până la împlinirea de către copil a vârstei de 3 ani;
 
-(3) Persoanele prevăzute la alin. (2) beneficiază de drepturile prevăzute la alin. (1) în situația în care nu au în același timp și calitatea de asistent personal.
+f) indemnizație lunară pentru creșterea copilului cu handicap, în cuantum de 300 lei, acordată persoanei cu handicap care nu realizează alte venituri în afara celor prevăzute la art. 57 alin. (4) lit. a), pentru copilul cu vârsta cuprinsă între 3 și 7 ani;
 
-(4) Sumele cuvenite drepturilor prevăzute la alin. (1) se suportă din bugetul de stat, respectiv din bugetul Fondului național unic de asigurări sociale de sănătate, potrivit legii.
+g) indemnizație lunară pentru creșterea copilului cu handicap, în cuantum de 300 lei, acordată persoanei care nu îndeplinește condițiile prevăzute de Ordonanța de urgență a Guvernului nr. 148/2005, aprobată cu modificări și completări prin Legea nr. 7/2007, cu modificările și completările ulterioare, până la împlinirea de către copil a vârstei de 3 ani, iar pentru copilul cu vârsta cuprinsă între 3 și 7 ani un ajutor lunar în cuantum de 150 lei;
+
+h) alocație lunară de plasament, acordată în condițiile legii, în cuantum majorat cu 50%.
+
+(2) Persoana cu handicap care are în îngrijire, supraveghere și întreținere un copil și care nu realizează alte venituri în afara celor prevăzute la art. 57 alin. (4) lit. a) beneficiază de indemnizație pentru creșterea copilului în cuantum de 450 lei până la împlinirea de către copil a vârstei de 2 ani și de un ajutor lunar pentru creșterea copilului în cuantum de 150 lei pentru copilul cu vârsta cuprinsă între 2 și 7 ani.
+
+(3) De drepturile prevăzute la alin. (1) și (2) beneficiază, la cerere, unul dintre părinți, persoana căreia i s-a încredințat copilul în vederea adopției sau care are copilul în plasament ori în plasament în regim de urgență, cu excepția asistentului maternal profesionist, precum și persoana care a fost numită tutore.
+
+(4) De drepturile prevăzute la alin. (1) lit. a)-g) și la alin. (2) nu pot beneficia persoanele care au în același timp și calitatea de asistent personal, pentru același copil, ori în situația în care celălalt părinte este asistent personal pentru acel copil.
+
+(5) Plata drepturilor prevăzute la alin. (1) și (2) se asigura, după caz, de la bugetul de stat, prin bugetul Ministerului Muncii, Solidarității Sociale și Familiei, sau din bugetul Fondului național unic de asigurări sociale de sănătate, potrivit legii.
+
+(6) Cuantumul indemnizațiilor și ajutoarelor prevăzute la alin. (1) lit. b), e) și f) și la alin. (2) se actualizează cu indicele creșterii prețurilor de consum prin hotărâre a Guvernului.

@@ -6,4 +6,4 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 10
 
-Persoanele cu handicap beneficiază de asistență medicală în cadrul sistemului de asigurări sociale de sănătate, potrivit legii.
+Persoanele cu handicap beneficiază de asistență medicală gratuită, inclusiv de medicamente gratuite, atât pentru tratamentul ambulatoriu, cât și pe timpul spitalizării, în cadrul sistemului de asigurări sociale de sănătate, în condițiile stabilite prin contractul-cadru.

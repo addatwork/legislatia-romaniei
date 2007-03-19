@@ -34,7 +34,7 @@ b) buget personal complementar lunar, indiferent de venituri:
 
 a) adulții cu handicap îngrijiți și protejați în centre rezidențiale publice, cu excepția centrului de tip respiro;
 
-b) adulții cu handicap care sunt reținuți sau condamnați definitiv la o pedeapsă privativă de libertate, pe perioada reținerii ori detenției;
+b) persoanele cu handicap care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției;
 
 c) adulții cu handicap grav sau accentuat care realizează venituri, aflați în îngrijirea și protecția asistentului personal profesionist.
 
@@ -46,4 +46,10 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (10) Sumele aferente drepturilor prevăzute la alin. (1)-(5) și a cheltuielilor de administrare se vor asigura prin bugetele proprii ale județelor/sectoarelor municipiului București din transferuri de la bugetul de stat către bugetele locale, prevăzute cu aceasta destinație în bugetul Ministerului Muncii, Solidarității Sociale și Familiei.
 
+(10^1) Plata drepturilor prevăzute la alin. (1)-(5) se realizează prin direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.
+
+(10^2) Bugetul personal complementar prevăzut la alin. (4) lit. b) nu este luat în calcul la stabilirea altor drepturi și obligații.
+
 (11) Cuantumul drepturilor se actualizează cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
+
+(12) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigura și se plătesc de către Ministerul Muncii, Solidarității Sociale și Familiei prin direcțiile de muncă, solidaritate socială și familie județene, respectiv a municipiului București.
