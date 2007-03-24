@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) Pentru fundamentarea noii reglementări se va porni de la dezideratele sociale prezente și de perspectivă, precum și de la insuficiențele legislației în vigoare.
 
-(3) Proiectele de acte normative se supun spre adoptare însoțite de o expunere de motive, o notă de fundamentare sau un referat de aprobare.
+(3) Proiectele de acte normative se supun spre adoptare însoțite de o expunere de motive, o notă de fundamentare sau un referat de aprobare, precum și de un studiu de impact, după caz.

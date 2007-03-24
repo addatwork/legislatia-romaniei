@@ -1,12 +1,16 @@
 {
   "cod": "legea-tehnicii-legislative",
   "titlu": "Legea tehnicii legislative (Legea nr. 24/2000)",
-  "in_vigoare_din": "2004-08-25",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2007-03-24",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 777 din 25 august 2004",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/54722",
-  "articole": 83,
+  "act_modificator": {
+    "titlu": "Legea nr. 49/2007",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 194 din 21 martie 2007",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/80436"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/80565",
+  "articole": 84,
   "cuprins": [
     {
       "nivel": 0,

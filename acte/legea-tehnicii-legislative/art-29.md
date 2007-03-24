@@ -14,4 +14,6 @@ b) note de fundamentare - în cazul ordonanțelor și al hotărârilor Guvernulu
 
 c) referate de aprobare - pentru celelalte acte normative.
 
-(2) Expunerile de motive, notele de fundamentare și referatele de aprobare constituie instrumentele de prezentare și motivare ale noilor reglementări propuse.
+d) studii de impact - în cazul proiectelor de legi de importanța și complexitate deosebită, al proiectelor de legi asupra cărora Guvernul și-a angajat răspunderea, precum și al proiectelor de legi de aprobare a ordonanțelor emise de Guvern în temeiul unei legi de abilitare și supuse aprobării Parlamentului.
+
+(2) Expunerile de motive, notele de fundamentare, referatele de aprobare și studiile de impact constituie instrumentele de prezentare și motivare ale noilor reglementări propuse.
