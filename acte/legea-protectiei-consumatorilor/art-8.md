@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 8
+
+Guvernul adoptă reglementări specifice în scopul prevenirii și combaterii practicilor ce dăunează intereselor economice ale consumatorilor.

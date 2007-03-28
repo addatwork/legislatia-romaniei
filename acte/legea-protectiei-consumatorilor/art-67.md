@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 67
+
+Începând cu anul 2001, numărul centrelor de consultanță și informare a consumatorilor pentru care se acordă sume de la bugetul de stat va fi stabilit prin hotărâre a Guvernului, după aprobarea legii bugetului de stat pe anul respectiv, cu încadrarea în sumele aprobate cu această destinație.

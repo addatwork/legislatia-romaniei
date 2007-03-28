@@ -1,0 +1,15 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 6
+
+(1) Guvernul, prin organismele sale specializate, stabilește norme și reglementări specifice sau le îmbunătățește pe cele existente, când se impune protecția vieții, sănătății sau securității consumatorilor, în următoarele cazuri:
+
+a) fabricarea, importul, conservarea, ambalarea, etichetarea, manipularea, transportul, depozitarea, pregătirea pentru vânzare și vânzarea produselor;
+
+b) furnizarea și utilizarea produselor, precum și prestarea serviciilor.
+
+(2) Normele și reglementările se referă la grupe de produse și servicii care, anual, sunt nominalizate și actualizate de către Guvern, dacă acest lucru se impune.

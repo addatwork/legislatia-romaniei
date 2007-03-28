@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 58
+
+Sancțiunile contravenționale complementare dispuse în condițiile art. 55 și 56 se vor materializa prin aplicarea de sigilii sau alte semne distinctive cu valoare de sigiliu.

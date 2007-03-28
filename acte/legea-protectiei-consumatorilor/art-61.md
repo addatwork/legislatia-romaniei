@@ -1,0 +1,11 @@
+---
+articol: 61
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 61
+
+(1) Produsele periculoase, falsificate sau contrafăcute se confiscă de organele abilitate de lege, la sesizarea agentului constatator, și se distrug sau se valorifică, după caz, conform prevederilor legale.
+
+(2) Veniturile încasate ilicit de către operatorii economici, ca urmare a încălcării prevederilor art. 4, art. 7 lit. a) a 2-a, a 3-a și a 4-a liniuță, art. 7 lit. b) prima și a 2-a liniuță și ale art. 7 lit. c) prima și a 2-a liniuță, se preiau la bugetul de stat de organele abilitate ale Ministerului Finanțelor Publice.

@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 18
+
+Consumatorii au dreptul de a fi informați, în mod complet, corect și precis, asupra caracteristicilor esențiale ale produselor și serviciilor oferite de către operatorii economici, astfel încât să aibă posibilitatea de a face o alegere rațională, în conformitate cu interesele lor, între produsele și serviciile oferite și să fie în măsură să le utilizeze, potrivit destinației acestora, în deplină securitate.

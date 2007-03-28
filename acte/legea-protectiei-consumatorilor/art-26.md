@@ -1,0 +1,13 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 26
+
+(1) Comercializarea produselor și prestarea serviciilor se fac în locuri și în spații autorizate, conform reglementărilor legale în vigoare.
+
+(2) Sunt obligatorii afișarea, în mod vizibil, a denumirii unității, a codului unic de înregistrare la registrul comerțului, din care să rezulte obiectul/obiectele de activitate al/ale societății pentru care este autorizată să funcționeze, precum și afișarea și respectarea orarului de funcționare.
+
+(3) Orarele de funcționare vor fi stabilite, după caz, în conformitate cu hotărârile administrației publice locale.

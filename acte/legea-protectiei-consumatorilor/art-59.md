@@ -1,0 +1,9 @@
+---
+articol: 59
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 59
+
+Prevederilor art. 51, 55 și 56 nu le sunt aplicabile dispozițiile art. 32 alin. (3) teza întâi din Ordonanța Guvernului nr. 2/2001, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

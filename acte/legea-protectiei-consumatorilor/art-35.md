@@ -1,0 +1,9 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 35
+
+Personalul de conducere și salariații organelor de specialitate ale administrației publice, precum și ale serviciilor publice deconcentrate ale ministerelor și ale celorlalte organe de specialitate ale administrației publice centrale, cu atribuții pe linia protecției consumatorilor nu au dreptul de a deține funcții în organele de conducere ale asociațiilor pentru protecția consumatorilor.

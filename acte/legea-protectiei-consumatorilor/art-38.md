@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 38
+
+Centrele de consultanță și informare a consumatorilor pot fi organizate la nivel de birouri în structura organizatorică a asociațiilor pentru protecția consumatorilor și desfășoară activități gratuite în folosul acestora constând în informații, recomandări și consultanță privind problemele legate de achiziționarea unui produs sau serviciu.

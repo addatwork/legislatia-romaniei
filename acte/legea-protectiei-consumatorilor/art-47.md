@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 47
+
+Acțiunile în justiție îndreptate de către asociațiile pentru protecția consumatorilor, înființate în condițiile prevăzute la art. 32 și 33, împotriva operatorilor economici care au prejudiciat drepturile și interesele legitime ale consumatorilor sunt scutite de taxe de timbru.

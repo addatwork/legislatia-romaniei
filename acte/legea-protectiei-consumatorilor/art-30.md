@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 30
+
+În sensul prezentei ordonanțe, asociațiile pentru protecția consumatorilor sunt considerate organizații neguvernamentale, ca persoane juridice, conform legii, și care, fără a urmări realizarea de profit pentru membrii lor, au ca unic scop apărarea drepturilor și intereselor legitime ale membrilor lor sau ale consumatorilor, în general.

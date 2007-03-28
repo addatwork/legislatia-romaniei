@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 23
+
+Obligația de a informa pe consumator potrivit art. 19, 20, 21 și 22 nu poate fi înlăturată prin invocarea secretului comercial sau profesional.

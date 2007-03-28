@@ -1,0 +1,11 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 5
+
+(1) Produsele se comercializează numai în cadrul termenului de valabilitate sau al datei durabilității minimale stabilite de producător.
+
+(2) Se interzice modificarea termenului de valabilitate sau a datei durabilității minimale înscrise pe produs, pe etichetă, pe ambalaj sau în documentele însoțitoare.

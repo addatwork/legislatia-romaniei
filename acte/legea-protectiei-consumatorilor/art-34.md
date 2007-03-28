@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 34
+
+După constituire, asociațiile pentru protecția consumatorilor vor solicita luarea lor în evidență de către organul administrației publice pentru protecția consumatorilor de nivel central sau local, după caz.

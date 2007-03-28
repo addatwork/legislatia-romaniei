@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 22
+
+Operatorii economici sunt obligați să demonstreze consumatorilor, la cererea acestora, cu ocazia cumpărării, modul de utilizare și funcționalitatea produselor ce urmează a fi vândute; la lansarea pe piață a produselor, aceștia sunt obligați să efectueze demonstrații de utilizare.

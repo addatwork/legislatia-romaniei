@@ -1,0 +1,13 @@
+---
+articol: 32
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 32
+
+Asociațiile pentru protecția consumatorilor care apără drepturile și interesele legitime ale consumatorilor, în general, sunt, de drept, parteneri sociali în consiliile consultative prevăzute în prezenta ordonanță, dacă:
+
+a) la nivel național, au cel puțin 3.000 de membri și filiale în cel puțin 10 județe;
+
+b) la nivel județean și local, dacă au desfășurat o activitate în domeniul protecției consumatorilor pe o perioadă de cel puțin 3 ani.

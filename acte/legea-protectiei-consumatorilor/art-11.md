@@ -1,0 +1,11 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 11
+
+(1) Produsele și serviciile oferite consumatorilor se măsoară cu mijloace de măsurare și control adecvate, verificate metrologic, potrivit reglementărilor legale.
+
+(2) Indicațiile mijloacelor de măsurare trebuie să fie lizibile și la vederea cumpărătorului.

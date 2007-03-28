@@ -1,0 +1,9 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 57
+
+Sancțiunile propuse pentru a fi aplicate potrivit art. 55 și art. 56 alin. (1) lit. a)-c) se dispun, direct sau prin delegare, de către conducătorii autorităților publice prevăzute la art. 54, prin ordin sau decizie.

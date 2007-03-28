@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 49
+
+Încălcarea prevederilor prezentei ordonanțe atrage răspunderea materială, civilă, contravențională sau penală, după caz.

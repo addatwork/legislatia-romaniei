@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 27
+
+Autoritatea Națională pentru Protecția Consumatorilor, organ de specialitate al administrației publice centrale, subordonat Guvernului, coordonează și realizează politica Guvernului în domeniul protecției consumatorilor.

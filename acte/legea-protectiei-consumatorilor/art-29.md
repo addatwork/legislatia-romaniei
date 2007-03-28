@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 29
+
+Autoritatea Națională pentru Protecția Consumatorilor, în baza consultării cu alte organisme interesate ale administrației publice centrale și locale, precum și cu cele neguvernamentale, elaborează reglementări referitoare la modalitățile concrete de colaborare și de sprijinire reciprocă și le propune spre aprobare Guvernului.

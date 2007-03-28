@@ -1,0 +1,17 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 39
+
+(1) Sumele primite de la bugetul de stat, prin intermediul Autorității Naționale pentru Protecția Consumatorilor, se utilizează exclusiv pentru înființarea și funcționarea centrelor de consultanță și informare a consumatorilor, respectiv pentru:
+
+a) salarizarea sau, după caz, remunerarea personalului utilizat în centrele de consultanță și informare a consumatorilor, care se va face în funcție de timpul efectiv lucrat, până la nivelul maxim al funcției echivalente utilizate în cadrul Autorității Naționale pentru Protecția Consumatorilor;
+
+b) cheltuieli materiale efectuate pentru întreținerea sediului și a dotărilor aferente;
+
+c) cheltuieli curente și cele ocazionate de tipărirea materialelor informative.
+
+(2) Sumele prevăzute la alin. (1) se utilizează în condițiile Legii nr. 500/2002 privind finanțele publice, cu modificările ulterioare, iar sumele rămase neutilizate la data încheierii exercițiului financiar se restituie la bugetul de stat.

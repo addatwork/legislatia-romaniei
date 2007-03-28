@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 24
+
+Se interzice prezentarea, prin orice mijloace, a afirmațiilor și indicațiilor care nu sunt conforme cu parametrii ce caracterizează produsele și serviciile și care nu pot fi probate.

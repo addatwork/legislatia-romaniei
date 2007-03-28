@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 33
+
+Asociațiile pentru protecția consumatorilor care sunt constituite în scopul apărării intereselor numai ale membrilor lor pot deveni parteneri sociali cu drept de reprezentare în organismele consultative cu rol în domeniul protecției consumatorilor și în care organele administrației publice sunt reprezentate, numai dacă au cel puțin 800 membri.

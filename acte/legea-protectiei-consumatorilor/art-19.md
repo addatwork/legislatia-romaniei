@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 19
+
+Informarea consumatorilor despre produsele și serviciile oferite se realizează, în mod obligatoriu, prin elemente de identificare și caracterizare ale acestora, care se înscriu la vedere, după caz, pe produs, etichetă, ambalaj de vânzare sau în cartea tehnică, instrucțiunile de folosire ori altele asemenea, ce însoțesc produsul sau serviciul, în funcție de natura acestuia.

@@ -1,0 +1,15 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 54
+
+(1) Constatarea contravențiilor și aplicarea sancțiunilor prevăzute la art. 50 și 51 se fac de către reprezentanții împuterniciți ai Autorității Naționale pentru Protecția Consumatorilor.
+
+(2) În cazul sancțiunilor cu închisoare contravențională, măsura se aplică de instanța competentă, la sesizarea organului din care face parte agentul constatator.
+
+(3) Organele de poliție sunt obligate să acorde, la cerere, sprijinul necesar persoanelor împuternicite prevăzute la alin. (1), aflate în exercițiul funcțiunii, sau să le însoțească, după caz.
+
+(4) Organele de control prevăzute la alin. (1) pot preleva produse în vederea testării acestora în laboratoare. Contravaloarea produselor prelevate și a cheltuielilor legate de testarea lor se suportă de către organul administrației publice, dacă în urma testării nu se constată neconformități față de cerințele de securitate și/sau de calitate prescrise ori declarate. În caz contrar, cheltuielile respective se suportă de către operatorul economic.

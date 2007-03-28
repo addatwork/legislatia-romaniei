@@ -1,0 +1,17 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 20
+
+(1) Producătorul trebuie să informeze despre denumirea produsului, denumirea și/sau marca producătorului, cantitatea și, după caz, termenul de garanție, de valabilitate sau data durabilității minimale, principalele caracteristici tehnice și calitative, compoziția, aditivii folosiți, despre eventualele riscuri previzibile, modul de utilizare, manipulare, depozitare, conservare sau păstrare, despre contraindicații.
+
+(2) Producătorul are obligația să își precizeze adresa în elementele de identificare, până la data aderării României la Uniunea Europeană.
+
+(3) Produsele de folosință îndelungată trebuie să fie însoțite de certificatul de garanție și, dacă reglementările în vigoare prevăd, de declarația de conformitate, precum și de cartea tehnică ori de instrucțiunile de folosire, instalare, exploatare, întreținere, eliberate de producător.
+
+(4) Vânzătorul trebuie să informeze consumatorii despre prețul final al produsului sau despre tariful serviciului prestat, pe care îl suportă consumatorul, incluzând taxa pe valoarea adăugată și toate taxele suplimentare, și să ofere acestora toate informațiile și documentele tehnice care trebuie să însoțească produsul.
+
+(5) Toate informațiile privitoare la produsele și serviciile oferite consumatorilor, documentele însoțitoare, inclusiv cele referitoare la informațiile privind securitatea produsului și instrucțiunile de utilizare, precum și contractele, inclusiv cele preformulate, trebuie să fie scrise în limba română, indiferent de țara de origine a acestora, fără a exclude prezentarea acestora și în alte limbi.

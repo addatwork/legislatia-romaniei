@@ -1,0 +1,11 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 16
+
+(1) Consumatorul poate solicita plata unor despăgubiri, potrivit clauzelor contractuale sau dispozițiilor legale, în cazul remedierii ori al înlocuirii produselor sau serviciilor necorespunzătoare.
+
+(2) Soluționarea solicitării plății unor prejudicii morale sau daune conexe remedierii ori a înlocuirii produselor sau serviciilor necorespunzătoare cerute de consumatori sau de operatorii economici este de competența instanței judecătorești competente ori a organismului de mediere competent.

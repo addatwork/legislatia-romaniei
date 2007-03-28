@@ -1,0 +1,9 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 21
+
+Informațiile referitoare la serviciile prestate trebuie să cuprindă categoria calitativă a serviciului, timpul de realizare, termenul de garanție, tariful, riscurile previzibile și, după caz, declarația de conformitate.

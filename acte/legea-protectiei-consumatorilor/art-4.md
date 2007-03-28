@@ -1,0 +1,11 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 4
+
+(1) Se interzice comercializarea de produse sau prestarea de servicii care, utilizate în condiții normale, pot pune în pericol viața, sănătatea sau securitatea consumatorilor.
+
+(2) Se interzic producerea, importul și comercializarea produselor falsificate sau contrafăcute.

@@ -1,0 +1,13 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 44
+
+La nivel central și local - județ, oraș, comună - se constituie câte un consiliu consultativ pentru protecția consumatorilor. Acesta are caracter consultativ și asigură, la nivelurile respective, cadrul informațional și organizatoric necesar:
+
+a) stabilirii și aplicării politicii de protecție a consumatorilor;
+
+b) corelării acțiunilor diverselor organisme ale administrației publice cu cele ale organizațiilor neguvernamentale care au rol în realizarea protecției consumatorilor.

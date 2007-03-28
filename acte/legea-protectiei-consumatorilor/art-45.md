@@ -1,0 +1,17 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 45
+
+Consiliul consultativ pentru protecția consumatorilor este format din:
+
+a) reprezentanți ai tuturor serviciilor publice deconcentrate ale ministerelor și ale celorlalte organe de specialitate ale administrației publice centrale, care au competențe cu caracter general sau special în domeniul protecției consumatorilor și au structuri organizatorice la nivelul respectiv;
+
+b) prefect sau primar, după caz, sau reprezentanți ai acestora;
+
+c) reprezentanți ai asociațiilor pentru protecția consumatorilor;
+
+d) reprezentanți ai altor organisme, după caz.

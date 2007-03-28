@@ -1,0 +1,11 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 40
+
+(1) Sumele primite de la bugetele locale prin hotărâri ale consiliilor locale sau, după caz, ale consiliilor județene vor fi utilizate în condițiile stabilite prin convențiile încheiate de acestea cu asociațiile respective, conform legii.
+
+(2) Sumele prevăzute la alin. (1) se utilizează în condițiile Legii nr. 500/2002, cu modificările ulterioare, iar sumele rămase neutilizate se restituie bugetelor locale respective.

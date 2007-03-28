@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 41
+
+Controlul asupra activităților desfășurate în centrele de consultanță și informare a consumatorilor din cadrul asociațiilor pentru protecția consumatorilor, care au primit sume de la bugetul de stat sau de la bugetele locale, se exercită de către Autoritatea Națională pentru Protecția Consumatorilor.

@@ -1,0 +1,9 @@
+---
+articol: 68
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 68
+
+Autoritatea Națională pentru Protecția Consumatorilor aprobă sau modifică criteriile de evaluare și selectare a asociațiilor pentru protecția consumatorilor care înființează și funcționează centre de consultanță și informare a consumatorilor, precum și modelul de convenție prevăzut la art. 40 alin. (1).

@@ -1,0 +1,17 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 51
+
+(1) Împiedicarea, sub orice formă, a organelor administrației publice însărcinate cu protecția consumatorilor de a exercita atribuțiile de serviciu referitoare la prevenirea și combaterea faptelor care pot afecta viața, sănătatea sau securitatea consumatorilor ori interesele economice ale acestora constituie contravenție și se sancționează cu muncă în folosul comunității sau cu amendă de la 5.000 lei la 10.000 lei.
+
+(2) Nerespectarea dispozițiilor legale privind protecția consumatorilor care, potrivit art. 50, constituie contravenție, dacă fapta a avut ca urmare vătămarea sănătății sau a integrității corporale a uneia sau mai multor persoane, se sancționează cu amendă contravențională de la 20.000 lei la 100.000 lei.
+
+(3) Nerespectarea dispozițiilor legale privind protecția consumatorilor care, potrivit art. 50, constituie contravenție, dacă fapta a avut ca urmare afectarea gravă și în mod repetat a intereselor economice ale unuia sau mai multor consumatori, se sancționează cu amendă contravențională de la 5.000 lei la 25.000 lei.
+
+(4) În cazul aplicării sancțiunii amenzii pentru săvârșirea faptei prevăzute la alin. (2) se va dispune și închiderea definitivă a unității, putând fi dispusă aceeași măsură pentru săvârșirea faptei prevăzute la alin. (3).
+
+(5) Contravenienții sunt obligați să suporte, potrivit prevederilor legale în vigoare, și cheltuielile efectuate de terți, persoane fizice sau juridice, în vederea vindecării persoanelor vătămate în calitatea lor de consumatori.

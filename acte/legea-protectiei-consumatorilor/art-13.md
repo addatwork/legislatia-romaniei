@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 13
+
+(1) Remedierea deficiențelor apărute la produse sau servicii ori înlocuirea produselor care nu corespund în cadrul termenului de garanție sau de valabilitate și care nu sunt imputabile consumatorului se face în termenul maxim stabilit prin reglementări sau, după caz, prin contract.
+
+(2) În cazul unor vicii ascunse, termenul maxim stabilit la alineatul precedent curge de la data finalizării expertizei tehnice efectuate de un organism tehnic neutru.
