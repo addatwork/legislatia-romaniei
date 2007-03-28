@@ -14,4 +14,4 @@ b) propune obiectivele anuale ale programelor naționale de sănătate și ale s
 
 c) aproba normele tehnice de implementare a programelor naționale de sănătate, după caz, împreună cu CNAS;
 
-d) propune programele naționale de sănătate și subprogramele de sănătate pentru care se organizează licitații la nivel național și răspunde de organizarea acestora.
+d) aproba programele naționale de sănătate și subprogramele de sănătate pentru care se organizează licitații la nivel național și răspunde de organizarea acestora.
