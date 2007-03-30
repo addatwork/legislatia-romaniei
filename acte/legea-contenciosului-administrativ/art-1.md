@@ -24,4 +24,4 @@ cale: ["Capitolul I"]
 
 (9) Cererile în contencios administrativ se soluționează fără participarea reprezentantului Ministerului Public. Pentru situația prevăzută la alin. (5), instanța, din oficiu sau la cerere, poate introduce în cauză organismele sociale cu personalitate juridică interesate.
 
-> Alin. (9) teza întâi este suspendat din 13 februarie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 65/2007 (Monitorul Oficial nr. 107 din 13 februarie 2007).
+> Alin. (9) teza întâi nu mai produce efecte din 30 martie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 65/2007 (Monitorul Oficial nr. 107 din 13 februarie 2007).
