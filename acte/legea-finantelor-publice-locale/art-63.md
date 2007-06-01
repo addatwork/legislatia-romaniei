@@ -16,6 +16,8 @@ cale: ["Capitolul IV"]
 
 (5) Condițiile prevăzute la alin. (4) se aplică inclusiv pentru datoriile anuale care decurg din împrumuturile contractate și/sau garantate de stat pentru unitățile administrativ-teritoriale.
 
+(5^1) Împrumuturile contractate și/sau garantate de unitățile administrativ-teritoriale pentru asigurarea prefinantarii și/sau cofinantarii proiectelor care beneficiază de fonduri externe nerambursabile de preaderare și postaderare, de la Uniunea Europeană, sunt exceptate de la prevederile alin. (4).
+
 (6) În scopul calculării acestei limite, pentru împrumuturile contractate și/sau garantate cu o rata variabila a dobânzii se va efectua calculul folosind rata dobânzii valabile la data întocmirii documentației.
 
 (7) În scopul calculării acestei limite, împrumuturile acordate în valuta vor fi luate în calcul la valoarea cursului de schimb comunicat de Banca Națională a României la data efectuării calculului.
