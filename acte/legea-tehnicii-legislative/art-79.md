@@ -8,4 +8,4 @@ cale: ["Capitolul IX"]
 
 (1) La elaborarea proiectelor de hotărâri, ordine sau dispoziții se va avea în vedere caracterul lor de acte subordonate legii, hotărârilor și ordonanțelor Guvernului și altor acte de nivel superior.
 
-(2) Reglementările cuprinse în hotărârile consiliilor locale și ale consiliilor județene, precum și cele cuprinse în ordinele prefecților sau în dispozițiile primarilor nu pot contraveni Constituției României și reglementărilor din actele normative de nivel superior.
+(2) Reglementările cuprinse în hotărârile consiliilor locale și ale consiliilor județene, precum și cele cuprinse în ordinele perfectilor sau în dispozițiile primarilor nu pot contraveni Constituției României și reglementărilor din actele normative de nivel superior.
