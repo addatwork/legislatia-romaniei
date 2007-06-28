@@ -12,10 +12,6 @@ a) angajarea, ordonanțarea și efectuarea de plăți peste limitele maxime ale 
 
 b) angajarea cheltuielilor din bugetele prevăzute la art. 1 alin. (2) peste limita creditelor bugetare aprobate;
 
-c) utilizarea fondurilor provenite din contractarea datoriei publice locale în alte scopuri decât cele pentru care au fost aprobate;
-
-d) furnizarea de date eronate pentru fundamentarea documentației prezentate în vederea obținerii autorizării pentru contractarea/garantarea de împrumuturi;
-
 e) exercitarea oricăror atribuții cu implicații financiare pe toată perioada gestionării situației de insolvență, conform prevederilor art. 75 alin. (11)-(13), de către ordonatorul principal de credite sau de către autoritatea deliberativa a unității administrativ-teritoriale aflate în procedura de insolvență.
 
-(2) Infracțiunile prevăzute la alin. (1) lit. a), c) și d) se pedepsesc cu închisoare de la o lună la 3 luni sau cu amendă de la 5.000 lei la 10.000 lei, iar infracțiunile prevăzute la alin. (1) lit. b) și e) se pedepsesc cu închisoare de la un an la 3 ani sau cu amendă de la 10.000 lei la 25.000 lei.
+(2) Infracțiunile prevăzute la alin. (1) lit. a) se pedepsesc cu închisoare de la o lună la 3 luni sau cu amendă de la 5.000 lei la 10.000 lei, iar infracțiunile prevăzute la alin. (1) lit. b) și e) se pedepsesc cu închisoare de la un an la 3 ani sau cu amendă de la 10.000 lei la 25.000 lei.
