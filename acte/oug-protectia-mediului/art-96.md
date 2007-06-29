@@ -52,8 +52,6 @@ cale: ["Capitolul XV"]
 
 23. obligația de a se legitima la solicitarea expresă a personalului de inspecție și control prevăzut în prezenta ordonanță de urgență;
 
-24. obligația de a nu exploata resurse minerale neregenerabile din parcurile naționale, rezervațiile naturale, rezervațiile științifice, monumentele naturii și din zonele de conservare specială ale parcurilor naturale și obligația de a nu exploata resurse minerale neregenerabile din parcurile naturale din zone situate în afară zonelor de conservare specială dacă acest lucru nu este permis prin planurile de management ale parcurilor respective;
-
 25. obligația de a permite accesul în aria protejată a administratorilor sau custozilor precum și a împuterniciților acestora pe terenurile deținute cu orice titlu.
 
 26. obligația persoanelor fizice de a nu deversa în apele de suprafață sau subterane ape uzate, fecaloid menajere;

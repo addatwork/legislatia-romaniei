@@ -20,8 +20,6 @@ cale: ["Capitolul I"]
 
 6. arie naturală protejată - zonă terestră, acvatică și/sau subterană, cu perimetru legal stabilit și având un regim special de ocrotire și conservare, în care există specii de plante și animale sălbatice, elemente și formațiuni biogeografice, peisagistice, geologice, paleontologice, speologice sau de altă natură, cu valoare ecologică, științifică sau culturală deosebită;
 
-7. arie specială de conservare - arie de interes comunitar desemnată printr-un act statutar, administrativ și/sau contractual în scopul aplicării măsurilor de conservare necesare pentru menținerea sau restaurarea unei stări favorabile de conservare a habitatelor naturale și/sau a populațiilor speciilor pentru care a fost desemnată;
-
 8. audit de mediu - instrument managerial de evaluare sistematică, documentată, periodică și obiectivă a performanței organizației, a sistemului de management și a proceselor destinate protecției mediului, cu scopul:
 
 a) de a facilita controlul managementului practicilor cu posibil impact asupra mediului;
@@ -106,16 +104,6 @@ d) să aibă impact negativ nesemnificativ asupra mediului natural și socio-cul
 
 35. habitat natural - arie terestra, acvatică sau subterană, în stare naturală sau seminaturală, ce se diferențiază prin caracteristici geografice, abiotice și biotice;
 
-36. habitat natural de interes comunitar - acel tip de habitat care:
-
-a) este în pericol de dispariție în arealul său natural; sau
-
-b) are un areal natural redus fie ca urmare a restrângerii acestuia fie datorită faptului că în mod natural suprafața sa este redusă; sau
-
-c) prezintă eșantioane reprezentative cu caracteristici tipice pentru una sau mai multe din cele cinci regiuni biogeografice: alpină, continentală, panonică, stepică și pontică;
-
-37. habitat al unei specii - mediul natural sau seminatural definit prin factori abiotici și biotici în care trăiește o specie în oricare stadiu al ciclului sau biologic;
-
 38. - informația privind mediul - orice informație scrisă, vizuală, audio, electronică sau sub orice formă materială despre:
 
 a) starea elementelor de mediu, cum sunt aerul și atmosfera, apa, solul, suprafața terestră, peisajul și ariile naturale, inclusiv zonele umede, marine și costiere, diversitatea biologică și componentele sale, inclusiv organismele modificate genetic, precum și interacțiunea dintre aceste elemente;
@@ -175,22 +163,6 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 60. resurse naturale - totalitatea elementelor naturale ale mediului ce pot fi folosite în activitatea umană: resurse neregenerabile - minerale și combustibili fosili, regenerabile - apă, aer, sol, floră, fauna sălbatică, inclusiv cele inepuizabile - energie solară, eoliană, geotermală și a valurilor;
 
 61. sistem de management de mediu - componentă a sistemului de management general, care include structura organizatorică, activitățile de planificare, responsabilitățile, practicile, procedurile, procesele și resursele pentru elaborarea, aplicarea, realizarea, analizarea și menținerea politicii de mediu;
-
-62. sit de interes comunitar - arie/sit care, în regiunea sau în regiunile biogeografice în care există, contribuie semnificativ la menținerea sau restaurarea stării de conservare favorabilă a habitatelor naturale sau a speciilor de interes comunitar și care pot contribui astfel semnificativ la coerența rețelei NATURA 2000 și/sau contribuie semnificativ la menținerea diversității biologice în regiunea sau regiunile respective. Pentru speciile de animale ce ocupă arii întinse de răspândire, ariile de interes comunitar corespund zonelor, din teritoriile în care aceste specii sunt prezente în mod natural și în care sunt prezenți factorii abiotici și biologici esențiali pentru existența și reproducerea acestora.
-
-63. specii de interes comunitar - specii care pe teritoriul Uniunii Europene sunt:
-
-a) periclitate, cu excepția celor al căror areal natural este situat la limita de distribuție în areal și care nu sunt nici periclitate, nici vulnerabile în regiunea vest-palearctică; sau
-
-b) vulnerabile, speciile a căror încadrare în categoria celor periclitate este probabilă într-un viitor apropiat dacă acțiunea factorilor perturbatori persistă; sau
-
-c) rare, speciile ale căror populații sunt reduse din punct de vedere al distribuției sau/și numeric și care chiar dacă nu sunt în prezent periclitate sau vulnerabile, riscă să devină. Aceste specii sunt localizate pe arii geografice restrânse sau sunt rar dispersate pe suprafețe largi; sau
-
-d) endemice și care necesită o atenție specială datorită caracteristicilor specifice ale habitatului lor și/sau a impactului potențial pe care îl are exploatarea acestora asupra stării de conservare
-
-64. stare de conservare a unui habitat natural - totalitatea factorilor ce acționează asupra unui habitat natural și a speciilor caracteristice acestuia și care pot influența pe termen lung atât distribuția naturală, structura și funcțiile acestuia, cât și supraviețuirea speciilor caracteristice;
-
-65. stare de conservare a unei specii - totalitatea factorilor ce acționează asupra unei specii și care pot influența pe termen lung distribuția și abundența populațiilor speciei respective;
 
 66. substanță - element chimic și compuși ai acestuia, în înțelesul reglementărilor legale în vigoare, cu excepția substanțelor radioactive și a organismelor modificate genetic;
 
