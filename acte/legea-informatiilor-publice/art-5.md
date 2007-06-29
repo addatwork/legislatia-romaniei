@@ -35,3 +35,5 @@ i) modalitățile de contestare a deciziei autorității sau a instituției publ
 a) afișare la sediul autorității sau al instituției publice ori prin publicare în Monitorul Oficial al României sau în mijloacele de informare în masă, în publicații proprii, precum și în pagina de Internet proprie;
 
 b) consultarea lor la sediul autorității sau al instituției publice, în spatii special destinate acestui scop.
+
+(5) Autoritățile și instituțiile publice au obligația să pună la dispoziția persoanelor interesate contractele de privatizare încheiate după intrarea în vigoare a prezentei legi, prin consultarea la sediul acestora. Prevederile de mai sus nu se aplica în cazul contractelor de privatizare care se încadrează în sfera de aplicare a dispozițiilor art. 12 alin. (1).
