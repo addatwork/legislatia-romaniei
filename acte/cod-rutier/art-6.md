@@ -32,7 +32,7 @@ cale: ["Capitolul I"]
 
 12. conducător - persoana care conduce pe drum un grup de persoane, un vehicul sau animale de tracțiune, animale izolate sau în turmă, de povară ori de călărie;
 
-13. conducător de autovehicul sau tramvai, atestat profesional - persoana fizică posesoare a unui permis de conducere și a unui certificat de atestare profesională, care conduce un autovehicul de o anumită categorie, cu sau fără remorcă, pentru transportul de mărfuri, persoane sau alte servicii;
+13. Abrogat.
 
 13^1. Abrogat.
 
@@ -52,9 +52,9 @@ cale: ["Capitolul I"]
 
 18. masă totală maximă autorizată - masa maximă a unui vehicul încărcat, declarată admisibilă în urma omologării de către autoritatea competentă;
 
-19. mijloc tehnic certificat - dispozitivul care dovedește consumul de produse ori substanțe stupefiante sau al medicamentelor cu efecte similare acestora sau prezența în aerul expirat a alcoolului;
+19. mijloc tehnic certificat - dispozitivul care dovedește consumul de produse ori substanțe stupefiante sau al medicamentelor cu efecte similare acestora ori prezența în aerul expirat a alcoolului sau prin care se probează încălcări ale unor reguli de circulație;
 
-20. mijloc tehnic omologat și verificat metrologic - dispozitivul care stabilește concentrația de alcool în aerul expirat ori destinat măsurării vitezei sau prin care se probează încălcări ale unor reguli de circulație;
+20. mijloc tehnic omologat și verificat metrologic - dispozitivul care stabilește concentrația de alcool în aerul expirat ori destinat măsurării vitezei;
 
 21. moped - vehiculul cu două, trei sau patru roți, a cărui viteză maximă prin construcție nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală este de cel mult 4 kW;
 

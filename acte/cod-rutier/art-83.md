@@ -6,10 +6,14 @@ cale: ["Capitolul V", "Secțiunea a 6-a"]
 
 # Articolul 83
 
-(1) Persoanele care domiciliază în alte state, aflate temporar în România, pot conduce autovehicule pe drumurile publice dacă poseda permis de conducere valabil, conform modelelor stabilite în Convenția asupra circulației rutiere, prevăzută la art. 82 alin. (2), sau a cărui valabilitate este recunoscută pe bază de reciprocitate.
+(1) Au dreptul să conducă autovehicule pe drumurile publice din România, dacă îndeplinesc condițiile prevăzute la art. 20 și art. 23 alin. (1), titularii permiselor de conducere naționale valabile, eliberate de autoritățile:
 
-(2) Persoanele cu domiciliul în România care posedă permise de conducere naționale eliberate de autoritățile statelor membre ale Convenției asupra circulației rutiere au dreptul să conducă autovehicule pe drumurile publice cel mult 90 de zile de la intrarea lor în țară.
+a) statelor membre ale Convenției asupra circulației rutiere, prevăzută la art. 82 alin. (2);
 
-(3) Persoanele care și-au stabilit reședința în România pot să își preschimbe permisul de conducere obținut în alt stat semnatar al Convenției asupra circulației rutiere într-unul românesc, la autoritatea competentă din zona de reședință.
+b) statelor membre ale Uniunii Europene;
 
-(4) Preschimbarea permiselor de conducere naționale emise de autoritățile străine cu documente similare românești se efectuează în condițiile stabilite prin ordin al ministrului administrației și internelor, care se publică în Monitorul Oficial al României, Partea I.
+c) statelor cu care România a încheiat un tratat privind recunoașterea reciprocă a permiselor de conducere auto.
+
+(2) Pentru a conduce un autovehicul pe teritoriul României, persoanele care sunt titulare ale unui permis de conducere național eliberat de autoritățile unui stat care nu este membru al Convenției asupra circulației rutiere și nici membru al Uniunii Europene ori cu care România nu a încheiat un tratat privind recunoașterea reciprocă a permiselor de conducere auto trebuie să posede și permis de conducere internațional.
+
+(3) Permisele de conducere naționale eliberate de autoritățile prevăzute la alin. (1), precum și cele a căror valabilitate este recunoscută de România în mod unilateral, deținute de persoane care au domiciliul, reședința sau rezidența normală în România, pot fi preschimbate cu documente similare românești, în condițiile stabilite prin ordin al ministrului internelor și reformei administrative, care se publică în Monitorul Oficial al României, Partea I.

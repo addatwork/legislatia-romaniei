@@ -10,6 +10,6 @@ cale: ["Capitolul VII"]
 
 (2) Avertismentul constă în atenționarea verbală sau scrisă a contravenientului, însoțită de recomandarea de a respecta dispozițiile legale.
 
-(3) Avertismentul se aplică în cazul în care prin încălcarea normei rutiere nu se pune în pericol siguranța circulației.
+(3) Abrogat.
 
 (4) Sancțiunile contravenționale prevăzute la alin. (1) se stabilesc și se aplică contravenienților, persoane fizice ori juridice.

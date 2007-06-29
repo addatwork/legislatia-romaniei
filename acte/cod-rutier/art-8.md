@@ -6,4 +6,4 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 8
 
-Pentru a fi conduse pe drumurile publice, autovehiculele și tramvaiele trebuie să fie dotate cu truse medicale de prim ajutor, triunghiuri reflectorizante și stingătoare de incendiu, omologate.
+Pentru a fi conduse pe drumurile publice, fiecare autovehicul și tramvai trebuie să fie dotat cu trusă medicală de prim ajutor, două triunghiuri reflectorizante și un stingător de incendiu, omologate.

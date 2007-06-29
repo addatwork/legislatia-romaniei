@@ -22,9 +22,9 @@ cale: ["Capitolul VII"]
 
 7. conducerea unui vehicul avariat peste termenul de 30 de zile de la data eliberării documentului de constatare a avariei;
 
-8. nerespectarea obligației conducătorului de autovehicul și a pasagerilor acestuia de a purta, în timpul deplasării pe drumurile publice, centura sau dispozitivele de siguranță omologate;
+8. nerespectarea obligației pasagerilor aflați într-un autovehicul de a purta, în timpul deplasării pe drumurile publice, centura sau dispozitivele de siguranță omologate;
 
-9. nerespectarea obligației de către conducătorul de motocicletă sau moped de a purta, în timpul deplasării pe drumurile publice, casca de protecție omologată;
+9. nerespectarea obligației de către persoana transportată pe motocicletă sau pe moped de a purta, în timpul deplasării pe drumurile publice, casca de protecție omologată;
 
 10. nerespectarea obligației conducătorului de vehicul de a lăsa liber traseul tramvaiului la apropierea acestuia, când drumul are o singură bandă;
 

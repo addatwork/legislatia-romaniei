@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 5-a"]
 
 # Articolul 76
 
-(1) Vehiculele înmatriculate sau înregistrate, cu excepția celor cu tracțiune animală, a remorcilor și a mopedelor, care circulă pe drumurile publice, trebuie să aibă asigurare obligatorie pentru răspundere civilă în caz de pagube produse terților prin accidente de circulație, conform legii.
+(1) Vehiculele înmatriculate sau înregistrate, cu excepția celor cu tracțiune animală, care circulă pe drumurile publice, trebuie să aibă asigurare obligatorie pentru răspundere civilă în caz de pagube produse terților prin accidente de circulație, conform legii.
 
 (2) Poliția rutieră dispune măsura reținerii certificatului de înmatriculare sau înregistrare și retragerea plăcuțelor cu numărul de înmatriculare sau de înregistrare a vehiculelor neasigurate, aflate în trafic, eliberând dovadă fără drept de circulație.
 

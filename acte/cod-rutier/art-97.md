@@ -6,7 +6,7 @@ cale: ["Capitolul VII"]
 
 # Articolul 97
 
-(1) Pe lângă sancțiunile contravenționale, polițistul rutier dispune, în cazurile prevăzute în prezenta ordonanță de urgență, și una dintre următoarele măsuri tehnico-administrative:
+(1) În cazurile prevăzute în prezenta ordonanță de urgență, polițistul rutier dispune și una dintre următoarele măsuri tehnico-administrative:
 
 a) reținerea permisului de conducere și/sau a certificatului de înmatriculare ori de înregistrare sau, după caz, a dovezii înlocuitoare a acestora;
 
@@ -14,12 +14,14 @@ b) retragerea permisului de conducere, a certificatului de înmatriculare sau î
 
 c) anularea permisului de conducere.
 
-(2) Reținerea permisului de conducere ori a certificatului de înmatriculare sau de înregistrare se face de către polițistul rutier, odată cu constatarea faptei, eliberându-se titularului o dovadă înlocuitoare cu sau fără drept de circulație.
+d) ridicarea vehiculelor staționate neregulamentar.
 
-(3) Perioada în care titularului permisului de conducere i se interzice dreptul de a conduce un autovehicul sau tramvai se consideră suspendare, conform dispozițiilor art. 96 alin. (2) lit. b).
+(2) Reținerea permisului de conducere ori a certificatului de înmatriculare sau de înregistrare se face de către polițistul rutier, de regulă odată cu constatarea faptei, eliberându-se titularului o dovadă înlocuitoare cu sau fără drept de circulație."
+
+(3) Perioada în care titularul permisului de conducere nu are dreptul de a conduce un autovehicul sau tramvai se consideră suspendare, conform dispozițiilor art. 96 alin. (2) lit. b).
 
 (4) Retragerea permisului de conducere se dispune de către poliția rutieră dacă titularul acestuia a fost declarat inapt pentru a conduce vehicule pe drumurile publice de către o unitate de asistență medicală autorizată.
 
 (5) Anularea permisului de conducere se dispune de către poliția rutieră pe a cărei rază de competență s-a produs una dintre faptele prevăzute la art. 114.
 
-(6) Procedura aplicării măsurilor administrative se stabilește prin regulament.
+(6) Procedura aplicării măsurilor tehnico-administrative se stabilește prin regulament.

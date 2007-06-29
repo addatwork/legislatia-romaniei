@@ -12,7 +12,7 @@ cale: ["Capitolul I"]
 
 (3) Autoritățile publice locale sunt obligate să amenajeze stațiile mijloacelor de transport public de persoane, prevăzute cu alveole sau refugii, cu avizul poliției rutiere.
 
-(4) Se interzic amplasarea construcțiilor de orice fel și practicarea actelor de comerț pe trotuar sau pe acostament, în parcările amenajate sau pe partea carosabilă, în condițiile în care aceste construcții ar afecta siguranța circulației pietonilor și vehiculelor.
+(4) Se interzic amplasarea construcțiilor de orice fel și practicarea actelor de comerț pe trotuar sau pe acostament, în parcările amenajate sau pe partea carosabilă, în condițiile în care acestea ar afecta siguranța circulației pietonilor și vehiculelor.
 
 (5) În perimetrul stațiilor mijloacelor de transport public de persoane pot fi amenajate doar spații:
 

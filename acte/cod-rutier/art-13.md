@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (1) Autovehiculele și remorcile se înmatriculează permanent sau temporar la autoritatea competentă în a cărei rază teritorială proprietarii își au domiciliul, reședința ori sediul, în condițiile stabilite prin reglementările în vigoare.
 
-(2) Autovehiculele din dotarea Ministerului Apărării, a Ministerului Administrației și Internelor, precum și cele ale Serviciului Român de Informații se înregistrează la aceste instituții și pot, după caz, să fie înmatriculate în condițiile prevăzute la alin. (1).
+(2) Autovehiculele și remorcile din dotarea Ministerului Apărării, a Ministerului Internelor și Reformei Administrative, precum și cele ale Serviciului Român de Informații se înregistrează la aceste instituții și pot, după caz, să fie înmatriculate în condițiile prevăzute la alin. (1).
 
 (3) Până la înmatriculare, vehiculele prevăzute la alin. (1) pot circula cu numere provizorii, pe baza unei autorizații speciale eliberate de autoritatea competentă.
 

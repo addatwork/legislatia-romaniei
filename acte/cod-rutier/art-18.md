@@ -6,4 +6,4 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 18
 
-În cazul pierderii, furtului, schimbării numelui sau deteriorării certificatului de înmatriculare sau de înregistrare, proprietarul vehiculului respectiv este obligat să solicite autorității competente eliberarea unui nou certificat de înmatriculare sau de înregistrare, în condițiile stabilite de autoritatea competentă.
+În cazul pierderii, furtului, schimbării numelui ori deteriorării certificatului de înmatriculare sau de înregistrare, proprietarul vehiculului respectiv este obligat să solicite autorității competente eliberarea unui nou certificat de înmatriculare sau de înregistrare, în condițiile stabilite de autoritatea competentă, în termen de 30 de zile de la data declarării pierderii sau furtului, de la data schimbării numelui ori de la data constatării deteriorării, după caz.

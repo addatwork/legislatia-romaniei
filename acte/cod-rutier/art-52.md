@@ -6,8 +6,8 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§5"]
 
 # Articolul 52
 
-(1) Este interzisă desfășurarea de concursuri, antrenamente ori întreceri cu vehicule sau cu animale pe drumurile publice, cu excepția celor autorizate de administratorul drumului respectiv și avizate de poliția rutieră.
+(1) Este interzisă desfășurarea de concursuri, antrenamente ori întreceri pe drumurile publice, cu excepția celor autorizate de administratorul drumului respectiv și avizate de poliția rutieră.
 
-(2) Organizatorii întrecerilor autorizate sunt obligați să ia toate măsurile necesare pentru desfășurarea în siguranță a acestora, precum și pentru protecția celorlalți participanți la trafic.
+(2) Organizatorii concursurilor, antrenamentelor ori întrecerilor autorizate sunt obligați să ia toate măsurile necesare pentru desfășurarea în siguranță a acestora, precum și pentru protecția celorlalți participanți la trafic.
 
 (3) În caz de producere a unui eveniment rutier, ca urmare a neîndeplinirii atribuțiilor prevăzute la alin. (2), organizatorii acestora răspund administrativ, contravențional, civil sau penal, după caz.

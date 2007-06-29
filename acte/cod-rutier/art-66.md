@@ -8,7 +8,7 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§11"]
 
 (1) Atestatul profesional este obligatoriu pentru conducătorul autovehiculului care efectuează transport de mărfuri periculoase, transport public de persoane, transport în cont propriu de persoane cu microbuze și autobuze, transporturi agabaritice, precum și pentru autovehiculele de transport marfă cu masa maximă autorizată mai mare de 3,5 tone, care circulă în trafic intern și internațional.
 
-(2) Prevederile alin. (1) nu se aplică conducătorilor de autovehicule aparținând Ministerului Administrației și Internelor, Ministerului Apărării și Serviciului Român de Informații.
+(2) Prevederile alin. (1) nu se aplică conducătorilor de autovehicule aparținând Ministerului Internelor și Reformei Administrative, Ministerului Apărării, Serviciului Român de Informații și Serviciului de Protecție și Pază.
 
 (3) Condițiile de obținere a certificatului de atestare profesională se aprobă prin ordin al ministrului transporturilor, construcțiilor și turismului, în conformitate cu prevederile legale în vigoare.
 

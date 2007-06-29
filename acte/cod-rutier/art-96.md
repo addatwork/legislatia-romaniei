@@ -20,11 +20,11 @@ d) imobilizarea vehiculului;
 
 e) radierea din oficiu a înmatriculării sau înregistrării vehiculului, în cazurile prevăzute la art. 17 alin. (4);
 
-f) ridicarea vehiculelor staționate neregulamentar.
+f) abrogată;
 
 (3) Pentru încălcarea unor norme la regimul circulației, pe lângă sancțiunea principală sau, după caz, una dintre sancțiunile contravenționale complementare prevăzute la alin. (2) lit. c), d) și f), în cazurile prevăzute la art. 108 alin. (1) se aplică și un număr de 2, 3, 4 sau 6 puncte de penalizare.
 
-(4) Suspendarea exercitării dreptului de a conduce se dispune de către șeful poliției rutiere a județului sau a municipiului București ori de înlocuitorul acestuia, pe raza căreia a fost săvârșită una dintre faptele prevăzute la art. 100 alin. (3), art. 101 alin. (3) și art. 102 alin. (3), sau de către șeful poliției rutiere din cadrul Inspectoratului General al Poliției Române ori de adjunctul acestuia pentru faptele constatate de polițiștii rutieri din subordine. În cazul cumulului de 15 puncte de penalizare, suspendarea exercitării dreptului de a conduce se dispune de către șeful poliției rutiere a județului sau a municipiului București pe raza căreia își are domiciliul sau, după caz, reședința titularul permisului de conducere.
+(4) În cazul cumulului de 15 puncte de penalizare suspendarea exercitării dreptului de a conduce se dispune de către șeful poliției rutiere din județul sau municipiul București care îl are în evidență pe titularul permisului de conducere.
 
 (5) Confiscarea se dispune de către poliția rutieră prin procesul-verbal de constatare a contravenției, odată cu aplicarea sancțiunii amenzii.
 

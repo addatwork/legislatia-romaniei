@@ -6,8 +6,8 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 71
 
-(1) Sunt interzise accesul și deplasarea vehiculelor cu tracțiune animală, a animalelor de povară, de tracțiune sau de călărie, precum și a animalelor izolate sau în turmă pe drumurile naționale, în municipii și pe drumurile la începutul cărora există indicatoare de interzicere a accesului.
+(1) Sunt interzise accesul și deplasarea vehiculelor cu tracțiune animală, a mașinilor și utilajelor autopropulsate utilizate în lucrări de construcții, agricole și forestiere, a animalelor de povară, de tracțiune sau de călărie, precum și a animalelor izolate sau în turmă pe drumurile naționale, în municipii și pe drumurile la începutul cărora există indicatoare de interzicere a accesului.
 
-(2) În cazurile prevăzute la alin. (1), autoritățile administrației publice locale sunt obligate să amenajeze drumuri laterale destinate circulației acestora, potrivit competențelor stabilite prin lege.
+(2) Autoritățile administrației publice locale au obligația să amenajeze, cu acordul administratorului drumului public și avizul poliției rutiere, drumuri laterale, căi de acces către aceste drumuri, precum și locuri de traversare a drumurilor publice destinate circulației animalelor și vehiculelor prevăzute la alin. (1), semnalizate corespunzător.
 
 (3) Pentru a circula pe drumurile publice pe care accesul le este permis, animalele, vehiculele trase sau împinse cu mâna, animalele de povară, de tracțiune și de călărie vor avea câte un conducător, iar vehiculele cu tracțiune animală vor fi echipate și cu mijloace de iluminare și dispozitive reflectorizant-fluorescente, în conformitate cu prevederile regulamentului.

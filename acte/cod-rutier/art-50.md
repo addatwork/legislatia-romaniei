@@ -6,13 +6,13 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§5"]
 
 # Articolul 50
 
-(1) Vitezele maxime admise în afara localităților pentru categoriile și subcategoriile de autovehicule prevăzute la art. 15 alin. (2) sunt:
+(1) Vitezele maxime admise în afara localităților pentru categoriile și subcategoriile de autovehicule prevăzute la art. 15 alin. (2) sunt următoarele:
 
-a) 130 km/h pe autostrăzi, 100 km/h pe drumurile expres sau pe cele naționale europene (E) și 90 km/h pe celelalte categorii de drumuri, pentru autovehiculele din categoriile A, B și BE;
+a) 130 km/h pe autostrăzi, 100 km/h pe drumurile expres sau pe cele naționale europene (E) și 90 km/h pe celelalte categorii de drumuri, pentru autovehiculele din categoriile A și B;
 
-b) 110 km/h pe autostrăzi, 90 km/h pe drumurile expres sau pe cele naționale europene (E) și 80 km/h pe celelalte categorii de drumuri, pentru autovehiculele din categoriile C, CE, D și DE și subcategoriile D1 și D1E;
+b) 110 km/h pe autostrăzi, 90 km/h pe drumurile expres sau pe cele naționale europene (E) și 80 km/h pe celelalte categorii de drumuri, pentru autovehiculele din categoriile C, D și subcategoria D1;
 
-c) 90 km/h pe autostrăzi, 80 km/h pe drumurile expres sau pe cele naționale europene (E) și 70 km/h pentru celelalte categorii de drumuri, pentru autovehiculele din subcategoriile A1, B1, C1 și C1E;
+c) 90 km/h pe autostrăzi, 80 km/h pe drumurile expres sau pe cele naționale europene (E) și 70 km/h pentru celelalte categorii de drumuri, pentru autovehiculele din subcategoriile A1, B1 și C1;
 
 d) 45 km/h, pentru tractoare și mopede.
 

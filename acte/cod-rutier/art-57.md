@@ -6,9 +6,9 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§7"]
 
 # Articolul 57
 
-(1) La intersecțiile cu circulație nedirijată, conducătorul de vehicul este obligat să cedeze trecerea tuturor vehiculelor care vin din partea dreaptă.
+(1) La intersecțiile cu circulație nedirijată, conducătorul de vehicul este obligat să cedeze trecerea vehiculelor care vin din partea dreaptă, în condițiile stabilite prin regulament.
 
-(2) La intersecțiile cu circulație dirijată prin indicatoare, semafoare sau de către polițistul rutier, conducătorul de vehicul este obligat să respecte semnificația sau indicațiile acestuia.
+(2) La intersecțiile cu circulație dirijată, conducătorul de vehicul este obligat să respecte semnificația indicatoarelor, culoarea semaforului sau indicațiile ori semnalele polițistului rutier.
 
 (3) Pătrunderea unui vehicul într-o intersecție este interzisă dacă prin aceasta se produce blocarea intersecției.
 
