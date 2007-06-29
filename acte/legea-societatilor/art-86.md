@@ -8,4 +8,4 @@ cale: ["Titlul III", "Capitolul II"]
 
 (1) Pentru aprobarea situației financiare anuale și pentru deciziile referitoare la introducerea acțiunii în răspunderea administratorilor este necesar votul asociaților reprezentând majoritatea capitalului social.
 
-(2) Formalitățile de publicitate cu privire la declarațiile financiare anuale se vor efectua în conformitate cu prevederile art. 185.
+(2) Formalitățile de publicitate cu privire la situațiile financiare anuale se vor efectua în conformitate cu prevederile art. 185.

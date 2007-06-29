@@ -18,7 +18,7 @@ d) capitalul social, cu menționarea aportului fiecărui asociat, în numerar sa
 
 e) asociații care reprezintă și administrează societatea sau administratorii neasociați, datele lor de identificare, puterile ce li s-au conferit și dacă ei urmează să le exercite împreună sau separat;
 
-e^1) în cazul societăților cu răspundere limitată, dacă au fost desemnați cenzorii sau auditorul financiar, datele acestora de identificare;
+e^1) în cazul societăților cu răspundere limitată, dacă sunt numiți cenzori sau auditor financiar, datele de identificare ale primilor cenzori, respectiv ale primului auditor financiar;
 
 f) partea fiecărui asociat la beneficii și la pierderi;
 

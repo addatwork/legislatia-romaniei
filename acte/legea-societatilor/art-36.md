@@ -20,7 +20,7 @@ d) în cazul aporturilor în natură subscrise și vărsate la constituire, acte
 
 e) actele constatatoare ale operațiunilor încheiate în contul societății și aprobate de asociați;
 
-f) declarația pe propria răspundere a fondatorilor, a primilor administratori, respectiv a primilor membri ai directoratului și ai consiliului de supraveghere, și, dacă este cazul, a cenzorilor, că îndeplinesc condițiile prevăzute de prezenta lege;
+f) declarația pe propria răspundere a fondatorilor, a primilor administratori și, după caz, a primilor directori, respectiv a primilor membri ai directoratului și ai consiliului de supraveghere și, dacă este cazul, a primilor cenzori, că îndeplinesc condițiile prevăzute de prezenta lege;
 
 g) alte acte sau avize prevăzute de legi speciale în vederea constituirii.
 

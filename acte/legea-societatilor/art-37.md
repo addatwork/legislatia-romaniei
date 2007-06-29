@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul III"]
 
 (2) La începutul fiecărui an judecătoresc, președintele tribunalului va delega la oficiul registrului comerțului unul sau mai mulți judecători ai tribunalului.
 
-(3) Judecătorul delegat va putea dispune efectuarea unei expertize, în contul părților, precum și administrarea altor dovezi.
+(3) Judecătorul delegat va putea dispune, prin încheiere motivată, efectuarea unei expertize, în contul părților, precum și administrarea altor dovezi.
