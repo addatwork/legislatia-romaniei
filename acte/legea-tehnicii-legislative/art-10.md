@@ -6,7 +6,13 @@ cale: ["Capitolul I"]
 
 # Articolul 10 - Publicarea actelor normative
 
-(1) În vederea intrării lor în vigoare legile și celelalte acte normative adoptate de Parlament, ordonanțele și hotărârile Guvernului, actele normative ale autorităților administrative autonome, precum și ordinele, instrucțiunile și alte acte normative emise de organele administrației publice centrale de specialitate se publică în Monitorul Oficial al României, Partea I.
+(1) În vederea intrării lor în vigoare, legile și celelalte acte normative adoptate de Parlament, hotărârile și ordonanțele Guvernului, deciziile primului-ministru, actele normative ale autorităților administrative autonome, precum și ordinele, instrucțiunile și alte acte normative emise de conducătorii organelor administrației publice centrale de specialitate se publică în Monitorul Oficial al României, Partea I.
+
+(1^1) Nu sunt supuse regimului de publicare în Monitorul Oficial al României:
+
+a) deciziile primului-ministru clasificate, potrivit legii;
+
+b) actele normative clasificate, potrivit legii, precum și cele cu caracter individual, emise de autoritățile administrative autonome și de organele administrației publice centrale de specialitate.
 
 (2) Legile se publică imediat după promulgare, însoțite de actul prin care au fost promulgate. Celelalte acte cu caracter normativ, adoptate de Parlament, se publică sub semnatura președinților celor două Camere.
 

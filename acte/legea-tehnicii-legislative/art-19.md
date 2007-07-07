@@ -9,3 +9,5 @@ cale: ["Capitolul III", "Secțiunea 1"]
 (1) Elaborarea proiectelor de acte normative trebuie precedată, în funcție de importanța și complexitatea acestora, de o activitate de documentare și analiză științifică, pentru cunoașterea temeinică a realităților economico-sociale care urmează să fie reglementate, a istoricului legislației din acel domeniu, precum și a reglementărilor similare din legislația străină, în special a țărilor Uniunii Europene.
 
 (2) Inițiatorii proiectelor de acte normative pot solicita, pentru documentarea lor legislativă, informații suplimentare de la Consiliul Legislativ și alte autorități sau instituții cu atribuții de informare în materia respectivă.
+
+(3) Rezultatele studiilor de cercetare și referirile la sursele de informații suplimentare relevante pentru dezbaterea proiectelor de acte normative trebuie să fie incluse în instrumentul de prezentare și motivare a proiectului de act normativ.
