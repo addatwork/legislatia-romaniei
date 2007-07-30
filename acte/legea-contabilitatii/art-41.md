@@ -20,10 +20,18 @@ c) efectuarea inventarierii;
 
 d) întocmirea și auditarea situațiilor financiare anuale;
 
-e) întocmirea și depunerea situațiilor financiare periodice stabilite potrivit legii;
+d^1) depunerea la unitățile teritoriale ale Ministerului Economiei și Finanțelor a situațiilor financiare anuale;
+
+e) întocmirea și depunerea la unitățile teritoriale ale Ministerului Economiei și Finanțelor a situațiilor financiare periodice sau a raportărilor contabile stabilite potrivit legii.
 
 f) nedepunerea declarației din care să rezulte ca persoanele prevăzute la art. 1 nu au desfășurat activitate;
 
 g) publicarea situațiilor financiare anuale, potrivit legii.
 
 3. prezentarea de situații financiare care conțin date eronate sau necorelate, inclusiv cu privire la identificarea persoanei raportoare.
+
+4. nerespectarea prevederilor referitoare la întocmirea declarațiilor prevăzute la art. 30 și 30^1;
+
+5. nerespectarea prevederilor referitoare la obligația membrilor organelor de administrație, conducere și supraveghere de a întocmi și publica situațiile financiare anuale;
+
+6. nerespectarea prevederilor referitoare la obligația membrilor organelor de administrație, conducere și supraveghere ale societății-mamă de a întocmi și publica situațiile financiare anuale consolidate.

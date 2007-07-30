@@ -10,6 +10,6 @@ cale: ["Capitolul I"]
 
 (2) Ministerul Finanțelor Publice elaborează și emite norme privind contabilitatea în partidă simplă.
 
-(3) Normele și reglementările contabile pentru instituțiile de credit, unitățile de asigurare-reasigurare, precum și pentru unitățile care operează pe piața de capital se elaborează și se emit de Banca Națională a României, Comisia de Supraveghere a Asigurărilor și Comisia Națională a Valorilor Mobiliare, cu avizul Ministerului Finanțelor Publice.
+(3) Normele și reglementările contabile pentru instituțiile de credit, instituțiile financiare nebancare, definite potrivit reglementărilor legale, înscrise în Registrul general, Fondul de garantare a depozitelor în sistemul bancar, societățile de asigurare-reasigurare autorizate, reglementate și supravegheate de Comisia de Supraveghere a Asigurărilor, entitățile autorizate, reglementate și supravegheate de Comisia de Supraveghere a Sistemului de Pensii Private, precum și pentru entitățile autorizate, reglementate și supravegheate de Comisia Națională a Valorilor Mobiliare se elaborează și se emit corespunzător de Banca Națională a României, Comisia de Supraveghere a Asigurărilor, Comisia de Supraveghere a Sistemului de Pensii Private și Comisia Națională a Valorilor Mobiliare, cu avizul Ministerului Economiei și Finanțelor.
 
 (4) Elaborarea reglementărilor prevăzute la alin. (1), (2) și (3) se face cu consultarea organismelor profesionale de profil.

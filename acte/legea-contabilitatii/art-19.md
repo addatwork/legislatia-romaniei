@@ -12,6 +12,8 @@ cale: ["Capitolul II"]
 
 (3) Repartizarea profitului se înregistrează în contabilitate pe destinații, după aprobarea situațiilor financiare anuale.
 
-(4) Pierderea contabilă reportată se acoperă din profitul exercițiului financiar și cel reportat, din rezerve și capital social, potrivit hotărârii adunării generale a acționarilor sau asociaților.
+(4) Pierderea contabilă reportată se acoperă din profitul exercițiului financiar și cel reportat, din rezerve, prime de capital și capital social, potrivit hotărârii adunării generale a acționarilor sau asociaților.
 
-(5) La instituțiile publice rezultatul execuției bugetare se stabilește anual prin închiderea conturilor de cheltuieli efective și a conturilor de surse din care au fost efectuate.
+(5) La instituțiile publice rezultatul execuției bugetare se stabilește anual prin închiderea conturilor care reflectă încasarea veniturilor și plata cheltuielilor aferente exercițiului bugetar.
+
+(6) Excedentul sau deficitul patrimonial se determină de către instituțiile publice în conformitate cu normele metodologice elaborate de Ministerul Economiei și Finanțelor.

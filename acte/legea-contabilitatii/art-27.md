@@ -12,9 +12,9 @@ cale: ["Capitolul IV"]
 
 (3) Exercițiul financiar poate fi diferit de anul calendaristic:
 
-a) pentru sucursalele cu sediul în România, care aparțin unei persoane juridice străine, cu excepția instituțiilor de credit, entităților autorizate de Comisia Națională a Valorilor Mobiliare și societăților de asigurare, dacă exercițiul financiar diferă pentru societate;
+a) pentru sucursalele cu sediul în România, care aparțin unei persoane juridice străine, cu excepția instituțiilor de credit, instituțiilor financiare nebancare, definite potrivit legii, înscrise în Registrul general, entităților autorizate, reglementate și supravegheate de Comisia Națională a Valorilor Mobiliare, societăților de asigurare, asigurare-reasigurare și de reasigurare, entităților autorizate, reglementate și supravegheate de Comisia de Supraveghere a Sistemului de Pensii Private, dacă exercițiul financiar diferă pentru societate;
 
-b) pentru filialele consolidate ale societății-mamă, precum și pentru filialele filialelor, cu excepția instituțiilor de credit, entităților autorizate de Comisia Națională a Valorilor Mobiliare și societăților de asigurare, dacă exercițiul financiar diferă pentru societatea-mamă.
+b) pentru filialele consolidate ale societății-mamă, precum și pentru filialele filialelor, cu excepția instituțiilor de credit, instituțiilor financiare nebancare, definite potrivit legii, înscrise în Registrul general, entităților autorizate, reglementate și supravegheate de Comisia Națională a Valorilor Mobiliare, societăților de asigurare, asigurare-reasigurare și de reasigurare, entităților autorizate, reglementate și supravegheate de Comisia de Supraveghere a Sistemului de Pensii Private, dacă exercițiul financiar diferă pentru societatea-mamă.
 
 (4) Exercițiul financiar al unităților nou-înființate începe la data înființării, potrivit legii.
 

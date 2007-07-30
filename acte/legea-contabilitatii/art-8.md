@@ -6,6 +6,10 @@ cale: ["Capitolul I"]
 
 # Articolul 8
 
-(1) Evaluarea elementelor deținute cu ocazia inventarierii și prezentarea acestora în situațiile financiare anuale se fac potrivit normelor și reglementărilor contabile.
+(1) Evaluarea elementelor deținute cu ocazia inventarierii și prezentarea acestora în situațiile financiare anuale se fac potrivit reglementărilor contabile aplicabile.
 
-(2) Reevaluarea activelor imobilizate se face, cu excepțiile prevăzute de reglementările legale, la valoarea justă a acestora. Valoarea justă se determină pe baza unor evaluări efectuate, de regulă, de evaluatori autorizați.
+(2) Reevaluarea imobilizărilor corporale se face la valoarea justă de la data bilanțului. Valoarea justă se determină pe baza unor evaluări efectuate, de regulă, de evaluatori autorizați conform reglementărilor legale în vigoare.
+
+(3) Evaluarea elementelor monetare în valută și a celor exprimate în lei, a căror decontare se face în funcție de cursul unei valute, se efectuează potrivit reglementărilor contabile și aplicabile.
+
+(4) Valoarea activelor și datoriilor, cu ocazia reorganizărilor efectuate potrivit legii, se determină, de regulă, de evaluatori autorizați conform reglementărilor legale în vigoare.

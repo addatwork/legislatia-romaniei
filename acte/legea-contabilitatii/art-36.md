@@ -18,4 +18,4 @@ cale: ["Capitolul V"]
 
 (6) Organizarea și conducerea contabilității Trezoreriei Statului se efectuează potrivit normelor emise de Ministerul Finanțelor Publice.
 
-(7) Ministerele, celelalte organe de specialitate ale administrației publice centrale, alte autorități publice, instituțiile publice autonome, precum și instituțiile din subordinea acestora, ai căror conducători au calitatea de ordonator de credite, organizează și conduc contabilitatea drepturilor constatate și a veniturilor încasate, precum și a angajamentelor și a plăților efectuate, potrivit bugetului aprobat.
+(7) Abrogat.
