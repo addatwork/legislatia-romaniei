@@ -39,3 +39,5 @@ m) stabilesc relații de colaborare cu instituții și organizații în vederea 
 n) colectează și înregistrează datele privind tipurile, cantitatea și modul de gestionare a deșeurilor generate în unitățile medicale din zona de jurisdicție.
 
 o) în domeniul programelor naționale de sănătate, autoritățile de sănătate publică județene și a municipiului București au atribuții privind implementarea, coordonarea și monitorizarea acestora la nivel județean, respectiv al municipiului București, iar pentru realizarea atribuțiilor lor în acest domeniu pot încheia contracte cu furnizorii autorizați de servicii medicale.
+
+(3) Locuințele pentru medicii rezidenți construite de Agenția Națională pentru Locuințe pe terenurile aflate în domeniul public al statului și în administrarea Ministerului Sănătății Publice sunt administrate direct de Ministerul Sănătății Publice sau de autoritățile de sănătate publică județene și a municipiului București în numele Ministerului Sănătății Publice. Activitatea extrabugetara ocazionata de administrare se reglementează prin norme aprobate prin hotărâre a Guvernului.
