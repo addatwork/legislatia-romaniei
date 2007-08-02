@@ -8,50 +8,46 @@ cale: ["Capitolul I"]
 
 (1) În înțelesul prezentei legi, termenii și expresiile de mai jos au următoarele semnificații:
 
-a) persoana vătămată - orice persoană fizică sau juridică ori grup de persoane fizice, titulare ale unor drepturi subiective sau interese legitime private vătămate prin acte administrative; în sensul prezentei legi, sunt asimilate persoanei vătămate și organismele sociale care invocă vătămarea unui interes public prin actul administrativ atacat;
+a) persoană vătămată - orice persoană titulară a unui drept ori a unui interes legitim, vătămată de o autoritate publică printr-un act administrativ sau prin nesoluționarea în termenul legal a unei cereri; în sensul prezentei legi, sunt asimilate persoanei vătămate și grupul de persoane fizice, fără personalitate juridică, titular al unor drepturi subiective sau interese legitime private, precum și organismele sociale care invocă vătămarea prin actul administrativ atacat fie a unui interes legitim public, fie a drepturilor și intereselor legitime ale unor persoane fizice determinate;
 
-b) autoritatea publică - orice organ de stat sau al unităților administrativ-teritoriale care acționează, în regim de putere publică, pentru satisfacerea unui interes public; sunt asimilate autorităților publice, în sensul prezentei legi, persoanele juridice de drept privat care, potrivit legii, au obținut statut de utilitate publică sau sunt autorizate să presteze un serviciu public;
+b) autoritate publică - orice organ de stat sau al unităților administrativ-teritoriale care acționează, în regim de putere publică, pentru satisfacerea unui interes legitim public; sunt asimilate autorităților publice, în sensul prezentei legi, persoanele juridice de drept privat care, potrivit legii, au obținut statut de utilitate publică sau sunt autorizate să presteze un serviciu public, în regim de putere publică;
 
-c) act administrativ - actul unilateral cu caracter individual sau normativ, emis de o autoritate publică în vederea executării ori a organizării executării legii, dând naștere, modificând sau stingând raporturi juridice; sunt asimilate actelor administrative, în sensul prezentei legi, și contractele încheiate de autoritățile publice care au ca obiect:
+c) act administrativ - actul unilateral cu caracter individual sau normativ emis de o autoritate publică, în regim de putere publică, în vederea organizării executării legii sau a executării în concret a legii, care dă naștere, modifică sau stinge raporturi juridice; sunt asimilate actelor administrative, în sensul prezentei legi, și contractele încheiate de autoritățile publice care au ca obiect punerea în valoare a bunurilor proprietate publică, executarea lucrărilor de interes public, prestarea serviciilor publice, achizițiile publice; prin legi speciale pot fi prevăzute și alte categorii de contracte administrative supuse competenței instanțelor de contencios administrativ;
 
-- punerea în valoare a bunurilor proprietate publică;
+d) act administrativ-jurisdicțional - actul emis de o autoritate administrativă învestită, prin lege organică, cu atribuții de jurisdicție administrativă specială;
 
-- executarea lucrărilor de interes public;
+e) jurisdicție administrativă specială - activitatea înfăptuită de o autoritate administrativă care are, conform legii organice speciale în materie, competența de soluționare a unui conflict privind un act administrativ, după o procedură bazată pe principiile contradictorialității, asigurării dreptului la apărare și independenței activității administrativ-jurisdicționale;
 
-- prestarea serviciilor publice;
+f) contencios administrativ - activitatea de soluționare de către instanțele de contencios administrativ competente potrivit legii organice a litigiilor în care cel puțin una dintre părți este o autoritate publică, iar conflictul s-a născut fie din emiterea sau încheierea, după caz, a unui act administrativ, în sensul prezentei legi, fie din nesoluționarea în termenul legal ori din refuzul nejustificat de a rezolva o cerere referitoare la un drept sau la un interes legitim;
 
-- achizițiile publice;
+g) instanță de contencios administrativ, denumită în continuare instanță - Secția de contencios administrativ și fiscal a Înaltei Curți de Casație și Justiție, secțiile de contencios administrativ și fiscal ale curților de apel și tribunalele administrativ-fiscale;
 
-d) act administrativ-jurisdicțional - actul juridic emis de o autoritate administrativă cu atribuții jurisdicționale în soluționarea unui conflict, după o procedură bazată pe contradictorialitate și cu asigurarea dreptului la apărare;
+h) nesoluționare în termenul legal a unei cereri - faptul de a nu răspunde solicitantului în termen de 30 de zile de la înregistrarea cererii, dacă prin lege nu se prevede alt termen;
 
-e) contenciosul administrativ - activitatea de soluționare, de către instanțele de contencios administrativ competente potrivit legii, a litigiilor în care cel puțin una dintre părți este o autoritate publică, iar conflictul s-a născut fie din emiterea sau încheierea, după caz, a unui act administrativ, în sensul prezentei legi, fie din nesoluționarea în termenul legal ori din refuzul nejustificat de a rezolva o cerere referitoare la un drept sau la un interes legitim;
+i) refuz nejustificat de a soluționa o cerere - exprimarea explicită, cu exces de putere, a voinței de a nu rezolva cererea unei persoane; este asimilată refuzului nejustificat și nepunerea în executare a actului administrativ emis ca urmare a soluționării favorabile a cererii sau, după caz, a plângerii prealabile;
 
-f) instanța de contencios administrativ, denumită în continuare instanță - Secția de contencios administrativ și fiscal a Înaltei Curți de Casație și Justiție, secțiile de contencios administrativ și fiscal ale curților de apel și tribunalele administrativ-fiscale;
+j) plângere prealabilă - cererea prin care se solicită autorității publice emitente sau celei ierarhic superioare, după caz, reexaminarea unui act administrativ cu caracter individual sau normativ, în sensul revocării sau modificării acestuia;
 
-g) nesoluționarea în termenul legal a unei cereri - faptul de a nu răspunde solicitantului în termen de 30 de zile de la înregistrarea cererii, dacă prin lege nu se prevede alt termen;
+k) acte care privesc raporturile cu Parlamentul - actele emise de o autoritate publică, în realizarea atribuțiilor sale, prevăzute de Constituție sau de o lege organică, în raporturile de natură politică cu Parlamentul;
 
-h) refuzul nejustificat de a soluționa o cerere - exprimarea explicită, cu exces de putere, a voinței de a nu rezolva cererea;
+l) act de comandament cu caracter militar - actul administrativ referitor la problemele strict militare ale activității din cadrul forțelor armate, specifice organizării militare, care presupun dreptul comandanților de a da ordine subordonaților în aspecte privitoare la conducerea trupei, în timp de pace sau război ori, după caz, la îndeplinirea serviciului militar;
 
-i) plângere prealabilă - plângerea prin care se solicită autorității publice emitente sau celei ierarhic superioare, după caz, reexaminarea unui act administrativ cu caracter individual sau normativ, în sensul revocării acestuia;
+m) serviciu public - activitatea organizată sau, după caz, autorizată de o autoritate publică, în scopul satisfacerii unui interes legitim public;
 
-j) act de comandament cu caracter militar - actul administrativ referitor la problemele strict militare ale activității din cadrul forțelor armate, specifice organizării militare, care presupun dreptul comandanților de a da ordine subordonaților în aspecte privitoare la conducerea trupei, în timp de pace sau război, sau, după caz, la îndeplinirea serviciului militar;
+n) exces de putere - exercitarea dreptului de apreciere al autorităților publice prin încălcarea limitelor competenței prevăzute de lege sau prin încălcarea drepturilor și libertăților cetățenilor;
 
-k) serviciu public - activitatea organizată sau autorizată de o autoritate publică, în scopul satisfacerii, după caz, a unui interes public;
+o) drept vătămat - orice drept prevăzut de Constituție, de lege sau de alt act normativ, căruia i se aduce o atingere printr-un act administrativ;
 
-l) interes public - interesul care vizează ordinea de drept și democrația constituțională, garantarea drepturilor, libertăților și îndatoririlor fundamentale ale cetățenilor, satisfacerea nevoilor comunitare, realizarea competenței autorităților publice;
+p) interes legitim privat - posibilitatea de a pretinde o anumită conduită, în considerarea realizării unui drept subiectiv viitor și previzibil, prefigurat;
 
-m) exces de putere - exercitarea dreptului de apreciere, aparținând autorităților administrației publice, prin încălcarea drepturilor și libertăților fundamentale ale cetățenilor, prevăzute de Constituție sau de lege;
+r) interes legitim public - interesul care vizează ordinea de drept și democrația constituțională, garantarea drepturilor, libertăților și îndatoririlor fundamentale ale cetățenilor, satisfacerea nevoilor comunitare, realizarea competenței autorităților publice;
 
-n) drept vătămat - orice drept fundamental prevăzut de Constituție sau de lege, căruia i se aduce o atingere printr-un act administrativ;
+s) organisme sociale interesate - structuri neguvernamentale, sindicate, asociații, fundații și altele asemenea, care au ca obiect de activitate protecția drepturilor diferitelor categorii de cetățeni sau, după caz, buna funcționare a serviciilor publice administrative;
 
-o) interes legitim privat - posibilitatea de a pretinde o anumită conduită, în considerarea realizării unui drept subiectiv viitor și previzibil, prefigurat;
+ș) pagubă iminentă - prejudiciul material viitor și previzibil sau, după caz, perturbarea previzibilă gravă a funcționării unei autorități publice sau a unui serviciu public;
 
-p) interes legitim public - posibilitatea de a pretinde o anumită conduită, în considerarea realizării unui drept fundamental care se exercită în colectiv ori, după caz, în considerarea apărării unui interes public;
+t) cazuri bine justificate - împrejurările legate de starea de fapt și de drept, care sunt de natură să creeze o îndoială serioasă în privința legalității actului administrativ;
 
-r) organisme sociale interesate - structuri neguvernamentale, sindicate, asociații, fundații și altele asemenea, care au ca obiect de activitate protecția drepturilor diferitelor categorii de cetățeni sau, după caz, buna funcționare a serviciilor publice administrative;
-
-s) pagubă iminentă - prejudiciu material viitor, dar previzibil cu evidență sau, după caz, perturbarea previzibilă gravă a funcționării unei autorități publice ori a unui serviciu public;
-
-ș) instanță de executare - instanță care a soluționat fondul litigiului de contencios administrativ.
+ț) instanță de executare - instanța care a soluționat fondul litigiului de contencios administrativ.
 
 (2) Se asimilează actelor administrative unilaterale și refuzul nejustificat de a rezolva o cerere referitoare la un drept sau la un interes legitim ori, după caz, faptul de a nu răspunde solicitantului în termenul legal.

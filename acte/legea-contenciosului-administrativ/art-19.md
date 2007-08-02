@@ -10,4 +10,6 @@ cale: ["Capitolul II"]
 
 (2) Cererile se adresează instanțelor de contencios administrativ competente, în termenul de un an prevăzut la art. 11 alin. (2).
 
+(2^1) Dispozițiile alin. (1) și (2) se aplică, în mod corespunzător, și contractelor administrative.
+
 (3) Cererile prevăzute la alin. (2) se supun normelor prezentei legi în ceea ce privește procedura de judecată și taxele de timbru.

@@ -6,4 +6,4 @@ cale: ["Capitolul III"]
 
 # Articolul 22 - Titlul executoriu
 
-Hotărârile judecătorești definitive și irevocabile, prin care s-au admis acțiunile formulate potrivit dispozițiilor prezentei legi, constituie titluri executorii.
+Hotărârile judecătorești definitive și irevocabile prin care s-au respins acțiunile formulate potrivit dispozițiilor prezentei legi și s-au acordat cheltuieli de judecată se învestesc cu formulă executorie și se execută silit, potrivit dreptului comun.

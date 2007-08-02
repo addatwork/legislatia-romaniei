@@ -10,6 +10,6 @@ cale: ["Capitolul III"]
 
 (2) Cererea prevăzută la alin. (1) este scutită de taxa de timbru.
 
-(3) Hotărârea pronunțată de instanța de executare poate fi atacată cu recurs în termen de 5 zile de la pronunțare.
+(3) Hotărârea pronunțată de instanța de executare poate fi atacată cu recurs, în termen de 5 zile de la comunicare.
 
 (4) Prevederile alin. (1)-(3) se aplică, în mod corespunzător, și pentru punerea în executare a hotărârilor instanțelor de contencios administrativ date pentru soluționarea litigiilor ce au avut ca obiect contracte administrative.

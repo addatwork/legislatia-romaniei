@@ -6,15 +6,21 @@ cale: ["Capitolul II"]
 
 # Articolul 11 - Termenul de introducere a acțiunii
 
-(1) Cererile prin care se solicită anularea unui act administrativ individual sau recunoașterea dreptului pretins și repararea pagubei cauzate se pot introduce în termen de 6 luni de la:
+(1) Cererile prin care se solicită anularea unui act administrativ individual, a unui contract administrativ, recunoașterea dreptului pretins și repararea pagubei cauzate se pot introduce în termen de 6 luni de la:
 
-a) data primirii răspunsului la plângerea prealabilă sau, după caz, data comunicării refuzului, considerat nejustificat, de soluționare a cererii;
+a) data comunicării răspunsului la plângerea prealabilă;
 
-b) data expirării termenului legal de soluționare a cererii, fără a depăși termenul prevăzut la alin. (2);
+b) data comunicării refuzului nejustificat de soluționare a cererii;
 
-c) data încheierii procesului-verbal de finalizare a procedurii concilierii, în cazul contractelor administrative.
+c) data expirării termenului de soluționare a plângerii prealabile, respectiv data expirării termenului legal de soluționare a cererii;
 
-(2) Pentru motive temeinice, în cazul actului administrativ unilateral, cererea poate fi introdusă și peste termenul prevăzut la alin. (1), dar nu mai târziu de un an de la data emiterii actului.
+d) data expirării termenului prevăzut la art. 2 alin. (1) lit. h), calculat de la comunicarea actului administrativ emis în soluționarea favorabilă a cererii sau, după caz, a plângerii prealabile;
+
+e) data încheierii procesului-verbal de finalizare a procedurii concilierii, în cazul contractelor administrative.
+
+(2) Pentru motive temeinice, în cazul actului administrativ individual, cererea poate fi introdusă și peste termenul prevăzut la alin. (1), dar nu mai târziu de un an de la data comunicării actului, data luării la cunoștință, data introducerii cererii sau data încheierii procesului-verbal de conciliere, după caz.
+
+(2^1) În cazul suspendării, potrivit legii speciale, a procedurii de soluționare a plângerii prealabile, termenul prevăzut la alin. (1) curge după reluarea procedurii, de la momentul finalizării acesteia sau de la data expirării termenului legal de soluționare, după caz, dacă a expirat termenul prevăzut la alin. (2).
 
 (3) În cazul acțiunilor formulate de prefect, Avocatul Poporului, Ministerul Public sau Agenția Națională a Funcționarilor Publici, termenul curge de la data când s-a cunoscut existența actului nelegal, fiind aplicabile în mod corespunzător prevederile alin. (2).
 
