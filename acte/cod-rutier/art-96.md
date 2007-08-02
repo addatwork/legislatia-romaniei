@@ -41,3 +41,5 @@ d) vehiculele cu tracțiune animală, când circulă pe drumurile publice pe car
 (7) Imobilizarea unui vehicul constă în scoaterea acestuia în afara părții carosabile, pe acostament sau cât mai aproape de marginea drumului, și punerea lui în imposibilitate de mișcare prin folosirea unor dispozitive tehnice sau a altor mijloace de blocare.
 
 (8) Imobilizarea unui vehicul se dispune de către polițistul rutier, ca urmare a săvârșirii de către conducătorul acestuia a uneia dintre faptele prevăzute la art. 117 alin. (1).
+
+> Alin. (6) lit. d) este suspendat din 2 august 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 661/2007 (Monitorul Oficial nr. 525 din 2 august 2007).
