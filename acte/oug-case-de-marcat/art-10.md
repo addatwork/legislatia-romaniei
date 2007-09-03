@@ -8,11 +8,11 @@ cale: []
 
 Constituie contravenții următoarele fapte dacă, potrivit legii penale, nu sunt considerate infracțiuni:
 
-a) comercializarea de către agenții economici a aparatelor de marcat electronice fiscale fără avizul Comisiei de avizare a distribuitorilor și a aparatelor de marcat electronice fiscale ori nerespectarea condițiilor stipulate în aviz, altele decât cele definite ca fiind contravenții în prezentul articol;
+a) comercializarea de către operatorii economici a aparatelor de marcat electronice fiscale fără avizul Comisiei de avizare a distribuitorilor și a aparatelor de marcat electronice fiscale ori nerespectarea condițiilor stipulate în aviz, altele decât cele definite ca fiind contravenții în prezentul articol;
 
-b) neîndeplinirea obligației agenților economici de a se dota și de a utiliza aparate de marcat electronice fiscale avizate conform art. 5 alin. (2), la termenele stabilite la art. 6, cu excepția prevăzută la art. 1 alin. (4), neemiterea bonului fiscal pentru toate bunurile livrate sau serviciile prestate ori emiterea de bonuri cu o valoare inferioară celei reale, precum și nereintroducerea datelor înscrise pe rola jurnal privind tranzacțiile efectuate de la ultima închidere zilnică până în momentul ștergerii memoriei operative;
+b) neîndeplinirea obligației operatorilor economici de a se dota și de a utiliza aparate de marcat electronice fiscale avizate conform art. 5 alin. (2), la termenele stabilite la art. 6, cu excepția prevăzută la art. 1 alin. (4), neemiterea bonului fiscal pentru toate bunurile livrate sau serviciile prestate ori emiterea de bonuri cu o valoare inferioară celei reale, precum și nereintroducerea datelor înscrise pe rola jurnal privind tranzacțiile efectuate de la ultima închidere zilnică până în momentul ștergerii memoriei operative;
 
-c) emiterea bonului fiscal fără ca acesta să conțină toate datele prevăzute la art. 4 alin. (1);
+c) emiterea bonului fiscal conținând date eronate sau fără ca acesta să conțină toate datele prevăzute la art. 4 alin. (1);
 
 d) nepredarea bonului fiscal clientului de către operatorul aparatului de marcat electronic fiscal;
 
@@ -22,7 +22,9 @@ f) neîndeplinirea de către utilizatorii aparatelor de marcat electronice fisca
 
 g) nerespectarea de către utilizatori a obligației de a anunța unitatea de service desemnată de distribuitorul autorizat ori, după caz, distribuitorul sau reprezentantul acestuia în momentul constatării defectării aparatelor de marcat electronice fiscale;
 
-h) încălcarea de către agenții economici care utilizează aparate de marcat electronice fiscale a dispozițiilor art. 4 alin. (6), precum și încălcarea de către furnizorii consumabilelor destinate aparatelor de marcat electronice fiscale a dispozițiilor art. 4 alin. (8);
+h) încălcarea de către utilizatorii aparatelor de marcat electronice fiscale a dispozițiilor art. 4 alin. (6) lit. a)-d), precum și încălcarea de către furnizorii consumabilelor destinate aparatelor de marcat electronice fiscale a dispozițiilor art. 4 alin. (8);.
+
+h^1) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale a obligațiilor prevăzute la art. 4 alin. (6) lit. e);
 
 i) încălcarea de către distribuitorii autorizați și de către unitățile acreditate de aceștia a dispozițiilor art. 4 alin. (7);
 

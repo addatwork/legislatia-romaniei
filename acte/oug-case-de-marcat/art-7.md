@@ -6,4 +6,4 @@ cale: []
 
 # Articolul 7
 
-Agenții economici care până la data intrării în vigoare a prezentei ordonanțe de urgență au achiziționat aparate de marcat electronice fiscale în scopul utilizării sau distribuirii sunt obligați ca până la data de 1 ianuarie 2000 să obțină avizul Comisiei de avizare a distribuitorilor și a aparatelor de marcat electronice fiscale.
+Abrogat.

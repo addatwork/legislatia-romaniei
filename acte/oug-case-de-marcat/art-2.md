@@ -8,7 +8,7 @@ cale: []
 
 Se exceptează de la prevederile art. 1 alin. (1):
 
-a) comerțul ocazional cu produse agricole efectuat de producătorii agricoli individuali în piețe, târguri, oboare sau alte locuri publice autorizate, livrările de bunuri efectuate prin automatele comerciale, precum și activitățile de jocuri de noroc desfășurate cu mijloace tehnice de joc ce funcționează pe baza acceptatoarelor de bancnote sau monede;
+a) comerțul ocazional cu produse agricole efectuat de producătorii agricoli individuali în piețe, târguri, oboare sau alte locuri publice autorizate, livrările de bunuri efectuate prin automatele comerciale, serviciile de parcări auto a căror contravaloare se încasează prin automate, precum și activitățile de jocuri de noroc desfășurate cu mijloace tehnice de joc ce funcționează pe baza acceptatoarelor de bancnote sau monede;
 
 b) serviciile de alimentație publică efectuate în mijloace de transport public de călători;
 
@@ -20,13 +20,13 @@ f) activitățile pentru care încasările se realizează pe bază de bonuri cu 
 
 g) activitățile de asigurări și ale caselor de pensii, precum și activitățile de intermedieri financiare, inclusiv activitățile auxiliare acestora. Nu sunt exceptate activitățile de schimb valutar cu numerar și substitute de numerar pentru persoane fizice, altele decât operațiunile efectuate de punctele de schimb valutar din incinta instituțiilor de credit, aparținând acestor instituții, precum și cele efectuate prin intermediul automatelor de schimb valutar;
 
-h) activitățile desfășurate ca profesii libere sub toate formele de organizare care nu implică crearea unei societăți comerciale, precum și activitățile economice desfășurate în mod independent de persoanele fizice autorizate potrivit legii, cu excepția activităților de taximetrie auto pentru mărfuri și persoane;
+h) activitățile desfășurate ca profesii libere sub toate formele de organizare care nu implică crearea unei societăți comerciale;
 
 i) vânzarea obiectelor de cult și serviciile religioase prestate de instituțiile de cult;
 
-j) vânzarea bunurilor de folosință îndelungată, definite potrivit legii;
+j) abrogată;
 
-k) comerțul cu amănuntul prin comis-voiajori, precum și prin corespondență, cu excepția livrărilor de bunuri la domiciliu efectuate de către magazine;
+k) comerțul cu amănuntul prin comis-voiajori, precum și prin corespondență, cu excepția livrărilor de bunuri la domiciliu efectuate de magazine și unitățile de alimentație publică, pe bază de comandă;
 
 l) serviciile de instalații, reparații și întreținere a bunurilor, efectuate la domiciliul clientului;
 
@@ -38,6 +38,6 @@ o) efectuarea lucrărilor de construcții, reparații, amenajări și întrețin
 
 p) serviciile medicale cu plată prestate la domiciliul sau la locul de muncă al clientului;
 
-r) vânzările de bunuri și prestările de servicii care nu se încasează integral cu numerar și/sau substitute de numerar;
+r) abrogată;
 
-s) vânzările de bunuri și prestările de servicii care nu se încasează integral în momentul livrării bunului sau prestării serviciului.
+s) abrogată;

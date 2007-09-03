@@ -12,6 +12,6 @@ cale: []
 
 (3) Aparatele de marcat electronice fiscale trebuie să fie dotate de către distribuitor cu manual de utilizare a acestora, precum și cu o broșură cu pagini numerotate, care conține evoluția exploatării aparatului, denumită carte de intervenții. Utilizatorii aparatelor de marcat electronice fiscale sunt obligați să păstreze cartea de intervenții, iar împreună cu unitățile de service acreditate răspund de completarea și de actualizarea acesteia cu datele referitoare la identitatea utilizatorului și la intervențiile service efectuate.
 
-(4) Sunt admiși la procedura de avizare numai agenții economici care comercializează aparate de marcat electronice fiscale ce se încadrează în prevederile art. 3, asigură service pentru perioada de garanție, post garanție și piese de schimb.
+(4) Sunt admiși la procedura de avizare numai operatorii economici care comercializează aparate de marcat electronice fiscale ce se încadrează în prevederile art. 3, asigură service pentru perioada de garanție, post garanție și piese de schimb.
 
 (5) Distribuitorii autorizați prin unitățile de service acreditate sunt obligați să asigure, în termen de maximum 72 de ore de la solicitarea utilizatorului, instalarea aparatului nou, precum și înlocuirea memoriei fiscale defecte ori a cărei capacitate de stocare a fost epuizată.
