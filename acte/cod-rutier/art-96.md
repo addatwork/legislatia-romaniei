@@ -42,4 +42,4 @@ d) vehiculele cu tracțiune animală, când circulă pe drumurile publice pe car
 
 (8) Imobilizarea unui vehicul se dispune de către polițistul rutier, ca urmare a săvârșirii de către conducătorul acestuia a uneia dintre faptele prevăzute la art. 117 alin. (1).
 
-> Alin. (6) lit. d) este suspendat din 2 august 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 661/2007 (Monitorul Oficial nr. 525 din 2 august 2007).
+> Alin. (6) lit. d) nu mai produce efecte din 17 septembrie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 661/2007 (Monitorul Oficial nr. 525 din 2 august 2007).
