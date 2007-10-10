@@ -12,10 +12,28 @@ cale: ["Capitolul VI"]
 
 (3) Guvernul, la propunerea Ministerului Finanțelor Publice, poate modifica nivelul amenzilor prevăzute la alin. (1) în funcție de rata inflației.
 
-(4) Constatarea contravențiilor și aplicarea amenzilor se fac de persoanele cu atribuții de inspecție fiscală și de către comisarii Gărzii Financiare.
+(4) Constatarea contravențiilor și aplicarea amenzilor se fac de persoanele cu atribuții de inspecție fiscală și de către comisarii Gărzii Financiare, precum și de alte persoane împuternicite din cadrul Ministerului Economiei și Finanțelor, stabilite prin ordin al ministrului economiei și finanțelor.
 
 (4^1) Constatarea contravențiilor și aplicarea amenzilor în cazul asociațiilor de proprietari se fac de persoanele cu atribuții de control din cadrul consiliilor locale ale municipiilor, orașelor, comunelor și ale sectoarelor municipiului București și de alte persoane anume împuternicite de consiliile județene, respectiv de Consiliul General al Municipiului București.
 
 (5) Amenzile contravenționale prevăzute la alin. (1) și (2) se suporta de persoanele vinovate.
 
 (6) Contravențiilor prevăzute la art. 41 le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor.
+
+(7) În situația în care în termen de 10 zile lucrătoare de la aplicarea amenzii prevăzute la alin. (2) nu se depun situațiile financiare prevăzute la art. 35 alin. (3), Ministerul Economiei și Finanțelor va lua următoarele măsuri:
+
+a) blocarea deschiderilor de credite bugetare pentru ordonatorii principali de credite ai bugetului de stat, bugetului asigurărilor sociale de stat, bugetului asigurărilor pentru șomaj, bugetului Fondului național unic de asigurări de sănătate și ai bugetelor locale;
+
+b) blocarea conturilor de disponibilități deschise la unitățile Trezoreriei Statului pe numele autorităților și instituțiilor publice finanțate integral sau parțial din venituri proprii.
+
+(8) Se exceptează de la prevederile alin. (7) următoarele operațiuni:
+
+a) plățile din fonduri externe nerambursabile sau finanțări primite de la instituții ori organizații internaționale pentru derularea unor programe și proiecte, precum și fondurile de cofinanțare și prefinanțare aferente;
+
+b) plata drepturilor salariale și a contribuțiilor aferente, precum și a drepturilor de asigurări și asistență socială;
+
+c) rambursările de credite interne și externe, comisioanele și alte costuri aferente;
+
+d) contribuții și cotizații către organizații internaționale;
+
+e) plățile din Fondul de rezervă bugetară la dispoziția Guvernului și din Fondul de intervenție la dispoziția Guvernului, potrivit legii.
