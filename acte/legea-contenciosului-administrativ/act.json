@@ -1,21 +1,14 @@
 {
   "cod": "legea-contenciosului-administrativ",
   "titlu": "Legea contenciosului administrativ (Legea nr. 554/2004)",
-  "in_vigoare_din": "2007-08-02",
+  "in_vigoare_din": "2007-10-19",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.154 din 7 decembrie 2004",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 262/2007",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 30 iulie 2007",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/83945"
-    },
-    {
-      "titlu": "Decizia Curții Constituționale nr. 660/2007",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 525 din 2 august 2007",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/84120"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 797/2007",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 707 din 19 octombrie 2007",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/86218"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/83982",
   "articole": 32,
   "cuprins": [

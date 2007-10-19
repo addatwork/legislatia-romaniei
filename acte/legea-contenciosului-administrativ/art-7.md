@@ -31,3 +31,5 @@ d) de la data expirării duratei contractului sau, după caz, de la data apariț
 e) de la data constatării caracterului interpretabil al unei clauze contractuale, în cazul litigiilor legate de interpretarea contractului.
 
 (7) Plângerea prealabilă în cazul actelor administrative unilaterale se poate introduce, pentru motive temeinice, și peste termenul prevăzut la alin. (1), dar nu mai târziu de 6 luni de la data emiterii actului. Termenul de 6 luni este termen de prescripție.
+
+> Alin. (7) este neconstituțional în măsura în care termenul de 6 luni de la emiterea actului se aplică plângerii prealabile a persoanei vătămate printr-un act individual adresat altcuiva: Decizia Curții Constituționale nr. 797/2007 (Monitorul Oficial nr. 707 din 19 octombrie 2007).
