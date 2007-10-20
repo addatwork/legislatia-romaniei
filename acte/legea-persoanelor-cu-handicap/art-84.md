@@ -14,4 +14,4 @@ cale: ["Capitolul VI"]
 
 (4) Comisiile prevăzute la alin. (2) și (3) sunt organe de specialitate ale consiliilor județene, după caz, ale consiliilor locale ale sectoarelor municipiului București.
 
-(5) Criteriile medico-psihosociale pe baza cărora se stabilește încadrarea în grad de handicap sunt aprobate prin ordin comun al ministrului sănătății publice și al ministrului muncii, solidarității sociale și familiei.
+(5) Criteriile medicopsihosociale pe baza cărora se stabilește încadrarea în grad de handicap sunt aprobate prin ordin comun al ministrului sănătății publice și al ministrului muncii, familiei și egalității de șanse, la propunerea Autorității Naționale pentru Persoanele cu Handicap, până la 30 noiembrie 2007.

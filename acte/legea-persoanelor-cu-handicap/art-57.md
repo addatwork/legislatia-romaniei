@@ -50,6 +50,6 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (10^2) Bugetul personal complementar prevăzut la alin. (4) lit. b) nu este luat în calcul la stabilirea altor drepturi și obligații.
 
-(11) Cuantumul drepturilor se actualizează cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
+(11) Cuantumul drepturilor se actualizează anual cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
 
 (12) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigura și se plătesc de către Ministerul Muncii, Solidarității Sociale și Familiei prin direcțiile de muncă, solidaritate socială și familie județene, respectiv a municipiului București.

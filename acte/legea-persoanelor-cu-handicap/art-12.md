@@ -26,10 +26,22 @@ h) alocație lunară de plasament, acordată în condițiile legii, în cuantum 
 
 (2) Persoana cu handicap care are în îngrijire, supraveghere și întreținere un copil și care nu realizează alte venituri în afara celor prevăzute la art. 57 alin. (4) lit. a) beneficiază de indemnizație pentru creșterea copilului în cuantum de 450 lei până la împlinirea de către copil a vârstei de 2 ani și de un ajutor lunar pentru creșterea copilului în cuantum de 150 lei pentru copilul cu vârsta cuprinsă între 2 și 7 ani.
 
-(3) De drepturile prevăzute la alin. (1) și (2) beneficiază, la cerere, unul dintre părinți, persoana căreia i s-a încredințat copilul în vederea adopției sau care are copilul în plasament ori în plasament în regim de urgență, cu excepția asistentului maternal profesionist, precum și persoana care a fost numită tutore.
+(3) De drepturile prevăzute la alin. (1) și (2) beneficiază, la cerere, unul dintre părinți, persoana căreia i s-a încredințat copilul în vederea adopției, persoana care a adoptat copilul sau care are copilul în plasament ori în plasament în regim de urgență, precum și persoana care a fost numită tutore, cu excepția asistentului maternal profesionist.
 
-(4) De drepturile prevăzute la alin. (1) lit. a)-g) și la alin. (2) nu pot beneficia persoanele care au în același timp și calitatea de asistent personal, pentru același copil, ori în situația în care celălalt părinte este asistent personal pentru acel copil.
+(4) De drepturile prevăzute la alin. (1) lit. a) - g) și la alin. (2) nu pot beneficia persoanele care au în același timp și calitatea de asistent personal pentru același copil sau care primesc indemnizația prevăzută la art. 41 alin. (3).
+
+(4^1) Pe perioada acordării dreptului prevăzut la alin. (1) lit. b), pentru ceilalți copii aflați în îngrijire spre creștere și educare, persoana îndreptățită beneficiază și de drepturile prevăzute de Ordonanța de urgență a Guvernului nr. 148/2005, aprobată cu modificări și completări prin Legea nr. 7/2007
+
+.
 
 (5) Plata drepturilor prevăzute la alin. (1) și (2) se asigura, după caz, de la bugetul de stat, prin bugetul Ministerului Muncii, Solidarității Sociale și Familiei, sau din bugetul Fondului național unic de asigurări sociale de sănătate, potrivit legii.
 
-(6) Cuantumul indemnizațiilor și ajutoarelor prevăzute la alin. (1) lit. b), e) și f) și la alin. (2) se actualizează cu indicele creșterii prețurilor de consum prin hotărâre a Guvernului.
+(6) Cuantumul indemnizațiilor și ajutoarelor prevăzute la alin. (1) lit. b), e) - g) și la alin. (2) se actualizează anual cu indicele creșterii prețurilor de consum prin hotărâre a Guvernului.
+
+"ART. II
+
+(1) Drepturile prevăzute la art. 12 alin. (1) lit. a), b), e), f) și g) și la alin. (2) din Legea nr. 448/2006, cu modificările și completările ulterioare, se acordă, potrivit legii, dacă cererea de acordare a acestora, însoțită de documentele doveditoare, se depune de către persoana îndreptățită în termen de maximum 180 de zile de la intrarea în vigoare a legii, indiferent de anul nașterii copilului, dacă acesta nu a împlinit încă vârsta de 2, 3 și, respectiv, 7 ani, după caz.
+
+(2) Procedura de acordare a drepturilor prevăzute la art. 12 alin. (1) lit. b), e)-g) și la alin. (2) din Legea nr. 448/2006, cu modificările și completările aduse prin prezenta ordonanță de urgență, se stabilește prin ordin al ministrului muncii, solidarității sociale și familiei, în termen de 30 de zile de la intrarea în vigoare a prezentei ordonanțe de urgență.
+
+(3) Pentru asigurarea în anul 2007 a fondurilor necesare aplicării art. 12 alin. (1) lit. a), b), e), f) și g) și alin. (2) din Legea nr. 448/2006, cu modificările și completările ulterioare, se autorizează Ministerul Economiei și Finanțelor ca, la propunerea Ministerului Muncii, Familiei și Egalității de Șanse, să introducă modificările ce decurg din aplicarea prevederilor acestei legi în structura bugetului de stat și a bugetului Ministerului Muncii, Familiei și Egalității de Șanse pe anul 2007."
