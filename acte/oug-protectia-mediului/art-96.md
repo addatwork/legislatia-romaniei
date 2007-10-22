@@ -62,6 +62,8 @@ cale: ["Capitolul XV"]
 
 1. obligația persoanelor fizice și juridice de solicitare și obținere a actelor de reglementare conform prevederilor legale, precum și a acordului de import/export și a autorizațiilor privind organismele modificate genetic, conform prevederilor legale, în termenele stabilite de autoritate;
 
+1^1. obligația autorităților publice locale de a nu schimba destinația terenurilor amenajate ca spații verzi și/sau prevăzute ca atare în documentațiile de urbanism, de a nu reduce suprafețele acestora ori obligația de a nu le strămuta;
+
 3. obligațiile autorităților administrației publice locale privind îmbunătățirea microclimatului urban, prin amenajarea și întreținerea izvoarelor și a luciilor de apă din interiorul localităților și din zonele limitrofe acestora, de a înfrumuseța și proteja peisajul, de a menține curățenia localităților;
 
 4. obligația autorităților administrației publice locale de a informa publicul privind riscurile generate de funcționarea sau existența obiectivelor cu risc pentru mediu și sănătatea populației;
