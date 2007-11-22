@@ -14,4 +14,4 @@ b) a avut ca urmare decesul, rănirea uneia sau a mai multor persoane ori avarie
 
 c) în eveniment a fost implicat cel puțin un vehicul în mișcare;
 
-d) s-a produs ca urmare a încălcării unei reguli de circulație.
+d) abrogată;

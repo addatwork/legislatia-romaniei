@@ -10,4 +10,4 @@ cale: ["Capitolul V", "Secțiunea a 5-a"]
 
 (2) La solicitarea Comisiei de Supraveghere a Asigurărilor sau a societăților din domeniul asigurărilor, poliția rutieră comunică acestora copii ale documentelor de constatare a evenimentelor.
 
-(3) La solicitarea poliției rutiere, societățile de asigurare comunică acesteia date referitoare la constatările tehnice din dosarele înregistrate în evidențele acestora privind stabilirea pierderilor materiale rezultate în urma accidentelor de circulație sau a altor evenimente rutiere.
+(3) La solicitarea poliției rutiere, societățile din domeniul asigurărilor comunică în termenul stabilit de aceasta copii ale documentelor referitoare la constatările amiabile de accidente înregistrate în evidența acestora sau alte date expres cerute, în condițiile legii.

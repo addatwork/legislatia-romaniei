@@ -11,3 +11,9 @@ cale: ["Capitolul V", "Secțiunea a 5-a"]
 a) să scoată imediat vehiculele în afara părții carosabile ori, dacă starea vehiculelor nu permite acest lucru, să le deplaseze cât mai aproape de bordură sau acostament, semnalizându-le prezența;
 
 b) să se prezinte la unitatea de poliție competentă pe raza căreia s-a produs accidentul în termen de cel mult 24 de ore de la producerea evenimentului pentru întocmirea documentelor de constatare.
+
+(2) Se exceptează de la obligațiile prevăzute la alin. (1) lit. b):
+
+a) conducătorii vehiculelor care încheie o constatare amiabilă de accident, în condițiile legii;
+
+b) conducătorul de vehicul care deține o asigurare facultativă de avarii auto, iar accidentul de circulație a avut ca rezultat numai avarierea propriului vehicul.
