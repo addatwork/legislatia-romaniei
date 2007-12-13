@@ -16,7 +16,7 @@ cale: ["Capitolul VII"]
 
 (5) Abrogat.
 
-(6) Pentru terenurile scoase definitiv din circuitul agricol și silvic pentru construcții care deservesc activitățile agricole și silvice, lucrările de îmbunătățiri funciare, regularizarea cursurilor de apa, realizarea de surse de apa potabila și obiective meteorologice nu se datorează taxele prevăzute la alin. 4.
+(6) Pentru terenurile scoase definitiv din circuitul agricol și silvic pentru construcții care deservesc activitățile agricole și silvice, lucrările de îmbunătățiri funciare, regularizarea cursurilor de apă, realizarea de surse de apă potabilă și obiective meteorologice, precum și pentru terenurile agricole sau silvice, în suprafață de până la 500 mp, aflate în proprietatea persoanelor în vârstă de până la 40 de ani și care doresc să își construiască o locuință, nu se datorează taxele prevăzute la alin. (4).
 
 (7) De asemenea, se exceptează de la plata taxelor prevăzute la alin. (4) perimetrele agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
 
