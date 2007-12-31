@@ -1,12 +1,16 @@
 {
   "cod": "legea-protectiei-consumatorilor",
   "titlu": "Protecția consumatorilor (OG nr. 21/1992)",
-  "in_vigoare_din": "2007-03-28",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2007-12-31",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 208 din 28 martie 2007",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/80603",
-  "articole": 69,
+  "act_modificator": {
+    "titlu": "Legea nr. 363/2007",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 899 din 28 decembrie 2007",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/88290"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/88330",
+  "articole": 70,
   "cuprins": [
     {
       "nivel": 0,

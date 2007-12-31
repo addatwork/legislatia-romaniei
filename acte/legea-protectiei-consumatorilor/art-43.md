@@ -6,4 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 43
 
-Centrele de consultanță și informare a consumatorilor beneficiază de asistență de specialitate din partea personalului Autorității Naționale pentru Protecția Consumatorilor, împuternicit în acest scop.
+Centrele de consultanță și informare a consumatorilor și Centrul European al Consumatorilor pot beneficia de asistență de specialitate din partea personalului Autorității Naționale pentru Protecția Consumatorilor, împuternicit în acest scop.

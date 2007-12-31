@@ -6,7 +6,7 @@ cale: ["Capitolul VI"]
 
 # Articolul 36
 
-Asociațiile pentru protecția consumatorilor sunt consultate de către serviciile și organismele administrației publice prevăzute la art. 35, potrivit competențelor, la elaborarea dispozițiilor și procedurilor cu caracter general și a altor lucrări care au ca scop protecția consumatorilor, cu privire la:
+Asociațiile de consumatori sunt consultate de către serviciile și organismele administrației publice prevăzute la art. 35, potrivit competențelor, la elaborarea dispozițiilor și procedurilor cu caracter general și a altor lucrări care au ca scop protecția consumatorilor, cu privire la:
 
 a) cunoașterea cerințelor consumatorilor privind sortimentele, calitatea și cantitatea produselor și serviciilor;
 

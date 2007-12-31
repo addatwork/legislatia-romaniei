@@ -6,4 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 42
 
-Reprezentanții organizațiilor neguvernamentale ale consumatorilor nu au drept de control al operatorilor economici.
+Reprezentanții asociațiilor de consumatori nu au drept de control al operatorilor economici.

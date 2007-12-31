@@ -12,6 +12,6 @@ a) reprezentanți ai tuturor serviciilor publice deconcentrate ale ministerelor 
 
 b) prefect sau primar, după caz, sau reprezentanți ai acestora;
 
-c) reprezentanți ai asociațiilor pentru protecția consumatorilor;
+c) reprezentanți ai asociațiilor de consumatori;
 
 d) reprezentanți ai altor organisme, după caz.

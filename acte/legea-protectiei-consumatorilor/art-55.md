@@ -24,6 +24,6 @@ b) produsele nu îndeplinesc caracteristicile prescrise sau declarate, fără ca
 
 c) produsele nu prezintă elementele de identificare și de caracterizare, precum și documentele de însoțire, conform prevederilor art. 18-22;
 
-d) se prestează servicii care pot pune în pericol viața, sănătatea sau securitatea consumatorilor;
+d) se prestează servicii care pot pune în pericol viața, sănătatea, securitatea sau interesele economice ale consumatorilor;
 
 3. distrugerea produselor periculoase oprite definitiv de la comercializare, dacă aceasta constituie singurul mijloc care face să înceteze pericolul.

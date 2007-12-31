@@ -10,8 +10,6 @@ Operatorii economici sunt obligați:
 
 a) producătorii:
 
-- să răspundă pentru prejudiciul actual și cel viitor cauzat de produsul cu defect, precum și pentru cel cauzat ca rezultat cumulat al produsului cu defect cu o acțiune sau o omisiune a unei terțe persoane;
-
 - să pună pe piață numai produse sigure și, dacă actele normative în vigoare prevăd, acestea să fie testate și/sau certificate;
 
 - să pună pe piață numai produse care respectă condițiile prescrise sau declarate;
@@ -40,6 +38,4 @@ c) prestatorii de servicii:
 
 - să respecte condițiile prescrise sau declarate, precum și clauzele prevăzute în contracte;
 
-- să asigure, la prestarea serviciilor, condițiile stabilite de producător, de actele normative în vigoare, precum și cele specifice desfășurării activității;
-
-- să răspundă pentru prejudiciul actual și cel viitor cauzat de serviciul defectuos prestat.
+- să asigure, la prestarea serviciilor, condiții igienice, condițiile stabilite de producător, de actele normative în vigoare, precum și cele specifice desfășurării activității;

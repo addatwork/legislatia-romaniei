@@ -6,7 +6,7 @@ cale: ["Capitolul IX"]
 
 # Articolul 60
 
-(1) În cazul în care contravenientul nu a achitat amenda în termen de 30 de zile de la rămânerea definitivă a sancțiunii și nu există posibilitatea executării silite, organul din care face parte agentul constatator va sesiza instanța de judecată pe a cărei rază teritorială s-a săvârșit contravenția, în vederea înlocuirii amenzii cu sancțiunea închisorii contravenționale sau, dacă există consimțământul contravenientului, cu sancțiunea obligării acestuia la prestarea unei activități în folosul comunității, ținându-se seama de partea din amendă care a fost achitată.
+(1) În cazul în care contravenientul nu a achitat amenda în termen de 30 de zile de la rămânerea definitivă a sancțiunii și nu există posibilitatea executării silite, instituția din care face parte agentul constatator va sesiza instanța de judecată pe a cărei rază teritorială s-a săvârșit contravenția, în vederea înlocuirii amenzii cu sancțiunea obligării contravenientului la prestarea unei activități în folosul comunității, ținându-se seama de partea din amendă care a fost achitată.
 
 (2) La primul termen de judecată, instanța poate acorda contravenientului, la cererea acestuia, un termen de 30 de zile, în vederea achitării integrale a amenzii.
 

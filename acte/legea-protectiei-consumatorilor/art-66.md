@@ -18,8 +18,8 @@ d) conținutul și competența de aprobare a documentelor care atestă nivelul c
 
 e) informarea și educarea în domeniul protecției consumatorilor;
 
-f) condițiile în care asociațiile pentru protecția consumatorilor, constituite potrivit art. 33, pot deveni parteneri sociali cu drept de reprezentare;
+f) condițiile în care asociațiile de consumatori, constituite potrivit art. 33, pot deveni parteneri sociali cu drept de reprezentare;
 
 g) desfășurarea activității consiliilor consultative pentru protecția consumatorilor;
 
-h) măsurile suplimentare pentru protecția unor categorii de consumatori, cum ar fi: copii, vârstnici, persoane cu handicap, segmente de populație aflate în situația de risc financiar ridicat, precum și alte categorii de consumatori expuși în mod deosebit riscului.
+h) abrogată;

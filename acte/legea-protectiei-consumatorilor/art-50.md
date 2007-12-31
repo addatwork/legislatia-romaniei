@@ -12,7 +12,7 @@ a) încălcarea dispozițiilor art. 4, art. 7 lit. a) a 2-a, a 3-a și a 5-a lin
 
 b) încălcarea dispozițiilor art. 7 lit. a) a 4-a liniuță, lit. b) a 3-a și a 4-a liniuță, cu amendă contravențională de la 2.500 lei la 25.000 lei;
 
-c) încălcarea dispozițiilor art. 5, art. 7 lit. b) prima, a 2-a și a 5-a liniuță, lit. c) a 3-a și a 4-a liniuță, art. 9, art. 10 lit. a)-f) și art. 11, cu amendă contravențională de la 2.000 lei la 4.000 lei;
+c) încălcarea dispozițiilor art. 5, art. 7 lit. b) prima, a 2-a și a 5-a liniuță, lit. c) a 3-a și a 4-a liniuță, art. 9, art. 10 lit. a) - f) și h) și art. 11, cu amendă contravențională de la 2.000 lei la 4.000 lei;
 
 d) încălcarea dispozițiilor art. 13 alin. (1), art. 14 alin. (1), art. 17-25 și art. 26 alin. (1) și (2), cu amendă contravențională de la 1.000 lei la 3.000 lei.
 

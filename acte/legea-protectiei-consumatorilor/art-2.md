@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 1. calitate - ansamblul de proprietăți și caracteristici ale unui produs sau serviciu, care îi conferă aptitudinea de a satisface, conform destinației acestuia, necesitățile explicite sau implicite;
 
-2. consumator - persoană fizică sau grup de persoane fizice constituite în asociații, care cumpără, dobândește, utilizează ori consumă produse sau servicii, în afara activității sale profesionale;
+2. consumator - orice persoană fizică sau grup de persoane fizice constituite în asociații, care acționează în scopuri din afara activității sale comerciale, industriale sau de producție, artizanale ori liberale;
 
 3. operator economic - persoană fizică sau juridică, autorizată, care în cadrul activității sale profesionale fabrică, importă, transportă sau comercializează produse ori părți din acestea sau prestează servicii;
 
@@ -78,4 +78,4 @@ d) categoria de consumatori expusă riscului prin folosirea produsului;
 
 22. practici comerciale abuzive și/sau incorecte - orice acțiune, inacțiune, conduită, demers sau comunicare comercială, inclusiv publicitate, din partea unui operator economic în relație directă cu promovarea, vânzarea sau furnizarea unui produs sau serviciu, care aduce atingere în mod direct intereselor consumatorilor;
 
-23. punere pe piață - acțiunea de a face disponibil pentru prima dată, contra cost sau gratuit, un produs sau un serviciu în vederea distribuirii sau utilizării, precum și comercializarea directă către consumatori, efectuată de către producători și/sau importator.
+23. punere pe piață - acțiunea de a face disponibil pentru prima dată, contra cost sau gratuit, un produs sau un serviciu în vederea distribuirii sau utilizării.

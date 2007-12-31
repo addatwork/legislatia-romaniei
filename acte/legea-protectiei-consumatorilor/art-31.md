@@ -6,4 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 31
 
-Asociațiile pentru protecția consumatorilor pot fi parteneri sociali cu drept de reprezentare în consiliile consultative cu rol în domeniul protecției consumatorilor, în care organele administrației publice sunt reprezentate, dacă îndeplinesc condițiile prezentei ordonanțe.
+Asociațiile de consumatori pot fi parteneri sociali cu drept de reprezentare în consiliile consultative cu rol în domeniul protecției consumatorilor, în care organele administrației publice sunt reprezentate, dacă îndeplinesc condițiile prezentei ordonanțe.

@@ -20,6 +20,6 @@ e) de a li se asigura service-ul necesar și piese de schimb pe toată durata me
 
 f) de a plăti, pentru produsele sau serviciile de care beneficiază, sume stabilite cu exactitate, în prealabil; majorarea prețului stabilit inițial este posibilă numai cu acordul consumatorului.
 
-g) de a sesiza asociațiile pentru protecția consumatorilor și organele administrației publice asupra încălcării drepturilor și intereselor lor legitime, în calitate de consumatori, și de a face propuneri referitoare la îmbunătățirea calității produselor și serviciilor;
+g) de a sesiza asociațiile de consumatori și organele administrației publice asupra încălcării drepturilor și intereselor lor legitime, în calitate de consumatori, și de a face propuneri referitoare la îmbunătățirea calității produselor și serviciilor;
 
 h) de a fi notificați în scris cu 30 de zile înainte de data pentru care a fost încheiat contractul al cărui termen de valabilitate se prelungește în mod automat pentru o perioadă de timp determinată sau nedeterminată, în vederea formulării unei opțiuni de prelungire a validității acestuia.

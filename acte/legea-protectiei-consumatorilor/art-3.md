@@ -16,4 +16,4 @@ c) de a avea acces la piețe care le asigură o gamă variată de produse și se
 
 d) de a fi despăgubiți pentru pagubele generate de calitatea necorespunzătoare a produselor și serviciilor, folosind în acest scop mijloace prevăzute de lege;
 
-e) de a se organiza în asociații pentru protecția consumatorilor, în scopul apărării intereselor lor.
+e) de a se organiza în asociații de consumatori, în scopul apărării intereselor lor.
