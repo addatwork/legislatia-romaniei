@@ -6,14 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 41
 
-(1) Adultul cu handicap vizual grav poate opta pentru asistent personal sau indemnizație de însoțitor.
-
-(2) Persoanele cu handicap grav care au și calitatea de pensionari de invaliditate gradul I pot opta pentru indemnizația pentru însoțitor prevăzută la art. 61 din Legea nr. 19/2000 privind sistemul public de pensii și alte drepturi de asigurări sociale, cu modificările și completările ulterioare, sau pentru asistent personal. Dreptul de opțiune se menține și în cazul trecerii pensionarilor de invaliditate la pensia pentru limită de vârsta.
-
-(2^1) Invalizii de război care au și calitatea de persoane cu handicap grav și sunt pensionari de invaliditate gradul I beneficiază atât de dreptul prevăzut la alin. (2), cât și de dreptul prevăzut la art. 3 din Legea nr. 49/1999 privind pensiile I.O.V.R., cu modificările și completările ulterioare.
-
-(3) Părinții sau reprezentanții legali ai copilului cu handicap grav, adultii cu handicap grav ori reprezentanții legali ai acestora, cu excepția celor cu handicap vizual grav, pot opta între asistent personal și primirea unei indemnizații lunare.
-
-(4) Opțiunea se exprima prin cerere adresată în scris direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, și devine valabilă numai pe baza acordului exprimat în scris al acestora.
-
-(5) Direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, vor comunică angajatorului, în termen de 5 zile, acordul pentru opțiunea exprimată în condițiile prevăzute la alin. (4).
+Neîndeplinirea sau îndeplinirea necorespunzătoare de către asistentul personal a obligațiilor prevăzute de dispozițiile legale în sarcina lui, precum și a celor prevăzute în contractul individual de muncă atrage răspunderea disciplinară, civilă sau, după caz, penală a acestuia, în condițiile legii.

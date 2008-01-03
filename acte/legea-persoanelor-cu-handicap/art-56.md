@@ -1,15 +1,11 @@
 ---
 articol: 56
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 5-a"]
+cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
 # Articolul 56
 
-(1) Dreptul la asistență socială sub formă de prestații sociale se acordă la cerere sau din oficiu, după caz, pe baza actelor doveditoare, în condițiile prevăzute de lege.
+(1) Personalul de specialitate care își desfășoară activitatea în centrele publice din mediul rural, de zi și rezidențiale pentru copiii și adulții cu handicap, beneficiază de decontarea cheltuielilor de transport dus-întors de la domiciliu, în condițiile legii.
 
-(2) Cererea pentru plata prestațiilor sociale se înregistrează la autoritatea administrației publice locale competente în a cărei rază teritorială își are domiciliul sau reședința persoana cu handicap.
-
-(3) Cererea și actele doveditoare pot fi depuse în condițiile prevăzute la art. 30 alin. (3).
-
-(4) Plata prestației sociale se face începând cu luna următoare depunerii cererii și încetează cu luna următoare încetării dreptului la prestația socială respectivă.
+(2) Sumele necesare acordării drepturilor prevăzute la alin. (1) se asigură din bugetele proprii ale județelor, respectiv ale sectoarelor municipiului București, pe a căror rază teritorială funcționează centrul.

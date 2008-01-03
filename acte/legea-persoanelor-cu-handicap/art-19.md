@@ -1,29 +1,25 @@
 ---
 articol: 19
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 4-a"]
+cale: ["Capitolul II", "Secțiunea a 2-a"]
 ---
 
 # Articolul 19
 
-(1) Autoritățile competente ale administrației publice au obligația să faciliteze accesul persoanelor cu handicap la valorile culturii, la obiectivele de patrimoniu, turistice, sportive și de petrecere a timpului liber.
+În vederea asigurării accesului persoanelor cu handicap în unitățile și instituțiile de învățământ, autoritățile publice au obligația să ia următoarele măsuri specifice:
 
-(2) În vederea asigurării accesului persoanelor cu handicap la cultură, sport și turism, autoritățile administrației publice au obligația să ia următoarele măsuri specifice:
+a) să promoveze și să garanteze accesul la educație și formare profesională al persoanelor cu handicap;
 
-a) să sprijine participarea persoanelor cu handicap și a familiilor acestora la manifestări culturale, sportive și turistice;
+b) să asigure școlarizarea la domiciliu a persoanelor cu handicap nedeplasabile pe durata perioadei de școlarizare obligatorie, precum și pregătirea școlară, indiferent de locul în care persoana cu handicap se află, inclusiv prin cadrele didactice de sprijin/itinerante;
 
-b) să organizeze, în colaborare sau parteneriat cu persoane juridice, publice ori private, manifestări și activități culturale, sportive, de petrecere a timpului liber;
+c) să asigure accesul la formele de educație permanentă, adaptându-le nevoilor educaționale ale persoanelor cu handicap;
 
-c) să asigure condiții pentru practicarea sportului de către persoanele cu handicap;
+d) să sprijine cooperarea dintre unitățile de învățământ special sau de masă cu familia și comunitatea, în vederea asigurării unei oferte educaționale care răspunde nevoilor individuale ale persoanelor cu handicap;
 
-d) să sprijine activitatea organizațiilor sportive ale persoanelor cu handicap.
+e) să sprijine pregătirea cadrelor didactice în vederea adaptării practicilor educaționale pentru elevii cu handicap din grupe sau clase de învățământ obișnuit;
 
-(3) Copilul cu handicap, precum și persoana care îl însoțește beneficiază de gratuitate la bilete de intrare la spectacole, muzee, manifestări artistice și sportive.
+f) să asigure posibilitatea practicării unui sport de către orice persoană cu handicap, precum și pregătirea cadrelor didactice în vederea însușirii de către acestea a unor noțiuni medicale și tehnice specifice;
 
-(4) Adulții cu handicap beneficiază de bilete de intrare la spectacole, muzee, manifestări artistice și sportive, astfel:
+g) să asigure servicii educaționale de sprijin pentru persoanele cu handicap și familiile acestora, prin specialiști în domeniul psihopedagogiei speciale;
 
-a) adultul cu handicap grav sau accentuat, precum și persoana care îl însoțește beneficiază de gratuitate;
-
-b) adultul cu handicap mediu și ușor beneficiază de bilete de intrare în aceleași condiții ca pentru elevi și studenți.
-
-(5) Sumele aferente drepturilor prevăzute la alin. (3) și (4) se suportă din bugetul de stat, prin bugetul Ministerului Culturii și Cultelor, al Agenției Naționale pentru Sport, din bugetele locale sau, după caz, din bugetul organizatorilor publici ori privați.
+h) să asigure accesul în unitățile și instituțiile de învățământ.

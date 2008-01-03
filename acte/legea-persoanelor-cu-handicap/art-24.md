@@ -1,19 +1,27 @@
 ---
 articol: 24
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 7-a"]
+cale: ["Capitolul II", "Secțiunea a 5-a"]
 ---
 
 # Articolul 24
 
-Persoanele cu handicap grav sau accentuat beneficiază de următoarele facilități fiscale:
+(1) Persoanele cu handicap grav beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 12 călătorii dus-întors pe an calendaristic.
 
-a) scutire de impozit pe veniturile din salarii și indemnizații de natură salarială;
+(2) Beneficiază de prevederile alin. (1) și următoarele persoane:
 
-b) scutire de la plata impozitului pe clădire și teren;
+a) însoțitorii persoanelor cu handicap grav, numai în prezența acestora;
 
-c) scutire de la plata taxei asupra autoturismelor, motocicletelor cu ataș și mototriciclurilor, adaptate handicapului;
+b) asistenții personali ai persoanelor cu handicap grav.
 
-d) scutire de la plata taxei pentru eliberarea autorizației de funcționare pentru activități economice și viza anuală a acestora;
+(3) Persoanele cu handicap accentuat beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 6 călătorii dus-întors pe an calendaristic.
 
-e) scutire de la plata taxei hoteliere.
+(4) Beneficiază de prevederile alin. (3) și însoțitorii copiilor cu handicap accentuat, numai în prezența acestora.
+
+(5) Persoanele cu afecțiuni renale care necesită hemodializă în alte localități decât cele de domiciliu beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial și peste numărul de călătorii prevăzut, în funcție de recomandarea centrului de dializă.
+
+(6) Beneficiază de prevederile alin. (5) și asistenții personali sau însoțitorii persoanelor cu handicap care necesită hemodializă.
+
+(7) Sumele aferente drepturilor prevăzute la alin. (1)-(6) se asigură din bugetul de stat prin bugetul Autorității Naționale pentru Persoanele cu Handicap.
+
+(8) Modalitatea de acordare a drepturilor prevăzute la alin. (1)-(6) se stabilește prin hotărâre a Guvernului.

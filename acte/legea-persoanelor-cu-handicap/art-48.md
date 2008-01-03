@@ -6,14 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 48
 
-Asistentul personal profesionist are următoarele obligații principale:
+(1) Condițiile de obținere a atestatului, procedurile de atestare și statutul asistentului personal profesionist se reglementează prin hotărâre a Guvernului, la propunerea Autorității Naționale pentru Persoanele cu Handicap.
 
-a) să participe anual la instruirea organizată de angajator;
-
-b) să semneze un angajament, ca act adițional la contractul individual de muncă, prin care își asumă răspunderea de a realiza integral planul individual de servicii al adultului cu handicap grav sau accentuat;
-
-c) să presteze pentru adultul cu handicap grav sau accentuat toate activitățile și serviciile prevăzute în contractul individual de muncă, în fișa postului și în planul individual de servicii;
-
-d) să trateze cu respect, bună-credință și înțelegere adultul cu handicap grav sau accentuat și să nu abuzeze fizic, psihic ori moral de starea acestuia;
-
-e) să comunice direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare survenită în starea fizică, psihică ori socială a adultului cu handicap grav sau accentuat și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.
+(2) Standardele minime obligatorii pentru asigurarea îngrijirii și protecției adulților cu handicap grav sau accentuat la asistentul personal profesionist se elaborează de Autoritatea Națională pentru Persoanele cu Handicap și se aprobă prin ordin al președintelui acesteia.

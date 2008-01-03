@@ -6,4 +6,22 @@ cale: ["Capitolul VIII"]
 
 # Articolul 97
 
-Asociația Nevăzătorilor din România, Asociația Invalizilor de Război Nevăzători din România, Asociația Națională a Surzilor din România, Liga Națională a Organizațiilor cu Personal Handicapat din Cooperația Meșteșugărească, Consiliul Național al Dizabilității din România pot primi, în condițiile legii, subvenții de la bugetul de stat prin bugetul Autorității Naționale pentru Persoanele cu Handicap, exclusiv în completarea veniturilor proprii.
+(1) Finanțarea sau, după caz, cofinanțarea programelor de interes național prevăzute la art. 96 alin. (1) se asigură din următoarele surse:
+
+a) bugetul de stat;
+
+b) fonduri externe rambursabile și nerambursabile;
+
+c) donații, sponsorizări și alte surse, în condițiile legii.
+
+(2) Sumele alocate din sursele prevăzute la alin. (1) vor fi cuprinse în bugetul propriu al Autorității Naționale pentru Persoanele cu Handicap.
+
+(3) În scopul finanțării programelor de interes național prevăzute la art. 96 alin. (1), Autoritatea Națională pentru Persoanele cu Handicap poate aloca fonduri din bugetul propriu:
+
+a) serviciilor publice de asistență socială din subordinea consiliilor județene și a consiliilor locale ale sectoarelor municipiului București;
+
+b) organismelor private autorizate, potrivit legii.
+
+(4) Alocarea fondurilor potrivit prevederilor alin. (3) se face pe bază de convenții încheiate cu consiliile județene și cu consiliile locale ale sectoarelor municipiului București, respectiv cu organismele private autorizate potrivit legii.
+
+(5) Autoritatea Națională pentru Persoanele cu Handicap poate finanța proiecte din cadrul programelor de interes național ce urmează să fie realizate, pe bază de convenție, în colaborare cu ministere, cu alte organe de specialitate ale administrației publice centrale, precum și cu alte autorități sau instituții publice și organisme private autorizate, potrivit legii.

@@ -1,23 +1,21 @@
 ---
 articol: 60
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III", "Secțiunea a 6-a"]
 ---
 
 # Articolul 60
 
-În vederea asigurării accesului persoanelor cu handicap la mediul fizic, informațional și comunicațional, autoritățile publice au obligația să ia următoarele măsuri specifice:
+Persoana care are în îngrijire, supraveghere și întreținere un copil sau adult cu handicap are următoarele obligații principale:
 
-a) să promoveze și să implementeze conceptul Acces pentru toți, pentru a împiedica crearea de noi bariere și apariția unor noi surse de discriminare;
+a) să asigure creșterea și îngrijirea corespunzătoare a persoanei cu handicap;
 
-b) să sprijine cercetarea, dezvoltarea și producția de noi tehnologii de informare și comunicare și tehnologii asistive;
+b) să respecte și/sau să urmeze activitățile și serviciile prevăzute în planul de recuperare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
 
-c) să recomande și să susțină introducerea în pregătirea inițială a elevilor și studenților a unor cursuri referitoare la problematica handicapului și a nevoilor acestora, precum și la diversificarea modalităților de realizare a accesibilității;
+c) să însoțească persoana cu handicap, la termenul necesar sau la solicitare, pentru evaluare și reevaluare, la comisiile cu competență în domeniu;
 
-d) să faciliteze accesul persoanelor cu handicap la noile tehnologii;
+d) să se prezinte la solicitarea direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București;
 
-e) să asigure accesul la informațiile publice pentru persoanele cu handicap;
+e) să colaboreze cu asistenții sociali și specialiștii care au ca scop recuperarea, reabilitarea, orientarea profesională și integrarea socială;
 
-f) să asigure interpreți autorizați ai limbajului mimico-gestual și ai limbajului specific persoanelor cu surdocecitate;
-
-g) să proiecteze și să deruleze, în colaborare sau în parteneriat cu persoanele juridice, publice ori private, programe de accesibilitate sau de conștientizare asupra importanței acesteia.
+f) să comunice direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare cu privire la gradul de handicap, domiciliu sau reședință, starea materială, precum și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.

@@ -6,6 +6,36 @@ cale: ["Capitolul VII"]
 
 # Articolul 92
 
-(1) La nivelul județelor și sectoarelor municipiului București se vor înființa, pe lângă direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, comitete de analiză a problemelor persoanelor cu handicap.
+(1) Se înființează, pe lângă Autoritatea Națională pentru Persoanele cu Handicap, Consiliul de analiză a problemelor persoanelor cu handicap, denumit în continuare Consiliul, cu rol consultativ, în următoarea componență:
 
-(2) Înființarea, precum și modul de organizare și funcționare se aprobă prin hotărâre a consiliului județean, respectiv a consiliilor locale ale sectoarelor municipiului București.
+a) președintele Autorității Naționale pentru Persoanele cu Handicap;
+
+b) președintele Consiliului Național al Dizabilității din România;
+
+c) un reprezentant al Autorității Naționale pentru Protecția Drepturilor Copilului;
+
+d) un reprezentant al Ministerului Muncii, Familiei și Egalității de Șanse;
+
+e) un reprezentant al Ministerului Sănătății Publice;
+
+f) un reprezentant al unei organizații neguvernamentale pentru protecția drepturilor omului;
+
+g) câte un reprezentant al organismelor administrației publice centrale și/sau locale, precum și al altor organisme de drept public sau privat din domeniu, cu statut de membri nepermanenți, în funcție de problemele ce urmează a fi soluționate.
+
+(2) Consiliul are următoarele atribuții:
+
+a) emite avize consultative cu privire la proiectele de acte normative care au ca obiect protecția persoanelor cu handicap, inițiate de Autoritatea Națională pentru Persoanele cu Handicap sau de alte autorități competente;
+
+b) analizează problematica protecției persoanelor cu handicap și propune măsuri privind îmbunătățirea condițiilor de viață ale acestora;
+
+c) sesizează organele competente cu privire la încălcarea drepturilor persoanelor cu handicap.
+
+(3) Consiliul se întrunește în ședințe ordinare trimestriale, precum și în ședințe extraordinare ori de câte ori este necesar.
+
+(4) Convocarea membrilor se realizează de către Autoritatea Națională pentru Persoanele cu Handicap.
+
+(5) Ședințele se desfășoară la sediul Autorității Naționale pentru Persoanele cu Handicap sau în orice alt loc pe care aceasta îl propune.
+
+(6) Secretariatul Consiliului se asigură de Autoritatea Națională pentru Persoanele cu Handicap.
+
+(7) Modul de organizare și funcționare a Consiliului se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.

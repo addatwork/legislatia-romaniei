@@ -1,39 +1,33 @@
 ---
 articol: 14
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 2-a"]
+cale: ["Capitolul II", "Secțiunea 1"]
 ---
 
 # Articolul 14
 
-(1) Educația persoanelor cu handicap este parte integrantă a sistemului național de educație, coordonat de Ministerul Educației și Cercetării.
+(1) Drepturile prevăzute la art. 12 alin. (1) lit. b) se acordă persoanelor îndreptățite aflate în una din următoarele situații:
 
-(2) Educația persoanelor cu handicap se realizează prin:
+a) au beneficiat de concediu și indemnizație pentru creșterea copilului pentru copilul pentru care se solicită dreptul;
 
-a) unități de învățământ special;
+b) au realizat venituri profesionale supuse impozitului pe venit potrivit prevederilor Legii nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare, pe o perioadă de 12 luni în ultimul an înainte de solicitarea dreptului.
 
-b) integrarea individuală în unități de învățământ de masă, inclusiv în unități cu predare în limbile minorităților naționale;
+(2) Cele 12 luni prevăzute la alin. (1) lit. b) pot fi constituite integral și din perioade asimilate după cum urmează:
 
-c) grupe sau clase speciale compacte, integrate în unități preșcolare și școlare de masă;
+a) și-au însoțit soțul/soția trimis/trimisă în misiune permanentă în străinătate;
 
-d) servicii educaționale prin cadrele didactice itinerante/de sprijin;
+b) au beneficiat de indemnizație de șomaj, stabilită conform legii;
 
-e) școlarizare la domiciliu până la absolvirea studiilor liceale, dar nu mai târziu de împlinirea vârstei de 26 de ani, prin grija Ministerului Educației și Cercetării;
+c) au beneficiat de concedii și indemnizații de asigurări sociale de sănătate, potrivit legii;
 
-f) educația "la patul de spital", pe durata spitalizării;
+d) au realizat perioade asimilate stagiului de cotizare în sistemul public de pensii, în condițiile prevăzute la art. 38 alin. (1) din Legea nr. 19/2000, cu modificările și completările ulterioare;
 
-g) alternative educaționale.
+e) au realizat perioade de stagiu de cotizare în sistemul public de pensii în condițiile prevăzute de actele normative cu caracter special care reglementează concedierile colective;
 
-(3) Formele de învățământ enumerate la alin. (2) se pot desfășura și în limbile minorităților naționale.
+f) au beneficiat de pensii de invaliditate;
 
-(4) Accesul în unitățile de învățământ al copiilor cu dizabilități, inclusiv al celor cu handicap, precum și al celor cu dificultăți de adaptare școlară se realizează prin hotărâre a comisiei pentru protecția copilului, care eliberează certificatul de orientare școlară și/sau profesională, pe baza raportului de evaluare complexă întocmit de serviciul de evaluare complexă din cadrul direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale, ale sectoarelor municipiului București.
+g) au beneficiat de concediu fără plată pentru a participa la cursuri de formare și perfecționare profesională din inițiativa angajatorului sau la care acesta și-a dat acordul, organizate în condițiile legii;
 
-(5) Pentru formele de educație prevăzute la alin. (2) lit. d)-f) sunt necesare recomandarea comisiei interne de evaluare continuă și cererea părinților.
+h) au lucrat cu contract individual de muncă în străinătate, pe baza acordurilor guvernamentale bilaterale încheiate de România cu alte state sau în baza Regulamentului CE nr. 1.408/71 privind aplicarea regimurilor de securitate socială lucrătorilor salariați, lucrătorilor independenți și membrilor familiilor lor care se deplasează în interiorul Comunității;
 
-(6) Unitățile de învățământ special sunt formate din: școală specială, cantină și, după caz, internat școlar, în condițiile legii.
-
-(7) Elevii cu handicap beneficiază gratuit de masă și cazare în internatele școlare.
-
-(8) Studenții cu handicap grav și accentuat beneficiază, la cerere, de reducere cu 50% a taxelor pentru cazare și masă la cantinele și căminele studențești.
-
-(9) Valoarea reducerii prevăzute la alin. (8) se asigură din bugetul instituțiilor de învățământ publice sau private.
+i) se află în perioada de întrerupere temporară a activității, din inițiativa angajatorului, fără încetarea raportului de muncă, pentru motive economice, tehnologice, structurale sau similare, potrivit legii.

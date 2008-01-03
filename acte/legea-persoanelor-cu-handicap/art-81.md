@@ -6,16 +6,12 @@ cale: ["Capitolul V"]
 
 # Articolul 81
 
-(1) Unitățile protejate autorizate beneficiază de următoarele drepturi:
+(1) Unitățile protejate pot fi înființate de orice persoană fizică sau juridică, de drept public sau privat, care angajează persoane cu handicap.
 
-a) scutire de plata taxelor de autorizare la înființare și de reautorizare;
+(2) Unitățile protejate pot fi:
 
-b) scutire de plată a impozitului pe profit, cu condiția ca cel puțin 75% din fondul obținut prin scutire să fie reinvestit pentru restructurare sau pentru achiziționarea de echipamente tehnologice, mașini, utilaje, instalații de lucru și/sau amenajarea locurilor de muncă protejate, în condițiile prevăzute de Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare;
+a) cu personalitate juridică;
 
-c) alte drepturi acordate de autoritățile administrației publice locale finanțate din fondurile proprii.
+b) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri din cadrul operatorilor economici, instituțiilor publice ori din cadrul organizațiilor neguvernamentale, precum și cele organizate de persoana cu handicap autorizată, în condițiile legii, să desfășoare activități economice independente.
 
-(2) La începutul fiecărui an, unitățile protejate autorizate au obligația să prezinte raportul de activitate pentru anul precedent Autorității Naționale pentru Persoanele cu Handicap.
-
-(3) Nerespectarea obligației prevăzute la alin. (2) se sancționează cu suspendarea autorizației de funcționare ca unitate protejată sau, după caz, cu retragerea acesteia și cu obligația rambursării integrale a facilităților de care a beneficiat pe durata funcționării ca unitate protejată autorizată.
-
-(4) Procedura de suspendare sau retragere a autorizației unităților protejate se stabilește prin normele metodologice de aplicare a prevederilor prezentei legi.
+(3) Procedura de autorizare a unităților protejate se stabilește prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.

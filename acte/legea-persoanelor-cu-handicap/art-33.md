@@ -6,8 +6,10 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 33
 
-(1) Serviciile sociale destinate persoanelor adulte cu handicap se află în coordonarea Autorității Naționale pentru Persoanele cu Handicap.
+(1) Autoritățile administrației publice locale au obligația de a organiza, administra și finanța servicii sociale destinate persoanelor cu handicap, în condițiile legii.
 
-(2) Monitorizarea implementării standardelor specifice de calitate și controlul respectării lor sunt în competența Autorității Naționale pentru Persoanele cu Handicap și se aplică de către personalul cu atribuții în domeniu, conform unei metodologii aprobate prin ordin al președintelui acesteia.
+(2) Autoritățile administrației publice locale pot contracta servicii sociale cu furnizori de servicii sociale de drept privat, acreditați, în condițiile legii.
 
-(3) În realizarea activității prevăzute la alin. (1) personalul Autorității Naționale pentru Persoanele cu Handicap are acces în spațiile care au legătură cu furnizarea de servicii sociale, la date și informații legate de persoanele cu handicap beneficiare ale serviciului respectiv.
+(3) Costul serviciului social contractat nu poate depăși costul avut de serviciul respectiv la data contractării sau costul mediu al funcționării serviciului la data înființării, în cazul unui serviciu nou.
+
+(4) Modalitatea de contractare va fi stabilită prin normele metodologice de aplicare a prevederilor prezentei legi.

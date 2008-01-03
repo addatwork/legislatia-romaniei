@@ -6,14 +6,18 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 37
 
-Asistentul personal are următoarele obligații principale:
+(1) Pe perioada îngrijirii și protecției persoanei cu handicap grav, pe baza contractului individual de muncă, asistentul personal are următoarele drepturi:
 
-a) să participe, o dată la 2 ani, la instruirea organizată de angajator;
+a) salariu de bază stabilit potrivit dispozițiilor legale privind salarizarea asistentului social cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi, precum și spor de vechime și alte sporuri aferente acordate în condițiile legii;
 
-b) să semneze un angajament, ca act adițional la contractul individual de muncă, prin care își asumă răspunderea de a realiza integral planul de recuperare pentru copilul cu handicap grav, respectiv planul individual de servicii al persoanei adulte cu handicap grav;
+b) program de lucru care să nu depășească în medie 8 ore pe zi și 40 de ore pe săptămână;
 
-c) să presteze pentru persoana cu handicap grav toate activitățile și serviciile prevăzute în contractul individual de muncă, în fișa postului și în planul de recuperare pentru copilul cu handicap grav, respectiv în planul individual de servicii al persoanei adulte cu handicap grav;
+c) concediu anual de odihnă, potrivit dispozițiilor legale aplicabile personalului încadrat în instituții publice;
 
-d) să trateze cu respect, bună-credință și înțelegere persoana cu handicap grav și să nu abuzeze fizic, psihic sau moral de starea acesteia;
+d) transport urban gratuit, în condițiile prevăzute la art. 23;
 
-e) să comunice direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare survenită în starea fizică, psihică sau socială a persoanei cu handicap grav și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.
+e) transport interurban, în condițiile prevăzute la art. 24.
+
+(2) Pe perioada concediului de odihnă, angajatorul are obligația de a asigura persoanei cu handicap grav un înlocuitor al asistentului personal, inclusiv în cazul în care asistentul personal este rudă până la gradul al IV-lea inclusiv a acesteia.
+
+(3) În situația în care angajatorul nu poate asigura un înlocuitor al asistentului personal, persoanei cu handicap grav i se acordă o indemnizație echivalentă cu salariul net al asistentului personal sau găzduirea într-un centru de tip respiro.

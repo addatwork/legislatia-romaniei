@@ -6,10 +6,14 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 38
 
-(1) Contractul individual de muncă al asistentului personal se încheie cu primăria localității de domiciliu sau reședință a persoanei cu handicap grav, după caz, în termen de maximum 30 de zile de la data înregistrării cererii.
+Asistentul personal are următoarele obligații principale:
 
-(2) Contractul individual de muncă se întocmește în 3 exemplare, câte unul pentru fiecare parte contractantă, iar cel de-al treilea exemplar se transmite direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 5 zile de la încheierea acestuia.
+a) să participe, o dată la 2 ani, la instruirea organizată de angajator;
 
-(3) Modalitățile și condițiile de încheiere, modificare și încetare a contractului individual de muncă al asistentului personal se completează cu prevederile Legii nr. 53/2003 - Codul muncii, cu modificările și completările ulterioare.
+b) să semneze un angajament, ca act adițional la contractul individual de muncă, prin care își asumă răspunderea de a realiza integral planul de recuperare pentru copilul cu handicap grav, respectiv planul individual de servicii al persoanei adulte cu handicap grav;
 
-(4) Contractul individual de muncă al asistentului personal încetează de drept în cazul decesului persoanei cu handicap grav.
+c) să presteze pentru persoana cu handicap grav toate activitățile și serviciile prevăzute în contractul individual de muncă, în fișa postului și în planul de recuperare pentru copilul cu handicap grav, respectiv în planul individual de servicii al persoanei adulte cu handicap grav;
+
+d) să trateze cu respect, bună-credință și înțelegere persoana cu handicap grav și să nu abuzeze fizic, psihic sau moral de starea acesteia;
+
+e) să comunice direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare survenită în starea fizică, psihică sau socială a persoanei cu handicap grav și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.

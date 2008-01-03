@@ -6,12 +6,6 @@ cale: ["Capitolul IV"]
 
 # Articolul 70
 
-(1) Până la data de 31 decembrie 2007, autoritățile publice au obligația să ia măsuri pentru:
+(1) Autoritățile centrale și locale publice, precum și instituțiile centrale și locale, publice sau de drept privat, au obligația de a asigura servicii de informare și documentare accesibile persoanelor cu handicap.
 
-a) accesibilizarea paginilor de internet proprii, în vederea îmbunătățirii accesarii documentelor electronice de către persoanele cu handicap vizual și mental;
-
-b) utilizarea pictogramelor în toate serviciile publice;
-
-c) adaptarea telefoanelor cu telefax și teletext pentru persoanele cu handicap auditiv.
-
-(2) În achiziția de echipamente și softuri, instituțiile publice vor avea în vedere respectarea criteriului de accesibilitate.
+(2) În termen de 6 luni de la intrarea în vigoare a prezentei legi, serviciile de relații cu publicul vor afișa și vor dispune de informații accesibile persoanelor cu handicap vizual, auditiv și mintal.

@@ -6,22 +6,10 @@ cale: ["Capitolul II", "Secțiunea a 5-a"]
 
 # Articolul 22
 
-(1) Persoanele cu handicap grav benefi-ciaza de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 12 călătorii dus-întors pe an calendaristic.
+Autoritățile administrației publice locale au obligația să ia următoarele măsuri specifice în vederea asigurării transportului în comun al persoanelor cu handicap:
 
-(2) Beneficiază de prevederile alin. (1) și următoarele persoane:
+a) să achiziționeze mijloace de transport în comun adaptate;
 
-a) însoțitorii persoanelor cu handicap grav, numai în prezența acestora;
+b) să adapteze mijloacele de transport în comun aflate în circulație în limitele tehnice posibile, conform reglementărilor în vigoare;
 
-b) asistenții personali ai persoanelor cu handicap grav.
-
-(3) Persoanele cu handicap accentuat beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 6 călătorii dus-întors pe an calendaristic.
-
-(4) Beneficiază de prevederile alin. (3) și însoțitorii copiilor cu handicap accentuat, numai în prezența acestora.
-
-(5) Persoanele cu afecțiuni renale care necesită hemodializă în alte localități decât cele de domiciliu beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial și peste numărul de călătorii prevăzut, în funcție de recomandarea centrului de dializă.
-
-(6) Beneficiază de prevederile alin. (5) și asistenții personali sau însoțitorii persoanelor cu handicap care necesită hemodializă.
-
-(7) Sumele aferente drepturilor prevăzute la alin. (1)-(6) se asigură din bugetul de stat prin bugetul Autorității Naționale pentru Persoanele cu Handicap.
-
-(8) Modalitatea de acordare a drepturilor prevăzute la alin. (1)-(6) se stabilește prin hotărâre a Guvernului.
+c) să realizeze, în colaborare ori în parteneriat cu persoanele juridice, publice sau private, programe de transport al persoanelor cu handicap.

@@ -1,21 +1,9 @@
 ---
 articol: 29
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 8-a"]
+cale: ["Capitolul II", "Secțiunea a 7-a"]
 ---
 
 # Articolul 29
 
-În vederea asigurării corelării serviciilor din sistemul de protecție a copilului cu handicap cu serviciile din sistemul de protecție a persoanelor adulte cu handicap, autoritățile responsabile ale administrației publice au obligația să ia următoarele măsuri specifice:
-
-a) să planifice și să asigure tranziția tânărului cu handicap din sistemul de protecție a copilului în sistemul de protecție a persoanei adulte cu handicap, în baza nevoilor individuale identificate ale acestuia;
-
-b) să asigure continuitatea serviciilor acordate persoanelor cu handicap;
-
-c) să instituie măsuri menite să asigure pregătirea tânărului pentru viața adultă și pentru viața independentă;
-
-d) să desfășoare, în colaborare sau în parteneriat cu persoanele juridice, publice ori private, programe de pregătire pentru viața de adult;
-
-e) să desfășoare activități de informare a tânărului cu handicap în ceea ce privește oportunitățile de educație, angajare, acces la viața familială și viața socială, la diferite mijloace de petrecere a timpului liber;
-
-f) să evalueze, la cerere, elevii din unitățile de învățământ speciale.
+Sumele aferente dreptului prevăzut la art. 28 se suportă de la bugetul de stat prin bugetul Ministerului Transporturilor.

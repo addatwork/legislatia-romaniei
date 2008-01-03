@@ -6,4 +6,8 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 15
 
-Finanțarea învățământului special și special integrat se face din bugetele județelor, respectiv bugetele locale ale sectoarelor municipiului București, unde funcționează unitatea de învățământ special, indiferent de domiciliul copiilor/elevilor/tinerilor cu cerințe educative speciale.
+(1) Persoanele cu handicap au acces liber și egal la orice formă de educație, indiferent de vârstă, în conformitate cu tipul, gradul de handicap și nevoile educaționale ale acestora.
+
+(2) Persoanelor cu handicap li se asigură educația permanentă și formarea profesională de-a lungul întregii vieți.
+
+(3) Persoana cu handicap sau, după caz, familia ori reprezentantul legal constituie principalul factor de decizie în alegerea formei și tipului de școlarizare, precum și a unității de învățământ.

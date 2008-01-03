@@ -6,8 +6,10 @@ cale: ["Capitolul IV"]
 
 # Articolul 62
 
-(1) Autoritățile prevăzute de lege au obligația să elibereze autorizația de construcție pentru clădirile de utilitate publică numai în condițiile respectării prevederilor legale în domeniu, astfel încât să fie permis accesul neîngrădit al persoanelor cu handicap.
+(1) Clădirile de utilitate publică, căile de acces, clădirile de locuit construite din fonduri publice, mijloacele de transport în comun și stațiile acestora, taxiurile, vagoanele de transport feroviar pentru călători și peroanele principalelor stații, spațiile de parcare, străzile și drumurile publice, telefoanele publice, mediul informațional și comunicațional vor fi adaptate conform prevederilor legale în domeniu, astfel încât să permită accesul neîngrădit al persoanelor cu handicap.
 
-(2) Prevederile alin. (1) se aplică și pentru clădirile de locuit care se construiesc ori pentru care se realizează lucrări de consolidare, de reabilitare, de extindere și/sau de modernizare, cu finanțare din fonduri publice.
+(2) Clădirile de patrimoniu și cele istorice se vor adapta, cu respectarea caracteristicilor arhitectonice, conform prevederilor legale în domeniu.
 
-(3) Adaptarea accesului în clădirile aflate în patrimoniul public sau privat al statului ori al unităților administrativ-teritoriale se face și în condițiile când nu se realizează lucrările prevăzute la alin. (2), la solicitarea persoanelor cu handicap grav, locatari ai acestora.
+(3) Costurile lucrărilor necesare pentru realizarea adaptărilor prevăzute la alin. (1) și (2) se suportă din bugetele autorităților administrației publice centrale sau locale și din sursele proprii ale persoanelor juridice cu capital privat, după caz.
+
+(4) Autoritățile administrației publice locale au obligația să includă reprezentanți ai Autorității Naționale pentru Persoanele cu Handicap sau ai organizațiilor neguvernamentale ale persoanelor cu handicap în comisiile de recepție a lucrărilor de construcție ori de adaptare a obiectivelor prevăzute la alin. (1) și (2).

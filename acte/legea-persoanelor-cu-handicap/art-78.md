@@ -6,16 +6,16 @@ cale: ["Capitolul V"]
 
 # Articolul 78
 
-(1) Angajarea persoanei cu handicap în muncă se realizează în următoarele forme:
+(1) Persoanele cu handicap pot fi încadrate în muncă conform pregătirii lor profesionale și capacității de muncă, atestate prin certificatul de încadrare în grad de handicap, emis de comisiile de evaluare de la nivel județean sau al sectoarelor municipiului București.
 
-a) pe piața liberă a muncii;
+(2) Autoritățile și instituțiile publice, persoanele juridice, publice sau private, care au cel puțin 50 de angajați, au obligația de a angaja persoane cu handicap într-un procent de cel puțin 4% din numărul total de angajați.
 
-b) la domiciliu;
+(3) Autoritățile și instituțiile publice, persoanele juridice, publice sau private, care nu angajează persoane cu handicap în condițiile prevăzute la alin. (2), pot opta pentru îndeplinirea uneia dintre următoarele obligații:
 
-c) în forme protejate.
+a) să plătească lunar către bugetul de stat o sumă reprezentând 50% din salariul de bază minim brut pe țară înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap;
 
-(2) Formele protejate de angajare în muncă sunt:
+b) să achiziționeze produse sau servicii de la unități protejate autorizate, pe bază de parteneriat, în sumă echivalentă cu suma datorată la bugetul de stat în condițiile prevăzute la lit. a).
 
-a) loc de muncă protejat;
+(4) Fac excepție de la prevederile alin. (2) instituțiile publice de apărare națională, ordine publică și siguranță națională.
 
-b) unitate protejată autorizată.
+(5) Monitorizarea și controlul respectării prevederilor alin. (2) și (3) se fac de către Inspecția Muncii.

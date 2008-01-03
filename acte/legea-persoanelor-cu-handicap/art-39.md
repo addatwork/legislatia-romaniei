@@ -6,6 +6,10 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 39
 
-(1) Autoritățile administrației publice locale au obligația să prevadă și să garanteze în bugetul local sumele necesare din care se suportă salarizarea, precum și celelalte drepturi cuvenite asistentului personal, potrivit legii.
+(1) Contractul individual de muncă al asistentului personal se încheie cu primăria localității de domiciliu sau reședință a persoanei cu handicap grav, după caz, în termen de maximum 30 de zile de la data înregistrării cererii.
 
-(2) Serviciul public de asistență socială dispune efectuarea de controale periodice asupra activității asistenților personali și prezintă semestrial un raport consiliului local.
+(2) Contractul individual de muncă se întocmește în 3 exemplare, câte unul pentru fiecare parte contractantă, iar cel de-al treilea exemplar se transmite direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 5 zile de la încheierea acestuia.
+
+(3) Modalitățile și condițiile de încheiere, modificare și încetare a contractului individual de muncă al asistentului personal se completează cu prevederile Legii nr. 53/2003 - Codul muncii, cu modificările și completările ulterioare.
+
+(4) Contractul individual de muncă al asistentului personal încetează de drept în cazul decesului persoanei cu handicap grav.

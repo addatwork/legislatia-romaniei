@@ -1,13 +1,17 @@
 ---
 articol: 71
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 71
 
-(1) Orice persoană cu handicap care dorește să se integreze sau să se reintegreze în muncă are acces gratuit la evaluare și orientare profesională, indiferent de vârstă, tipul și gradul de handicap.
+(1) Până la data de 31 decembrie 2007, autoritățile publice au obligația să ia măsuri pentru:
 
-(2) Persoana cu handicap participă activ în procesul evaluării și orientării profesionale, are acces la informare și la alegerea activității, conform dorințelor și aptitudinilor sale.
+a) accesibilizarea paginilor de internet proprii, în vederea îmbunătățirii accesării documentelor electronice de către persoanele cu handicap vizual și mintal;
 
-(3) Datele și informațiile personale colectate în cursul procesului de evaluare și orientare profesională sunt confidențiale și pot fi utilizate numai în interesul și cu acordul persoanei cu handicap în cauză.
+b) utilizarea pictogramelor în toate serviciile publice;
+
+c) adaptarea telefoanelor cu telefax și teletext pentru persoanele cu handicap auditiv.
+
+(2) În achiziția de echipamente și softuri, instituțiile publice vor avea în vedere respectarea criteriului de accesibilitate.

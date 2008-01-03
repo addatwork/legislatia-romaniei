@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (1) În vederea asigurării asistenței de recuperare/reabilitare, persoanele cu handicap au dreptul la:
 
-a) dispozitive medicale gratuite în ambulatoriu, conform listei și în condițiile prevăzute în Contractul-cadru privind condițiile acordării asistenței medicale în cadrul sistemului asigurărilor sociale de sănătate și a normelor sale de aplicare.
+a) dispozitive medicale gratuite în ambulatoriu, conform listei și în condițiile prevăzute în Contractul-cadru privind condițiile acordării asistenței medicale în cadrul sistemului asigurărilor sociale de sănătate și a normelor sale de aplicare;
 
 b) servicii gratuite de cazare și masă și pentru însoțitorul copilului cu handicap grav sau accentuat ori al adultului cu handicap grav sau accentuat în unitățile sanitare cu paturi, sanatorii și stațiuni balneare, la recomandarea medicului de familie ori a medicului specialist, asigurate de la Fondul național unic de asigurări sociale de sănătate, conform Contractului-cadru privind condițiile acordării asistenței medicale în cadrul sistemului de asigurări sociale de sănătate;
 

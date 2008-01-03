@@ -6,6 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 76
 
-(1) Persoanele cu handicap au dreptul de a munci și de a realiza venituri în conformitate cu prevederile legislației muncii, precum și cu dispozițiile speciale din prezenta lege.
-
-(2) În sensul prezentei legi și numai în contextul încadrării în muncă, prin persoană cu handicap se înțelege și persoana invalidă gradul III.
+Ministerul Educației, Cercetării și Tineretului stabilește măsuri privind egalitatea de șanse pentru persoanele cu handicap, asigurând, acolo unde este necesar, suport adițional adaptat nevoilor adulților cu handicap, sprijinind accesul acestora în unitățile și instituțiile de învățământ superior. Ministerul Educației, Cercetării și Tineretului inițiază programe de educație permanentă a adulților cu handicap și asigură sprijin privind implementarea lor.

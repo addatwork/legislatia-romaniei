@@ -1,33 +1,21 @@
 ---
 articol: 30
 titlu: ""
-cale: ["Capitolul III", "Secțiunea 1"]
+cale: ["Capitolul II", "Secțiunea a 8-a"]
 ---
 
 # Articolul 30
 
-(1) Dreptul la asistență socială sub formă de servicii sociale se acordă la cerere sau din oficiu, după caz, pe baza actelor doveditoare, în condițiile prevăzute de lege.
+În vederea asigurării corelării serviciilor din sistemul de protecție a copilului cu handicap cu serviciile din sistemul de protecție a persoanelor adulte cu handicap, autoritățile responsabile ale administrației publice au obligația să ia următoarele măsuri specifice:
 
-(2) Cererea pentru acordarea dreptului la servicii sociale se înregistrează la autoritatea administrației publice locale în a cărei rază teritorială își are domiciliul sau reședința persoana cu handicap.
+a) să planifice și să asigure tranziția tânărului cu handicap din sistemul de protecție a copilului în sistemul de protecție a persoanei adulte cu handicap, în baza nevoilor individuale identificate ale acestuia;
 
-(3) Cererea și actele doveditoare se depun spre înregistrare de persoana cu handicap, familia sa, reprezentantul legal, asistentul personal, asistentul personal profesionist sau organizația neguvernamentală al cărei membru este persoana cu handicap.
+b) să asigure continuitatea serviciilor acordate persoanelor cu handicap;
 
-(4) În vederea asigurării serviciilor sociale necesare persoanelor cu handicap, autoritățile publice au obligația să ia următoarele măsuri speciale:
+c) să instituie măsuri menite să asigure pregătirea tânărului pentru viața adultă și pentru viața independentă;
 
-a) să creeze condiții de acces pentru toate tipurile de servicii corespunzătoare nevoilor individuale ale persoanelor cu handicap;
+d) să desfășoare, în colaborare sau în parteneriat cu persoanele juridice, publice ori private, programe de pregătire pentru viața de adult;
 
-b) să inițieze, să susțină și să dezvolte servicii sociale centrate pe persoana cu handicap, în colaborare sau în parteneriat cu persoane juridice, publice ori private;
+e) să desfășoare activități de informare a tânărului cu handicap în ceea ce privește oportunitățile de educație, angajare, acces la viața familială și viața socială, la diferite mijloace de petrecere a timpului liber;
 
-c) să asigure ponderea personalului de specialitate angajat în sistemul de protecție a persoanelor cu handicap în raport cu tipurile de servicii sociale: asistenți sociali, psihologi, instructori de ergoterapie, kinetoterapeuți, pedagogi de recuperare, logopezi, psihopedagogi, cadre didactice de sprijin, educatori specializați, medici psihiatri, medici dentiști, infirmieri;
-
-d) să implice în activitățile de îngrijire, reabilitare și integrare a persoanei cu handicap familia acesteia;
-
-e) să asigure instruirea în problematica specifică a persoanei cu handicap a personalului care își desfășoară activitatea în sistemul de protecție a persoanelor cu handicap, inclusiv a asistenților personali și a asistenților personali profesioniști;
-
-f) să dezvolte și să sprijine programe de colaborare între părinți și specialiști în domeniul handicapului, în colaborare sau în parteneriat cu persoanele juridice, publice ori private;
-
-g) să înființeze și să susțină sistemul bazat pe managementul de caz în protecția persoanei cu handicap;
-
-h) să încurajeze și să susțină activitățile de voluntariat;
-
-i) să asigure asistență și îngrijire sociomedicală la domiciliul persoanei cu handicap.
+f) să evalueze, la cerere, elevii din unitățile de învățământ speciale.

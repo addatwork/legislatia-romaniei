@@ -6,22 +6,6 @@ cale: ["Capitolul VI"]
 
 # Articolul 86
 
-(1) Comisia de evaluare a persoanelor adulte cu handicap, denumită în continuare comisia de evaluare, are următoarele atribuții principale:
+(1) Gradele de handicap sunt: ușor, mediu, accentuat și grav.
 
-a) stabilește încadrarea în grad de handicap și, după caz, orientarea profesională a adultului cu handicap, capacitatea de muncă;
-
-b) stabilește măsurile de protecție a adultului cu handicap, în condițiile legii;
-
-c) reevaluează periodic sau la sesizarea direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, încadrarea în grad de handicap, orientarea profesională, precum și celelalte măsuri de protecție a adulților cu handicap;
-
-d) revocă sau înlocuiește măsura de protecție stabilită, în condițiile legii, dacă împrejurările care au determinat stabilirea acesteia s-au modificat;
-
-e) soluționează cererile privind eliberarea atestatului de asistent personal profesionist;
-
-f) informează adultul cu handicap sau reprezentantul legal al acestuia cu privire la măsurile de protecție stabilite;
-
-g) promovează drepturile persoanelor cu handicap în toate activitățile pe care le întreprinde.
-
-(2) Comisia de evaluare îndeplinește orice alte atribuții prevăzute de lege.
-
-(3) Organizarea și metodologia de funcționare a comisiei de evaluare se reglementează prin hotărâre a Guvernului.
+(2) Tipurile de handicap sunt: fizic, vizual, auditiv, surdocecitate, somatic, mintal, psihic, HIV/SIDA, asociat, boli rare.

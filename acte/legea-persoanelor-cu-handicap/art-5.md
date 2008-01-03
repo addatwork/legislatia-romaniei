@@ -34,11 +34,11 @@ cale: ["Capitolul I"]
 
 13. clădiri de utilitate publică - clădirile aparținând instituțiilor publice și private care oferă populației diferite tipuri de servicii;
 
-14. comisie de evaluare a persoanelor adulte cu handicap organul de specialitate fără personalitate juridică în subordinea consiliilor județene, respectiv a consiliilor locale ale sectoarelor municipiului București, ale cărei atribuții principale sunt stabilite prin prezenta lege;
+14. comisie de evaluare a persoanelor adulte cu handicap - organul de specialitate fără personalitate juridică în subordinea consiliilor județene, respectiv a consiliilor locale ale sectoarelor municipiului București, ale cărei atribuții principale sunt stabilite prin prezenta lege;
 
 15. contractare - procedura de finanțare/cofinanțare de către autoritățile administrației publice locale a serviciilor sociale publice realizate de furnizorii privați de servicii sociale, acreditați în condițiile legii;
 
-16. dizabilitate - termenul generic pentru afectari/ deficiențe, limitări de activitate și restricții de participare, definite conform Clasificării internaționale a funcționarii, dizabilității și sănătății, adoptată și aprobată de Organizația Mondiala a Sănătății, și care releva aspectul negativ al interacțiunii individ-context;
+16. dizabilitate - termenul generic pentru afectări/deficiențe, limitări de activitate și restricții de participare, definite conform Clasificării internaționale a funcționării, dizabilității și sănătății, adoptată și aprobată de Organizația Mondială a Sănătății, și care relevă aspectul negativ al interacțiunii individ-context;
 
 17. egalizarea șanselor - procesul prin care diferitele structuri sociale și de mediu, infrastructura, serviciile, activitățile informative sau documentare devin disponibile și persoanelor cu handicap;
 
@@ -58,7 +58,7 @@ cale: ["Capitolul I"]
 
 25. program individual de reabilitare și integrare socială - documentul elaborat de comisia de evaluare a persoanelor adulte cu handicap, în care sunt precizate activitățile și serviciile de care adultul cu handicap are nevoie în procesul de integrare socială;
 
-26. reprezentant legal - părintele sau persoana desemnată, potrivit legii, să exercite drepturile și să îndeplinească oblibațiile față de persoana cu handicap;
+26. reprezentant legal - părintele sau persoana desemnată, potrivit legii, să exercite drepturile și să îndeplinească obligațiile față de persoana cu handicap;
 
 27. șanse egale - rezultatul procesului de egalizare a șanselor, prin care diferitele structuri ale societății și mediului sunt accesibile tuturor, inclusiv persoanelor cu handicap;
 

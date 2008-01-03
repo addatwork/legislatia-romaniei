@@ -1,19 +1,23 @@
 ---
 articol: 18
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 3-a"]
+cale: ["Capitolul II", "Secțiunea a 2-a"]
 ---
 
 # Articolul 18
 
-(1) În vederea asigurării accesului persoanelor cu handicap la obținerea unei locuințe, autoritățile publice au obligația să ia măsuri pentru introducerea unui criteriu de prioritate pentru închirierea, la nivelurile inferioare, a locuințelor care aparțin domeniului public al statului ori unităților administrativ-teritoriale ale acestuia.
+(1) În cadrul procesului de învățământ, indiferent de nivelul acestuia, persoanele cu handicap au dreptul la:
 
-(2) Persoanele cu handicap grav beneficiază de următoarele drepturi:
+a) servicii educaționale de sprijin;
 
-a) acordarea unei camere de locuit, suplimentar față de normele minimale de locuit prevăzute de lege, pe baza contractelor de închiriere pentru locuințele care aparțin domeniului public sau privat al statului ori al unităților administrativ-teritoriale ale acestuia;
+b) dotarea cu echipament tehnic adaptat tipului și gradului de handicap și utilizarea acestuia;
 
-b) stabilirea chiriei, în condițiile legii, pe baza contractelor de închiriere pentru suprafețele locative cu destinație de locuințe, deținute de stat sau de unitățile administrativ-teritoriale ale acestuia, la tariful minim prevăzut de lege.
+c) adaptarea mobilierului din sălile de curs;
 
-(3) Beneficiază de prevederile alin. (2) și familia sau reprezentantul legal pe perioada în care are în îngrijire un copil ori un adult cu handicap grav.
+d) manuale școlare și cursuri în format accesibil pentru elevii și studenții cu deficiențe de vedere;
 
-(4) Beneficiază de prevederile alin. (2) lit. b) și adultul cu handicap accentuat.
+e) utilizarea echipamentelor și softurilor asistive în susținerea examenelor de orice tip și nivel.
+
+(2) Preșcolarii, elevii și studenții cu handicap, împreună cu asistenții personali și asistenții personali profesioniști, după caz, au dreptul la locuri gratuite în tabere de odihnă, o dată pe an, indiferent de forma de învățământ.
+
+(3) Sumele aferente dreptului prevăzut la alin. (2) se asigură de la bugetul de stat prin bugetul Autorității Naționale pentru Tineret.

@@ -6,20 +6,16 @@ cale: ["Capitolul V"]
 
 # Articolul 82
 
-(1) Persoanele cu handicap aflate în căutarea unui loc de muncă sau încadrate în muncă beneficiază de următoarele drepturi:
+(1) Unitățile protejate autorizate beneficiază de următoarele drepturi:
 
-a) cursuri de formare profesională;
+a) scutire de plata taxelor de autorizare la înființare și de reautorizare;
 
-b) adaptare rezonabilă la locul de muncă;
+b) scutire de plată a impozitului pe profit, cu condiția ca cel puțin 75% din fondul obținut prin scutire să fie reinvestit pentru restructurare sau pentru achiziționarea de echipamente tehnologice, mașini, utilaje, instalații de lucru și/sau amenajarea locurilor de muncă protejate, în condițiile prevăzute de Legea nr. 571/2003, cu modificările și completările ulterioare;
 
-c) consiliere în perioada prealabilă angajării și pe parcursul angajării, precum și în perioada de probă, din partea unui consilier specializat în medierea muncii;
+c) alte drepturi acordate de autoritățile administrației publice locale finanțate din fondurile proprii.
 
-d) o perioadă de probă la angajare, plătită, de cel puțin 45 de zile lucrătoare;
+(2) La începutul fiecărui an, unitățile protejate autorizate au obligația să prezinte raportul de activitate pentru anul precedent Autorității Naționale pentru Persoanele cu Handicap.
 
-e) un preaviz plătit, de minimum 30 de zile lucrătoare, acordat la desfacerea contractului individual de muncă din inițiativa angajatorului pentru motive neimputabile acestuia;
+(3) Nerespectarea obligației prevăzute la alin. (2) se sancționează cu suspendarea autorizației de funcționare ca unitate protejată sau, după caz, cu retragerea acesteia și cu obligația rambursării integrale a facilităților de care a beneficiat pe durata funcționării ca unitate protejată autorizată.
 
-f) posibilitatea de a lucra mai puțin de 8 ore pe zi, în condițiile legii, în cazul în care beneficiază de recomandarea comisiei de evaluare în acest sens;
-
-g) scutirea de plată impozitului pe salariu.
-
-(2) Finanțarea drepturilor prevăzute la alin. (1) lit. a) și c) pentru persoanele cu handicap aflate în căutarea unui loc de muncă se suportă din bugetul asigurărilor pentru șomaj, în condițiile legii.
+(4) Procedura de suspendare sau retragere a autorizației unităților protejate se stabilește prin normele metodologice de aplicare a prevederilor prezentei legi.

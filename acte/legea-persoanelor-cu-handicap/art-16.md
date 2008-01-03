@@ -6,18 +6,34 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 16
 
-(1) În cadrul procesului de învățământ, indiferent de nivelul acestuia, persoanele cu handicap au dreptul la:
+(1) Educația persoanelor cu handicap este parte integrantă a sistemului național de educație, coordonat de Ministerul Educației, Cercetării și Tineretului.
 
-a) servicii educaționale de sprijin;
+(2) Educația persoanelor cu handicap se realizează prin:
 
-b) dotarea cu echipament tehnic adaptat tipului și gradului de handicap și utilizarea acestuia;
+a) unități de învățământ special;
 
-c) adaptarea mobilierului din sălile de curs;
+b) integrarea individuală în unități de învățământ de masă, inclusiv în unități cu predare în limbile minorităților naționale;
 
-d) manuale școlare și cursuri în format accesibil pentru elevii și studenții cu deficiențe de vedere;
+c) grupe sau clase speciale compacte, integrate în unități preșcolare și școlare de masă;
 
-e) utilizarea echipamentelor și softurilor asistive în susținerea examenelor de orice tip și nivel.
+d) servicii educaționale prin cadrele didactice itinerante/de sprijin;
 
-(2) Preșcolarii, elevii și studenții cu handicap, împreună cu asistenții personali și asistenții personali profesioniști, după caz, au dreptul la locuri gratuite în tabere de odihnă, o dată pe an, indiferent de forma de învățământ.
+e) școlarizare la domiciliu până la absolvirea studiilor liceale, dar nu mai târziu de împlinirea vârstei de 26 de ani, prin grija Ministerului Educației, Cercetării și Tineretului;
 
-(3) Sumele aferente dreptului prevăzut la alin. (2) se asigură de la bugetul de stat prin bugetul Autorității Naționale pentru Tineret.
+f) educația "la patul de spital", pe durata spitalizării;
+
+g) alternative educaționale.
+
+(3) Formele de învățământ enumerate la alin. (2) se pot desfășura și în limbile minorităților naționale.
+
+(4) Accesul în unitățile de învățământ al copiilor cu dizabilități, inclusiv al celor cu handicap, precum și al celor cu dificultăți de adaptare școlară se realizează prin hotărâre a comisiei pentru protecția copilului, care eliberează certificatul de orientare școlară și/sau profesională, pe baza raportului de evaluare complexă întocmit de serviciul de evaluare complexă din cadrul direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale, ale sectoarelor municipiului București.
+
+(5) Pentru formele de educație prevăzute la alin. (2) lit. d)-f) sunt necesare recomandarea comisiei interne de evaluare continuă și cererea părinților.
+
+(6) Unitățile de învățământ special sunt formate din: școală specială, cantină și, după caz, internat școlar, în condițiile legii.
+
+(7) Elevii cu handicap beneficiază gratuit de masă și cazare în internatele școlare.
+
+(8) Studenții cu handicap grav și accentuat beneficiază, la cerere, de reducere cu 50% a taxelor pentru cazare și masă la cantinele și căminele studențești.
+
+(9) Valoarea reducerii prevăzute la alin. (8) se asigură din bugetul instituțiilor de învățământ publice sau private.

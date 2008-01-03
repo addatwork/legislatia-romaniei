@@ -1,27 +1,29 @@
 ---
 articol: 21
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 5-a"]
+cale: ["Capitolul II", "Secțiunea a 4-a"]
 ---
 
 # Articolul 21
 
-(1) Persoanele cu handicap grav și accentuat beneficiază de gratuitate pe toate liniile la transportul urban cu mijloace de transport în comun de suprafață și cu metroul.
+(1) Autoritățile competente ale administrației publice au obligația să faciliteze accesul persoanelor cu handicap la valorile culturii, la obiectivele de patrimoniu, turistice, sportive și de petrecere a timpului liber.
 
-(2) Beneficiază de prevederile alin. (1) și următoarele persoane:
+(2) În vederea asigurării accesului persoanelor cu handicap la cultură, sport și turism, autoritățile administrației publice au obligația să ia următoarele măsuri specifice:
 
-a) însoțitorii persoanelor cu handicap grav, în prezența acestora;
+a) să sprijine participarea persoanelor cu handicap și a familiilor acestora la manifestări culturale, sportive și turistice;
 
-b) însoțitorii copiilor cu handicap accentuat, în prezența acestora;
+b) să organizeze, în colaborare sau parteneriat cu persoane juridice, publice ori private, manifestări și activități culturale, sportive, de petrecere a timpului liber;
 
-c) însoțitorii adulților cu handicap auditiv și mintal accentuat, în prezența acestora, pe baza anchetei sociale realizate de către asistentul social din cadrul compartimentului specializat al primăriei în a cărei rază teritorială își are domiciliul sau reședința persoana cu handicap;
+c) să asigure condiții pentru practicarea sportului de către persoanele cu handicap;
 
-d) asistenții personali ai persoanelor cu handicap grav;
+d) să sprijine activitatea organizațiilor sportive ale persoanelor cu handicap.
 
-e) asistenții personali profesioniști ai persoanelor cu handicap grav sau accentuat.
+(3) Copilul cu handicap, precum și persoana care îl însoțește beneficiază de gratuitate la bilete de intrare la spectacole, muzee, manifestări artistice și sportive.
 
-(3) Legitimația pentru transportul urban cu mijloace de transport în comun de suprafața este valabilă pe întregul teritoriu al țării, fiind recunoscută de toate regiile de transport local, și este eliberată de direcțiile generale de asistență socială și protecția copilului, costurile fiind suportate din bugetele județelor, respectiv ale sectoarelor municipiului București.
+(4) Adulții cu handicap beneficiază de bilete de intrare la spectacole, muzee, manifestări artistice și sportive, astfel:
 
-(4) Sumele aferente dreptului prevăzut la alin. (1) și (2) se asigură din bugetele locale.
+a) adultul cu handicap grav sau accentuat, precum și persoana care îl însoțește beneficiază de gratuitate;
 
-(5) Modalitatea de acordare a gratuității și cuantumul acesteia se stabilesc prin hotărâre a consiliilor locale.
+b) adultul cu handicap mediu și ușor beneficiază de bilete de intrare în aceleași condiții ca pentru elevi și studenți.
+
+(5) Sumele aferente drepturilor prevăzute la alin. (3) și (4) se suportă din bugetul de stat, prin bugetul Ministerului Culturii și Cultelor, al Agenției Naționale pentru Sport, din bugetele locale sau, după caz, din bugetul organizatorilor publici ori privați.

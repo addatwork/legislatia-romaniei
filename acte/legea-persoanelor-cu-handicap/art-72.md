@@ -6,8 +6,8 @@ cale: ["Capitolul V"]
 
 # Articolul 72
 
-(1) Beneficiază de orientare profesională, după caz, persoana cu handicap care este școlarizată și are vârsta corespunzătoare în vederea integrării profesionale, persoana care nu are un loc de muncă, cea care nu are experiență profesională sau cea care, deși încadrată în muncă, dorește reconversie profesională.
+(1) Orice persoană cu handicap care dorește să se integreze sau să se reintegreze în muncă are acces gratuit la evaluare și orientare profesională, indiferent de vârstă, tipul și gradul de handicap.
 
-(2) Persoana cu handicap sau, după caz, familia ori reprezentantul legal al acesteia este principalul factor de decizie cu privire la orientarea profesională.
+(2) Persoana cu handicap participă activ în procesul evaluării și orientării profesionale, are acces la informare și la alegerea activității, conform dorințelor și aptitudinilor sale.
 
-(3) Formarea profesională a persoanelor cu handicap se organizează, conform legii, prin programe de inițiere, calificare, recalificare, perfecționare și specializare.
+(3) Datele și informațiile personale colectate în cursul procesului de evaluare și orientare profesională sunt confidențiale și pot fi utilizate numai în interesul și cu acordul persoanei cu handicap în cauză.

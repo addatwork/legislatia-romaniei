@@ -6,22 +6,22 @@ cale: ["Capitolul VIII"]
 
 # Articolul 96
 
-(1) Finanțarea sau, după caz, cofinantarea programelor de interes național prevăzute la art. 95 alin. (1) se asigura din următoarele surse:
+(1) Autoritatea Națională pentru Persoanele cu Handicap poate finanța sau, după caz, cofinanța programe de interes național care au ca scop integrarea, incluziunea socială și profesională a persoanelor adulte cu handicap, precum și creșterea calității vieții acestora.
 
-a) bugetul de stat;
+(2) Programele de interes național prevăzute la alin. (1), complementare acțiunilor finanțate la nivel local, pot avea următoarele obiective generale:
 
-b) fonduri externe rambursabile și nerambursabile;
+a) realizarea investițiilor necesare pentru dezvoltarea, diversificarea, restructurarea și buna funcționare a serviciilor și centrelor care asigură îngrijirea adulților cu handicap;
 
-c) donații, sponsorizări și alte surse, în condițiile legii.
+b) realizarea de studii, cercetări și publicații în cadrul domeniului său de activitate;
 
-(2) Sumele alocate din sursele prevăzute la alin. (1) vor fi cuprinse în bugetul propriu al Autorității Naționale pentru Persoanele cu Handicap.
+c) instruirea personalului care își desfășoară activitatea în cadrul serviciilor și centrelor pentru persoanele cu handicap;
 
-(3) În scopul finanțării programelor de interes național prevăzute la art. 95 alin. (1), Autoritatea Națională pentru Persoanele cu Handicap poate aloca fonduri din bugetul propriu:
+d) informarea opiniei publice despre drepturile adulților cu handicap prin campanii de mediatizare;
 
-a) serviciilor publice de asistență socială din subordinea consiliilor județene și a consiliilor locale ale sectoarelor municipiului București;
+e) transcrierea sau traducerea materialelor informative și culturale în sistemele de acces la informație, specifice persoanelor încadrate în anumite categorii de handicap: alfabet Braille, înregistrări audio, scriere vizuală cu litere mărite, limbaj mimico-gestual, pictograme;
 
-b) organismelor private autorizate, potrivit legii.
+f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Handicap.
 
-(4) Alocarea fondurilor potrivit prevederilor alin. (3) se face pe bază de convenții încheiate cu consiliile județene și cu consiliile locale ale sectoarelor municipiului București, respectiv cu organismele private autorizate potrivit legii.
+(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii, Familiei și Egalității de Șanse, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
 
-(5) Autoritatea Națională pentru Persoanele cu Handicap poate finanța proiecte din cadrul programelor de interes național ce urmează să fie realizate, pe bază de convenție, în colaborare cu ministere, cu alte organe de specialitate ale administrației publice centrale, precum și cu alte autorități sau instituții publice și organisme private autorizate, potrivit legii.
+(4) Metodologia de selectare și finanțare a programelor de interes național se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.

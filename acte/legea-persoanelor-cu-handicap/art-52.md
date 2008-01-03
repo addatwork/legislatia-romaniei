@@ -6,16 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 # Articolul 52
 
-(1) Într-un centru de zi sau rezidențial serviciile sociale pot fi furnizate în sistem integrat cu serviciile medicale, de educație, de locuire, de ocupare a forței de muncă și altele asemenea.
+(1) În vederea desfășurării unui tip de activități cu caracter inovator în domeniul protecției persoanelor cu handicap, furnizorii de servicii sociale acreditați pot înființa, administra și finanța centre-pilot, pentru o durată de maximum 2 ani.
 
-(2) Persoanele cu handicap din centrele de zi sau rezidențiale beneficiază de servicii medicale din cadrul pachetului de servicii medicale de bază care se suportă din bugetul Fondului național unic de asigurări sociale de sănătate, conform Contractului-cadru privind condițiile acordării asistenței medicale în cadrul sistemului de asigurări sociale de sănătate.
-
-(3) Coordonarea serviciilor sociale furnizate în sistem integrat se face de autoritatea administrației publice locale sau de furnizorul de servicii sociale care înființează, administrează și finanțează centrul.
-
-(4) Ministerul Educației și Cercetării aloca fonduri de la buget pentru finanțarea cheltuielilor aferente:
-
-a) activităților de educație desfășurate în centrele pentru persoanele cu handicap;
-
-b) perfecționării pregătirii profesionale a cadrelor didactice;
-
-c) altor acțiuni și activități, în condițiile legii.
+(2) Evaluarea activităților cu caracter inovator se face de serviciul public descentralizat competent teritorial al Ministerului Muncii, Familiei și Egalității de Șanse, în colaborare cu Autoritatea Națională pentru Persoanele cu Handicap.

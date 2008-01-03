@@ -6,6 +6,10 @@ cale: ["Capitolul IV"]
 
 # Articolul 68
 
-(1) Autoritățile și instituțiile centrale și locale, publice sau private asigură, pentru relațiile directe cu persoanele cu handicap auditiv ori cu surdocecitate, interpreți autorizați ai limbajului mimico-gestual sau ai limbajului specific al persoanei cu surdocecitate.
+Până la data de 31 decembrie 2007, proprietarii de spații hoteliere au următoarele obligații:
 
-(2) Metodologia de autorizare a interpreților va fi aprobată prin ordin comun al ministrului educației și cercetării și al ministrului muncii, solidarității sociale și familiei, la propunerea Autorității Naționale pentru Persoanele cu Handicap, cu consultarea Asociației Naționale a Surzilor din România, precum și a organizațiilor neguvernamentale din domeniul surdocecitatii.
+a) să adapteze cel puțin o cameră pentru găzduirea persoanei cu handicap care utilizează fotoliul rulant;
+
+b) să marcheze prin pavaj sau covoare tactile intrarea, recepția și să dețină harta tactilă a clădirii;
+
+c) să monteze lifturi cu însemne tactile.

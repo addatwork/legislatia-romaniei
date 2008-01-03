@@ -6,6 +6,4 @@ cale: ["Capitolul VIII"]
 
 # Articolul 98
 
-(1) Autoritatea Națională pentru Persoanele cu Handicap finanțează proiecte proprii, proiecte ale organizațiilor neguvernamentale cu activitate în domeniul protecției persoanelor cu handicap, precum și proiecte ale unităților protejate autorizate.
-
-(2) Metodologia de selectare și finanțare a proiectelor se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
+Asociația Nevăzătorilor din România, Asociația Invalizilor de Război Nevăzători din România, Asociația Națională a Surzilor din România, Liga Națională a Organizațiilor cu Personal Handicapat din Cooperația Meșteșugărească, Consiliul Național al Dizabilității din România pot primi, în condițiile legii, subvenții de la bugetul de stat prin bugetul Autorității Naționale pentru Persoanele cu Handicap, exclusiv în completarea veniturilor proprii.

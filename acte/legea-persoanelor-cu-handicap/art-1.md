@@ -6,4 +6,4 @@ cale: ["Capitolul I"]
 
 # Articolul 1
 
-Prezenta lege reglementează drepturile și oblibațiile persoanelor cu handicap acordate în scopul integrării și incluziunii sociale a acestora.
+Prezenta lege reglementează drepturile și obligațiile persoanelor cu handicap acordate în scopul integrării și incluziunii sociale a acestora.

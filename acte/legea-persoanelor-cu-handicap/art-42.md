@@ -6,16 +6,14 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 42
 
-(1) Indemnizația lunară prevăzută la art. 41 alin. (3) este în cuantum egal cu salariul net al asistentului social debutant cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi.
+(1) Adultul cu handicap vizual grav poate opta pentru asistent personal sau indemnizație de însoțitor.
 
-(2) Plata indemnizației lunare se asigură de primăriile în a căror rază teritorială își are domiciliul sau reședința persoana cu handicap grav.
+(2) Persoanele cu handicap grav care au și calitatea de pensionari de invaliditate gradul I pot opta pentru indemnizația pentru însoțitor prevăzută la art. 61 din Legea nr. 19/2000, cu modificările și completările ulterioare, sau pentru asistent personal. Dreptul de opțiune se menține și în cazul trecerii pensionarilor de invaliditate la pensia pentru limită de vârstă.
 
-(3) Plata indemnizației se face pe perioada valabilității certificatului de încadrare în grad de handicap, emis de comisiile de protecție a copiilor sau de comisiile de evaluare a persoanelor adulte cu handicap, după caz.
+(3) Invalizii de război care au și calitatea de persoane cu handicap grav și sunt pensionari de invaliditate gradul I beneficiază atât de dreptul prevăzut la alin. (2), cât și de dreptul prevăzut la art. 3 din Legea nr. 49/1999 privind pensiile I.O.V.R., cu modificările și completările ulterioare.
 
-(4) Nu pot beneficia de indemnizația lunară:
+(4) Părinții sau reprezentanții legali ai copilului cu handicap grav, adulții cu handicap grav ori reprezentanții legali ai acestora, cu excepția celor cu handicap vizual grav, pot opta între asistent personal și primirea unei indemnizații lunare.
 
-a) părinții sau reprezentanții legali ai copilului cu handicap grav care se află în internate ori în centre de plasament aferente unităților sau instituțiilor de învățământ special;
+(5) Opțiunea se exprimă prin cerere adresată în scris direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, și devine valabilă numai pe baza acordului exprimat în scris al acestora.
 
-b) adulții cu handicap grav sau reprezentanții lor legali pe perioada în care adulții cu handicap grav se află în centre rezidențiale publice, cu excepția centrului de tip respiro, ori în alte tipuri de instituții publice cu caracter social în care se asigură întreținere completă din partea autorității administrației publice;
-
-c) persoanele cu handicap grav care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției.
+(6) Direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, vor comunica angajatorului, în termen de 5 zile, acordul pentru opțiunea exprimată în condițiile prevăzute la alin. (5).

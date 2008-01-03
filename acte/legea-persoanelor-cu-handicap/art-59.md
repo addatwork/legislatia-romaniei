@@ -6,16 +6,16 @@ cale: ["Capitolul III", "Secțiunea a 6-a"]
 
 # Articolul 59
 
-Persoana care are în îngrijire, supraveghere și întreținere un copil sau adult cu handicap are următoarele obligații principale:
+Persoanele cu handicap au următoarele obligații:
 
-a) să asigure creșterea și îngrijirea corespunzătoare a persoanei cu handicap;
+a) să se prezinte, din oficiu sau la solicitare, pentru evaluare și reevaluare, la comisiile cu competență în domeniu;
 
-b) să respecte și/sau să urmeze activitățile și serviciile prevăzute în planul de recuperare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
+b) să depună diligențele necesare pentru a beneficia de drepturile prevăzute de lege;
 
-c) să însoțească persoana cu handicap, la termenul necesar sau la solicitare, pentru evaluare și reevaluare, la comisiile cu competență în domeniu;
+c) să urmeze activitățile și serviciile prevăzute în planul de recuperare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
 
-d) să se prezinte la solicitarea direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București;
+d) să depună diligențe pentru încadrarea în muncă, în condițiile legii, în raport cu pregătirea, posibilitățile fizice și psihice, pe baza recomandărilor comisiei cu competență în domeniu;
 
 e) să colaboreze cu asistenții sociali și specialiștii care au ca scop recuperarea, reabilitarea, orientarea profesională și integrarea socială;
 
-f) să comunice direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare cu privire la gradul de handicap, domiciliu sau reședință, starea materială, precum și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.
+f) să aducă la cunoștință direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare cu privire la gradul de handicap, domiciliu sau reședință, starea materială și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.

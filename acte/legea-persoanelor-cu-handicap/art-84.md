@@ -1,17 +1,17 @@
 ---
 articol: 84
 titlu: ""
-cale: ["Capitolul VI"]
+cale: ["Capitolul V"]
 ---
 
 # Articolul 84
 
-(1) Persoanele cu handicap beneficiază de drepturile prevăzute la art. 6 pe baza încadrării în grad de handicap, în raport cu gradul de handicap.
+Angajatorii persoanelor cu handicap beneficiază de următoarele drepturi:
 
-(2) Încadrarea în grad și tip de handicap a copiilor cu handicap se face de comisia pentru protecția copilului.
+a) deducerea, la calculul profitului impozabil, a sumelor aferente adaptării locurilor de muncă protejate și achiziționării utilajelor și echipamentelor utilizate în procesul de producție de către persoana cu handicap;
 
-(3) Încadrarea în grad și tip de handicap a adulților cu handicap se face de comisia de evaluare a persoanelor adulte cu handicap.
+b) deducerea, la calculul profitului impozabil, a cheltuielilor cu transportul persoanelor cu handicap de la domiciliu la locul de muncă, precum și a cheltuielilor cu transportul materiilor prime și al produselor finite la și de la domiciliul persoanei cu handicap, angajată pentru muncă la domiciliu;
 
-(4) Comisiile prevăzute la alin. (2) și (3) sunt organe de specialitate ale consiliilor județene, după caz, ale consiliilor locale ale sectoarelor municipiului București.
+c) decontarea din bugetul asigurărilor pentru șomaj a cheltuielilor specifice de pregătire, formare și orientare profesională și de încadrare în muncă a persoanelor cu handicap;
 
-(5) Criteriile medicopsihosociale pe baza cărora se stabilește încadrarea în grad de handicap sunt aprobate prin ordin comun al ministrului sănătății publice și al ministrului muncii, familiei și egalității de șanse, la propunerea Autorității Naționale pentru Persoanele cu Handicap, până la 30 noiembrie 2007.
+d) o subvenție de la stat, în condițiile prevăzute de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare.

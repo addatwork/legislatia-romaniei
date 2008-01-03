@@ -6,12 +6,14 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 45
 
-(1) Pentru fiecare adult cu handicap grav sau accentuat aflat în îngrijirea și protecția asistentului personal profesionist se acordă sumele necesare acoperirii cheltuielilor lunare de hrană, echipament, cazarmament, materiale igienico-sanitare, precum și sumele aferente acoperirii cheltuielilor de locuit.
+(1) Adultul cu handicap grav sau accentuat care nu dispune de spațiu de locuit, nu realizează venituri ori realizează venituri de până la nivelul salariului mediu pe economie poate beneficia de îngrijirea și protecția unui asistent personal profesionist.
 
-(2) Sumele prevăzute la alin. (1) se suportă din bugetul propriu al județului, respectiv al sectorului municipiului București, pe a cărui rază teritorială își are domiciliul sau reședința asistentul personal profesionist.
+(2) Îngrijirea și protecția adulților cu handicap grav sau accentuat de către asistentul personal profesionist se fac pe baza deciziei comisiilor de evaluare a persoanelor adulte cu handicap județene, respectiv locale ale sectoarelor municipiului București.
 
-(3) Cuantumul sumelor acordate în condițiile alin. (1) se stabilește prin hotărâre a consiliului județean, respectiv local al sectorului municipiului București, și nu poate depăși cuantumul cheltuielilor efectuate pentru adulții cu handicap asistați în centrele rezidențiale publice.
+(3) Opinia adultului cu handicap grav sau accentuat se va lua în considerare la luarea deciziei referitoare la stabilirea asistentului personal profesionist.
 
-(4) Sumele necesare acoperirii cheltuielilor prevăzute la alin. (1), suportate de furnizorii de servicii sociale privați acreditați, se restituie acestora la cerere, de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, pe baza documentelor justificative, în termen de 15 zile de la data depunerii cererii.
+(4) Contractul de muncă al asistentului personal profesionist se încheie de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, sau de către furnizorii de servicii sociale privați, acreditați în condițiile legii.
 
-(5) Modalitatea de decontare a cheltuielilor prevăzute la alin. (1) se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
+(5) Monitorizarea și controlul activității de îngrijire și protecție a adulților cu handicap grav și accentuat de către asistentul personal profesionist se fac de direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.
+
+(6) Asistentul maternal care îngrijește copilul cu handicap grav sau accentuat până la vârsta majoratului poate opta să devină asistent personal profesionist.

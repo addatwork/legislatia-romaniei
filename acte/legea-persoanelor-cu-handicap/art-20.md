@@ -1,15 +1,19 @@
 ---
 articol: 20
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 5-a"]
+cale: ["Capitolul II", "Secțiunea a 3-a"]
 ---
 
 # Articolul 20
 
-Autoritățile administrației publice locale au obligația să ia următoarele măsuri specifice în vederea asigurării transportului în comun al persoanelor cu handicap:
+(1) În vederea asigurării accesului persoanelor cu handicap la obținerea unei locuințe, autoritățile publice au obligația să ia măsuri pentru introducerea unui criteriu de prioritate pentru închirierea, la nivelurile inferioare, a locuințelor care aparțin domeniului public al statului ori unităților administrativ-teritoriale ale acestuia.
 
-a) să achiziționeze mijloace de transport în comun adaptate;
+(2) Persoanele cu handicap grav beneficiază de următoarele drepturi:
 
-b) să adapteze mijloacele de transport în comun aflate în circulație în limitele tehnice posibile, conform reglementărilor în vigoare;
+a) acordarea unei camere de locuit, suplimentar față de normele minimale de locuit prevăzute de lege, pe baza contractelor de închiriere pentru locuințele care aparțin domeniului public sau privat al statului ori al unităților administrativ-teritoriale ale acestuia;
 
-c) să realizeze, în colaborare ori în parteneriat cu persoanele juridice, publice sau private, programe de transport al persoanelor cu handicap.
+b) stabilirea chiriei, în condițiile legii, pe baza contractelor de închiriere pentru suprafețele locative cu destinație de locuințe, deținute de stat sau de unitățile administrativ-teritoriale ale acestuia, la tariful minim prevăzut de lege.
+
+(3) Beneficiază de prevederile alin. (2) și familia sau reprezentantul legal pe perioada în care are în îngrijire un copil ori un adult cu handicap grav.
+
+(4) Beneficiază de prevederile alin. (2) lit. b) și adultul cu handicap accentuat.

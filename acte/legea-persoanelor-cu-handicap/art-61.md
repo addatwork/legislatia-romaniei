@@ -6,10 +6,18 @@ cale: ["Capitolul IV"]
 
 # Articolul 61
 
-(1) Clădirile de utilitate publică, căile de acces, clădirile de locuit construite din fonduri publice, mijloacele de transport în comun și stațiile acestora, taxiurile, vagoanele de transport feroviar pentru călători și peroanele principalelor stații, spațiile de parcare, străzile și drumurile publice, telefoanele publice, mediul informațional și comunicațional vor fi adaptate conform prevederilor legale în domeniu, astfel încât să permită accesul neîngrădit al persoanelor cu handicap.
+În vederea asigurării accesului persoanelor cu handicap la mediul fizic, informațional și comunicațional, autoritățile publice au obligația să ia următoarele măsuri specifice:
 
-(2) Clădirile de patrimoniu și cele istorice se vor adapta, cu respectarea caracteristicilor arhitectonice, conform prevederilor legale în domeniu.
+a) să promoveze și să implementeze conceptul Acces pentru toți, pentru a împiedica crearea de noi bariere și apariția unor noi surse de discriminare;
 
-(3) Costurile lucrărilor necesare pentru realizarea adaptărilor prevăzute la alin. (1) și (2) se suportă din bugetele autorităților administrației publice centrale sau locale și din sursele proprii ale persoanelor juridice cu capital privat, după caz.
+b) să sprijine cercetarea, dezvoltarea și producția de noi tehnologii de informare și comunicare și tehnologii asistive;
 
-(4) Autoritățile administrației publice locale au obligația să includă reprezentanți ai Autorității Naționale pentru Persoanele cu Handicap sau ai organizațiilor neguvernamentale ale persoanelor cu handicap în comisiile de recepție a lucrărilor de construcție ori de adaptare a obiectivelor prevăzute la alin. (1) și (2).
+c) să recomande și să susțină introducerea în pregătirea inițială a elevilor și studenților a unor cursuri referitoare la problematica handicapului și a nevoilor acestora, precum și la diversificarea modalităților de realizare a accesibilității;
+
+d) să faciliteze accesul persoanelor cu handicap la noile tehnologii;
+
+e) să asigure accesul la informațiile publice pentru persoanele cu handicap;
+
+f) să asigure interpreți autorizați ai limbajului mimico-gestual și ai limbajului specific persoanelor cu surdocecitate;
+
+g) să proiecteze și să deruleze, în colaborare sau în parteneriat cu persoanele juridice, publice ori private, programe de accesibilitate sau de conștientizare asupra importanței acesteia.

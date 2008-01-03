@@ -6,30 +6,8 @@ cale: ["Capitolul IV"]
 
 # Articolul 63
 
-(1) Pentru a facilita accesul neîngrădit al persoanelor cu handicap la transport și călătorie, până la 31 decembrie 2010, autoritățile administrației publice locale au obligația să ia măsuri pentru:
+(1) Autoritățile prevăzute de lege au obligația să elibereze autorizația de construcție pentru clădirile de utilitate publică numai în condițiile respectării prevederilor legale în domeniu, astfel încât să fie permis accesul neîngrădit al persoanelor cu handicap.
 
-a) adaptarea tuturor mijloacelor de transport în comun aflate în circulație;
+(2) Prevederile alin. (1) se aplică și pentru clădirile de locuit care se construiesc ori pentru care se realizează lucrări de consolidare, de reabilitare, de extindere și/sau de modernizare, cu finanțare din fonduri publice.
 
-b) adaptarea tuturor stațiilor mijloacelor de transport în comun conform prevederilor legale, inclusiv marcarea prin pavaj tactil a spațiilor de acces spre ușa de intrare în mijlocul de transport;
-
-c) montarea panourilor de afișaj corespunzătoare nevoilor persoanelor cu handicap vizual și auditiv în mijloacele de transport public;
-
-d) imprimarea cu caractere mari și în culori contrastante a rutelor și a indicativelor mijloacelor de transport în comun.
-
-(2) În termen de 6 luni de la data intrării în vigoare a prezentei legi, toți operatorii de taxi au obligația să asigure cel puțin o mașină adaptată transportului persoanelor cu handicap care utilizează fotoliul rulant.
-
-(3) Constituie discriminare refuzul conducătorului de taxi de a asigura transportul persoanei cu handicap și a dispozitivului de mers.
-
-(4) Până la data de 31 decembrie 2007, autoritățile administrației publice locale competente au obligația să ia măsuri pentru:
-
-a) adaptarea trecerilor de pietoni de pe străzile și drumurile publice conform prevederilor legale, inclusiv marcarea prin pavaj tactil;
-
-b) montarea sistemelor de semnalizare sonoră și vizuală la intersecțiile cu trafic intens.
-
-(5) Cainele ghid care însoțește persoana cu handicap grav are acces liber și gratuit în toate locurile publice și în mijloacele de transport.
-
-(6) Până la data de 31 decembrie 2010, administratorii infrastructurii feroviare și operatorii de transport feroviar au următoarele obligații:
-
-a) să adapteze cel puțin un vagon și stațiile principale de tren, pentru a permite accesul persoanelor cu handicap care utilizează fotoliul rulant;
-
-b) să marcheze prin pavaj tactil contrastant căile spre peroanele de îmbarcare, ghise sau alte utilități.
+(3) Adaptarea accesului în clădirile aflate în patrimoniul public sau privat al statului ori al unităților administrativ-teritoriale se face și în condițiile când nu se realizează lucrările prevăzute la alin. (2), la solicitarea persoanelor cu handicap grav, locatari ai acestora.

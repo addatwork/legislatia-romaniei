@@ -6,4 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 40
 
-Neîndeplinirea sau îndeplinirea necorespunzătoare de către asistentul personal a obligațiilor prevăzute de dispozițiile legale în sarcina lui, precum și a celor prevăzute în contractul individual de muncă atrage răspunderea disciplinară, civilă sau, după caz, penală a acestuia, în condițiile legii.
+(1) Autoritățile administrației publice locale au obligația să prevadă și să garanteze în bugetul local sumele necesare din care se suportă salarizarea, precum și celelalte drepturi cuvenite asistentului personal, potrivit legii.
+
+(2) Serviciul public de asistență socială dispune efectuarea de controale periodice asupra activității asistenților personali și prezintă semestrial un raport consiliului local.

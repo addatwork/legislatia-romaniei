@@ -6,6 +6,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 # Articolul 55
 
-(1) Personalul de specialitate care își desfășoară activitatea în centrele publice din mediul rural, de zi și rezidențiale pentru copiii și adulții cu handicap, beneficiază de decontarea cheltuielilor de transport dus-întors de la domiciliu, în condițiile legii.
+(1) Furnizorul de servicii sociale are obligația de a promova, facilita și asigura personalului programe de formare profesională, precum și programe de instruire specifică cu privire la problematica handicapului și legislația în domeniu.
 
-(2) Sumele necesare acordării drepturilor prevăzute la alin. (1) se asigură din bugetele proprii ale județelor, respectiv ale sectoarelor municipiului București, pe a căror rază teritorială funcționează centrul.
+(2) Personalul din cadrul centrelor prevăzute la art. 51 alin. (1) are obligația respectării standardelor specifice de calitate, precum și a prevederilor legale privind drepturile persoanelor cu handicap.
+
+(3) Nerespectarea prevederilor alin. (2) atrage, după caz, răspunderea disciplinară, contravențională sau penală, conform prevederilor legale.

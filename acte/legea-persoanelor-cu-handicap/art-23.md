@@ -1,21 +1,27 @@
 ---
 articol: 23
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 6-a"]
+cale: ["Capitolul II", "Secțiunea a 5-a"]
 ---
 
 # Articolul 23
 
-(1) Persoanele cu handicap beneficiază de protecție împotriva neglijării și abuzului, indiferent de locul unde acestea se află.
+(1) Persoanele cu handicap grav și accentuat beneficiază de gratuitate pe toate liniile la transportul urban cu mijloace de transport în comun de suprafață și cu metroul.
 
-(2) În cazul în care persoana cu handicap, indiferent de vârstă, este în imposibilitate totală sau parțială de a-și administra bunurile personale, aceasta beneficiază de protecție juridică sub forma curatelei sau tutelei și de asistență juridică.
+(2) Beneficiază de prevederile alin. (1) și următoarele persoane:
 
-(3) Odată cu preluarea tutelei, tutorele are obligația de a face un inventar al tuturor bunurilor mobile și imobile ale persoanei cu handicap și prezintă anual un raport de gestiune autorității tutelare din unitatea administrativ-teritorială în care persoana cu handicap are domiciliul sau reședința.
+a) însoțitorii persoanelor cu handicap grav, în prezența acestora;
 
-(4) În cazul în care persoana cu handicap nu are rude ori persoane care să accepte tutela, instanța judecătorească va putea numi ca tutore autoritatea administrației publice locale sau, după caz, persoana juridică privată care asigură protecția și îngrijirea persoanei cu handicap.
+b) însoțitorii copiilor cu handicap accentuat, în prezența acestora;
 
-(5) Monitorizarea respectării obligațiilor care revin tutorelui persoanei cu handicap este asigurată de autoritatea tutelară din unitatea administrativ-teritorială în a cărei rază își are domiciliul sau reședința persoana cu handicap.
+c) însoțitorii adulților cu handicap auditiv și mintal accentuat, în prezența acestora, pe baza anchetei sociale realizate de către asistentul social din cadrul compartimentului specializat al primăriei în a cărei rază teritorială își are domiciliul sau reședința persoana cu handicap;
 
-(6) Părintele, reprezentantul legal, tutorele, precum și organizația neguvernamentală al cărei membru este persoana cu handicap o poate asista pe aceasta în fața instanțelor judecătorești competente.
+d) asistenții personali ai persoanelor cu handicap grav;
 
-(7) Judecarea cauzelor care au ca obiect obținerea de către persoanele cu handicap a drepturilor prevăzute de prezenta lege se face cu celeritate.
+e) asistenții personali profesioniști ai persoanelor cu handicap grav sau accentuat.
+
+(3) Legitimația pentru transportul urban cu mijloace de transport în comun de suprafață este valabilă pe întregul teritoriu al țării, fiind recunoscută de toate regiile de transport local, și este eliberată de direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, costurile fiind suportate din bugetele județelor, respectiv ale sectoarelor municipiului București.
+
+(4) Sumele aferente dreptului prevăzut la alin. (1) și (2) se asigură din bugetele locale.
+
+(5) Modalitatea de acordare a gratuității și cuantumul acesteia se stabilesc prin hotărâre a consiliilor locale.

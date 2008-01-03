@@ -6,32 +6,14 @@ cale: ["Capitolul V"]
 
 # Articolul 74
 
-(1) Persoanele cu handicap au dreptul să li se creeze toate condițiile pentru a-și alege și exercita profesia, meseria sau ocupația, pentru a dobândi și menține un loc de muncă, precum și pentru a promova profesional.
+(1) În vederea asigurării evaluării, orientării, formării și reconversiei profesionale a persoanelor cu handicap, autoritățile publice au obligația să ia următoarele măsuri specifice:
 
-(2) În realizarea drepturilor prevăzute la alin. (1), autoritățile publice au obligația să ia următoarele măsuri specifice:
+a) să realizeze/diversifice/susțină financiar programe privind orientarea profesională a persoanelor cu handicap;
 
-a) să promoveze conceptul potrivit căruia persoana cu handicap încadrată în muncă reprezintă o valoare adăugată pentru societate și, în special, pentru comunitatea căreia aparține;
+b) să asigure pregătirea și formarea pentru ocupații necesare în domeniul handicapului;
 
-b) să promoveze un mediu de muncă deschis, inclusiv și accesibil persoanelor cu handicap;
+c) să coreleze pregătirea profesională a persoanelor cu handicap cu cerințele pieței muncii;
 
-c) să creeze condițiile și serviciile necesare pentru ca persoana cu handicap să poată alege forma de conversie/reconversie profesională și locul de muncă, în conformitate cu potențialul ei funcțional;
+d) să creeze cadrul necesar pentru accesul la evaluare și orientare profesională în orice meserie, în funcție de abilitățile persoanelor cu handicap.
 
-d) să înființeze și să susțină complexe de servicii, formate din unități protejate autorizate și locuințe protejate;
-
-e) să inițieze și să dezvolte forme de stimulare a angajatorilor, în vederea angajării și păstrării în muncă a persoanelor cu handicap;
-
-f) să acorde sprijin pentru organizarea unei piețe de desfacere pentru produsul muncii persoanei cu handicap;
-
-g) să diversifice și să susțină diferite servicii sociale, respectiv consiliere pentru persoana cu handicap și familia acesteia, informare pentru angajatori, angajare asistată și altele asemenea;
-
-h) să promoveze serviciile de mediere pe piața muncii a persoanelor cu handicap;
-
-i) să realizeze/actualizeze permanent baza de date, pentru evidențierea ofertei de muncă din rândul persoanelor cu handicap;
-
-j) să dezvolte colaborări cu mass-media, în vederea creșterii gradului de conștientizare/sensibilizare a comunității cu privire la potențialul, abilitățile și contribuția persoanelor cu handicap la piața muncii;
-
-k) să realizeze, în colaborare sau parteneriat cu persoanele juridice, publice ori private, programe și proiecte având ca obiectiv creșterea gradului de ocupare;
-
-l) să inițieze și să susțină campanii de sensibilizare și conștientizare a angajatorilor asupra abilităților persoanelor cu handicap;
-
-m) să inițieze programe specifice care stimulează creșterea participării pe piața muncii a forței de muncă din rândul grupurilor supuse riscului major de excluziune socială.
+(2) Evaluarea și orientarea profesională a adulților cu handicap se realizează de comisia de evaluare a persoanelor adulte cu handicap, în condițiile legii.

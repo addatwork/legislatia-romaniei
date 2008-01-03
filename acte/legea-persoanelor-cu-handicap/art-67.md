@@ -6,10 +6,12 @@ cale: ["Capitolul IV"]
 
 # Articolul 67
 
-Până la data de 31 decembrie 2007, proprietarii de spații hoteliere au următoarele obligații:
+(1) Până la data de 31 martie 2007, operatorii de telefonie au următoarele obligații:
 
-a) să adapteze cel puțin o cameră pentru găzduirea persoanei cu handicap care utilizează fotoliul rulant;
+a) să adapteze cel puțin o cabină la o baterie de telefoane publice în conformitate cu prevederile legale în vigoare;
 
-b) să marcheze prin pavaj sau covoare tactile intrarea, recepția și să dețină harta tactilă a clădirii;
+b) să furnizeze informații despre costurile serviciilor în forme accesibile persoanelor cu handicap.
 
-c) să monteze lifturi cu însemne tactile.
+(2) Operatorii de servicii bancare au obligația să pună la dispoziția persoanelor cu handicap, la solicitarea acestora, extrase de cont și alte informații în formate accesibile.
+
+(3) Angajații operatorilor de servicii bancare și poștale au obligația de a acorda asistență în completarea formularelor, la solicitarea persoanelor cu handicap.

@@ -6,18 +6,16 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 36
 
-(1) Pe perioada îngrijirii și protecției persoanei cu handicap grav, pe baza contractului individual de muncă, asistentul personal are următoarele drepturi:
+(1) Poate fi încadrată cu contract individual de muncă în funcția de asistent personal persoana care îndeplinește următoarele condiții:
 
-a) salariu de bază stabilit potrivit dispozițiilor legale privind salarizarea asistentului social cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi, precum și spor de vechime și alte sporuri aferente acordate în condițiile legii;
+a) are vârsta minimă de 18 ani împliniți;
 
-b) program de lucru care să nu depășească în medie 8 ore pe zi și 40 de ore pe săptămână;
+b) nu a fost condamnată pentru săvârșirea unei infracțiuni care ar face-o incompatibilă cu exercitarea ocupației de asistent personal;
 
-c) concediu anual de odihnă, potrivit dispozițiilor legale aplicabile personalului încadrat în instituții publice;
+c) are capacitate deplină de exercițiu;
 
-d) transport urban gratuit, în condițiile prevăzute la art. 21;
+d) are o stare de sănătate corespunzătoare, atestată de medicul de familie sau pe baza unui examen medical de specialitate;
 
-e) transport interurban, în condițiile prevăzute la art. 22.
+e) a absolvit cel puțin cursurile învățământului general obligatoriu, cu excepția rudelor și afinilor până la gradul al IV-lea inclusiv ale persoanei cu handicap grav, precum și cu excepția soțului sau soției, după caz; în situații excepționale, la propunerea asistentului social din cadrul aparatului propriu al consiliului local în a cărui rază teritorială își are domiciliul sau reședința persoana care urmează să îndeplinească funcția de asistent personal, Autoritatea Națională pentru Persoanele cu Handicap poate aproba derogarea de la îndeplinirea condițiilor de studii și în cazul altor persoane.
 
-(2) Pe perioada concediului de odihnă, angajatorul are obligația de a asigura persoanei cu handicap grav un înlocuitor al asistentului personal, inclusiv în cazul în care asistentul personal este rudă până la gradul al IV-lea inclusiv a acesteia.
-
-(3) În situația în care angajatorul nu poate asigura un înlocuitor al asistentului personal, persoanei cu handicap grav i se acordă o indemnizație echivalentă cu salariul net al asistentului personal sau găzduirea într-un centru de tip respiro.
+(2) Nu pot deține calitatea de asistent personal persoanele care beneficiază de concediu pentru creșterea copilului în vârstă de până la 2 ani sau, în cazul copilului cu handicap, de până la 7 ani.

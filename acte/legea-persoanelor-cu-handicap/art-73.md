@@ -6,14 +6,8 @@ cale: ["Capitolul V"]
 
 # Articolul 73
 
-(1) În vederea asigurării evaluării, orientării, formării și reconversiei profesionale a persoanelor cu handicap, autoritățile publice au obligația să ia următoarele măsuri specifice:
+(1) Beneficiază de orientare profesională, după caz, persoana cu handicap care este școlarizată și are vârsta corespunzătoare în vederea integrării profesionale, persoana care nu are un loc de muncă, cea care nu are experiență profesională sau cea care, deși încadrată în muncă, dorește reconversie profesională.
 
-a) să realizeze/diversifice/susțină financiar programe privind orientarea profesională a persoanelor cu handicap;
+(2) Persoana cu handicap sau, după caz, familia ori reprezentantul legal al acesteia este principalul factor de decizie cu privire la orientarea profesională.
 
-b) să asigure pregătirea și formarea pentru ocupații necesare în domeniul handicapului;
-
-c) să coreleze pregătirea profesională a persoanelor cu handicap cu cerințele pieței muncii;
-
-d) să creeze cadrul necesar pentru accesul la evaluare și orientare profesională în orice meserie, în funcție de abilitățile persoanelor cu handicap.
-
-(2) Evaluarea și orientarea profesională a adulților cu handicap se realizează de comisia de evaluare a persoanelor adulte cu handicap, în condițiile legii.
+(3) Formarea profesională a persoanelor cu handicap se organizează, conform legii, prin programe de inițiere, calificare, recalificare, perfecționare și specializare.

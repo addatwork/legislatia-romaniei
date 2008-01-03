@@ -1,35 +1,9 @@
 ---
 articol: 50
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 4-a"]
+cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
 # Articolul 50
 
-(1) Persoana cu handicap poate beneficia de servicii sociale acordate în centre de zi și centre rezidențiale de diferite tipuri, publice, public-private sau private.
-
-(2) Centrele de zi și centrele rezidențiale reprezintă locații în care serviciile sociale sunt acordate de personal calificat și care dispun de infrastructura adecvată furnizării acestora; centrele rezidențiale sunt locații în care persoana cu handicap este găzduită cel puțin 24 de ore.
-
-(3) În sensul prezentei legi, tipurile de centre rezidențiale pentru persoane cu handicap sunt:
-
-a) centre de îngrijire și asistență;
-
-b) centre de recuperare și reabilitare;
-
-c) centre de integrare prin terapie ocupațională;
-
-d) centre de pregătire pentru o viață independentă;
-
-e) centre respiro/centre de criză;
-
-f) centre de servicii comunitare și formare;
-
-g) locuințe protejate;
-
-h) altele.
-
-(4) Admiterea unei persoane cu handicap într-un centru rezidențial, cu excepția celor prevăzute la alin. (3) lit. e) și g), se face în cazul în care acesteia nu i se pot asigura protecția și îngrijirea la domiciliu sau în cadrul altor servicii din comunitate.
-
-(5) Centrele publice pentru persoane cu handicap se înființează și funcționează ca structuri cu sau fără personalitate juridică, în subordinea consiliilor județene, respectiv a consiliilor locale ale sectoarelor municipiului București, în structura direcțiilor generale de asistență socială și protecția copilului, cu avizul și sub îndrumarea metodologică a Autorității Naționale pentru Persoanele cu Handicap.
-
-(6) Centrele private pentru persoanele cu handicap se înființează și funcționează ca structuri cu personalitate juridică, cu avizul și sub îndrumarea metodologică a Autorității Naționale pentru Persoanele cu Handicap.
+Neîndeplinirea sau îndeplinirea necorespunzătoare de către asistentul personal profesionist a obligațiilor prevăzute de dispozițiile legale în sarcina acestuia, precum și a celor prevăzute în contractul individual de muncă atrage răspunderea disciplinară, civilă, ori, după caz, penală a asistentului personal profesionist, în condițiile legii.

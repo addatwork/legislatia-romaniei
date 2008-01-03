@@ -6,10 +6,12 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 32
 
-(1) Autoritățile administrației publice locale au obligația de a organiza, administra și finanța servicii sociale destinate persoanelor cu handicap, în condițiile legii.
+(1) Persoanele cu handicap beneficiază de servicii sociale acordate:
 
-(2) Autoritățile administrației publice locale pot contracta servicii sociale cu furnizori de servicii sociale de drept privat, acreditați, în condițiile legii.
+a) la domiciliu;
 
-(3) Costul serviciului social contractat nu poate depăși costul avut de serviciul respectiv la data contractării sau costul mediu al funcționării serviciului la data înființării, în cazul unui serviciu nou.
+b) în comunitate;
 
-(4) Modalitatea de contractare va fi stabilită prin normele metodologice de aplicare a prevederilor prezentei legi.
+c) în centre de zi și centre rezidențiale, publice sau private.
+
+(2) Serviciile sociale destinate persoanelor cu handicap sunt proiectate și adaptate conform nevoilor individuale ale persoanei.

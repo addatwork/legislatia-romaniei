@@ -6,50 +6,10 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 # Articolul 57
 
-(1) Copiii cu handicap, inclusiv copiii cu handicap de tip HIV/SIDA, beneficiază de alocație de stat în condițiile și în cuantumul prevăzut de lege, majorat cu 100%.
+(1) Dreptul la asistență socială sub formă de prestații sociale se acordă la cerere sau din oficiu, după caz, pe baza actelor doveditoare, în condițiile prevăzute de lege.
 
-(2) Copiii cu handicap de tip HIV/SIDA beneficiază de o alocație lunară de hrană, calculată pe baza alocației zilnice de hrană stabilite pentru consumurile colective din unitățile sanitare publice.
+(2) Cererea pentru plata prestațiilor sociale se înregistrează la autoritatea administrației publice locale competente în a cărei rază teritorială își are domiciliul sau reședința persoana cu handicap.
 
-(3) Adultul cu handicap vizual grav primește pentru plata însoțitorului o indemnizație echivalentă cu salariul net al asistentului social debutant cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi.
+(3) Cererea și actele doveditoare pot fi depuse în condițiile prevăzute la art. 31 alin. (3).
 
-(4) Adultul cu handicap beneficiază, în condițiile prezentei legi, de următoarele prestații sociale:
-
-a) indemnizație lunară, indiferent de venituri:
-
-1. în cuantum de 179 lei, pentru adultul cu handicap grav;
-
-2. în cuantum de 147 lei, pentru adultul cu handicap accentuat;
-
-b) buget personal complementar lunar, indiferent de venituri:
-
-1. în cuantum de 80 lei, pentru adultul cu handicap grav;
-
-2. în cuantum de 60 lei, pentru adultul cu handicap accentuat;
-
-3. în cuantum de 30 lei, pentru adultul cu handicap mediu.
-
-(5) Beneficiază de prestația socială prevăzută la alin.(4) lit. b) și familia sau reprezentantul legal al copilului cu handicap grav, accentuat ori mediu pe perioada în care îl are în îngrijire, supraveghere și întreținere.
-
-(6) Nu pot beneficia de prevederile alin. (4):
-
-a) adulții cu handicap îngrijiți și protejați în centre rezidențiale publice, cu excepția centrului de tip respiro;
-
-b) persoanele cu handicap care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției;
-
-c) adulții cu handicap grav sau accentuat care realizează venituri, aflați în îngrijirea și protecția asistentului personal profesionist.
-
-(7) Nu pot beneficia de prevederile alin. (4) lit. a) adulții cu handicap grav sau accentuat care nu realizează venituri, aflați în îngrijirea și protecția asistentului personal profesionist.
-
-(8) Nu pot beneficia de dreptul prevăzut la alin. (1) copiii cu handicap care se află în internate sau centre de plasament aferente unităților ori instituțiilor de învățământ special sau în alte tipuri de instituții publice cu caracter social, cu excepția centrului de tip respiro, în care se asigură întreținere completă din partea autorității administrației publice.
-
-(9) De dreptul prevăzut la alin. (2) poate beneficia copilul bolnav de SIDA numai pe perioada în care este îngrijit în familie.
-
-(10) Sumele aferente drepturilor prevăzute la alin. (1)-(5) și a cheltuielilor de administrare se vor asigura prin bugetele proprii ale județelor/sectoarelor municipiului București din transferuri de la bugetul de stat către bugetele locale, prevăzute cu aceasta destinație în bugetul Ministerului Muncii, Solidarității Sociale și Familiei.
-
-(10^1) Plata drepturilor prevăzute la alin. (1)-(5) se realizează prin direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.
-
-(10^2) Bugetul personal complementar prevăzut la alin. (4) lit. b) nu este luat în calcul la stabilirea altor drepturi și obligații.
-
-(11) Cuantumul drepturilor se actualizează anual cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
-
-(12) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigura și se plătesc de către Ministerul Muncii, Solidarității Sociale și Familiei prin direcțiile de muncă, solidaritate socială și familie județene, respectiv a municipiului București.
+(4) Plata prestației sociale se face începând cu luna următoare depunerii cererii și încetează cu luna următoare încetării dreptului la prestația socială respectivă.

@@ -1,19 +1,13 @@
 ---
 articol: 44
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 3-a"]
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
 # Articolul 44
 
-(1) Adultul cu handicap grav sau accentuat care nu dispune de spațiu de locuit, nu realizează venituri ori realizează venituri de până la nivelul salariului mediu pe economie poate beneficia de îngrijirea și protecția unui asistent personal profesionist.
+Autoritățile administrației publice locale prevăzute la alin. (2) au obligația:
 
-(2) Îngrijirea și protecția adulților cu handicap grav sau accentuat de către asistentul personal profesionist se fac pe baza deciziei comisiilor de evaluare a persoanelor adulte cu handicap județene, respectiv locale ale sectoarelor municipiului București.
+a) de a angaja și salariza asistentul personal al persoanei cu handicap grav, în condițiile legii;
 
-(3) Opinia adultului cu handicap grav sau accentuat se va lua în considerare la luarea deciziei referitoare la stabilirea asistentului personal profesionist.
-
-(4) Contractul de muncă al asistentului personal profesionist se încheie de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, sau de către furnizorii de servicii sociale privați, acreditați în condițiile legii.
-
-(5) Monitorizarea și controlul activității de îngrijire și protecție a adulților cu handicap grav și accentuat de către asistentul personal profesionist se fac de direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.
-
-(6) Asistentul maternal care îngrijește copilul cu handicap grav sau accentuat până la vârsta majoratului poate opta să devină asistent personal profesionist.
+b) de a asigura și garanta plata indemnizației lunare, în cazul în care persoana cu handicap grav sau reprezentantul ei legal a optat pentru aceasta.

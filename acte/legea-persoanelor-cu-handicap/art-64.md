@@ -6,12 +6,30 @@ cale: ["Capitolul IV"]
 
 # Articolul 64
 
-(1) În spațiile de parcare de pe lângă clădirile de utilitate publică, precum și în cele organizate vor fi adaptate, rezervate și semnalizate prin semn internațional cel puțin 4% din numărul total al locurilor de parcare, dar nu mai puțin de două locuri, pentru parcarea gratuită a mijloacelor de transport pentru persoane cu handicap.
+(1) Pentru a facilita accesul neîngrădit al persoanelor cu handicap la transport și călătorie, până la 31 decembrie 2010, autoritățile administrației publice locale au obligația să ia măsuri pentru:
 
-(2) Persoanele cu handicap sau reprezentanții legali ai acestora, la cerere, pot beneficia de un card-legitimație pentru locurile gratuite de parcare. Autovehiculul care transportă o persoană cu handicap posesoare de card-legitimație beneficiază de parcare gratuită.
+a) adaptarea tuturor mijloacelor de transport în comun aflate în circulație;
 
-(3) Modelul cardului-legitimație va fi stabilit în normele metodologice de aplicare a prevederilor prezentei legi. Eliberarea cardurilor se face de către autoritățile administrației publice locale.
+b) adaptarea tuturor stațiilor mijloacelor de transport în comun conform prevederilor legale, inclusiv marcarea prin pavaj tactil a spațiilor de acces spre ușa de intrare în mijlocul de transport;
 
-(4) Costurile aferente dreptului prevăzut la alin. (2) se suportă din bugetele locale.
+c) montarea panourilor de afișaj corespunzătoare nevoilor persoanelor cu handicap vizual și auditiv în mijloacele de transport public;
 
-(5) În spațiile de parcare ale domeniului public și cât mai aproape de domiciliu administratorul acestora repartizează locuri de parcare gratuită persoanelor cu handicap care au solicitat și au nevoie de astfel de parcare.
+d) imprimarea cu caractere mari și în culori contrastante a rutelor și a indicativelor mijloacelor de transport în comun.
+
+(2) În termen de 6 luni de la data intrării în vigoare a prezentei legi, toți operatorii de taxi au obligația să asigure cel puțin o mașină adaptată transportului persoanelor cu handicap care utilizează fotoliul rulant.
+
+(3) Constituie discriminare refuzul conducătorului de taxi de a asigura transportul persoanei cu handicap și a dispozitivului de mers.
+
+(4) Până la data de 31 decembrie 2007, autoritățile administrației publice locale competente au obligația să ia măsuri pentru:
+
+a) adaptarea trecerilor de pietoni de pe străzile și drumurile publice conform prevederilor legale, inclusiv marcarea prin pavaj tactil;
+
+b) montarea sistemelor de semnalizare sonoră și vizuală la intersecțiile cu trafic intens.
+
+(5) Câinele-ghid care însoțește persoana cu handicap grav are acces liber și gratuit în toate locurile publice și în mijloacele de transport.
+
+(6) Până la data de 31 decembrie 2010, administratorii infrastructurii feroviare și operatorii de transport feroviar au următoarele obligații:
+
+a) să adapteze cel puțin un vagon și stațiile principale de tren, pentru a permite accesul persoanelor cu handicap care utilizează fotoliul rulant;
+
+b) să marcheze prin pavaj tactil contrastant căile spre peroanele de îmbarcare, ghișee sau alte utilități.

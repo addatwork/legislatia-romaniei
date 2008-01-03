@@ -6,22 +6,12 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 46
 
-(1) Pe perioada îngrijirii și protecției adulților cu handicap grav sau accentuat, asistentul personal profesionist beneficiază de următoarele drepturi:
+(1) Pentru fiecare adult cu handicap grav sau accentuat aflat în îngrijirea și protecția asistentului personal profesionist se acordă sumele necesare acoperirii cheltuielilor lunare de hrană, echipament, cazarmament, materiale igienico-sanitare, precum și sumele aferente acoperirii cheltuielilor de locuit.
 
-a) salariul de bază stabilit potrivit dispozițiilor legale privind salarizarea asistentului social cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi, precum și spor de vechime și alte sporuri aferente acordate în condițiile legii;
+(2) Sumele prevăzute la alin. (1) se suportă din bugetul propriu al județului, respectiv al sectorului municipiului București, pe a cărui rază teritorială își are domiciliul sau reședința asistentul personal profesionist.
 
-b) un spor de 15% calculat la salariul de bază, pentru suprasolicitare neuropsihică și condiții de muncă deosebite în care își desfășoară activitatea;
+(3) Cuantumul sumelor acordate în condițiile alin. (1) se stabilește prin hotărâre a consiliului județean, respectiv local al sectorului municipiului București, și nu poate depăși cuantumul cheltuielilor efectuate pentru adulții cu handicap asistați în centrele rezidențiale publice.
 
-c) un spor de 15% calculat la salariul de bază, pe perioada în care are în îngrijire și protecție cel puțin două persoane adulte cu handicap grav sau accentuat;
+(4) Sumele necesare acoperirii cheltuielilor prevăzute la alin. (1), suportate de furnizorii de servicii sociale privați acreditați, se restituie acestora la cerere, de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, pe baza documentelor justificative, în termen de 15 zile de la data depunerii cererii.
 
-d) un spor de 25% calculat la salariul de bază, pe perioada în care are în îngrijire și protecție o persoană adultă cu handicap grav sau accentuat, infectat cu HIV ori bolnav de SIDA.
-
-(2) Asistentul personal profesionist beneficiază și de alte drepturi, după cum urmează:
-
-a) consiliere și sprijin din partea specialiștilor de la direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, ori a furnizorilor de servicii sociale, în vederea îndeplinirii obligațiilor ce îi revin cu privire la îngrijirea și protecția persoanei adulte cu handicap grav sau accentuat;
-
-b) decontarea cheltuielilor de transport interurban, cazare și masă, în cazul în care deplasarea se face în interesul adultului cu handicap grav sau accentuat, în condițiile stabilite pentru personalul din sectorul bugetar;
-
-c) transport urban gratuit, în condițiile prevăzute la art. 21.
-
-(3) Pe perioada concediului de odihnă, angajatorul are obligația de a asigura persoanei cu handicap grav sau accentuat un înlocuitor al asistentului personal profesionist ori găzduirea într-un centru de tip respiro.
+(5) Modalitatea de decontare a cheltuielilor prevăzute la alin. (1) se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.

@@ -1,11 +1,21 @@
 ---
 articol: 25
 titlu: ""
-cale: ["Capitolul II", "Secțiunea a 7-a"]
+cale: ["Capitolul II", "Secțiunea a 6-a"]
 ---
 
 # Articolul 25
 
-(1) Persoanele adulte cu handicap grav și accentuat pot beneficia de credit a cărui dobândă se suportă din bugetul de stat, prin bugetul Autorității Naționale pentru Persoanele cu Handicap, pentru achiziționarea unui singur mijloc de transport și pentru adaptarea unei locuințe conform nevoilor individuale de acces, cu condiția plății la scadență a ratelor creditului.
+(1) Persoanele cu handicap beneficiază de protecție împotriva neglijării și abuzului, indiferent de locul unde acestea se află.
 
-(2) Beneficiază de prevederile alin. (1) și familia sau persoana care are în îngrijire cel puțin un copil cu handicap grav ori accentuat.
+(2) În cazul în care persoana cu handicap, indiferent de vârstă, este în imposibilitate totală sau parțială de a-și administra bunurile personale, aceasta beneficiază de protecție juridică sub forma curatelei sau tutelei și de asistență juridică.
+
+(3) Odată cu preluarea tutelei, tutorele are obligația de a face un inventar al tuturor bunurilor mobile și imobile ale persoanei cu handicap și prezintă anual un raport de gestiune autorității tutelare din unitatea administrativ-teritorială în care persoana cu handicap are domiciliul sau reședința.
+
+(4) În cazul în care persoana cu handicap nu are rude ori persoane care să accepte tutela, instanța judecătorească va putea numi ca tutore autoritatea administrației publice locale sau, după caz, persoana juridică privată care asigură protecția și îngrijirea persoanei cu handicap.
+
+(5) Monitorizarea respectării obligațiilor care revin tutorelui persoanei cu handicap este asigurată de autoritatea tutelară din unitatea administrativ-teritorială în a cărei rază își are domiciliul sau reședința persoana cu handicap.
+
+(6) Părintele, reprezentantul legal, tutorele, precum și organizația neguvernamentală al cărei membru este persoana cu handicap o poate asista pe aceasta în fața instanțelor judecătorești competente.
+
+(7) Judecarea cauzelor care au ca obiect obținerea de către persoanele cu handicap a drepturilor prevăzute de prezenta lege se face cu celeritate.

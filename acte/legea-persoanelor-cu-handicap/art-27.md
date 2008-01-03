@@ -6,4 +6,6 @@ cale: ["Capitolul II", "Secțiunea a 7-a"]
 
 # Articolul 27
 
-Persoanele cu handicap, deținătoare de autoturisme adaptate handicapului, precum și persoanele care le au în îngrijire beneficiază de scutire de la plata tarifului de utilizare a rețelelor de drumuri naționale, prevăzut în Ordonanța Guvernului nr. 15/2002 privind introducerea unor tarife de utilizare a infrastructurii de transport rutier, aprobată cu modificări și completări prin Legea nr. 424/2002, cu modificările și completările ulterioare.
+(1) Persoanele adulte cu handicap grav și accentuat pot beneficia de credit a cărui dobândă se suportă din bugetul de stat, prin bugetul Autorității Naționale pentru Persoanele cu Handicap, pentru achiziționarea unui singur mijloc de transport și pentru adaptarea unei locuințe conform nevoilor individuale de acces, cu condiția plății la scadență a ratelor creditului.
+
+(2) Beneficiază de prevederile alin. (1) și familia sau persoana care are în îngrijire cel puțin un copil cu handicap grav ori accentuat.
