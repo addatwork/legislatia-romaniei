@@ -10,4 +10,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (2) Ordonatorii principali de credite ai bugetului de stat sau ai altor bugete, în bugetele cărora sunt prevăzute transferuri către bugetele locale, transmit autorităților administrației publice locale sumele aferente, în termen de 10 zile de la primirea limitelor de cheltuieli aprobate de Guvern, în vederea cuprinderii acestora în proiectele de buget.
 
-(3) Repartizarea pe unități administrativ-teritoriale a limitelor sumelor defalcate din unele venituri ale bugetului de stat destinate echilibrarii bugetelor locale se realizează în condițiile prevederilor art. 33.
+(3) Repartizarea pe unități administrativ-teritoriale a limitelor sumelor defalcate din unele venituri ale bugetului de stat destinate echilibrării bugetelor locale se realizează în condițiile prevederilor art. 33, utilizând indicatori stabiliți la finele anului anterior anului de calcul.

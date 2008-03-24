@@ -10,7 +10,7 @@ cale: ["Capitolul IX"]
 
 a) art. 61, care intra în vigoare la 3 zile de la data publicării în Monitorul Oficial al României, Partea I, a prezentei legi;
 
-b) art. 33 alin. (4) lit. f) și g), art. 74 și 75, care intră în vigoare la data de 1 ianuarie 2008;
+b) art. 33 alin. (4) lit. f) și g) intră în vigoare la data de 1 ianuarie 2008, iar art. 74 și 75, la data intrării în vigoare a legii speciale prevăzute la art. 85.
 
 c) art. 26 alin. (7), art. 33 alin. (8) și art. 41, care intra în vigoare la data de 1 ianuarie 2008, în vederea fundamentării proiecției bugetare pentru anul 2009.
 

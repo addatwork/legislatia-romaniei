@@ -86,7 +86,7 @@ cale: ["Capitolul I"]
 
 39. instituții publice locale - denumirea generică, incluzând comunele, orașele, municipiile, sectoarele municipiului București, județele, municipiul București, instituțiile și serviciile publice din subordinea acestora, cu personalitate juridică, indiferent de modul de finanțare a activității acestora;
 
-40. împrumut - obligația generata de încheierea unui contract între o instituție publică, în calitate de împrumutat, și o persoană fizică sau juridică creditoare de a plăti la termenele menționate în contract rata de capital, împreună cu dobânda și cu alte costuri aferente;
+40. finanțări rambursabile - obligații ale instituțiilor publice locale provenite din finanțări angajate prin instrumentele datoriei publice locale, pe baze contractuale sau garantate de către autoritățile administrației publice locale, conform dispozițiilor prezentei legi și ale Ordonanței de urgență a Guvernului nr. 64/2007 privind datoria publică, cu modificările și completările ulterioare.
 
 41. lichidarea cheltuielilor - faza din procesul execuției bugetare, în care se verifică existența angajamentelor, se determină sau se verifică realitatea sumei datorate, se verifică condițiile de exigibilitate a angajamentului, pe baza documentelor justificative care să ateste operațiunile respective;
 
