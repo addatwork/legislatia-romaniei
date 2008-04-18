@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 1
 
-(1) Societățile comerciale, societățile/ companiile naționale, regiile autonome, institutele naționale de cercetare-dezvoltare, societățile cooperatiste și celelalte persoane juridice au obligația să organizeze și să conducă contabilitatea proprie, respectiv contabilitatea financiară, potrivit prezentei legi, și contabilitatea de gestiune adaptată la specificul activității.
+(1) Societățile comerciale, societățile/companiile naționale, regiile autonome, institutele naționale de cercetare-dezvoltare, societățile cooperatiste și celelalte persoane juridice au obligația să organizeze și să conducă contabilitatea proprie, respectiv contabilitatea financiară, potrivit prezentei legi, și contabilitatea de gestiune adaptată la specificul activității.
 
 (2) Instituțiile publice, asociațiile și celelalte persoane juridice cu și fără scop patrimonial, precum și persoanele fizice care desfășoară activități producătoare de venituri au, de asemenea, obligația să organizeze și să conducă contabilitatea proprie, respectiv contabilitatea financiară și, după caz, contabilitatea de gestiune.
 

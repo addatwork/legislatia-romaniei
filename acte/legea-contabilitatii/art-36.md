@@ -17,5 +17,3 @@ cale: ["Capitolul V"]
 (5) Contabilitatea Trezoreriei Statului se organizează în cadrul Ministerului Finanțelor Publice și al unităților sale subordonate și cuprinde operațiunile privind execuția de casă a bugetului de stat, bugetului asigurărilor sociale de stat, bugetului Fondului național unic de asigurări sociale de sănătate, bugetului asigurărilor pentru șomaj și bugetelor locale, gestiunea datoriei publice interne și externe, precum și alte operațiuni financiare efectuate în contul organelor administrației publice centrale și locale.
 
 (6) Organizarea și conducerea contabilității Trezoreriei Statului se efectuează potrivit normelor emise de Ministerul Finanțelor Publice.
-
-(7) Abrogat.

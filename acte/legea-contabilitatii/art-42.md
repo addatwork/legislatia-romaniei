@@ -12,7 +12,7 @@ cale: ["Capitolul VI"]
 
 (3) Guvernul, la propunerea Ministerului Finanțelor Publice, poate modifica nivelul amenzilor prevăzute la alin. (1) în funcție de rata inflației.
 
-(4) Constatarea contravențiilor și aplicarea amenzilor se fac de persoanele cu atribuții de inspecție fiscală și de către comisarii Gărzii Financiare, precum și de alte persoane împuternicite din cadrul Ministerului Economiei și Finanțelor, stabilite prin ordin al ministrului economiei și finanțelor.
+(4) Constatarea contravențiilor și aplicarea amenzilor se fac de persoanele cu atribuții de inspecție fiscală și de comisarii Gărzii Financiare, precum și de personalul altor direcții din cadrul Ministerului Economiei și Finanțelor, stabilit prin ordin al ministrului economiei și finanțelor.
 
 (4^1) Constatarea contravențiilor și aplicarea amenzilor în cazul asociațiilor de proprietari se fac de persoanele cu atribuții de control din cadrul consiliilor locale ale municipiilor, orașelor, comunelor și ale sectoarelor municipiului București și de alte persoane anume împuternicite de consiliile județene, respectiv de Consiliul General al Municipiului București.
 
