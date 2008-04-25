@@ -1,0 +1,11 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 6
+
+(1) Orice activitate economică desfășurată permanent, ocazional sau temporar în România de către persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale trebuie să fie înregistrată și autorizată, în condițiile prezentei ordonanțe de urgență.
+
+(2) Autorizarea funcționării, în condițiile prezentei ordonanțe de urgență, nu exonerează persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale de obligația de a obține, înainte de începerea activității, autorizațiile, avizele, licențele și altele asemenea, prevăzute în legi speciale, pentru desfășurarea anumitor activități economice.

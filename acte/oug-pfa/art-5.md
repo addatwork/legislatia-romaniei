@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 5
+
+Persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale trebuie să aibă un sediu profesional pe teritoriul României, în condițiile prevăzute de lege.

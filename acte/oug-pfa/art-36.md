@@ -1,0 +1,9 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 36
+
+Acolo unde prezenta ordonanță de urgență nu dispune, prevederile Legii nr. 26/1990, republicată, cu modificările și completările ulterioare, precum și cele ale Legii nr. 359/2004, cu modificările și completările ulterioare, se vor aplica corespunzător, în măsura în care nu contravin dispozițiilor prezentei ordonanțe de urgență.

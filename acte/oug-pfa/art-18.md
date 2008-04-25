@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 18
+
+PFA este asigurată în sistemul public de pensii și alte drepturi de asigurări sociale și are dreptul de a fi asigurată în sistemul asigurărilor sociale de sănătate și al asigurărilor pentru șomaj, în condițiile prevăzute de lege.

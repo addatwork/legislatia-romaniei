@@ -1,0 +1,15 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 4
+
+Persoanele fizice prevăzute la art. 3 alin. (1) pot desfășura activitățile economice după cum urmează:
+
+a) individual și independent, ca persoane fizice autorizate;
+
+b) ca întreprinzători titulari ai unei întreprinderi individuale;
+
+c) ca membri ai unei întreprinderi familiale.
