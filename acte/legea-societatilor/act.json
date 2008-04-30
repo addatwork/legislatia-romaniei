@@ -1,16 +1,16 @@
 {
   "cod": "legea-societatilor",
   "titlu": "Legea societăților (Legea nr. 31/1990)",
-  "in_vigoare_din": "2007-06-29",
+  "in_vigoare_din": "2008-04-30",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 82/2007",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 446 din 29 iunie 2007",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/83261"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 52/2008",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 333 din 30 aprilie 2008",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/91941"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/83293",
-  "articole": 367,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/92050",
+  "articole": 391,
   "cuprins": [
     {
       "nivel": 0,
@@ -173,6 +173,21 @@
       "denumire": "Fuziunea și divizarea societăților"
     },
     {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Fuziunea transfrontalieră"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Domeniul de aplicare. Competența jurisdicțională"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Etape. Efecte. Nulitate"
+    },
+    {
       "nivel": 0,
       "eticheta": "Titlul VII",
       "denumire": "Lichidarea societăților comerciale"
@@ -191,6 +206,11 @@
       "nivel": 1,
       "eticheta": "Capitolul III",
       "denumire": "Lichidarea societăților pe acțiuni și în comandită pe acțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VII^1",
+      "denumire": "Societatea europeană"
     },
     {
       "nivel": 0,
