@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 9 - Acțiunile împotriva ordonanțelor Guvernului
 
-(1) Persoana vătămată într-un drept al său ori într-un interes legitim prin ordonanțe sau dispoziții din ordonanțe introduce acțiune la instanța de contencios administrativ, însoțită de excepția de neconstituționalitate.
+(1) Persoana vătămată într-un drept al său ori într-un interes legitim prin ordonanțe sau dispoziții din ordonanțe poate introduce acțiune la instanța de contencios administrativ, însoțită de excepția de neconstituționalitate, în măsura în care obiectul principal nu este constatarea neconstituționalității ordonanței sau a dispoziției din ordonanță.
 
 (2) Instanța de contencios administrativ, dacă apreciază că excepția îndeplinește condițiile prevăzute de art. 29 alin. (1) și (3) din Legea nr. 47/1992 privind organizarea și funcționarea Curții Constituționale, republicată, sesizează, prin încheiere motivată, Curtea Constituțională și suspendă soluționarea cauzei pe fond.
 
@@ -15,5 +15,3 @@ cale: ["Capitolul II"]
 (4) În situația în care decizia de declarare a neconstituționalității este urmarea unei excepții ridicate în altă cauză, acțiunea poate fi introdusă direct la instanța de contencios administrativ competentă, în limitele unui termen de decădere de un an, calculat de la data publicării deciziei Curții Constituționale în Monitorul Oficial al României, Partea I.
 
 (5) Acțiunea prevăzută de prezentul articol poate avea ca obiect acordarea de despăgubiri pentru prejudiciile cauzate prin ordonanțe ale Guvernului, anularea actelor administrative emise în baza acestora, precum și, după caz, obligarea unei autorități publice la emiterea unui act administrativ sau la realizarea unei anumite operațiuni administrative.
-
-> Textul este neconstituțional în măsura în care permite ca acțiunea să aibă ca obiect principal constatarea neconstituționalității unei ordonanțe: Decizia Curții Constituționale nr. 660/2007 (Monitorul Oficial nr. 525 din 2 august 2007).
