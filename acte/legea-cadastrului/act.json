@@ -1,10 +1,14 @@
 {
   "cod": "legea-cadastrului",
   "titlu": "Legea cadastrului (Legea nr. 7/1996)",
-  "in_vigoare_din": "2006-03-03",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2008-06-05",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 201 din 3 martie 2006",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 467/2008",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 422 din 5 iunie 2008",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/93676"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/69491",
   "articole": 69,
   "cuprins": [

@@ -17,3 +17,5 @@ cale: ["Titlul II", "Capitolul II"]
 (5) Înscrierea făcută în temeiul acestei hotărâri judecătorești își produce efectele de la înregistrarea cererii de înscriere la biroul teritorial.
 
 (6) În cazul respingerii plângerii prin hotărâre judecătorească definitivă și irevocabilă, notările făcute se radiază din oficiu.
+
+> Alin. (2) teza a doua este neconstituțional în măsura în care nu permite accesul direct al contestatorului și la instanța competentă: Decizia Curții Constituționale nr. 467/2008 (Monitorul Oficial nr. 422 din 5 iunie 2008).
