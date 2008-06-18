@@ -1,16 +1,12 @@
 {
   "cod": "legea-contabilitatii",
   "titlu": "Legea contabilității (Legea nr. 82/1991)",
-  "in_vigoare_din": "2008-04-18",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 48 din 14 ianuarie 2005",
-  "act_modificator": {
-    "titlu": "Legea nr. 86/2008",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 292 din 15 aprilie 2008",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/91344"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/91418",
-  "articole": 52,
+  "in_vigoare_din": "2008-06-18",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 454 din 18 iunie 2008",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/94309",
+  "articole": 49,
   "cuprins": [
     {
       "nivel": 0,
@@ -30,12 +26,12 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul IV",
-      "denumire": "Situații financiare anuale"
+      "denumire": "Situații financiare"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul V",
-      "denumire": "Contabilitatea trezoreriei statului și a instituțiilor publice"
+      "denumire": "Contabilitatea Trezoreriei Statului și a instituțiilor publice"
     },
     {
       "nivel": 0,

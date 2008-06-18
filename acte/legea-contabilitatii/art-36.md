@@ -1,19 +1,29 @@
 ---
 articol: 36
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 36
 
-(1) Contabilitatea Trezoreriei Statului se organizează și funcționează pe principiul execuției de casă și asigură înregistrarea operațiunilor de încasări și plăți în conturi de venituri și cheltuieli deschise pe bugete, ordonatori de credite și subdiviziunile clasificației bugetare stabilite de Ministerul Finanțelor Publice.
+(1) Termenele pentru întocmirea situațiilor financiare anuale sunt următoarele:
 
-(2) În contabilitatea Trezoreriei Statului se deschid, pe seama ordonatorilor de credite, conturi distincte pentru creditele deschise și repartizate și pentru cheltuielile efectuate din bugetul de stat, bugetul asigurărilor sociale de stat, bugetul Fondului național unic de asigurări sociale de sănătate, bugetul asigurărilor pentru șomaj, bugetele locale, precum și conturi de disponibilități din care se pot efectua plăți.
+a) pentru societățile comerciale, societățile/companiile naționale, regiile autonome, institutele naționale de cercetare-dezvoltare, 150 de zile de la încheierea exercițiului financiar;
 
-(3) Contabilitatea Trezoreriei Statului asigură informații cu privire la derularea execuției bugetare în condiții de echilibru financiar, aprobată anual prin lege pentru fiecare buget, precum și în limita disponibilităților aflate în conturi.
+b) pentru celelalte persoane prevăzute la art. 1, 120 de zile de la încheierea exercițiului financiar.
 
-(4) În contabilitatea Trezoreriei Statului se reflectă, în conturi distincte, împrumuturile de stat interne și externe primite pentru finanțarea deficitelor bugetare, precum și pentru alte acțiuni prevăzute de lege, plasamentele financiare efectuate din contul curent general al Trezoreriei Statului, precum și depozitele atrase de la instituțiile financiare și de la persoane fizice.
+(2) Termenele pentru depunerea situațiilor financiare anuale la unitățile teritoriale ale Ministerului Economiei și Finanțelor sunt:
 
-(5) Contabilitatea Trezoreriei Statului se organizează în cadrul Ministerului Finanțelor Publice și al unităților sale subordonate și cuprinde operațiunile privind execuția de casă a bugetului de stat, bugetului asigurărilor sociale de stat, bugetului Fondului național unic de asigurări sociale de sănătate, bugetului asigurărilor pentru șomaj și bugetelor locale, gestiunea datoriei publice interne și externe, precum și alte operațiuni financiare efectuate în contul organelor administrației publice centrale și locale.
+a) 150 de zile de la încheierea exercițiului financiar, pentru persoanele prevăzute la alin. (1) lit. a), cu excepția societăților comerciale;
 
-(6) Organizarea și conducerea contabilității Trezoreriei Statului se efectuează potrivit normelor emise de Ministerul Finanțelor Publice.
+b) 120 de zile de la încheierea exercițiului financiar, pentru persoanele prevăzute la alin. (1) lit. b).
+
+(3) Persoanele care de la constituire nu au desfășurat activitate, cu excepția societăților comerciale, precum și cele aflate în lichidare, potrivit legii, vor depune o declarație în acest sens, în termen de 60 de zile de la încheierea exercițiului financiar, la unitățile teritoriale ale Ministerului Economiei și Finanțelor.
+
+(4) Instituțiile publice și celelalte persoane juridice, ai căror conducători au calitatea de ordonator de credite, depun un exemplar din situațiile financiare trimestriale și anuale la organul ierarhic superior, la termenele stabilite de acesta.
+
+(5) Autoritățile publice, ministerele și celelalte organe de specialitate ale administrației publice centrale, instituțiile publice finanțate integral din venituri proprii, ai căror conducători au calitatea de ordonator principal de credite, precum și direcțiile generale ale finanțelor publice județene și a municipiului București, pentru situațiile financiare centralizate pe ansamblul județului și al municipiului București privind execuția bugetelor prevăzute la art. 1 alin. (2) din Legea nr. 273/2006 privind finanțele publice locale, cu modificările și completările ulterioare, depun la Ministerul Economiei și Finanțelor un exemplar din situațiile financiare trimestriale și anuale, potrivit normelor emise de acesta, la următoarele termene:
+
+a) în termen de 60 de zile de la încheierea exercițiului financiar;
+
+b) în termen de 45 de zile de la încheierea trimestrului de referință.

@@ -22,4 +22,4 @@ cale: ["Capitolul IV"]
 
 (8) Pentru sucursalele din România ale instituțiilor de credit și ale altor instituții financiare cu sediul în străinătate, instituțiile prevăzute la art. 4 alin. (3) stabilesc conținutul situațiilor financiare anuale care trebuie publicate de aceste sucursale. Instituțiile respective stabilesc și cerințele referitoare la informațiile privind activitatea proprie a sucursalelor, care trebuie publicate de sucursalele respective în situația în care acestea nu sunt obligate să publice situații financiare anuale referitoare la activitatea proprie.
 
-(9) Instituțiile publice întocmesc situații financiare trimestriale și anuale, conform normelor elaborate de Ministerul Finanțelor Publice.
+(9) Instituțiile publice întocmesc situații financiare trimestriale și anuale, conform normelor elaborate de Ministerul Economiei și Finanțelor.

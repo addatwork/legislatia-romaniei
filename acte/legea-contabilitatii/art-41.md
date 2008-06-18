@@ -10,7 +10,7 @@ Constituie contravenții la prevederile prezentei legi următoarele fapte, dacă
 
 1. deținerea, cu orice titlu, de bunuri materiale, titluri de valoare, numerar și alte drepturi și obligații, precum și efectuarea de operațiuni economice, fără să fie înregistrate în contabilitate;
 
-2. nerespectarea reglementărilor emise de Ministerul Finanțelor Publice cu privire la:
+2. nerespectarea reglementărilor emise de Ministerul Economiei și Finanțelor cu privire la:
 
 a) utilizarea și ținerea registrelor de contabilitate;
 
@@ -20,17 +20,17 @@ c) efectuarea inventarierii;
 
 d) întocmirea și auditarea situațiilor financiare anuale;
 
-d^1) depunerea la unitățile teritoriale ale Ministerului Economiei și Finanțelor a situațiilor financiare anuale;
+e) depunerea la unitățile teritoriale ale Ministerului Economiei și Finanțelor a situațiilor financiare anuale;
 
-e) întocmirea și depunerea la unitățile teritoriale ale Ministerului Economiei și Finanțelor a situațiilor financiare periodice sau a raportărilor contabile stabilite potrivit legii.
+f) întocmirea și depunerea la unitățile teritoriale ale Ministerului Economiei și Finanțelor a situațiilor financiare periodice sau a raportărilor contabile stabilite potrivit legii;
 
-f) nedepunerea declarației din care să rezulte ca persoanele prevăzute la art. 1 nu au desfășurat activitate;
+g) nedepunerea declarației din care să rezulte că persoanele prevăzute la art. 1 nu au desfășurat activitate;
 
-g) publicarea situațiilor financiare anuale, potrivit legii.
+h) publicarea situațiilor financiare anuale, potrivit legii.
 
-3. prezentarea de situații financiare care conțin date eronate sau necorelate, inclusiv cu privire la identificarea persoanei raportoare.
+3. prezentarea de situații financiare care conțin date eronate sau necorelate, inclusiv cu privire la identificarea persoanei raportoare;
 
-4. nerespectarea prevederilor referitoare la întocmirea declarațiilor prevăzute la art. 30 și 30^1;
+4. nerespectarea prevederilor referitoare la întocmirea declarațiilor prevăzute la art. 30 și 31;
 
 5. nerespectarea prevederilor referitoare la obligația membrilor organelor de administrație, conducere și supraveghere de a întocmi și publica situațiile financiare anuale;
 

@@ -6,6 +6,4 @@ cale: ["Capitolul VII"]
 
 # Articolul 44
 
-(1) Abrogat.
-
-(2) Ministerul Finanțelor Publice și instituțiile prevăzute la art. 4 alin. (3) din prezenta lege vor elabora și vor actualiza permanent reglementările contabile aplicabile persoanelor prevăzute la art. 1.
+Ministerul Economiei și Finanțelor și instituțiile prevăzute la art. 4 alin. (3) din prezenta lege vor elabora și vor actualiza permanent reglementările contabile aplicabile persoanelor prevăzute la art. 1.

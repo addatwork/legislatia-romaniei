@@ -16,4 +16,4 @@ cale: ["Capitolul II"]
 
 (5) La instituțiile publice rezultatul execuției bugetare se stabilește anual prin închiderea conturilor care reflectă încasarea veniturilor și plata cheltuielilor aferente exercițiului bugetar.
 
-(6) Excedentul sau deficitul patrimonial se determină de către instituțiile publice în conformitate cu normele metodologice elaborate de Ministerul Economiei și Finanțelor.
+(6) Excedentul sau deficitul patrimonial se determină de către instituțiile publice, în conformitate cu normele metodologice elaborate de Ministerul Economiei și Finanțelor.

@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 2
 
-(1) Contabilitatea, ca activitate specializată în măsurarea, evaluarea, cunoașterea, gestiunea și controlul activelor, datoriilor și capitalurilor proprii, precum și a rezultatelor obținute din activitatea persoanelor juridice și fizice prevăzute la art. 1 trebuie să asigure înregistrarea cronologică și sistematică, prelucrarea, publicarea și păstrarea informațiilor cu privire la poziția financiară, performanța financiară și fluxurile de trezorerie, atât pentru cerințele interne ale acestora, cât și în relațiile cu investitorii prezenți și potențiali, creditorii financiari și comerciali, clienții, instituțiile publice și alți utilizatori.
+(1) Contabilitatea, ca activitate specializată în măsurarea, evaluarea, cunoașterea, gestiunea și controlul activelor, datoriilor și capitalurilor proprii, precum și a rezultatelor obținute din activitatea persoanelor juridice și fizice prevăzute la art. 1, trebuie să asigure înregistrarea cronologică și sistematică, prelucrarea, publicarea și păstrarea informațiilor cu privire la poziția financiară, performanța financiară și fluxurile de trezorerie, atât pentru cerințele interne ale acestora, cât și în relațiile cu investitorii prezenți și potențiali, creditorii financiari și comerciali, clienții, instituțiile publice și alți utilizatori.
 
 (2) Contabilitatea publică cuprinde:
 

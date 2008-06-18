@@ -6,9 +6,9 @@ cale: ["Capitolul I"]
 
 # Articolul 4
 
-(1) Ministerul Finanțelor Publice elaborează și emite norme și reglementări în domeniul contabilității, planul de conturi general, modelele situațiilor financiare, registrelor și formularelor comune privind activitatea financiară și contabilă, normele metodologice privind întocmirea și utilizarea acestora.
+(1) Ministerul Economiei și Finanțelor elaborează și emite norme și reglementări în domeniul contabilității, planul de conturi general, modelele situațiilor financiare, registrelor și formularelor comune privind activitatea financiară și contabilă, normele metodologice privind întocmirea și utilizarea acestora.
 
-(2) Ministerul Finanțelor Publice elaborează și emite norme privind contabilitatea în partidă simplă.
+(2) Ministerul Economiei și Finanțelor elaborează și emite norme privind contabilitatea în partidă simplă.
 
 (3) Normele și reglementările contabile pentru instituțiile de credit, instituțiile financiare nebancare, definite potrivit reglementărilor legale, înscrise în Registrul general, Fondul de garantare a depozitelor în sistemul bancar, societățile de asigurare-reasigurare autorizate, reglementate și supravegheate de Comisia de Supraveghere a Asigurărilor, entitățile autorizate, reglementate și supravegheate de Comisia de Supraveghere a Sistemului de Pensii Private, precum și pentru entitățile autorizate, reglementate și supravegheate de Comisia Națională a Valorilor Mobiliare se elaborează și se emit corespunzător de Banca Națională a României, Comisia de Supraveghere a Asigurărilor, Comisia de Supraveghere a Sistemului de Pensii Private și Comisia Națională a Valorilor Mobiliare, cu avizul Ministerului Economiei și Finanțelor.
 
