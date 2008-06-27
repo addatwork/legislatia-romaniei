@@ -32,4 +32,4 @@ h) altele.
 
 (5) Centrele publice pentru persoane cu handicap se înființează și funcționează ca structuri cu sau fără personalitate juridică, în subordinea consiliilor județene, respectiv a consiliilor locale ale sectoarelor municipiului București, în structura direcțiilor generale de asistență socială și protecția copilului, cu avizul și sub îndrumarea metodologică a Autorității Naționale pentru Persoanele cu Handicap.
 
-(6) Centrele private pentru persoanele cu handicap se înființează și funcționează ca structuri cu personalitate juridică, cu avizul și sub îndrumarea metodologică a Autorității Naționale pentru Persoanele cu Handicap.
+(6) Centrele private pentru persoanele cu handicap se înființează și funcționează ca structuri cu sau fără personalitate juridică, cu avizul și sub îndrumarea metodologică a Autorității Naționale pentru Persoanele cu Handicap.

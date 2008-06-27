@@ -14,7 +14,7 @@ cale: ["Capitolul V"]
 
 a) să plătească lunar către bugetul de stat o sumă reprezentând 50% din salariul de bază minim brut pe țară înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap;
 
-b) să achiziționeze produse sau servicii de la unități protejate autorizate, pe bază de parteneriat, în sumă echivalentă cu suma datorată la bugetul de stat în condițiile prevăzute la lit. a).
+b) să achiziționeze produse sau servicii realizate prin propria activitate a persoanelor cu handicap angajate în unitățile protejate autorizate, pe bază de parteneriat, în sumă echivalentă cu suma datorată la bugetul de stat, în condițiile prevăzute la lit. a).
 
 (4) Fac excepție de la prevederile alin. (2) instituțiile publice de apărare națională, ordine publică și siguranță națională.
 
