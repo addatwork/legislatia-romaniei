@@ -16,7 +16,7 @@ c) supravegherea - activitatea de colectare sistematică și continuă, analiza,
 
 d) evaluarea riscurilor pentru sănătate - estimarea gradului în care expunerea la factorii de risc din mediul natural, de viață și de muncă și la cei rezultați din stilul de viață individual și comunitar influențează starea de sănătate a populației;
 
-e) inspecția sanitară - exercitarea controlului aplicării prevederilor legale de sănătate publică;
+e) controlul în sănătate publică - exercitarea activităților de control privind aplicarea prevederilor legale de sănătate publică;
 
 f) principiul precautiei - instrumentul prin care autoritatea de sănătate publică decide și intervine în situații în care se apreciază că există un potențial risc pentru sănătatea populației, în condițiile unei argumentatii științifice insuficiente.
 

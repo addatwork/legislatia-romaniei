@@ -6,6 +6,6 @@ cale: ["Titlul I", "Capitolul IX"]
 
 # Articolul 43
 
-(1) În termen de 3 zile de la intrarea în vigoare a prezentului titlu, ministrul sănătății publice va emite ordinul privind restructurarea actualelor direcții de sănătate publică județene și a municipiului București, precum și ordinul pentru aprobarea Normelor de organizare și funcționare a inspecției sanitare de stat.
+(1) În termen de 3 zile de la intrarea în vigoare a prezentului titlu, ministrul sănătății publice va emite ordinul privind restructurarea actualelor direcții de sănătate publică județene și a municipiului București, precum și ordinul pentru aprobarea Normelor de organizare și funcționare a controlului în sănătatea publică.
 
 (2) În termenul prevăzut la alin. (1), Ministerul Sănătății Publice va elabora reglementările legale privind organizarea și funcționarea instituțiilor prevăzute la art. 13 și 14, pe care le va supune Guvernului spre aprobare.

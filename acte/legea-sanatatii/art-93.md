@@ -8,13 +8,35 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 (1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății Publice și bugetul Ministerului Administrației și Internelor, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
 
+(1^1) Din bugetul Ministerului Sănătății Publice, respectiv din fondurile alocate de la bugetul de stat și din veniturile proprii, se asigură serviciilor publice de ambulanță cheltuielile aferente medicamentelor și materialelor sanitare necesare intervențiilor de urgență, precum și cheltuielile aferente asigurării mijloacelor de intervenție operaționale din dotare.
+
 (2) Donațiile și sponsorizările către serviciile publice de urgență nu pot fi efectuate în vederea obținerii unor privilegii care duc la discriminare în acordarea asistenței de urgență, cum ar fi: asigurarea asistenței medicale de urgență sau a primului ajutor calificat în mod preferențial donatorului, sponsorului sau altor persoane.
 
 (3) Serviciile medicale publice de urgență pot achiziționa echipamente, autospeciale și alte mijloace de intervenție direct, în sistem leasing sau contractand credite având ca sursa de finanțare veniturile proprii și/sau bugetul de stat, precum și alte surse prevăzute de lege, inclusiv donații și sponsorizări.
 
 (4) În cadrul sumelor alocate de la bugetul de stat potrivit alin. (1), Ministerul Sănătății Publice va asigura în cadrul programelor de sănătate fonduri pentru spitalele regionale de urgență și spitalele județene de urgență de grad II, pentru îngrijirea cazurilor critice ale căror costuri nu pot fi acoperite din fondurile obținute pe baza contractelor cu casele de asigurări de sănătate.
 
-(5) Unitățile și compartimentele de primire a urgentelor din cadrul spitalelor de urgență sunt finanțate din bugetul de stat cu sumele aferente cheltuielilor de personal și cheltuielilor cu medicamentele și materialele sanitare. Sumele aferente acestor cheltuieli sunt prevăzute în mod distinct în bugetul spitalului.
+(5) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor cu structuri de urgență aprobate potrivit dispozițiilor legale sunt finanțate din bugetul de stat și din veniturile proprii ale Ministerului Sănătății Publice cu sumele aferente cheltuielilor de personal, cheltuielilor cu medicamentele, reactivi și materiale sanitare, cheltuielilor ocazionate de investigațiile paraclinice pentru cazurile rezolvate în aceste structuri, fără a fi necesară internarea lor în unitatea sanitară din care face parte respectivul UPU sau CPU și cheltuielilor aferente altor bunuri și servicii pentru întreținerea și funcționarea acestor structuri.
+
+(5^1) Pentru unitățile de primire a urgențelor care au în structură și SMURD, pe lângă sumele prevăzute la alin. (5) de la bugetul de stat și din veniturile proprii ale Ministerului Sănătății Publice se alocă și sume pentru următoarele cheltuieli:
+
+a) cheltuieli de personal propriu unității de primire a urgențelor care participă la intervenții SMURD;
+
+b) cheltuieli cu medicamente și materiale sanitare pentru echipajele de terapie intensivă mobilă și de prim ajutor calificat;
+
+c) cheltuieli de transmisii date pentru echipajele de terapie intensivă mobilă și de prim ajutor calificat;
+
+d) cheltuieli de întreținere și verificare a echipamentelor medicale pentru echipajele de terapie intensivă mobilă și de prim ajutor calificat;
+
+e) cheltuieli de asigurare a mijloacelor de intervenție necesare echipajelor de terapie intensivă mobilă și de prim ajutor calificat;
+
+f) cheltuieli de funcționare și întreținere a mijloacelor de intervenție a echipajelor de prim ajutor calificat care funcționează în sistemul SMURD, în structura serviciilor publice voluntare pentru situații de urgență, cu excepția cheltuielilor de personal paramedical care deservește aceste echipaje. Aceste cheltuieli pot fi cofinanțate și din bugetul local, în baza unor protocoale de colaborare încheiate între spitalul în structura căruia se află respectiva unitate de primire a urgențelor care coordonează activitatea medicală din cadrul SMURD, primăria sau consiliul județean implicat și Inspectoratul pentru Situații de Urgență din județul respectiv sau al municipiului București;
+
+g) cheltuieli cu medicamente și materiale sanitare, precum și cheltuieli de întreținere și verificare a echipamentelor medicale pentru autospecialele de intervenție la accidente colective și calamități, acolo unde este cazul;
+
+h) cheltuieli de funcționare și întreținere ale autospecialei/autospecialelor utilizate în cadrul structurii de coordonare și intervenție medicală regională a SMURD, dacă astfel de autospecială sau autospeciale există în dotare.
+
+(5^2) Detalierea cheltuielilor prevăzute la alin. (5^1) și modalitățile de decontare a acestora se stabilesc prin norme aprobate prin ordin comun al ministrului sănătății publice și al ministrului internelor și reformei administrative.
 
 (6) Cheltuielile ocazionate de activitățile desfășurate în camera de garda din cadrul spitalelor sunt cuprinse în structura tarifului pe caz rezolvat.
 

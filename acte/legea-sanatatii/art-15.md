@@ -6,6 +6,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 15
 
-(1) Ministerul Sănătății Publice stabilește, prin ordine ale ministrului sănătății publice, și alte instituții aflate în coordonarea sau în subordonarea sa pentru a desfășura activități de sănătate publică la nivel regional și local.
-
-(2) Prin hotărâre a Guvernului se stabilesc și alte instituții care să desfășoare activități de sănătate publică la nivel național.
+Instituțiile care desfășoară activități în domeniul sănătății publice la nivel național, regional, județean și local, cu personalitate juridică, aflate în subordinea, coordonarea sau sub autoritatea Ministerului Sănătății Publice, se înființează, reorganizează și se desființează prin hotărâre a Guvernului.

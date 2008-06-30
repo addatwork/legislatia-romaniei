@@ -6,4 +6,8 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 11
 
-Ministerul Sănătății Publice este organ de specialitate al administrației publice centrale, cu personalitate juridica, în subordinea Guvernului, cu sediul în municipiul București, str. Cristian Popisteanu nr. 1-3, sectorul 1.
+În sensul prezentei legi, prin autorități ale sistemului de sănătate publică se înțelege:
+
+a) Ministerul Sănătății Publice, organ de specialitate al administrației publice centrale, cu personalitate juridică, în subordinea Guvernului;
+
+b) alte instituții care desfășoară activități în domeniul sănătății publice la nivel național, regional, județean sau local.

@@ -6,22 +6,14 @@ cale: ["Titlul I", "Capitolul IV"]
 
 # Articolul 25
 
-(1) Activitatea de inspecție sanitară de stat se organizează pe domenii specifice de activitate coordonate de către direcțiile de specialitate din cadrul Ministerului Sănătății Publice și în cadrul structurilor de specialitate din serviciile publice deconcentrate de la nivel local și din ministerele cu rețea sanitară proprie, conform competențelor, după cum urmează:
+(1) Activitatea de control în sănătatea publică se organizează pe domenii specifice de activitate, coordonate de instituții cu atribuții în domeniul controlului la nivel național și regional, conform competențelor.
 
-a) inspecția farmaceutica;
+(2) Activitatea de control în sănătatea publică se realizează pe următoarele domenii:
 
-b) inspecția dispozitivelor medicale;
+a) calitatea serviciilor de asistență medicală;
 
-c) inspecția pentru controlul calității serviciilor de asistența medicală;
+b) sănătate publică;
 
-d) inspecția de sănătate publică.
+c) farmaceutic;
 
-(2) Activitatea de inspecție sanitara de stat consta, în principal, în:
-
-a) verificarea conformității amplasamentelor, activităților, proceselor, serviciilor, produselor, factorilor de mediu;
-
-b) verificarea respectării reglementărilor privind starea de sănătate a personalului, cunoștințele, atitudinile și practicile acestuia în raport cu normele igienico-sanitare;
-
-c) depistarea și evaluarea riscurilor pentru sănătate și impunerea măsurilor de eliminare sau, după caz, de diminuare a acestora;
-
-d) comunicarea datelor despre existența și dimensiunea riscului identificat persoanelor responsabile cu managementul riscului, consumatorilor și altor potentiali receptori interesați.
+d) dispozitive medicale.

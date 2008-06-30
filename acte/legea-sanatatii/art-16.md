@@ -6,54 +6,18 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 16
 
-(1) Ministerul Sănătății Publice, ca autoritate centrala în domeniul asistenței de sănătate publică, are următoarele atribuții și responsabilități:
+(1) Ministerul Sănătății Publice, ca autoritate centrală în domeniul asistenței de sănătate publică, are în principal următoarele atribuții și responsabilități:
 
-a) asigura fundamentarea, elaborarea și implementarea politicii naționale de sănătate publică;
+a) stabilește prioritățile naționale de sănătate publică, elaborează și implementează programele naționale de sănătate finanțate de la bugetul de stat și din venituri proprii ale Ministerului Sănătății Publice, precum și din bugetul Fondului național unic de asigurări sociale de sănătate, prin instituțiile din subordine;
 
-b) elaborează sau avizează reglementări pentru protecția sănătății în relație cu mediul natural, alimentul, condițiile de viață și de muncă și pentru promovarea sănătății publice;
+b) elaborează și avizează reglementări în domeniul sanitar;
 
-c) elaborează și avizează reglementări privind organizarea și funcționarea serviciilor de asistența medicală și de sănătate publică;
+c) evaluează periodic indicatorii stării de sănătate a populației, indicatorii programelor naționale de sănătate, precum și indicatorii de performanță ai managementului spitalelor publice și prezintă informări periodice Guvernului;
 
-d) autorizeaza și controlează condițiile de funcționare a furnizorilor de servicii medicale prin autoritățile locale de sănătate publică;
+d) asigură activitatea de control în sănătate publică;
 
-e) stabilește prioritățile naționale de sănătate publică, elaborează programele naționale de sănătate finanțate de la bugetul de stat și din venituri proprii ale Ministerului Sănătății Publice, precum și din bugetul Fondului național unic de asigurări sociale de sănătate;
+e) coordonează, implementează și monitorizează proiectele finanțate în cadrul fondurilor comunitare, precum și acorduri bilaterale, Pactul de stabilitate în domeniul sănătății și alte acorduri internaționale în domeniul de competență;
 
-f) elaborează normele privind înființarea, organizarea și funcționarea unităților de distribuție a medicamentelor, autorizeaza și controlează activitatea și condițiile de funcționare a acestora;
+f) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății Publice, rețeaua de asistență medicală.
 
-g) autorizeaza și controlează condițiile de funcționare a farmaciilor de stat și private și, respectiv, avizează Nomenclatorul medicamentelor și produselor biologice de uz uman, în condițiile legii;
-
-h) elaborează împreună cu Casa Națională de Asigurări de Sănătate, denumită în continuare CNAS, cu consultarea Colegiului Farmacistilor din România, lista medicamentelor de care beneficiază asigurații, cu sau fără contribuție personală;
-
-i) elaborează normele de organizare și funcționare a unităților care asigură asistența de sănătate publică, autorizeaza și controlează activitatea instituțiilor de sănătate publică și asigura finanțarea unităților din subordine;
-
-j) asigura controlul calității serviciilor medicale prin autoritățile locale de sănătate publică;
-
-k) evaluează periodic indicatorii stării de sănătate a populației și ai programelor de sănătate publică, indicatorii de performanță ai unităților sanitare și prezintă informări periodice Guvernului;
-
-l) stabilește care sunt instituțiile sau organismele care pot fi delegate pentru realizarea de atribuții și responsabilități specifice în domeniul sănătății publice, pe bază de selecție de oferta și recomandare profesională;
-
-m) stabilește sau avizează liste de substanțe ori produse destinate sau folosite pentru uz uman și controlează respectarea condițiilor legale prin care produsele pot fi oferite spre consum sau folosință populației;
-
-n) avizeaza codurile deontologice profesionale și ghidurile de practica în domeniul sănătății publice;
-
-o) reprezintă statul român în relațiile cu organismele internaționale din domeniul sănătății publice;
-
-p) organizeaza și coordonează sistemul național de supraveghere și control al bolilor;
-
-q) organizează și coordonează rețeaua națională de promovare a sănătății, în scopul adoptării de către populație a comportamentelor favorabile sănătății;
-
-r) avizeaza și controlează activitatea de supraveghere a stării de sănătate a personalului expus profesional;
-
-s) participa la activitățile de promovare și protecție a sănătății familiilor și categoriilor de populație defavorizate;
-
-t) participa la activitățile de protecție familiala, planificare familiala și protecția copilului;
-
-u) organizeaza și coordonează activitatea de inspecție sanitara de stat;
-
-v) organizează și coordonează Sistemul național informațional și informatic privind sănătatea publică;
-
-w) organizează și coordonează implementarea unor activități de protecție a mediului, conform reglementărilor legale.
-
-x) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății Publice, rețeaua de asistența medicală.
-
-(2) Membrii comisiilor de specialitate prevăzuți la alin. (1) lit. x) beneficiază de o indemnizație lunară de 10% din indemnizația secretarului de stat, care se acordă proporțional cu numărul de participări efective la ședințe. Cheltuielile de deplasare ocazionate de participarea în comisiile de specialitate sunt suportate de instituțiile publice respective în care persoanele sunt încadrate sau unde acestea desfășoară activitate prin integrare clinica. Cheltuielile de deplasare din alte localități, ocazionate de participarea în comisia de specialitate de medicina de familie, sunt suportate de Ministerul Sănătății Publice. Regulamentul de organizare și funcționare și atribuțiile comisiilor de specialitate se stabilesc prin ordin al ministrului sănătății publice.
+(2) Membrii comisiilor de specialitate prevăzuți la alin. (1) lit. f) beneficiază de o indemnizație lunară de 10% din indemnizația secretarului de stat, care se acordă proporțional cu numărul de participări efective la ședințe. Cheltuielile de deplasare ocazionate de participarea în comisiile de specialitate sunt suportate de instituțiile publice în care persoanele sunt încadrate sau unde acestea desfășoară activitate prin integrare clinică. Cheltuielile de deplasare din alte localități, ocazionate de participarea în comisia de specialitate de medicină de familie, sunt suportate de Ministerul Sănătății Publice. Regulamentul de organizare și funcționare și atribuțiile comisiilor de specialitate se stabilesc prin ordin al ministrului sănătății publice.

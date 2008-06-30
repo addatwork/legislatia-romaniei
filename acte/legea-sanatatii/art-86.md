@@ -77,3 +77,5 @@ f) personal paramedical - personalul fără pregătire medicală, instruit speci
 g) ambulantierul - personal fără pregătire medicală care a absolvit cursurile de ambulantieri, autorizate de Ministerul Sănătății Publice, pentru a activa în cadrul serviciilor de ambulanta;
 
 h) accident colectiv - evenimentul care implică un număr de victime, care necesită declanșarea unui plan special de intervenție utilizând forțe de intervenție suplimentare față de cele aflate de gardă la momentul respectiv. Numărul victimelor pentru care este necesară declanșarea unui plan special de intervenție diferă de la caz la caz, luându-se în considerare resursele umane și materiale de intervenție disponibile în zona în care are loc accidentul.
+
+(3) Funcțiile de medic-șef UPU, medic-șef UPU - SMURD sau medic șef CPU pot fi ocupate de medici cu o vechime de cel puțin 5 ani în specialitate. Prin excepție, în perioada 2008-2010 aceste funcții pot fi ocupate și de medici cu o vechime de cel puțin 3 ani în specialitate.
