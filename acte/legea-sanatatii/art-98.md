@@ -10,7 +10,7 @@ cale: ["Titlul IV", "Capitolul II"]
 
 (2) Asistența publică de urgență prespitalicească se acordă la diferite niveluri de competență, începând cu primul ajutor calificat, asigurat de echipajele aflate la nivel rural, până la nivelul intervenției de salvare aeriană cu personal medical specializat, care operează la nivel regional.
 
-(3) Competențele și atribuțiile echipajelor publice de intervenție de diferite niveluri în faza prespitaliceasca se stabilesc prin ordin comun al ministrului sănătății publice și al ministrului administrației și internelor.
+(3) Competențele și atribuțiile echipajelor publice de intervenție de diferite niveluri în faza prespitaliceasca se stabilesc prin ordin comun al ministrului sănătății publice și al ministrului internelor și reformei Administrative.
 
 (4) Ministerele și instituțiile cu rețele sanitare proprii pot avea în administrarea lor servicii proprii de ambulanță, sub formă de proprietate publică sau privată a statului.
 

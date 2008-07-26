@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 51
 
-Agenția Națională pentru Programe de Sănătate are următoarele atribuții:
+Structura cu atribuții în elaborarea și coordonarea programelor naționale de sănătate are următoarele atribuții:
 
 a) propune spre aprobare ministrului sănătății publice domeniile prioritare de acțiune în structurarea programelor naționale de sănătate, pe baza evaluării nevoilor reale ale populației și a problemelor de sănătate identificate;
 

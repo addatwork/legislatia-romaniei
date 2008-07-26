@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 # Articolul 93
 
-(1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății Publice și bugetul Ministerului Administrației și Internelor, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
+(1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății Publice și bugetul Ministerului Internelor și Reformei Administrative, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
 
 (1^1) Din bugetul Ministerului Sănătății Publice, respectiv din fondurile alocate de la bugetul de stat și din veniturile proprii, se asigură serviciilor publice de ambulanță cheltuielile aferente medicamentelor și materialelor sanitare necesare intervențiilor de urgență, precum și cheltuielile aferente asigurării mijloacelor de intervenție operaționale din dotare.
 
