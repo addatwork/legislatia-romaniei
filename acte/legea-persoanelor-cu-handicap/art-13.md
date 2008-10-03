@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 13
 
-(1) Pe perioada în care se beneficiază de indemnizația prevăzută la art. 12 alin. (1) lit. b), contribuția individuală de asigurări sociale de sănătate se calculează prin aplicarea cotei prevăzute de lege asupra sumei reprezentând valoarea a de două ori salariul de bază minim brut pe țară, garantat în plată, și se suportă de la bugetul de stat.
+(1) Pe perioada în care o persoană beneficiază de drepturile prevăzute la art. 12 alin. (1) lit. b), contribuția individuală de asigurări sociale de sănătate se calculează prin aplicarea cotei stabilite de lege asupra sumei reprezentând valoarea indemnizației pentru creșterea copilului cu handicap și se suportă de la bugetul de stat.
 
 (2) Asupra dreptului prevăzut la art. 12 alin. (1) lit. b) nu se datorează celelalte contribuții sociale obligatorii stabilite de lege.
 
@@ -18,6 +18,6 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (6) Perioada în care o persoană beneficiază de drepturile prevăzute la art. 12 alin. (1) lit. b) constituie perioadă asimilată stagiului de cotizare în vederea stabilirii indemnizațiilor de asigurări sociale de sănătate prevăzute de Ordonanța de urgență a Guvernului nr. 158/2005 privind concediile și indemnizațiile de asigurări sociale de sănătate, aprobată cu modificări și completări prin Legea nr. 399/2006, cu modificările ulterioare.
 
-(7) În situația prevăzută la alin. (6), la stabilirea cuantumului indemnizațiilor de asigurări sociale de sănătate se ia în calcul salariul de bază minim brut pe țară garantat în plată din perioada respectivă.
+(7) În situația prevăzută la alin. (6), la stabilirea cuantumului indemnizațiilor de asigurări sociale de sănătate se ia în calcul indemnizația prevăzută la art. 12 alin. (1) lit. b).
 
 (8) Perioada concediului prevăzut la art. 12 alin. (1) lit. b) constituie vechime în muncă și în serviciu, care se are în vedere la stabilirea drepturilor ce se acordă în raport cu aceasta.
