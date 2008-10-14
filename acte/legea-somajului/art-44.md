@@ -10,9 +10,9 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 a) la data încadrării în muncă, conform legii, pentru o perioadă mai mare de 12 luni;
 
-b) la data când realizează, din activități autorizate potrivit legii, venituri lunare mai mari decât salariul de bază minim brut pe țară garantat în plată;
+b) la data când realizează, din activități autorizate potrivit legii, venituri lunare mai mari decât valoarea indicatorului social de referință, în vigoare;
 
-c) la 90 de zile de la data emiterii autorizației de funcționare pentru a desfășura activități independente sau a certificatului de înmatriculare, conform legii, dacă realizează venituri lunare mai mari decât salariul de bază minim brut pe țară garantat în plată;
+c) la 90 de zile de la data emiterii autorizației de funcționare pentru a desfășura activități independente sau a certificatului de înmatriculare, conform legii, dacă realizează venituri lunare mai mari decât valoarea indicatorului social de referință, în vigoare;
 
 d) la data refuzului nejustificat de a se încadra conform pregătirii sau nivelului studiilor într-un loc de muncă situat la o distanță de cel mult 50 km de localitatea de domiciliu;
 
@@ -28,7 +28,7 @@ i) la data începerii executării unei pedepse privative de libertate pentru o p
 
 j) în cazul decesului beneficiarului;
 
-k) la expirarea termenelor prevăzute la art. 45 alin. (2) și (3);
+k) la expirarea termenelor prevăzute la art. 45 alin. (2), (3) și (3^1);
 
 l) la expirarea termenelor prevăzute la art. 39 alin. (1), respectiv la art. 40 alin. (1);
 

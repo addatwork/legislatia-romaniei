@@ -10,9 +10,9 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 (2) Angajatorii care încetează raporturile de muncă sau de serviciu ale absolvenților, anterior termenului prevăzut la alin. (1), sunt obligați să restituie, în totalitate, agențiilor pentru ocuparea forței de muncă sumele încasate pentru fiecare absolvent plus dobânda de referință a Băncii Naționale a României în vigoare la data încetării raporturilor de muncă sau de serviciu, dacă încetarea acestora a avut loc din următoarele motive:
 
-a) încetarea raportului de muncă în temeiul art. 55 lit. b), art. 56 lit. c), e) și f) și art. 65 din Legea nr. 53/2003, cu modificările și completările ulterioare;
+a) încetarea raportului de muncă în temeiul art. 55 lit. b), art. 56 lit. e) și f) și art. 65 din Legea nr. 53/2003, cu modificările și completările ulterioare;
 
-b) încetarea raportului de serviciu în temeiul art. 84 alin. (1) lit. b), alin. (2) lit. e) și alin. (4) lit. c) din Legea nr. 188/1999, republicată, cu modificările ulterioare.
+b) încetarea raportului de serviciu în temeiul art. 97 lit. b), art. 98 alin. (1) lit. e) și art. 99 alin. (1) lit. a)-c) din Legea nr. 188/1999, republicată.
 
 (3) Abrogat.
 

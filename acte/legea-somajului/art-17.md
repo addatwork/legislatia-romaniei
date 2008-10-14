@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea a 4-a"]
 
 (1) În vederea stabilirii dreptului de indemnizație de șomaj, șomerii prevăzuți la art. 16 lit. a) sunt persoanele care se pot găsi în una dintre următoarele situații:
 
-a) le-a încetat contractul individual de muncă sau contractul de muncă temporară din motive neimputabile lor;
+a) le-au încetat raporturile de muncă din motive neimputabile lor;
 
 b) le-au încetat raporturile de serviciu din motive neimputabile lor;
 
@@ -18,7 +18,7 @@ d) a expirat durata pentru care militarii au fost angajați pe bază de contract
 
 e) le-a încetat raportul de muncă în calitate de membru cooperator, din motive neimputabile lor;
 
-f) au încheiat contract de asigurare pentru șomaj și nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât salariul de bază minim brut pe țară garantat în plată ce li s-ar fi cuvenit potrivit legii;
+f) au încheiat contract de asigurare pentru șomaj și nu realizează venituri sau realizează, din activități autorizate potrivit legii, venituri mai mici decât valoarea indicatorului social de referință, în vigoare;
 
 g) au încetat activitatea ca urmare a pensionării pentru invaliditate și care, ulterior, au redobândit capacitatea de muncă și nu au reușit să se încadreze în muncă;
 

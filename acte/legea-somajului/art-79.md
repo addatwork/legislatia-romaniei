@@ -10,6 +10,10 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 (2) Cuantumul lunar al subvenției acordate pentru fiecare persoană încadrată cu contract individual de muncă din rândul șomerilor este:
 
-a) în perioada 1 aprilie-31 octombrie, 70% din salariul de bază minim brut pe țară garantat în plată;
+a) în perioada 1 aprilie-31 octombrie, 70% din valoarea indicatorului social de referință;
 
-b) în perioada 1 noiembrie-31 martie, un salariu de bază minim brut pe țară garantat în plată, la care se adaugă contribuțiile de asigurări sociale datorate de angajatori, aferente acestuia.
+b) în perioada 1 noiembrie-31 martie, valoarea indicatorului social de referință, la care se adaugă contribuțiile de asigurări sociale datorate de angajatori, aferente acestuia.
+
+(3) Subvențiile prevăzute la art. 78 se acordă angajatorilor, inclusiv societăților comerciale și regiilor autonome de interes local sau județean, din bugetul asigurărilor pentru șomaj, cu respectarea reglementărilor aplicabile în domeniul ajutorului de minimis.
+
+(4) Prevederile alin. (3) referitoare la respectarea reglementărilor aplicabile în domeniul ajutorului de minimis nu se aplică în situația în care subvențiile prevăzute la art. 78 din lege se acordă autorităților administrației publice locale.

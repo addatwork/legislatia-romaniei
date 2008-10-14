@@ -14,7 +14,7 @@ b) pe perioada îndeplinirii obligațiilor militare;
 
 c) la data încadrării în muncă, conform legii, pe o perioadă de cel mult 12 luni;
 
-d) la data plecării din țară pe o perioadă mai mică de 3 luni, la cererea persoanei;
+d) la data plecării din țară pe o perioadă mai mică de 3 luni, la cererea persoanei, precum și, după caz, la data obținerii autorizării pentru menținerea plății indemnizației de șomaj, la cererea persoanei care se deplasează în interiorul Comunității Europene și al Spațiului Economic European pentru a căuta un loc de muncă și dorește să își mențină plata indemnizației de șomaj;
 
 e) pe perioada în care este arestat preventiv sau pentru executarea unei pedepse privative de libertate de până la 12 luni;
 
@@ -28,6 +28,8 @@ i) pe perioada acordării plăților compensatorii, potrivit legii.
 
 (2) Repunerea în plată, după suspendarea în condițiile alin. (1) lit. a), se face de la data depunerii cererii beneficiarului, dar nu mai târziu de 60 de zile calendaristice de la data suspendării.
 
-(3) Repunerea în plată, după suspendarea în condițiile alin. (1) lit. b)-i), se face de la data depunerii cererii beneficiarului, dar nu mai târziu de 30 de zile calendaristice de la data încetării situației care a condus la suspendare.
+(3) Repunerea în plată, după suspendarea în condițiile alin. (1) lit. b), c) și e)-i), se face de la data depunerii cererii beneficiarului, dar nu mai târziu de 30 de zile calendaristice de la data încetării situației care a condus la suspendare.
+
+(3^1) Repunerea în plată, după suspendarea în condițiile alin. (1) lit. d), se face de la data depunerii cererii beneficiarului, dar nu mai târziu de 3 luni de la data suspendării în condițiile alin. (1) lit. d).
 
 (4) Perioada de suspendare prevăzută la alin. (1) lit. a) face parte din perioada de acordare a indemnizației de șomaj.

@@ -14,7 +14,7 @@ b) funcționarii publici și alte persoane care desfășoară activități pe ba
 
 c) persoanele care își desfășoară activitatea în funcții elective sau care sunt numite în cadrul autorității executive, legislative ori judecătorești, pe durata mandatului;
 
-d) militarii angajați pe bază de contract;
+d) soldații și gradații voluntari;
 
 e) persoanele care au raport de muncă în calitate de membru cooperator;
 

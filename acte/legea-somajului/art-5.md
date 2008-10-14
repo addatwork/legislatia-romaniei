@@ -20,7 +20,7 @@ a) este în căutarea unui loc de muncă de la vârsta de minimum 16 ani și pâ
 
 b) starea de sănătate și capacitățile fizice și psihice o fac aptă pentru prestarea unei munci;
 
-c) nu are loc de muncă, nu realizează venituri sau realizează, din activități autorizate potrivit legii, venituri mai mici decât salariul de bază minim brut pe țară garantat în plată, în vigoare;
+c) nu are loc de muncă, nu realizează venituri sau realizează, din activități autorizate potrivit legii, venituri mai mici decât valoarea indicatorului social de referință al asigurărilor pentru șomaj și stimulării ocupării forței de muncă, în vigoare;
 
 d) este disponibilă să înceapă lucrul în perioada imediat următoare, dacă s-ar găsi un loc de muncă.
 

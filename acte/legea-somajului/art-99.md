@@ -6,7 +6,7 @@ cale: ["Capitolul VI", "Secțiunea 1"]
 
 # Articolul 99
 
-Ministerul Muncii și Solidarității Sociale are în domeniul ocupării forței de muncă următoarele atribuții:
+Ministerul Muncii, Familiei și Egalității de Șanse are în domeniul ocupării forței de muncă următoarele atribuții:
 
 a) urmărește tendințele de pe piața muncii și elaborează strategii, prognoze și programe naționale privind ocuparea forței de muncă, formarea profesională a șomerilor și egalitatea de șanse pe piața muncii;
 
@@ -22,4 +22,4 @@ f) împreună cu alte ministere și organe de specialitate realizează și actua
 
 g) promovează programe, propune acorduri și implementează proiecte de colaborare internațională în domeniile ocupării, formării profesionale și egalității de șanse pe piața muncii;
 
-h) stabilește anual indicatorii de performanță și nivelul acestora, în baza cărora se elaborează programul anual de activitate al Agenției Naționale pentru Ocuparea Forței de Muncă.
+h) stabilește indicatorii de performanță managerială și nivelul acestora, în baza cărora se încheie, anual, contractul de performanță managerială cu Agenția Națională pentru Ocuparea Forței de Muncă;

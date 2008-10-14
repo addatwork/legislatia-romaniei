@@ -10,7 +10,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 a) au un stagiu de cotizare de minimum 12 luni în ultimele 24 de luni premergătoare datei înregistrării cererii;
 
-b) nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât salariul de bază minim brut pe țară garantat în plată;
+b) nu realizează venituri sau realizează, din activități autorizate potrivit legii, venituri mai mici decât valoarea indicatorului social de referință, în vigoare;
 
 c) nu îndeplinesc condițiile de pensionare, conform legii;
 
@@ -36,6 +36,6 @@ d) perioada cuprinsă între data încetării raporturilor de muncă sau de serv
 
 a) sunt înregistrați la agențiile pentru ocuparea forței de muncă în a căror rază teritorială își au domiciliul;
 
-b) nu realizează venituri sau realizează din activități autorizate potrivit legii venituri mai mici decât salariul de bază minim brut pe țară garantat în plată;
+b) nu realizează venituri sau realizează, din activități autorizate potrivit legii, venituri mai mici decât valoarea indicatorului social de referință, în vigoare;
 
 c) nu îndeplinesc condițiile de pensionare, conform legii.
