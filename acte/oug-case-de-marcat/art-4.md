@@ -26,7 +26,7 @@ c) să solicite distribuitorului autorizat de la care a cumpărat aparatul sau u
 
 d) să încheie cu furnizorii consumabilelor contracte ferme conținând clauze de livrare numai a consumabilelor de tipul și cu caracteristicile tehnice prevăzute în manualul de utilizare, care să asigure menținerea lizibilității datelor pe perioada de arhivare prevăzută de prezenta ordonanță de urgență, precum și clauze privind daunele la care sunt îndreptățiți utilizatorii în cazul nerespectării clauzelor contractuale de către furnizori.
 
-e) să înregistreze banii personali deținuți de angajați și/sau de administratorul unității într-un registru special întocmit în acest sens și să introducă, la începutul fiecărei zile, în aparatele de marcat electronice fiscale soldul inițial reprezentând monedele/bancnotele divizionare necesare pentru a da restul clientului.
+e) abrogată;
 
 (7) Distribuitorii autorizați sunt obligați ca, în mod direct sau prin unitățile acreditate de către aceștia, să completeze, la cererea utilizatorilor, manualul de utilizare cu informații privind tipul și caracteristicile tehnice ale consumabilelor, dacă manualul de utilizare a aparatului respectiv nu conține astfel de informații.
 
