@@ -40,12 +40,6 @@ cale: ["Capitolul XV"]
 
 16. obligația desfășurării pe suprafața ariilor naturale protejate numai a acelor activități conforme prevederilor planurilor de management și regulamentelor ariilor naturale protejate;
 
-18. obligația de a nu distruge sau degrada panourile informative și indicatoare, construcțiile, împrejmuirile, barierele, plăcile, stâlpii, semnele de marcaj sau orice alte amenajări de teritoriul ariilor naturale protejate, din inventarul ariilor naturale protejate;
-
-19. obligația de a aprinde și folosi focul deschis doar în vetrele special amenajate și semnalizate în acest scop de către administratorii sau custozii ariilor naturale protejate;
-
-20. obligația de a nu abandona deșeuri pe teritoriul ariilor naturale protejate și de a le evacua de pe suprafața ariei naturale protejate sau de a le depozita doar în locuri special amenajate și semnalizate pentru colectare dacă există;
-
 21. obligația de a nu intra pe suprafața ariilor naturale protejate și a nu practica sporturi în afară drumurilor permise accesului public cu mijloace motorizate bazate pe folosirea combustibililor fosili;
 
 22. obligația de a respecta prevederile planurilor de management și ale regulamentelor ariilor naturale protejate aprobate conform prevederilor legale;
@@ -56,7 +50,7 @@ cale: ["Capitolul XV"]
 
 26. obligația persoanelor fizice de a nu deversa în apele de suprafață sau subterane ape uzate, fecaloid menajere;
 
-27. cultivarea fără autorizare a plantelor superioare modificate genetic.
+28. obligația persoanelor fizice și juridice de a marca individual specimenele aparținând speciilor de floră și faună sălbatică pentru care există astfel de prevederi în regulamentele Comisiei Europene privind conservarea speciilor de faună și floră sălbatică prin reglementarea comerțului cu acestea sau în legislația națională specifică, conform metodelor aprobate ori recomandate de Conferința Părților a Convenției privind comerțul internațional cu specii sălbatice de faună și floră pe cale de dispariție, și, în particular, marcarea prin etichetare a caviarului atât pentru comerțul intern, cât și pentru cel internațional.
 
 (2) Constituie contravenții și se sancționează cu amendă de la 5.000 lei (RON) la 10.000 lei (RON), pentru persoane fizice, și de la 30.000 lei (RON) la 60.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
 
@@ -100,7 +94,7 @@ cale: ["Capitolul XV"]
 
 21. obligațiile persoanelor fizice și juridice de a nu folosi momeli periculoase în activitățile de pescuit și vânătoare, cu excepția cazurilor special autorizate;
 
-22. obligațiile persoanelor fizice și juridice de a efectua evaluarea impactului asupra mediului la proiectarea lucrărilor care pot modifica cadrul natural al unei arii naturale protejate, și de avansare a soluțiilor tehnice de menținere a zonelor de habitat natural, de conservare a funcțiilor ecosistemelor și de ocrotire a organismelor vegetale și animale, inclusiv a celor migratoare, cu respectarea alternativei și a condițiilor impuse prin actul de reglementare, precum și monitorizarea proprie până la îndeplinirea acestora;
+22. obligațiile persoanelor fizice și juridice de a efectua evaluarea adecvată la realizarea planurilor sau proiectelor care pot avea impact semnificativ asupra unei arii naturale protejate de interes comunitar.
 
 23. obligațiile persoanelor fizice și juridice care gestionează suprafețele terestre și acvatice supuse unui regim de conservare ca habitate naturale sau pentru refacere ecologică, de a aplica măsurile de conservare stabilite de autoritatea publică centrală pentru protecția mediului;
 
@@ -132,9 +126,11 @@ cale: ["Capitolul XV"]
 
 1. obligația persoanelor fizice de a funcționa cu respectarea prevederilor autorizației de mediu și a persoanelor juridice de a funcționa cu respectarea prevederilor autorizației/autorizației integrate de mediu pentru activitățile care fac obiectul procedurilor de reglementare din punct de vedere al protecției mediului;
 
-2. obligația titularilor activităților care fac obiectul procedurilor de reglementare, din punct de vedere al protecției mediului de a respecta termenele impuse de autoritatea competentă de protecția mediului în derularea acestor proceduri;
+1^1. obligația titularului de a notifica autoritatea competentă pentru protecția mediului când intervin elemente noi, necunoscute la data emiterii actelor de reglementare sau cu privire la orice modificare a condițiilor care au stat la baza emiterii acestora, înainte de realizarea modificării;
 
-3. obligația persoanelor fizice și juridice de a obține acordul structurii de administrare a ariei naturale protejate sau al custodelui, după caz, și al Comisiei de Ocrotire a Monumentelor Naturii din cadrul Academiei Române, pentru amplasarea proiectelor și/sau desfășurarea oricărei activități susceptibile să genereze un impact negativ asupra ariilor naturale protejate;
+1^2. obligația titularului de a nu desfășura activități sau de a nu realiza proiecte, planuri ori programe care ar rezulta în urma modificărilor care fac obiectul notificării prevăzute la art. 15 alin. (2) lit. a) până la adoptarea unei decizii potrivit prevederilor art. 16 alin. (4);
+
+2. obligația titularilor activităților care fac obiectul procedurilor de reglementare, din punct de vedere al protecției mediului de a respecta termenele impuse de autoritatea competentă de protecția mediului în derularea acestor proceduri;
 
 4. obligațiile persoanelor fizice și juridice de a diminua, modifica sau înceta activitățile generatoare de poluare la cererea motivată a autorităților pentru protecția mediului;
 
@@ -153,6 +149,8 @@ cale: ["Capitolul XV"]
 11. obligațiile persoanelor fizice și juridice de a produce îngrășăminte chimice și produse de protecție a plantelor numai prin tehnologii și biotehnologii autorizate, potrivit prevederilor legale;
 
 12. introducerea pe teritoriul țării, cu excepția cazurilor prevăzute de legislația în vigoare, de culturi de microorganisme, plante și animale vii din flora și fauna sălbatică, fără acordul eliberat de autoritatea publică centrală pentru protecția mediului cu consultarea Academiei Române și, după caz, a autorității centrale pentru sănătate;
+
+12^1. exportul exemplarelor aparținând speciilor non-CITES de floră și faună sălbatică sau deplasarea acestora în vederea comercializării în una dintre țările din Uniunea Europeană, cu excepția cazurilor prevăzute de legislația în vigoare, fără acordul pentru export, respectiv fără certificatul de origine eliberate de autoritatea publică centrală pentru protecția mediului;
 
 13. obligațiile persoanelor fizice și juridice de a îmbunătăți performanțele tehnologice în scopul reducerii emisiilor și de a nu pune în exploatare instalațiile ale căror emisii depășesc limitele stabilite prin actele de reglementare;
 

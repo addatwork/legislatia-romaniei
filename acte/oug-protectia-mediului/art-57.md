@@ -6,4 +6,4 @@ cale: ["Capitolul IX"]
 
 # Articolul 57
 
-Autorizația de gospodărire a apelor pentru activitățile supuse legislației din domeniul prevenirii și controlului integrat al poluării se emite în conformitate cu prevederile legale din acest domeniu și se include în autorizația integrată de mediu.
+Abrogat.

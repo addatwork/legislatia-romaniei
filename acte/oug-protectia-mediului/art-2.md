@@ -10,11 +10,11 @@ cale: ["Capitolul I"]
 
 1. accident ecologic - evenimentul produs ca urmare a unor neprevăzute deversări/emisii de substanțe sau preparate periculoase/poluante, sub formă lichidă, solidă, gazoasă ori sub formă de vapori sau de energie, rezultate din desfășurarea unor activități antropice necontrolate/ bruște, prin care se deteriorează ori se distrug ecosistemele naturale și antropice;
 
-2. acte de reglementare - avizele de mediu, avizul Natura 2000, acordul de mediu, acordul de import/export plante și/sau animale sălbatice non-CITES, permisul CITES, autorizația privind emisiile de gaze cu efect de seră, acordul de import pentru organisme modificate genetic, autorizația/autorizația integrată de mediu, autorizația privind activitățile cu organisme modificate genetic;
+2. acte de reglementare - aviz de mediu, acord de mediu, aviz Natura 2000, autorizație de mediu, autorizație integrată de mediu, autorizație privind emisiile de gaze cu efect de seră, autorizație privind activități cu organisme modificate genetic;
 
-3. acord de mediu - actul tehnico-juridic prin care se stabilesc condițiile de realizare a proiectului, din punctul de vedere al impactului asupra mediului; acordul de mediu reprezintă decizia autorității competente pentru protecția mediului, care dă dreptul titularului de proiect să realizeze proiectul din punctul de vedere al protecției mediului;
+3. acord de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, prin care sunt stabilite condițiile și, după caz, măsurile pentru protecția mediului, care trebuie respectate în cazul realizării unui proiect;
 
-4. acordul de import pentru organisme modificate genetic - actul tehnico-juridic emis de autoritatea competentă pentru protecția mediului, care dă dreptul titularului să realizeze activitatea de import de organisme/microorganisme modificate genetic și stabilește condițiile în care aceasta se poate desfășura, conform legislației în vigoare;
+4. acord de import pentru organisme modificate genetic - actul administrativ emis de autoritatea competentă pentru protecția mediului, care dă dreptul titularului să realizeze activitatea de import de organisme/microorganisme modificate genetic și stabilește condițiile în care aceasta se poate desfășura, conform legislației în vigoare;
 
 5. arie/sit - zonă definită geografic exact delimitată;
 
@@ -26,25 +26,23 @@ a) de a facilita controlul managementului practicilor cu posibil impact asupra m
 
 b) de a evalua respectarea politicii de mediu, inclusiv realizarea obiectivelor și țintelor de mediu ale organizației;
 
-9. autorizație de mediu - act tehnico-juridic emis de autoritățile competente pentru protecția mediului, prin care sunt stabilite condițiile și/sau parametrii de funcționare a unei activități existente sau a unei activități noi cu posibil impact semnificativ asupra mediului, necesar pentru punerea acesteia în funcțiune;
+9. autorizație de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, prin care sunt stabilite condițiile și/sau parametrii de funcționare ai unei activități existente sau ai unei activități noi cu posibil impact semnificativ asupra mediului, obligatoriu la punerea în funcțiune;
 
-10. autorizație integrată de mediu - act tehnico-juridic emis de autoritățile competente, conform dispozițiilor legale în vigoare privind prevenirea și controlul integrat al poluării;
+10. autorizație integrată de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, care acordă dreptul de a exploata în totalitate sau în parte o instalație, în anumite condiții, care să garanteze că instalația corespunde prevederilor privind prevenirea și controlul integrat al poluării; autorizația poate fi emisă pentru una sau mai multe instalații ori părți ale acesteia, situate pe același amplasament și exploatate de același operator;
 
-11. autorizație privind activități cu organisme modificate genetic - actul tehnico-juridic emis de autoritatea competentă, conform dispozițiilor legale în vigoare, care reglementează condițiile de introducere deliberată în mediu și/sau pe piață a organismelor modificate genetic și pentru utilizarea în condiții de izolare a microorganismelor modificate genetic;
+11. autorizație privind activități cu organisme modificate genetic - actul administrativ emis de autoritatea competentă pentru protecția mediului, conform dispozițiilor legale în vigoare, care reglementează condițiile de introducere deliberată în mediu și/sau pe piață a organismelor modificate genetic și pentru utilizarea în condiții de izolare a microorganismelor modificate genetic;
 
 12. autoritate competentă pentru protecția mediului autoritatea publică centrală pentru protecția mediului, Agenția Națională pentru Protecția Mediului sau agențiile pentru protecția mediului, respectiv agențiile regionale pentru protecția mediului și agențiile județene pentru protecția mediului, Administrația Rezervației Biosferei „Delta Dunării”, precum și Garda Națională de Mediu și structurile subordonate acesteia;
 
 13. avize de mediu emise de autoritatea competentă pentru protecția mediului:
 
-a) avizul de mediu pentru planuri și programe - act tehnico-juridic emis de autoritatea competentă pentru protecția mediului, care confirmă integrarea aspectelor privind protecția mediului în planul sau programul supus adoptării;
+a) aviz de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, care confirmă integrarea aspectelor privind protecția mediului în planul sau programul supus adoptării;
 
-b) avizul pentru stabilirea obligațiilor de mediu - act tehnico-juridic emis de autoritatea competentă pentru protecția mediului la: schimbarea titularului unei activități cu impact asupra mediului, vânzarea pachetului majoritar de acțiuni, vânzarea de active, fuziune, divizare, concesionare, dizolvare urmată de lichidare, lichidare, încetarea activității, faliment, având ca scop stabilirea obligațiilor de mediu, ca prevederi ale unui program pentru conformare, în vederea asumării acestora de către părțile implicate în situațiile menționate anterior;
+b) avizul de mediu pentru produse de protecție a plantelor, respectiv pentru autorizarea îngrășămintelor chimice - act administrativ emis de autoritatea publică centrală pentru protecția mediului, necesar în procedura de omologare a produselor de protecție a plantelor și, respectiv, de autorizare a îngrășămintelor chimice;
 
-c) avizul de mediu pentru produse de protecție a plantelor respectiv pentru autorizarea îngrășămintelor chimice - act tehnico-juridic emis de autoritatea publică centrală pentru protecția mediului, necesar în procedura de omologare a produselor de protecție a plantelor și respectiv de autorizare a îngrășămintelor chimice;
+c) aviz Natura 2000 - actul administrativ emis de autoritatea competentă pentru protecția mediului, care conține concluziile evaluării adecvate și prin care se stabilesc condițiile de realizare a planului sau proiectului din punctul de vedere al impactului asupra ariilor naturale protejate de interes comunitar, incluse sau care urmează să fie incluse în rețeaua ecologică Natura 2000;
 
-d) aviz Natura 2000 - act tehnico-juridic emis de autoritatea competentă pentru protecția mediului, care confirmă integrarea aspectelor privind protecția habitatelor naturale și a speciilor de floră și faună sălbatică în planul sau programul supus adoptării;
-
-14. bilanț de mediu - lucrare elaborată de persoane fizice sau juridice atestate conform legii, în scopul obținerii avizului pentru stabilirea obligațiilor de mediu sau a autorizației de mediu, și care conține elementele analizei tehnice prin care se obțin informații asupra cauzelor și consecințelor efectelor negative cumulate, anterioare, prezente și anticipate ale activității, în vederea cuantificării impactului de mediu efectiv de pe un amplasament; în cazul în care se identifică un impact semnificativ, bilanțul se completează cu un studiu de evaluare a riscului;
+14. bilanț de mediu - lucrare elaborată de persoane fizice sau juridice care au acest drept, potrivit legii, în scopul obținerii autorizației de mediu, care conține elementele analizei tehnice prin care se obțin informații asupra cauzelor și consecințelor efectelor negative cumulate, anterioare, prezente și anticipate ale activității, în vederea cuantificării impactului de mediu efectiv de pe un amplasament; în cazul în care se identifică un impact semnificativ, bilanțul se completează cu un studiu de evaluare a riscului;
 
 15. biodiversitate - variabilitatea organismelor din cadrul ecosistemelor terestre, marine, acvatice continentale și complexelor ecologice; aceasta include diversitatea intraspecifică, interspecifică și diversitatea ecosistemelor;
 
@@ -94,9 +92,11 @@ d) să aibă impact negativ nesemnificativ asupra mediului natural și socio-cul
 
 30. evaluare de mediu - elaborarea raportului de mediu, consultarea publicului și a autoritarilor publice interesate de efectele implementării planurilor și programelor, luarea în considerare a raportului de mediu și a rezultatelor acestor consultări în procesul decizional și asigurarea informării asupra deciziei luate;
 
+30^1. evaluare adecvată - procesul menit să identifice, să descrie și să stabilească, în funcție de obiectivele de conservare și în conformitate cu legislația în vigoare, efectele directe și indirecte, sinergice, cumulative, principale și secundare ale oricărui plan ori proiect, care nu are o legătură directă cu sau nu este necesar pentru managementul unei arii naturale protejate de interes comunitar, dar care ar putea afecta în mod semnificativ aria, în mod individual ori în combinație cu alte planuri sau proiecte;
+
 31. evaluarea impactului asupra mediului - proces menit să identifice, să descrie și să stabilească, în funcție de fiecare caz și în conformitate cu legislația în vigoare, efectele directe și indirecte, sinergice, cumulative, principale și secundare ale unui proiect asupra sănătății oamenilor și a mediului;
 
-32. evaluarea riscului - lucrare elaborată de persoane fizice sau juridice atestate conform legii, prin care se realizează analiza probabilității și gravității principalelor componente ale impactului asupra mediului și se stabilește necesitatea măsurilor de prevenire, intervenție și/sau remediere;
+32. evaluarea riscului - lucrare elaborată de persoane fizice sau juridice care au acest drept, potrivit legii, prin care se realizează analiza probabilității și gravității principalelor componente ale impactului asupra mediului și se stabilește necesitatea măsurilor de prevenire, intervenție și/sau remediere;
 
 33. exemplar - orice plantă sau animal în stare vie sau moartă, sau orice parte sau derivat din acestea, precum și orice alte produse care conțin părți sau derivate din acestea, așa cum sunt specificate în documentele ce le însoțesc, pe ambalaje, pe mărci sau etichete sau în orice alte situații;
 
@@ -132,7 +132,7 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 46. organism modificat genetic - orice organism, cu excepția ființelor umane, în care materialul genetic a fost modificat printr-o modalitate ce nu se produce natural prin împerechere și/sau recombinare naturală;
 
-46^1. autorizație privind emisiile de gaze cu efect de seră - actul tehnico-juridic emis de autoritatea publică competentă pentru protecția mediului pentru una sau mai multe instalații ori pentru părți ale instalației situate pe același amplasament și exploatate de același operator, prin care se alocă un număr de certificate de emisii de gaze cu efect de seră;
+46^1. autorizație privind emisiile de gaze cu efect de seră - actul administrativ emis de autoritatea competentă pentru protecția mediului, prin care se stabilesc obligațiile privind monitorizarea și raportarea emisiilor de gaze cu efect de seră; de asemenea, se stabilește obligația de a returna anual în Registrul național al emisiilor de gaze cu efect de seră un număr de certificate de emisii de gaze cu efect de seră egal cu cantitatea de emisii de gaze cu efect de seră, monitorizate și verificate pentru anul anterior;
 
 47. plafon național de emisie - cantitatea maximă dintr-o substanță care poate fi emisă la nivel național, în decursul unui an calendaristic;
 
@@ -148,7 +148,7 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 53. proiect - execuția lucrărilor de construcții sau alte instalații ori amenajări, alte intervenții asupra cadrului natural și peisajului, inclusiv cele care implică extragerea resurselor minerale;
 
-54. program pentru conformare - plan de măsuri cuprinzând etapele care trebuie parcurse în intervale de timp precizate prin prevederile autorizației de mediu sau avizului pentru stabilirea obligațiilor de mediu de către titularul activității, sub controlul autorității competente pentru protecția mediului, în scopul respectării prevederilor legale privind protecția mediului; programul pentru conformare face parte integrantă din autorizația de mediu sau din avizul pentru stabilirea obligațiilor de mediu;
+54. program pentru conformare - plan de măsuri necesare pentru îndeplinirea cerințelor privind protecția mediului, la termenele stabilite de autoritatea competentă pentru protecția mediului; programul pentru conformare face parte integrantă din autorizația de mediu;
 
 55. program operațional sectorial - document aprobat de Comisia Europeană pentru implementarea acelor priorități sectoriale din Planul Național de dezvoltare care sunt aprobate spre finanțare prin cadrul de sprijin comunitar;
 
@@ -156,9 +156,9 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 57. raport de mediu - parte a documentației planurilor sau programelor, care identifică, descrie și evaluează efectele posibile semnificative asupra mediului, ale aplicării acestora și alternativele sale raționale, luând în considerare obiectivele și aria geografică aferentă, conform legislației în vigoare;
 
-58. raport de amplasament - documentație elaborată de persoane fizice sau juridice atestate conform legii, în scopul obținerii autorizației integrate de mediu și care evidențiază starea amplasamentului, situația poluării existente înainte de punerea în funcțiune a instalației și oferă un punct de referință și comparație la încetarea activității;
+58. raport de amplasament - documentație elaborată de persoane fizice sau juridice care au acest drept, potrivit legii, în scopul obținerii autorizației integrate de mediu și care evidențiază starea amplasamentului, situația poluării existente înainte de punerea în funcțiune a instalației și oferă un punct de referință și comparație la încetarea activității;
 
-59. raport de securitate - documentație elaborată de persoane fizice sau juridice atestate conform legii, necesară pentru obiective în care sunt prezente substanțe periculoase conform prevederilor legislației privind controlul activităților care prezintă pericole de accidente majore în care sunt implicate substanțe periculoase;
+59. raport de securitate - documentație elaborată de persoane fizice sau juridice care au acest drept, potrivit legii, necesară pentru obiective în care sunt prezente substanțe periculoase conform prevederilor legislației privind controlul activităților, care prezintă pericole de accidente majore în care sunt implicate substanțe periculoase;
 
 60. resurse naturale - totalitatea elementelor naturale ale mediului ce pot fi folosite în activitatea umană: resurse neregenerabile - minerale și combustibili fosili, regenerabile - apă, aer, sol, floră, fauna sălbatică, inclusiv cele inepuizabile - energie solară, eoliană, geotermală și a valurilor;
 
