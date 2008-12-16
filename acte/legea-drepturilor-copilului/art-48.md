@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 4-a"]
 
 # Articolul 48
 
-(1) Ministerul Educației și Cercetării, ca organ de specialitate al administrației publice centrale, precum și inspectoratele școlare și unitățile de învățământ, ca instituții ale administrației publice locale cu atribuții în domeniul educației, sunt obligate să întreprindă măsuri necesare pentru:
+(1) Ministerul Educației, Cercetării, Tineretului și Sportului, ca organ de specialitate al administrației publice centrale, precum și inspectoratele școlare și unitățile de învățământ, ca instituții ale administrației publice locale cu atribuții în domeniul educației, sunt obligate să întreprindă măsuri necesare pentru:
 
 a) facilitarea accesului la educația preșcolară și asigurarea învățământului general obligatoriu și gratuit pentru toți copiii;
 
