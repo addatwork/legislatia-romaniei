@@ -14,9 +14,11 @@ a) producătorii:
 
 - să pună pe piață numai produse care respectă condițiile prescrise sau declarate;
 
-- să oprească livrările, respectiv să retragă de pe piață sau de la consumatori produsele la care organele abilitate sau specialiștii proprii au constatat neîndeplinirea caracteristicilor prescrise, declarate sau care ar putea afecta viața, sănătatea ori securitatea consumatorilor, dacă această măsură constituie singurul mijloc prin care se pot elimina neconformitățile respective;
+- să oprească livrările, respectiv să retragă de pe piață și/sau de la consumatori produsele la care organele abilitate ori specialiștii proprii au constatat neîndeplinirea caracteristicilor prescrise, declarate sau care ar putea afecta viața, sănătatea, securitatea ori interesul economic al consumatorilor, dacă această măsură constituie singurul mijloc prin care se pot elimina neconformitățile respective;
 
 - să asigure, atât pe durata de fabricație, cât și după scoaterea din programul de fabricație, pentru perioada cel puțin egală cu durata medie de utilizare, calculată de la data vânzării ultimelor produse, direct sau prin terți abilitați, piesele de schimb aferente și service-ul necesar produselor de folosință îndelungată;
+
+- să folosească în activitatea de producție și depozitare spații corespunzătoare.
 
 b) distribuitorii:
 
@@ -38,4 +40,4 @@ c) prestatorii de servicii:
 
 - să respecte condițiile prescrise sau declarate, precum și clauzele prevăzute în contracte;
 
-- să asigure, la prestarea serviciilor, condiții igienice, condițiile stabilite de producător, de actele normative în vigoare, precum și cele specifice desfășurării activității;
+- să asigure, la prestarea serviciilor nealimentare, condiții igienice, condițiile stabilite de producător, de actele normative în vigoare, precum și cele specifice desfășurării activității;

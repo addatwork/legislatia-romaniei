@@ -20,7 +20,7 @@ d) suspendarea sau retragerea definitivă, după caz, a avizului, acordului sau 
 
 a) lipsa condițiilor igienico-sanitare pentru produsele și serviciile nealimentare;
 
-b) folosirea unor spații și condiții necorespunzătoare pentru producție, depozitare sau comercializare;
+b) folosirea unor spații și condiții necorespunzătoare pentru producție, depozitare, comercializare sau prestare de servicii;
 
 c) nerespectarea condițiilor impuse de producători privind manipularea, transportul, depozitarea și comercializarea, dacă acestea sunt de natură să modifice, în mod periculos, caracteristicile inițiale ale produsului respectiv;
 
@@ -30,13 +30,17 @@ e) lipsa certificatelor sau a avizelor necesare eliberate de laboratoarele de î
 
 f) lipsa certificatelor de conformitate.
 
+g) comercializarea alimentelor care nu respectă condițiile prescrise sau declarate, produse nepericuloase, dar care afectează interesele economice ale consumatorilor;
+
+h) comercializarea alimentelor la care s-a modificat data-limită de consum/termenul de valabilitate/data durabilității minimale.
+
 (3) Sancțiunea complementară prevăzută la alin. (1) lit. b) poate fi aplicată în cazurile în care se constată:
 
 a) folosirea practicilor de comercializare abuzive sau săvârșirea repetată a unor abateri sancționate de organele de control în decurs de 6 luni de la prima constatare;
 
 b) refuzul operatorului economic de a permite, în prima fază, controlul organelor de specialitate și la care, în urma unui control ulterior, se constată deficiențe grave;
 
-c) lipsa licenței de fabricație a produselor alimentare pentru producători;
+c) abrogată;
 
 d) nerespectarea sau neacordarea certificatelor de garanție pentru lucrările de prestări de servicii;
 
@@ -50,7 +54,7 @@ b) prestarea de servicii care pun în pericol viața, sănătatea sau siguranța
 
 c) punerea în vânzare a produselor despre care operatorii economici controlați au cunoștință că sunt falsificate sau contrafăcute ori care au parametrii de securitate neconformi;
 
-d) recondiționarea unor produse alimentare retrase de la consumul uman ca fiind necorespunzătoare, prin adăugarea de aditivi sau alte substanțe ce nu se regăsesc în rețeta de fabricație, în urma căreia a rezultat un produs destinat comercializării în scopul consumului uman;
+d) recondiționarea și/sau comercializarea de alimente pentru care agenții constatatori au dispus oprirea definitivă de la comercializare și retragerea din consumul uman;
 
 e) în cazul în care operatorul economic nu a sistat livrările sau nu a retras de la comercializare ori de la beneficiar produsele pentru care organele abilitate prin lege au constatat că sunt periculoase sau că nu îndeplinesc caracteristicile calitative prescrise ori declarate;
 

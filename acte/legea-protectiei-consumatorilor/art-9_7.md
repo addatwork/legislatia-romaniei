@@ -1,0 +1,9 @@
+---
+articol: 9^7
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 9^7
+
+O tranzacție imobiliară se consideră încheiată în momentul în care vânzătorul și cumpărătorul au semnat actul de vânzare-cumpărare.

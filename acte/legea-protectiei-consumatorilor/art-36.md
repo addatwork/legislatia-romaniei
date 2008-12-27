@@ -12,4 +12,4 @@ a) cunoașterea cerințelor consumatorilor privind sortimentele, calitatea și c
 
 b) formarea unei atitudini corecte a operatorilor economici angajați în producerea și comercializarea produselor și prestarea serviciilor, față de calitatea acestora;
 
-c) prevenirea practicilor comerciale abuzive și a publicității de natură a afecta drepturile și interesele legitime ale consumatorilor.
+c) prevenirea practicilor comerciale incorecte și a publicității de natură a afecta drepturile și interesele legitime ale consumatorilor.

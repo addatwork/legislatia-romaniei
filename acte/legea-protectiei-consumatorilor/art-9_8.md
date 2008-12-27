@@ -1,0 +1,9 @@
+---
+articol: 9^8
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 9^8
+
+Contractul de intermediere imobiliară sau alte eventuale contracte accesorii încheiate între consumator și agenția imobiliară nu pot conține clauze penale care să oblige consumatorul care nu își îndeplinește angajamentele contractuale la plata unei sume mai mari decât onorariul pe care l-ar fi plătit în cazul încheierii tranzacției.

@@ -1,0 +1,13 @@
+---
+articol: 9^6
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 9^6
+
+Contractele de intermediere imobiliară în care consumatorul are calitatea de potențial cumpărător vor conține, în plus față de cele prevăzute la art. 9^4, următoarele elemente:
+
+1. caracteristicile generale ale imobilului, care pot influența decizia de cumpărare, incluzând nivelul de finisare, dimensiuni, vechime și poziționarea față de punctele cardinale;
+
+2. tarifele pentru serviciile prestate.
