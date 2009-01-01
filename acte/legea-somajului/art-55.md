@@ -10,6 +10,6 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (2) Acreditarea furnizorilor de servicii prevăzuți la alin. (1) se face de către Agenția Națională pentru Ocuparea Forței de Muncă.
 
-(3) În vederea acreditării, Agenția Națională pentru Ocuparea Forței de Muncă percepe o taxă al cărei cuantum este stabilit anual de către Ministerul Muncii și Solidarității Sociale, la propunerea acesteia, pentru fiecare tip de serviciu prestat.
+(3) În vederea acreditării, Agenția Națională pentru Ocuparea Forței de Muncă percepe o taxă al cărei cuantum este stabilit anual de către Ministerul Muncii, Familiei și Egalității de Șanse, la propunerea acesteia, pentru fiecare tip de serviciu prestat.
 
 (4) Sumele rezultate din încasarea taxelor de acreditare constituie venit la bugetul asigurărilor pentru șomaj.

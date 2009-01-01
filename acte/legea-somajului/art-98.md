@@ -8,7 +8,7 @@ cale: ["Capitolul VI", "Secțiunea 1"]
 
 Instituțiile implicate în realizarea prevederilor prezentei legi sunt:
 
-a) Ministerul Muncii și Solidarității Sociale;
+a) Ministerul Muncii, Familiei și Egalității de Șanse;
 
 b) Agenția Națională pentru Ocuparea Forței de Muncă;
 

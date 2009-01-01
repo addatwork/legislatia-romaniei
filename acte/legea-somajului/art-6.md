@@ -24,4 +24,4 @@ g) populația ieșită din șomaj prin ocupare, precum și prin părăsirea pie�
 
 h) rata șomajului.
 
-(2) Sistemul de indicatori statistici și metodologia de calcul a acestora se stabilesc de Institutul Național de Statistică în colaborare cu Ministerul Muncii și Solidarității Sociale.
+(2) Sistemul de indicatori statistici și metodologia de calcul a acestora se stabilesc de Institutul Național de Statistică în colaborare cu Ministerul Muncii, Familiei și Egalității de Șanse.

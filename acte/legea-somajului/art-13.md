@@ -6,4 +6,4 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 # Articolul 13
 
-Clasificarea ocupațiilor din România este sistemul de identificare, ierarhizare, codificare a ocupațiilor din economie, care se elaborează de Ministerul Muncii și Solidarității Sociale în colaborare cu Institutul Național de Statistică, cu alte ministere și instituții publice interesate și se aprobă prin hotărâre a Guvernului.
+Clasificarea ocupațiilor din România este sistemul de identificare, ierarhizare, codificare a ocupațiilor din economie, care se elaborează de Ministerul Muncii, Familiei și Egalității de Șanse în colaborare cu Institutul Național de Statistică, cu alte ministere și instituții publice interesate și se aprobă prin hotărâre a Guvernului.
