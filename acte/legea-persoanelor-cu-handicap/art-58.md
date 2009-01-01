@@ -16,17 +16,17 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 a) indemnizație lunară, indiferent de venituri:
 
-1. în cuantum de 187 lei, pentru adultul cu handicap grav;
+1. în cuantum de 202 lei, pentru adultul cu handicap grav;
 
-2. în cuantum de 154 lei, pentru adultul cu handicap accentuat;
+2. în cuantum de 166 lei, pentru adultul cu handicap accentuat;
 
 b) buget personal complementar lunar, indiferent de venituri:
 
-1. în cuantum de 84 lei, pentru adultul cu handicap grav;
+1. în cuantum de 91 lei, pentru adultul cu handicap grav;
 
-2. în cuantum de 63 lei, pentru adultul cu handicap accentuat;
+2. în cuantum de 68 lei, pentru adultul cu handicap accentuat;
 
-3. în cuantum de 31 lei, pentru adultul cu handicap mediu.
+3. în cuantum de 33,5 lei, pentru adultul cu handicap mediu.
 
 (5) Beneficiază de prestația socială prevăzută la alin. (4) lit. b) și familia sau reprezentantul legal al copilului cu handicap grav, accentuat ori mediu pe perioada în care îl are în îngrijire, supraveghere și întreținere.
 
