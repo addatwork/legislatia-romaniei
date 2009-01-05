@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 21
 
-Autoritățile de sănătate publică județene și a municipiului București coordonează la nivel local implementarea activităților care decurg din obligațiile asumate prin Tratatul de aderare a României la Uniunea Europeană și planurile de implementare a actelor comunitare referitoare la domeniul sănătății.
+Direcțiile de sănătate publică județene și a municipiului București coordonează la nivel local implementarea activităților care decurg din obligațiile asumate prin Tratatul de aderare a României la Uniunea Europeană și planurile de implementare a actelor comunitare referitoare la domeniul sănătății.

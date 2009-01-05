@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 23
 
-Institutele/centrele naționale și/sau regionale prevăzute la art. 13 și 14, aflate în subordinea și/sau în coordonarea Ministerului Sănătății Publice, îndeplinesc, în principal, următoarele atribuții:
+Institutele/Centrele naționale și/sau regionale prevăzute la art. 13 și 14, aflate în subordinea și/sau în coordonarea Ministerului Sănătății, îndeplinesc, în principal, următoarele atribuții:
 
 a) asigură îndrumarea tehnică și metodologică a rețelei de sănătate publică, în funcție de domeniul lor de competență;
 
@@ -20,7 +20,7 @@ e) supraveghează starea de sănătate a populației, bolile transmisibile și n
 
 f) asigură sistemul de supraveghere epidemiologică, precum și de alertă precoce și răspuns rapid și participă la schimbul de informații în cadrul rețelei europene de supraveghere epidemiologică în domeniul bolilor transmisibile;
 
-g) participa la efectuarea de investigații epidemiologice de teren, din proprie inițiativă, la solicitarea Ministerului Sănătății Publice sau a autorităților locale de sănătate publică;
+g) participă la efectuarea de investigații epidemiologice de teren, din proprie inițiativă, la solicitarea Ministerului Sănătății sau a direcțiilor locale de sănătate publică;
 
 h) elaborează metodologia, instrumentele și indicatorii de monitorizare și evaluare a serviciilor și programelor de sănătate publică, de promovare a sănătății și de educație pentru sănătate;
 

@@ -10,13 +10,13 @@ Cabinetul de medicină de familie poate realiza venituri din:
 
 a) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, în condițiile Contractului-cadru;
 
-b) contracte încheiate cu autoritățile teritoriale de sănătate publică, pentru servicii de planificare familială, servicii speciale de consiliere, servicii de îngrijiri medicale la domiciliu în fază terminală și postspitalicești;
+b) contracte încheiate cu direcțiile teritoriale de sănătate publică, pentru servicii de planificare familială, servicii speciale de consiliere, servicii de îngrijiri medicale la domiciliu în faza terminală și postspitalicești;
 
 c) contracte încheiate cu societățile de asigurări private de sănătate;
 
-d) contracte încheiate cu autoritățile teritoriale de sănătate publică pentru servicii furnizate în cadrul unor programe naționale de sănătate publică;
+d) contracte încheiate cu direcțiile teritoriale de sănătate publică pentru servicii furnizate în cadrul unor programe naționale de sănătate publică;
 
-e) contracte încheiate cu autoritățile teritoriale de sănătate publică, pentru servicii de medicină comunitară;
+e) contracte încheiate cu direcțiile teritoriale de sănătate publică, pentru servicii de medicină comunitară;
 
 f) contracte încheiate cu terți, pentru servicii aferente unor competențe suplimentare;
 

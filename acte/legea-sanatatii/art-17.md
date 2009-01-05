@@ -6,9 +6,9 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 17
 
-(1) Autoritățile de sănătate publică județene și a municipiului București sunt servicii publice deconcentrate, cu personalitate juridică, subordonate Ministerului Sănătății Publice, care pun în aplicare politica și programele naționale de sănătate publică pe plan local, identifica problemele locale prioritare de sănătate publică, elaborează și implementează acțiuni locale de sănătate publică.
+(1) Direcțiile de sănătate publică județene și a municipiului București sunt servicii publice deconcentrate, cu personalitate juridică, subordonate Ministerului Sănătății, care pun în aplicare politica și programele naționale de sănătate publică pe plan local, identifică problemele locale prioritare de sănătate publică, elaborează și implementează acțiuni locale de sănătate publică.
 
-(2) În scopul îndeplinirii acestor obiective, autoritățile de sănătate publică județene și a municipiului București au, în principal, următoarele atribuții:
+(2) În scopul îndeplinirii acestor obiective, direcțiile de sănătate publică județene și a municipiului București au, în principal, următoarele atribuții:
 
 a) controlează și evaluează modul de asigurare a asistenței medicale curative și profilactice;
 
@@ -38,6 +38,6 @@ m) stabilesc relații de colaborare cu instituții și organizații în vederea 
 
 n) colectează și înregistrează datele privind tipurile, cantitatea și modul de gestionare a deșeurilor generate în unitățile medicale din zona de jurisdicție.
 
-o) în domeniul programelor naționale de sănătate, autoritățile de sănătate publică județene și a municipiului București au atribuții privind implementarea, coordonarea și monitorizarea acestora la nivel județean, respectiv al municipiului București, iar pentru realizarea atribuțiilor lor în acest domeniu pot încheia contracte cu furnizorii autorizați de servicii medicale.
+o) în domeniul programelor naționale de sănătate, direcțiile de sănătate publică județene și a municipiului București au atribuții privind implementarea, coordonarea și monitorizarea acestora la nivel județean, respectiv al municipiului București, iar pentru realizarea atribuțiilor lor în acest domeniu pot încheia contracte cu furnizorii autorizați de servicii medicale.
 
-(3) Autoritățile de sănătate publică județene și a municipiului București administrează, în numele Ministerului Sănătății Publice, locuințele construite de către Agenția Națională pentru Locuințe în cadrul Programului de construcții de locuințe pentru tineri, destinate închirierii, Subprogramul privind construcția locuințelor în regim de închiriere, de care pot beneficia medicii rezidenți și alți tineri specialiști din sistemul de sănătate, sau prin alte surse de finanțare pe terenurile aflate în domeniul public al statului și în administrarea Ministerului Sănătății Publice. Activitatea de administrare se reglementează prin norme aprobate prin hotărâre a Guvernului.
+(3) Direcțiile de sănătate publică județene și a municipiului București administrează, în numele Ministerului Sănătății, locuințele construite de către Agenția Națională pentru Locuințe în cadrul Programului de construcții de locuințe pentru tineri, destinate închirierii, Subprogramul privind construcția locuințelor în regim de închiriere, de care pot beneficia medicii rezidenți și alți tineri specialiști din sistemul de sănătate, sau prin alte surse de finanțare pe terenurile aflate în domeniul public al statului și în administrarea Ministerului Sănătății. Activitatea de administrare se reglementează prin norme aprobate prin hotărâre a Guvernului.

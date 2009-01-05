@@ -10,6 +10,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 (1^1) Programele naționale de sănătate cuprind programe naționale de evaluare, profilactice și cu scop curativ.
 
-(2) Ministerul Sănătății Publice asigură elaborarea și coordonarea realizării programelor naționale de sănătate, în acord cu politicile și strategiile naționale de sănătate, precum și finanțarea unor programe de sănătate.
+(2) Ministerul Sănătății asigură elaborarea și coordonarea realizării programelor naționale de sănătate, în acord cu politicile și strategiile naționale de sănătate, precum și finanțarea unor programe de sănătate.
 
-(3) Autoritățile de sănătate publică din ministerele cu rețea sanitară proprie coordonează realizarea programelor de sănătate specifice ministerului, cu impact asupra sănătății, în concordanță cu strategia Ministerului Sănătății Publice.
+(3) Direcțiile de sănătate publică din ministerele cu rețea sanitară proprie coordonează realizarea programelor de sănătate specifice ministerului, cu impact asupra sănătății, în concordanță cu strategia Ministerului Sănătății.

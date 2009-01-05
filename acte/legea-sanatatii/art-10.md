@@ -38,4 +38,4 @@ m) norme privind alte domenii ale sănătății publice;
 
 n) prevenirea consumului ilegal de droguri.
 
-(3) Ministerul Sănătății Publice, prin aparatul propriu și prin autoritățile de sănătate publică județene și a municipiului București și ale ministerelor și instituțiilor cu rețea sanitară proprie, verifica respectarea reglementărilor în domeniul sănătății publice, iar în caz de nereguli sau neconformitate, aplica măsuri conform legii.
+(3) Ministerul Sănătății, prin aparatul propriu și prin direcțiile de sănătate publică județene și a municipiului București și ale ministerelor și instituțiilor cu rețea sanitară proprie, verifică respectarea reglementărilor în domeniul sănătății publice, iar în caz de nereguli sau neconformitate, aplică măsuri conform legii.

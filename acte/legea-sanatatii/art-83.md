@@ -10,7 +10,7 @@ Obligațiile personalului și cabinetelor de medicină de familie se reglementea
 
 a) obligațiile de etică și deontologie profesională - prin legile și codurile de deontologie profesională care guvernează exercitarea profesiilor reglementate în sistemul sanitar;
 
-b) obligațiile privind sănătatea publică - conform reglementărilor legale în vigoare și dispozițiilor autorităților de sănătate publică;
+b) obligațiile privind sănătatea publică - conform reglementărilor legale în vigoare și dispozițiilor direcțiilor de sănătate publică;
 
 c) obligațiile față de sistemul asigurărilor sociale de sănătate - prin contractul-cadru, normele anuale de aplicare și contractele cu casele de asigurări;
 
