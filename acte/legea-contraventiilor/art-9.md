@@ -18,4 +18,4 @@ cale: ["Capitolul I"]
 
 (6) Hotărârea prin care s-a aplicat sancțiunea prestării unei activități în folosul comunității este supusă recursului.
 
-> Sintagma „cu acordul acestuia” din alin. (5) este suspendat din 29 decembrie 2008: declarat neconstituțional prin Decizia Curții Constituționale nr. 1.354/2008 (Monitorul Oficial nr. 887 din 29 decembrie 2008).
+> Sintagma „cu acordul acestuia” din alin. (5) nu mai produce efecte din 12 februarie 2009: declarat neconstituțional prin Decizia Curții Constituționale nr. 1.354/2008 (Monitorul Oficial nr. 887 din 29 decembrie 2008).
