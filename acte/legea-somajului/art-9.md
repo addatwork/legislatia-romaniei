@@ -8,4 +8,4 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (1) Agenția Națională pentru Ocuparea Forței de Muncă are obligația să facă publici indicatorii statistici privind piața muncii, cu o periodicitate care va fi stabilită o dată cu sistemul de indicatori prevăzut la art. 6 alin. (1).
 
-(2) Agenția Națională pentru Ocuparea Forței de Muncă va pune la dispoziție Ministerului Muncii, Familiei și Egalității de Șanse indicatorii statistici, rezultatele cercetărilor statistice speciale, analizele și studiile statistice.
+(2) Agenția Națională pentru Ocuparea Forței de Muncă va pune la dispoziție Ministerului Muncii, Familiei și Protecției Sociale indicatorii statistici, rezultatele cercetărilor statistice speciale, analizele și studiile statistice.

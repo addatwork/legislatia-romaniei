@@ -36,4 +36,4 @@ m) rambursarea împrumuturilor contractate în condițiile legii, precum și pla
 
 n) alte cheltuieli prevăzute de legislația în vigoare.
 
-(2) Nivelul cheltuielilor bugetului asigurărilor pentru șomaj se fundamentează de Ministerul Muncii, Familiei și Egalității de Șanse, la propunerea Agenției Naționale pentru Ocuparea Forței de Muncă, în funcție de indicatorii sociali stabiliți pe baza analizelor, studiilor și prognozelor privind evoluțiile de pe piața muncii.
+(2) Nivelul cheltuielilor bugetului asigurărilor pentru șomaj se fundamentează de Ministerul Muncii, Familiei și Protecției Sociale, la propunerea Agenției Naționale pentru Ocuparea Forței de Muncă, în funcție de indicatorii sociali stabiliți pe baza analizelor, studiilor și prognozelor privind evoluțiile de pe piața muncii.
