@@ -24,4 +24,4 @@ e) asigurarea continuității funcționării și înregistrării datelor, coeren
 
 (4) În memoria fiscală se vor stoca următoarele date: denumirea și codul fiscal al emitentului, adresa de la locul de instalare a aparatului, logotipul și seria fiscală ale aparatului, precum și datele prevăzute la alin. (2) lit. c).
 
-(5) Aparatele de marcat electronice fiscale vor fi sigilate prin aplicarea unui sigiliu fiscal de către persoane autorizate în acest scop de Ministerul Finanțelor Publice.
+(5) Aparatele de marcat electronice fiscale vor fi sigilate prin aplicarea unui sigiliu fiscal de către persoane autorizate în acest scop de Ministerul Economiei și Finanțelor.

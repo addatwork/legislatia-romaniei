@@ -18,7 +18,7 @@ d) nepredarea bonului fiscal clientului de către operatorul aparatului de marca
 
 e) neîndeplinirea de către utilizatorii aparatelor de marcat electronice fiscale a obligației de a afișa anunțurile de atenționare prevăzute la art. 9 alin. (2);
 
-f) neîndeplinirea de către utilizatorii aparatelor de marcat electronice fiscale a obligației de a preda raportul memoriei fiscale, conform dispozițiilor art. 4 alin. (10);
+f) abrogată;
 
 g) nerespectarea de către utilizatori a obligației de a anunța unitatea de service desemnată de distribuitorul autorizat ori, după caz, distribuitorul sau reprezentantul acestuia în momentul constatării defectării aparatelor de marcat electronice fiscale;
 

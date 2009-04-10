@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 5
 
-(1) În vederea avizării modelelor de aparate de marcat electronice fiscale, autorizării distribuitorilor și înregistrării unităților de distribuție și/sau service acreditate de către aceștia se constituie, sub autoritatea Ministerului Finanțelor Publice, Comisia de avizare a distribuitorilor și a aparatelor de marcat electronice fiscale.
+(1) În vederea avizării modelelor de aparate de marcat electronice fiscale, autorizării distribuitorilor și înregistrării unităților de distribuție și/sau service acreditate de către aceștia se constituie, sub autoritatea Ministerului Economiei și Finanțelor, Comisia de avizare a distribuitorilor și a aparatelor de marcat electronice fiscale.
 
 (2) Comercializarea sau utilizarea aparatelor de marcat electronice fiscale pe teritoriul României este permisă numai dacă pentru respectivele aparate s-a obținut avizul comisiei prevăzute la alin. (1) și în condițiile stipulate în acest aviz.
 
