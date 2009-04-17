@@ -26,13 +26,13 @@ f^2) orice restricție cu privire la transferul de acțiuni;
 
 g) datele de identificare a primilor membri ai consiliului de administrație, respectiv a primilor membri ai consiliului de supraveghere;
 
-g^1) puterile conferite administratorilor și, după caz, directorilor, și dacă ei urmează să le exercite împreună sau separat;
+g^1) puterile conferite administratorilor și, după caz, directorilor, respectiv membrilor directoratului, și dacă ei urmează să le exercite împreună sau separat;
 
 h) datele de identificare a primilor cenzori sau a primului auditor financiar;
 
 i) clauze privind conducerea, administrarea, funcționarea și controlul gestiunii societății de către organele statutare, numărul membrilor consiliului de administrație sau modul de stabilire a acestui număr;
 
-i^1) puterile de reprezentare conferite administratorilor și, după caz, directorilor, respectiv membrilor directoratului, și dacă ei urmează să le exercite împreună sau separat;
+i^1) abrogată;
 
 j) durata societății;
 
