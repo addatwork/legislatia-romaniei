@@ -8,11 +8,11 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 (1) Documentațiile tehnico-economice aferente obiectivelor de investiții noi care se finanțează, potrivit legii, din fonduri publice se aproba de către:
 
-a) Guvern, pentru valori mai mari de 20 milioane lei;
+a) Guvernul, pentru valori mai mari de 25 milioane lei;
 
-b) ordonatorii principali de credite, pentru valori cuprinse între 3 milioane lei și 20 milioane lei;
+b) ordonatorii principali de credite, pentru valori cuprinse între 4 milioane lei și 25 milioane lei;
 
-c) ceilalți ordonatori de credite, pentru valori până la 3 milioane lei, cu avizul prealabil al ordonatorului principal de credite.
+c) ceilalți ordonatori de credite, pentru valori până la 4 milioane lei, cu avizul prealabil al ordonatorului principal de credite.
 
 (2) Documentațiile tehnico-economice aferente investițiilor publice ce se realizează pe bază de credite externe contractate sau garantate de stat, indiferent de valoarea acestora, se supun aprobării Guvernului.
 
