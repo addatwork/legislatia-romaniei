@@ -8,9 +8,9 @@ cale: ["Capitolul IV"]
 
 (1) Procedurile desfășurate potrivit Legii nr. 300/2004, cu modificările și completările ulterioare, se vor finaliza potrivit prevederilor legii aplicabile la data inițierii acestora.
 
-(2) Persoanele fizice și asociațiile familiale autorizate și înregistrate în registrul comerțului în temeiul unor acte normative anterioare prezentei ordonanțe de urgență pot funcționa în baza certificatului de înregistrare, emis de oficiul registrului comerțului de pe lângă tribunal, un an de la data intrării în vigoare a prezentei ordonanțe de urgență.
+(2) Persoanele fizice și asociațiile familiale autorizate și înregistrate în registrul comerțului în temeiul unor acte normative anterioare prezentei ordonanțe de urgență pot funcționa în baza certificatului de înregistrare, emis de oficiul registrului comerțului de pe lângă tribunal, o perioadă de 2 ani de la data intrării în vigoare a prezentei ordonanțe de urgență.
 
-(3) Până la împlinirea termenului de un an, persoanele prevăzute la alin. (2) vor opta pentru desfășurarea activității în una dintre formele prevăzute de prezenta ordonanță de urgență. Dispozițiile cap. II se aplică în mod corespunzător.
+(3) Până la împlinirea termenului de 2 ani, persoanele prevăzute la alin. (2) vor opta pentru desfășurarea activității în una dintre formele prevăzute de prezenta ordonanță de urgență. Dispozițiile cap. II se aplică în mod corespunzător.
 
 (4) Persoanele prevăzute la alin. (2) care nu și-au exercitat dreptul de opțiune își încetează activitatea și vor fi radiate din registrul comerțului, din oficiu, fără nicio altă formalitate.
 
