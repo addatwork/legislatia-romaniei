@@ -6,7 +6,7 @@ cale: ["Capitolul III"]
 
 # Articolul 26
 
-(1) Anual, prin legea bugetului de stat se alocă fonduri în valoare de 0,2% din PIB pentru finanțarea programelor de dezvoltare și a măsurilor de sprijinire a înființării de noi întreprinderi și de susținere a dezvoltării întreprinderilor mici și mijlocii, la nivel național și local, prevăzute în Strategia guvernamentală pentru susținerea dezvoltării întreprinderilor mici și mijlocii, pentru perioada 2004-2008.
+(1) Anual, prin legea bugetului de stat se alocă fonduri în valoare de 0,4% din PIB pentru finanțarea programelor de dezvoltare și a măsurilor de sprijinire a înființării de noi întreprinderi și de susținere a dezvoltării întreprinderilor mici și mijlocii, la nivel național și local, prevăzute în Strategia guvernamentală pentru susținerea dezvoltării întreprinderilor mici și mijlocii, pentru perioada 2009-2013.
 
 (2) Sumele alocate pentru sprijinirea înființării de întreprinderi și susținerea dezvoltării întreprinderilor mici și mijlocii vor fi evidențiate și urmărite în mod distinct în bugetul de stat și în bugetele locale.
 
