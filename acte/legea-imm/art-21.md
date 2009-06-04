@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 7-a"]
 
 # Articolul 21
 
-(1) În scopul sprijinirii transferului, Agenția Națională pentru Întreprinderi Mici și Mijlocii și Cooperație va elabora un program multianual, prin care se vor susține integral cheltuielile cu privire la următoarele taxe și tarife:
+(1) În scopul sprijinirii transferului, Ministerul Întreprinderilor Mici și Mijlocii, Comerțului și Mediului de Afaceri va elabora un program multianual, prin care se vor susține integral cheltuielile cu privire la următoarele taxe și tarife:
 
 a) taxele și tarifele pentru operațiunile de înscriere a modificărilor efectuate de către Oficiul Național al Registrului Comerțului prin oficiile registrului comerțului de pe lângă tribunale, pentru înregistrarea transferului întreprinderii mici și mijlocii, precum și tarifele pentru serviciile de asistență prestate de oficiile registrului comerțului, pentru modificările necesare punerii în aplicare a transferului întreprinderii;
 
@@ -16,4 +16,4 @@ c) taxele de timbru pentru activitatea notarială, aferente actelor, în cazul c
 
 d) taxele de timbru pentru cedarea cu titlu gratuit a întreprinderii, fondului de comerț, în scopul asigurării transferului întreprinderilor mici și mijlocii.
 
-(2) Programul prevăzut la alin. (1) va fi finanțat prin bugetul Agenției Naționale pentru Întreprinderi Mici și Mijlocii și Cooperație.
+(2) Programul prevăzut la alin. (1) va fi finanțat prin bugetul Ministerului Întreprinderilor Mici și Mijlocii, Comerțului și Mediului de Afaceri.

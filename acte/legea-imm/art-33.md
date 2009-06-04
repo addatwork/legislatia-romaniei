@@ -20,7 +20,7 @@ b) de la 120.000.000 lei la 240.000.000 lei, pentru contravențiile prevăzute l
 
 (3) Cuantumul amenzilor prevăzute la alin. (2) poate fi actualizat prin hotărâre a Guvernului în funcție de evoluția indicelui inflației.
 
-(4) Constatarea contravențiilor prevăzute la alin. (1) și aplicarea sancțiunilor se fac de către personalul de control împuternicit în acest scop de Agenția Națională pentru Întreprinderi Mici și Mijlocii și Cooperație.
+(4) Constatarea contravențiilor prevăzute la alin. (1) și aplicarea sancțiunilor se fac de către personalul de control împuternicit în acest scop de Ministerul Întreprinderilor Mici și Mijlocii, Comerțului și Mediului de Afaceri.
 
 (5) Dispozițiile prezentei legi referitoare la contravenții se completează cu prevederile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările ulterioare, cu excepția prevederilor art. 28.
 

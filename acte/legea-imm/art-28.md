@@ -10,7 +10,7 @@ cale: ["Capitolul IV"]
 
 (2) În scopul sustenabilității rețelei teritoriale, Fondul național de garantare a creditelor pentru întreprinderile mici și mijlocii cogarantează și supraveghează activitatea filialelor.
 
-(3) Agenția Națională pentru Întreprinderi Mici și Mijlocii și Cooperație, în calitate de acționar majoritar al Fondului național de garantare a creditelor pentru întreprinderile mici și mijlocii, aprobă anual, prin ordin al președintelui Agenției Naționale pentru Întreprinderi Mici și Mijlocii și Cooperație, politica de risc a fondului.
+(3) Ministerul Întreprinderilor Mici și Mijlocii, Comerțului și Mediului de Afaceri, în calitate de acționar majoritar al Fondului național de garantare a creditelor pentru întreprinderile mici și mijlocii, aprobă anual, prin ordin al președintelui Ministerului Întreprinderilor Mici și Mijlocii, Comerțului și Mediului de Afaceri, politica de risc a fondului.
 
 (4) La capitalul social al Fondului Național de Garantare a Creditelor pentru Întreprinderi Mici și Mijlocii pot participa numai autoritățile publice și instituțiile financiare interne și internaționale.
 
