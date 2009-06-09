@@ -8,4 +8,6 @@ cale: ["Capitolul VI"]
 
 (1) După intrarea în vigoare a unui act normativ, pe durata existenței acestuia pot interveni diferite evenimente legislative, cum sunt: modificarea, completarea, abrogarea, republicarea, suspendarea sau altele asemenea.
 
+(1^1) După adoptarea lor, în situații temeinic justificate, actele normative pot fi completate sau, după caz, abrogate și înainte de data intrării lor în vigoare.
+
 (2) Evenimentele legislative pot fi dispuse prin acte normative ulterioare de același nivel sau de nivel superior, având ca obiect exclusiv evenimentul respectiv, dar și prin alte acte normative ulterioare care, în principal, reglementează o anumită problematica, iar ca măsura conexa dispun asemenea evenimente pentru a asigura corelarea celor două acte normative interferente.
