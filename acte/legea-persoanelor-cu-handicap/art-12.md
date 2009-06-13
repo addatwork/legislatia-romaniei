@@ -32,6 +32,6 @@ h) alocație lunară de plasament, acordată în condițiile legii, în cuantum 
 
 (5) Pe perioada acordării dreptului prevăzut la alin. (1) lit. b), pentru ceilalți copii aflați în îngrijire spre creștere și educare, persoana îndreptățită beneficiază și de drepturile prevăzute de Ordonanța de urgență a Guvernului nr. 148/2005, cu modificările și completările ulterioare, aprobată cu modificări și completări prin Legea nr. 7/2007.
 
-(6) Plata drepturilor prevăzute la alin. (1) și (2) se asigură, după caz, de la bugetul de stat, prin bugetul Ministerului Muncii, Familiei și Egalității de Șanse, sau din bugetul Fondului național unic de asigurări sociale de sănătate, potrivit legii.
+(6) Plata drepturilor prevăzute la alin. (1) și (2) se asigură, după caz, de la bugetul de stat, prin bugetul Ministerului Muncii, Familiei și Protecției Sociale, sau din bugetul Fondului național unic de asigurări sociale de sănătate, potrivit legii.
 
 (7) Cuantumul indemnizațiilor și ajutoarelor prevăzute la alin. (1) lit. b), e)-g) și la alin. (2) se actualizează anual cu indicele creșterii prețurilor de consum prin hotărâre a Guvernului.

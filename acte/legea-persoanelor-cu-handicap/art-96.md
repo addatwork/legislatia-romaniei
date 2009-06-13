@@ -22,6 +22,6 @@ e) transcrierea sau traducerea materialelor informative și culturale în sistem
 
 f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Handicap.
 
-(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii, Familiei și Egalității de Șanse, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
+(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii, Familiei și Protecției Sociale, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
 
 (4) Metodologia de selectare și finanțare a programelor de interes național se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.

@@ -26,4 +26,4 @@ a) adultul cu handicap grav sau accentuat, precum și persoana care îl însoțe
 
 b) adultul cu handicap mediu și ușor beneficiază de bilete de intrare în aceleași condiții ca pentru elevi și studenți.
 
-(5) Sumele aferente drepturilor prevăzute la alin. (3) și (4) se suportă din bugetul de stat, prin bugetul Ministerului Culturii și Cultelor, al Agenției Naționale pentru Sport, din bugetele locale sau, după caz, din bugetul organizatorilor publici ori privați.
+(5) Sumele aferente drepturilor prevăzute la alin. (3) și (4) se suportă din bugetul de stat, prin bugetul Ministerului Culturii, Cultelor și Patrimoniului Național, al Agenției Naționale pentru Sport, din bugetele locale sau, după caz, din bugetul organizatorilor publici ori privați.

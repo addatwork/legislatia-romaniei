@@ -18,4 +18,6 @@ b) să achiziționeze produse sau servicii realizate prin propria activitate a p
 
 (4) Fac excepție de la prevederile alin. (2) instituțiile publice de apărare națională, ordine publică și siguranță națională.
 
+(4^1) Fac excepție de la prevederile alin. (3) lit. b) unitățile protejate înființate în cadrul organizațiilor persoanelor cu handicap care pot desfășura și activități de vânzări/intermedieri, cu condiția ca minimum 75% din profitul obținut să fie destinat programelor de integrare socioprofesională pentru persoanele cu handicap din organizațiile respective. Aceste unități au obligația prezentării unui raport financiar la fiecare început de an, din care să rezulte cum au fost utilizate fondurile obținute prin activitatea comercială.
+
 (5) Monitorizarea și controlul respectării prevederilor alin. (2) și (3) se fac de către Inspecția Muncii.
