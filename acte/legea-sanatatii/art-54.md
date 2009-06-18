@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul III"]
 
 # Articolul 54
 
-(1) Finanțarea programelor naționale de sănătate se realizează de la bugetul de stat, din veniturile proprii ale Ministerului Sănătății Publice, bugetul Fondului național unic de asigurări sociale de sănătate, din transferuri de la bugetul de stat și din veniturile proprii, prin bugetul Ministerului Sănătății Publice, către bugetul Fondului național unic de asigurări sociale de sănătate, precum și din alte surse, inclusiv din donații și sponsorizări, în condițiile legii.
+(1) Finanțarea programelor naționale de sănătate se realizează de la bugetul de stat, din veniturile proprii ale Ministerului Sănătății, bugetul Fondului național unic de asigurări sociale de sănătate, din transferuri de la bugetul de stat și din veniturile proprii, prin bugetul Ministerului Sănătății, către bugetul Fondului național unic de asigurări sociale de sănătate, precum și din alte surse, inclusiv din donații și sponsorizări, în condițiile legii.
 
 (1^1) Abrogat.
 

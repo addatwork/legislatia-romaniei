@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul IV"]
 
 # Articolul 26
 
-(1) Activitatea de control în sănătatea publică se exercită de către personalul de specialitate împuternicit de instituțiile cu atribuții în domeniul controlului în sănătatea publică, conform normelor generale și specifice elaborate de către acestea și aprobate prin ordin al ministrului sănătății publice.
+(1) Activitatea de control în sănătatea publică se exercită de către personalul de specialitate împuternicit de instituțiile cu atribuții în domeniul controlului în sănătatea publică, conform normelor generale și specifice elaborate de către acestea și aprobate prin ordin al ministrului sănătății.
 
 (2) Pentru exercitarea activității de control în sănătatea publică, personalul împuternicit are drept de:
 

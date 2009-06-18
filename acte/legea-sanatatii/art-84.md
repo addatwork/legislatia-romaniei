@@ -6,4 +6,4 @@ cale: ["Titlul III", "Capitolul VII"]
 
 # Articolul 84
 
-În termen de 60 de zile de la intrarea în vigoare a prezentului titlu, Ministerul Sănătății Publice va elabora norme metodologice de aplicare a prezentului titlu, aprobate prin hotărâre a Guvernului.
+În termen de 60 de zile de la intrarea în vigoare a prezentului titlu, Ministerul Sănătății va elabora norme metodologice de aplicare a prezentului titlu, aprobate prin hotărâre a Guvernului.

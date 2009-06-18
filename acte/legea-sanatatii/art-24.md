@@ -8,4 +8,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 (1) Instituțiile și unitățile sanitare care asigură asistența de sănătate publică, în cazul apariției unui focar de boală transmisibilă, precum și în situația iminenței izbucnirii unei epidemii, au obligația să dispună măsuri specifice.
 
-(2) Măsurile privind prevenirea și gestionarea situațiilor de urgență generate de epidemii, precum și bolile transmisibile pentru care declararea, tratamentul sau internarea sunt obligatorii se stabilesc prin ordin al ministrului sănătății publice.
+(2) Măsurile privind prevenirea și gestionarea situațiilor de urgență generate de epidemii, precum și bolile transmisibile pentru care declararea, tratamentul sau internarea sunt obligatorii se stabilesc prin ordin al ministrului sănătății.

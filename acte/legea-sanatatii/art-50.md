@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 50
 
-Ministerul Sănătății Publice, ca autoritate centrală în domeniul asistenței de sănătate, asigura coordonarea tuturor programelor naționale de sănătate prin îndeplinirea următoarelor atribuții:
+Ministerul Sănătății, ca autoritate centrală în domeniul asistenței de sănătate, asigură coordonarea tuturor programelor naționale de sănătate prin îndeplinirea următoarelor atribuții:
 
 a) aprobă domeniile prioritare de acțiune și strategia programelor naționale de sănătate pe termen scurt, mediu și lung;
 

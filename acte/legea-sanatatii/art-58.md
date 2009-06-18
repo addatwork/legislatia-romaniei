@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul IV"]
 
 # Articolul 58
 
-În termen de 3 zile de la intrarea în vigoare a prezentului titlu, se aprobă Regulamentul de organizare și funcționare a structurii cu atribuții în elaborarea și coordonarea programelor naționale de sănătate, prin ordin al ministrului sănătății publice.
+În termen de 3 zile de la intrarea în vigoare a prezentului titlu, se aprobă Regulamentul de organizare și funcționare a structurii cu atribuții în elaborarea și coordonarea programelor naționale de sănătate, prin ordin al ministrului sănătății.

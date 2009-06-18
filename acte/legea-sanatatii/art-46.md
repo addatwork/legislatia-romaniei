@@ -8,7 +8,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 Elaborarea programelor naționale de sănătate are la bază următoarele obiective:
 
-a) rezolvarea cu prioritate a problemelor de sănătate, în conformitate cu Strategia naționala de sănătate a Ministerului Sănătății Publice;
+a) rezolvarea cu prioritate a problemelor de sănătate, în conformitate cu Strategia națională de sănătate a Ministerului Sănătății;
 
 b) utilizarea eficientă a resurselor alocate pentru îndeplinirea obiectivelor și indicatorilor aprobați;
 

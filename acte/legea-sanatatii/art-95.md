@@ -8,6 +8,6 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 4-a"]
 
 (1) Asistența medicală privată de urgență în faza spitalicească este asigurată de spitalele private, pe baza unui contract direct cu beneficiarul, cu asigurătorul privat al acestuia sau la solicitarea directă a beneficiarului ori a aparținătorilor acestuia. În cazul pacienților cu funcțiile vitale în pericol, spitalele private au obligația de a acorda gratuit primul ajutor, până la transferul acestora în condiții de siguranță la un spital public.
 
-(2) Asistența medicală privată de urgență este acordată de instituții private, cu respectarea standardelor minime de calitate și de operare impuse serviciilor publice de Ministerul Sănătății Publice.
+(2) Asistența medicală privată de urgență este acordată de instituții private, cu respectarea standardelor minime de calitate și de operare impuse serviciilor publice de Ministerul Sănătății.
 
 (3) Asistența medicală privată de urgență include și misiuni de ambulanță aeriană asigurate în baza unor contracte cu beneficiarii sau cu asigurătorii privați ai acestora.

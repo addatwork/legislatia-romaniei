@@ -12,7 +12,7 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 2-a"]
 
 (3) Acordarea primului ajutor calificat se efectuează în regim public, este o datorie a statului și un drept al cetățeanului și nu poate fi efectuată în scop comercial.
 
-(4) Primul ajutor calificat se acordă într-un cadru instituționalizat, de echipe aflate sub coordonarea inspectoratelor pentru situații de urgență, în colaborare cu autoritățile publice locale și structurile Ministerului Sănătății Publice.
+(4) Primul ajutor calificat se acordă într-un cadru instituționalizat, de echipe aflate sub coordonarea inspectoratelor pentru situații de urgență, în colaborare cu autoritățile publice locale și structurile Ministerului Sănătății.
 
 (5) Echipele de prim ajutor calificat vor fi dotate cu echipamente specifice, inclusiv pentru defibrilare semiautomată.
 

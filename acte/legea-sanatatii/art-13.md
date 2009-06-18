@@ -6,9 +6,9 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 13
 
-(1) Institutele sau centrele de sănătate publică sunt instituții publice regionale sau naționale, cu personalitate juridică, în subordinea Ministerului Sănătății Publice, și care coordonează tehnic și metodologic activitatea de specialitate în domeniul fundamentării, elaborării și implementării strategiilor privitoare la prevenirea îmbolnăvirilor, controlul bolilor transmisibile și netransmisibile și a politicilor de sănătate publică din domeniile specifice, la nivel național și/sau regional.
+(1) Institutele sau centrele de sănătate publică sunt instituții publice regionale sau naționale, cu personalitate juridică, în subordinea Ministerului Sănătății, și care coordonează tehnic și metodologic activitatea de specialitate în domeniul fundamentării, elaborării și implementării strategiilor privitoare la prevenirea îmbolnăvirilor, controlul bolilor transmisibile și netransmisibile și a politicilor de sănătate publică din domeniile specifice, la nivel național și/sau regional.
 
-(2) Institutele naționale de cercetare-dezvoltare în domeniile sănătății publice sunt instituții publice cu personalitate juridică, în coordonarea Ministerului Sănătății Publice.
+(2) Institutele naționale de cercetare-dezvoltare în domeniile sănătății publice sunt instituții publice cu personalitate juridică, în coordonarea Ministerului Sănătății.
 
 (3) La aceeași dată la care instituțiile prevăzute la alin. (1) încep să funcționeze, sintagmele "autorități de sănătate publică județene și a municipiului București" și "autorități de sănătate publică teritoriale" se înlocuiesc cu expresia "instituții care desfășoară activități în domeniul sănătății publice care preiau atribuțiile acestora".
 

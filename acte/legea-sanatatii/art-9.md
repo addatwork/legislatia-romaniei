@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 9
 
-(1) Programele naționale de sănătate reprezintă cadrul implementării obiectivelor politicii și strategiei sănătății publice de către Ministerul Sănătății Publice, ca autoritate centrală a domeniului de sănătate publică.
+(1) Programele naționale de sănătate reprezintă cadrul implementării obiectivelor politicii și strategiei sănătății publice de către Ministerul Sănătății, ca autoritate centrală a domeniului de sănătate publică.
 
 (2) Programele naționale de sănătate se adresează populației și sunt orientate către promovarea sănătății, prevenirea îmbolnăvirilor și prelungirea vieții de bună calitate.
 
@@ -14,4 +14,4 @@ cale: ["Titlul I", "Capitolul II"]
 
 (4) Programele naționale de sănătate sunt finanțate de la bugetul de stat, bugetul Fondului național unic de asigurări sociale de sănătate, din fonduri externe rambursabile și nerambursabile, din venituri proprii, donații și sponsorizări, precum și din alte surse, potrivit legii.
 
-(5) Programele naționale de sănătate sunt organizate, monitorizate și supuse controlului Ministerului Sănătății Publice.
+(5) Programele naționale de sănătate sunt organizate, monitorizate și supuse controlului Ministerului Sănătății.
