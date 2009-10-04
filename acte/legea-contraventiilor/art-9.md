@@ -14,8 +14,6 @@ cale: ["Capitolul I"]
 
 (4) La primul termen de judecată, instanța, cu citarea contravenientului, poate acorda acestuia, la cerere, un termen de 30 de zile, în vederea achitării integrale a amenzii.
 
-(5) În cazul în care contravenientul nu a achitat amenda în termenul prevăzut la alin. (4), instanța procedează la înlocuirea amenzii cu sancțiunea obligării la prestarea unei activități în folosul comunității, cu acordul acestuia.
+(5) În cazul în care contravenientul nu achită amenda în termenul prevăzut la alin. (4), instanța procedează la înlocuirea amenzii cu sancțiunea obligării la prestarea unei activități în folosul comunității.
 
 (6) Hotărârea prin care s-a aplicat sancțiunea prestării unei activități în folosul comunității este supusă recursului.
-
-> Sintagma „cu acordul acestuia” din alin. (5) nu mai produce efecte din 12 februarie 2009: declarat neconstituțional prin Decizia Curții Constituționale nr. 1.354/2008 (Monitorul Oficial nr. 887 din 29 decembrie 2008).
