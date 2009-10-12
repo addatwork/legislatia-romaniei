@@ -8,6 +8,8 @@ cale: ["Capitolul IV"]
 
 (1) Consiliile locale, județene și Consiliul General al Municipiului București, după caz, pot aproba contractarea sau garantarea de împrumuturi interne ori externe pe termen scurt, mediu și lung, pentru realizarea de investiții publice de interes local, precum și pentru refinanțarea datoriei publice locale.
 
+(1^1) Consiliile locale, județene și Consiliul General al Municipiului București, după caz, pot aproba avalizarea biletelor la ordin emise de operatorii economici și serviciile publice din subordinea acestora pentru realizarea de investiții publice de interes local, în vederea asigurării plății combustibililor pentru producerea energiei termice pentru populație și a refinanțării datoriei publice locale.
+
 (2) Consiliile locale, județene și Consiliul General al Municipiului București, după caz, hotărăsc, la propunerea ordonatorului principal de credite, contractarea sau garantarea de împrumuturi, cu votul a cel puțin jumătate plus unu din numărul consilierilor în funcție.
 
 (3) Autoritățile administrației publice locale pot contracta sau garanta împrumuturi în condițiile alin. (1), potrivit legii, numai cu avizul comisiei de autorizare a împrumuturilor locale.
