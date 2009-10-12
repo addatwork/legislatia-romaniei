@@ -18,6 +18,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (6) Efectuarea plăților, în limita creditelor bugetare aprobate, se face numai pe bază de acte justificative, întocmite în conformitate cu dispozițiile legale, și numai după ce acestea au fost lichidate și ordonanțate potrivit prevederilor art. 24 și 25, după caz.
 
-(7) Guvernul poate stabili prin hotărâre, la propunerea ministrului finanțelor publice, acțiunile și categoriile de cheltuieli pentru care se pot efectua plati în avans de până la 30% din fondurile publice, criteriile, procedurile și limitele care se vor folosi în acest scop.
+(7) Guvernul poate stabili prin hotărâre, la propunerea ministrului finanțelor publice, acțiunile și categoriile de cheltuieli pentru care se pot efectua plăți în avans de până la 30% din fondurile publice, criteriile, procedurile, precum și limitele care se vor folosi în acest scop.
+
+(7^1) Excepție fac proiectele de cercetare științifică, obținute prin competiții naționale, pentru care se pot efectua plăți în avans de minimum 30% și maximum 90%, din fondurile publice, la începutul fiecărei etape de cercetare.
 
 (8) Sumele reprezentând plati în avans, efectuate potrivit alin. (7) și nejustificate prin bunuri livrate, lucrări executate și servicii prestate până la sfârșitul anului, în condițiile prevederilor contractuale, vor fi recuperate de către instituția publică care a acordat avansurile și se vor restitui bugetului din care au fost avansate. În cazul nelivrarii bunurilor, neefectuarii lucrărilor și serviciilor angajate pentru care s-au plătit avansuri, recuperarea sumelor de către instituția publică se face cu perceperea majorărilor de întârziere existente pentru veniturile bugetare, calculate pentru perioada de când s-au acordat și până s-au recuperat.

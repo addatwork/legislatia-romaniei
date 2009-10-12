@@ -1,10 +1,10 @@
 ---
 articol: 1
-titlu: "Obiectul legii"
+titlu: ""
 cale: ["Capitolul I"]
 ---
 
-# Articolul 1 - Obiectul legii
+# Articolul 1
 
 (1) Prezenta lege stabilește principiile, cadrul general și procedurile privind formarea, administrarea, angajarea și utilizarea fondurilor publice, precum și responsabilitățile instituțiilor publice implicate în procesul bugetar.
 
