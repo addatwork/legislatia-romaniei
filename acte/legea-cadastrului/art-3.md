@@ -20,4 +20,4 @@ cale: ["Titlul I", "Capitolul I"]
 
 (7) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se vor stabili prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin ordin al ministrului administrației și internelor.
 
-(8) Directorul general îndeplinește atribuțiile și responsabilitățile ordonatorului principal de credite, prin emiterea de ordine cu caracter individual și normativ. Ordinele cu caracter normativ se publică în Monitorul Oficial al României, Partea I, și reprezintă Agenția Națională pe plan intern și internațional.
+(8) Directorul general este ordonator de credite și reprezintă Agenția Națională pe plan intern și internațional. În îndeplinirea atribuțiilor și responsabilităților, directorul general emite ordine cu caracter individual și normativ. Ordinele cu caracter normativ se publică în Monitorul Oficial al României, Partea I.

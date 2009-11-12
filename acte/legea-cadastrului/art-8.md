@@ -6,21 +6,17 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 8
 
-(1) Finanțarea cheltuielilor curente și de capital ale Agenției Naționale și ale unităților subordonate se asigură integral din venituri proprii.
+(1) Activitatea Agenției Naționale și a unităților subordonate este finanțată integral de la bugetul de stat, prin bugetul Ministerului Administrației și Internelor. Agenția Națională poate beneficia de programe cu finanțare internațională.
 
-(2) Veniturile proprii se constituie din:
+(2) Toate încasările Agenției Naționale și ale unităților subordonate se fac venit la bugetul de stat. Agenția Națională și unitățile subordonate încasează sume din:
 
-a) încasări din servicii prestate;
+a) servicii prestate;
 
 b) tarife stabilite conform actelor normative;
 
 c) închirieri de spații și aparatură;
 
-d) donații și sponsorizări primite potrivit legii;
-
-e) dobânzi aferente disponibilităților din conturi și din depozite;
-
-f) alte venituri.
+d) alte sume încasate în condițiile legii.
 
 (3) Tarifele și încasările prevăzute la alin. (2) lit. a) și b) nu sunt purtătoare de T.V.A. și se deduc din taxa notarială de timbru, fiind incluse în cazul operațiunilor de publicitate imobiliară în taxa notarială de timbru, pentru actele translative ale dreptului de proprietate sau constitutive ale dezmembrămintelor acestuia; aceste tarife nu pot depăși 80% din valoarea taxei notariale de timbru.
 
@@ -35,12 +31,6 @@ f) alte venituri.
 (8) Veniturile încasate se virează în contul Agenției Naționale deschis la Trezoreria Statului.
 
 (9) Agenția Națională poate colabora cu persoane fizice și juridice române sau străine de specialitate, în condițiile legii, pentru realizarea unor obiective de interes comun, corespunzătoare domeniului său de activitate.
-
-(10) Agenția Națională poate contracta credite bancare în condițiile prevăzute de lege.
-
-(11) Agenția Națională întocmește anual bugetul de venituri și cheltuieli, în conformitate cu prevederile legale în vigoare.
-
-(12) Excedentele anuale se reportează în anul bugetar următor.
 
 (13) Ministerul Administrației și Internelor, prin Agenția Națională, își va asuma întreaga responsabilitate în implementarea Proiectului cadastrului și publicității imobiliare, finanțat prin împrumut de la Banca Internațională pentru Reconstrucție și Dezvoltare (BIRD), și a celorlalte acorduri internaționale ce implică împrumuturi nerambursabile sau garanții de la stat, asumate anterior de Oficiul Național de Cadastru, Geodezie și Cartografie, inclusiv pentru partea preluată de la Ministerul Justiției.
 
