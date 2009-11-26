@@ -10,7 +10,7 @@ cale: ["Capitolul VIII"]
 
 a) refuzul primirii în adapost ori refuzul de a acorda, la solicitarea motivată a asistentului familial, îngrijire medicală gratuită celui aflat în suferinta vizibila, pentru înlăturarea consecințelor violențelor;
 
-b) nesesizarea de către asistentul familial, în condițiile prevăzute la art. 13 alin. (2), a Autorității Naționale pentru Protecția Copilului și Adopție, respectiv a serviciului public specializat de la nivel local;
+b) abrogată;
 
 c) schimbarea destinației adapostului.
 
