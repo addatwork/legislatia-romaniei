@@ -20,6 +20,6 @@ e) un preaviz plătit, de minimum 30 de zile lucrătoare, acordat la desfacerea 
 
 f) posibilitatea de a lucra mai puțin de 8 ore pe zi, în condițiile legii, în cazul în care beneficiază de recomandarea comisiei de evaluare în acest sens;
 
-g) scutirea de plată impozitului pe salariu.
+g) abrogată;
 
 (2) Finanțarea drepturilor prevăzute la alin. (1) lit. a) și c) pentru persoanele cu handicap aflate în căutarea unui loc de muncă se suportă din bugetul asigurărilor pentru șomaj, în condițiile legii.

@@ -12,7 +12,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 a) acordarea unei camere de locuit, suplimentar față de normele minimale de locuit prevăzute de lege, pe baza contractelor de închiriere pentru locuințele care aparțin domeniului public sau privat al statului ori al unităților administrativ-teritoriale ale acestuia;
 
-b) stabilirea chiriei, în condițiile legii, pe baza contractelor de închiriere pentru suprafețele locative cu destinație de locuințe, deținute de stat sau de unitățile administrativ-teritoriale ale acestuia, la tariful minim prevăzut de lege.
+b) scutirea de la plata chiriei pentru suprafețele locative cu destinație de locuințe deținute de stat sau de unitățile administrativ-teritoriale ale acestuia și care sunt în folosința acestor persoane.
 
 (3) Beneficiază de prevederile alin. (2) și familia sau reprezentantul legal pe perioada în care are în îngrijire un copil ori un adult cu handicap grav.
 
