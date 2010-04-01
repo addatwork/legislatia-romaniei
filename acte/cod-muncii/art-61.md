@@ -15,5 +15,3 @@ b) în cazul în care salariatul este arestat preventiv pentru o perioadă mai m
 c) în cazul în care, prin decizie a organelor competente de expertiză medicală, se constată inaptitudinea fizică și/sau psihică a salariatului, fapt ce nu permite acestuia să își îndeplinească atribuțiile corespunzătoare locului de muncă ocupat;
 
 d) în cazul în care salariatul nu corespunde profesional locului de muncă în care este încadrat.
-
-e) în cazul în care salariatul îndeplinește condițiile de vârstă standard și stagiu de cotizare și nu a solicitat pensionarea în condițiile legii.

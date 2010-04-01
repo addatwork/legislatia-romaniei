@@ -6,13 +6,13 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea 1"]
 
 # Articolul 56
 
-Contractul individual de muncă încetează de drept:
+Contractul individual de muncă existent încetează de drept:
 
 a) la data decesului salariatului;
 
 b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului;
 
-d) la data comunicării deciziei de pensionare pentru limită de vârsta, pensionare anticipată, pensionare anticipată parțială sau pensionare pentru invaliditate a salariatului, potrivit legii;
+d) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare;
 
 e) ca urmare a constatării nulității absolute a contractului individual de muncă, de la data la care nulitatea a fost constatată prin acordul părților sau prin hotărâre judecătorească definitivă;
 
@@ -27,3 +27,5 @@ i) ca urmare a interzicerii exercitării unei profesii sau a unei funcții, ca m
 j) la data expirării termenului contractului individual de muncă încheiat pe durată determinată;
 
 k) retragerea acordului părinților sau al reprezentanților legali, în cazul salariaților cu vârsta cuprinsă între 15 și 16 ani.
+
+(2) Pentru situațiile prevăzute la alin. (1) lit. d)-k), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
