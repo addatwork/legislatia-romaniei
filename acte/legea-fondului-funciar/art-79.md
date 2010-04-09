@@ -10,4 +10,4 @@ cale: ["Capitolul VI"]
 
 (2) Lucrările necesare pentru protecția și ameliorarea solului se stabilesc pe baza de studii și proiecte, întocmite la cerere de organele de cercetare și proiectare de specialitate, în corelare cu cele de amenajare și organizare a teritoriului, și se executa de către deținătorii terenurilor sau prin grija acestora, de către unități specializate în execuția unor asemenea lucrări.
 
-(3) Statul sprijină realizarea lucrărilor de protecție și ameliorare a solului, suportând parțial sau total cheltuielile în limita alocatiei bugetare aprobate, pe baza notelor de fundamentare elaborate de unitățile de cercetare și proiectare, însușite de organele agricole de specialitate județene și aprobate de către Ministerul Agriculturii și Alimentatiei.
+(3) Statul sprijină realizarea lucrărilor de protecție și ameliorare a solului, suportând parțial sau total cheltuielile în limita alocației bugetare aprobate, pe baza notelor de fundamentare elaborate de unitățile de cercetare și proiectare, însușite de organele agricole de specialitate județene și aprobate de către Ministerul Agriculturii și Dezvoltării Rurale.

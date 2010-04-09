@@ -8,7 +8,7 @@ cale: ["Capitolul VI"]
 
 Schimbarea categoriei de folosință a terenurilor arabile ale persoanelor juridice, în alte categorii de folosință agricolă, se poate face cu avizul organelor agricole de specialitate județene, numai în următoarele cazuri:
 
-a) terenurile arabile situate în zonele de deal, ce constituie enclave din masivele de vii și livezi, din podgoriile și bazinele pomicole consacrate, stabilite de organele de specialitate ale Ministerului Agriculturii și Alimentatiei, pot fi transformate în plantații viticole și pomicole;
+a) terenurile arabile situate în zonele de deal, ce constituie enclave din masivele de vii și livezi, din podgoriile și bazinele pomicole consacrate, stabilite de organele de specialitate ale Ministerului Agriculturii și Dezvoltării Rurale, pot fi transformate în plantații viticole și pomicole;
 
 b) terenurile arabile din zonele de șes, necesare completării masivelor viticole destinate pentru struguri de masa și stafide și bazinele pomicole destinate culturii piersicului și caisului, stabilite de organele de specialitate ale Ministerului Agriculturii și Alimentației, pot fi transformate în plantații viticole și pomicole;
 

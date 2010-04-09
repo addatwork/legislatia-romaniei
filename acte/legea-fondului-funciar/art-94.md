@@ -8,8 +8,8 @@ cale: ["Capitolul VII"]
 
 Folosirea definitivă sau temporară a terenurilor agricole în alte scopuri decât producția agricolă se aproba după cum urmează:
 
-a) de organele agricole județene, prin oficiul de cadastru agricol și organizarea teritoriului agricol județean sau al municipiului București, pentru terenurile agricole de până la 1 ha. Aprobarea pentru orice extindere a acestei suprafețe de teren se da de către Ministerul Agriculturii și Alimentatiei;
+a) de organele agricole județene, prin oficiul de cadastru agricol și organizarea teritoriului agricol județean sau al municipiului București, pentru terenurile agricole de până la 1 ha. Aprobarea pentru orice extindere a acestei suprafețe de teren se da de către Ministerul Agriculturii și Dezvoltării Rurale;
 
-b) de Ministerul Agriculturii și Alimentatiei, pentru terenurile agricole în suprafața de până la 100 ha;
+b) de Ministerul Agriculturii și Dezvoltării Rurale, pentru terenurile agricole în suprafață de până la 100 ha;
 
 c) de Guvern, pentru terenurile agricole a căror suprafață depășește 100 ha.

@@ -12,4 +12,4 @@ cale: ["Capitolul III"]
 
 (3) Persoanele prevăzute la alin. (1) vor formula cererile în termenul, cu procedura și în condițiile prevăzute la art. 9 alin. (3)-(9).
 
-(4) Terenurile prevăzute la alin. (1), precum și la art. 46 și 47 vor fi gospodarite și exploatate în regim silvic, potrivit legii. Regimul silvic pentru pădurile proprietate privată se va elabora și se va aproba în termen de 3 luni de la intrarea în vigoare a prezentei legi, prin grija Ministerului Apelor, Pădurilor și Protecției Mediului. Punerea în posesie a pădurilor, zavoaielor, tufarisurilor, a pasunilor și fanetelor împădurite se va face numai după stabilirea regimului silvic al acestora.
+(4) Terenurile prevăzute la alin. (1), precum și la art. 46 și 47 vor fi gospodarite și exploatate în regim silvic, potrivit legii. Regimul silvic pentru pădurile proprietate privată se va elabora și se va aproba în termen de 3 luni de la intrarea în vigoare a prezentei legi, prin grija Ministerului Ministerului Mediului și Pădurilor. Punerea în posesie a pădurilor, zavoaielor, tufarisurilor, a pasunilor și fanetelor împădurite se va face numai după stabilirea regimului silvic al acestora.

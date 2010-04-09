@@ -12,4 +12,4 @@ cale: ["Capitolul II"]
 
 (3) La expirarea termenului prevăzut la art. 27, comisiile de lichidare vor prezenta bilanțul de lichidare și raportul explicativ organului de specialitate al prefecturii sau al Primăriei Municipiului București, investit cu atribuții de control financiar, potrivit legii, pentru descărcare.
 
-(4) Actele de constatare a datoriilor față de stat și față de alte persoane juridice, rămase după terminarea operațiunilor de lichidare, întocmite de către comisia de lichidare, vor fi avizate și centralizate de către Ministerul Finanțelor, după care Guvernul le va prezenta Parlamentului, cu propuneri de rezolvare.
+(4) Actele de constatare a datoriilor față de stat și față de alte persoane juridice, rămase după terminarea operațiunilor de lichidare, întocmite de către comisia de lichidare, vor fi avizate și centralizate de către Ministerul Finanțelor Publice, după care Guvernul le va prezenta Parlamentului, cu propuneri de rezolvare.

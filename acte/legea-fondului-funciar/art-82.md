@@ -8,8 +8,8 @@ cale: ["Capitolul VI"]
 
 (1) Terenurile care prin degradare și poluare și-au pierdut, total sau parțial, capacitatea de producție pentru culturi agricole sau silvice vor fi constituite în perimetre de ameliorare.
 
-(2) Grupele de terenuri care intră în perimetrele de ameliorare se stabilesc de Ministerul Agriculturii și Alimentatiei și de Ministerul Apelor, Pădurilor și Protecției Mediului, la propunerile ce au la baza situațiile înaintate de comune, orașe și municipii.
+(2) Grupele de terenuri care intra în perimetrele de ameliorare se stabilesc de Ministerul Agriculturii și Dezvoltării Rurale și de Ministerul Mediului și Pădurilor, la propunerile ce au la baza situațiile înaintate de comune, orașe și municipii.
 
-(3) Delimitarea perimetrelor de ameliorare se face de către o comisiei de specialiști, al cărei regulament de organizare și funcționare se aprobă de Ministerul Agriculturii și Alimentatiei și de Ministerul Apelor, Pădurilor și Protecției Mediului.
+(3) Delimitarea perimetrelor de ameliorare se face de către o comisiei de specialiști, al cărei regulament de organizare și funcționare se aprobă de Ministerul Agriculturii și Dezvoltării Rurale și de Ministerul Mediului și Pădurilor.
 
-(4) Documentațiile întocmite se avizează de organele județene agricole și silvice și de protecția mediului și se înaintează la Ministerul Agriculturii și Alimentatiei care, împreună cu ministerele și departamentele interesate, vor stabili programele de proiectare, finanțare și execuție.
+(4) Documentațiile întocmite se avizează de organele județene agricole și silvice și de protecția mediului și se înaintează la Ministerul Agriculturii și Dezvoltării Rurale care, împreună cu ministerele și departamentele interesate, vor stabili programele de proiectare, finanțare și execuție.
