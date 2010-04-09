@@ -17,5 +17,3 @@ cale: ["Capitolul I"]
 (5) În vederea elaborării evaluării preliminare a impactului propunerilor legislative inițiate de deputați și senatori, precum și în cazul celor bazate pe inițiativa cetățenilor, membrii Parlamentului pot solicita Guvernului asigurarea accesului la datele și informațiile necesare realizării acesteia.
 
 (6) Aplicarea dispozițiilor alin. (1)-(5) nu este obligatorie în cazul inițiativelor legislative ale deputaților și senatorilor, precum și al celor bazate pe inițiativa cetățenilor.
-
-(7) În cazul elaborării evaluării preliminare a impactului propunerilor legislative inițiate de deputați și senatori, precum și în cazul celor bazate pe inițiativa cetățenilor, membrii Parlamentului pot solicita Guvernului asigurarea accesului la datele și informațiile necesare realizării acesteia.
