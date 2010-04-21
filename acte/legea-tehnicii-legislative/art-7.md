@@ -1,15 +1,19 @@
 ---
 articol: 7
-titlu: "Forma de redactare a actelor normative"
+titlu: "Evaluarea preliminară a impactului noilor reglementări"
 cale: ["Capitolul I"]
 ---
 
-# Articolul 7 - Forma de redactare a actelor normative
+# Articolul 7 - Evaluarea preliminară a impactului noilor reglementări
 
-(1) Proiectele de legi, propunerile legislative și celelalte proiecte de acte normative se redactează în forma prescriptivă proprie normelor juridice.
+(1) Evaluarea preliminară a impactului proiectelor de lege, a propunerilor legislative și a celorlalte proiecte de acte normative reprezintă un set de activități și proceduri realizate cu scopul de a asigura o fundamentare adecvată a inițiativelor legislative. Evaluarea preliminară a impactului presupune identificarea și analizarea efectelor economice, sociale, de mediu, legislative și bugetare pe care le produc reglementările propuse.
 
-(2) Prin modul de exprimare actul normativ trebuie să asigure dispozițiilor sale un caracter obligatoriu.
+(2) Evaluarea preliminară a impactului proiectelor de acte normative este considerată a fi modalitatea de fundamentare pentru soluțiile legislative propuse și trebuie realizată înainte de adoptarea actelor normative.
 
-(3) Dispozițiile cuprinse în actul normativ pot fi, după caz, imperative, supletive, permisive, alternative, derogatorii, facultative, tranzitorii, temporare, de recomandare sau altele asemenea; aceste situații trebuie să rezulte expres din redactarea normelor.
+(3) Fundamentarea noii reglementări trebuie să aibă în vedere atât evaluarea impactului legislației specifice în vigoare la momentul elaborării proiectului de act normativ, cât și evaluarea impactului politicilor publice pe care proiectul de act normativ le implementează.
 
-(4) Textul legislativ trebuie să fie formulat clar, fluent și inteligibil, fără dificultăți sintactice și pasaje obscure sau echivoce. Nu se folosesc termeni cu încărcătură afectivă. Forma și estetica exprimării nu trebuie să prejudicieze stilul juridic, precizia și claritatea dispozițiilor.
+(4) Evaluarea preliminară a impactului este realizată de inițiatorul proiectului de act normativ. În cazul unor proiecte de acte normative complexe, evaluarea impactului poate fi realizată, pe baza unui contract de prestări de servicii, de către institute de cercetare științifică, universități, societăți comerciale sau organizații neguvernamentale, în conformitate cu prevederile legale în vigoare referitoare la achizițiile publice.
+
+(5) În vederea elaborării evaluării preliminare a impactului propunerilor legislative inițiate de deputați și senatori, precum și în cazul celor bazate pe inițiativa cetățenilor, membrii Parlamentului pot solicita Guvernului asigurarea accesului la datele și informațiile necesare realizării acesteia.
+
+(6) Aplicarea dispozițiilor alin. (1)-(5) nu este obligatorie în cazul inițiativelor legislative ale deputaților și senatorilor, precum și al celor bazate pe inițiativa cetățenilor.

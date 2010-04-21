@@ -1,9 +1,11 @@
 ---
 articol: 81
-titlu: "Publicarea"
+titlu: "Subordonarea față de actele de nivel superior"
 cale: ["Capitolul IX"]
 ---
 
-# Articolul 81 - Publicarea
+# Articolul 81 - Subordonarea față de actele de nivel superior
 
-În vederea intrării lor în vigoare, actele normative adoptate de autoritățile administrației publice locale se aduc la cunoștința publică, în condițiile Legii nr. 215/2001, prin afișare în locuri autorizate și prin publicare într-un cotidian local de mare tiraj.
+(1) La elaborarea proiectelor de hotărâri, ordine sau dispoziții se va avea în vedere caracterul lor de acte subordonate legilor, hotărârilor și ordonanțelor Guvernului și altor acte de nivel superior.
+
+(2) Reglementările cuprinse în hotărârile consiliilor locale și ale consiliilor județene, precum și cele cuprinse în ordinele prefecților sau în dispozițiile primarilor nu pot contraveni Constituției României și reglementărilor din actele normative de nivel superior.

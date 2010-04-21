@@ -1,9 +1,9 @@
 ---
 articol: 78
-titlu: "Obiectul de reglementare"
-cale: ["Capitolul IX"]
+titlu: "Sfera reglementării"
+cale: ["Capitolul VIII"]
 ---
 
-# Articolul 78 - Obiectul de reglementare
+# Articolul 78 - Sfera reglementării
 
-Actele normative ale autorităților administrației publice locale se adoptă ori se emit pentru reglementarea unor activități de interes local, în limitele stabilite prin Constituție și prin lege și numai în domeniile în care acestea au atribuții legale.
+Ordinele, instrucțiunile și alte asemenea acte trebuie să se limiteze strict la cadrul stabilit de actele pe baza și în executarea cărora au fost emise și nu pot conține soluții care să contravină prevederilor acestora.

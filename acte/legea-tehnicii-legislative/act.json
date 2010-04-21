@@ -1,15 +1,11 @@
 {
   "cod": "legea-tehnicii-legislative",
   "titlu": "Legea tehnicii legislative (Legea nr. 24/2000)",
-  "in_vigoare_din": "2010-04-09",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 777 din 25 august 2004",
-  "act_modificator": {
-    "titlu": "Legea nr. 60/2010",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 215 din 6 aprilie 2010",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/117655"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/117802",
+  "in_vigoare_din": "2010-04-21",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 260 din 21 aprilie 2010",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/118116",
   "articole": 85,
   "cuprins": [
     {

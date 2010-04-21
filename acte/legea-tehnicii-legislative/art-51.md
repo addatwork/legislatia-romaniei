@@ -1,13 +1,21 @@
 ---
 articol: 51
-titlu: "Dispozițiile de fond"
+titlu: "Sistematizarea conținutului actului normativ"
 cale: ["Capitolul V", "Secțiunea a 2-a"]
 ---
 
-# Articolul 51 - Dispozițiile de fond
+# Articolul 51 - Sistematizarea conținutului actului normativ
 
-(1) Dispozițiile de fond cuprind reglementarea propriu-zisă a relațiilor sociale ce fac obiectul actului normativ.
+(1) Conținutul proiectului de act normativ se sistematizează în următoarea ordine de prezentare a ideilor:
 
-(2) Succesiunea și gruparea dispozițiilor de fond cuprinse în actul normativ se fac în ordinea logică a desfășurării activității reglementate, asigurându-se ca prevederile de drept material să preceadă pe cele de ordin procedural, iar în caz de instituire de sancțiuni, aceste norme să fie plasate înaintea dispozițiilor tranzitorii și finale.
+a) dispoziții generale sau principii generale;
 
-(3) Textele care reglementează similar ipoteze cuprinse în mai multe subdiviziuni ale actului normativ pot fi grupate în structuri distincte, denumite dispoziții comune.
+b) dispoziții privind fondul reglementării;
+
+c) dispoziții tranzitorii;
+
+d) dispoziții finale.
+
+(2) În cazul unor reglementări de mică întindere se poate redacta textul fără a se marca distinct elementele prevăzute la alin. (1), urmând însă această ordine de prezentare.
+
+(3) În cadrul structurii prevăzute la alin. (1) articolele pot fi grupate pe capitole, care se pot împărți în secțiuni, iar acestea, după caz, în paragrafe. La coduri și la alte legi de mare întindere, capitolele pot fi grupate - în ordine ascendentă - în titluri și, după caz, în părți, care, la rândul lor, se pot constitui în cărți; gruparea se face, în toate cazurile, în funcție de legătura organică dintre reglementările pe care le cuprind.

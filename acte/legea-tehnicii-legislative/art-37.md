@@ -1,11 +1,13 @@
 ---
 articol: 37
-titlu: "Referirea la alt act normativ"
+titlu: "Unitatea terminologică"
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 37 - Referirea la alt act normativ
+# Articolul 37 - Unitatea terminologică
 
-(1) Referirea într-un act normativ la alt act normativ se face prin precizarea categoriei juridice a acestuia, a numărului său, a titlului și a datei publicării acelui act sau numai a categoriei juridice și a numărului, dacă astfel orice confuzie este exclusă.
+(1) În limbajul normativ aceleași noțiuni se exprimă numai prin aceiași termeni.
 
-(2) Referirea la un tratat internațional trebuie să cuprindă atât denumirea completă a acestuia, cât și a actului de ratificare sau de aprobare.
+(2) Dacă o noțiune sau un termen nu este consacrat sau poate avea înțelesuri diferite, semnificația acestuia în context se stabilește prin actul normativ ce le instituie, în cadrul dispozițiilor generale sau într-o anexă destinată lexicului respectiv, și devine obligatoriu pentru actele normative din aceeași materie.
+
+(3) Exprimarea prin abrevieri a unor denumiri sau termeni se poate face numai prin explicitare în text, la prima folosire.

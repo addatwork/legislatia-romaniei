@@ -1,15 +1,15 @@
 ---
 articol: 48
-titlu: "Trimiterea la alte acte normative"
+titlu: "Alineatul"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 48 - Trimiterea la alte acte normative
+# Articolul 48 - Alineatul
 
-(1) În cazul în care o normă este complementară altei norme, pentru evitarea repetării în text a acelei norme se va face trimitere la articolul, respectiv la actul normativ care o conține. Nu poate fi făcută, de regulă, o trimitere la o altă normă de trimitere.
+(1) În cazul în care din dispoziția normativă primară a unui articol decurg, în mod organic, mai multe ipoteze juridice, acestea vor fi prezentate în alineate distincte, asigurându-se articolului o succesiune logică a ideilor și o coerență a reglementării.
 
-(2) Dacă norma la care se face trimitere este cuprinsă în alt act normativ, este obligatorie indicarea titlului acestuia, a numărului și a celorlalte elemente de identificare.
+(2) Alineatul, ca subdiviziune a articolului, este constituit, de regulă, dintr-o singură propoziție sau frază, prin care se reglementează o ipoteză juridică specifică ansamblului articolului; dacă dispoziția nu poate fi exprimată într-o singură propoziție sau frază, se pot adăuga noi propoziții sau fraze, separate prin punct și virgulă. Alineatul se evidențiază printr-o ușoară retragere de la alinierea textului pe verticală.
 
-(3) Trimiterea la normele unui alt act normativ se poate face la întregul său conținut ori numai la o subdiviziune, precizată ca atare. Când actul ce face obiect de trimitere a fost modificat, completat ori republicat, se face mențiune și despre aceasta.
+(3) Dacă în cuprinsul unui articol se utilizează un termen sau o expresie care are în contextul actului normativ un alt înțeles decât cel obișnuit, înțelesul specific al acesteia trebuie definit în cadrul unui alineat subsecvent. În cazul în care frecvența unor astfel de termeni și expresii este mare, actul normativ trebuie să cuprindă în structura sa un grupaj de definiții sau o anexă cu un index de termeni.
 
-(4) La modificarea, completarea și abrogarea dispoziției la care s-a făcut trimitere, în actul de modificare, completare sau abrogare trebuie avută în vedere situația juridică a normei de trimitere.
+(4) În actele normative cu o anumită întindere, dacă un articol are două sau mai multe alineate, acestea se numerotează la începutul fiecăruia cu cifre arabe cuprinse în paranteză. Pentru claritatea, concizia și caracterul unitar al textului unui articol se recomandă ca acesta să nu fie format dintr-un număr prea mare de alineate.

@@ -1,11 +1,9 @@
 ---
 articol: 79
-titlu: "Subordonarea față de actele de nivel superior"
-cale: ["Capitolul IX"]
+titlu: "Termenul de emitere"
+cale: ["Capitolul VIII"]
 ---
 
-# Articolul 79 - Subordonarea față de actele de nivel superior
+# Articolul 79 - Termenul de emitere
 
-(1) La elaborarea proiectelor de hotărâri, ordine sau dispoziții se va avea în vedere caracterul lor de acte subordonate legii, hotărârilor și ordonanțelor Guvernului și altor acte de nivel superior.
-
-(2) Reglementările cuprinse în hotărârile consiliilor locale și ale consiliilor județene, precum și cele cuprinse în ordinele perfectilor sau în dispozițiile primarilor nu pot contraveni Constituției României și reglementărilor din actele normative de nivel superior.
+Ordinele și instrucțiunile se vor elabora în termenul prevăzut de actul superior sau, după caz, într-un termen util care să facă posibilă ducerea lor la îndeplinire.

@@ -1,17 +1,9 @@
 ---
 articol: 62
-titlu: "Abrogarea"
+titlu: "Efectele dispozițiilor de modificare și de completare"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 62 - Abrogarea
+# Articolul 62 - Efectele dispozițiilor de modificare și de completare
 
-(1) Prevederile cuprinse într-un act normativ, contrare unei noi reglementări de același nivel sau de nivel superior, trebuie abrogate. Abrogarea poate fi totală sau parțială.
-
-(2) În cazul unor abrogări parțiale intervenite succesiv, ultima abrogare se va referi la întregul act normativ, nu numai la textele rămase în vigoare.
-
-(3) Abrogarea unei dispoziții sau a unui act normativ are caracter definitiv. Nu este admis ca prin abrogarea unui act de abrogare anterior să se repună în vigoare actul normativ inițial. Fac excepție prevederile din ordonanțele Guvernului care au prevăzut norme de abrogare și au fost respinse prin lege de către Parlament.
-
-(4) Dacă o normă de nivel inferior, cu același obiect, nu a fost abrogată expres de actul normativ de nivel superior, această obligație îi revine autorității care a emis prima actul.
-
-(5) Abrogările parțiale sunt asimilate modificărilor de acte normative, actul normativ abrogat parțial rămânând în vigoare prin dispozițiile sale neabrogate.
+Dispozițiile de modificare și de completare se încorporează, de la data intrării lor în vigoare, în actul de bază, identificându-se cu acesta. Intervențiile ulterioare de modificare sau de completare a acestora trebuie raportate tot la actul de bază.

@@ -1,17 +1,11 @@
 ---
 articol: 32
-titlu: "Semnarea instrumentelor de prezentare și motivare"
+titlu: "Redactarea motivării"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 32 - Semnarea instrumentelor de prezentare și motivare
+# Articolul 32 - Redactarea motivării
 
-(1) Expunerile de motive la proiectele de legi pentru care inițiativa legislativă se exercită de Guvern, precum și expunerile de motive la proiectele de legi de aprobare a unor ordonanțe sau ordonanțe de urgență se semnează de primul-ministru după adoptarea formei finale a proiectului în ședință a Guvernului.
+(1) Documentele de motivare se redactează într-un stil explicativ, clar, folosindu-se terminologia proiectului de act normativ pe care îl prezintă.
 
-(2) Expunerile de motive la propunerile legislative întocmite de deputați sau de senatori se semnează de inițiatorii respectivi.
-
-(3) În cazul în care inițiativa legislativă este exercitată de cetățeni, expunerea de motive trebuie însoțită de punctul de vedere al Curții Constituționale, întocmit potrivit prevederilor art. 146 lit. j) din Constituția României, republicată.
-
-(4) Notele de fundamentare la proiectele de ordonanțe și de hotărâri ale Guvernului se semnează de ministrul sau de miniștrii inițiatori, precum și de cei care le-au avizat.
-
-(5) Expunerile de motive la legi și notele de fundamentare la ordonanțe și hotărâri ale Guvernului, elaborate de inițiator, se publică împreună cu actul normativ în cauză în Monitorul Oficial al României, Partea I, sau se prezintă pe internet de către autoritatea emitentă. Dacă în cursul dezbaterilor parlamentare proiectul de lege sau propunerea legislativă a suferit modificări de fond, expunerea de motive va fi refăcută, după promulgarea legii, de către inițiator, la sesizarea secretarului general al Camerei Deputaților.
+(2) Motivarea trebuie să se refere la forma finală a proiectului de act normativ; dacă pe parcurs s-au adus unele modificări proiectului, ca urmare a propunerilor și observațiilor primite de la organele de avizare, motivarea inițială trebuie reconsiderată în mod corespunzător.

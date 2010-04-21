@@ -1,21 +1,9 @@
 ---
 articol: 29
-titlu: "Instrumentele de prezentare și motivare"
-cale: ["Capitolul III", "Secțiunea a 4-a"]
+titlu: "Adoptarea codurilor și a legilor complexe"
+cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 29 - Instrumentele de prezentare și motivare
+# Articolul 29 - Adoptarea codurilor și a legilor complexe
 
-(1) Proiectele de acte normative trebuie însoțite de următoarele documente de motivare:
-
-a) expuneri de motive - în cazul proiectelor de legi și al propunerilor legislative;
-
-b) note de fundamentare - în cazul ordonanțelor și al hotărârilor Guvernului; ordonanțele care trebuie supuse aprobării Parlamentului, potrivit legii de abilitare, precum și ordonanțele de urgență se transmit Parlamentului însoțite de expunerea de motive la proiectul legii de aprobare a acestora;
-
-c) referate de aprobare - pentru celelalte acte normative.
-
-d) studii de impact - în cazul proiectelor de legi de importanță și complexitate deosebită și al proiectelor de legi de aprobare a ordonanțelor emise de Guvern în temeiul unei legi de abilitare și supuse aprobării Parlamentului.
-
-(2) Expunerile de motive, notele de fundamentare, referatele de aprobare și studiile de impact constituie instrumentele de prezentare și motivare ale noilor reglementări propuse.
-
-(3) În cazul proiectelor de legi pentru care Guvernul își angajează răspunderea, documentele de motivare care însoțesc aceste proiecte sunt expunerea de motive și, după caz, raportul prevăzut la art. 28.
+Proiectul de act normativ întocmit în condițiile prevăzute la art. 27 și 28, însoțit de un raport, va fi înaintat Parlamentului sau, după caz, Guvernului, pentru declanșarea procedurii legislative.

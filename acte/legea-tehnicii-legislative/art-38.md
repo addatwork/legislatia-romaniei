@@ -1,9 +1,13 @@
 ---
 articol: 38
-titlu: "Părțile constitutive ale actului normativ"
-cale: ["Capitolul V", "Secțiunea 1"]
+titlu: "Exprimarea conținutului normativ"
+cale: ["Capitolul IV"]
 ---
 
-# Articolul 38 - Părțile constitutive ale actului normativ
+# Articolul 38 - Exprimarea conținutului normativ
 
-Actul normativ are următoarele părți constitutive: titlul și, dacă este cazul, preambulul, formula introductivă, partea dispozitivă, formula de atestare a autenticității actului.
+(1) Textul articolelor trebuie să aibă caracter dispozitiv, să prezinte norma instituită fără explicații sau justificări.
+
+(2) În redactarea actului normativ, de regulă, verbele se utilizează la timpul prezent, forma afirmativă, pentru a se accentua caracterul imperativ al dispoziției respective.
+
+(3) Utilizarea unor explicații prin norme interpretative este permisă numai în măsura în care ele sunt strict necesare pentru înțelegerea textului. Nu este permisă prezentarea unor explicații prin folosirea parantezelor.

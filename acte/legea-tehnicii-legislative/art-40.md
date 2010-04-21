@@ -1,15 +1,9 @@
 ---
 articol: 40
-titlu: "Formula introductivă"
+titlu: "Părțile constitutive ale actului normativ"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 40 - Formula introductivă
+# Articolul 40 - Părțile constitutive ale actului normativ
 
-(1) Formula introductivă constă într-o propoziție care cuprinde denumirea autorității emitente și exprimarea hotărârii de luare a deciziei referitoare la emiterea sau adoptarea actului normativ respectiv.
-
-(2) În cazul legilor formula introductivă este următoarea: "Parlamentul României adoptă prezenta lege."
-
-(3) Pentru actele Guvernului formula introductivă este: "În temeiul art. 108 din Constituția României, republicată, Guvernul României adoptă prezenta hotărâre" sau, după caz, "ordonanță". La ordonanțe se face referire și la legea de abilitare. La ordonanțele de urgență, formula introductivă este: "În temeiul art. 115 alin. (4) din Constituția României, republicată, Guvernul României adoptă prezenta ordonanță de urgență." La hotărârile date în executarea expresă a unor legi se adaugă și temeiul din legea respectivă.
-
-(4) La celelalte categorii de acte normative formula introductivă cuprinde autoritatea emitentă, denumirea generică a actului, în funcție de natura sa juridică, precum și temeiurile juridice pe baza și în executarea cărora actul a fost emis.
+Actul normativ are următoarele părți constitutive: titlul și, dacă este cazul, preambulul, formula introductivă, partea dispozitivă, formula de atestare a autenticității actului.

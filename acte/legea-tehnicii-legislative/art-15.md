@@ -1,15 +1,13 @@
 ---
 articol: 15
-titlu: "Evitarea paralelismelor"
+titlu: "Reglementări speciale și derogatorii"
 cale: ["Capitolul II"]
 ---
 
-# Articolul 15 - Evitarea paralelismelor
+# Articolul 15 - Reglementări speciale și derogatorii
 
-(1) În procesul de legiferare este interzisă instituirea acelorași reglementări în mai multe articole sau alineate din același act normativ ori în două sau mai multe acte normative. Pentru sublinierea unor conexiuni legislative se utilizează norma de trimitere.
+(1) O reglementare din aceeași materie și de același nivel poate fi cuprinsă într-un alt act normativ, dacă are caracter special față de actul ce cuprinde reglementarea generală în materie.
 
-(2) În cazul existenței unor paralelisme acestea vor fi înlăturate fie prin abrogare, fie prin concentrarea materiei în reglementări unice.
+(2) Caracterul special al unei reglementări se determină în funcție de obiectul acesteia, circumstanțiat la anumite categorii de situații, și de specificul soluțiilor legislative pe care le instituie.
 
-(3) Se supun procesului de concentrare în reglementări unice și reglementările din aceeași materie dispersate în legislația în vigoare.
-
-(4) Într-un act normativ emis pe baza și în executarea altui act normativ de nivel superior nu se utilizează reproducerea unor dispoziții din actul superior, fiind recomandabilă numai indicarea textelor de referință. În asemenea cazuri preluarea unor norme în actul inferior poate fi făcută numai pentru dezvoltarea ori detalierea soluțiilor din actul de bază.
+(3) Reglementarea este derogatorie dacă soluțiile legislative referitoare la o situație anume determinată cuprind norme diferite în raport cu reglementarea-cadru în materie, aceasta din urmă păstrându-și caracterul său general obligatoriu pentru toate celelalte cazuri.

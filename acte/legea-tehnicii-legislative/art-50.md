@@ -1,9 +1,15 @@
 ---
 articol: 50
-titlu: "Dispozițiile generale"
-cale: ["Capitolul V", "Secțiunea a 2-a"]
+titlu: "Trimiterea la alte acte normative"
+cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 50 - Dispozițiile generale
+# Articolul 50 - Trimiterea la alte acte normative
 
-Dispozițiile generale cuprind prevederi care orientează întreaga reglementare, determină obiectul și principiile acesteia. Ele se grupează în primul capitol și nu se reiau în restul reglementării, în afară de cazul în care sunt strict necesare pentru înțelegerea unor dispoziții cu care formează un tot unitar.
+(1) În cazul în care o normă este complementară altei norme, pentru evitarea repetării în text a acelei norme se va face trimitere la articolul, respectiv la actul normativ care o conține. Nu poate fi făcută, de regulă, o trimitere la o altă normă de trimitere.
+
+(2) Dacă norma la care se face trimitere este cuprinsă în alt act normativ, este obligatorie indicarea titlului acestuia, a numărului și a celorlalte elemente de identificare.
+
+(3) Trimiterea la normele unui alt act normativ se poate face la întregul său conținut ori numai la o subdiviziune, precizată ca atare. Când actul ce face obiect de trimitere a fost modificat, completat ori republicat, se face mențiune și despre aceasta.
+
+(4) La modificarea, completarea și abrogarea dispoziției la care s-a făcut trimitere, în actul de modificare, completare sau abrogare trebuie avută în vedere situația juridică a normei de trimitere.

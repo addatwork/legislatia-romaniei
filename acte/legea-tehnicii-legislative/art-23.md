@@ -1,11 +1,11 @@
 ---
 articol: 23
-titlu: "Sfera de cuprindere a soluțiilor preconizate"
+titlu: "Stabilirea soluțiilor legislative"
 cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
-# Articolul 23 - Sfera de cuprindere a soluțiilor preconizate
+# Articolul 23 - Stabilirea soluțiilor legislative
 
-(1) Soluțiile legislative preconizate prin proiectul de act normativ trebuie să acopere întreaga problematică a relațiilor sociale ce reprezintă obiectul de reglementare pentru a se evita lacunele legislative.
+(1) Pentru alegerea unor soluții judicioase și durabile se pot elabora mai multe variante posibile, evaluându-se efectele previzibile ale soluțiilor preconizate.
 
-(2) Pentru ca soluțiile să fie pe deplin acoperitoare se vor lua în considerare diferitele ipoteze ce se pot ivi în activitatea de aplicare a actului normativ, folosindu-se fie enumerarea situațiilor avute în vedere, fie formulări sintetice sau formulări-cadru de principiu, aplicabile oricăror situații posibile.
+(2) Soluțiile legislative avute în vedere trebuie să prezinte suplețe pentru a realiza îmbinarea caracterului de stabilitate a reglementării cu cerințele de perspectivă ale dezvoltării sociale.

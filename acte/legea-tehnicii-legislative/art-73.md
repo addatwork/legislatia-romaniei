@@ -1,9 +1,9 @@
 ---
 articol: 73
-titlu: "Ratificarea ori aprobarea mai multor tratate sau înțelegeri printr-un singur act"
+titlu: "Aplicarea normelor de tehnică legislativă"
 cale: ["Capitolul VII"]
 ---
 
-# Articolul 73 - Ratificarea ori aprobarea mai multor tratate sau înțelegeri printr-un singur act
+# Articolul 73 - Aplicarea normelor de tehnică legislativă
 
-În cazul în care două sau mai multe înțelegeri internaționale se ratifică sau se aprobă printr-un singur act, măsura ratificării ori aprobării se va exprima, pentru fiecare înțelegere, printr-un articol distinct.
+Normele de tehnică legislativă sunt aplicabile în mod corespunzător și proiectelor de acte normative prin care se ratifică sau se aprobă tratate sau alte înțelegeri internaționale.

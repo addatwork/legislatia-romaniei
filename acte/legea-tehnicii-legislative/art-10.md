@@ -1,21 +1,15 @@
 ---
 articol: 10
-titlu: "Publicarea actelor normative"
+titlu: "Avizul Consiliului Legislativ"
 cale: ["Capitolul I"]
 ---
 
-# Articolul 10 - Publicarea actelor normative
+# Articolul 10 - Avizul Consiliului Legislativ
 
-(1) În vederea intrării lor în vigoare, legile și celelalte acte normative adoptate de Parlament, hotărârile și ordonanțele Guvernului, deciziile primului-ministru, actele normative ale autorităților administrative autonome, precum și ordinele, instrucțiunile și alte acte normative emise de conducătorii organelor administrației publice centrale de specialitate se publică în Monitorul Oficial al României, Partea I.
+(1) Avizul Consiliului Legislativ se formulează și se transmite în scris. El poate fi: favorabil, favorabil cu obiecții sau propuneri ori negativ.
 
-(1^1) Nu sunt supuse regimului de publicare în Monitorul Oficial al României:
+(2) Avizele favorabile care cuprind obiecții sau propuneri, precum și cele negative se motivează și pot fi însoțite de documentele sau de informațiile pe care se sprijină.
 
-a) deciziile primului-ministru clasificate, potrivit legii;
+(3) Avizul Consiliului Legislativ este un aviz de specialitate și are caracter consultativ.
 
-b) actele normative clasificate, potrivit legii, precum și cele cu caracter individual, emise de autoritățile administrative autonome și de organele administrației publice centrale de specialitate.
-
-(2) Legile se publică imediat după promulgare, însoțite de actul prin care au fost promulgate. Celelalte acte cu caracter normativ, adoptate de Parlament, se publică sub semnatura președinților celor două Camere.
-
-(3) Ordonanțele și hotărârile Guvernului se publică numai după ce au fost semnate de primul-ministru și contrasemnate de miniștrii care au obligația să le pună în executare.
-
-(4) Celelalte acte normative se publică după ce au fost semnate de emitent.
+(4) Observațiile și propunerile Consiliului Legislativ privind respectarea normelor de tehnică legislativă vor fi avute în vedere la definitivarea proiectului de act normativ. Neacceptarea acestora trebuie motivată în cuprinsul actului de prezentare a proiectului sau într-o notă însoțitoare.

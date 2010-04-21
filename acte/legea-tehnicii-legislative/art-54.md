@@ -1,11 +1,11 @@
 ---
 articol: 54
-titlu: "Numerotarea și denumirea capitolelor și ale celorlalte grupări de articole"
+titlu: "Dispozițiile tranzitorii"
 cale: ["Capitolul V", "Secțiunea a 2-a"]
 ---
 
-# Articolul 54 - Numerotarea și denumirea capitolelor și ale celorlalte grupări de articole
+# Articolul 54 - Dispozițiile tranzitorii
 
-(1) Capitolele, titlurile, părțile și cărțile se numerotează cu cifre române, în succesiunea pe care o au în structura din care fac parte. Secțiunile și paragrafele se numerotează cu cifre arabe.
+(1) Dispozițiile tranzitorii cuprind măsurile ce se instituie cu privire la derularea raporturilor juridice născute în temeiul vechii reglementări care urmează să fie înlocuită de noul act normativ.
 
-(2) Titlurile, capitolele și secțiunile se denumesc prin exprimarea sintetică a reglementărilor pe care le cuprind.
+(2) Dispozițiile tranzitorii trebuie să asigure, pe o perioadă determinată, corelarea celor două reglementări, astfel încât punerea în aplicare a noului act normativ să decurgă firesc și să evite retroactivitatea acestuia sau conflictul între norme succesive.

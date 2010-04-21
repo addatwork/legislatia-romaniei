@@ -1,15 +1,13 @@
 ---
 articol: 9
-titlu: "Avizul Consiliului Legislativ"
+titlu: "Avizarea proiectelor"
 cale: ["Capitolul I"]
 ---
 
-# Articolul 9 - Avizul Consiliului Legislativ
+# Articolul 9 - Avizarea proiectelor
 
-(1) Avizul Consiliului Legislativ se formulează și se transmite în scris. El poate fi: favorabil, favorabil cu obiecții sau propuneri ori negativ.
+(1) În cazurile prevăzute de lege, în faza de elaborare a proiectelor de acte normative inițiatorul trebuie să solicite avizul autorităților interesate în aplicarea acestora, în funcție de obiectul reglementării.
 
-(2) Avizele favorabile care cuprind obiecții sau propuneri, precum și cele negative se motivează și pot fi însoțite de documentele sau de informațiile pe care se sprijină.
+(2) După elaborarea lor și încheierea procedurii de avizare prevăzute la alin. (1), proiectele de legi, propunerile legislative, precum și proiectele de ordonanțe și de hotărâri cu caracter normativ ale Guvernului se supun în mod obligatoriu avizării Consiliului Legislativ.
 
-(3) Avizul Consiliului Legislativ este un aviz de specialitate și are caracter consultativ.
-
-(4) Observațiile și propunerile Consiliului Legislativ privind respectarea normelor de tehnică legislativă vor fi avute în vedere la definitivarea proiectului de act normativ. Neacceptarea acestora trebuie motivată în cuprinsul actului de prezentare a proiectului sau într-o notă însoțitoare.
+(3) Procedura de avizare și obiectul avizului Consiliului Legislativ sunt prevăzute în legea sa organică și în regulamentul său de organizare și funcționare.

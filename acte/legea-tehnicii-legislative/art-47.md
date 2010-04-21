@@ -1,13 +1,17 @@
 ---
 articol: 47
-titlu: "Enumerările în text"
+titlu: "Articolul, elementul structural de bază al părții dispozitive"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 47 - Enumerările în text
+# Articolul 47 - Articolul, elementul structural de bază al părții dispozitive
 
-(1) Dacă textul unui articol sau alineat conține enumerări prezentate distinct, acestea se identifică prin utilizarea literelor alfabetului românesc și nu prin liniuțe sau alte semne grafice.
+(1) Elementul structural de bază al părții dispozitive îl constituie articolul. Articolul cuprinde, de regulă, o singură dispoziție normativă aplicabilă unei situații date.
 
-(2) O enumerare distinctă, marcată cu o literă, nu poate cuprinde, la rândul ei, o altă enumerare și nici alineate noi.
+(2) Structura articolului trebuie să fie echilibrată, abordând exclusiv aspectele juridice necesare contextului reglementării.
 
-(3) Dacă ipoteza marcată cu o literă necesită o dezvoltare sau o explicare separată, aceasta se va face printr-un alineat distinct care să urmeze ultimei enumerări.
+(3) Articolul se exprimă în textul legii prin abrevierea "art.". Articolele se numerotează în continuare, în ordinea din text, de la începutul până la sfârșitul actului normativ, cu cifre arabe. Dacă actul normativ cuprinde un singur articol, acesta se va defini prin expresia "Articol unic".
+
+(4) În cazul actelor normative care au ca obiect modificări sau completări ale altor acte normative, articolele se numerotează cu cifre române, păstrându-se numerotarea cu cifre arabe pentru textele modificate sau completate.
+
+(5) La coduri și la legi de mare întindere, articolele vor fi prevăzute cu denumiri marginale, exprimând sintetic obiectul lor; acestea nu au semnificație proprie în conținutul reglementării.

@@ -1,31 +1,9 @@
 ---
 articol: 44
-titlu: "Atestarea autenticității actului normativ"
+titlu: "Partea dispozitivă"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 44 - Atestarea autenticității actului normativ
+# Articolul 44 - Partea dispozitivă
 
-(1) Actul normativ adoptat se semnează de reprezentantul legal al emitentului, se datează și se numerotează.
-
-(2) Data legii este aceea la care i se dă număr, după promulgare. Pentru actele normative ale Parlamentului, care, potrivit legii, nu se supun promulgării, data actului este aceea a adoptării.
-
-(3) Actele Guvernului poartă data ședinței Guvernului în care actul a fost aprobat. Data celorlalte acte normative este aceea la care au fost semnate.
-
-(4) Numerotarea actelor normative se face în ordinea datării lor, separat pe fiecare an calendaristic.
-
-(5) La legi este obligatoriu ca în finalul actului să se facă mențiunea despre îndeplinirea dispoziției constituționale privind legalitatea adoptării de către cele două Camere ale Parlamentului.
-
-(6) Formula de atestare a legalității adoptării proiectului de lege, utilizată de fiecare Cameră, în ordinea adoptării, este:
-
-a) "Acest proiect de lege a fost adoptat de Camera Deputaților/Senat în ședința din..., cu respectarea prevederilor art. 76 alin. (1) sau, după caz, art. 76 alin. (2) din Constituția României, republicată." - în cazul în care Camera Deputaților/Senatul adoptă proiectul de lege sau propunerea legislativă, cu sau fără amendamente;
-
-b) "Acest proiect de lege se consideră adoptat de Camera Deputaților/Senat în forma inițială, în condițiile art. 75 alin. (2) teza a III-a sau ale art. 115 alin. (5) teza a III-a, după caz, din Constituția României, republicată." - în cazul în care se depășește termenul prevăzut pentru adoptare.
-
-(7) Formula de atestare a legalității adoptării legii va avea următorul cuprins: Această lege a fost adoptată de Parlamentul României, cu respectarea prevederilor art. 75 și ale art. 76 alin. (1) sau (2), după caz, din Constituția României, republicată.
-
-(8) În cazul în care legea este adoptată în sedinta comuna a celor două Camere, formula de atestare a legalității adoptării acesteia va avea următorul cuprins: Această lege a fost adoptată de Parlamentul României, cu respectarea prevederilor art. 65 alin. (2) și ale art. 76 alin. (1) sau (2), ori art. 148 alin. (1) sau art. 149, după caz, din Constituția României, republicată.
-
-(9) În cazul legilor de revizuire a Constituției României, formula de atestare a legalității adoptării acestora va avea următorul cuprins: Această lege a fost adoptată de Camera Deputaților și de Senat, cu respectarea prevederilor art. 151 alin. (1) sau alin. (2), după caz, din Constituția României, republicată.
-
-(10) Formula de atestare este urmată de semnăturile președinților celor două Camere sau ale vicepreședinților care au condus ședințele.
+Partea dispozitivă a actului normativ reprezintă conținutul propriu-zis al reglementării, alcătuit din totalitatea normelor juridice instituite pentru sfera raporturilor sociale ce fac obiectul acestuia.

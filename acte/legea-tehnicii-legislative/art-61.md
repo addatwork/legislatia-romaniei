@@ -1,9 +1,11 @@
 ---
 articol: 61
-titlu: "Norma derogatorie"
+titlu: "Condițiile de fond pentru modificarea și completarea actelor normative"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 61 - Norma derogatorie
+# Articolul 61 - Condițiile de fond pentru modificarea și completarea actelor normative
 
-Pentru instituirea unei norme derogatorii se va folosi formula "prin derogare de la...", urmată de menționarea reglementării de la care se derogă. Derogarea se poate face numai printr-un act normativ de nivel cel puțin egal cu cel al reglementării de bază.
+(1) Modificarea sau completarea unui act normativ este admisă numai dacă nu se afectează concepția generală ori caracterul unitar al acelui act sau dacă nu privește întreaga ori cea mai mare parte a reglementării în cauză; în caz contrar actul se înlocuiește cu o nouă reglementare, urmând să fie în întregime abrogat.
+
+(2) Prevederile modificate sau care completează actul normativ trebuie să se integreze armonios în actul supus modificării ori completării, asigurându-se unitatea de stil și de terminologie, precum și succesiunea normală a articolelor.

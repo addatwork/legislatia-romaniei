@@ -1,9 +1,13 @@
 ---
 articol: 71
-titlu: "Aplicarea normelor de tehnică legislativă"
-cale: ["Capitolul VII"]
+titlu: "Rectificări"
+cale: ["Capitolul VI"]
 ---
 
-# Articolul 71 - Aplicarea normelor de tehnică legislativă
+# Articolul 71 - Rectificări
 
-Normele de tehnică legislativă sunt aplicabile în mod corespunzător și proiectelor de acte normative prin care se ratifică sau se aprobă tratate sau alte înțelegeri internaționale.
+(1) În cazul în care după publicarea actului normativ se descoperă erori materiale în cuprinsul său, se procedează la publicarea unei note cuprinzând rectificările necesare.
+
+(2) Se interzice modificarea prevederilor unor acte normative prin recurgerea la operațiunea de rectificare, care trebuie limitată numai la erorile materiale.
+
+(3) Rectificarea se face la cererea organului emitent, cu avizul Consiliului Legislativ.

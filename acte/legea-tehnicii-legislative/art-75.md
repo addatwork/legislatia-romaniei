@@ -1,9 +1,9 @@
 ---
 articol: 75
-titlu: "Actele date în executarea unui act normativ"
-cale: ["Capitolul VIII"]
+titlu: "Ratificarea ori aprobarea mai multor tratate sau înțelegeri printr-un singur act"
+cale: ["Capitolul VII"]
 ---
 
-# Articolul 75 - Actele date în executarea unui act normativ
+# Articolul 75 - Ratificarea ori aprobarea mai multor tratate sau înțelegeri printr-un singur act
 
-Ordinele cu caracter normativ, instrucțiunile și alte asemenea acte ale conducătorilor ministerelor și ai celorlalte organe ale administrației publice centrale de specialitate sau ale autorităților administrative autonome se emit numai pe baza și în executarea legilor, a hotărârilor și a ordonanțelor Guvernului. În formula introductiva a acestor acte normative vor fi cuprinse toate temeiurile juridice prevăzute la art. 40 alin. (4).
+În cazul în care două sau mai multe înțelegeri internaționale se ratifică sau se aprobă printr-un singur act, măsura ratificării ori aprobării se va exprima, pentru fiecare înțelegere, printr-un articol distinct.

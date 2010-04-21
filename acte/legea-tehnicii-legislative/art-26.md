@@ -1,15 +1,9 @@
 ---
 articol: 26
-titlu: "Teze prealabile"
-cale: ["Capitolul III", "Secțiunea a 3-a"]
+titlu: "Soluții pentru situații tranzitorii"
+cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
-# Articolul 26 - Teze prealabile
+# Articolul 26 - Soluții pentru situații tranzitorii
 
-(1) În cazul proiectelor de coduri sau al altor legi complexe, anume determinate, la inițiativa Parlamentului ori a Guvernului se pot constitui la Consiliul Legislativ sau sub coordonarea acestuia comisii de specialitate pentru elaborarea proiectelor respective.
-
-(2) În cazul proiectelor de coduri și al altor legi complexe, care interesează domeniul de activitate al justiției, comisiile de elaborare se instituie de Ministerul Justiției. În componența comisiei constituite se include un reprezentant al Consiliului Legislativ, desemnat de președintele acestuia.
-
-(3) Comisiile de specialitate vor întocmi, pe baza unor studii și documentări științifice, teze prealabile care să reflecte concepția generală, principiile, noile orientări și principalele soluții ale reglementărilor preconizate.
-
-(4) Înainte de definitivarea tezelor, concluziile studiilor, cuprinzând liniile directoare ale concepției de ansamblu a viitoarei reglementări, se înaintează, pentru exprimarea punctului de vedere, ministerelor și celorlalte autorități publice interesate.
+Proiectul de act normativ trebuie să cuprindă soluții legislative pentru situații tranzitorii, în cazul în care prin noua reglementare sunt afectate raporturi sau situații juridice născute sub vechea reglementare, dar care nu și-au produs în întregime efectele până la data intrării în vigoare a noii reglementări. De asemenea, proiectul trebuie să cuprindă, dacă este cazul, măsuri legislative privind soluționarea conflictului între acte normative de categorii diferite, cu respectarea principiului ierarhiei actelor normative.

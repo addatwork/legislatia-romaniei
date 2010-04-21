@@ -1,13 +1,15 @@
 ---
 articol: 8
-titlu: "Avizarea proiectelor"
+titlu: "Forma de redactare a actelor normative"
 cale: ["Capitolul I"]
 ---
 
-# Articolul 8 - Avizarea proiectelor
+# Articolul 8 - Forma de redactare a actelor normative
 
-(1) În cazurile prevăzute de lege, în faza de elaborare a proiectelor de acte normative inițiatorul trebuie să solicite avizul autorităților interesate în aplicarea acestora, în funcție de obiectul reglementării.
+(1) Proiectele de legi, propunerile legislative și celelalte proiecte de acte normative se redactează în forma prescriptivă proprie normelor juridice.
 
-(2) După elaborarea lor și încheierea procedurii de avizare prevăzute la alin. (1), proiectele de legi, propunerile legislative, precum și proiectele de ordonanțe și de hotărâri cu caracter normativ ale Guvernului se supun în mod obligatoriu avizării Consiliului Legislativ.
+(2) Prin modul de exprimare actul normativ trebuie să asigure dispozițiilor sale un caracter obligatoriu.
 
-(3) Procedura de avizare și obiectul avizului Consiliului Legislativ sunt prevăzute în legea sa organică și în regulamentul său de organizare și funcționare.
+(3) Dispozițiile cuprinse în actul normativ pot fi, după caz, imperative, supletive, permisive, alternative, derogatorii, facultative, tranzitorii, temporare, de recomandare sau altele asemenea; aceste situații trebuie să rezulte expres din redactarea normelor.
+
+(4) Textul legislativ trebuie să fie formulat clar, fluent și inteligibil, fără dificultăți sintactice și pasaje obscure sau echivoce. Nu se folosesc termeni cu încărcătură afectivă. Forma și estetica exprimării nu trebuie să prejudicieze stilul juridic, precizia și claritatea dispozițiilor.

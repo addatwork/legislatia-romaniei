@@ -1,11 +1,13 @@
 ---
 articol: 58
-titlu: "Completarea"
+titlu: "Evenimentele legislative"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 58 - Completarea
+# Articolul 58 - Evenimentele legislative
 
-(1) Completarea actului normativ constă în introducerea unor dispoziții noi, cuprinzând soluții legislative și ipoteze suplimentare, exprimate în texte care se adaugă elementelor structurale existente, prin utilizarea unei formule de exprimare, cum ar fi: "După articolul... se introduce un nou articol,......, cu următorul cuprins:"
+(1) După intrarea în vigoare a unui act normativ, pe durata existenței acestuia pot interveni diferite evenimente legislative, cum sunt: modificarea, completarea, abrogarea, republicarea, suspendarea sau altele asemenea.
 
-(2) Dacă actul de completare nu dispune renumerotarea actului completat, structurile, inclusiv articolele sau alineatele nou-introduse, vor dobândi numărul structurilor corespunzătoare celor din textul vechi, după care se introduc, însoțite de un indice cifric, pentru diferențiere.
+(2) În situații temeinic justificate, prin excepție de la prevederile alin. (1), actele normative de importanță și complexitate deosebită pot fi modificate, completate sau, după caz, abrogate de autoritatea emitentă și în perioada cuprinsă între data publicării în Monitorul Oficial al României, Partea I, și data prevăzută pentru intrarea lor în vigoare, cu condiția ca intervențiile propuse să între în vigoare la aceeași dată cu actul normativ supus evenimentului legislativ.
+
+(3) Evenimentele legislative pot fi dispuse prin acte normative ulterioare de același nivel sau de nivel superior, având ca obiect exclusiv evenimentul respectiv, dar și prin alte acte normative ulterioare care, în principal, reglementează o anumită problematică, iar ca măsură conexă dispun asemenea evenimente pentru a asigura corelarea celor două acte normative interferente.

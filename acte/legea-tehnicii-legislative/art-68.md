@@ -1,17 +1,13 @@
 ---
 articol: 68
-titlu: "Republicarea"
+titlu: "Actele normative cu aplicare limitată"
 cale: ["Capitolul VI"]
 ---
 
-# Articolul 68 - Republicarea
+# Articolul 68 - Actele normative cu aplicare limitată
 
-(1) Actul normativ modificat sau completat în mod substanțial se republică având la bază dispoziția cuprinsă în actul de modificare, respectiv de completare.
+(1) Actele normative pot avea aplicare limitată în timp, în spațiu sau privind obiectul reglementării.
 
-(2) În vederea republicării actului normativ se realizează integrarea prevederilor modificate sau a celor de completare în ansamblul reglementării, actualizându-se denumirile schimbate între timp, cum ar fi cele ale unor instituții sau localități, dându-se, atunci când s-a dispus expres, o nouă numerotare articolelor, alineatelor, capitolelor și celorlalte structuri ale actului.
+(2) Prin acte normative ulterioare se poate prelungi, extinde sau restrânge durata actelor normative temporare, precum și a celor cu aplicare limitată în spațiu sau privind obiectul reglementării.
 
-(3) Republicarea legilor, a ordonanțelor și hotărârilor Guvernului se face în Monitorul Oficial al României, Partea I, prin grija autorității publice care a emis actul de modificare, respectiv de completare. Republicarea se face în cel mult 45 de zile de la data publicării actului care a dispus această măsură. Transmiterea formei republicabile a actului pentru obținerea avizului Consiliului Legislativ se face în termen de 30 de zile de la data publicării actului care a dispus republicarea. În cazul codurilor, termenele se prelungesc cu 15 zile.
-
-(4) Republicarea actelor normative modificate sau completate prin ordonanțe ale Guvernului se face după aprobarea acestora din urmă prin lege, pentru a nu se crea eventuale discrepanțe cu actul de aprobare, în cazul în care acesta aduce alte modificări ordonanței supuse aprobării.
-
-(5) Legile, precum și ordonanțele și hotărârile Guvernului se republică cu avizul Consiliului Legislativ asupra noului text, la sesizarea secretarului general al Camerei Deputaților sau, după caz, al Secretariatului General al Guvernului.
+(3) Dispoziția de prelungire a termenului de aplicare a actului normativ temporar trebuie să intervină înainte de expirarea termenului și să indice, când este cazul, noul termen.

@@ -1,29 +1,21 @@
 ---
 articol: 30
-titlu: ""
+titlu: "Instrumentele de prezentare și motivare"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 30
+# Articolul 30 - Instrumentele de prezentare și motivare
 
-(1) Instrumentul de prezentare și motivare include conținutul evaluării impactului actelor normative, cuprinzând următoarele secțiuni:
+(1) Proiectele de acte normative trebuie însoțite de următoarele documente de motivare:
 
-a) motivul emiterii actului normativ-cerințele care reclama intervenția normativa, cu referire specială la insuficientele și neconcordantele reglementărilor în vigoare; principiile de bază și finalitatea reglementărilor propuse, cu evidențierea elementelor noi; concluziile studiilor, lucrărilor de cercetare, evaluărilor statistice; referirile la documente de politici publice sau la actul normativ pentru a căror implementare este elaborat respectivul proiect. Pentru ordonanțele de urgență vor fi prezentate distinct elementele obiective ale situației extraordinare care impune reglementarea imediata, nefiind suficienta utilizarea procedurii parlamentare de urgență, precum și eventualele consecințe care s-ar produce în lipsa luării măsurilor legislative propuse;
+a) expuneri de motive - în cazul proiectelor de legi și al propunerilor legislative;
 
-b) impactul socioeconomic-efectele asupra mediului macroeconomic, de afaceri, social și asupra mediului înconjurător, inclusiv evaluarea costurilor și beneficiilor;
+b) note de fundamentare - în cazul ordonanțelor și al hotărârilor Guvernului; ordonanțele care trebuie supuse aprobării Parlamentului, potrivit legii de abilitare, precum și ordonanțele de urgență se transmit Parlamentului însoțite de expunerea de motive la proiectul legii de aprobare a acestora;
 
-c) impactul financiar asupra bugetului general consolidat atât pe termen scurt, pentru anul curent, cât și pe termen lung (pe 5 ani), inclusiv informații cu privire la cheltuieli și venituri;
+c) referate de aprobare - pentru celelalte acte normative;
 
-d) impactul asupra sistemului juridic-implicatiile pe care noua reglementare le are asupra legislației în vigoare; compatibilitatea cu reglementările comunitare în materie, determinarea exacta a acestora și, dacă este cazul, măsurile viitoare de armonizare care se impun; deciziile Curții de Justiție a Comunităților Europene și alte documente relevante pentru transpunerea sau implementarea prevederilor legale respective; implicatiile asupra legislației interne, în cazul ratificării sau aprobării unor tratate ori acorduri internaționale, precum și măsurile de adaptare necesare; preocuparile în materie de armonizare legislativa;
+d) studii de impact - în cazul proiectelor de legi de importanță și complexitate deosebită și al proiectelor de legi de aprobare a ordonanțelor emise de Guvern în temeiul unei legi de abilitare și supuse aprobării Parlamentului.
 
-e) consultările derulate în vederea elaborării proiectului de act normativ, organizațiile și specialiștii consultați, esența recomandărilor primite;
+(2) Expunerile de motive, notele de fundamentare, referatele de aprobare și studiile de impact constituie instrumentele de prezentare și motivare ale noilor reglementări propuse.
 
-f) activitățile de informare publică privind elaborarea și implementarea proiectului de act normativ;
-
-g) măsurile de implementare-modificările instituționale și funcționale la nivelul administrației publice centrale și locale.
-
-(2) În situația în care reglementarea propusă se elaborează în executarea unui act normativ, motivarea trebuie să cuprindă referiri la actul pe baza și în executarea căruia se emite.
-
-(3) Forma finală a instrumentelor de prezentare și motivare a proiectelor de acte normative trebuie să cuprindă referiri la avizul Consiliului Legislativ și, după caz, al Consiliului Suprem de Apărare a Țării, Curții de Conturi sau Consiliului Economic și Social.
-
-(4) Guvernul stabilește structura și conținutul detaliat al instrumentelor de prezentare și motivare pentru actele normative inițiate de Guvern.
+(3) În cazul proiectelor de legi pentru care Guvernul își angajează răspunderea, documentele de motivare care însoțesc aceste proiecte sunt expunerea de motive și, după caz, raportul prevăzut la art. 29.

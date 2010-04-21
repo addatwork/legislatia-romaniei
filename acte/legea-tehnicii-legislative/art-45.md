@@ -1,17 +1,11 @@
 ---
 articol: 45
-titlu: "Articolul, elementul structural de bază al părții dispozitive"
+titlu: "Mențiunea privind transpunerea normelor comunitare"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 45 - Articolul, elementul structural de bază al părții dispozitive
+# Articolul 45 - Mențiunea privind transpunerea normelor comunitare
 
-(1) Elementul structural de bază al părții dispozitive îl constituie articolul. Articolul cuprinde, de regulă, o singură dispoziție normativă aplicabilă unei situații date.
+(1) În situația actelor normative care transpun direct norme comunitare în dreptul intern, după partea dispozitivă a acestora se face o mențiune care să cuprindă elementele de identificare a actului comunitar care a fost preluat, după modelul următor: "Prezenta/prezentul... (se menționează tipul actului normativ) transpune Directiva nr..../... privind..., publicată în Jurnalul Oficial al Uniunii Europene nr..../...."
 
-(2) Structura articolului trebuie să fie echilibrată, abordând exclusiv aspectele juridice necesare contextului reglementării.
-
-(3) Articolul se exprima în textul legii prin abrevierea "art. ". Articolele se numeroteaza în continuare, în ordinea din text, de la începutul până la sfârșitul actului normativ, cu cifre arabe. Dacă actul normativ cuprinde un singur articol, acesta se va defini prin expresia "Articol unic".
-
-(4) În cazul actelor normative care au ca obiect modificări sau completări ale altor acte normative, articolele se numerotează cu cifre române, păstrându-se numerotarea cu cifre arabe pentru textele modificate sau completate.
-
-(5) La coduri și la legi de mare întindere, articolele vor fi prevăzute cu denumiri marginale, exprimând sintetic obiectul lor; acestea nu au semnificație proprie în conținutul reglementării.
+(2) Dacă printr-un act normativ se transpune doar parțial un act comunitar, mențiunea prevăzută la alin. (1) trebuie să specifice în detaliu textele (secțiuni/articole/paragrafe, după caz) transpuse.

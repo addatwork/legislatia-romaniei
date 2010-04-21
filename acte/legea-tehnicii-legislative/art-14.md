@@ -1,13 +1,11 @@
 ---
 articol: 14
-titlu: "Reglementări speciale și derogatorii"
+titlu: "Unicitatea reglementării în materie"
 cale: ["Capitolul II"]
 ---
 
-# Articolul 14 - Reglementări speciale și derogatorii
+# Articolul 14 - Unicitatea reglementării în materie
 
-(1) O reglementare din aceeași materie și de același nivel poate fi cuprinsă într-un alt act normativ, dacă are caracter special față de actul ce cuprinde reglementarea generală în materie.
+(1) Reglementările de același nivel și având același obiect se cuprind, de regulă, într-un singur act normativ.
 
-(2) Caracterul special al unei reglementări se determină în funcție de obiectul acesteia, circumstanțiat la anumite categorii de situații, și de specificul soluțiilor legislative pe care le instituie.
-
-(3) Reglementarea este derogatorie dacă soluțiile legislative referitoare la o situație anume determinată cuprind norme diferite în raport cu reglementarea-cadru în materie, aceasta din urmă păstrându-și caracterul său general obligatoriu pentru toate celelalte cazuri.
+(2) Un act normativ poate cuprinde reglementări și din alte materii conexe numai în măsura în care sunt indispensabile realizării scopului urmărit prin acest act.

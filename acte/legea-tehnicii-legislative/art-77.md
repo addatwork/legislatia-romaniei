@@ -1,9 +1,9 @@
 ---
 articol: 77
-titlu: "Termenul de emitere"
+titlu: "Actele date în executarea unui act normativ"
 cale: ["Capitolul VIII"]
 ---
 
-# Articolul 77 - Termenul de emitere
+# Articolul 77 - Actele date în executarea unui act normativ
 
-Ordinele și instrucțiunile se vor elabora în termenul prevăzut de actul superior sau, după caz, într-un termen util care să facă posibila aducerea lor la îndeplinire.
+Ordinele cu caracter normativ, instrucțiunile și alte asemenea acte ale conducătorilor ministerelor și ai celorlalte organe ale administrației publice centrale de specialitate sau ale autorităților administrative autonome se emit numai pe baza și în executarea legilor, a hotărârilor și a ordonanțelor Guvernului. În formula introductivă a acestor acte normative vor fi cuprinse toate temeiurile juridice prevăzute la art. 42 alin. (4).

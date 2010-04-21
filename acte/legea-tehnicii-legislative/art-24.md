@@ -1,9 +1,11 @@
 ---
 articol: 24
-titlu: "Determinarea conceptelor și noțiunilor"
+titlu: "Sfera de cuprindere a soluțiilor preconizate"
 cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
-# Articolul 24 - Determinarea conceptelor și noțiunilor
+# Articolul 24 - Sfera de cuprindere a soluțiilor preconizate
 
-În cadrul soluțiilor legislative preconizate trebuie să se realizeze o configurare explicită a conceptelor și noțiunilor folosite în noua reglementare, care au un alt înțeles decât cel comun, pentru a se asigura astfel înțelegerea lor corectă și a se evita interpretările greșite.
+(1) Soluțiile legislative preconizate prin proiectul de act normativ trebuie să acopere întreaga problematică a relațiilor sociale ce reprezintă obiectul de reglementare pentru a se evita lacunele legislative.
+
+(2) Pentru ca soluțiile să fie pe deplin acoperitoare se vor lua în considerare diferitele ipoteze ce se pot ivi în activitatea de aplicare a actului normativ, folosindu-se fie enumerarea situațiilor avute în vedere, fie formulări sintetice sau formulări-cadru de principiu, aplicabile oricăror situații posibile.

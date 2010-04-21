@@ -1,11 +1,9 @@
 ---
 articol: 52
-titlu: "Dispozițiile tranzitorii"
+titlu: "Dispozițiile generale"
 cale: ["Capitolul V", "Secțiunea a 2-a"]
 ---
 
-# Articolul 52 - Dispozițiile tranzitorii
+# Articolul 52 - Dispozițiile generale
 
-(1) Dispozițiile tranzitorii cuprind măsurile ce se instituie cu privire la derularea raporturilor juridice născute în temeiul vechii reglementări care urmează să fie înlocuită de noul act normativ.
-
-(2) Dispozițiile tranzitorii trebuie să asigure, pe o perioadă determinată, corelarea celor două reglementări, astfel încât punerea în aplicare a noului act normativ să decurgă firesc și să evite retroactivitatea acestuia sau conflictul între norme succesive.
+Dispozițiile generale cuprind prevederi care orientează întreaga reglementare, determină obiectul și principiile acesteia. Ele se grupează în primul capitol și nu se reiau în restul reglementării, în afară de cazul în care sunt strict necesare pentru înțelegerea unor dispoziții cu care formează un tot unitar.

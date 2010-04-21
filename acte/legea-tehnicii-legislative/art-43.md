@@ -1,11 +1,15 @@
 ---
 articol: 43
-titlu: "Mențiunea privind transpunerea normelor comunitare"
+titlu: "Preambulul"
 cale: ["Capitolul V", "Secțiunea 1"]
 ---
 
-# Articolul 43 - Mențiunea privind transpunerea normelor comunitare
+# Articolul 43 - Preambulul
 
-(1) În situația actelor normative care transpun direct norme comunitare în dreptul intern, după partea dispozitiva a acestora se face o mențiune care să cuprindă elementele de identificare a actului comunitar care a fost preluat, după modelul următor: "Prezenta/prezentul... (se menționează tipul actului normativ) transpune Directiva nr..../... privind..., publicată în Jurnalul Oficial al Comunităților Europene (JOCE) nr..../...."
+(1) Preambulul enunță, în sinteză, scopul și, după caz, motivarea reglementării. El nu poate cuprinde nici directive, nici reguli de interpretare. Preambulul precedă formula introductivă.
 
-(2) Dacă printr-un act normativ se transpune doar parțial un act comunitar, mențiunea prevăzută la alin. (1) trebuie să specifice în detaliu textele (secțiuni/articole/paragrafe, după caz) transpuse.
+(2) Includerea preambulului în cuprinsul actului normativ se apreciază de la caz la caz.
+
+(3) La ordonanțele de urgență preambulul este obligatoriu și cuprinde prezentarea elementelor de fapt și de drept ale situației extraordinare ce impune recurgerea la această cale de reglementare.
+
+(4) În cazul actelor normative ale administrației publice centrale de specialitate sau ale administrației publice locale, în preambul se menționează și avizele prevăzute de lege.

@@ -1,13 +1,19 @@
 ---
 articol: 57
-titlu: "Modificarea"
-cale: ["Capitolul VI"]
+titlu: "Anexele"
+cale: ["Capitolul V", "Secțiunea a 2-a"]
 ---
 
-# Articolul 57 - Modificarea
+# Articolul 57 - Anexele
 
-(1) Modificarea unui act normativ constă în schimbarea expresă a textului unora sau mai multor articole ori alineate ale acestuia și în redarea lor într-o nouă formulare.
+(1) La redactarea textului unui proiect de act normativ se pot folosi, ca părți componente ale acestuia, anexe care conțin prevederi ce cuprind exprimări cifrice, desene, tabele, planuri sau altele asemenea.
 
-(2) Pentru exprimarea normativă a intenției de modificare a unui act normativ se nominalizează expres textul vizat, cu toate elementele de identificare necesare, iar dispoziția propriu-zisă se formulează utilizându-se sintagma "se modifică și va avea următorul cuprins:", urmată de redarea noului text.
+(2) Pot constitui anexe la un act normativ reglementările ce trebuie aprobate de autoritatea publică competentă, cum sunt: regulamente, statute, metodologii sau norme cu caracter predominant tehnic.
 
-(3) Procedeul de a se menționa generic, în finalul unui act normativ, că un alt act normativ conex sau texte din acel act "se modifică corespunzător" trebuie evitat. De asemenea, nu se utilizează, pentru a exprima o modificare, redarea doar a unor fragmente ori sintagme dintr-un text. Modificarea trebuie să cuprindă în întregime textul vizat, cuprins în articol, alineat sau în elementul marcat al unei enumerări.
+(3) Anexa trebuie să aibă un temei-cadru în corpul actului normativ și să se refere exclusiv la obiectul determinat prin textul de trimitere.
+
+(4) Textul-cadru de trimitere trebuie să facă, în finalul său, mențiunea că anexa face parte integrantă din actul normativ; dacă sunt mai multe anexe, în finalul actului normativ se include un articol distinct, cuprinzând aceeași mențiune, însoțită de nominalizarea expresă a tuturor anexelor.
+
+(5) Titlul anexei cuprinde exprimarea sintetică a ideii din textul de trimitere.
+
+(6) Dacă sunt mai multe anexe, acestea se numerotează cu cifre arabe, în ordinea în care au fost enunțate în textul proiectului.

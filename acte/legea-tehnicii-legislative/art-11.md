@@ -1,13 +1,21 @@
 ---
 articol: 11
-titlu: "Intrarea în vigoare a actelor normative"
+titlu: "Publicarea actelor normative"
 cale: ["Capitolul I"]
 ---
 
-# Articolul 11 - Intrarea în vigoare a actelor normative
+# Articolul 11 - Publicarea actelor normative
 
-(1) Legile și ordonanțele emise de Guvern în baza unei legi speciale de abilitare intră în vigoare la 3 zile de la data publicării în Monitorul Oficial al României, Partea I, sau la o dată ulterioară prevăzută în textul lor. Termenul de 3 zile se calculează pe zile calendaristice, începând cu data publicării în Monitorul Oficial al României, și expiră la ora 24,00 a celei de-a treia zi de la publicare.
+(1) În vederea intrării lor în vigoare, legile și celelalte acte normative adoptate de Parlament, hotărârile și ordonanțele Guvernului, deciziile primului-ministru, actele normative ale autorităților administrative autonome, precum și ordinele, instrucțiunile și alte acte normative emise de conducătorii organelor administrației publice centrale de specialitate se publică în Monitorul Oficial al României, Partea I.
 
-(2) Ordonanțele de urgență ale Guvernului intră în vigoare la data publicării în Monitorul Oficial al României, Partea I, sub condiția depunerii lor prealabile la Camera competentă să fie sesizată, dacă în cuprinsul lor nu este prevăzută o dată ulterioară.
+(2) Nu sunt supuse regimului de publicare în Monitorul Oficial al României:
 
-(3) Actele normative prevăzute la art. 10 alin. (1), cu excepția legilor și a ordonanțelor, intră în vigoare la data publicării în Monitorul Oficial al României, Partea I, dacă în cuprinsul lor nu este prevăzută o dată ulterioară. Atunci când nu se impune ca intrarea în vigoare să se producă la data publicării, în cuprinsul acestor acte normative trebuie să se prevadă ca ele intră în vigoare la o dată ulterioară stabilită prin text.
+a) deciziile primului-ministru clasificate, potrivit legii;
+
+b) actele normative clasificate, potrivit legii, precum și cele cu caracter individual, emise de autoritățile administrative autonome și de organele administrației publice centrale de specialitate.
+
+(3) Legile se publică imediat după promulgare, însoțite de actul prin care au fost promulgate. Celelalte acte cu caracter normativ, adoptate de Parlament, se publică sub semnătura președinților celor două Camere.
+
+(4) Ordonanțele și hotărârile Guvernului se publică numai după ce au fost semnate de primul-ministru și contrasemnate de miniștrii care au obligația să le pună în executare.
+
+(5) Celelalte acte normative se publică după ce au fost semnate de emitent.

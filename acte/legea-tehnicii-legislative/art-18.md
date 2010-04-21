@@ -1,13 +1,9 @@
 ---
 articol: 18
-titlu: "Încorporarea actelor normative în codexuri pe materii"
+titlu: "Sistematizarea și concentrarea legislației în coduri"
 cale: ["Capitolul II"]
 ---
 
-# Articolul 18 - Încorporarea actelor normative în codexuri pe materii
+# Articolul 18 - Sistematizarea și concentrarea legislației în coduri
 
-(1) Pe măsura consolidării sistemului legislativ, reglementările legale în vigoare privind același domeniu sau domenii conexe, cuprinse în legi, ordonanțe și hotărâri ale Guvernului, pot fi încorporate prin alăturarea textelor acestora într-o structură omogenă, prezentată sub formă de codex, care să înlesnească cunoașterea și aplicarea lor.
-
-(2) Codexul se elaborează de Consiliul Legislativ, din proprie inițiativă sau la solicitarea unuia dintre birourile permanente ale celor două Camere ale Parlamentului ori a Guvernului.
-
-(3) Consiliul Legislativ stabilește denumirea actului rezultat din încorporare, structura și succesiunea dispozițiilor legale avute în vedere, cu specificarea actelor normative din care provin și a elementelor necesare de identificare. În cadrul operațiunii de încorporare în codexuri actele normative incluse vor fi prezentate prin luarea în considerare a tuturor modificărilor și completărilor ulterioare, a abrogărilor parțiale, exprese ori implicite, precum și prin actualizarea denumirilor instituțiilor și localităților.
+În vederea sistematizării și concentrării legislației, reglementările dintr-un anumit domeniu sau dintr-o anumită ramură de drept, subordonate unor principii comune, pot fi reunite într-o structură unitară, sub formă de coduri.
