@@ -6,6 +6,6 @@ cale: ["Capitolul VII"]
 
 # Articolul 40
 
-(1) Indemnizațiile pot fi solicitate, pe baza actelor justificative, în termenul de prescripție de 3 ani, calculat de la data la care beneficiarul era în drept să le solicite.
+(1) Indemnizațiile pot fi solicitate pe baza actelor justificative, în termen de 90 de zile de la data de la care beneficiarul era în drept să le solicite.
 
 (2) Cuantumul indemnizațiilor solicitate potrivit alin. (1) se achită la nivelul cuvenit în perioada prevăzută în certificatul medical.

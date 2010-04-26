@@ -10,7 +10,13 @@ cale: ["Capitolul IX"]
 
 (2) Controlul se realizează ca urmare a sesizării casei de asigurări de sănătate de către plătitori, precum și prin sondaj, la inițiativa autorităților abilitate să realizeze controlul.
 
-(3) Controlul privind respectarea obligațiilor prevăzute în convențiile încheiate de către medicii curanți cu casele de asigurări de sănătate, precum și cu privire la recomandările medicului specialist, a programului individual de recuperare și respectarea acestora de către asigurat, se efectuează de către organele de control ale CNAS, respectiv ale caselor de asigurări de sănătate.
+(3) Controlul privind respectarea obligațiilor prevăzute în convențiile încheiate de către medicii curanți cu casele de asigurări de sănătate se efectuează de către organele de control ale CNAS, respectiv ale caselor de asigurări de sănătate.
+
+(3^1) Verificarea prezenței asiguraților aflați în incapacitate temporară de muncă la adresa de domiciliu sau la reședința indicată se efectuează de către plătitorii de indemnizații, însoțiți, dacă este cazul, de un reprezentant al poliției, avându-se în vedere programul individual de recuperare recomandat de către medicul specialist. Verificarea prezenței asiguraților nu va afecta drepturile și libertățile cetățenești garantate de Constituția României, republicată.
+
+(3^2) Pentru persoanele aflate în incapacitate temporară de muncă ce refuză verificarea prezenței în condițiile alin. (3^1), plata indemnizațiilor încetează de la data la care s-a constatat acest fapt, în condițiile prevăzute în normele metodologice de aplicare a prezentei ordonanțe de urgență.
+
+(3^3) Nerespectarea prevederilor art. 3^1 lit. c) atrage neplata indemnizației de asigurări sociale de sănătate începând cu data de la care s-a constatat aceasta.
 
 (4) În cazul constatării nerespectării prevederilor prezentei ordonanțe de urgență, vor fi sesizate comisiile de disciplină din cadrul colegiului medicilor de la nivelul fiecărui județ, respectiv din cadrul Colegiului Medicilor București sau, după caz, din cadrul Colegiului Medicilor Dentiști din România, pe domeniul de competență, precum și unitățile cu care medicii se află în relații contractuale, pentru luarea măsurilor legale ce se impun.
 

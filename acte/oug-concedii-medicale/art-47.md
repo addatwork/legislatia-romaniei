@@ -14,4 +14,6 @@ a) refuzul nejustificat de plată a indemnizațiilor;
 
 b) calculul și plata eronată a indemnizațiilor;
 
-c) eliberarea certificatelor de concedii medicale, cu nerespectarea prevederilor legale în vigoare.
+c) abrogată;
+
+(3) Constituie contravenție eliberarea certificatelor de concediu medical de către medicii prescriptori, cu nerespectarea prevederilor legale în vigoare.
