@@ -6,4 +6,10 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 19
 
-Direcțiile de sănătate publică județene și a municipiului București colaborează cu autoritățile locale în asigurarea asistenței medicale.
+(1) Direcțiile de sănătate publică județene și a municipiului București colaborează cu autoritățile administrației publice locale pentru asigurarea asistenței medicale.
+
+(2) Direcțiile de sănătate publică încheie contracte cu autoritățile administrației publice locale pentru asigurarea cheltuielilor de personal aferente medicilor, medicilor dentiști, asistenților medicali și a cheltuielilor pentru baremul de dotare cu medicamente și materiale sanitare din cabinetele de medicină generală și dentară din unitățile de învățământ.
+
+(3) Sumele necesare pentru derularea contractelor prevăzute la alin. (2) se asigură din fonduri de la bugetul de stat, prin bugetul Ministerului Sănătății.
+
+(4) Spitalele publice din rețeaua autorităților administrației publice locale încheie contracte cu direcțiile de sănătate publică în condițiile prevăzute la art. 190^1 și art. 190^2.

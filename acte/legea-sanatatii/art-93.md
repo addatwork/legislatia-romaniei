@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 # Articolul 93
 
-(1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății și bugetul Ministerului Administrației și Internelor, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
+(1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății, bugetul Ministerului Administrației și Internelor, precum și prin bugetele altor ministere și instituții cu rețea sanitară proprie, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
 
 (1^1) Din bugetul Ministerului Sănătății, respectiv din fondurile alocate de la bugetul de stat și din veniturile proprii, se asigură serviciilor publice de ambulanță cheltuielile aferente medicamentelor și materialelor sanitare necesare intervențiilor de urgență, precum și cheltuielile aferente asigurării mijloacelor de intervenție operaționale din dotare.
 
@@ -16,7 +16,7 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 (4) În cadrul sumelor alocate de la bugetul de stat potrivit alin. (1), Ministerul Sănătății va asigura în cadrul programelor de sănătate fonduri pentru spitalele regionale de urgență și spitalele județene de urgență de grad II, pentru îngrijirea cazurilor critice ale căror costuri nu pot fi acoperite din fondurile obținute pe baza contractelor cu casele de asigurări de sănătate.
 
-(5) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor cu structuri de urgență aprobate potrivit dispozițiilor legale sunt finanțate din bugetul de stat și din veniturile proprii ale Ministerului Sănătății cu sumele aferente cheltuielilor de personal, cheltuielilor cu medicamentele, reactivi și materiale sanitare, cheltuielilor ocazionate de investigațiile paraclinice pentru cazurile rezolvate în aceste structuri, fără a fi necesară internarea lor în unitatea sanitară din care face parte respectivul UPU sau CPU și cheltuielilor aferente altor bunuri și servicii pentru întreținerea și funcționarea acestor structuri.
+(5) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor de urgență sunt finanțate din bugetul de stat și din veniturile proprii ale Ministerului Sănătății, din bugetul de stat prin bugetele ministerelor și instituțiilor cu rețea sanitară proprie cu sumele aferente cheltuielilor de personal, cheltuielilor cu medicamentele, reactivi și materiale sanitare, cheltuielilor ocazionate de investigațiile paraclinice pentru cazurile rezolvate în aceste structuri, fără a fi necesară internarea lor în unitatea sanitară din care face parte respectivul UPU sau CPU, și cheltuielilor aferente altor bunuri și servicii pentru întreținerea și funcționarea acestor structuri.
 
 (5^1) Pentru unitățile de primire a urgențelor care au în structură și SMURD, pe lângă sumele prevăzute la alin. (5) de la bugetul de stat și din veniturile proprii ale Ministerului Sănătății se alocă și sume pentru următoarele cheltuieli:
 
@@ -38,6 +38,10 @@ h) cheltuieli de funcționare și întreținere ale autospecialei/autospecialelo
 
 (5^2) Detalierea cheltuielilor prevăzute la alin. (5^1) și modalitățile de decontare a acestora se stabilesc prin norme aprobate prin ordin comun al ministrului sănătății și al ministrului administrației și internelor.
 
-(6) Cheltuielile ocazionate de activitățile desfășurate în camera de garda din cadrul spitalelor sunt cuprinse în structura tarifului pe caz rezolvat.
+(5^3) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor cu structuri de urgență aprobate potrivit dispozițiilor legale, alte decât cele prevăzute la alin. (5), precum și activitățile desfășurate în camera de gardă, sunt finanțate din bugetul FNUASS și sunt cuprinse în structura tarifului pe caz rezolvat.
+
+(5^4) Unitățile și compartimentele de primire a urgențelor prevăzute la alin. (5^3) pot fi finanțate în condițiile prevăzute la alin. (5) dacă în urma evaluării, efectuată de către Ministerul Sănătății și Comisia de specialitate a Ministerului Sănătății, se constată că acestea îndeplinesc condițiile de organizare și dotare prevăzute de legislația în domeniu.
+
+(6) Abrogat.
 
 (7) Cheltuielile ocazionate de activitatea desfășurată în camera de gardă din cadrul spitalelor în trimestrul I al anului 2007 sunt cuprinse în structura tarifelor pe caz rezolvat. Cheltuielile înregistrate în trimestrul I al anului 2007 se regularizează pe parcursul anului 2007, în cadrul tarifului pe caz rezolvat.
