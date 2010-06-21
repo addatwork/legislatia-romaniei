@@ -1,0 +1,11 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 20
+
+(1) În termen de 30 de zile de la depunerea dosarului de credit, dar nu mai mult de 60 de zile de la depunerea cererii de solicitare a creditului, creditorul răspunde în scris consumatorului sau, la solicitarea expresă a consumatorului, în altă formă aleasă de consumator și acceptată de creditor, cu privire la acordarea sau neacordarea creditului.
+
+(2) La primirea cererii de credit și a celorlalte documente ce sunt necesare acordării creditului, furnizorul de servicii financiare are obligația de a înmâna imediat consumatorului un înscris datat, semnat și cu număr de înregistrare, conținând confirmarea creditorului că i s-au predat toate actele necesare acordării creditului.

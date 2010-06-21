@@ -1,0 +1,9 @@
+---
+articol: 94
+titlu: ""
+cale: ["Capitolul XI"]
+---
+
+# Articolul 94
+
+Prezenta ordonanță de urgență intră în vigoare în termen de 10 zile de la data publicării în Monitorul Oficial al României, Partea I.

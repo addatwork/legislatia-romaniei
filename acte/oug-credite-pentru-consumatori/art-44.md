@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 44
+
+Orice notificare pe care creditorul o face consumatorului trebuie să fie semnată, datată și cu număr de înregistrare. Orice notificare ce nu conține aceste minime informații este considerată nulă de drept.

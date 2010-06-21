@@ -1,0 +1,15 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 58
+
+(1) Consumatorul are la dispoziție un termen de 14 zile calendaristice în care se poate retrage din contractul de credit fără a invoca motive.
+
+(2) Termenul de retragere începe să curgă de la una dintre următoarele date:
+
+a) data încheierii contractului de credit;
+
+b) data la care consumatorului îi sunt aduse la cunoștință clauzele, condițiile contractuale și informațiile potrivit prevederilor art. 33-49, în cazul în care ziua respectivă este ulterioară celei la care se face referire la lit. a).

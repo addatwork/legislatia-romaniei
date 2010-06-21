@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 31
+
+În scopul evaluării bonității consumatorilor, sistemele de evidență de tipul birourilor de credit asigură, în cazul creditului transfrontalier, accesul creditorilor din alte state membre la bazele de date gestionate în condiții nediscriminatorii față de creditorii naționali.

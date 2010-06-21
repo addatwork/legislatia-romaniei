@@ -1,0 +1,9 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 36
+
+Pentru creditul acordat, creditorul poate percepe numai: comision de analiză dosar, comision de administrare credit sau comision de administrare cont curent, compensație în cazul rambursării anticipate, costuri aferente asigurărilor, după caz, penalități, precum și un comision unic pentru servicii prestate la cererea consumatorilor.

@@ -1,0 +1,9 @@
+---
+articol: 66
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 3-a"]
+---
+
+# Articolul 66
+
+Consumatorul are dreptul, în orice moment, să se libereze în tot sau în parte de obligațiile sale care decurg dintr-un contract de credit. În acest caz, consumatorul are dreptul la o reducere a costului total al creditului, această reducere privind dobânda și costurile aferente perioadei dintre data rambursării anticipate și data prevăzută pentru încetarea contractului de credit.

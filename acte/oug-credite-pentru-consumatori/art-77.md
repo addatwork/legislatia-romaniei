@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 77
+
+Intermediarul de credit indică în materialele publicitare și în documentația destinată consumatorilor sfera atribuțiilor deținute, în special dacă lucrează exclusiv cu unul sau mai mulți creditori sau ca broker independent.

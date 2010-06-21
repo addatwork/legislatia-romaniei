@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 42
+
+Creditorii iau toate măsurile necesare pentru a răspunde la reclamațiile depuse de consumatori în termen de maximum 30 de zile de la înregistrarea acestora și depun diligențele necesare în vederea reparării eventualelor prejudicii cauzate consumatorilor.

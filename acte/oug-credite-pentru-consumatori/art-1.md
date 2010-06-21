@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Prezenta ordonanță de urgență reglementează drepturile și obligațiile părților în ceea ce privește contractele de credit pentru consumatori.

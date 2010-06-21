@@ -1,0 +1,15 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 3-a"]
+---
+
+# Articolul 50
+
+(1) Consumatorul este informat, pe hârtie sau pe alt suport durabil, în legătură cu orice modificare a ratei dobânzii aferente creditului.
+
+(2) Informațiile cuprind următoarele:
+
+a) valoarea plăților de efectuat după intrarea în vigoare a noii rate a dobânzii aferente creditului;
+
+b) în cazul în care numărul sau frecvența plăților se modifică, informații în legătură cu acestea.

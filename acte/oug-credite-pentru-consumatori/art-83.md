@@ -1,0 +1,9 @@
+---
+articol: 83
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 83
+
+În cazul contractelor de leasing care intră sub incidența prevederilor prezentei ordonanțe de urgență, prevederile art. 66-69 privind rambursarea anticipată se aplică după o perioadă de 12 luni de la încheierea contractului.

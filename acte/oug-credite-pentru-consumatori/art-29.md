@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 29
+
+(1) Prevederile art. 11-18 și 21-28 nu se aplică furnizorilor de bunuri sau servicii care acționează în calitate de intermediari de credit cu titlu auxiliar.
+
+(2) Creditorul are obligația de a se asigura că informațiile precontractuale prevăzute în articolele respective au fost primite de consumator.

@@ -1,0 +1,9 @@
+---
+articol: 75
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 75
+
+În cazul contractelor de credit care cuprind clauze care permit variații ale ratei dobânzii aferente creditului, dobânda anuală efectivă se calculează pe baza ipotezei conform căreia rata dobânzii aferente creditului și celelalte costuri vor rămâne fixe în raport cu nivelul inițial și se aplică până la încetarea contractului de credit.

@@ -1,0 +1,9 @@
+---
+articol: 72
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 72
+
+Dobânda anuală efectivă, care este egală, pe o perioadă de un an, cu valoarea actuală a tuturor angajamentelor, trageri, rambursări și costuri, prezente sau viitoare, convenite de creditor și de consumator, este calculată potrivit formulei matematice prevăzute în anexa nr. 1 pct. I.

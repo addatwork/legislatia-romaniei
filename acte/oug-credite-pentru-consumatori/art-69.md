@@ -1,0 +1,9 @@
+---
+articol: 69
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 3-a"]
+---
+
+# Articolul 69
+
+Orice compensație nu poate depăși cuantumul dobânzii pe care consumatorul ar fi plătit-o în perioada dintre rambursarea anticipată și data convenită pentru încetarea contractului de credit.

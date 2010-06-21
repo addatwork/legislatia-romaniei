@@ -1,0 +1,9 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 64
+
+În cazul în care consumatorului nu i-au fost furnizate bunurile sau nu i-au fost prestate serviciile ori bunurile sau serviciile nu sunt conforme, acesta se poate îndrepta împotriva comerciantului în condițiile prevăzute de Legea nr. 449/2003 privind vânzarea produselor și garanțiile asociate acestora, republicată, cu modificările și completările ulterioare.
