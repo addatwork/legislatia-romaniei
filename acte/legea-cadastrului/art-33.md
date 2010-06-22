@@ -17,3 +17,5 @@ cale: ["Titlul II", "Capitolul I"]
 (5) Erorile materiale săvârșite cu prilejul înscrierilor în cartea funciară pot fi îndreptate la cerere sau din oficiu.
 
 (6) Procedura de rectificare a înscrierilor în cartea funciară, a modificărilor și cea de îndreptare a erorilor materiale se va stabili prin regulament aprobat de directorul general al Agenției Naționale.
+
+> Alin. (6) este suspendat din 22 iunie 2010: declarat neconstituțional prin Decizia Curții Constituționale nr. 723/2010 (Monitorul Oficial nr. 416 din 22 iunie 2010).
