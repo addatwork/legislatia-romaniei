@@ -20,4 +20,4 @@ e) obligații fiscale - obligațiile prevăzute de Codul fiscal și de Codul de 
 
 f) operațiune fictivă - disimularea realității prin crearea aparenței existenței unei operațiuni care în fapt nu există;
 
-g) organe competente - organe care au atribuții de efectuare a verificărilor financiare, fiscale sau vamale, potrivit legii.
+g) organe competente - organele care au atribuții de efectuare a verificărilor financiare, fiscale sau vamale, potrivit legii, precum și organele de cercetare penală ale poliției judiciare.
