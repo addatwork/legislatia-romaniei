@@ -14,6 +14,8 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (4) În exercitarea atribuțiilor de dirijare a circulației rutiere, polițiștii rutieri sunt obligați să poarte uniformă cu înscrisuri și însemne distinctive.
 
+(4^1) Funcționarii din cadrul Agenției Naționale de Administrare Fiscală, care în scopul exercitării atribuțiilor de control specifice efectuează semnale de oprire pentru conducătorii autovehiculelor, sunt obligați să poarte uniformă cu înscrisuri și însemne distinctive și mijloace de protecție fluorescent-reflectorizante pe fond de culoare roșie, stabilite prin hotărâre a Guvernului.
+
 (5) Polițiștii de frontieră, îndrumătorii de circulație ai Ministerului Apărării, agenții căilor ferate, personalul autorizat din zona lucrărilor pe drumurile publice, precum și membrii patrulelor școlare de circulație sunt obligați ca, pe timpul exercitării atribuțiilor, să poarte echipament de protecție-avertizare fluorescent-reflectorizant.
 
 (6) Conducătorii autovehiculelor cu masa maximă autorizată mai mare de 3,5 tone sunt obligați să poarte echipament de protecție-avertizare fluorescent-reflectorizant atunci când execută intervenții la vehiculul care se află pe partea carosabilă a drumului public.
