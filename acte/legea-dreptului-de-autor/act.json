@@ -1,21 +1,14 @@
 {
   "cod": "legea-dreptului-de-autor",
   "titlu": "Legea dreptului de autor (Legea nr. 8/1996)",
-  "in_vigoare_din": "2006-08-03",
+  "in_vigoare_din": "2010-06-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 60 din 26 martie 1996",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 329/2006",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 657 din 31 iulie 2006",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/73926"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 123/2005",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 843 din 19 septembrie 2005",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/65072"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 571/2010",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 430 din 28 iunie 2010",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/119898"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/74128",
   "articole": 210,
   "cuprins": [
