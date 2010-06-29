@@ -1,10 +1,10 @@
 ---
 articol: 15
-titlu: ""
+titlu: "Limite privind micșorarea veniturilor și majorarea cheltuielilor bugetare"
 cale: ["Capitolul II", "Secțiunea 1"]
 ---
 
-# Articolul 15
+# Articolul 15 - Limite privind micșorarea veniturilor și majorarea cheltuielilor bugetare
 
 (1) În cazurile în care se fac propuneri de elaborare a unor proiecte de acte normative a căror aplicare atrage micșorarea veniturilor sau majorarea cheltuielilor aprobate prin buget, trebuie să se prevadă și mijloacele necesare pentru acoperirea minusului de venituri sau creșterea cheltuielilor. În acest scop Guvernul, prin ordonatorii principali de credite în domeniul cărora se inițiază proiecte de acte normative și Ministerul Finanțelor Publice, va elabora fișa financiară, care se atașează la expunerea de motive sau la nota de fundamentare, după caz, ca document necesar pentru dezbaterea proiectului, și care va fi actualizată în concordanta cu eventualele modificări intervenite în proiectul de act normativ. În aceasta fișa se înscriu efectele financiare asupra bugetului general consolidat, care trebuie să aibă în vedere:
 
