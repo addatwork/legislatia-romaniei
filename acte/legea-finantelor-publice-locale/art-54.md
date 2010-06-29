@@ -24,6 +24,14 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (9) Sumele reprezentând plăți în avans, efectuate potrivit alin. (8) și nejustificate prin bunuri livrate, lucrări executate și servicii prestate, până la sfârșitul anului, în condițiile prevederilor contractuale, vor fi recuperate de către instituțiile publice care au acordat avansurile și se vor restitui bugetului din care au fost avansate.
 
+(9^1) Prin excepție de la prevederile alin. (9):
+
+a) partea aferentă cheltuielilor eligibile din sumele reprezentând plăți în avans pentru implementarea programelor, proiectelor și acțiunilor finanțate din fonduri externe nerambursabile postaderare, altele decât cele aferente Programului operațional sectorial Transport și cele prevăzute la lit. b), poate fi justificată prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din memorandumuri/acorduri/contracte/ decizii/ordine de finanțare;
+
+b) sumele reprezentând plăți în avans pentru implementarea unor proiecte și acțiuni finanțate în cadrul Programului operațional sectorial Mediu pot fi justificate prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din contracte/decizii/ordine de finanțare și, după caz, memorandumuri/acorduri de împrumut. Proiectele și acțiunile, precum și condițiile pentru aplicarea acestor prevederi se stabilesc prin hotărâre a Guvernului.
+
+(9^2) În cazurile prevăzute la alin. (9^1), sumele reprezentând plăți în avans și nejustificate prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală, în condițiile prevederilor contractuale, vor fi recuperate de către instituțiile publice care au acordat avansurile și se vor restitui bugetului din care au fost avansate, cu perceperea majorărilor de întârziere existente pentru veniturile bugetare, calculate pentru perioada cuprinsă între data acordării avansului și data recuperării sumelor restante.
+
 (10) În cazul nelivrării bunurilor, neefectuării lucrărilor și serviciilor angajate, pentru care s-au plătit avansuri, recuperarea sumelor de către instituția publică se face cu perceperea majorărilor de întârziere la nivelul celor existente pentru veniturile bugetare, calculate pentru perioada de când s-au acordat și până s-au recuperat.
 
 (11) Fac excepție de la prevederile alin. (9) situațiile expres reglementate prin dispoziții legale.
