@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 14
 
-Se înființează Centrul Național pentru Organizarea și Asigurarea Sistemului Informațional și Informatic în Domeniul Sănătății, instituție publică de specialitate, cu personalitate juridică, în subordinea Ministerului Sănătății, prin reorganizarea Centrului de Calcul și Statistică Sanitară București, care se desființează.
+Centrul Național pentru Organizarea și Asigurarea Sistemului Informațional și Informatic în Domeniul Sănătății, instituție publică de specialitate cu personalitate juridică în subordinea Ministerului Sănătății, se desființează, ca urmare a comasării prin absorbție și a preluării activității de către Institutul Național de Sănătate Publică.
