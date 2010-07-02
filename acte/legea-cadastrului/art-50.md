@@ -8,7 +8,11 @@ cale: ["Titlul II", "Capitolul II"]
 
 (1) Încheierea se comunică celui care a cerut înscrierea sau radierea unui act sau fapt juridic, precum și celorlalte persoane interesate potrivit mențiunilor din cartea funciară, cu privire la imobilul în cauză, în termen de 15 zile de la pronunțarea încheierii, dar nu mai târziu de 30 de zile de la data înregistrării cererii.
 
-(2) Încheierea de înscriere sau de respingere poate fi atacată cu plângere, în termen de 15 zile de la comunicare, la biroul teritorial. Plângerea împotriva încheierii se depune la biroul teritorial și se va înscrie din oficiu în cartea funciară. Oficiul teritorial este obligat să înainteze plângerea judecătoriei în a cărei rază de competență teritorială se află imobilul, însoțită de dosarul încheierii și copia cărții funciare.
+(2) Persoanele interesate pot formula cerere de reexaminare a încheierii de admitere sau de respingere, în termen de 15 zile de la comunicare, care se soluționează prin încheiere de către registratorul-șef din cadrul oficiului teritorial în raza căruia este situat imobilul.
+
+(2^1) Împotriva încheierii registratorului-șef emise potrivit alin. (2) se poate formula plângere în termen de 15 zile de la comunicare. Cererea de reexaminare și plângerea împotriva încheierii se depun la biroul teritorial și se înscriu din oficiu în cartea funciară. Oficiul teritorial este obligat să înainteze plângerea judecătoriei în a cărei rază de competență teritorială se află imobilul, însoțită de dosarul încheierii și copia cărții funciare.
+
+(2^2) Plângerea împotriva încheierii se poate depune și direct la judecătoria în a cărei rază de competență teritorială se află imobilul, situație în care instanța va solicita din oficiu biroului teritorial comunicarea dosarului încheierii și copia cărții funciare, precum și notarea plângerii în cartea funciară.
 
 (3) Hotărârea pronunțată de judecătorie poate fi atacată cu apel.
 
@@ -17,5 +21,3 @@ cale: ["Titlul II", "Capitolul II"]
 (5) Înscrierea făcută în temeiul acestei hotărâri judecătorești își produce efectele de la înregistrarea cererii de înscriere la biroul teritorial.
 
 (6) În cazul respingerii plângerii prin hotărâre judecătorească definitivă și irevocabilă, notările făcute se radiază din oficiu.
-
-> Alin. (2) teza a doua este neconstituțional în măsura în care nu permite accesul direct al contestatorului și la instanța competentă: Decizia Curții Constituționale nr. 467/2008 (Monitorul Oficial nr. 422 din 5 iunie 2008).

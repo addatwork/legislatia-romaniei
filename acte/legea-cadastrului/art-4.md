@@ -16,7 +16,7 @@ c) elaborează regulamente și norme, promovează tehnici, procedee și metodolo
 
 d) autorizează persoanele fizice și juridice care pot executa lucrări de specialitate din domeniile cadastrului, geodeziei și cartografiei, pe teritoriul României, în condițiile legii speciale care reglementează înființarea uniunii profesionale a acestora;
 
-e) organizează și administrează fondul național de geodezie și cartografie, precum și baza de date a sistemului de cadastru general;
+e) organizează și administrează fondul național de geodezie și cartografie, precum și baza de date a sistemului integrat de cadastru și carte funciară;
 
 f) asigură, în condițiile legii, executarea, completarea, modernizarea și menținerea în stare de utilizare a rețelei geodezice naționale;
 
@@ -38,6 +38,10 @@ n) asigură înscrierea căilor de atac împotriva înregistrărilor de carte fu
 
 o) asigură înscrierea altor raporturi juridice, drepturi personale, interdicții, incapacități și litigii judiciare în legătură cu bunul imobil;
 
-p) asigură formarea și specializarea personalului de specialitate în publicitate imobiliară prin intermediul Institutului Național al Registratorilor; structura, organizarea și modul de administrare ale institutului se stabilesc și se aprobă prin hotărâre a Guvernului, în termen de 90 de zile de la intrarea în vigoare a prezentei legi;
+p) asigură formarea și specializarea personalului de specialitate prin intermediul Centrului de Pregătire Profesională al Agenției Naționale, instituție fără personalitate juridică;
+
+p^1) realizează și actualizează registrul electronic național al nomenclaturilor stradale. Registrul național al nomenclaturilor stradale constituie documentul unitar de evidență în care sunt înscrise nomenclaturile stradale de la nivelul comunelor, orașelor și al municipiilor;
+
+p^2) realizează și întreține geoportalul INSPIRE al României și asigură compatibilitatea acestuia cu geoportalul INSPIRE al Comunității Europene, îndeplinește alte atribuții care îi revin prin Ordonanța Guvernului nr. 4/2010 privind instituirea Infrastructurii naționale pentru informații spațiale în România.
 
 r) îndeplinește și alte atribuții ce au legătură cu activitatea specifică.

@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul I"]
 
 # Articolul 61
 
-(1) Dacă se constată unele diferențe între suprafețele înscrise în actele de proprietate și situația reală din teren, rezultată din măsurătorile executate pentru întocmirea cadastrului general, consiliile locale îi vor înștiința pe proprietarii interesați.
+(1) Dacă se constată unele diferențe între suprafețele înscrise în actele de proprietate și situația reală din teren, rezultată din măsurătorile executate pentru întocmirea cadastrului, consiliile locale îi vor înștiința pe proprietarii interesați.
 
 (2) Plusurile și minusurile de teren de pe aceeași unitate administrativ-teritorială se compensează între proprietarii în cauză.
 

@@ -1,9 +1,0 @@
----
-articol: 59
-titlu: ""
-cale: ["Titlul III", "Capitolul I"]
----
-
-# Articolul 59
-
-Actele și faptele juridice privind imobilele situate pe un teritoriu administrativ, pentru care nu s-au definitivat documentele cadastrului general, se vor înscrie în câte o carte funciară. În aceleași condiții, se vor înscrie și titlurile de proprietate emise în temeiul legilor funciare. La cererea de înscriere se va atașa documentația cadastrală la care se referă înscrierea, întocmită de o persoană fizică sau juridică autorizată de Agenția Națională sau de oficiile teritoriale, după caz. Conținutul documentației cadastrale și modul de întocmire al acesteia se stabilesc de către Agenția Națională.

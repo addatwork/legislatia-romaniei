@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 18
 
-(1) Activitatea de publicitate imobiliară în cadrul oficiilor teritoriale este îndeplinită de registratori de carte funciară, denumiți în continuare registratori, numiți prin ordin al directorului general al Agenției Naționale, în urma unui concurs organizat de aceasta.
+(1) Activitatea de publicitate imobiliară în cadrul oficiilor teritoriale este îndeplinită de registratori de carte funciară, denumiți în continuare registratori, numiți prin ordin al directorului general al Agenției Naționale, în urma unui concurs organizat de aceasta. Asistenții registratori efectuează înscrierile în cartea funciară în baza dispozițiilor date de registratori, eliberează extrasele de carte funciară și certificatele de sarcini și îndeplinesc alte atribuții stabilite prin reglementări specifice.
 
 (2) Numărul registratorilor pentru fiecare oficiu teritorial se stabilește prin ordin al directorului general al Agenției Naționale.
 
@@ -28,7 +28,7 @@ f) este apt din punct de vedere medical pentru ocuparea funcției;
 
 g) a îndeplinit timp de 5 ani funcția de asistent-registrator sau a exercitat timp de 3 ani funcția de notar, judecător, procuror, avocat, consilier juridic sau altă funcție de specialitate juridică.
 
-(5) Absolvenții Institutului Național al Registratorilor au prioritate la ocuparea posturilor vacante de registratori. Organizarea concursului pentru ocuparea posturilor vacante de registratori se va face numai dacă acestea nu au fost ocupate de absolvenții institutului.
+(4^1) Vechimea în funcția de registrator de carte funciară constituie vechime în specialitate juridică.
 
 (6) Până la data organizării concursului, registratorii pot fi numiți din cadrul angajaților serviciilor de publicitate imobiliară care, deși nu îndeplinesc condițiile de studii, au cel puțin 5 ani de experiență în domeniul publicității imobiliare.
 

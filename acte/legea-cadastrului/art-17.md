@@ -6,9 +6,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 17
 
-(1) Publicitatea imobiliară întemeiată pe sistemul de evidență al cadastrului general are ca obiect înscrierea în cartea funciară a actelor și faptelor juridice referitoare la imobilele din același teritoriu administrativ și se realizează de către oficiile teritoriale pentru imobilele situate în raza de activitate a acestora.
-
-(2) Una sau mai multe parcele alăturate de pe teritoriul unei unități administrativ-teritoriale, indiferent de categoria de folosință, aparținând aceluiași proprietar, formează imobilul definit la art. 1 alin. (3), se identifică printr-un număr cadastral unic și se înscrie într-o carte funciară.
+(1) Publicitatea imobiliară întemeiată pe sistemul de evidență al cadastrului are ca obiect înscrierea în cartea funciară a actelor și faptelor juridice referitoare la imobilele din același teritoriu administrativ și se realizează de către oficiile teritoriale pentru imobilele situate în raza de activitate a acestora.
 
 (3) Cărțile funciare întocmite și numerotate pe teritoriul administrativ al fiecărei localități alcătuiesc, împreună, registrul cadastral de publicitate imobiliară al acestui teritoriu, ce se ține de către biroul teritorial din cadrul oficiului teritorial în a cărui rază teritorială de activitate este situat imobilul respectiv.
 

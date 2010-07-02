@@ -14,7 +14,7 @@ a) numărul de ordine și cel cadastral al imobilului;
 
 b) suprafața imobilului, destinația, categoriile de folosință și, după caz, construcțiile;
 
-c) planul imobilului cu vecinătățile, descrierea imobilului și inventarul de coordonate al amplasamentului, pentru fiecare imobil în parte, constituie anexa la partea I, întocmită conform regulamentului aprobat prin ordin al directorului general al Agenției Naționale.
+c) planul imobilului cu vecinătățile și descrierea imobilului constituie anexa la partea I a cărții funciare, întocmită conform regulamentului aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
 
 B. Partea a II-a, referitoare la înscrierile privind dreptul de proprietate, care cuprinde:
 
@@ -32,12 +32,10 @@ f) orice modificări, îndreptări sau însemnări ce s-ar face în titlu, în p
 
 C. Partea a III-a, referitoare la înscrierile privind dezmembrămintele dreptului de proprietate și sarcini, care va cuprinde:
 
-a) dreptul de superficie, uzufruct, uz, folosință, abitație, servituțile în sarcina fondului aservit, ipoteca și privilegiile imobiliare, precum și locațiunea și cesiunea de venituri pe timp mai mare de 3 ani;
+a) dreptul de superficie, uzufruct, uz, folosință, abitație, concesiune, administrare, servituțile în sarcina fondului aservit, ipoteca și privilegiile imobiliare, precum și locațiunea și cesiunea de creanță;
 
 b) faptele juridice, drepturile personale sau alte raporturi juridice, precum și acțiunile privitoare la drepturile reale înscrise în această parte;
 
 c) sechestrul, urmărirea imobilului sau a veniturilor sale;
 
 d) orice modificări, îndreptări sau însemnări ce s-ar face cu privire la înscrierile făcute în această parte.
-
-(2) Datele din cartea funciară pot fi redate și arhivate și sub formă de înregistrări pe microfilme și pe suporturi accesibile echipamentelor de prelucrare automată a datelor. Acestea au aceleași efecte juridice și forță probatoare echivalentă cu înscrisurile în baza cărora au fost redate.
