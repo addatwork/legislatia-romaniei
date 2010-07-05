@@ -16,7 +16,7 @@ c) subvenții primite de la bugetul de stat și de la alte bugete;
 
 d) donații și sponsorizări.
 
-(2) Fundamentarea veniturilor bugetelor locale se bazează pe constatarea și evaluarea materiei impozabile și a bazei de impozitare în funcție de care se calculează impozitele și taxele aferente, evaluarea serviciilor prestate și a veniturilor obținute din acestea, precum și pe alte elemente specifice, inclusiv pe serii de date, în scopul evaluării corecte a veniturilor.
+(2) Fundamentarea veniturilor proprii ale bugetelor locale se bazează pe constatarea, evaluarea și inventarierea materiei impozabile și a bazei de impozitare în funcție de care se calculează impozitele și taxele aferente, evaluarea serviciilor prestate și a veniturilor obținute din acestea, precum și pe alte elemente specifice, în scopul evaluării corecte a veniturilor. Donațiile și sponsorizările se cuprind, prin rectificare bugetară locală, în bugetul de venituri și cheltuieli numai după încasarea lor.
 
 (3) Fundamentarea, dimensionarea și repartizarea cheltuielilor bugetelor locale pe ordonatori de credite, pe destinații, respectiv pe acțiuni, activități, programe, proiecte, obiective, se efectuează în concordanță cu atribuțiile ce revin autorităților administrației publice locale, cu prioritățile stabilite de acestea, în vederea funcționării lor și în interesul colectivităților locale respective.
 

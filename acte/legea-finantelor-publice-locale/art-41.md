@@ -6,4 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 41 - Prezentarea investițiilor publice în proiectul de buget
 
-Cheltuielile pentru investiții publice și alte cheltuieli de investiții finanțate din fonduri publice locale se cuprind în proiectele de buget, în baza programului de investiții publice al fiecărei unități administrativ-teritoriale, întocmit de ordonatorii principali de credite, care se prezintă și în secțiunea de dezvoltare, ca anexa la bugetul inițial și, respectiv, rectificat, și se aprobă de autoritățile deliberative.
+(1) Cheltuielile pentru investiții publice și alte cheltuieli de investiții finanțate din fonduri publice locale se cuprind în proiectele de buget, în baza programului de investiții publice al fiecărei unități administrativ-teritoriale, întocmit de ordonatorii principali de credite, care se prezintă și în secțiunea de dezvoltare, ca anexa la bugetul inițial și, respectiv, rectificat, și se aprobă de autoritățile deliberative.
+
+(2) Pot fi cuprinse în programul de investiții publice numai acele obiective de investiții pentru care sunt asigurate integral surse de finanțare prin proiectul de buget multianual, potrivit art. 38.
