@@ -14,7 +14,7 @@ b) medicină de familie - specialitatea medicală clinică, de practică public�
 
 c) medicul specialist de medicină de familie - medicul care a obținut specialitatea medicină de familie, în condițiile legii;
 
-d) medic de medicină generală - titularul diplomei de medic, obținută anterior promoției 2005, care nu a urmat pregătirea într-o specialitate și care a dobândit drept de liberă practică în baza prevederilor anterioare prezentei legi;
+d) medic de medicină generală - absolvent al facultății de medicină sau pediatrie din România, promoție anterioară anului 2005, care nu a dobândit calificarea de medic specialist, dar a întrunit condițiile de exercitare a profesiei în baza prevederilor anterioare prezentei legi. De aceste prevederi beneficiază și titularii diplomei de medic, obținută anterior anului 2005 în străinătate și echivalată în România, care nu au dobândit calificarea de medic specialist, dar au întrunit condițiile de exercitare a profesiei în baza prevederilor anterioare prezentei legi;
 
 e) medic de familie - medicul specialist de medicină de familie și, prin asimilare, medicul de medicină generală; acest termen nu constituie un titlu profesional;
 
