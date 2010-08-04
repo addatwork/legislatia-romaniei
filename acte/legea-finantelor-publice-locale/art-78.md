@@ -16,8 +16,12 @@ c) nerespectarea dispozițiilor art. 4 alin. (4) și (6), art. 14 alin. (1), art
 
 d) nerespectarea dispozițiilor art. 33 alin. (7^1) și (7^2).
 
+e) nerespectarea dispozițiilor art. 62 alin. (9) și (10).
+
 (2) Contravențiile prevăzute la alin. (1) lit. a) se sancționează cu amendă de la 500 lei la 1.500 lei, cele de la alin. (1) lit. b), cu amenda de la 1.000 lei la 2.500 lei, iar cele de la alin. (1) lit. c), cu amendă de la 3.000 lei la 5.000 lei.
 
 (2^1) Contravențiile prevăzute la alin. (1) lit. d) se sancționează cu amendă de la 10.000 lei la 50.000 lei.
+
+(2^2) Contravențiile prevăzute la alin. (1) lit. e) se sancționează cu amendă de la 10.000 lei la 40.000 lei.
 
 (3) Constatarea contravențiilor și aplicarea amenzilor se fac de către persoane împuternicite în acest scop de Curtea de Conturi, Ministerul Administrației și Internelor și Ministerul Finanțelor Publice, potrivit legii.
