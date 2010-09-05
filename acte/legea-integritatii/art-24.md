@@ -1,0 +1,11 @@
+---
+articol: 24
+titlu: ""
+cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 24
+
+(1) Acțiunile introduse la instanțele de contencios administrativ urmează regulile de competență prevăzute în Legea contenciosului administrativ nr. 554/2004, cu modificările și completările ulterioare, care se aplică în mod corespunzător.
+
+(2) Procedura de judecată este cea prevăzută în Legea nr. 554/2004, cu modificările și completările ulterioare, și se aplică în mod corespunzător, în măsura în care nu există în prezenta lege prevederi derogatorii de la aceasta.

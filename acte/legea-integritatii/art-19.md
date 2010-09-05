@@ -1,0 +1,11 @@
+---
+articol: 19
+titlu: ""
+cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 2-a"]
+---
+
+# Articolul 19
+
+(1) Rapoartele de evaluare, transmise organelor fiscale, organelor de urmărire penală, comisiei de cercetare a averilor prevăzute în Legea nr. 115/1996, cu modificările și completările ulterioare, și cu cele aduse prin prezenta lege, precum și instituțiilor prevăzute la art. 26, vor fi obligatoriu evaluate de aceste instituții, inclusiv sub aspectul propunerilor, și se vor lua, de urgență și cu precădere, măsurile care se impun, potrivit competențelor legale.
+
+(2) Organele fiscale și organele de urmărire penală vor informa trimestrial Agenția asupra măsurilor luate în dosarele transmise potrivit prevederilor alin. (1).

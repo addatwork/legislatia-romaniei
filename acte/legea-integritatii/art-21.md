@@ -1,0 +1,23 @@
+---
+articol: 21
+titlu: ""
+cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 21
+
+(1) Dacă, după exprimarea punctului de vedere al persoanei invitate, verbal sau în scris, ori, în lipsa acestuia, după expirarea unui termen de 15 zile de la confirmarea de primire a informării de către persoana care face obiectul evaluării, inspectorul de integritate consideră în continuare că sunt elemente în sensul existenței unui conflict de interese sau a unei incompatibilități, întocmește un raport de evaluare.
+
+(2) În lipsa confirmării prevăzute la alin. (1), inspectorul de integritate poate întocmi raportul de evaluare după îndeplinirea unei noi proceduri de comunicare.
+
+(3) Raportul de evaluare va avea următorul cuprins:
+
+a) partea descriptivă a situației de fapt;
+
+b) punctul de vedere al persoanei supuse evaluării, dacă acesta a fost exprimat;
+
+c) evaluarea elementelor de conflict de interese sau de incompatibilitate;
+
+d) concluzii.
+
+(4) Raportul de evaluare se comunică în termen de 5 zile de la finalizare persoanei care a făcut obiectul activității de evaluare și, după caz, organelor de urmărire penală și celor disciplinare.

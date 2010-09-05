@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Partea I", "Titlul III"]
+---
+
+# Articolul 30
+
+Constatarea și sancționarea contravențiilor prevăzute de prezenta lege se fac de către persoanele împuternicite din cadrul Agenției, conform prevederilor Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: ["Partea I", "Titlul III"]
+---
+
+# Articolul 28
+
+Fapta persoanelor care, cu intenție, depun declarații de avere sau declarații de interese care nu corespund adevărului constituie infracțiunea de fals în declarații și se pedepsește potrivit Codului penal.
