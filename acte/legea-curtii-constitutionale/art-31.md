@@ -12,4 +12,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (3) Dispozițiile din legile și ordonanțele în vigoare constatate ca fiind neconstituționale își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale, dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pune de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
 
-(4) Deciziile pronunțate în condițiile alin. (1) se comunică celor două Camere ale Parlamentului și Guvernului.
+(4) Deciziile pronunțate în condițiile alin. (1) se comunică celor două Camere ale Parlamentului, Guvernului și instanței care a sesizat Curtea Constituțională.
+
+(5) În cazul în care la data comunicării deciziei Curții Constituționale potrivit alin. (4) cauza se află pe rolul altui organ judiciar, instanța comunică acestuia decizia.
