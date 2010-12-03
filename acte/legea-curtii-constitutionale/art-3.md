@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) În exercitarea atribuțiilor care îi revin Curtea Constituțională este singura în drept să hotărască asupra competenței sale.
 
-(3) Competența Curții Constituționale, stabilită potrivit alin. (2), nu poate fi contestată de nici o autoritate publică.
+(3) Competența Curții Constituționale, stabilită potrivit alin. (2), nu poate fi contestată de nicio autoritate publică.

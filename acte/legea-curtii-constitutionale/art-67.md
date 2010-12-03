@@ -14,4 +14,4 @@ b) în situațiile de incompatibilitate sau de imposibilitate a exercitării fun
 
 c) în caz de încălcare a prevederilor art. 16 alin. (3) sau ale art. 40 alin. (3) din Constituție, republicată, sau pentru încălcarea gravă a obligațiilor prevăzute la art. 64.
 
-(2) Constatarea încetării mandatului, potrivit lit. a), se face de președintele Curții Constituționale, iar în celelalte cazuri, încetarea mandatului se hotărăște în plen, cu votul majorității judecătorilor Curții.
+(2) Constatarea încetării mandatului, potrivit alin. (1) lit. a), se face de președintele Curții Constituționale, iar în celelalte cazuri, încetarea mandatului se hotărăște în plen, cu votul majorității judecătorilor Curții.

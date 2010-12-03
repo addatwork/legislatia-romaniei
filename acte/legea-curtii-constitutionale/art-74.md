@@ -1,9 +1,11 @@
 ---
 articol: 74
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul VIII"]
 ---
 
 # Articolul 74
 
-Statutul personalului Curții Constituționale se reglementează prin lege specială.
+(1) Curtea Constituțională are un buget propriu, care face parte integrantă din bugetul de stat.
+
+(2) Proiectul de buget se aprobă de către Plenul Curții Constituționale și se înaintează Guvernului pentru a fi inclus distinct în proiectul bugetului de stat supus legiferării.

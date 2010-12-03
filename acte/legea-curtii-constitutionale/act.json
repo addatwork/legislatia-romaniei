@@ -1,15 +1,11 @@
 {
   "cod": "legea-curtii-constitutionale",
   "titlu": "Legea Curții Constituționale (Legea nr. 47/1992)",
-  "in_vigoare_din": "2010-10-07",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 643 din 16 iulie 2004",
-  "act_modificator": {
-    "titlu": "Legea nr. 177/2010",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 672 din 4 octombrie 2010",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/122525"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/122615",
+  "in_vigoare_din": "2010-12-03",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 807 din 3 decembrie 2010",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124149",
   "articole": 77,
   "cuprins": [
     {

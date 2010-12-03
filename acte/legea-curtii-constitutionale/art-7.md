@@ -10,6 +10,6 @@ cale: ["Capitolul II"]
 
 (2) Mandatul președintelui poate fi reînnoit.
 
-(3) Pentru alegerea președintelui, fiecare grupă de judecători numiți de Camera Deputaților, de Senat și de Președintele României poate propune o singură candidatură. Dacă la primul tur de scrutin nici un candidat nu întrunește majoritatea voturilor, se va proceda la al doilea tur de scrutin între primii doi clasați sau trași la sorți, dacă toți candidații obțin același număr de voturi. Operațiunile de alegere a președintelui sunt conduse de judecătorul cel mai în vârstă.
+(3) Pentru alegerea președintelui, fiecare grupă de judecători numiți de Camera Deputaților, de Senat și de Președintele României poate propune o singură candidatură. Dacă la primul tur de scrutin niciun candidat nu întrunește majoritatea voturilor, se va proceda la al doilea tur de scrutin între primii doi clasați sau trași la sorți, dacă toți candidații obțin același număr de voturi. Operațiunile de alegere a președintelui sunt conduse de judecătorul cel mai în vârstă.
 
 (4) Președintele numește un judecător care îi va ține locul în timpul absenței.
