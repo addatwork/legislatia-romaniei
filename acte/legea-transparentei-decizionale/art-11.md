@@ -9,3 +9,5 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 (1) Autoritățile publice prevăzute la art. 4 sunt obligate să elaboreze și să arhiveze minutele ședințelor publice. Atunci când se consideră necesar, ședințele publice pot fi înregistrate.
 
 (2) Înregistrările ședințelor publice, cu excepția celor prevăzute la art. 6, vor fi făcute publice, la cerere, în condițiile Legii nr. 544/2001 privind liberul acces la informațiile de interes public.
+
+(3) Autoritățile administrației publice prevăzute la art. 4 sunt obligate să justifice în scris nepreluarea recomandărilor formulate și înaintate în scris de cetățeni și asociațiile legal constituite ale acestora.

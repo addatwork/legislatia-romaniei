@@ -1,12 +1,16 @@
 {
   "cod": "legea-transparentei-decizionale",
   "titlu": "Transparența decizională (Legea nr. 52/2003)",
-  "in_vigoare_din": "2003-04-04",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2010-12-13",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 70 din 3 februarie 2003",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/41571",
-  "articole": 17,
+  "act_modificator": {
+    "titlu": "Legea nr. 242/2010",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 828 din 10 decembrie 2010",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124325"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124501",
+  "articole": 18,
   "cuprins": [
     {
       "nivel": 0,
