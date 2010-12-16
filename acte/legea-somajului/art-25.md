@@ -11,3 +11,5 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 (2) Disponibilitățile bănești înregistrate la finele anului de bugetul asigurărilor pentru șomaj se reportează și se utilizează în anul următor.
 
 (3) Disponibilitățile bănești ale bugetului asigurărilor pentru șomaj sunt purtătoare de dobânzi.
+
+(4) Măsurile de stimulare a ocupării forței de muncă a căror finanțare se asigură din bugetul asigurărilor pentru șomaj și care, potrivit prevederilor legale, continuă și în anul bugetar următor vor fi finanțate din bugetul anului respectiv, din creditele aprobate cu acest scop.

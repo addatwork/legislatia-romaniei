@@ -33,3 +33,5 @@ i) pe perioada acordării plăților compensatorii, potrivit legii.
 (3^1) Repunerea în plată, după suspendarea în condițiile alin. (1) lit. d), se face de la data depunerii cererii beneficiarului, dar nu mai târziu de 3 luni de la data suspendării în condițiile alin. (1) lit. d).
 
 (4) Perioada de suspendare prevăzută la alin. (1) lit. a) face parte din perioada de acordare a indemnizației de șomaj.
+
+(5) Perioada de suspendare a indemnizației de șomaj pe perioada acordării indemnizației pentru incapacitate temporară de muncă, prevăzută la alin. (1) lit. g), face parte din perioada de acordare a indemnizației de șomaj în situația în care nu este îndeplinită obligația prevăzută la art. 41 alin. (1) lit. e).
