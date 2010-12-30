@@ -26,7 +26,7 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (9) Prin excepție de la prevederile alin. (8):
 
-a) partea aferentă cheltuielilor eligibile din sumele reprezentând plăți în avans pentru implementarea programelor, proiectelor și acțiunilor finanțate din fonduri externe nerambursabile postaderare, altele decât cele prevăzute la lit. b), poate fi justificată prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din memorandumuri/acorduri/contracte/decizii/ordine de finanțare;
+a) partea aferentă cheltuielilor eligibile din sumele reprezentând plăți în avans pentru implementarea programelor, proiectelor și acțiunilor finanțate din fonduri externe nerambursabile de preaderare și postaderare, altele decât cele prevăzute la lit. b), poate fi justificată prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din memorandumuri/acorduri/contracte/decizii/ordine de finanțare;
 
 b) sumele reprezentând plăți în avans pentru implementarea proiectelor și acțiunilor finanțate în cadrul Programului operațional sectorial Transport și a unor proiecte și acțiuni finanțate în cadrul Programului operațional sectorial Mediu pot fi justificate prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din contracte/decizii/ordine de finanțare și, după caz, memorandumuri/acorduri de împrumut;
 
