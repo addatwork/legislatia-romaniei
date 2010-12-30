@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (1^2) Se autorizează ordonatorii principali de credite să introducă modificările corespunzătoare în anexele la bugetul Ministerului Sănătății și la bugetul Fondului național unic de asigurări sociale de sănătate aprobate pe anul 2008.
 
-(2) Hotărârea Guvernului privind aprobarea programelor naționale de sănătate cuprinde obiectivele anuale, structura acestora, necesarul de resurse, precum și orice alte condiții și termene necesare derulării programelor.
+(2) Hotărârea Guvernului privind aprobarea programelor naționale de sănătate cuprinde obiectivele, structura acestora, precum și orice alte condiții și termene necesare derulării programelor.
 
 (3) Normele tehnice de realizare a programelor naționale de sănătate se aprobă prin ordin al ministrului sănătății publice, prin ordinul președintelui CNAS sau, după caz, prin ordine comune.
 

@@ -1,16 +1,23 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2010-12-23",
+  "in_vigoare_din": "2010-12-30",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 372 din 28 aprilie 2006",
-  "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 1.394/2010",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 863 din 23 decembrie 2010",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124653"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124455",
-  "articole": 881,
+  "act_modificator": [
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 117/2010",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 891 din 30 decembrie 2010",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124883"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 133/2010",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 893 din 30 decembrie 2010",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/124871"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/125094",
+  "articole": 883,
   "cuprins": [
     {
       "nivel": 0,

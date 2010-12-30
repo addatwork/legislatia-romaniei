@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul III"]
 
 (1^1) Abrogat.
 
-(2) Sumele alocate programelor naționale de sănătate sunt aprobate anual prin legea bugetului de stat.
+(2) Sumele alocate programelor naționale de sănătate multianuale sunt aprobate prin legea bugetului de stat în conformitate cu prevederile Legii nr. 500/2002 privind finanțele publice, cu modificările și completările ulterioare.
