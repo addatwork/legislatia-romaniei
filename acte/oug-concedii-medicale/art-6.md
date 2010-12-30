@@ -10,9 +10,11 @@ cale: ["Capitolul I"]
 
 (2) Persoanele juridice sau fizice prevăzute la art. 5 lit. a) au obligația plății cotei de contribuție pentru concedii și indemnizații de 0,85%, aplicată la fondul de salarii realizat, cu respectarea prevederilor legislației financiar-fiscale în materie. Prin fond de salarii realizat, în sensul prezentei ordonanțe de urgență, se înțelege totalitatea sumelor utilizate de un angajator pentru plata drepturilor salariale sau de natură salarială.
 
-(3) Persoanele prevăzute la art. 5 lit. a) au obligația de a depune lunar la casele de asigurări de sănătate declarații privind evidența obligațiilor de plată către Fondul național unic de asigurări sociale de sănătate pentru concedii și indemnizații și privind evidența nominală a asiguraților care au beneficiat de concedii și indemnizații, după caz.
+(3) Persoanele prevăzute la art. 5 lit. a) și b) au obligația de a depune lunar declarația privind obligațiile de plată a contribuțiilor sociale și evidența nominală a persoanelor asigurate.
 
-(4) Persoanele prevăzute la art. 5 lit. a) au obligația de a pune la dispoziția organelor de control ale caselor de asigurări de sănătate documentele justificative și actele de evidență necesare în vederea stabilirii obligațiilor la Fondul național unic de asigurări sociale de sănătate.
+(3^1) Persoanele prevăzute la art. 5 lit. a) și b) sunt obligate să depună la casele de asigurări sociale de sănătate, în a căror rază administrativ-teritorială își au sediul social, respectiv domiciliul, exemplarul 2 al certificatelor de concediu medical numai în condițiile în care se solicită restituirea sumelor reprezentând indemnizații plătite asiguraților, care depășesc suma contribuțiilor datorate bugetului Fondului național unic de asigurări sociale de sănătate.
+
+(4) Persoanele prevăzute la art. 5 lit. a) și b) au obligația de a pune la dispoziția organelor de control ale caselor de asigurări de sănătate documentele justificative și actele de evidență necesare în vederea stabilirii obligațiilor la Fondul național unic de asigurări sociale de sănătate.
 
 (5) În situația persoanelor prevăzute la art. 1 alin. (1) lit. C, cota de contribuție pentru concedii și indemnizații de 0,85% se datorează asupra drepturilor reprezentând indemnizație de șomaj.
 

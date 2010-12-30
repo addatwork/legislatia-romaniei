@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 (1) Persoanele asigurate pentru concedii și indemnizații de asigurări sociale de sănătate în sistemul de asigurări sociale de sănătate, denumite în continuare asigurați, au dreptul, în condițiile prezentei ordonanțe de urgență, pe perioada în care au domiciliul sau reședința pe teritoriul României, la concedii medicale și indemnizații de asigurări sociale de sănătate, dacă:
 
-A. desfășoară activități pe bază de contract individual de muncă sau în baza raportului de serviciu;
+A. desfășoară activități pe bază de contract individual de muncă sau în baza raportului de serviciu, precum și orice alte activități dependente;
 
 B. desfășoară activități în funcții elective sau sunt numite în cadrul autorității executive, legislative ori judecătorești, pe durata mandatului, precum și membrii cooperatori dintr-o organizație a cooperației meșteșugărești, ale căror drepturi și obligații sunt asimilate, în condițiile prezentei legi, cu ale persoanelor prevăzute la lit. A;
 
@@ -17,8 +17,6 @@ C. beneficiază de drepturi bănești lunare ce se suportă din bugetul asigură
 (2) De aceleași drepturi beneficiază și persoanele care nu se află în una dintre situațiile prevăzute la alin. (1), dar sunt:
 
 a) asociați, comanditari sau acționari;
-
-b) administratori sau manageri care au încheiat contract de administrare ori de management;
 
 c) membri ai asociației familiale;
 
