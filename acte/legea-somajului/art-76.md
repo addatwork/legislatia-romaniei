@@ -8,7 +8,9 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 (1) Angajații au obligația de a restitui integral sumele primite conform art. 73^1, 74 și 75, în situația în care raporturile de muncă sau de serviciu încetează, într-o perioadă mai mică de 12 luni de la data încadrării în muncă, în temeiul următoarelor prevederi:
 
-a) art. 55 lit. b), art. 56 lit. g) și i), art. 61 lit. a) și art. 79 din Legea nr. 53/2003 - Codul muncii, cu modificările și completările ulterioare;
+a) art. 55 lit. b), art. 56 lit. g) și i), art. 61 lit. a) și art. 79 din Legea nr. 53/2003
+
+- Codul muncii, cu modificările și completările ulterioare;
 
 b) art. 61 lit. b) din Legea nr. 53/2003, cu modificările și completările ulterioare, dacă au fost condamnați prin hotărâre judecătorească definitivă;
 

@@ -14,7 +14,7 @@ b) la data când realizează, din activități autorizate potrivit legii, venitu
 
 c) la 90 de zile de la data emiterii autorizației de funcționare pentru a desfășura activități independente sau a certificatului de înmatriculare, conform legii, dacă realizează venituri lunare mai mari decât valoarea indicatorului social de referință, în vigoare;
 
-d) la data refuzului nejustificat de a se încadra conform pregătirii sau nivelului studiilor într-un loc de muncă situat la o distanță de cel mult 50 km de localitatea de domiciliu;
+d) la data refuzului nejustificat de a se încadra într-un loc de muncă conform pregătirii sau nivelului studiilor;
 
 e) la data refuzului nejustificat de a participa la servicii pentru stimularea ocupării și de formare profesională sau la data întreruperii acestora din motive imputabile persoanei;
 
