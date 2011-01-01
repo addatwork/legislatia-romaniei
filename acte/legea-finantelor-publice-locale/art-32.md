@@ -6,13 +6,25 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 32 - Cote defalcate din impozitul pe venit
 
-(1) Din impozitul pe venit încasat la bugetul de stat la nivelul fiecărei unități administrativ-teritoriale se alocă lunar, în termen de 5 zile lucrătoare de la finele lunii în care s-a încasat acest impozit, o cotă de 47% la bugetele locale ale comunelor, orașelor și municipiilor pe al căror teritoriu își desfășoară activitatea plătitorii de impozite, o cotă de 13% la bugetul local al județului și o cotă de 22% într-un cont distinct, deschis pe seama direcțiilor generale ale finanțelor publice județene, la trezoreria municipiului reședință de județ pentru echilibrarea bugetelor locale ale comunelor, orașelor, municipiilor și al județului.
+(1) Din impozitul pe venit încasat la bugetul de stat la nivelul fiecărei unități administrativ-teritoriale se alocă lunar, în termen de 5 zile lucrătoare de la finele lunii în care s-a încasat acest impozit, o cotă de:
 
-(2) În execuție, cota de 22% se alocă de către direcțiile generale ale finanțelor publice județene în termenul prevăzut la alin. (1), pentru echilibrarea bugetelor locale ale comunelor, orașelor, municipiilor și județului, proporțional cu sumele repartizate și aprobate în acest scop în bugetele respective, potrivit prevederilor art. 33 alin. (3)-(5).
+a) 44% la bugetele locale ale comunelor, orașelor și municipiilor pe al căror teritoriu își desfășoară activitatea plătitorii de impozit pe venit;
 
-(3) Cota de 82% din impozitul pe venit pentru municipiul București se repartizeaza, în termenul prevăzut la alin. (1), astfel: 23,5% la bugetele locale ale sectoarelor municipiului București, 47,5% la bugetul local al municipiului București și 11% într-un cont distinct deschis pe seama Direcției Generale a Finanțelor Publice a Municipiului București la Trezoreria Municipiului București, pentru echilibrarea bugetelor locale ale sectoarelor și municipiului București.
+b) 12% la bugetul local al județului;
 
-(4) În execuție, cota de 11% se alocă de către Direcția Generală a Finanțelor Publice a Municipiului București în termenul prevăzut la alin. (1), pentru echilibrarea bugetelor locale ale sectoarelor și municipiului București, proporțional cu sumele repartizate și aprobate în bugetele respective, potrivit prevederilor art. 33 alin. (6).
+c) 21% într-un cont distinct, deschis pe seama direcției generale a finanțelor publice județene la trezoreria municipiului reședință de județ, pentru echilibrarea bugetelor locale ale comunelor, ale orașelor și ale municipiilor, precum și a bugetului local al județului.
+
+(2) În execuție, cota de 21% se alocă de către direcțiile generale ale finanțelor publice județene, în termenul prevăzut la alin. (1), pentru echilibrarea bugetelor locale ale comunelor, ale orașelor și ale municipiilor, precum și a bugetului local al județului, proporțional cu sumele repartizate și aprobate în acest scop în bugetele respective, potrivit prevederilor art. 33 alin. (3)-(5).
+
+(3) Cota de 77% din impozitul pe venit pentru municipiul București se repartizează, în termenul prevăzut la alin. (1), astfel:
+
+a) 22,5% la bugetele locale ale sectoarelor municipiului București;
+
+b) 44,5% la bugetul local al municipiului București;
+
+c) 10% într-un cont distinct, deschis pe seama Direcției Generale a Finanțelor Publice a Municipiului București la Trezoreria Municipiului București, pentru echilibrarea bugetelor locale ale sectoarelor, precum și a bugetului local al municipiului București.
+
+(4) În execuție, cota de 10% se alocă de către Direcția Generală a Finanțelor Publice a Municipiului București, în termenul prevăzut la alin. (1), pentru echilibrarea bugetelor locale ale sectoarelor, precum și a bugetului local al municipiului București, proporțional cu sumele repartizate și aprobate în bugetele respective, potrivit prevederilor art. 33 alin. (6).
 
 (5) În situații deosebite, prin legea bugetului de stat, cotele defalcate din impozitul pe venit pot fi majorate.
 

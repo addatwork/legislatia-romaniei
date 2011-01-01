@@ -26,6 +26,8 @@ b) la cheltuieli:
 
 (2) Trimestrial și anual, ordonatorii principali de credite întocmesc situații financiare asupra execuției bugetare, care se depun la direcțiile generale ale finanțelor publice. După verificare, acestea întocmesc și depun la Ministerul Finanțelor Publice situații financiare centralizate privind execuția bugetelor prevăzute la art. 1 alin. (2), pe ansamblul județului, la termenele și potrivit normelor stabilite de acesta. Ministerul Finanțelor Publice transmite spre informare Ministerului Administrației și Internelor o situație financiară centralizată privind execuția bugetelor locale.
 
+(2^1) Ministerul Finanțelor Publice comunică trimestrial și anual unităților/subdiviziunilor administrativ-teritoriale indicatori cu privire la execuția bugetelor prevăzute la art. 1 alin. (2). Indicatorii se stabilesc prin metodologia aprobată prin ordin comun al ministrului administrației și internelor și al ministrului finanțelor publice, după consultarea prealabilă a structurilor asociative ale autorităților administrativ-teritoriale.
+
 (3) Ordonatorii principali de credite au obligația să întocmească și să anexeze la situațiile financiare anuale rapoarte anuale de performanta, în care să prezinte, pe fiecare program, obiectivele, rezultatele preconizate și pe cele obținute, indicatorii și costurile asociate, precum și situații privind angajamentele legale.
 
 (4) Situațiile financiare anuale, inclusiv anexele la acestea, se prezintă de către ordonatorii principali de credite, spre aprobare, autorităților deliberative.

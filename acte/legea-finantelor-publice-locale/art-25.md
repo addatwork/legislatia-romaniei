@@ -10,7 +10,7 @@ Proiectele bugetelor prevăzute la art. 1 alin. (2) se elaborează de către ord
 
 a) prognozele principalilor indicatori macroeconomici și sociali pentru anul bugetar pentru care se elaborează proiectul de buget, precum și pentru următorii 3 ani, elaborate de organele abilitate;
 
-b) politicile fiscale și bugetare, naționale și locale;
+b) cadrul fiscal-bugetar cu prognozele bugetare și politica fiscal-bugetară, precum și cadrul de cheltuieli pe termen mediu;
 
 c) prevederile acordurilor de împrumuturi interne sau externe încheiate, ale memorandumurilor de finanțare sau ale altor acorduri internaționale, semnate și/sau ratificate;
 

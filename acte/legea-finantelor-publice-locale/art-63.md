@@ -12,11 +12,39 @@ cale: ["Capitolul IV"]
 
 (3) Documentul prin care se încheie acordul de garantare prin venituri trebuie înregistrat la autoritățile administrației publice locale și la împrumutător.
 
-(4) Unităților administrativ-teritoriale li se interzice accesul la împrumuturi sau să garanteze orice fel de împrumut, dacă totalul datoriilor anuale reprezentând ratele scadente la împrumuturile contractate și/sau garantate, dobânzile și comisioanele aferente acestora, inclusiv ale împrumutului care urmează să fie contractat și/sau garantat în anul respectiv, depășește limita de 30% din totalul veniturilor prevăzute la art. 5 alin. (1) lit. a).
+(4) Unităților/Subdiviziunilor administrativ-teritoriale li se interzice accesul la împrumuturi sau la garantarea oricărui fel de împrumut, dacă totalul datoriilor anuale reprezentând ratele scadente la împrumuturile contractate și/sau garantate, dobânzile și comisioanele aferente acestora, inclusiv ale împrumutului care urmează să fie contractat și/sau garantat în anul respectiv, depășesc limita de 30% din media aritmetică a veniturilor proprii, prevăzute la art. 5 alin. (1) lit. a), diminuate cu veniturile din valorificarea unor bunuri, pe ultimii 3 ani anteriori anului în care se solicită autorizarea finanțării rambursabile care urmează să fie contractată și/sau garantată. Calcularea încadrării în limită se realizează după cum urmează:
+
+Suma = (Cc + Cn) trebuie să fie mai mică sau cel mult egală cu 30% din:
+
+(Vp(t-3) - Vc(t-3)) + (Vp(t-2) - Vc(t-2))+ (Vp(t-1) - Vc(t-1))
+
+- -------------------------------------------------------------,
+
+3 unde:
+
+Cc - (Rată credit + dobândă + comisioane) credite contractate;
+
+Cn - (Rată credit + dobândă + comisioane) credit nou;
+
+Vp(t-3) - veniturile proprii realizate în cel de-al 3-lea an anterior celui în care se solicită contractarea/garantarea;
+
+Vp(t-2) - veniturile proprii realizate în cel de-al 2-lea an anterior celui în care se solicită contractarea/garantarea;
+
+Vp(t-1) - veniturile proprii realizate în anul anterior celui în care se solicită contractarea/garantarea;
+
+Vc(t-3) - veniturile din valorificarea unor bunuri, potrivit art. 29, în cel de-al 3-lea an anterior celui în care se solicită contractarea/garantarea;
+
+Vc(t-2) - veniturile din valorificarea unor bunuri, potrivit art. 29, în cel de-al 2-lea an anterior celui în care se solicită contractarea/garantarea;
+
+Vc(t-1) - veniturile din valorificarea unor bunuri, potrivit art. 29, în anul anterior celui în care se solicită contractarea/garantarea.
+
+(4^1) Unitățile/Subdiviziunile administrativ-teritoriale care au înregistrat plăți restante la data de 31 decembrie a anului anterior, neachitate până la data solicitării avizului Comisiei de autorizare a împrumuturilor locale, sau care au înregistrat deficit al secțiunii de funcționare la sfârșitul anului anterior solicitării nu au dreptul la contractarea sau garantarea de împrumuturi.
+
+(4^2) Sunt exceptate de la prevederile alin. (4^1) unitățile/subdiviziunile administrativ-teritoriale care se află în procedură de criză financiară sau insolvență și care solicită împrumuturi sau garanții pentru refinanțarea datoriei publice locale, potrivit planului de redresare a crizei financiare sau insolvenței, după caz.
 
 (5) Condițiile prevăzute la alin. (4) se aplică inclusiv pentru datoriile anuale care decurg din împrumuturile contractate și/sau garantate de stat pentru unitățile administrativ-teritoriale.
 
-(5^1) Împrumuturile contractate și/sau garantate de unitățile administrativ-teritoriale pentru asigurarea prefinantarii și/sau cofinantarii proiectelor care beneficiază de fonduri externe nerambursabile de preaderare și postaderare, de la Uniunea Europeană, sunt exceptate de la prevederile alin. (4).
+(5^1) Împrumuturile contractate și/sau garantate de unitățile/subdiviziunile administrativ-teritoriale pentru asigurarea prefinanțării și/sau cofinanțării proiectelor care beneficiază de fonduri externe nerambursabile de preaderare și postaderare de la Uniunea Europeană sunt exceptate de la prevederile alin. (4) și (4^1).
 
 (6) În scopul calculării acestei limite, pentru împrumuturile contractate și/sau garantate cu o rata variabila a dobânzii se va efectua calculul folosind rata dobânzii valabile la data întocmirii documentației.
 
@@ -25,3 +53,9 @@ cale: ["Capitolul IV"]
 (8) Ratele scadente aferente împrumuturilor, dobânzile și comisioanele datorate de unitățile administrativ-teritoriale se prevăd în bugetul local sau, după caz, se pot contracta noi împrumuturi pentru achitarea ratelor scadente, în condițiile prevederilor prezentei legi.
 
 (9) Toate acordurile de împrumut sau de garantare încheiate potrivit prevederilor prezentei legi vor fi considerate ca fiind pe deplin autorizate și vor constitui obligații care pot fi impuse bugetelor locale respective.
+
+(10) Pentru încadrarea în nivelul anual al deficitului bugetului general consolidat, la propunerea Ministerului Finanțelor Publice, până la data de 1 noiembrie a fiecărui an, se aprobă, prin hotărâre a Guvernului, limitele anuale pentru finanțările rambursabile care urmează a fi contractate de unitățile/subdiviziunile administrativ-teritoriale și pentru tragerile ce se pot efectua din finanțările rambursabile contractate sau care urmează a fi contractate, pe o perioadă de 3 ani următori anului în care se aprobă.
+
+(11) La stabilirea limitelor prevăzute la alin. (10) nu se includ finanțările rambursabile pentru prefinanțarea și/sau cofinanțarea proiectelor care beneficiază de fonduri externe nerambursabile de la Uniunea Europeană, inclusiv cele cuprinse în Planul Elen de Reconstrucție și Dezvoltare Economică a Balcanilor - HiPERB, și tragerile din aceste finanțări rambursabile, contractate sau care urmează a fi contractate de unitățile/subdiviziunile administrativ-teritoriale.
+
+(12) Comisia de autorizare a împrumuturilor locale autorizează finanțările rambursabile care urmează a fi contractate de unitățile/subdiviziunile administrativ-teritoriale, precum și tragerile ce se pot efectua din finanțările rambursabile contractate sau care urmează a fi contractate, în limita cărora se pot efectua plăți, cu încadrarea în limitele anuale prevăzute la alin. (10).

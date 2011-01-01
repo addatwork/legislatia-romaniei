@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 65 - Împrumuturi din contul curent general al Trezoreriei Statului
 
-(1) În situația în care, pe parcursul execuției, apar goluri temporare de casa ca urmare a decalajului dintre veniturile și cheltuielile bugetului local, acestea pot fi acoperite prin împrumuturi acordate de Ministerul Finanțelor Publice din disponibilitățile contului curent general al Trezoreriei Statului, numai după utilizarea fondului de rulment.
+(1) În situația în care, pe parcursul execuției, apar goluri temporare de casă ca urmare a decalajului dintre veniturile și cheltuielile bugetului local, acestea pot fi acoperite prin împrumuturi acordate de Ministerul Finanțelor Publice din disponibilitățile contului curent general al Trezoreriei Statului, numai după utilizarea excedentului din anii precedenți.
 
 (2) Valoarea totala a împrumutului care poate fi angajat de autoritățile administrației publice locale, potrivit prevederilor alin. (1), este supusă următoarelor limite:
 

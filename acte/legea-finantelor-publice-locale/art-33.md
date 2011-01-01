@@ -118,20 +118,10 @@ b) 15% din sumă, precum și sumele reținute prin aplicarea corespunzătoare a 
 
 (7) Nerespectarea prevederilor alin. (3)-(6) atrage nulitatea absolută a deciziilor directorilor direcțiilor generale ale finanțelor publice și a hotărârilor adoptate de consiliile județene, respectiv a hotărârilor Consiliului General al Municipiului București, pentru repartizarea sumelor și a cotelor defalcate din unele venituri ale bugetului de stat pentru echilibrarea bugetelor locale, urmând să se emită o noua decizie, respectiv o noua hotărâre, în termen de 5 zile lucrătoare de la data anulării acestora. Nulitatea se constata de către instanța de contencios administrativ, la sesizarea prefectului sau a oricărei alte persoane interesate.
 
-(7^1) Începând cu anul 2008, autoritățile administrației publice locale pot cuprinde în bugetele locale investiții a căror finanțare este asigurată din venituri proprii numai dacă au asigurate integral veniturile necesare acoperirii cheltuielilor curente, cuprinse în secțiunea de funcționare, pentru realizarea atribuțiilor și competențelor stabilite prin lege, specifice fiecărei unități administrativ-teritoriale/subdiviziuni administrativ-teritoriale. Nu intră sub incidența prezentului alineat investițiile a căror finanțare se asigură din contractarea de datorie publică locală, din transferuri către bugetele locale, din fonduri de rezervă, din veniturile afectate unor programe sau proiecte de dezvoltare națională, regională, județeană sau din programe ori proiecte care beneficiază de fonduri externe.
+(7^1) Abrogat.
 
-(7^2) Pe parcursul execuției bugetare ordonatorii de credite urmăresc asigurarea în totalitate a cheltuielilor curente ale instituțiilor sau serviciilor publice locale.
+(7^2) Abrogat.
 
-(8) Începând cu data de 1 ianuarie 2009, la determinarea sumelor pentru echilibrarea bugetelor locale ale comunelor, orașelor și municipiilor se au în vedere următoarele aspecte:
-
-a) posibilitățile de acoperire a secțiunii de funcționare a bugetului local din venituri proprii;
-
-b) după cuantificarea sumelor determinate potrivit lit. a), numai acolo unde este cazul, se propun sume pentru asigurarea echilibrarii secțiunii de funcționare a bugetului local;
-
-c) standardele minime de cost pentru prestarea serviciilor publice către populație;
-
-d) standardele minime de calitate pentru prestarea serviciilor publice către populație;
-
-e) după epuizarea etapelor prevăzute la lit. a)-d), în limita sumelor posibil de asigurat de la bugetul de stat, se stabilesc sume care urmeaza să fie prevăzute în secțiunile de dezvoltare ale bugetelor locale.
+(8) Abrogat.
 
 (9) Numărul locuitorilor din unitățile administrativ-teritoriale utilizat în calculele prevăzute în prezentul articol este cel comunicat de direcțiile județene de statistică, respectiv de Direcția Regională de Statistică a Municipiului București, după caz, la data de 1 iulie a anului anterior anului de repartizare. Suprafața din intravilanul unităților administrativ-teritoriale utilizată în calculele prevăzute în prezentul articol este cea comunicată de oficiul de cadastru și publicitate imobiliară de la nivelul județului sau, după caz, al municipiului București, la data de 1 iulie a anului anterior anului de repartizare.

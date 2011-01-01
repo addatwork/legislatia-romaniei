@@ -10,6 +10,8 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (2) Veniturile sunt structurate pe capitole și subcapitole, iar cheltuielile pe părți, capitole, subcapitole, titluri, articole, precum și alineate și paragrafe, după caz.
 
+(2^1) Bugetele structurate potrivit alin. (2) se aprobă și pe secțiunile prevăzute la art. 2 alin. (1) pct. 50 și 51.
+
 (3) Cheltuielile prevăzute în capitole și articole au destinație precisă și limitată.
 
 (4) Numărul de personal, permanent și temporar, precum și fondul salariilor de bază se aprobă distinct, prin anexa la bugetul fiecărei instituții publice. Numărul de salariați aprobat fiecărei instituții publice nu poate fi depășit.
@@ -18,14 +20,10 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (6) Programele se aprobă ca anexe la bugetele prevăzute la art. 1 alin. (2).
 
-(7) Secțiunile de funcționare și secțiunile de dezvoltare se utilizează pentru fundamentarea bugetelor locale și se aprobă ca anexe la acestea, respectiv:
+(7) Abrogat.
 
-a) secțiunea de funcționare cuprinde cheltuielile curente pentru realizarea atribuțiilor și competențelor stabilite prin lege, specifice fiecărei unități administrativ-teritoriale;
+(8) Abrogat.
 
-b) secțiunea de dezvoltare cuprinde cheltuielile de capital.
-
-(8) Cheltuielile curente prevăzute la alin. (7) lit. a) sunt obligatorii și se referă la cheltuielile de personal, cheltuielile materiale și cu prestarea serviciilor, subvențiile și transferurile necesare realizării atribuțiilor și competențelor autorităților administrației publice locale, în condițiile legii.
-
-(9) Fondurile externe nerambursabile și împrumuturile interne și externe se cuprind în anexele la bugetele locale și se aprobă odată cu acestea.
+(9) Abrogat.
 
 (10) Veniturile bugetelor locale sunt prevăzute în anexa nr. 1, iar cheltuielile acestora în anexa nr. 2 la prezenta lege.

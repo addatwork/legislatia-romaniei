@@ -8,7 +8,7 @@ cale: ["Capitolul IV"]
 
 (1) Consiliile locale, județene și Consiliul General al Municipiului București, după caz, pot aproba contractarea sau garantarea de împrumuturi interne ori externe pe termen scurt, mediu și lung, pentru realizarea de investiții publice de interes local, precum și pentru refinanțarea datoriei publice locale.
 
-(1^1) Consiliile locale, județene și Consiliul General al Municipiului București, după caz, pot aproba avalizarea biletelor la ordin emise de operatorii economici și serviciile publice din subordinea acestora pentru realizarea de investiții publice de interes local, în vederea asigurării plății combustibililor pentru producerea energiei termice pentru populație și a refinanțării datoriei publice locale.
+(1^1) Abrogat.
 
 (2) Consiliile locale, județene și Consiliul General al Municipiului București, după caz, hotărăsc, la propunerea ordonatorului principal de credite, contractarea sau garantarea de împrumuturi, cu votul a cel puțin jumătate plus unu din numărul consilierilor în funcție.
 
@@ -17,3 +17,5 @@ cale: ["Capitolul IV"]
 (4) Componenta și funcționarea comisiei de autorizare a împrumuturilor locale se aprobă prin hotărâre a Guvernului. Membrii comisiei de autorizare a împrumuturilor locale și ai secretariatului vor primi o indemnizație lunară egală cu 20% din indemnizația secretarului de stat, în lunile în care au loc ședințe ale comisiei. Indemnizația se suporta de la bugetul de stat, prin bugetul Ministerului Finanțelor Publice.
 
 (5) Unitățile administrativ-teritoriale pot beneficia și de împrumuturi externe contractate sau garantate de stat, în condițiile legii.
+
+(6) Cheltuielile finanțate din împrumuturile contractate de unitățile/subdiviziunile administrativ-teritoriale se reflectă în bugetul împrumuturilor externe sau interne al acestora numai după aprobarea contractării împrumuturilor, prin rectificare bugetară locală, în condițiile legi, în limita tragerilor anuale autorizate aferente împrumuturilor.

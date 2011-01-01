@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 2 - Definiții
 
-În înțelesul prezentei legi, termenii și expresiile de mai jos se definesc după cum urmeaza:
+(1) În înțelesul prezentei legi, termenii și expresiile de mai jos se definesc după cum urmează:
 
 1. an bugetar - anul financiar pentru care se aprobă bugetul; anul bugetar este anul calendaristic care începe la data de 1 ianuarie și se încheie la data de 31 decembrie;
 
@@ -52,17 +52,25 @@ cale: ["Capitolul I"]
 
 22. deficit bugetar - partea cheltuielilor bugetare ce depășește veniturile bugetare într-un an bugetar;
 
+22^1. deficitul secțiunii de funcționare - diferența dintre suma plăților efectuate și a plăților restante, pe de o parte, și veniturile încasate, pe de altă parte, cuprinse în secțiunea de funcționare, ce poate să apară pe parcursul execuției bugetare;
+
+22^2. deficitul secțiunii de dezvoltare - diferența dintre suma plăților efectuate și a plăților restante, pe de o parte, și veniturile secțiunii de dezvoltare, pe de altă parte, ce poate să apară pe parcursul execuției bugetare;
+
 23. deschidere de credite bugetare - aprobarea comunicată Trezoreriei Statului de către ordonatorul principal de credite, în limita căreia se pot efectua repartizări de credite bugetare și plăți de casa din bugetele locale;
 
 24. dobânda - prețul folosirii temporare a capitalului împrumutat;
 
 25. donație - contractul prin care o persoană fizică sau juridică transmite cu titlu gratuit unei instituții publice dreptul de proprietate asupra unor fonduri bănești sau bunuri materiale, încheind în acest scop un înscris autentic;
 
-26. echilibru bugetar - egalitatea dintre veniturile bugetare și cheltuielile bugetare în cadrul unui exercițiu bugetar;
+26. echilibrul bugetar - egalitatea dintre veniturile bugetare programate și cheltuielile bugetare de efectuat în cadrul unui exercițiu bugetar. În cazul în care veniturile programate ale secțiunii de dezvoltare sunt mai mici decât cheltuielile bugetare prevăzute ale acesteia, echilibrul bugetar se poate asigura utilizând ca sursă de finanțare excedentul anilor precedenți;
 
 27. echilibrare financiară - transferul de resurse financiare din unele venituri ale bugetului de stat către unitățile administrativ-teritoriale în vederea asigurării fondurilor necesare furnizării de servicii publice, în condițiile legii;
 
 28. excedent bugetar - partea veniturilor bugetare ce depășește cheltuielile bugetare într-un an bugetar;
+
+28^1. excedentul secțiunii de funcționare - diferența dintre veniturile încasate, pe de o parte, și suma plăților efectuate și a plăților restante, pe de altă parte, cuprinse în secțiunea de funcționare, ce poate să apară pe parcursul execuției bugetare;
+
+28^2. excedentul secțiunii de dezvoltare - diferența dintre veniturile secțiunii de dezvoltare, pe de o parte, și suma plăților efectuate și a plăților restante, pe de altă parte, cuprinse în secțiunea de dezvoltare, ce poate să apară pe parcursul execuției bugetare;
 
 29. execuție bugetară - activitatea de încasare a veniturilor bugetare și de efectuare a plății cheltuielilor aprobate prin buget;
 
@@ -73,8 +81,6 @@ cale: ["Capitolul I"]
 32. fonduri publice locale - sumele alocate din bugetele prevăzute la art. 1 alin. (2), precum și cele gestionate în afara bugetului local;
 
 33. fond de risc - fondul constituit în afara bugetului local de către autoritățile administrației publice locale din comisioanele suportate de beneficiarii împrumuturilor garantate de aceste autorități și din alte surse, destinat acoperirii riscurilor financiare care decurg din garantarea împrumuturilor respective;
-
-34. fond de rulment - partea din excedentul anual bugetar definitiv al bugetului local, care se constituie la nivelul fiecărei unități administrativ-teritoriale și se utilizează potrivit prevederilor prezentei legi;
 
 35. fond de rezervă bugetară - fondul prevăzut la partea de cheltuieli a bugetelor locale;
 
@@ -96,6 +102,8 @@ cale: ["Capitolul I"]
 
 44. plata cheltuielilor - faza din procesul execuției bugetare, reprezentând actul final prin care instituția publică achita obligațiile sale față de terți;
 
+44^1. plăți restante - sume datorate și neachitate care au depășit termenul de plată prevăzut de actele normative sau de contract/factură;
+
 45. proces bugetar - etapele consecutive de elaborare, aprobare, executare, control și raportare ale bugetului, care se încheie cu aprobarea contului anual de execuție a acestuia;
 
 46. program - acțiunea sau ansamblul coerent de acțiuni ce se referă la același ordonator principal de credite, proiectat pentru a realiza un obiectiv sau un set de obiective definite și pentru care sunt stabiliți indicatori de program care să evalueze rezultatele ce vor fi obținute, în limitele de finanțare aprobate;
@@ -106,9 +114,9 @@ cale: ["Capitolul I"]
 
 49. registru al garanțiilor locale - documentul care evidențiază situația garanțiilor locale acordate de autoritățile administrației publice locale, în ordine cronologică, și care are doua componente: subregistrul garanțiilor interne locale și subregistrul garanțiilor externe locale;
 
-50. secțiune de funcționare - partea de bază, obligatorie, a unui buget local, care cuprinde veniturile necesare acoperirii cheltuielilor curente pentru realizarea atribuțiilor și competențelor stabilite prin lege, specifice fiecărei unități administrativ-teritoriale/subdiviziuni administrativ-teritoriale, precum și cheltuielile curente respective;
+50. secțiune de funcționare - partea de bază, obligatorie, a bugetelor prevăzute la art. 1 alin. (2), cu excepția bugetelor fondurilor externe nerambursabile și a bugetelor împrumuturilor externe și interne, care cuprinde veniturile necesare finanțării cheltuielilor curente pentru realizarea competențelor stabilite prin lege, precum și cheltuielile curente respective. Veniturile și cheltuielile secțiunii de funcționare sunt prevăzute la alin. (2) și (3);
 
-51. secțiune de dezvoltare - partea complementară a unui buget local, care cuprinde veniturile afectate cheltuielilor de capital, potrivit politicilor de dezvoltare la nivel național, regional, județean, zonal sau local, după caz, precum și cheltuielile de capital respective, pe bază de programe și proiecte. Prin nivel zonal se înțelege teritoriul corespunzător a două sau mai multe unități administrativ-teritoriale învecinate pe a căror raza se realizează o acțiune, o lucrare, un serviciu, un program sau orice alt obiectiv, în înțelesul colectivităților locale respective;
+51. secțiune de dezvoltare - partea complementară a bugetelor prevăzute la art. 1 alin. (2), cu excepția bugetelor fondurilor externe nerambursabile, care cuprinde veniturile și cheltuielile de capital aferente implementării politicilor de dezvoltare la nivel național, regional, județean, zonal sau local, după caz. Veniturile și cheltuielile secțiunii de dezvoltare sunt prevăzute la alin. (4) și (5);
 
 52. subdiviziuni ale unităților administrativ-teritoriale - sectoarele municipiului București sau alte subdiviziuni ale municipiilor, ale căror delimitare și organizare se stabilesc prin lege;
 
@@ -125,3 +133,63 @@ cale: ["Capitolul I"]
 58. venituri bugetare - resursele bănești care se cuvin bugetelor prevăzute la art. 1 alin. (2) lit. a)-c), după caz, în baza unor prevederi legale, formate din impozite, taxe, contribuții, alte vărsăminte, alte venituri, cote defalcate din unele venituri ale bugetului de stat, precum și cele prevăzute la art. 5 alin. (1) lit. b)-d);
 
 59. virare de credite bugetare - operațiunea prin care se diminuează creditul bugetar de la o subdiviziune a clasificației bugetare care prezintă disponibilități și se majorează corespunzător o altă subdiviziune la care fondurile sunt insuficiente, cu respectarea dispozițiilor legale de efectuare a operațiunilor respective.
+
+(2) Veniturile secțiunii de funcționare, prevăzută la alin. (1) pct. 50, sunt următoarele:
+
+a) venituri proprii, potrivit art. 5 alin. (1) lit. a), cu excepția veniturilor din valorificarea unor bunuri;
+
+b) venituri proprii ale instituțiilor publice locale finanțate integral sau parțial din venituri proprii;
+
+c) subvenții pentru finanțarea cheltuielilor curente;
+
+d) sume defalcate din unele venituri ale bugetului de stat pentru finanțarea cheltuielilor curente;
+
+e) venituri din împrumuturi acordate instituțiilor și serviciilor publice locale sau activităților finanțate integral din venituri proprii;
+
+f) vărsăminte din secțiunea de funcționare pentru finanțarea secțiunii de dezvoltare, care se reflectă cu valoare negativă.
+
+(3) Cheltuielile secțiunii de funcționare, prevăzută la alin. (1) pct. 50, sunt următoarele:
+
+a) cheltuieli de personal;
+
+b) bunuri și servicii;
+
+c) dobânzi;
+
+d) subvenții;
+
+e) transferuri curente între unitățile administrației publice;
+
+f) alte transferuri pentru cheltuieli curente;
+
+g) asistență socială;
+
+h) rambursări de credite;
+
+i) alte cheltuieli;
+
+j) împrumuturi pentru instituții și servicii publice locale sau activități finanțate integral din venituri proprii.
+
+(4) Veniturile secțiunii de dezvoltare, prevăzută la alin. (1) pct. 51, sunt următoarele:
+
+a) vărsăminte din secțiunea de funcționare;
+
+b) sume rezultate din valorificarea unor bunuri;
+
+c) subvenții pentru cheltuieli de capital;
+
+d) sume defalcate din unele venituri ale bugetului de stat pentru finanțarea cheltuielilor de capital;
+
+e) sume primite de la Uniunea Europeană și/sau alți donatori în contul plăților efectuate și prefinanțări.
+
+(5) Cheltuielile secțiunii de dezvoltare, prevăzută la alin. (1) pct. 51, sunt următoarele:
+
+a) cheltuieli de capital;
+
+b) proiecte cu finanțare din fonduri externe nerambursabile de postaderare;
+
+c) transferuri pentru cheltuieli de capital;
+
+d) alte transferuri interne pentru cheltuieli de capital.
+
+(6) În cazul bugetelor împrumuturilor externe și interne, tragerile autorizate din finanțările rambursabile contractate reprezintă sursa de finanțare a cheltuielilor acestora.

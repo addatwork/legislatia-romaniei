@@ -15,3 +15,9 @@ cale: ["Capitolul II", "Secțiunea 1"]
 (4) Nicio cheltuială din fonduri publice locale nu poate fi angajată, ordonanțată și plătită dacă nu este aprobată, potrivit legii, și dacă nu are prevederi bugetare și surse de finanțare.
 
 (5) După aprobarea bugetelor locale pot fi aprobate acte normative cu implicații asupra acestora, dar numai cu precizarea surselor de acoperire a diminuării veniturilor sau a majorării cheltuielilor bugetare aferente exercițiului bugetar pentru care s-au aprobat bugetele locale respective.
+
+(6) La elaborarea bugetelor prevăzute la art. 1 alin. (2), ordonatorii de credite și autoritățile deliberative au obligația să prevadă distinct credite bugetare destinate stingerii plăților restante la finele anului anterior celui pentru care se întocmește bugetul.
+
+(7) În situația în care gradul de realizare a veniturilor proprii programate în bugetele prevăzute la art. 1 alin. (2) în ultimii 2 ani este mai mic de 97% pe fiecare an, ordonatorii de credite fundamentează veniturile proprii pentru anul curent cel mult la nivelul realizărilor din anul precedent. Gradul de realizare a veniturilor proprii se stabilește potrivit metodologiei aprobate prin ordin comun al ministrului administrației și internelor și al ministrului finanțelor publice, după consultarea prealabilă a structurilor asociative ale autorităților administrației publice locale.
+
+(8) Ordonatorii de credite au obligația ca în execuția bugetelor prevăzute la art. 1 alin. (2) să asigure achitarea plăților restante prevăzute la alin. (6). Ordonatorii de credite pot face noi angajamente legale, în limita prevederilor bugetare aprobate, numai după stingerea plăților restante înregistrate la finele anului anterior.

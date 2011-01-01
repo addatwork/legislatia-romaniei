@@ -18,4 +18,4 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (6) Taxele speciale se încasează numai de la persoanele fizice și juridice care se folosesc de serviciile publice locale pentru care s-au instituit taxele respective.
 
-(7) Taxele speciale, instituite potrivit prevederilor prezentului articol, se încasează într-un cont distinct, deschis în afara bugetului local, fiind utilizate în scopurile pentru care au fost înființate, iar contul de execuție al acestora se aproba de autoritățile deliberative.
+(7) Abrogat.
