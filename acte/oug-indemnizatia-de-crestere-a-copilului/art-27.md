@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: []
+---
+
+# Articolul 27
+
+În termen de 30 de zile de la data publicării prezentei ordonanțe de urgență, Ministerul Muncii, Familiei și Protecției Sociale va elabora norme metodologice în aplicarea acesteia, care se aprobă prin hotărâre a Guvernului.

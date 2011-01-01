@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: []
+---
+
+# Articolul 28
+
+Prezenta ordonanță de urgență intră în vigoare la data de 1 ianuarie 2011.
