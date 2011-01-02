@@ -18,4 +18,6 @@ d) repararea deficiențelor constatate prin procesul-verbal, în termen de maxim
 
 (2) Neaducerea la îndeplinire a sancțiunilor contravenționale complementare dispuse în termenele și condițiile prevăzute în procesele-verbale de constatare a contravenției sau săvârșirea repetată în decurs de 6 luni de la prima constatare a uneia dintre contravențiile prevăzute la art. 86 alin. (1) constituie contravenție și se sancționează cu amendă de la 80.000 lei-100.000 lei.
 
+(2^1) Aceste limite pot fi depășite în cazul unor amenzi cumulative, aplicate pentru reclamații diferite, până la dublul amenzilor inițiale.
+
 (3) Contestarea în instanță nu suspendă de drept executarea sancțiunilor contravenționale complementare dispuse.

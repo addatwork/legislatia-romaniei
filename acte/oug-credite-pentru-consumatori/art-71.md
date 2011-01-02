@@ -6,7 +6,7 @@ cale: ["Capitolul VI"]
 
 # Articolul 71
 
-(1) Consumatorul este informat cu privire la cesiunea prevăzută la art. 70, cu excepția cazurilor în care creditorul inițial, prin acord cu cesionarul, administrează în continuare creditul către consumator.
+(1) Consumatorul este informat cu privire la cesiunea prevăzută la art. 70.
 
 (2) În situațiile în care informarea consumatorului cu privire la cesiune este obligatorie, conform prevederilor alin. (1), cesiunea, individuală sau în cadrul unui portofoliu de creanțe, devine opozabilă consumatorului prin notificarea adresată acestuia de către cedent.
 

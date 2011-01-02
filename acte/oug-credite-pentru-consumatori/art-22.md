@@ -12,7 +12,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 a) cu suficient timp, dar nu mai puțin de 15 zile, înainte ca un consumator să încheie un contract de credit sau să accepte o ofertă;
 
-b) pe hârtie sau pe un alt suport durabil;
+b) pe hârtie sau pe alt suport durabil și sunt redactate în scris, vizibil și ușor de citit, fontul utilizat fiind Times New Roman, mărimea de minimum 12 p. În cazul în care informațiile sunt redactate pe hârtie, culoarea de fond a hârtiei pe care este redactat formularul trebuie să fie în contrast cu cea a fontului utilizat;
 
 c) într-o modalitate prin care să se asigure că toate informațiile au același grad de vizibilitate.
 

@@ -18,7 +18,7 @@ d) valoarea totală a creditului și condițiile care reglementează tragerea cr
 
 e) în cazul unui credit acordat sub forma unei amânări la plată pentru un anumit bun sau serviciu ori în cazul contractelor de credit legate, bunul sau serviciul respectiv și prețul de achiziție al acestuia;
 
-f) rata dobânzii aferente creditului;
+f) rata dobânzii aferente creditului și tipul acesteia, fixă sau variabilă;
 
 g) condițiile care guvernează aplicarea ratei dobânzii aferente creditului, formula de calcul a acesteia, precum și termenele, condițiile și procedura pentru modificarea ratei dobânzii aferente creditului și, în cazul în care se aplică rate diferite ale dobânzii aferente creditului în circumstanțe diferite, informațiile prevăzute anterior privind toate ratele dobânzii aplicabile;
 

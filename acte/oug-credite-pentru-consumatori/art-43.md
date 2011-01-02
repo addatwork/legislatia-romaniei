@@ -6,7 +6,7 @@ cale: ["Capitolul IV", "Secțiunea 1"]
 
 # Articolul 43
 
-La încetarea contractului de credit, inclusiv prin ajungere la termen, reziliere, denunțare unilaterală, exercitarea dreptului de retragere ori a celui de rambursare anticipată din partea consumatorului, creditorul oferă gratuit consumatorului un document care să ateste faptul că au fost stinse toate obligațiile dintre părți. Totodată, se închid și conturile creditului, fără a fi necesară depunerea unei alte cereri de către consumator și fără plata unor costuri suplimentare, cu excepția următoarelor situații:
+La încetarea contractului de credit, creditorul oferă consumatorului gratuit, din oficiu, un document care fie atestă faptul că au fost stinse toate obligațiile dintre părți decurgând din contractul respectiv, fie indică obligațiile contractuale neîndeplinite. Totodată, se închid și conturile creditului, fără a fi necesară depunerea unei alte cereri de către consumator și fără plata unor costuri suplimentare, cu excepția următoarelor situații:
 
 a) contul curent a fost deschis anterior contractării creditului, în vederea derulării altor operațiuni;
 

@@ -6,13 +6,11 @@ cale: ["Capitolul I"]
 
 # Articolul 2
 
-(1) Prezenta ordonanță de urgență se aplică contractelor de credit, inclusiv contractelor de credit garantate cu ipotecă sau cu un drept asupra unui bun imobil, precum și contractelor de credit al căror scop îl constituie dobândirea ori păstrarea drepturilor de proprietate asupra unui bun imobil existent sau proiectat ori renovarea, amenajarea, consolidarea, reabilitarea, extinderea sau creșterea valorii unui bun imobil, indiferent de valoarea totală a creditului.
+Prezenta ordonanță de urgență se aplică contractelor de credit, cu următoarele excepții:
 
-(2) Prezenta ordonanță de urgență nu se aplică următoarelor contracte:
+a) contracte de închiriere sau de leasing, în cazul în care obligația de cumpărare a obiectului contractului nu este stabilită nici prin respectivul contract, nici prin alt contract separat;
 
-a) contracte de închiriere sau de leasing, în cazul în care obligația de cumpărare sau opțiunea de cumpărare a obiectului contractului nu este stabilită nici prin respectivul contract, nici prin alt contract separat;
-
-b) contracte de credit sub forma "descoperitului de cont", pe baza cărora creditul trebuie rambursat în termen de o lună;
+b) contracte de credit sub forma „descoperitului de cont"”, pe baza cărora creditul trebuie rambursat în termen de o lună;
 
 c) contracte de credit pe baza cărora creditul este acordat fără dobândă și fără alte costuri, precum și contracte de credit cu termen de rambursare într-o perioadă de 3 luni și pentru care sunt de plătit numai costuri nesemnificative. Prin costuri nesemnificative se înțelege costuri de până la 0,5% din valoarea contractului de credit;
 
@@ -22,7 +20,7 @@ e) contracte de credit încheiate cu firmele de investiții, așa cum sunt defin
 
 f) contracte de credit care sunt rezultatul unei hotărâri pronunțate de o instanță sau de o altă autoritate instituită conform prevederilor legale;
 
-g) contracte de credit referitoare la amânarea, cu titlu gratuit, a plății unei datorii existente, neînțelegându-se prin acestea contractele de restructurare, reeșalonare etc.;
+g) contracte de credit referitoare la amânarea, cu titlu gratuit, a plății unei datorii existente, neînțelegându-se prin acestea contractele de restructurare, de reeșalonare etc.;
 
 h) contracte de credit la încheierea cărora consumatorului i se cere să pună la dispoziția creditorului un bun mobil, cu titlu de garanție, și în cazul cărora răspunderea juridică a consumatorului este strict limitată la respectivul bun mobil oferit drept garanție. Nu se înțeleg prin aceasta contractele de credit în temeiul cărora bunul oferit drept garanție este însuși bunul finanțat;
 

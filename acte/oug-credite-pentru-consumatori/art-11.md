@@ -12,9 +12,11 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 a) cu suficient timp înainte, dar nu cu mai puțin de 15 zile înainte ca un consumator să încheie un contract de credit sau să accepte o ofertă;
 
-b) pe hârtie sau pe alt suport durabil;
+b) pe hârtie sau pe alt suport durabil și sunt redactate în scris, vizibil și ușor de citit, fontul utilizat fiind Times New Roman, mărimea de minimum 12 p. În cazul în care informațiile sunt redactate pe hârtie, culoarea de fond a hârtiei pe care este redactat formularul trebuie să fie în contrast cu cea a fontului utilizat;
 
 c) prin intermediul formularului "Informații standard la nivel european privind creditul pentru consumatori", prevăzut în anexa nr. 2.
+
+(2^1) Informațiile precontractuale trebuie redactate astfel încât să nu inducă în eroare consumatorii, prin utilizarea unor expresii tehnice, juridice sau specifice domeniului financiar-bancar, prin utilizarea de prescurtări sau inițiale ale unor denumiri, cu excepția celor prevăzute de lege sau de limbajul obișnuit. Termenii tehnici vor fi explicitați la solicitarea consumatorului, în scris, fără costuri suplimentare.
 
 (3) Perioada de 15 zile prevăzută la alin. (2) lit. a) se poate reduce cu acordul scris al consumatorului.
 

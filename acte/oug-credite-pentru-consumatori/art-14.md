@@ -36,7 +36,7 @@ m) obligația, după caz, de a încheia un contract privind un serviciu accesori
 
 n) rata dobânzii aplicabile în cazul ratelor restante, măsurile pentru ajustarea acesteia și orice alte costuri intervenite în caz de nerespectare a contractului;
 
-o) o avertizare privind consecințele neefectuării plăților;
+o) o avertizare privind consecințele neefectuării plăților. Avertizarea trebuie să conțină, în mod obligatoriu, termenele la care se fac raportările la Biroul de Credit și termenul minim la care creditorul poate declanșa procedura de executare silită;
 
 p) garanțiile solicitate;
 
@@ -48,7 +48,7 @@ s) dreptul consumatorului de a fi informat de îndată și gratuit asupra rezult
 
 ș) dreptul consumatorului de a primi la cerere și gratuit un exemplar al proiectului de contract de credit. Această dispoziție nu se aplică în cazul în care în momentul cererii creditorul nu poate să încheie contractul de credit cu consumatorul conform normelor sale interne;
 
-t) în cazul creditelor garantate cu ipotecă, cu o altă garanție comparabilă sau cu un drept asupra unui bun imobil, precum și contractelor de credit al căror scop îl constituie dobândirea ori păstrarea drepturilor de proprietate asupra unui bun imobil existent sau proiectat ori renovarea, amenajarea, consolidarea, reabilitarea, extinderea sau creșterea valorii unui bun imobil, dreptul consumatorului de a primi gratuit un exemplar al proiectului de contract de credit. În acest caz, pct. 5 referitor la alte aspecte juridice importante, rubrica 5, prevăzut în anexa nr. 2, se reformulează după cum urmează: "Dreptul de a primi proiectul de contract de credit. Aveți dreptul să primiți un exemplar al proiectului de contract de credit." Această dispoziție nu se aplică în cazul în care în momentul cererii creditorul nu poate să încheie contractul de credit cu consumatorul conform normelor sale interne;
+t) dreptul consumatorului de a primi gratuit un exemplar al proiectului de contract de credit în cazul creditelor garantate cu ipotecă, cu o altă garanție comparabilă sau cu un drept asupra unui bun imobil, precum și contractelor de credit al căror scop îl constituie dobândirea ori păstrarea drepturilor de proprietate asupra unui bun imobil existent sau proiectat ori renovarea, amenajarea, consolidarea, reabilitarea, extinderea sau creșterea valorii unui bun imobil. În acest caz, pct. 5 referitor la alte aspecte juridice importante, rubrica 5, prevăzut în anexa nr. 2, se reformulează după cum urmează: „Dreptul de a primi proiectul de contract de credit. Aveți dreptul să primiți un exemplar al proiectului de contract de credit.” Această dispoziție nu se aplică în cazul în care în momentul cererii creditorul nu poate să încheie contractul de credit cu consumatorul conform normelor sale interne;
 
 ț) după caz, perioada în care informațiile precontractuale au forță juridică obligatorie pentru creditor.
 
@@ -56,4 +56,4 @@ t) în cazul creditelor garantate cu ipotecă, cu o altă garanție comparabilă
 
 a) cheltuieli aferente întocmirii dosarului de credit,
 
-b) cheltuieli aferente constituirii ipotecii și garanțiilor aferente.
+b) cheltuieli estimative aferente constituirii ipotecii și evaluării garanțiilor.

@@ -16,6 +16,10 @@ cale: ["Capitolul IV", "Secțiunea 1"]
 
 a) consumatorul este obligat să păstreze confidențialitatea prevederilor și a condițiilor contractuale;
 
-b) creditorul poate rezilia sau denunța unilateral contractul ori poate penaliza consumatorul în cazul afectării reputației creditorului.
+b) creditorul poate declara scadent sau denunța unilateral contractul ori poate penaliza consumatorul în cazul afectării reputației creditorului;
 
-(5) Creditorii nu au dreptul să refuze încasarea ratelor în moneda în care s-a acordat creditul.
+c) creditorul poate declara scadent anticipat creditul în cazul în care consumatorul nu și-a îndeplinit obligațiile conform altor contracte de credit încheiate cu alți creditori;
+
+d) creditorul impune consumatorului încheierea contractului de asigurare a bunurilor aduse în garanție cu o societate agreată de bancă.
+
+(5) Creditorii nu au dreptul să refuze încasarea ratelor de credit în moneda în care s-a acordat creditul, cu excepția operatorilor economici care încheie contracte de leasing.

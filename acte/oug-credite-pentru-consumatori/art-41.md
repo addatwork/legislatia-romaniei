@@ -6,7 +6,7 @@ cale: ["Capitolul IV", "Secțiunea 1"]
 
 # Articolul 41
 
-(1) Orice notificare cu privire la modificarea conținutului clauzelor contractuale referitoare la costuri va fi transmisă consumatorilor cu cel puțin 30 de zile înainte de aplicarea acestora.
+(1) Orice notificare cu privire la modificarea conținutului clauzelor contractuale referitoare la costuri va fi transmisă consumatorilor cu cel puțin 30 de zile înainte de aplicarea acestora, cu excepția situațiilor în care consumatorul solicită modificări ale contractului care implică schimbarea costurilor, de exemplu prelungirea perioadei de creditare sau modificarea ratelor.
 
 (2) Consumatorul are la dispoziție un termen de 15 zile de la primirea notificării pentru a comunica opțiunea sa de acceptare sau de neacceptare a noilor condiții.
 
