@@ -14,7 +14,7 @@ b) serviciile de alimentație publică efectuate în mijloace de transport publi
 
 d) vânzarea de ziare și reviste prin distribuitori specializați;
 
-e) transportul public de călători pe bază de bilete sau abonamente tipărite conform legii, precum și cu metroul;
+e) transportul public de călători în interiorul unei localități pe bază de bilete sau abonamente tipărite conform legii, precum și cu metroul;
 
 f) activitățile pentru care încasările se realizează pe bază de bonuri cu valoare fixă tipărite conform legii - bilete de acces la spectacole, muzee, expoziții, târguri și oboare, grădini zoologice și grădini botanice, biblioteci, locuri de parcare pentru autovehicule, bilete de participare la jocuri de noroc și altele similare;
 
