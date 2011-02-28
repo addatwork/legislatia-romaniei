@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (1) Veniturile bugetului asigurărilor pentru șomaj se constituie din:
 
-a) contribuțiile angajatorilor și ale persoanelor juridice la care își desfășoară activitatea asigurații prevăzuți la art. 19 lit. b)-e), asimilate angajatorului, potrivit prezentei legi;
+a) contribuțiile angajatorilor și ale persoanelor la care își desfășoară activitatea asigurații prevăzuți la art. 19 lit. b)-f), asimilate angajatorului, potrivit legii;
 
 b) contribuțiile individuale ale persoanelor prevăzute la art. 19;
 

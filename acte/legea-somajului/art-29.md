@@ -6,4 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 29
 
-Cotele contribuțiilor prevăzute la art. 26-28 se stabilesc prin legea bugetului asigurărilor sociale de stat, în funcție de necesarul de resurse pentru acoperirea cheltuielilor bugetului asigurărilor pentru șomaj.
+Cotele contribuțiilor prevăzute la art. 26 și 27, stabilite potrivit prevederilor Legii nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare, precum și cota contribuției prevăzută la art. 28, stabilită prin legea bugetului asigurărilor sociale de stat, se pot modifica, în funcție de necesarul de resurse pentru acoperirea cheltuielilor bugetului asigurărilor pentru șomaj, prin legea bugetului asigurărilor sociale de stat.

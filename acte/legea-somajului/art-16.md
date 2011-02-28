@@ -10,7 +10,7 @@ Beneficiari ai prevederilor prezentei legi sunt persoanele în căutarea unui lo
 
 a) au devenit șomeri în sensul prevederilor art. 5 pct. IV lit c);
 
-b) nu au putut ocupa loc de muncă după absolvirea unei instituții de învățământ sau după satisfacerea stagiului militar;
+b) nu au putut ocupa loc de muncă după absolvirea unei instituții de învățământ;
 
 c) ocupa un loc de muncă și, din diferite motive, doresc schimbarea acestuia;
 

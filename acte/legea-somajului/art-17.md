@@ -36,4 +36,4 @@ a) sunt absolvenți ai instituțiilor de învățământ, în vârstă de minimu
 
 b) sunt absolvenți ai școlilor speciale pentru persoane cu handicap în vârstă de minimum 16 ani, care nu au reușit să se încadreze în muncă potrivit pregătirii profesionale;
 
-c) sunt persoane care, înainte de efectuarea stagiului militar, nu au fost încadrate în muncă și care într-o perioadă de 30 de zile de la data lăsării la vatră nu s-au putut încadra în muncă.
+c) abrogată.

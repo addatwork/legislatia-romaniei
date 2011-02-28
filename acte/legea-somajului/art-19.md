@@ -18,4 +18,4 @@ d) soldații și gradații voluntari;
 
 e) persoanele care au raport de muncă în calitate de membru cooperator;
 
-f) alte persoane care realizează venituri din activități desfășurate potrivit legii și care nu se regăsesc în una dintre situațiile prevăzute la lit. a)-e).
+f) alte persoane care realizează venituri din activități desfășurate potrivit legii și care nu se regăsesc în una dintre situațiile prevăzute la lit. a)-e), în condițiile în care pentru aceste persoane asupra veniturilor respective există obligația, potrivit legii, de plată a contribuției de asigurări pentru șomaj.

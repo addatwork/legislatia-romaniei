@@ -6,6 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 31
 
-(1) Termenul de depunere a declarației lunare privind evidența nominală a asiguraților și a obligațiilor de plată la bugetul asigurărilor pentru șomaj constituie și termen de plată.
+(1) Termenul de depunere a declarației privind obligațiile de plată a contribuțiilor sociale și evidența nominală a persoanelor asigurate, prevăzută de lege, este și termen de plată a contribuțiilor prevăzute la art. 26 și 27.
 
 (2) În caz de neplată a contribuțiilor datorate la bugetul asigurărilor pentru șomaj, se aplică reglementările legale privind executarea creanțelor bugetare.

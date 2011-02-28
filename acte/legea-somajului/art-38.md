@@ -34,10 +34,10 @@ l) expirării perioadei de 60 de zile, prevăzută la art. 17 alin. (2) lit. a);
 
 m) absolvirii, pentru cazurile prevăzute la art. 17 alin. (2) lit. b);
 
-n) expirării perioadei de 30 de zile, prevăzută la art. 17 alin. (2) lit. c).
+n) abrogată;
 
-(2) Indemnizația de șomaj se acordă de la data prevăzută la alin. (1), dacă cererea este înregistrată la agenția pentru ocuparea forței de muncă, în termen de 30 de zile de la această dată.
+(2) Indemnizația de șomaj se acordă de la data prevăzută la alin. (1), dacă cererea este înregistrată la agenția pentru ocuparea forței de muncă în termen de 10 de zile de la această dată.
 
-(3) Dacă cererea este înregistrată după expirarea termenului de 30 de zile, dar nu mai târziu de 12 luni de la data prevăzută la alin. (1), indemnizația de șomaj se acordă începând cu data înregistrării cererii.
+(3) Dacă cererea este înregistrată după expirarea termenului de 10 de zile, dar nu mai târziu de 12 luni de la data prevăzută la alin. (1), indemnizația de șomaj se acordă începând cu data înregistrării cererii.
 
 (4) Termenul de maximum 12 luni prevăzut la alin. (3) este termen de decădere din drepturi.

@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 37
 
-(1) Constituie stagiu de cotizare perioadele în care angajații sau, după caz, și angajatorii au plătit contribuții de asigurări pentru șomaj în sistemul asigurărilor pentru șomaj în România, precum și în alte țări, în condițiile stabilite prin acordurile și convențiile internaționale la care România este parte.
+(1) Constituie stagiu de cotizare perioadele în care angajații sau, după caz, și angajatorii au datorat contribuții de asigurări pentru șomaj în sistemul asigurărilor pentru șomaj în România, precum și în alte țări, în condițiile stabilite prin acordurile și convențiile internaționale la care România este parte.
 
 (2) Drepturile cuvenite în sistemul asigurărilor pentru șomaj din România se pot transfera în țările în care asigurații își stabilesc domiciliul sau reședința, în condițiile reglementate prin acorduri și convenții internaționale la care România este parte.
 

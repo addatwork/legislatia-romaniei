@@ -18,7 +18,7 @@ d) sunt înregistrați la agențiile pentru ocuparea forței de muncă în a că
 
 (1^1) La stabilirea perioadei de 24 de luni, prevăzută la alin. (1) lit. a), nu se iau în calcul:
 
-a) perioada de suspendare a raporturilor de muncă sau de serviciu, cu excepția perioadei de incapacitate temporară de muncă, dacă aceasta nu depășește 30 de zile;
+a) perioada de suspendare a raporturilor de muncă sau de serviciu, cu excepția perioadei de incapacitate temporară de muncă în care plata indemnizației se suportă de unitate, conform legii;
 
 b) perioada de pensionare pentru invaliditate, dacă aceasta nu depășește 12 luni, pentru persoanele prevăzute la art. 17 alin. (1) lit. g);
 
@@ -30,7 +30,7 @@ d) perioada cuprinsă între data încetării raporturilor de muncă sau de serv
 
 (1^3) Pentru persoanele încadrate cu contract de muncă temporară, stagiul de cotizare prevăzut la alin. (1) lit. a) se stabilește în funcție de durata fiecărei misiuni, respectiv de timpul cât persoanele se află la dispoziția agentului de muncă temporară, între misiuni.
 
-(2) Constituie stagiu de cotizare și perioadele în care angajatorul nu a plătit contribuția la bugetul asigurărilor pentru șomaj și se află în procedură de executare silită, reorganizare judiciară, faliment, închidere operațională, dizolvare, lichidare, administrare specială sau nu și-a achitat contribuțiile datorită unor situații de forță majoră.
+(2) Constituie stagiu de cotizare și perioadele pentru care angajatorul este scutit, în condițiile legii, de plata contribuției datorate la bugetul asigurărilor pentru șomaj.
 
 (3) Șomerii prevăzuți la art. 17 alin. (2) beneficiază de indemnizații de șomaj dacă îndeplinesc cumulativ următoarele condiții:
 
