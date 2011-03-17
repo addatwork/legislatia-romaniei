@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 6 - Descentralizarea unor activități
 
-Trecerea de către Guvern în administrarea și finanțarea autorităților administrației publice locale a unor cheltuieli publice, ca urmare a descentralizării unor activități, precum și a altor cheltuieli publice noi se face prin lege, numai cu asigurarea resurselor financiare necesare realizării acestora, după cum urmează:
+Trecerea de către Guvern în administrarea și finanțarea autorităților administrației publice locale a unor cheltuieli publice, ca urmare a descentralizării unor competențe, precum și a altor cheltuieli publice noi se face prin lege, numai cu asigurarea resurselor financiare necesare realizării acestora, fundamentate pe baza standardelor de cost ale serviciilor publice respective, iar până la aprobarea acestora, pe baza sumelor aprobate pentru anul anterior, actualizate cu indicele prețurilor de consum, după cum urmează:
 
 a) în primul an, prin cuprinderea distinctă în anexa la legea bugetului de stat a sumelor defalcate cu destinație speciala, necesare finanțării cheltuielilor publice transferate sau a noilor cheltuieli publice, precum și a criteriilor de repartizare;
 

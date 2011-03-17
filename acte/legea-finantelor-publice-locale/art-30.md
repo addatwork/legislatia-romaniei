@@ -16,6 +16,6 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (5) Împotriva acestor hotărâri persoanele interesate pot face contestație în termen de 15 zile de la afișarea sau publicarea acestora. După expirarea acestui termen, autoritatea deliberativă care a adoptat hotărârea se întrunește și deliberează asupra contestațiilor primite.
 
-(6) Taxele speciale se încasează numai de la persoanele fizice și juridice care se folosesc de serviciile publice locale pentru care s-au instituit taxele respective.
+(6) Taxele speciale se fac venit la bugetul local și se încasează numai de la persoanele fizice și juridice care beneficiază de serviciile publice locale pentru care s-au instituit taxele respective.
 
 (7) Abrogat.

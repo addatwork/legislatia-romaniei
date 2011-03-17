@@ -26,7 +26,7 @@ Nr.loc.tj - suma locuitorilor județelor;
 
 b) suprafața județului în proporție de 30%. Sumele defalcate cu destinație speciala se repartizează conform legii.
 
-(3) Din sumele defalcate din unele venituri ale bugetului de stat pentru echilibrarea bugetelor locale, aprobate anual prin legea bugetului de stat, și din cota de 22% prevăzută la art. 32 alin. (1), o cota de 27% se aloca bugetului propriu al județului, iar diferența se repartizeaza pentru bugetele locale ale comunelor, orașelor și municipiilor, astfel:
+(3) Din sumele defalcate din unele venituri ale bugetului de stat pentru echilibrarea bugetelor locale, aprobate anual prin legea bugetului de stat, și din cota de 21% prevăzută la art. 32 alin. (1), o cotă de 27% se alocă bugetului propriu al județului, iar diferența se repartizează pentru bugetele locale ale comunelor, orașelor și municipiilor, astfel:
 
 a) 80% din sumă se repartizează în două etape, prin decizie a directorului direcției generale a finanțelor publice județene, în funcție de următoarele criterii: populație, suprafața din intravilanul unității administrativ-teritoriale și capacitatea financiară a unității administrativ-teritoriale;
 
@@ -110,7 +110,7 @@ i) directorii direcțiilor generale ale finanțelor publice județene și al Dir
 
 (5) Pentru repartizarea sumelor conform criteriilor prevăzute la alin. (3) lit. b), precum și a celor prevăzute la alin. (4) lit. f) consiliul județean are obligația ca, în termen de 5 zile de la publicarea legii bugetului de stat în Monitorul Oficial al României, Partea I, să solicite în scris tuturor unităților administrativ-teritoriale din cadrul județului prezentarea de cereri pentru cofinantarea programelor de dezvoltare locală care necesită cofinantare locală.
 
-(6) Pentru municipiul București, din cota de 11% prevăzută la art. 32 alin. (4) se aloca o cota de 25% pentru bugetul local al municipiului București, iar diferența se repartizeaza pentru bugetele locale ale sectoarelor municipiului București, astfel:
+(6) Pentru municipiul București, din cota de 10% prevăzută la art. 32 alin. (4) se alocă o cotă de 25% pentru bugetul local al municipiului București, iar diferența se repartizează pentru bugetele locale ale sectoarelor municipiului București, astfel:
 
 a) 85% din sumă se repartizează prin decizie a directorului Direcției Generale a Finanțelor Publice a Municipiului București, utilizându-se în mod corespunzător prevederile, procedura și criteriile de repartizare prevăzute la alin. (4) lit. a)-f);
 

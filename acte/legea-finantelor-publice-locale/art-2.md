@@ -102,7 +102,7 @@ cale: ["Capitolul I"]
 
 44. plata cheltuielilor - faza din procesul execuției bugetare, reprezentând actul final prin care instituția publică achita obligațiile sale față de terți;
 
-44^1. plăți restante - sume datorate și neachitate care au depășit termenul de plată prevăzut de actele normative sau de contract/factură;
+44^1. plăți restante - sume datorate și neachitate care au depășit termenul de plată prevăzut de actele normative sau de contract/factură. Pentru sumele datorate și neachitate, reeșalonate la plată, cu acordul părților, se modifică termenul de plată în mod corespunzător;
 
 45. proces bugetar - etapele consecutive de elaborare, aprobare, executare, control și raportare ale bugetului, care se încheie cu aprobarea contului anual de execuție a acestuia;
 
@@ -136,7 +136,7 @@ cale: ["Capitolul I"]
 
 (2) Veniturile secțiunii de funcționare, prevăzută la alin. (1) pct. 50, sunt următoarele:
 
-a) venituri proprii, potrivit art. 5 alin. (1) lit. a), cu excepția veniturilor din valorificarea unor bunuri;
+a) venituri proprii, potrivit art. 5 alin. (1) lit. a), cu excepția veniturilor din valorificarea unor bunuri, sumelor reprezentând amortizarea mijloacelor fixe și a sumelor aferente depozitelor speciale pentru construcția de locuințe;
 
 b) venituri proprii ale instituțiilor publice locale finanțate integral sau parțial din venituri proprii;
 
@@ -174,7 +174,7 @@ j) împrumuturi pentru instituții și servicii publice locale sau activități 
 
 a) vărsăminte din secțiunea de funcționare;
 
-b) sume rezultate din valorificarea unor bunuri;
+b) sume rezultate din valorificarea unor bunuri, sume reprezentând amortizarea mijloacelor fixe și sume aferente depozitelor speciale pentru construcția de locuințe;
 
 c) subvenții pentru cheltuieli de capital;
 
@@ -191,5 +191,7 @@ b) proiecte cu finanțare din fonduri externe nerambursabile de postaderare;
 c) transferuri pentru cheltuieli de capital;
 
 d) alte transferuri interne pentru cheltuieli de capital.
+
+e) rambursarea împrumuturilor contractate pentru implementarea proiectelor cu finanțare externă nerambursabilă de postaderare, prevăzută a fi realizată din sumele rambursate.
 
 (6) În cazul bugetelor împrumuturilor externe și interne, tragerile autorizate din finanțările rambursabile contractate reprezintă sursa de finanțare a cheltuielilor acestora.

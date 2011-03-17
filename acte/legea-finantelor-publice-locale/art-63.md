@@ -42,6 +42,8 @@ Vc(t-1) - veniturile din valorificarea unor bunuri, potrivit art. 29, în anul a
 
 (4^2) Sunt exceptate de la prevederile alin. (4^1) unitățile/subdiviziunile administrativ-teritoriale care se află în procedură de criză financiară sau insolvență și care solicită împrumuturi sau garanții pentru refinanțarea datoriei publice locale, potrivit planului de redresare a crizei financiare sau insolvenței, după caz.
 
+(4^3) În cazul împrumuturilor pentru refinanțarea datoriei publice locale, totalul datoriilor anuale, reprezentând rate scadente de capital, dobânzi și comisioane aferente împrumuturilor refinanțate, nu se ia în considerare la determinarea încadrării în limita prevăzută la alin. (4).
+
 (5) Condițiile prevăzute la alin. (4) se aplică inclusiv pentru datoriile anuale care decurg din împrumuturile contractate și/sau garantate de stat pentru unitățile administrativ-teritoriale.
 
 (5^1) Împrumuturile contractate și/sau garantate de unitățile/subdiviziunile administrativ-teritoriale pentru asigurarea prefinanțării și/sau cofinanțării proiectelor care beneficiază de fonduri externe nerambursabile de preaderare și postaderare de la Uniunea Europeană sunt exceptate de la prevederile alin. (4) și (4^1).

@@ -18,7 +18,7 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (6) Propunerile de virări de credite bugetare sunt însoțite de justificări, detalieri și necesități privind execuția, până la finele anului bugetar, a capitolului și subdiviziunii clasificației bugetare, precum și a programului de la care se disponibilizează și, respectiv, a capitolului și subdiviziunii clasificației bugetare și a programului la care se suplimentează prevederile bugetare.
 
-(7) Virările de credite bugetare, în condițiile prevederilor alin. (4) și (5), se pot efectua începând cu trimestrul al III-lea al anului bugetar.
+(7) Virările de credite bugetare, în condițiile prevederilor alin. (4), se pot efectua începând cu trimestrul al III-lea al anului bugetar.
 
 (8) Autoritățile administrației publice locale pot să prevadă și să aprobe vărsăminte din secțiunea de funcționare pentru secțiunea de dezvoltare numai dacă au asigurate integral venituri programate necesare acoperirii cheltuielilor secțiunii de funcționare.
 
