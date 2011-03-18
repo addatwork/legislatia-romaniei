@@ -6,4 +6,4 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 21 - Jurisprudența și doctrina juridică
 
-În activitatea de documentare pentru fundamentarea proiectului de act normativ se vor examina practica Curții Constituționale în acel domeniu, practica instanțelor judecătorești în aplicarea reglementărilor în vigoare, precum și doctrina juridică în materie.
+În activitatea de documentare pentru fundamentarea proiectului de act normativ se vor examina practica Curții Constituționale în acel domeniu, jurisprudența în materie a Curții Europene a Drepturilor Omului, practica instanțelor judecătorești în aplicarea reglementărilor în vigoare, precum și doctrina juridică în materie.

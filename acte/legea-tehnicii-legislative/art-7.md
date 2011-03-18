@@ -12,6 +12,8 @@ cale: ["Capitolul I"]
 
 (3) Fundamentarea noii reglementări trebuie să aibă în vedere atât evaluarea impactului legislației specifice în vigoare la momentul elaborării proiectului de act normativ, cât și evaluarea impactului politicilor publice pe care proiectul de act normativ le implementează.
 
+(3^1) Propunerile legislative, proiectele de legi și celelalte proiecte de acte normative vor fi însoțite, în mod obligatoriu, de o evaluare preliminară a impactului noilor reglementări asupra drepturilor și libertăților fundamentale ale omului.
+
 (4) Evaluarea preliminară a impactului este realizată de inițiatorul proiectului de act normativ. În cazul unor proiecte de acte normative complexe, evaluarea impactului poate fi realizată, pe baza unui contract de prestări de servicii, de către institute de cercetare științifică, universități, societăți comerciale sau organizații neguvernamentale, în conformitate cu prevederile legale în vigoare referitoare la achizițiile publice.
 
 (5) În vederea elaborării evaluării preliminare a impactului propunerilor legislative inițiate de deputați și senatori, precum și în cazul celor bazate pe inițiativa cetățenilor, membrii Parlamentului pot solicita Guvernului asigurarea accesului la datele și informațiile necesare realizării acesteia.
