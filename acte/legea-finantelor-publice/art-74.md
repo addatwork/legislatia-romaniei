@@ -14,6 +14,6 @@ b) contabilitatea trezoreriei statului;
 
 c) contabilitatea generală bazată pe principiul constatării drepturilor și obligațiilor, care să reflecte evoluția situației financiare și patrimoniale, precum și a excedentului sau deficitului patrimonial;
 
-d) contabilitatea destinată analizării costurilor programelor aprobate.
+d) abrogată;
 
 (2) Ministerul Finanțelor Publice stabilește prin norme metodologice procedurile contabile și sistemul de raportare privind informațiile furnizate de contabilitatea publică.
