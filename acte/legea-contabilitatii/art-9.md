@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 9
 
-(1) Documentele oficiale de prezentare a situației economico-financiare a persoanelor prevăzute la art. 1 sunt situațiile financiare anuale, stabilite potrivit legii, care trebuie să ofere o imagine fidelă a poziției financiare, performanței financiare și a celorlalte informații referitoare la activitatea desfășurată.
+(1) Documentele oficiale de prezentare a activității economico-financiare a persoanelor prevăzute la art. 1 alin. (1)-(4) sunt situațiile financiare anuale, întocmite potrivit reglementărilor contabile aplicabile și care trebuie să ofere o imagine fidelă a poziției financiare, performanței financiare și a altor informații, în condițiile legii, referitoare la activitatea desfășurată.
 
 (2) Pentru instituțiile publice documentul oficial de prezentare a situației patrimoniului aflat în administrarea statului și a unităților administrativ-teritoriale și a execuției bugetului de venituri și cheltuieli este situația financiară trimestrială și anuală.
 

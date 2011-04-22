@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) Contabilitatea operațiunilor efectuate în valută se ține atât în moneda națională, cât și în valută, potrivit reglementărilor elaborate în acest sens.
 
-(3) Pentru necesitățile proprii de informare, persoanele prevăzute la art. 1 pot opta pentru întocmirea situațiilor financiare și într-o altă monedă.
+(3) Abrogat.

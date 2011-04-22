@@ -6,4 +6,4 @@ cale: ["Capitolul VII"]
 
 # Articolul 45
 
-Ministerul Economiei și Finanțelor exercită controlul asupra modului în care se aplică prevederile prezentei legi.
+Ministerul Finanțelor Publice exercită controlul asupra modului în care se aplică prevederile prezentei legi.

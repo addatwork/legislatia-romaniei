@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 18
 
-Contabilitatea instituțiilor publice asigură înregistrarea drepturilor constatate, veniturilor încasate, angajamentelor bugetare, angajamentelor legale, plăților de casă și a cheltuielilor efective, pe subdiviziunile clasificației bugetare, potrivit bugetului aprobat și normelor metodologice elaborate de Ministerul Economiei și Finanțelor.
+Contabilitatea instituțiilor publice asigură înregistrarea drepturilor constatate, veniturilor încasate, angajamentelor bugetare, angajamentelor legale, plăților de casă și a cheltuielilor efective, pe subdiviziunile clasificației bugetare, potrivit bugetului aprobat și normelor metodologice elaborate de Ministerul Finanțelor Publice.
