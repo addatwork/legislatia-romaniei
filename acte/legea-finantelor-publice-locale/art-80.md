@@ -12,6 +12,6 @@ a) contabilitatea veniturilor și cheltuielilor bugetare, care să reflecte înc
 
 b) contabilitatea generală, bazată pe principiul constatării drepturilor și obligațiilor, care să reflecte evoluția situației financiare și patrimoniale, precum și a excedentului sau a deficitului patrimonial;
 
-c) contabilitatea destinata analizării costurilor programelor aprobate.
+c) abrogată.
 
 (2) Ministerul Finanțelor Publice stabilește prin norme metodologice procedurile contabile și sistemul de raportare privind informațiile furnizate de contabilitatea publică.
