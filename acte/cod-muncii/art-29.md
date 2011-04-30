@@ -12,4 +12,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 (3) Informațiile cerute, sub orice formă, de către angajator persoanei care solicită angajarea cu ocazia verificării prealabile a aptitudinilor nu pot avea un alt scop decât acela de a aprecia capacitatea de a ocupa postul respectiv, precum și aptitudinile profesionale.
 
-(4) Angajatorul poate cere informații în legătură cu persoana care solicită angajarea de la foștii săi angajatori, dar numai cu privire la funcțiile îndeplinite și la durata angajării și numai cu încunoștințarea prealabilă a celui în cauza.
+(4) Angajatorul poate cere informații în legătură cu persoana care solicită angajarea de la foștii săi angajatori, dar numai cu privire la activitățile îndeplinite și la durata angajării și numai cu încunoștințarea prealabilă a celui în cauză.

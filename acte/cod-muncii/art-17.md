@@ -18,7 +18,9 @@ b) locul de muncă sau, în lipsa unui loc de muncă fix, posibilitatea ca salar
 
 c) sediul sau, după caz, domiciliul angajatorului;
 
-d) funcția/ocupația conform specificației Clasificării ocupațiilor din România sau altor acte normative și atribuțiile postului;
+d) funcția/ocupația conform specificației Clasificării ocupațiilor din România sau altor acte normative, precum și fișa postului, cu specificarea atribuțiilor postului;
+
+d^1) criteriile de evaluare a activității profesionale a salariatului aplicabile la nivelul angajatorului;
 
 e) riscurile specifice postului;
 
@@ -40,7 +42,7 @@ m) durata perioadei de probă;
 
 (3) Elementele din informarea prevăzută la alin. (2) trebuie să se regăsească și în conținutul contractului individual de muncă.
 
-(4) Orice modificare a unuia dintre elementele prevăzute la alin. (2) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, într-un termen de 15 zile de la data încunoștințării în scris a salariatului, cu excepția situațiilor în care o asemenea modificare rezultă ca posibila din lege sau din contractul colectiv de muncă aplicabil.
+(4) Orice modificare a unuia dintre elementele prevăzute la alin. (2) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, într-un termen de 20 de zile lucrătoare de la data apariției modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege.
 
 (4^1) La negocierea, încheierea sau modificarea contractului individual de muncă, oricare dintre părți poate fi asistată de terți, conform propriei opțiuni, cu respectarea prevederilor alin. (5).
 

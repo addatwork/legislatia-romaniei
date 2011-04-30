@@ -6,10 +6,14 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea a 5-a"]
 
 # Articolul 72
 
-(1) Angajatorul care a dispus concedieri colective nu poate face noi încadrări pe locurile de muncă ale salariaților concediați timp de 9 luni de la data concedierii acestora.
+(1) În termen de 45 de zile calendaristice de la data concedierii, salariatul concediat prin concediere colectivă are dreptul de a fi reangajat cu prioritate pe postul reînființat în aceeași activitate, fără examen, concurs sau perioadă de probă.
 
-(2) în situația în care în această perioadă se reiau activitățile a căror încetare a condus la concedieri colective, angajatorul are obligația de a transmite salariaților care au fost concediați o comunicare scrisă în acest sens și de a-i reangaja pe aceleași locuri de muncă pe care le-au ocupat anterior, fără examen sau concurs ori perioada de proba.
+(2) În situația în care în perioada prevăzută la alin. (1) se reiau aceleași activități, angajatorul va transmite salariaților care au fost concediați de pe posturile a căror activitate este reluată în aceleași condiții de competență profesională o comunicare scrisă, prin care sunt informați asupra reluării activității.
 
-(3) Salariații au la dispoziție un termen de maximum 10 zile lucrătoare de la data comunicării angajatorului, prevăzută la alin. (2), pentru a-și manifesta în scris consimțământul cu privire la locul de muncă oferit.
+(3) Salariații au la dispoziție un termen de maximum 5 zile calendaristice de la data comunicării angajatorului, prevăzută la alin. (2), pentru a-și manifesta în scris consimțământul cu privire la locul de muncă oferit.
 
 (4) În situația în care salariații care au dreptul de a fi reangajați potrivit alin. (2) nu își manifestă în scris consimțământul în termenul prevăzut la alin. (3) sau refuză locul de muncă oferit, angajatorul poate face noi încadrări pe locurile de muncă rămase vacante.
+
+(5) Prevederile art. 68-71^2 nu se aplică salariaților din instituțiile publice și autoritățile publice.
+
+(6) Prevederile art. 68-71^2 nu se aplică în cazul contractelor individuale de muncă încheiate pe durată determinată, cu excepția cazurilor în care aceste concedieri au loc înainte de data expirării acestor contracte.

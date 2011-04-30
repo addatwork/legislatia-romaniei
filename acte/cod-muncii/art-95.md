@@ -8,9 +8,7 @@ cale: ["Titlul II", "Capitolul VII"]
 
 (1) Pe toată durata misiunii salariatul temporar beneficiază de salariul plătit de agentul de muncă temporară.
 
-(2) Salariul primit de salariatul temporar pentru fiecare misiune nu poate fi inferior celui pe care îl primește salariatul utilizatorului, care prestează aceeași muncă sau una similară cu cea a salariatului temporar.
-
-(3) În măsura în care utilizatorul nu are angajat un astfel de salariat, salariul primit de salariatul temporar va fi stabilit luându-se în considerare salariul unei persoane angajate cu contract individual de muncă și care prestează aceeași muncă sau una similară, astfel cum este stabilit prin contractul colectiv de muncă aplicabil utilizatorului.
+(2) Salariul primit de salariatul temporar pentru fiecare misiune se stabilește prin negociere directă cu agentul de muncă temporară și nu poate fi mai mic decât salariul minim brut pe țară garantat în plată.
 
 (4) Agentul de muncă temporară este cel care reține și virează toate contribuțiile și impozitele datorate de salariatul temporar către bugetele statului și plătește pentru acesta toate contribuțiile datorate în condițiile legii.
 

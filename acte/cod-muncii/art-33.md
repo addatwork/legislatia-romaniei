@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 33
 
-Angajarea succesivă a mai mult de trei persoane pe perioade de probă pentru același post este interzisă.
+Perioada în care se pot face angajări succesive de probă ale mai multor persoane pentru același post este de maximum 12 luni.

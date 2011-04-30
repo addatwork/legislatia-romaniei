@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul VI"]
 
 (2) În sensul alin. (1), salariatul permanent comparabil reprezintă salariatul al cărui contract individual de muncă este încheiat pe durată nedeterminată și care desfășoară aceeași activitate sau una similară, în aceeași unitate, avându-se în vedere calificarea/aptitudinile profesionale.
 
-(3) Atunci când nu există un salariat permanent comparabil în aceeași unitate, se au în vedere dispozițiile din contractul colectiv de muncă aplicabil. În cazul în care nu există un contract colectiv de muncă aplicabil, se au în vedere dispozițiile legislației în vigoare sau contractul colectiv de muncă la nivel național.
+(3) Atunci când nu există un salariat cu contract individual de muncă încheiat pe durată nedeterminată comparabil în aceeași unitate, se au în vedere dispozițiile din contractul colectiv de muncă aplicabil sau, în lipsa acestuia, reglementările legale în domeniu.

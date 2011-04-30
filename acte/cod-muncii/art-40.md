@@ -10,13 +10,15 @@ cale: ["Titlul II", "Capitolul II"]
 
 a) să stabilească organizarea și funcționarea unității;
 
-b) să stabilească atribuțiile corespunzătoare pentru fiecare salariat, în condițiile legii și/sau în condițiile contractului colectiv de muncă aplicabil, încheiat la nivel național, la nivel de ramura de activitate sau de grup de unități;
+b) să stabilească atribuțiile corespunzătoare fiecărui salariat, în condițiile legii;
 
 c) să dea dispoziții cu caracter obligatoriu pentru salariat, sub rezerva legalității lor;
 
 d) să exercite controlul asupra modului de îndeplinire a sarcinilor de serviciu;
 
-e) să constate săvârșirea abaterilor disciplinare și să aplice sancțiunile corespunzătoare, potrivit legii, contractului colectiv de muncă aplicabil și regulamentului intern.
+e) să constate săvârșirea abaterilor disciplinare și să aplice sancțiunile corespunzătoare, potrivit legii, contractului colectiv de muncă aplicabil și regulamentului intern;
+
+f) să stabilească obiectivele de performanță individuală, precum și criteriile de evaluare a realizării acestora.
 
 (2) Angajatorului în revin, în principal, următoarele obligații:
 

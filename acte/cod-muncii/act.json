@@ -1,16 +1,16 @@
 {
   "cod": "cod-muncii",
   "titlu": "Codul muncii (Legea nr. 53/2003)",
-  "in_vigoare_din": "2010-04-01",
+  "in_vigoare_din": "2011-04-30",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 72 din 5 februarie 2003",
   "act_modificator": {
-    "titlu": "Legea nr. 49/2010",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 195 din 29 martie 2010",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/117485"
+    "titlu": "Legea nr. 40/2011",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 225 din 31 martie 2011",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/127234"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/117546",
-  "articole": 295,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/127264",
+  "articole": 281,
   "cuprins": [
     {
       "nivel": 0,
@@ -100,7 +100,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul VI",
-      "denumire": "Contractul individual de muncă pe durata determinata"
+      "denumire": "Contractul individual de muncă pe durată determinată"
     },
     {
       "nivel": 1,
@@ -195,7 +195,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Salariul minim garantat"
+      "denumire": "Salariul de bază minim brut pe țară garantat în plată"
     },
     {
       "nivel": 1,
@@ -215,7 +215,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul V",
-      "denumire": "Sănătatea și securitatea în munca"
+      "denumire": "Sănătatea și securitatea în muncă"
     },
     {
       "nivel": 1,
@@ -350,7 +350,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Reguli speciale de procedura"
+      "denumire": "Reguli speciale de procedură"
     },
     {
       "nivel": 0,

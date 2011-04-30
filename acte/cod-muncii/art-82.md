@@ -6,6 +6,6 @@ cale: ["Titlul II", "Capitolul VI"]
 
 # Articolul 82
 
-(1) Contractul individual de muncă pe durată determinată nu poate fi încheiat pe o perioadă mai mare de 24 de luni.
+(1) Contractul individual de muncă pe durată determinată nu poate fi încheiat pe o perioadă mai mare de 36 de luni.
 
 (2) În cazul în care contractul individual de muncă pe durată determinată este încheiat pentru a înlocui un salariat al cărui contract individual de muncă este suspendat, durata contractului va expira la momentul încetării motivelor ce au determinat suspendarea contractului individual de muncă al salariatului titular.

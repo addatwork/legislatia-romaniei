@@ -10,8 +10,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Nerespectarea prevederilor alin. (1) atrage nulitatea contractului individual de muncă.
 
-(3) În situația în care salariatul prezintă certificatul medical după momentul încheierii contractului individual de muncă, iar din cuprinsul certificatului rezultă că cel în cauză este apt de muncă, contractul astfel încheiat rămâne valabil.
-
 (4) Competența și procedura de eliberare a certificatului medical, precum și sancțiunile aplicabile angajatorului în cazul angajării sau schimbării locului ori felului muncii fără certificat medical sunt stabilite prin legi speciale.
 
 (5) Solicitarea, la angajare, a testelor de graviditate este interzisă.

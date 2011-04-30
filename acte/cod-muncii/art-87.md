@@ -6,10 +6,12 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 87
 
-(1) Munca prin agent de muncă temporară, denumită în continuare muncă temporară, este munca prestată de un salariat temporar care, din dispoziția agentului de muncă temporară, prestează muncă în favoarea unui utilizator.
+(1) Munca prin agent de muncă temporară este munca prestată de un salariat temporar care a încheiat un contract de muncă temporară cu un agent de muncă temporară și care este pus la dispoziția utilizatorului pentru a lucra temporar sub supravegherea și conducerea acestuia din urmă.
 
-(2) Salariatul temporar este persoana încadrată la un angajator agent de muncă temporară, pus la dispoziție unui utilizator pe durata necesară în vederea îndeplinirii unor anumite sarcini precise și cu caracter temporar.
+(2) Salariatul temporar este persoana care a încheiat un contract de muncă temporară cu un agent de muncă temporară, în vederea punerii sale la dispoziția unui utilizator pentru a lucra temporar sub supravegherea și conducerea acestuia din urmă.
 
-(3) Agentul de muncă temporară este societatea comercială autorizată de Ministerul Muncii și Solidarității Sociale, care pune provizoriu la dispoziție utilizatorului personal calificat și/sau necalificat pe care îl angajează și îl salarizează în acest scop. Condițiile de înființare și funcționare, precum și procedura de autorizare a agentului de muncă temporară se stabilesc prin hotărâre a Guvernului.
+(3) Agentul de muncă temporară este persoana juridică, autorizată de Ministerul Muncii, Familiei și Protecției Sociale, care încheie contracte de muncă temporară cu salariați temporari, pentru a-i pune la dispoziția utilizatorului, pentru a lucra pe perioada stabilită de contractul de punere la dispoziție sub supravegherea și conducerea acestuia. Condițiile de funcționare a agentului de muncă temporară, precum și procedura de autorizare se stabilesc prin hotărâre a Guvernului.
 
-(4) Utilizatorul este angajatorul căruia agentul de muncă temporară îi pune la dispoziție un salariat temporar pentru îndeplinirea unor anumite sarcini precise și cu caracter temporar.
+(4) Utilizatorul este persoana fizică sau juridică pentru care și sub supravegherea și conducerea căreia muncește temporar un salariat temporar pus la dispoziție de agentul de muncă temporară.
+
+(5) Misiunea de muncă temporară înseamnă acea perioadă în care salariatul temporar este pus la dispoziția utilizatorului pentru a lucra temporar sub supravegherea și conducerea acestuia, pentru executarea unei sarcini precise și cu caracter temporar.

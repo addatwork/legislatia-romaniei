@@ -10,7 +10,7 @@ Contractul individual de muncă poate fi încheiat pentru o durată determinată
 
 a) înlocuirea unui salariat în cazul suspendării contractului său de muncă, cu excepția situației în care acel salariat participă la grevă;
 
-b) creșterea temporară a activității angajatorului;
+b) creșterea și/sau modificarea temporară a structurii activității angajatorului;
 
 c) desfășurarea unor activități cu caracter sezonier;
 
@@ -22,4 +22,4 @@ d^2) ocuparea unei funcții eligibile în cadrul organizațiilor sindicale, patr
 
 d^3) angajarea pensionarilor care, în condițiile legii, pot cumula pensia cu salariul;
 
-e) în alte cazuri prevăzute expres de legi speciale ori pentru desfășurarea unor lucrări, proiecte, programe, în condițiile stabilite prin contractul colectiv de muncă încheiat la nivel național și/sau la nivel de ramura.
+e) în alte cazuri prevăzute expres de legi speciale ori pentru desfășurarea unor lucrări, proiecte sau programe.

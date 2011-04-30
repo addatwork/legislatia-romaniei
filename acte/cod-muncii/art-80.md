@@ -10,8 +10,8 @@ cale: ["Titlul II", "Capitolul VI"]
 
 (2) Contractul individual de muncă pe durată determinată se poate încheia numai în formă scrisă, cu precizarea expresă a duratei pentru care se încheie.
 
-(3) Contractul individual de muncă pe durată determinată poate fi prelungit și după expirarea termenului inițial, cu acordul scris al părților, dar numai înăuntrul termenului prevăzut la art. 82 și de cel mult două ori consecutiv.
+(3) Contractul individual de muncă pe durată determinată poate fi prelungit, în condițiile prevăzute la art. 81, și după expirarea termenului inițial, cu acordul scris al părților, pentru perioada realizării unui proiect, program sau unei lucrări.
 
-(4) Între aceleași părți se pot încheia succesiv cel mult 3 contracte individuale de muncă pe durată determinata, dar numai înăuntrul termenului prevăzut la art. 82.
+(4) Între aceleași părți se pot încheia succesiv cel mult 3 contracte individuale de muncă pe durată determinată.
 
-(5) Contractele individuale de muncă pe durată determinată, încheiate în termen de 3 luni de la încetarea unui contract de muncă pe durată determinată, sunt considerate contracte succesive.
+(5) Contractele individuale de muncă pe durată determinată încheiate în termen de 3 luni de la încetarea unui contract de muncă pe durată determinată sunt considerate contracte succesive și nu pot avea o durată mai mare de 12 luni fiecare.

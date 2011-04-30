@@ -6,10 +6,4 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 88
 
-Un utilizator poate apela la agenți de muncă temporară doar pentru executarea unei sarcini precise și cu caracter temporar, denumita misiune de muncă temporară, și numai în următoarele cazuri:
-
-a) pentru înlocuirea unui salariat al cărui contract individual de muncă este suspendat, pe durata suspendării;
-
-b) pentru prestarea unor activități cu caracter sezonier;
-
-c) pentru prestarea unor activități specializate ori ocazionale.
+Un utilizator poate apela la agenți de muncă temporară pentru executarea unei sarcini precise și cu caracter temporar, cu excepția cazului prevăzut la art. 92.

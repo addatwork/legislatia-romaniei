@@ -6,8 +6,8 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 89
 
-(1) Misiunea de muncă temporară se stabilește pentru un termen care nu poate fi mai mare de 12 luni.
+(1) Misiunea de muncă temporară se stabilește pentru un termen care nu poate fi mai mare de 24 de luni.
 
-(2) Durata misiunii de muncă temporară poate fi prelungită o singură dată pentru o perioadă care, adăugată la durata inițială a misiunii, nu poate conduce la depășirea unei perioade de 18 luni.
+(2) Durata misiunii de muncă temporară poate fi prelungită pe perioade succesive care, adăugate la durata inițială a misiunii, nu poate conduce la depășirea unei perioade de 36 de luni.
 
 (3) Condițiile în care durata unei misiuni de muncă temporară poate fi prelungită sunt prevăzute în contractul de muncă temporară sau pot face obiectul unui act adițional la acest contract.
