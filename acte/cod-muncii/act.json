@@ -1,15 +1,11 @@
 {
   "cod": "cod-muncii",
   "titlu": "Codul muncii (Legea nr. 53/2003)",
-  "in_vigoare_din": "2011-04-30",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 72 din 5 februarie 2003",
-  "act_modificator": {
-    "titlu": "Legea nr. 40/2011",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 225 din 31 martie 2011",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/127234"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/127264",
+  "in_vigoare_din": "2011-05-18",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 345 din 18 mai 2011",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/128647",
   "articole": 281,
   "cuprins": [
     {

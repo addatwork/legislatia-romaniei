@@ -6,6 +6,12 @@ cale: ["Titlul II", "Capitolul VI"]
 
 # Articolul 85
 
-(1) Angajatorii sunt obligați să informeze salariații angajați cu contract individual de muncă pe durată determinată despre locurile de muncă vacante sau care vor deveni vacante, corespunzătoare pregătirii lor profesionale, și să le asigure accesul la aceste locuri de muncă în condiții egale cu cele ale salariaților angajați cu contract individual de muncă pe perioadă nedeterminată. Această informare se face printr-un anunț afișat la sediul angajatorului.
+Salariatul încadrat cu contract individual de muncă pe durată determinată poate fi supus unei perioade de probă, care nu va depăși:
 
-(2) O copie a anunțului prevăzut la alin. (1) se transmite de îndată sindicatului sau reprezentanților salariaților.
+a) 5 zile lucrătoare pentru o durată a contractului individual de muncă mai mică de 3 luni;
+
+b) 15 zile lucrătoare pentru o durată a contractului individual de muncă cuprinsă între 3 și 6 luni;
+
+c) 30 de zile lucrătoare pentru o durată a contractului individual de muncă mai mare de 6 luni;
+
+d) 45 de zile lucrătoare în cazul salariaților încadrați în funcții de conducere, pentru o durată a contractului individual de muncă mai mare de 6 luni.

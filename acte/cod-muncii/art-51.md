@@ -18,6 +18,6 @@ d) concediu pentru formare profesională;
 
 e) exercitarea unor funcții elective în cadrul organismelor profesionale constituite la nivel central sau local, pe toată durata mandatului;
 
-f) participarea la grevă;
+f) participarea la grevă.
 
 (2) Contractul individual de muncă poate fi suspendat în situația absențelor nemotivate ale salariatului, în condițiile stabilite prin contractul colectiv de muncă aplicabil, contractul individual de muncă, precum și prin regulamentul intern.

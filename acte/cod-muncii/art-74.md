@@ -1,17 +1,19 @@
 ---
 articol: 74
 titlu: ""
-cale: ["Titlul II", "Capitolul V", "Secțiunea a 6-a"]
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 5-a"]
 ---
 
 # Articolul 74
 
-(1) Decizia de concediere se comunică salariatului în scris și trebuie să conțină în mod obligatoriu:
+(1) În termen de 45 de zile calendaristice de la data concedierii, salariatul concediat prin concediere colectivă are dreptul de a fi reangajat cu prioritate pe postul reînființat în aceeași activitate, fără examen, concurs sau perioadă de probă.
 
-a) motivele care determină concedierea;
+(2) În situația în care în perioada prevăzută la alin. (1) se reiau aceleași activități, angajatorul va transmite salariaților care au fost concediați de pe posturile a căror activitate este reluată în aceleași condiții de competență profesională o comunicare scrisă, prin care sunt informați asupra reluării activității.
 
-b) durata preavizului;
+(3) Salariații au la dispoziție un termen de maximum 5 zile calendaristice de la data comunicării angajatorului, prevăzută la alin. (2), pentru a-și manifesta în scris consimțământul cu privire la locul de muncă oferit.
 
-c) criteriile de stabilire a ordinii de priorități, conform art. 69 alin. (2) lit. d), numai în cazul concedierilor colective;
+(4) În situația în care salariații care au dreptul de a fi reangajați potrivit alin. (2) nu își manifestă în scris consimțământul în termenul prevăzut la alin. (3) sau refuză locul de muncă oferit, angajatorul poate face noi încadrări pe locurile de muncă rămase vacante.
 
-d) lista tuturor locurilor de muncă disponibile în unitate și termenul în care salariații urmează să opteze pentru a ocupa un loc de muncă vacant, în condițiile art. 64.
+(5) Prevederile art. 68-73 nu se aplică salariaților din instituțiile publice și autoritățile publice.
+
+(6) Prevederile art. 68-73 nu se aplică în cazul contractelor individuale de muncă încheiate pe durată determinată, cu excepția cazurilor în care aceste concedieri au loc înainte de data expirării acestor contracte.

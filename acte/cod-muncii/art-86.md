@@ -6,8 +6,6 @@ cale: ["Titlul II", "Capitolul VI"]
 
 # Articolul 86
 
-(1) Referitor la condițiile de angajare și de muncă, salariații cu contract individual de muncă pe durată determinată nu vor fi tratați mai puțin favorabil decât salariații permanenți comparabili, numai pe motivul duratei contractului individual de muncă, cu excepția cazurilor în care tratamentul diferit este justificat de motive obiective.
+(1) Angajatorii sunt obligați să informeze salariații angajați cu contract individual de muncă pe durată determinată despre locurile de muncă vacante sau care vor deveni vacante, corespunzătoare pregătirii lor profesionale, și să le asigure accesul la aceste locuri de muncă în condiții egale cu cele ale salariaților angajați cu contract individual de muncă pe perioadă nedeterminată. Această informare se face printr-un anunț afișat la sediul angajatorului.
 
-(2) În sensul alin. (1), salariatul permanent comparabil reprezintă salariatul al cărui contract individual de muncă este încheiat pe durată nedeterminată și care desfășoară aceeași activitate sau una similară, în aceeași unitate, avându-se în vedere calificarea/aptitudinile profesionale.
-
-(3) Atunci când nu există un salariat cu contract individual de muncă încheiat pe durată nedeterminată comparabil în aceeași unitate, se au în vedere dispozițiile din contractul colectiv de muncă aplicabil sau, în lipsa acestuia, reglementările legale în domeniu.
+(2) O copie a anunțului prevăzut la alin. (1) se transmite de îndată sindicatului sau reprezentanților salariaților.

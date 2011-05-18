@@ -1,9 +1,17 @@
 ---
 articol: 76
 titlu: ""
-cale: ["Titlul II", "Capitolul V", "Secțiunea a 7-a"]
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 6-a"]
 ---
 
 # Articolul 76
 
-Concedierea dispusă cu nerespectarea procedurii prevăzute de lege este lovită de nulitate absolută.
+Decizia de concediere se comunică salariatului în scris și trebuie să conțină în mod obligatoriu:
+
+a) motivele care determină concedierea;
+
+b) durata preavizului;
+
+c) criteriile de stabilire a ordinii de priorități, conform art. 69 alin. (2) lit. d), numai în cazul concedierilor colective;
+
+d) lista tuturor locurilor de muncă disponibile în unitate și termenul în care salariații urmează să opteze pentru a ocupa un loc de muncă vacant, în condițiile art. 64.

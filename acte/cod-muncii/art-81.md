@@ -1,25 +1,23 @@
 ---
 articol: 81
 titlu: ""
-cale: ["Titlul II", "Capitolul VI"]
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 8-a"]
 ---
 
 # Articolul 81
 
-Contractul individual de muncă poate fi încheiat pentru o durată determinată numai în următoarele cazuri:
+(1) Prin demisie se înțelege actul unilateral de voință a salariatului care, printr-o notificare scrisă, comunică angajatorului încetarea contractului individual de muncă, după împlinirea unui termen de preaviz.
 
-a) înlocuirea unui salariat în cazul suspendării contractului său de muncă, cu excepția situației în care acel salariat participă la grevă;
+(2) Angajatorul este obligat să înregistreze demisia salariatului. Refuzul angajatorului de a înregistra demisia dă dreptul salariatului de a face dovada acesteia prin orice mijloace de probă.
 
-b) creșterea și/sau modificarea temporară a structurii activității angajatorului;
+(3) Salariatul are dreptul de a nu motiva demisia.
 
-c) desfășurarea unor activități cu caracter sezonier;
+(4) Termenul de preaviz este cel convenit de părți în contractul individual de muncă sau, după caz, cel prevăzut în contractele colective de muncă aplicabile și nu poate fi mai mare de 20 de zile lucrătoare pentru salariații cu funcții de execuție, respectiv mai mare de 45 de zile lucrătoare pentru salariații care ocupă funcții de conducere.
 
-d) în situația în care este încheiat în temeiul unor dispoziții legale emise cu scopul de a favoriza temporar anumite categorii de persoane fără loc de muncă;
+(5) Pe durata preavizului contractul individual de muncă continuă să își producă toate efectele.
 
-d^1) angajarea unei persoane care, în termen de 5 ani de la data angajării, îndeplinește condițiile de pensionare pentru limită de vârsta;
+(6) În situația în care în perioada de preaviz contractul individual de muncă este suspendat, termenul de preaviz va fi suspendat corespunzător.
 
-d^2) ocuparea unei funcții eligibile în cadrul organizațiilor sindicale, patronale sau al organizațiilor neguvernamentale, pe perioada mandatului;
+(7) Contractul individual de muncă încetează la data expirării termenului de preaviz sau la data renunțării totale ori parțiale de către angajator la termenul respectiv.
 
-d^3) angajarea pensionarilor care, în condițiile legii, pot cumula pensia cu salariul;
-
-e) în alte cazuri prevăzute expres de legi speciale ori pentru desfășurarea unor lucrări, proiecte sau programe.
+(8) Salariatul poate demisiona fără preaviz dacă angajatorul nu își îndeplinește obligațiile asumate prin contractul individual de muncă.

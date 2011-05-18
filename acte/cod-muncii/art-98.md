@@ -6,6 +6,6 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 98
 
-(1) La încetarea misiunii salariatul temporar poate încheia cu utilizatorul un contract individual de muncă.
+(1) Pe parcursul misiunii utilizatorul răspunde pentru asigurarea condițiilor de muncă pentru salariatul temporar, în conformitate cu legislația în vigoare.
 
-(2) În cazul în care utilizatorul angajează, după o misiune, un salariat temporar, durata misiunii efectuate se ia în calcul la stabilirea drepturilor salariale, precum și a celorlalte drepturi prevăzute de legislația muncii.
+(2) Utilizatorul va notifica de îndată agentului de muncă temporară orice accident de muncă sau îmbolnăvire profesională de care a luat cunoștință și a cărei victimă a fost un salariat temporar pus la dispoziție de agentul de muncă temporară.

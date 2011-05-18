@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 64
 
-(1) În cazul în care concedierea se dispune pentru motivele prevăzute la art. 61 lit. c) și d), precum și în cazul în care contractul individual de muncă a încetat de drept în temeiul art. 56 lit. f), angajatorul are obligația de a-i propune salariatului alte locuri de muncă vacante în unitate, compatibile cu pregătirea profesională sau, după caz, cu capacitatea de muncă stabilită de medicul de medicină a muncii.
+(1) În cazul în care concedierea se dispune pentru motivele prevăzute la art. 61 lit. c) și d), precum și în cazul în care contractul individual de muncă a încetat de drept în temeiul art. 56 alin. (1) lit. e), angajatorul are obligația de a-i propune salariatului alte locuri de muncă vacante în unitate, compatibile cu pregătirea profesională sau, după caz, cu capacitatea de muncă stabilită de medicul de medicină a muncii.
 
 (2) În situația în care angajatorul nu dispune de locuri de muncă vacante potrivit alin. (1), acesta are obligația de a solicita sprijinul agenției teritoriale de ocupare a forței de muncă în vederea redistribuirii salariatului, corespunzător pregătirii profesionale și/sau, după caz, capacității de muncă stabilite de medicul de medicină a muncii.
 

@@ -6,4 +6,6 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 92
 
-Utilizatorul nu poate beneficia de serviciile salariatului temporar, dacă urmărește să înlocuiască astfel un salariat al său al cărui contract de muncă este suspendat ca urmare a participării la grevă.
+(1) Salariații temporari au acces la toate serviciile și facilitățile acordate de utilizator, în aceleași condiții ca și ceilalți salariați ai acestuia.
+
+(2) Utilizatorul este obligat să asigure salariatului temporar dotarea cu echipamente individuale de protecție și de muncă, cu excepția situației în care prin contractul de punere la dispoziție dotarea este în sarcina agentului de muncă temporară.

@@ -10,8 +10,8 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Nerespectarea prevederilor alin. (1) atrage nulitatea contractului individual de muncă.
 
-(4) Competența și procedura de eliberare a certificatului medical, precum și sancțiunile aplicabile angajatorului în cazul angajării sau schimbării locului ori felului muncii fără certificat medical sunt stabilite prin legi speciale.
+(3) Competența și procedura de eliberare a certificatului medical, precum și sancțiunile aplicabile angajatorului în cazul angajării sau schimbării locului ori felului muncii fără certificat medical sunt stabilite prin legi speciale.
 
-(5) Solicitarea, la angajare, a testelor de graviditate este interzisă.
+(4) Solicitarea, la angajare, a testelor de graviditate este interzisă.
 
-(6) La angajarea în domeniile sănătate, alimentație publică, educație și în alte domenii stabilite prin acte normative se pot solicita și teste medicale specifice.
+(5) La angajarea în domeniile sănătate, alimentație publică, educație și în alte domenii stabilite prin acte normative se pot solicita și teste medicale specifice.

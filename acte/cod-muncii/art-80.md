@@ -1,17 +1,13 @@
 ---
 articol: 80
 titlu: ""
-cale: ["Titlul II", "Capitolul VI"]
+cale: ["Titlul II", "Capitolul V", "Secțiunea a 7-a"]
 ---
 
 # Articolul 80
 
-(1) Prin derogare de la regula prevăzută la art. 12 alin. (1), angajatorii au posibilitatea de a angaja, în cazurile și în condițiile prezentului cod, personal salariat cu contract individual de muncă pe durată determinată.
+(1) În cazul în care concedierea a fost efectuată în mod netemeinic sau nelegal, instanța va dispune anularea ei și va obliga angajatorul la plata unei despăgubiri egale cu salariile indexate, majorate și reactualizate și cu celelalte drepturi de care ar fi beneficiat salariatul.
 
-(2) Contractul individual de muncă pe durată determinată se poate încheia numai în formă scrisă, cu precizarea expresă a duratei pentru care se încheie.
+(2) La solicitarea salariatului instanța care a dispus anularea concedierii va repune părțile în situația anterioară emiterii actului de concediere.
 
-(3) Contractul individual de muncă pe durată determinată poate fi prelungit, în condițiile prevăzute la art. 81, și după expirarea termenului inițial, cu acordul scris al părților, pentru perioada realizării unui proiect, program sau unei lucrări.
-
-(4) Între aceleași părți se pot încheia succesiv cel mult 3 contracte individuale de muncă pe durată determinată.
-
-(5) Contractele individuale de muncă pe durată determinată încheiate în termen de 3 luni de la încetarea unui contract de muncă pe durată determinată sunt considerate contracte succesive și nu pot avea o durată mai mare de 12 luni fiecare.
+(3) În cazul în care salariatul nu solicită repunerea în situația anterioară emiterii actului de concediere, contractul individual de muncă va înceta de drept la data rămânerii definitive și irevocabile a hotărârii judecătorești.

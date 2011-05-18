@@ -6,12 +6,10 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 95
 
-(1) Pe toată durata misiunii salariatul temporar beneficiază de salariul plătit de agentul de muncă temporară.
+(1) Contractul de muncă temporară se poate încheia și pentru mai multe misiuni, cu respectarea termenului prevăzut la art. 90 alin. (2).
 
-(2) Salariul primit de salariatul temporar pentru fiecare misiune se stabilește prin negociere directă cu agentul de muncă temporară și nu poate fi mai mic decât salariul minim brut pe țară garantat în plată.
+(2) Agentul de muncă temporară poate încheia cu salariatul temporar un contract de muncă pe durată nedeterminată, situație în care în perioada dintre două misiuni salariatul temporar se află la dispoziția agentului de muncă temporară.
 
-(4) Agentul de muncă temporară este cel care reține și virează toate contribuțiile și impozitele datorate de salariatul temporar către bugetele statului și plătește pentru acesta toate contribuțiile datorate în condițiile legii.
+(3) Pentru fiecare nouă misiune între părți se încheie un contract de muncă temporară, în care vor fi precizate toate elementele prevăzute la art. 94 alin. (2).
 
-(5) În cazul în care în termen de 15 zile calendaristice de la data la care obligațiile privind plata salariului și cele privind contribuțiile și impozitele au devenit scadente și exigibile, iar agentul de muncă temporară nu le execută, ele vor fi plătite de utilizator, în baza solicitării salariatului temporar.
-
-(6) Utilizatorul care a plătit sumele datorate potrivit alin. (5) se subrogă, pentru sumele plătite, în drepturile salariatului temporar împotriva agentului de muncă temporară.
+(4) Contractul de muncă temporară încetează la terminarea misiunii pentru care a fost încheiat sau dacă utilizatorul renunță la serviciile sale înainte de încheierea misiunii, în condițiile contractului de punere la dispoziție.

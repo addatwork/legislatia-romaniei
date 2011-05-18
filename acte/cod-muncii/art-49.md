@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (3) Pe durata suspendării pot continua să existe alte drepturi și obligații ale părților decât cele prevăzute la alin. (2), dacă acestea sunt prevăzute prin legi speciale, prin contractul colectiv de muncă aplicabil, prin contracte individuale de muncă sau prin regulamente interne.
 
-(4) În cazul suspendării contractului individual de muncă din cauza unei fapte imputabile salariatului, pe durata suspendării acesta nu va beneficia de nici un drept care rezultă din calitatea sa de salariat.
+(4) În cazul suspendării contractului individual de muncă din cauza unei fapte imputabile salariatului, pe durata suspendării acesta nu va beneficia de niciun drept care rezultă din calitatea sa de salariat.
 
 (5) De fiecare dată când în timpul perioadei de suspendare a contractului intervine o cauză de încetare de drept a contractului individual de muncă, cauza de încetare de drept prevalează.
 

@@ -30,8 +30,8 @@ g) data de la care sau perioada în care vor avea loc concedierile;
 
 h) termenul înăuntrul căruia sindicatul sau, după caz, reprezentanții salariaților pot face propuneri pentru evitarea ori diminuarea numărului salariaților concediați.
 
-(2^1) Criteriile prevăzute la alin. (2) lit. d) se aplică pentru departajarea salariaților după evaluarea realizării obiectivelor de performanță.
+(3) Criteriile prevăzute la alin. (2) lit. d) se aplică pentru departajarea salariaților după evaluarea realizării obiectivelor de performanță.
 
-(3) Obligațiile prevăzute la alin. (1) și (2) se mențin indiferent dacă decizia care determină concedierile colective este luată de către angajator sau de o întreprindere care deține controlul asupra angajatorului.
+(4) Obligațiile prevăzute la alin. (1) și (2) se mențin indiferent dacă decizia care determină concedierile colective este luată de către angajator sau de o întreprindere care deține controlul asupra angajatorului.
 
-(4) În situația în care decizia care determină concedierile colective este luată de o întreprindere care deține controlul asupra angajatorului, acesta nu se poate prevala, în nerespectarea obligațiilor prevăzute la alin. (1) și (2), de faptul că întreprinderea respectivă nu i-a furnizat informațiile necesare.
+(5) În situația în care decizia care determină concedierile colective este luată de o întreprindere care deține controlul asupra angajatorului, acesta nu se poate prevala, în nerespectarea obligațiilor prevăzute la alin. (1) și (2), de faptul că întreprinderea respectivă nu i-a furnizat informațiile necesare.

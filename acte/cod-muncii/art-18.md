@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 18
 
-(1) În cazul în care persoana selectată în vederea angajării ori salariatul, după caz, urmează să își desfășoare activitatea în străinătate, angajatorul are obligația de a-i comunică în timp util, înainte de plecare, informațiile prevăzute la art. 17 alin. (2), precum și informații referitoare la:
+(1) În cazul în care persoana selectată în vederea angajării ori salariatul, după caz, urmează să își desfășoare activitatea în străinătate, angajatorul are obligația de a-i comunică în timp util, înainte de plecare, informațiile prevăzute la art. 17 alin. (3), precum și informații referitoare la:
 
 a) durata perioadei de muncă ce urmează să fie prestată în străinătate;
 
@@ -18,10 +18,10 @@ d) condițiile de climă;
 
 e) reglementările principale din legislația muncii din acea țară;
 
-f) obiceiurile locului a căror nerespectare i-ar pune în pericol viața, libertatea sau siguranța personală.
+f) obiceiurile locului a căror nerespectare i-ar pune în pericol viața, libertatea sau siguranța personală;
 
 g) condițiile de repatriere a lucrătorului, după caz.
 
-(1^1) Informațiile prevăzute la alin. (1) lit. a), b) și c) trebuie să se regăsească și în conținutul contractului individual de muncă.
+(2) Informațiile prevăzute la alin. (1) lit. a), b) și c) trebuie să se regăsească și în conținutul contractului individual de muncă.
 
-(2) Dispozițiile alin. (1) se completează prin legi speciale care reglementează condițiile specifice de muncă în străinătate.
+(3) Dispozițiile alin. (1) se completează prin legi speciale care reglementează condițiile specifice de muncă în străinătate.

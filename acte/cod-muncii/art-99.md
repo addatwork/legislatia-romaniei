@@ -6,4 +6,6 @@ cale: ["Titlul II", "Capitolul VII"]
 
 # Articolul 99
 
-Agentul de muncă temporară care concediază salariatul temporar înainte de termenul prevăzut în contractul de muncă temporară, pentru alte motive decât cele disciplinare, are obligația de a respecta reglementările legale privind încetarea contractului individual de muncă pentru motive care nu țin de persoana salariatului.
+(1) La încetarea misiunii salariatul temporar poate încheia cu utilizatorul un contract individual de muncă.
+
+(2) În cazul în care utilizatorul angajează, după o misiune, un salariat temporar, durata misiunii efectuate se ia în calcul la stabilirea drepturilor salariale, precum și a celorlalte drepturi prevăzute de legislația muncii.

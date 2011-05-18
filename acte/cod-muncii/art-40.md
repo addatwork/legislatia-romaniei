@@ -20,7 +20,7 @@ e) să constate săvârșirea abaterilor disciplinare și să aplice sancțiunil
 
 f) să stabilească obiectivele de performanță individuală, precum și criteriile de evaluare a realizării acestora.
 
-(2) Angajatorului în revin, în principal, următoarele obligații:
+(2) Angajatorului îi revin, în principal, următoarele obligații:
 
 a) să informeze salariații asupra condițiilor de muncă și asupra elementelor care privesc desfășurarea relațiilor de muncă;
 

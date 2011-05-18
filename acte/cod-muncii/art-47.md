@@ -14,4 +14,4 @@ cale: ["Titlul II", "Capitolul III"]
 
 (4) Dacă angajatorul la care s-a dispus detașarea nu își îndeplinește integral și la timp toate obligațiile față de salariatul detașat, acestea vor fi îndeplinite de angajatorul care a dispus detașarea.
 
-(5) În cazul în care există divergență între cei doi angajatori sau nici unul dintre ei nu își îndeplinește obligațiile potrivit prevederilor alin. (1) și (2), salariatul detașat are dreptul de a reveni la locul său de muncă de la angajatorul care l-a detașat, de a se îndrepta împotriva oricăruia dintre cei doi angajatori și de a cere executarea silită a obligațiilor neîndeplinite.
+(5) În cazul în care există divergență între cei doi angajatori sau niciunul dintre ei nu își îndeplinește obligațiile potrivit prevederilor alin. (1) și (2), salariatul detașat are dreptul de a reveni la locul său de muncă de la angajatorul care l-a detașat, de a se îndrepta împotriva oricăruia dintre cei doi angajatori și de a cere executarea silită a obligațiilor neîndeplinite.
