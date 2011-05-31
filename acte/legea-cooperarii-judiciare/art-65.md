@@ -1,11 +1,15 @@
 ---
 articol: 65
-titlu: "Cadrul juridic"
-cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+titlu: "Urmărirea internațională în vederea extrădării"
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 65 - Cadrul juridic
+# Articolul 65 - Urmărirea internațională în vederea extrădării
 
-(1) Dispozițiile secțiunii 1 a cap. I din prezentul titlu se aplică în mod corespunzător în cazul în care România are calitatea de stat solicitant.
+(1) În cazul în care un mandat de arestare preventivă sau de executare a pedepsei nu poate fi dus la îndeplinire, întrucât inculpatul ori condamnatul nu se mai află pe teritoriul României, instanța care a emis mandatul de arestare preventivă sau instanța de executare, după caz, la propunerea procurorului sesizat în acest scop de către organele de poliție, emite un mandat de urmărire internațională în vederea extrădării, care se transmite Centrului de Cooperare Polițienească Internațională din cadrul Inspectoratului General al Poliției Române, în vederea difuzării prin canalele specifice.
 
-(2) În afara condiției privind gravitatea pedepsei prevăzute la art. 28, o condiție suplimentară pentru ca România să poată solicita extrădarea unei persoane, în vederea efectuării urmăririi penale, este ca împotriva acelei persoane să fie pusă în mișcare acțiunea penală, în condițiile prevăzute în Codul de procedură penală.
+(2) Mandatul de urmărire internațională în vederea extrădării conține toate elementele necesare identificării persoanei urmărite, o expunere sumară a situației de fapt și date privind încadrarea juridică a faptelor, precum și solicitarea de arestare provizorie în vederea extrădării.
+
+(3) Semnalarea introdusă în Sistemul Informatic Schengen echivalează cu un mandat de urmărire internațională în vederea extrădării.
+
+(4) Dispozițiile prezentului articol nu aduc atingere prevederilor art. 88, care se aplică în relația cu statele membre ale Uniunii Europene. În situația în care nu se cunoaște statul pe teritoriul căruia se află persoana în cauză, dispozițiile prezentului articol și prevederile art. 88 se aplică deopotrivă.

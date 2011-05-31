@@ -1,11 +1,9 @@
 ---
 articol: 35
-titlu: "Prescripția"
+titlu: "Grațierea"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 35 - Prescripția
+# Articolul 35 - Grațierea
 
-(1) Extrădarea nu se acordă în cazul în care prescripția răspunderii penale sau prescripția executării pedepsei este împlinită fie potrivit legislației române, fie potrivit legislației statului solicitant.
-
-(2) Depunerea cererii de extrădare întrerupe prescripția neîmplinită anterior.
+Actul de grațiere adoptat de statul solicitant face inoperantă cererea de extrădare, chiar dacă celelalte condiții ale extrădării sunt îndeplinite.

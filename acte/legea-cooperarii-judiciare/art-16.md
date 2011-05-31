@@ -1,9 +1,27 @@
 ---
 articol: 16
-titlu: "Competența internă"
+titlu: "Cheltuieli"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 16 - Competența internă
+# Articolul 16 - Cheltuieli
 
-Competența autorităților române pentru a formula o cerere în domeniile reglementate de prezenta lege sau de a executa o asemenea cerere este stabilită de dispozițiile titlurilor următoare ale prezentei legi, precum și de alte acte normative pertinente.
+(1) Cheltuielile ocazionate de îndeplinirea unei cereri reglementate de prezenta lege sunt suportate, de regulă, de statul solicitat.
+
+(2) Cu toate acestea, sunt în sarcina statului sau a autorității judiciare solicitante:
+
+a) indemnizațiile și remunerațiile martorilor și experților, precum și cheltuielile de călătorie și de ședere;
+
+b) cheltuielile ocazionate de remiterea obiectelor;
+
+c) cheltuielile ocazionate de transferul persoanelor pe teritoriul statului solicitant sau la sediul unei autorități judiciare;
+
+d) cheltuielile ocazionate de tranzitul unei persoane de pe teritoriul unui stat străin sau de la sediul unei autorități judiciare către un stat terț;
+
+e) cheltuielile ocazionate de recurgerea la o videoconferință pentru îndeplinirea unei cereri de asistență judiciară;
+
+f) alte cheltuieli considerate drept extraordinare de statul solicitat în funcție de mijloacele umane și tehnologice utilizate pentru îndeplinirea cererii.
+
+(3) Ca urmare a unui acord între autoritățile române solicitate și autoritățile străine solicitante, se poate deroga, în cazuri excepționale, de la dispozițiile alin. (2).
+
+(4) Cheltuielile care revin statului român se suportă de la bugetul de stat și sunt cuprinse, după caz, în bugetul Ministerului Justiției, Ministerului Public și Ministerului Administrației și Internelor.

@@ -1,21 +1,13 @@
 ---
 articol: 24
-titlu: "Extrădarea cetățenilor români"
+titlu: "Dubla incriminare"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 24 - Extrădarea cetățenilor români
+# Articolul 24 - Dubla incriminare
 
-(1) Cetățenii români pot fi extrădați din România în baza convențiilor internaționale multilaterale la care aceasta este parte și pe bază de reciprocitate, dacă este îndeplinită cel puțin una dintre următoarele condiții:
+(1) Extrădarea poate fi admisă numai dacă fapta pentru care este învinuită sau a fost condamnată persoana a cărei extrădare se solicită este prevăzută ca infracțiune atât de legea statului solicitant, cât și de legea română.
 
-a) persoana extrădabilă domiciliază pe teritoriul statului solicitant la data formulării cererii de extrădare;
+(2) Prin derogare de la dispozițiile alin. (1), extrădarea poate fi acordată și dacă fapta respectivă nu este prevăzută de legea română, dacă pentru această faptă este exclusă cerința dublei incriminări printr-o convenție internațională la care România este parte.
 
-b) persoana extrădabilă are și cetățenia statului solicitant;
-
-c) persoana extrădabilă a comis fapta pe teritoriul sau împotriva unui cetățean al unui stat membru al Uniunii Europene, dacă statul solicitant este membru al Uniunii Europene.
-
-(2) În cazul prevăzut la alin. (1) lit. a) și c), atunci când extrădarea se solicită în vederea efectuării urmăririi penale sau a judecății, o condiție suplimentară este ca statul solicitant să dea asigurări considerate ca suficiente că, în cazul condamnării la o pedeapsă privativă de libertate printr-o hotărâre judecătorească definitivă, persoana extrădată va fi transferată în vederea executării pedepsei în România.
-
-(3) Cetățenii români pot fi extrădați în baza dispozițiilor tratatelor bilaterale și pe bază de reciprocitate.
-
-(4) În scopul constatării îndeplinirii condițiilor prevăzute la alin. (1)-(3), Ministerul Justiției poate solicita prezentarea unui act emis de autoritatea competentă a statului solicitant.
+(3) Diferențele existente între calificarea juridică și denumirea dată aceleiași infracțiuni de legile celor două state nu prezintă relevanță, dacă prin convenție internațională sau, în lipsa acesteia, prin declarație de reciprocitate nu se prevede altfel.

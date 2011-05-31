@@ -1,17 +1,13 @@
 ---
 articol: 89
-titlu: "Arestarea persoanei solicitate"
-cale: ["Titlul III", "Capitolul III"]
+titlu: "Transmiterea mandatului european de arestare"
+cale: ["Titlul III", "Capitolul II"]
 ---
 
-# Articolul 89 - Arestarea persoanei solicitate
+# Articolul 89 - Transmiterea mandatului european de arestare
 
-(1) În termen de cel mult 24 de ore de la reținere, persoana solicitată este prezentată instanței competente.
+(1) În cazul în care se cunoaște locul unde se află persoana solicitată, autoritatea judiciară română emitentă poate transmite mandatul european de arestare direct autorității judiciare de executare.
 
-(2) Instanța informează persoana solicitată asupra existenței unui mandat european de arestare împotriva sa, asupra conținutului acestuia, asupra posibilității de a consimți la predarea către statul membru emitent, precum și cu privire la drepturile sale procesuale.
+(2) Autoritatea judiciară emitentă poate să solicite introducerea semnalmentelor persoanei în cauză în Sistemul de Informații Schengen (SIS), prin intermediul Sistemului Informatic Național de Semnalări. În acest scop, se aplică dispozițiile art. 95 al Convenției din 19 iunie 1990 de punere în aplicare a Acordului Schengen din 14 iunie 1985 privind eliminarea treptată a controalelor la frontierele comune, Schengen.
 
-(3) Instanța dispune arestarea persoanei solicitate prin încheiere motivata.
-
-(4) Persoana arestata este depusa în arest.
-
-(5) Instanța comunică autorității judiciare emitente arestarea persoanei solicitate.
+(3) Semnalarea introdusă în Sistemul Informatic Schengen echivalează cu un mandat european de arestare, dacă este însoțită de informațiile prevăzute în anexa nr. 1. Cu titlu tranzitoriu, până la data la care Sistemul Informatic Schengen va avea capacitatea de a transmite toate informațiile menționate în anexa nr. 1, semnalarea echivalează cu un mandat european de arestare în așteptarea transmiterii originalului.

@@ -1,11 +1,11 @@
 ---
 articol: 15
-titlu: "Alte modalități de transmitere a cererilor"
+titlu: "Computarea arestării"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 15 - Alte modalități de transmitere a cererilor
+# Articolul 15 - Computarea arestării
 
-(1) Pentru transmiterea cererilor în baza acordului între statul solicitant și statul solicitat, pot fi folosite și mijloacele electronice adecvate, în special faxul, atunci când sunt disponibile, dacă autenticitatea și confidențialitatea cererii, precum și credibilitatea datelor transmise sunt garantate.
+(1) Durata arestului efectuat în străinătate în îndeplinirea unei cereri formulate de autoritățile române în temeiul prezentei legi este luată în calcul în cadrul procedurii penale române și se compută din durata pedepsei aplicate de instanțele române.
 
-(2) Dispozițiile alineatului precedent nu împiedică recurgerea la căile urgente prevăzute la art. 14.
+(2) Autoritățile române solicitate sunt obligate să comunice autorităților competente ale statului solicitant informațiile necesare computării duratei arestului executat în România, în baza unei cereri adresate autorităților judiciare române.

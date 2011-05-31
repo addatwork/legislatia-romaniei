@@ -1,11 +1,15 @@
 ---
 articol: 97
-titlu: "Predarea amânată sau condiționată"
+titlu: "Condiții speciale"
 cale: ["Titlul III", "Capitolul III"]
 ---
 
-# Articolul 97 - Predarea amânată sau condiționată
+# Articolul 97 - Condiții speciale
 
-(1) Când persoana urmărită este urmărită penal sau judecată de autoritățile judiciare române pentru o faptă diferită de cea care motivează mandatul european de arestare, autoritatea judiciară de executare română, chiar dacă s-a dispus executarea mandatului, va putea amâna predarea până la terminarea judecății sau până la executarea pedepsei.
+(1) Executarea unui mandat european de arestare de către autoritățile judiciare de executare române poate fi supusă următoarelor condiții:
 
-(2) În situația prevăzută la alin. (1), dacă autoritatea judiciară emitentă o solicită, autoritatea judiciară de executare română poate dispune predarea temporară a persoanei urmărite, în condițiile stabilite printr-un acord încheiat în scris cu autoritatea judiciară emitentă.
+a) în cazul în care mandatul european de arestare a fost emis în scopul executării unei pedepse sau a unei măsuri de siguranță privative de libertate aplicate printr-o hotărâre pronunțată în lipsă, dacă persoana în cauză nu a fost citată personal și nici informată în orice alt mod cu privire la data și locul ședinței de judecată care a condus la hotărârea pronunțată în lipsă, predarea persoanei solicitate va fi acordată dacă autoritatea judiciară emitentă garantează că persoana care face obiectul mandatului european de arestare are posibilitatea să obțină rejudecarea cauzei în statul membru emitent, în prezența sa;
+
+b) în cazul în care infracțiunea în baza căreia s-a emis mandatul european de arestare este sancționată cu pedeapsa detențiunii pe viață sau cu o măsură de siguranță privativă de libertate pe viață, dispozițiile legale ale statului membru emitent trebuie să prevadă posibilitatea revizuirii pedepsei sau a măsurii de siguranță aplicate ori liberarea condiționată, după executarea a 20 de ani din pedeapsă sau măsura de siguranță aplicată, ori aplicarea unor măsuri de clemență.
+
+(2) Fără a aduce atingere dispozițiilor alin. (1), cetățenii români sunt predați în baza unui mandat european de arestare emis în vederea efectuării urmăririi penale sau a judecății cu condiția ca, în cazul în care se va pronunța o pedeapsă privativă de libertate, persoana predată să fie transferată în România pentru executarea pedepsei.

@@ -1,15 +1,11 @@
 ---
 articol: 51
-titlu: "Opoziția la extrădare a persoanei extrădabile"
+titlu: "Informații suplimentare"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 51 - Opoziția la extrădare a persoanei extrădabile
+# Articolul 51 - Informații suplimentare
 
-(1) Dacă persoana extrădabilă se opune la cererea de extrădare, ea își va putea formula apărările oral și în scris; totodată va putea propune probe.
+(1) Dacă informațiile comunicate de statul solicitant se dovedesc insuficiente pentru a permite statului român să pronunțe o hotărâre în aplicarea prezentei legi, instanța competentă va solicita complinirea informațiilor necesare. În acest scop, va fixa un termen de două luni.
 
-(2) În urma audierii persoanei extrădabile, dosarul cauzei este pus la dispoziția apărătorului acesteia pentru a putea prezenta, în scris și în termen de 8 zile, opoziția motivată la cererea de extrădare și a indica mijloacele de probă admise de legea română, numărul de martori fiind limitat la doi.
-
-(3) Opoziția nu poate fi întemeiată decât pe faptul că persoana arestată nu este persoana urmărită sau că nu sunt îndeplinite condițiile pentru extrădare.
-
-(4) O dată prezentată opoziția sau expirat termenul de prezentare a acesteia, procurorul poate solicita un termen de 8 zile pentru a răspunde opoziției sau a administra probe, în condițiile prevăzute la alin. (2).
+(2) Transmiterea solicitării privind informațiile suplimentare, precum și a răspunsului se realizează pe una din căile prevăzute la art. 36.

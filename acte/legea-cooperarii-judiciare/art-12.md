@@ -1,9 +1,11 @@
 ---
 articol: 12
-titlu: "Confidențialitatea"
-cale: ["Titlul I", "Capitolul I"]
+titlu: "Alte modalități de transmitere a cererilor"
+cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 12 - Confidențialitatea
+# Articolul 12 - Alte modalități de transmitere a cererilor
 
-Statul român are obligația de a asigura, pe cât posibil, la cererea statului solicitant confidențialitatea cererilor care îi sunt adresate în domeniile reglementate de prezenta lege și a actelor anexate acestora. În cazul în care condiția păstrării confidențialității nu ar putea fi asigurată, statul român va înștiința statul străin, care va decide.
+(1) Pentru transmiterea cererilor în baza acordului între statul solicitant și statul solicitat, pot fi folosite și mijloacele electronice adecvate, în special faxul, atunci când sunt disponibile, dacă autenticitatea și confidențialitatea cererii, precum și credibilitatea datelor transmise sunt garantate.
+
+(2) Dispozițiile alin. (1) nu împiedică recurgerea la căile urgente prevăzute la art. 11.

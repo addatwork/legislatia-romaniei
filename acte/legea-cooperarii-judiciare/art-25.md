@@ -1,11 +1,11 @@
 ---
 articol: 25
-titlu: "Transferul procedurii penale în cazurile de refuz al extrădării"
+titlu: "Infracțiuni fiscale"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 25 - Transferul procedurii penale în cazurile de refuz al extrădării
+# Articolul 25 - Infracțiuni fiscale
 
-(1) Refuzul extrădării propriului cetățean ori a refugiatului politic obligă statul român ca la cererea statului solicitant să supună cauza autorităților sale judiciare competente, astfel încât să se poată exercita urmărirea penală și judecata, dacă este cazul. În acest scop statul solicitant ar urma să transmită gratuit Ministerului Justiției din România dosarele, informațiile și obiectele privind infracțiunea. Statul solicitant va fi informat despre rezultatul cererii sale.
+(1) În materie de taxe și impozite, de vamă și de schimb valutar, extrădarea va fi acordată potrivit dispozițiilor înțelegerii internaționale aplicabile, pentru fapte cărora le corespund, conform legii statului român, infracțiuni de aceeași natură.
 
-(2) În cazul în care România optează pentru soluția refuzului extradarii unui cetățean străin, invinuit sau condamnat în alt stat pentru una din infracțiunile prevăzute la art. 85 alin. (1) sau pentru orice altă infracțiune pentru care legea statului solicitant prevede pedeapsa închisorii al cărei minim special este de cel puțin 5 ani, examinarea propriei competente și exercitarea, dacă este cazul, a acțiunii penale se fac din oficiu, fără excepție și fără întârziere. Autoritățile române solicitate hotărăsc în aceleași condiții ca și pentru orice infracțiune cu caracter grav prevăzută și pedepsita de legea română.
+(2) Extrădarea nu poate fi refuzată pentru motivul că legea română nu impune același tip de taxe sau de impozite ori nu cuprinde același tip de reglementare în materie de taxe și impozite, de vamă sau de schimb valutar ca legislația statului solicitant.

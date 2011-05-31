@@ -1,11 +1,13 @@
 ---
 articol: 94
-titlu: "Hotărârea privind executarea unui mandat european de arestare"
-cale: ["Titlul III", "Capitolul III"]
+titlu: "Retragerea mandatului european de arestare"
+cale: ["Titlul III", "Capitolul II"]
 ---
 
-# Articolul 94 - Hotărârea privind executarea unui mandat european de arestare
+# Articolul 94 - Retragerea mandatului european de arestare
 
-(1) Instanța se pronunță prin hotărâre cu privire la executarea unui mandat european de arestare în cel mult 5 zile de la data la care a avut loc audierea persoanei solicitate.
+(1) Mandatul european de arestare se retrage în cazul în care au dispărut temeiurile care au justificat emiterea acestuia ori dacă persoana solicitată a decedat.
 
-(2) Dacă informațiile comunicate de statul membru emitent sunt insuficiente pentru a permite luarea unei hotărâri privind predarea, informațiile suplimentare necesare vor fi solicitate de urgenta și se va fixa un termen pentru primirea acestora, ținându-se cont de termenele maxime prevăzute la art. 95.
+(2) În cazul prevăzut la art. 65 alin. (4), mandatul european de arestare se retrage dacă persoana urmărită internațional a fost extrădată sau predată în România.
+
+(3) Retragerea se solicită de instanța emitentă, care informează despre aceasta autoritatea judiciară de executare, Ministerul Justiției și, după caz, parchetul care efectuează ori supraveghează activitatea de urmărire penală sau instanța care a dispus asupra măsurii arestării preventive a inculpatului ori care a hotărât cu privire la măsurile de siguranță.

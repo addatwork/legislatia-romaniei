@@ -1,15 +1,11 @@
 ---
 articol: 68
-titlu: "Cererea de arestare provizorie în vederea extradarii"
+titlu: "Transmiterea informațiilor suplimentare la cererea statului solicitat"
 cale: ["Titlul II", "Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 68 - Cererea de arestare provizorie în vederea extradarii
+# Articolul 68 - Transmiterea informațiilor suplimentare la cererea statului solicitat
 
-(1) În caz de urgență, cum ar fi iminenta părăsirii teritoriului statului solicitat de către persoanele care fac obiectul unui mandat de urmărire internațională în vederea extradarii, instanța competența poate solicita, înainte de formularea unei cereri formale de extradare, arestarea provizorie în vederea extradarii acestor persoane.
+(1) În cazul în care, în vederea soluționării cererii de extrădare, autoritățile statului străin solicită transmiterea unor informații suplimentare, acestea vor fi comunicate, în termenul stabilit de autoritățile statului solicitat, prin Ministerul Justiției sau direct, de către instanța competentă.
 
-(2) În cazul în care cererea de arestare provizorie în vederea extradarii este formulată ulterior transmiterii mandatului de urmărire internațională, acesta se trimite Centrului de Cooperare Politieneasca Internațională din cadrul Ministerului Administrației și Internelor și Ministerului Justiției.
-
-(2^1) Procedura prevăzută la alin. (1) și (2) are caracter confidențial, până la arestarea provizorie în vederea extradarii a persoanei urmărite. Solicitarea arestării provizorii în vederea extradarii se consemnează într-un registru special.
-
-(3) Autoritățile române au obligația de a retrage cererea de arestare provizorie în vederea extradarii, în cazul în care persoana extradabila nu se mai afla sub puterea mandatului de arestare preventiva sau de executare a pedepsei.
+(2) Traducerea documentelor se efectuează de către Ministerul Justiției sau instanța competentă, după caz.

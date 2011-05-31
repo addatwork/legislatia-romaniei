@@ -1,11 +1,19 @@
 ---
 articol: 74
-titlu: "Cheltuieli"
-cale: ["Titlul II", "Capitolul III"]
+titlu: "Regula specialității"
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
 ---
 
-# Articolul 74 - Cheltuieli
+# Articolul 74 - Regula specialității
 
-(1) Cheltuielile privind procedura de extradare efectuate pe teritoriul României se suportă de statul român, prin bugetele autorităților și instituțiilor implicate, în funcție de atribuțiile conferite fiecăreia dintre acestea prin prezenta lege. Dispozițiile art. 20 alin. (4) se aplică în mod corespunzător.
+(1) Persoana predată ca efect al extrădării nu va fi nici urmărită, nici judecată, nici deținută în vederea executării unei pedepse, nici supusă oricărei alte restricții a libertății sale individuale, pentru orice fapt anterior predării, altul decât cel care a motivat extrădarea, în afară de cazurile când:
 
-(2) Cheltuielile de tranzit se suportă de statul solicitant.
+a) statul care a predat-o consimte; în acest scop, autoritățile române competente vor transmite statului solicitat o cerere însoțită de actele prevăzute la art. 36 alin. (2) și de un proces-verbal în care se consemnează declarațiile persoanei extrădate;
+
+b) având posibilitatea să o facă, persoana extrădată nu a părăsit, în termen de 45 de zile de la liberarea sa definitivă, teritoriul României, ori dacă a revenit în România după ce a părăsit teritoriul statului român.
+
+(2) Autoritățile române vor lua măsurile necesare în vederea, pe de o parte, unei eventuale trimiteri a persoanei de pe teritoriul României, iar pe de altă parte, întreruperii prescripției potrivit legislației române, inclusiv recurgerea la o procedură în lipsă.
+
+(3) Când calificarea dată faptei incriminate va fi modificată în cursul procedurii, persoana extrădată nu va fi urmărită sau judecată decât în măsura în care elementele constitutive ale infracțiunii recalificate ar îngădui extrădarea.
+
+(4) În cazul prevăzut la alin. (1) lit. a) cererea adresată statului străin se formulează de către Ministerul Justiției, în baza încheierii instanței competente să soluționeze cauza în primă instanță, la propunerea motivată a Ministerului Public sau în baza încheierii instanței pe rolul căreia se află cauza, dacă extrădarea a fost acordată după trimiterea în judecată a persoanei extrădate, după caz.

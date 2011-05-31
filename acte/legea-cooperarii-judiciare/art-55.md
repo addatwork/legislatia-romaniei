@@ -1,19 +1,9 @@
 ---
 articol: 55
-titlu: "Judecarea recursului și comunicarea hotărârii"
+titlu: "Fuga extrădatului"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 55 - Judecarea recursului și comunicarea hotărârii
+# Articolul 55 - Fuga extrădatului
 
-(1) După motivarea sentinței curții de apel, dosarul cauzei se înaintează, de îndată, Secției penale a Înaltei Curți de Casație și Justiție.
-
-(2) Președintele Secției penale a Înaltei Curți de Casație și Justiție, primind dosarul, fixează termen de judecată independent de înscrierea pe rol a altor cauze, cu prioritate.
-
-(3) Judecarea recursului se face într-un termen de cel mult 10 zile, de un complet format din 3 judecători.
-
-(4) În scopul soluționării recursului, președintele completului poate desemna pe unul din judecători sau pe un magistrat asistent să facă un raport scris.
-
-(5) Dosarul cauzei se restituie curții de apel în cel mult trei zile de la soluționarea recursului.
-
-(6) Hotărârea definitivă asupra extrădării se comunică procurorului general al parchetului de pe lângă curtea de apel care a judecat cauza în primă instanță și direcției de specialitate din Ministerul Justiției.
+Extrădatul care, după ce a fost predat statului solicitant, fuge înainte de soluționarea cauzei sau de executarea pedepsei pentru care a fost acordată extrădarea și care se întoarce sau este identificat pe teritoriul României va fi din nou arestat și predat, în baza unui mandat emis de autoritatea judiciară competentă a statului solicitant, cu excepția cazului în care acesta a încălcat condițiile în care extrădarea a fost acordată.

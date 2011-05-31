@@ -1,11 +1,15 @@
 ---
 articol: 49
-titlu: "Extrădarea voluntară"
+titlu: "Opoziția la extrădare a persoanei extrădabile"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 49 - Extrădarea voluntară
+# Articolul 49 - Opoziția la extrădare a persoanei extrădabile
 
-(1) Persoana extrădabilă are dreptul să declare în fața instanței că renunță la beneficiile pe care i le poate conferi legea de a se apăra împotriva cererii de extrădare și că își dă consimțământul să fie extrădată și predată autorităților competente ale statului solicitant. Declarația sa este consemnată într-un proces-verbal, semnat de președintele completului de judecată, grefier, persoana extrădabilă, avocatul ei și de interpret. După ce instanța constată că persoana extrădabilă este pe deplin conștientă de consecințele opțiunii sale, instanța, luând și concluziile procurorului, examinează dacă nu există vreun impediment care exclude extrădarea. Dacă se constată că extrădarea voluntară este admisibilă, instanța ia act despre aceasta prin sentință și dispune totodată asupra măsurii preventive necesare să fie luată până la predarea persoanei extrădabile. Sentința este definitivă, se redactează în 24 de ore și se transmite de îndată, în copie legalizată, Ministerului Justiției, pentru a proceda conform legii.
+(1) Dacă persoana extrădabilă se opune la cererea de extrădare, ea își va putea formula apărările oral și în scris; totodată va putea propune probe.
 
-(2) În condițiile prevăzute la alin. (1), persoana extradabila poate declara că renunta la aplicarea regulii specialității, prevăzută la art. 11.
+(2) În urma audierii persoanei extrădabile, dosarul cauzei este pus la dispoziția apărătorului acesteia pentru a putea prezenta, în scris și în termen de 8 zile, opoziția motivată la cererea de extrădare și a indica mijloacele de probă admise de legea română, numărul de martori fiind limitat la doi.
+
+(3) Opoziția nu poate fi întemeiată decât pe faptul că persoana arestată nu este persoana urmărită sau că nu sunt îndeplinite condițiile pentru extrădare.
+
+(4) Odată prezentată opoziția sau expirat termenul de prezentare a acesteia, procurorul poate solicita un termen de 8 zile pentru a răspunde opoziției sau a administra probe, în condițiile prevăzute la alin. (2).

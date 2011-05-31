@@ -1,11 +1,11 @@
 ---
 articol: 76
-titlu: "Reprezentarea statului solicitant în procedura de extradare"
+titlu: "Cheltuieli"
 cale: ["Titlul II", "Capitolul III"]
 ---
 
-# Articolul 76 - Reprezentarea statului solicitant în procedura de extradare
+# Articolul 76 - Cheltuieli
 
-(1) În procedura de extrădare pasivă, statul solicitant este reprezentat de autoritatea centrală și de Ministerul Public din România. La cererea expresă a statului solicitant, reprezentanți ai acestuia pot participa, cu aprobarea instanței competente, la soluționarea cererii de extrădare.
+(1) Cheltuielile privind procedura de extrădare efectuate pe teritoriul României se suportă de statul român, prin bugetele autorităților și instituțiilor implicate, în funcție de atribuțiile conferite fiecăreia dintre acestea prin prezenta lege. Dispozițiile art. 16 alin. (4) se aplică în mod corespunzător.
 
-(2) Dispozițiile alineatului precedent se aplică în mod corespunzător și în cazul procedurii de extradare activa.
+(2) Cheltuielile de tranzit se suportă de statul solicitant.

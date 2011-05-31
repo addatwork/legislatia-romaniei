@@ -1,13 +1,11 @@
 ---
 articol: 91
-titlu: "Drepturile persoanei arestate în baza unui mandat european de arestare"
-cale: ["Titlul III", "Capitolul III"]
+titlu: "Transferul temporar și audierea persoanei solicitate în timpul executării mandatului european de arestare"
+cale: ["Titlul III", "Capitolul II"]
 ---
 
-# Articolul 91 - Drepturile persoanei arestate în baza unui mandat european de arestare
+# Articolul 91 - Transferul temporar și audierea persoanei solicitate în timpul executării mandatului european de arestare
 
-(1) Persoana arestată are dreptul să fie informată cu privire la conținutul mandatului european de arestare.
+(1) Atunci când s-a emis un mandat european în situația prevăzută la art. 88 alin. (1) lit. a), autoritatea judiciară emitentă română va putea solicita autorității judiciare de executare, înainte ca aceasta să se fi pronunțat asupra predării definitive, predarea temporară în România a persoanei urmărite, în vederea ascultării sale, sau va putea solicita să fie autorizată luarea declarației acestei persoane pe teritoriul statului de executare a mandatului.
 
-(2) Persoana arestată are dreptul să fie asistată de un apărător ales sau numit din oficiu de instanță.
-
-(3) Persoana arestată care nu înțelege sau nu vorbește limba română are dreptul la interpret, asigurat gratuit de către instanță.
+(2) Dacă autoritatea judiciară de executare, după ce a aprobat predarea persoanei urmărite, dispune suspendarea predării până la terminarea unui proces în curs sau până la executarea pedepsei aplicate în statul de executare a mandatului pentru o faptă diferită de cea care face obiectul mandatului european, autoritatea judiciară română emitentă va putea solicita predarea temporară a persoanei în vederea ascultării sale sau a judecății.

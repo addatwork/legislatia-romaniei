@@ -1,27 +1,19 @@
 ---
 articol: 90
-titlu: "Audierea persoanei arestate"
-cale: ["Titlul III", "Capitolul III"]
+titlu: "Procedura de transmitere"
+cale: ["Titlul III", "Capitolul II"]
 ---
 
-# Articolul 90 - Audierea persoanei arestate
+# Articolul 90 - Procedura de transmitere
 
-(1) Instanța procedeaza la audierea persoanei solicitate în termen de cel mult 48 de ore de la arestarea acesteia.
+(1) Autoritățile judiciare române pot transmite mandatul european de arestare prin orice mijloc de transmitere sigur, care lasă o urmă scrisă, cu condiția ca autoritatea judiciară de executare să poată verifica autenticitatea acestuia.
 
-(2) Persoana arestata va fi intrebata, mai întâi, asupra consimțământului la predare.
+(2) În cazul în care locul unde se află persoana solicitată nu este cunoscut, transmiterea mandatului european de arestare se realizează prin intermediul Centrului de Cooperare Polițienească Internațională din cadrul Inspectoratului General al Poliției Române, care procedează la difuzarea în Sistemul Informatic Schengen sau pe canalele Organizației Internaționale a Poliției Criminale (Interpol), după caz. În acest caz, transmiterea se poate efectua și prin sistemul securizat al Rețelei Judiciare Europene, când acesta va fi operațional.
 
-(3) Instanța se asigura ca persoana arestata a consimțit voluntar la predare și în deplina cunoștință de cauza, cunoscând consecințele juridice ale consimțământului, în special caracterul irevocabil al acestuia. În același fel procedează și în cazul renunțării la efectele regulii specialității.
+(3) Dacă autoritatea judiciară emitentă nu cunoaște autoritatea judiciară de executare, se va efectua cercetarea necesară, inclusiv prin punctele de contact ale Rețelei Judiciare Europene sau prin direcția de specialitate a Ministerului Justiției, pentru a obține informațiile necesare de la statul membru de executare.
 
-(4) Dacă persoana arestata consimte la predare, se întocmește un proces-verbal care se semnează de persoana solicitată, membrii completului de judecată, reprezentantul Ministerului Public și de grefier. În același proces-verbal se consemnează, dacă este cazul, și renunțarea la drepturile conferite de regulă specialității.
+(4) Orice dificultate care ar interveni în legătură cu transmiterea sau verificarea autenticității unui mandat european de arestare se va soluționa prin contact direct între autoritatea judiciară emitentă și autoritatea judiciară de executare sau cu sprijinul Ministerului Justiției.
 
-(5) Dacă persoana arestata nu consimte la predare, instanța procedeaza la audierea acesteia.
+(5) Ulterior transmiterii mandatului european de arestare, autoritatea judiciară română emitentă poate transmite orice informații suplimentare necesare pentru executarea mandatului.
 
-(6) Opoziția persoanei solicitate la predare se poate baza numai pe existența unei erori cu privire la identitatea acesteia sau a unui motiv de refuz al executării mandatului european de arestare.
-
-(7) Instanța poate fixa, cu respectarea termenelor maxime prevăzute la art. 95, un termen pentru administrarea probelor propuse de persoana arestata sau de procuror ori pentru transmiterea unor informații suplimentare de către autoritatea judiciară emitentă, cu privire la cauzele de refuz sau de condiționare a predării.
-
-(8) Procurorul pune concluzii în toate cazurile.
-
-(9) În cursul procedurii, instanța, ascultând și concluziile procurorului, dispune, la fiecare 30 de zile, prin încheiere, asupra menținerii măsurii arestării sau punerii în libertate a persoanei solicitate, în acest din urmă caz luând toate măsurile necesare pentru a evita fuga persoanei solicitate, inclusiv a măsurilor preventive prevăzute de lege.
-
-(10) În scopul luării unei decizii potrivit alineatului precedent, instanța ține seama de toate împrejurările cauzei și de necesitatea asigurării executării mandatului european de arestare.
+(6) În cazul transmiterii directe, autoritățile judiciare emitente române informează Ministerul Justiției în ultima zi lucrătoare a fiecărui trimestru cu privire la mandatele europene de arestare emise în perioada de referință și stadiul executării acestora.

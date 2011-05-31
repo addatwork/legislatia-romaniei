@@ -1,11 +1,9 @@
 ---
 articol: 27
-titlu: "Infracțiuni fiscale"
+titlu: "Pedeapsa capitală"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 27 - Infracțiuni fiscale
+# Articolul 27 - Pedeapsa capitală
 
-(1) În materie de taxe și impozite, de vamă și de schimb valutar, extrădarea va fi acordată potrivit dispozițiilor înțelegerii internaționale aplicabile, pentru fapte cărora le corespund, conform legii statului român, infracțiuni de aceeași natură.
-
-(2) Extrădarea nu poate fi refuzată pentru motivul că legea română nu impune același tip de taxe sau de impozite ori nu cuprinde același tip de reglementare în materie de taxe și impozite, de vamă sau de schimb valutar ca legislația statului solicitant.
+Dacă fapta pentru care se cere extrădarea este pedepsită cu moartea de către legea statului solicitant, extrădarea nu va putea fi acordată decât cu condiția ca statul respectiv să dea asigurări considerate ca îndestulătoare de către statul român că pedeapsa capitală nu se va executa, urmând să fie comutată.

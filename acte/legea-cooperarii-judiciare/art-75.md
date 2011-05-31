@@ -1,9 +1,11 @@
 ---
 articol: 75
-titlu: "Frauda la extrădare"
-cale: ["Titlul II", "Capitolul III"]
+titlu: "Efectele extrădării sub condiție"
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
 ---
 
-# Articolul 75 - Frauda la extrădare
+# Articolul 75 - Efectele extrădării sub condiție
 
-Predarea unei persoane prin expulzare, readmisie, reconducere la frontieră sau altă măsură de același fel este interzisă ori de câte ori ascunde voința de a se eluda regulile de extrădare.
+(1) În cazul în care extrădarea a fost acordată sub condiție, instanța care a solicitat extrădarea ia măsurile necesare pentru respectarea condiției impuse de statul solicitat și dă garanții în acest sens.
+
+(2) În cazul în care condiția impusă este retrimiterea persoanei extrădate pe teritoriul statului solicitant, instanța dispune însoțirea acesteia la frontieră, în vederea preluării de către autoritățile competente ale statului solicitant.

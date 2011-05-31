@@ -1,11 +1,11 @@
 ---
 articol: 41
-titlu: "Concursul de cereri"
+titlu: "Reprezentarea statului solicitant"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 41 - Concursul de cereri
+# Articolul 41 - Reprezentarea statului solicitant
 
-(1) Dacă extrădarea este cerută de mai multe state fie pentru aceeași faptă, fie pentru fapte diferite, statul român hotărăște, ținând seama de toate împrejurările și, în mod deosebit, de gravitatea și de locul săvârșirii infracțiunilor, de data depunerii cererilor respective, de cetățenia persoanei extrădabile, de existența reciprocității de extrădare în raport cu statul român și de posibilitatea unei extrădări ulterioare către alt stat solicitant.
+(1) În procedura de extrădare pasivă, statul solicitant este reprezentat de autoritatea centrală și de Ministerul Public din România. La cererea expresă a statului solicitant, reprezentanți ai acestuia pot participa, cu aprobarea instanței competente, la soluționarea cererii de extrădare.
 
-(2) Despre existența concursului de cereri Ministerul Justiției va înștiința de urgență autoritățile competente ale statelor solicitante.
+(2) Dispozițiile alin. (1) se aplică în mod corespunzător și în cazul procedurii de extrădare activă.

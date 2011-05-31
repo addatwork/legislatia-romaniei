@@ -1,9 +1,11 @@
 ---
 articol: 22
-titlu: "Persoane supuse extrădării"
+titlu: "Motive opționale de refuz al extrădării"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 22 - Persoane supuse extrădării
+# Articolul 22 - Motive opționale de refuz al extrădării
 
-Pot fi extrădate din România, în condițiile prezentei legi, la cererea unui stat străin, persoanele aflate pe teritoriul său care sunt urmărite penal sau sunt trimise în judecată pentru săvârșirea unei infracțiuni ori sunt căutate în vederea executării unei pedepse sau a unei măsuri de siguranță în statul solicitant.
+(1) Extrădarea poate fi refuzată atunci când fapta care motivează cererea face obiectul unui proces penal în curs sau atunci când această faptă poate face obiectul unui proces penal în România.
+
+(2) Extrădarea unei persoane poate fi refuzată sau amânată, dacă predarea acesteia este susceptibilă să aibă consecințe de o gravitate deosebită pentru ea, în special din cauza vârstei sau a stării sale de sănătate. În caz de refuz al extrădării, prevederile art. 23 alin. (1) se aplică în mod corespunzător.

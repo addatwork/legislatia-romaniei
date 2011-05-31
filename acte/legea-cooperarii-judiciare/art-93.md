@@ -1,11 +1,9 @@
 ---
 articol: 93
-titlu: "Executarea mandatului european de arestare în cazul în care persoana solicitata consimte la predare"
-cale: ["Titlul III", "Capitolul III"]
+titlu: "Garanția transferării persoanei predate"
+cale: ["Titlul III", "Capitolul II"]
 ---
 
-# Articolul 93 - Executarea mandatului european de arestare în cazul în care persoana solicitata consimte la predare
+# Articolul 93 - Garanția transferării persoanei predate
 
-(1) În cazul în care persoana solicitată consimte la predare, hotărârea instanței prin care se ia act de consimțământul acesteia are aceleași efecte juridice ca hotărârea de predare prevăzută la art. 94.
-
-(2) Hotărârea prevăzută la alin. (1) este definitivă.
+În cazul în care persoana solicitată care face obiectul unui mandat european de arestare, emis în scopul urmăririi penale sau al judecății, este resortisant sau rezident al statului membru de executare, garanția că, în caz de condamnare, odată predată, persoana solicitată poate fi transferată în condițiile legii în statul de cetățenie este dată de instanța emitentă a mandatului european de arestare.

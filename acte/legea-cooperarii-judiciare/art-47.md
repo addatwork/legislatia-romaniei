@@ -1,9 +1,11 @@
 ---
 articol: 47
-titlu: "Reținerea în vederea extrădării"
+titlu: "Extrădarea voluntară"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 47 - Reținerea în vederea extrădării
+# Articolul 47 - Extrădarea voluntară
 
-Procurorul general competent sau procurorul desemnat de acesta poate dispune, prin ordonanța motivată, reținerea pentru cel mult 24 de ore, în condițiile prevăzute de Codul de procedură penală, a unei persoane urmărite prin Organizația Internațională a Poliției Criminale (Interpol), a cărei arestare provizorie în vederea extradarii este cerută de autoritățile competente ale statului solicitant.
+(1) Persoana extrădabilă are dreptul să declare în fața instanței că renunță la beneficiile pe care i le poate conferi legea de a se apăra împotriva cererii de extrădare și că își dă consimțământul să fie extrădată și predată autorităților competente ale statului solicitant. Declarația sa este consemnată într-un proces-verbal, semnat de președintele completului de judecată, grefier, persoana extrădabilă, avocatul ei și de interpret. După ce instanța constată că persoana extrădabilă este pe deplin conștientă de consecințele opțiunii sale, instanța, luând și concluziile procurorului, examinează dacă nu există vreun impediment care exclude extrădarea. Dacă se constată că extrădarea voluntară este admisibilă, instanța ia act despre aceasta prin sentință și dispune totodată asupra măsurii preventive necesare să fie luată până la predarea persoanei extrădabile. Sentința este definitivă, se redactează în 24 de ore și se transmite de îndată, în copie legalizată, Ministerului Justiției, pentru a proceda conform legii.
+
+(2) În condițiile prevăzute la alin. (1), persoana extrădabilă poate declara că renunță la aplicarea regulii specialității prevăzute la art. 74.

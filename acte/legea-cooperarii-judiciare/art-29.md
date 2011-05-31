@@ -1,9 +1,9 @@
 ---
 articol: 29
-titlu: "Pedeapsa capitală"
+titlu: "Infracțiunile comise într-un stat terț"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 29 - Pedeapsa capitală
+# Articolul 29 - Infracțiunile comise într-un stat terț
 
-Dacă fapta pentru care se cere extrădarea este pedepsită cu moartea de către legea statului solicitant, extrădarea nu va putea fi acordată decât cu condiția ca statul respectiv să dea asigurări considerate ca îndestulătoare de către statul român că pedeapsa capitală nu se va executa, urmând să fie comutată.
+În cazul infracțiunilor comise pe teritoriul unui alt stat decât statul solicitant, extrădarea poate fi acordată atunci când legea română conferă competența de urmărire și judecată autorităților judiciare române pentru infracțiuni de același fel, săvârșite în afara teritoriului statului român, sau atunci când statul solicitant face dovada că statul terț pe teritoriul căruia s-a săvârșit infracțiunea nu va cere extrădarea pentru fapta respectivă.

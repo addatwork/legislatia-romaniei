@@ -1,9 +1,13 @@
 ---
 articol: 56
-titlu: "Analogie"
-cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
+titlu: "Predarea extrădatului"
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
-# Articolul 56 - Analogie
+# Articolul 56 - Predarea extrădatului
 
-Dispozițiile art. 54 alin. (8) și art. 55 se aplică în mod corespunzător și în cazurile în care instanța se pronunță cu privire la amânarea extradarii, admiterea sub condiție a extradarii, consimțământul extinderii obiectului extradarii și reextrădarea către un stat terț.
+(1) Este considerat bază legală necesară și suficientă pentru predarea extrădatului un extras al hotărârii judecătorești rămase definitive, prin care se dispune extrădarea.
+
+(2) În vederea stabilirii datei și a locului de predare, Ministerul Justiției comunică de îndată Centrului de Cooperare Polițienească Internațională din cadrul Inspectoratului General al Poliției Române un extras al hotărârii judecătorești rămase definitive.
+
+(3) Data predării va fi comunicată Ministerului Justiției și curții de apel competente în termen de 15 zile de la data transmiterii hotărârii judecătorești prevăzute la alin. (1). În cazul în care data predării nu a fost fixată în intervalul de 15 zile, Centrul de Cooperare Polițienească Internațională din cadrul Inspectoratului General al Poliției Române informează asupra demersurilor luate și motivelor pentru care data predării nu a putut fi stabilită în acest interval.

@@ -1,9 +1,11 @@
 ---
 articol: 33
-titlu: "Dreptul la apărare"
+titlu: "Prescripția"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 33 - Dreptul la apărare
+# Articolul 33 - Prescripția
 
-România nu va acorda extrădarea în cazurile în care persoana extrădabilă ar fi judecată în statul solicitant de un tribunal care nu asigură garanțiile fundamentale de procedură și de protecție a drepturilor la apărare sau de un tribunal național instituit anume pentru cazul respectiv, ori dacă extrădarea este cerută în vederea executării unei pedepse pronunțate de acel tribunal.
+(1) Extrădarea nu se acordă în cazul în care prescripția răspunderii penale sau prescripția executării pedepsei este împlinită fie potrivit legislației române, fie potrivit legislației statului solicitant.
+
+(2) Depunerea cererii de extrădare întrerupe prescripția neîmplinită anterior.

@@ -42,6 +42,8 @@ p) resortisant al unui stat de condamnare sau de executare, în cazul României,
 
 r) în sensul titlului III din prezenta lege, autoritate judiciară emitentă este autoritatea judiciară a unui stat membru al Uniunii Europene, competentă să emită un mandat european de arestare, potrivit legii acelui stat;
 
-s) în sensul titlului III din prezenta lege, autoritate judiciara de executare este autoritatea judiciara a unui stat membru al Uniunii Europene, competența să execute un mandat european de arestare, potrivit legii acelui stat; s,) în sensul titlului III din prezenta lege, stat membru emitent este statul membru al Uniunii Europene în care s-a emis un mandat european de arestare;
+s) în sensul titlului III din prezenta lege, autoritate judiciară de executare este autoritatea judiciară a unui stat membru al Uniunii Europene, competentă să execute un mandat european de arestare, potrivit legii acelui stat;
+
+s) în sensul titlului III din prezenta lege, stat membru emitent este statul membru al Uniunii Europene în care s-a emis un mandat european de arestare;
 
 t) în sensul titlului III din prezenta lege, stat membru de executare este statul membru al Uniunii Europene căruia îi este adresat un mandat european de arestare.

@@ -1,9 +1,19 @@
 ---
 articol: 57
-titlu: "Fuga extrădatului"
-cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
+titlu: "Termene pentru predarea extrădatului"
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
-# Articolul 57 - Fuga extrădatului
+# Articolul 57 - Termene pentru predarea extrădatului
 
-Extrădatul care, după ce a fost predat statului solicitant, fuge înainte de soluționarea cauzei sau de executarea pedepsei pentru care a fost acordată extrădarea și care se întoarce sau este identificat pe teritoriul României va fi din nou arestat și predat, în baza unui mandat emis de autoritatea judiciară competentă a statului solicitant, cu excepția cazului în care acesta a încălcat condițiile în care extrădarea a fost acordată.
+(1) Ministerul Justiției va face cunoscută de urgență autorității competente a statului solicitant soluția adoptată asupra extrădării, comunicându-i totodată un extras de pe hotărârea definitivă.
+
+(2) Orice soluție de respingere totală sau parțială va fi motivată.
+
+(3) În caz de acordare a extrădării, statul solicitant va fi informat despre locul și data predării, precum și asupra duratei arestului în vederea extrădării, executat de persoana extrădabilă.
+
+(4) Locul predării va fi un punct de frontieră al României. Centrul de Cooperare Polițienească Internațională din cadrul Inspectoratului General al Poliției Române asigură, prin Biroul Național Interpol, predarea și informează despre aceasta Ministerul Justiției și curtea de apel competentă. Persoana extrădată este predată și preluată sub escortă.
+
+(5) Sub rezerva cazului prevăzut la alin. (6), dacă persoana extrădată nu va fi preluată la data stabilită, ea va putea fi pusă în libertate la expirarea unui termen de 15 zile, socotit de la această dată; acest termen nu va putea fi prelungit decât cel mult cu încă 15 zile.
+
+(6) În caz de forță majoră, care împiedică predarea sau primirea persoanei extrădate, autoritățile române și cele ale statului solicitant se vor pune de acord asupra unei noi date de predare, dispozițiile art. 56 alin. (3) fiind aplicabile.

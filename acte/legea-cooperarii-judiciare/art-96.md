@@ -1,17 +1,75 @@
 ---
 articol: 96
-titlu: "Predarea persoanei urmărite"
+titlu: "Fapte care dau loc la predare"
 cale: ["Titlul III", "Capitolul III"]
 ---
 
-# Articolul 96 - Predarea persoanei urmărite
+# Articolul 96 - Fapte care dau loc la predare
 
-(1) Predarea se realizează de către poliție, după o informare prealabilă a autorității desemnate în acest scop de către autoritatea judiciară emitentă asupra locului și datei fixate, în termen de 10 zile de la pronunțarea hotărârii judecătorești de predare.
+(1) Următoarele infracțiuni, indiferent de denumirea pe care o au în legislația statului emitent, dacă sunt sancționate de legea statului emitent cu o pedeapsă sau cu o măsură de siguranță privativă de libertate a cărei durată maximă este de cel puțin 3 ani, nu vor fi supuse verificării îndeplinirii condiției dublei incriminări:
 
-(2) Dacă, din motive independente de voința unuia dintre statele emitente sau de executare, predarea nu se poate efectua în acest termen, autoritățile judiciare implicate vor intra imediat în contact pentru a fixa o nouă dată de predare. În acest caz, predarea va avea loc în termen de 10 zile de la noua dată convenită.
+1. participarea la un grup criminal organizat;
 
-(3) În mod excepțional, predarea poate fi amânată temporar, pentru motive umanitare serioase, cum ar fi existența unor temeiuri suficiente pentru a se crede că predarea va periclita, în mod evident, viața sau sănătatea persoanei solicitate. Executarea mandatului european de arestare va avea loc imediat ce aceste motive încetează să existe. În acest sens, autoritatea judiciară executoare va informa de îndată autoritatea judiciară emitentă și împreună vor conveni o nouă dată de predare. În acest caz, predarea va avea loc în termen de 10 zile de la noua dată astfel convenită.
+2. terorismul;
 
-(4) În cazul în care sunt depășite termenele maxime pentru predare, fără ca persoana în cauză să fie primită de către statul emitent, se va proceda la punerea în libertate a persoanei urmărite, fără ca acest fapt să constituie un motiv de refuz al executării unui viitor mandat european de arestare, bazat pe aceleași fapte.
+3. traficul de persoane;
 
-(5) În toate cazurile, în momentul predării, autoritatea judiciară de executare română va aduce la cunoștința autorității judiciare emitente durata privării de libertate pe care a suferit-o persoană la care se referă mandatul european de arestare, cu scopul de a fi dedusă din pedeapsa sau din măsura de siguranță care se va aplica.
+4. exploatarea sexuală a copiilor și pornografia infantilă;
+
+5. traficul ilicit de droguri și substanțe psihotrope;
+
+6. traficul ilicit de arme, muniții și substanțe explozive;
+
+7. corupția;
+
+8. frauda, inclusiv cea care aduce atingere intereselor financiare ale Uniunii Europene în înțelesul Convenției din 26 iulie 1995 privind protecția intereselor financiare ale Comunităților Europene;
+
+9. spălarea produselor infracțiunii;
+
+10. falsificarea de monedă, inclusiv contrafacerea monedei euro;
+
+11. fapte legate de criminalitatea informatică;
+
+12. infracțiuni împotriva mediului, inclusiv traficul ilicit de specii de animale pe cale de dispariție și de specii și soiuri de plante pe cale de dispariție;
+
+13. facilitarea intrării și șederii ilegale;
+
+14. omorul, vătămarea corporală gravă;
+
+15. traficul ilicit de organe și țesuturi umane;
+
+16. răpirea, lipsirea de libertate în mod ilegal și luarea de ostatici;
+
+17. rasismul și xenofobia;
+
+18. furtul organizat sau armat;
+
+19. traficul ilicit de bunuri culturale, inclusiv antichități și opere de artă;
+
+20. înșelăciunea;
+
+21. racketul și extorcarea de fonduri;
+
+22. contrafacerea și pirateria produselor;
+
+23. falsificarea de acte oficiale și uzul de fals;
+
+24. falsificarea de mijloace de plată;
+
+25. traficul ilicit de substanțe hormonale și alți factori de creștere;
+
+26. traficul ilicit de materiale nucleare sau radioactive;
+
+27. traficul de vehicule furate;
+
+28. violul;
+
+29. incendierea cu intenție;
+
+30. crime aflate în jurisdicția Curții Penale Internaționale;
+
+31. sechestrarea ilegală de nave sau aeronave;
+
+32. sabotajul.
+
+(2) Pentru alte fapte decât cele prevăzute la alin. (1), predarea este subordonată condiției ca faptele care motivează emiterea mandatului european de arestare să constituie infracțiune potrivit legii române, independent de elementele constitutive sau de încadrarea juridică a acesteia.

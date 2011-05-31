@@ -1,9 +1,9 @@
 ---
 articol: 69
-titlu: "Rejudecarea extradatului"
+titlu: "Rejudecarea persoanei extrădate"
 cale: ["Titlul II", "Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 69 - Rejudecarea extradatului
+# Articolul 69 - Rejudecarea persoanei extrădate
 
-Asigurarea rejudecării cauzei în prezenta persoanei extradate, în condițiile art. 34 alin. (1), este data de Ministerul Justiției.
+Asigurarea rejudecării în cazul extrădării persoanei condamnate în lipsă este dată de Ministerul Justiției, la cererea statului solicitat.

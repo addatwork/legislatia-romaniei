@@ -1,27 +1,21 @@
 ---
 articol: 20
-titlu: "Cheltuieli"
-cale: ["Titlul I", "Capitolul II"]
+titlu: "Extrădarea cetățenilor români"
+cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 20 - Cheltuieli
+# Articolul 20 - Extrădarea cetățenilor români
 
-(1) Cheltuielile ocazionate de îndeplinirea unei cereri reglementate de prezenta lege sunt suportate, de regulă, de statul solicitat.
+(1) Cetățenii români pot fi extrădați din România în baza convențiilor internaționale multilaterale la care aceasta este parte și pe bază de reciprocitate, dacă este îndeplinită cel puțin una dintre următoarele condiții:
 
-(2) Cu toate acestea, sunt în sarcina statului sau a autorității judiciare solicitante:
+a) persoana extrădabilă domiciliază pe teritoriul statului solicitant la data formulării cererii de extrădare;
 
-a) indemnizațiile și remunerațiile martorilor și experților, precum și cheltuielile de călătorie și de ședere;
+b) persoana extrădabilă are și cetățenia statului solicitant;
 
-b) cheltuielile ocazionate de remiterea obiectelor;
+c) persoana extrădabilă a comis fapta pe teritoriul sau împotriva unui cetățean al unui stat membru al Uniunii Europene, dacă statul solicitant este membru al Uniunii Europene.
 
-c) cheltuielile ocazionate de transferul persoanelor pe teritoriul statului solicitant sau la sediul unei autorități judiciare;
+(2) În cazul prevăzut la alin. (1) lit. a) și c), atunci când extrădarea se solicită în vederea efectuării urmăririi penale sau a judecății, o condiție suplimentară este ca statul solicitant să dea asigurări considerate ca suficiente că, în cazul condamnării la o pedeapsă privativă de libertate printr-o hotărâre judecătorească definitivă, persoana extrădată va fi transferată în vederea executării pedepsei în România.
 
-d) cheltuielile ocazionate de tranzitul unei persoane de pe teritoriul unui stat străin sau de la sediul unei autorități judiciare către un stat terț;
+(3) Cetățenii români pot fi extrădați în baza dispozițiilor tratatelor bilaterale și pe bază de reciprocitate.
 
-e) cheltuielile ocazionate de recurgerea la o videoconferință pentru îndeplinirea unei cereri de asistență judiciară;
-
-f) alte cheltuieli considerate drept extraordinare de statul solicitat în funcție de mijloacele umane și tehnologice utilizate pentru îndeplinirea cererii.
-
-(3) Ca urmare a unui acord între autoritățile române solicitate și autoritățile străine solicitante, se poate deroga, în cazuri excepționale, de la dispozițiile alin. (2).
-
-(4) Cheltuielile care revin statului român se suportă de la bugetul de stat și sunt cuprinse, după caz, în bugetul Ministerului Justiției, Ministerului Public și Ministerului Administrației și Internelor.
+(4) În scopul constatării îndeplinirii condițiilor prevăzute la alin. (1)-(3), Ministerul Justiției poate solicita prezentarea unui act emis de autoritatea competentă a statului solicitant.

@@ -8,7 +8,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 (1) În lipsa unei convenții internaționale, cooperarea judiciară se poate efectua în virtutea curtoaziei internaționale, la cererea transmisă pe cale diplomatică de către statul solicitant și cu asigurarea scrisă a reciprocității dată de autoritatea competentă a acelui stat.
 
-(2) În cazul prevăzut la alineatul precedent, prezenta lege constituie dreptul comun în materie pentru autoritățile judiciare române.
+(2) În cazul prevăzut la alin. (1), prezenta lege constituie dreptul comun în materie pentru autoritățile judiciare române.
 
 (3) Lipsa reciprocității nu împiedică să se dea curs unei cereri de asistență judiciară internațională în materie penală, dacă aceasta:
 

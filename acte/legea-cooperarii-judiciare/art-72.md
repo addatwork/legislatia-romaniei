@@ -8,4 +8,4 @@ cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
 
 (1) Persoana extrădată, adusă în România, va fi, de urgență, predată administrației penitenciare sau autorității judiciare competente, după caz.
 
-(2) Dacă extradatul a fost condamnat în lipsa, el va fi rejudecat, la cerere, cu respectarea drepturilor prevăzute la art. 34 alin. (1).
+(2) Dacă extrădatul a fost condamnat în lipsă, el va fi rejudecat, la cerere, cu respectarea drepturilor prevăzute la art. 32 alin. (1).

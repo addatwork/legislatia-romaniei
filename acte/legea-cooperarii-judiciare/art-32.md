@@ -1,9 +1,11 @@
 ---
 articol: 32
-titlu: "Lipsa plângerii prealabile"
+titlu: "Judecarea în lipsă"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 32 - Lipsa plângerii prealabile
+# Articolul 32 - Judecarea în lipsă
 
-Extrădarea nu se acordă în cazul în care, potrivit atât legislației române, cât și legislației statului solicitant, acțiunea penală poate fi angajată numai la plângerea prealabilă a persoanei vătămate, iar această persoană se opune extrădării.
+(1) În cazul în care se solicită extrădarea unei persoane în vederea executării unei pedepse pronunțate printr-o hotărâre dată în lipsă împotriva sa, statul român poate refuza extrădarea în acest scop, dacă apreciază că procedura de judecată a nesocotit dreptul la apărare recunoscut oricărei persoane învinuite de săvârșirea unei infracțiuni. Totuși, extrădarea se va acorda dacă statul solicitant dă asigurări apreciate ca suficiente pentru a garanta persoanei a cărei extrădare este cerută dreptul la o nouă procedură de judecată care să îi salvgardeze drepturile la apărare. Hotărârea de extrădare îndreptățește statul solicitant fie să treacă la o nouă judecată în cauză, în prezența condamnatului, dacă acesta nu se împotrivește, fie să îl urmărească pe extrădat, în caz contrar.
+
+(2) Când statul român comunică persoanei a cărei extrădare este cerută hotărârea dată în lipsă împotriva sa, statul solicitant nu va considera această comunicare ca o notificare care atrage efecte față de procedura penală în acest stat.

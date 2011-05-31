@@ -1,0 +1,19 @@
+---
+articol: 19
+titlu: "Persoane exceptate de la extrădare"
+cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 19 - Persoane exceptate de la extrădare
+
+(1) Nu pot fi extrădați din România:
+
+a) cetățenii români, dacă nu sunt întrunite condițiile prevăzute la art. 20;
+
+b) persoanele cărora li s-a acordat dreptul de azil în România;
+
+c) persoanele străine care se bucură în România de imunitate de jurisdicție, în condițiile și în limitele stabilite prin convenții sau prin alte înțelegeri internaționale;
+
+d) persoanele străine citate din străînătate în vederea audierii ca părți, martori sau experți în fața unei autorități judiciare române solicitante, în limitele imunităților conferite prin convenție internațională.
+
+(2) Calitatea de cetățean român sau de refugiat politic în România se apreciază la data rămânerii definitive a hotărârii asupra extrădării. Dacă această calitate este recunoscută între data rămânerii definitive a hotărârii de extrădare și data convenită pentru predare, se va pronunța o nouă hotărâre în cauză.

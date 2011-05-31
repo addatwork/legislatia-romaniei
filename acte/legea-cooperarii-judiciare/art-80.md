@@ -1,9 +1,13 @@
 ---
 articol: 80
-titlu: "Cheltuieli"
-cale: ["Titlul III", "Capitolul I"]
+titlu: "Prescripția, amnistia și alte cauze care înlătură răspunderea penală sau consecințele condamnării"
+cale: ["Titlul II", "Capitolul IV"]
 ---
 
-# Articolul 80 - Cheltuieli
+# Articolul 80 - Prescripția, amnistia și alte cauze care înlătură răspunderea penală sau consecințele condamnării
 
-Cheltuielile ocazionate pe teritoriul statului român de executarea unui mandat european de arestare revin României. Celelalte cheltuieli rămân în sarcina statului emitent.
+(1) În ceea ce privește prescripția răspunderii penale și a executării pedepsei, sunt aplicabile numai dispozițiile din legislația statului solicitant.
+
+(2) Amnistia acordată de România nu împiedică extrădarea, cu excepția cazului în care fapta prevăzută de legea penală este de competența instanțelor române.
+
+(3) Absența unei plângeri prealabile sau a unei alte condiții necesare pentru punerea în mișcare a acțiunii penale, potrivit legii române, nu aduce atingere obligației de extrădare.

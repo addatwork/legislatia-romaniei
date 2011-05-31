@@ -1,9 +1,9 @@
 ---
 articol: 30
-titlu: "Pedeapsa cu suspendarea executării"
+titlu: "Lipsa plângerii prealabile"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 30 - Pedeapsa cu suspendarea executării
+# Articolul 30 - Lipsa plângerii prealabile
 
-Persoana condamnată la o pedeapsă privativă de libertate cu suspendarea condiționată a executării poate fi extradata în caz de suspendare parțială, dacă fracțiunea de pedeapsa rămasă de executat răspunde exigențelor de gravitate prevăzute la art. 28 și nu exista alte impedimente legale la extradare.
+Extrădarea nu se acordă în cazul în care, potrivit atât legislației române, cât și legislației statului solicitant, acțiunea penală poate fi angajată numai la plângerea prealabilă a persoanei vătămate, iar această persoană se opune extrădării.

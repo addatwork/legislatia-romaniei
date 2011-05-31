@@ -1,9 +1,9 @@
 ---
 articol: 64
-titlu: "Obligația de a solicita extrădarea"
-cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+titlu: "Competența"
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 64 - Obligația de a solicita extrădarea
+# Articolul 64 - Competența
 
-Extrădarea unei persoane împotriva căreia autoritățile judiciare române competente au emis un mandat de arestare preventivă sau un mandat de executare a pedepsei închisorii ori căreia i s-a aplicat o măsură de siguranță va fi solicitată statului străin pe teritoriul căreia aceasta a fost localizată în toate cazurile în care sunt întrunite condițiile prevăzute de prezenta lege.
+Competența de a întocmi și transmite cererile de extrădare în numele statului român revine Ministerului Justiției.

@@ -1,21 +1,11 @@
 ---
 articol: 23
-titlu: "Persoane exceptate de la extrădare"
+titlu: "Transferul procedurii penale în cazurile de refuz al extrădării"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 23 - Persoane exceptate de la extrădare
+# Articolul 23 - Transferul procedurii penale în cazurile de refuz al extrădării
 
-(1) Nu pot fi extrădați din România:
+(1) Refuzul extrădării propriului cetățean ori a refugiatului politic obligă statul român ca la cererea statului solicitant să supună cauza autorităților sale judiciare competente, astfel încât să se poată exercita urmărirea penală și judecata, dacă este cazul. În acest scop statul solicitant ar urma să transmită gratuit Ministerului Justiției din România dosarele, informațiile și obiectele privind infracțiunea. Statul solicitant va fi informat despre rezultatul cererii sale.
 
-a) cetățenii români, dacă nu sunt întrunite condițiile prevăzute la art. 24;
-
-b) persoanele cărora li s-a acordat dreptul de azil în România;
-
-c) persoanele străine care se bucură în România de imunitate de jurisdicție, în condițiile și în limitele stabilite prin convenții sau prin alte înțelegeri internaționale;
-
-d) persoanele străine citate din străînătate în vederea audierii ca părți, martori sau experți în fața unei autorități judiciare române solicitante, în limitele imunităților conferite prin convenție internațională.
-
-(2) Calitatea de cetățean român sau de refugiat politic în România se apreciază la data rămânerii definitive a hotărârii asupra extrădării. Dacă această calitate este recunoscută între data rămânerii definitive a hotărârii de extrădare și data convenită pentru predare, se va pronunța o nouă hotărâre în cauză.
-
-(3) Abrogat.
+(2) În cazul în care România optează pentru soluția refuzului extrădării unui cetățean străin, învinuit sau condamnat în alt stat pentru una din infracțiunile prevăzute la art. 96 alin. (1) sau pentru orice altă infracțiune pentru care legea statului solicitant prevede pedeapsa închisorii al cărei minim special este de cel puțin 5 ani, examinarea propriei competențe și exercitarea, dacă este cazul, a acțiunii penale se fac din oficiu, fără excepție și fără întârziere. Autoritățile române solicitate hotărăsc în aceleași condiții ca și pentru orice infracțiune cu caracter grav prevăzută și pedepsită de legea română.

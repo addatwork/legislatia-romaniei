@@ -1,15 +1,15 @@
 ---
 articol: 14
-titlu: "Transmiterea directă"
+titlu: "Limbile utilizate"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 14 - Transmiterea directă
+# Articolul 14 - Limbile utilizate
 
-(1) Cererile de asistență judiciară în materie penală pot fi transmise direct de autoritățile judiciare solicitante autorităților judiciare solicitate, în cazul în care instrumentul juridic internațional aplicabil în relația dintre statul solicitant și statul solicitat reglementează acest mod de transmitere.
+(1) Cererile prevăzute de titlurile II și IV-VII adresate României și actele anexe trebuie însoțite de o traducere în limba română sau în limba engleză ori franceză. În cazul în care documentele menționate sunt traduse într-o altă limbă decât limba română, autoritatea centrală competentă potrivit dispozițiilor art. 10 sau autoritatea judiciară competentă, în cazul transmiterii directe, ia măsuri pentru traducerea acestora în regim de urgență.
 
-(2) În afara cazurilor prevăzute la alin. (1), cererile de asistență judiciară în materie penală pot fi transmise direct de autoritățile judiciare solicitante autorităților judiciare solicitate în caz de urgență, însă o copie a acestora va fi transmisă simultan la Ministerul Justiției sau la Parchetul de pe lângă Înalta Curte de Casație și Justiție, după caz.
+(2) Cererile menționate la alin. (1), formulate de autoritățile române, și actele anexe vor fi însoțite de traduceri în una dintre limbile prevăzute în instrumentul juridic aplicabil în relația cu statul solicitat. Cererile formulate în temeiul curtoaziei internaționale și actele anexe se vor traduce în limba oficială a statului solicitat. Traducerea cererilor și a actelor anexe se realizează de autoritatea care are competența de a formula cererea.
 
-(3) Procedura prevăzută la alin. (1) și (2) va fi urmată și pentru transmiterea răspunsului la cererile urgente de asistență judiciară în materie penală.
+(3) Răspunsul la cererile adresate României va fi redactat în limba română, traducerea acestuia în limba oficială a statului solicitant sau în una dintre limbile engleză ori franceză fiind facultativă, cu excepția cazului în care prin instrumentul juridic internațional aplicabil se dispune altfel.
 
-(4) În cazul prevăzut la alin. (1) și (2) transmiterile directe se vor putea efectua prin intermediul Organizației Internaționale a Poliției Criminale (Interpol).
+(4) În cazul în care răspunsul la cererile formulate de autoritățile române nu este redactat în limba română sau însoțit de o traducere în limba română, autoritatea centrală competentă potrivit dispozițiilor art. 10 sau autoritatea judiciară competentă, în cazul transmiterii directe, ia măsuri pentru traducerea acestuia.

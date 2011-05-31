@@ -1,19 +1,27 @@
 ---
 articol: 38
-titlu: "Cererea de extrădare și actele anexe"
+titlu: "Examenul de regularitate internațională"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 38 - Cererea de extrădare și actele anexe
+# Articolul 38 - Examenul de regularitate internațională
 
-(1) Cererea de extrădare, formulată în scris de autoritatea competentă a statului solicitant, se adresează Ministerului Justiției. Dacă cererea se adresează pe cale diplomatică, ea se transmite neîntârziat Ministerului Justiției. O altă cale va putea fi convenită prin înțelegere directă între statul solicitant și statul român solicitat.
+(1) Examenul de regularitate internațională are ca scop verificarea conformității cererii de extrădare și a actelor anexate acesteia cu dispozițiile tratatelor internaționale aplicabile, inclusiv cu declarațiile formulate de România în baza dispozițiilor unor convenții multilaterale.
 
-(2) În sprijinul cererii se vor prezenta:
+(2) Ministerul Justiției, prin direcția de specialitate, efectuează, în termen de 3 zile lucrătoare de la data primirii cererii, examenul de regularitate internațională prevăzut la alin. (1), spre a constata dacă:
 
-a) în funcție de faza procesului penal, originalele sau copiile autentice ale hotărârii de condamnare definitive, cu mențiunea rămânerii definitive, deciziilor pronunțate ca urmare a exercitării căilor legale de atac, mandatului de executare a pedepsei închisorii, respectiv originalele sau copiile autentice ale mandatului de arestare preventivă, rechizitorului sau ale altor acte având putere egală. Autentificarea copiilor acestor acte se face gratuit de instanța sau parchetul competent, după caz;
+a) între România și statul solicitant există norme convenționale ori reciprocitate pentru extrădare;
 
-b) o expunere a faptelor pentru care se cere extrădarea. Data și locul săvârșirii lor, calificarea lor juridică și referirile la dispozițiile legale care le sunt aplicabile se vor indica în modul cel mai exact posibil;
+b) la cererea de extrădare sunt anexate actele prevăzute de tratatul internațional aplicabil;
 
-c) o copie a dispozițiilor legale aplicabile sau, dacă aceasta nu este cu putință, o declarație asupra dreptului aplicabil, precum și semnalmentele cele mai precise ale persoanei extrădabile și orice alte informații de natură să determine identitatea și naționalitatea acesteia;
+c) cererea și actele anexate acesteia sunt însoțite de traduceri, conform prevederilor art. 14;
 
-d) date privind durata pedepsei neexecutate, în cazul cererii de extrădare a unei persoane condamnate care a executat numai o parte din pedeapsă.
+d) există una dintre limitele acordării cooperării judiciare prevăzute la art. 3.
+
+(3) De asemenea, în cadrul examenului de regularitate internațională, Ministerul Justiției verifică existența reciprocității în privința extrădării propriilor cetățeni, în cazul în care se solicită extrădarea unui cetățean român.
+
+(4) În cazul în care constată neîndeplinirea condițiilor de regularitate internațională menționate la alin. (2) lit. a) și b) și la alin. (3), precum și în cazul în care se constată existența situației prevăzute la alin. (2) lit. d), Ministerul Justiției restituie cererea și actele anexe, explicând motivele.
+
+În situația în care cererea de extrădare și documentele anexe nu sunt însoțite de traduceri în limba română, urmează ca parchetul competent să ia măsuri pentru efectuarea unei traduceri cât mai urgente.
+
+(5) În cazul cererilor de arestare provizorie în vederea extrădării, examenul de regularitate internațională se efectuează în termen de 24 de ore de la primirea cererii.

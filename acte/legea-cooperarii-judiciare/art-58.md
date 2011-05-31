@@ -1,13 +1,15 @@
 ---
 articol: 58
-titlu: "Predarea extrădatului"
+titlu: "Predarea amânată"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
-# Articolul 58 - Predarea extrădatului
+# Articolul 58 - Predarea amânată
 
-(1) Este considerat bază legală necesară și suficientă pentru predarea extrădatului un extras al hotărârii judecătorești rămase definitive, prin care se dispune extrădarea.
+(1) Existența unui proces penal în fața autorităților judiciare române împotriva persoanei extrădabile sau faptul că persoana extrădabilă se află în executarea unei pedepse privative de libertate nu împiedică extrădarea.
 
-(2) Ministerul Justiției informează de îndată Ministerul Administrației și Internelor, care stabilește locul și data predării și asigura predarea sub escorta a persoanei extradate.
+(2) În cazurile prevăzute la alin. (1), predarea extrădatului poate fi amânată. În caz de amânare, extrădarea poate deveni efectivă numai după ce procesul penal a luat sfârșit, iar în caz de condamnare la o pedeapsă privativă de libertate, numai după ce aceasta a fost executată sau considerată ca executată.
 
-(3) Data predării este fixată în termen de 15 zile începând de la data la care hotărârea de extradare a devenit definitivă.
+(3) Predarea extrădatului poate fi amânată și atunci când se constată, pe baza unei expertize medicale, că acesta suferă de o boală care i-ar putea pune viața în pericol.
+
+(4) În cazul amânării predării persoanei a cărei extrădare a fost aprobată, instanța emite un mandat de arestare provizorie în vederea extrădării. În cazul în care persoana extrădată se află, la momentul admiterii cererii de extrădare, sub puterea unui mandat de arestare preventivă sau de executare a pedepsei închisorii emis de autoritățile judiciare române, mandatul de arestare provizorie în vederea extrădării intră în vigoare de la data încetării motivelor care au justificat amânarea.

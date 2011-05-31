@@ -1,17 +1,15 @@
 ---
 articol: 10
-titlu: "Non bis in idem"
-cale: ["Titlul I", "Capitolul I"]
+titlu: "Autoritățile centrale române"
+cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 10 - Non bis in idem
+# Articolul 10 - Autoritățile centrale române
 
-(1) Cooperarea judiciară internațională nu este admisibilă dacă în România sau în orice alt stat s-a desfășurat un proces penal pentru aceeași faptă și dacă:
+Cererile formulate în domeniile reglementate de titlurile II și IV-VII din prezenta lege se transmit prin intermediul următoarelor autorități centrale:
 
-a) printr-o hotărâre definitivă s-a dispus achitarea sau încetarea procesului penal;
+a) Ministerul Justiției, dacă au ca obiect extrădarea și transferarea persoanelor condamnate sau dacă se referă la activitatea de judecată ori la faza executării hotărârilor penale;
 
-b) pedeapsa aplicată în cauză, printr-o hotărâre definitivă de condamnare, a fost executată sau a format obiectul unei grațieri sau amnistii, în totalitatea ei ori asupra părții neexecutate.
+b) Parchetul de pe lângă Înalta Curte de Casație și Justiție, dacă se referă la activități din faza de cercetare și urmărire penală;
 
-(2) Dispozițiile alin. (1) nu se aplică dacă asistența este solicitată în scopul revizuirii hotărârii definitive, pentru unul din motivele care justifică promovarea uneia din căile extraordinare de atac prevăzute de Codul de procedură penală al României.
-
-(3) Dispozițiile alin. (1) nu se aplică în cazul în care un tratat internațional la care România este parte conține dispoziții mai favorabile sub aspectul principiului non bis in idem.
+c) Ministerul Administrației și Internelor, dacă se referă la cazierul judiciar.

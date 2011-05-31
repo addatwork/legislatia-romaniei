@@ -1,15 +1,21 @@
 ---
 articol: 60
-titlu: "Predarea amânată"
+titlu: "Tranzitul"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
-# Articolul 60 - Predarea amânată
+# Articolul 60 - Tranzitul
 
-(1) Existența unui proces penal în fața autorităților judiciare române împotriva persoanei extrădabile sau faptul că persoana extrădabilă se află în executarea unei pedepse privative de libertate nu împiedică extrădarea.
+(1) Tranzitul pe teritoriul României al unui extrădat care nu este cetățean român poate fi acordat cu condiția ca motive de ordine publică să nu se opună și să fie vorba despre o infracțiune care permite extrădarea, conform legii române.
 
-(2) În cazurile prevăzute la alin. (1), predarea extrădatului poate fi amânată. În caz de amânare, extrădarea poate deveni efectivă numai după ce procesul penal a luat sfârșit, iar în caz de condamnare la o pedeapsă privativă de libertate, numai după ce aceasta a fost executată sau considerată ca executată.
+(2) Dacă persoana extrădată are cetățenia română, tranzitul nu este acordat decât în situațiile în care se poate aproba extrădarea cetățenilor români.
 
-(3) Predarea extrădatului poate fi amânată și atunci când se constată, pe baza unei expertize medicale, că acesta suferă de o boală care i-ar putea pune viața în pericol.
+(3) Tranzitul este acordat la cererea statului interesat, formulată și transmisă pe calea prevăzută la art. 36 alin. (1), la care se anexează cel puțin mandatul de arestare preventivă sau mandatul de executare a pedepsei închisorii care a justificat acordarea extrădării.
 
-(4) În cazul amânării predării persoanei a cărei extrădare a fost aprobată, instanța emite un mandat de arestare provizorie în vederea extrădării. În cazul în care persoana extrădată se află, la momentul admiterii cererii de extrădare, sub puterea unui mandat de arestare preventivă sau de executare a pedepsei închisorii emis de autoritățile judiciare române, mandatul de arestare provizorie în vederea extrădării intră în vigoare de la data încetării motivelor care au justificat amânarea.
+(4) Hotărârea asupra tranzitului este luată de Ministerul Justiției.
+
+(5) Ministerul Justiției comunică de îndată hotărârea luată autorității competente a statului solicitant și Ministerului Administrației și Internelor.
+
+(6) În cazul tranzitului aerian, atunci când nu este prevăzută o aterizare pe teritoriul statului român, este suficientă o notificare transmisă de autoritatea competentă a statului solicitant Ministerului Justiției al României. În caz de aterizare forțată, această notificare va produce efectele cererii de arestare provizorie în vederea extrădării, iar statul solicitant va adresa de îndată o cerere formală de tranzit. Dispozițiile alin. (3) se aplică în mod corespunzător.
+
+(7) Extrădatul în tranzit rămâne în stare de arestare provizorie pe perioada șederii sale pe teritoriul român.

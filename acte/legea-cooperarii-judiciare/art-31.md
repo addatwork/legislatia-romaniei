@@ -1,9 +1,9 @@
 ---
 articol: 31
-titlu: "Infracțiunile comise într-un stat terț"
+titlu: "Dreptul la apărare"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 31 - Infracțiunile comise într-un stat terț
+# Articolul 31 - Dreptul la apărare
 
-În cazul infracțiunilor comise pe teritoriul unui alt stat decât statul solicitant, extrădarea poate fi acordată atunci când legea română conferă competența de urmărire și judecată autorităților judiciare române pentru infracțiuni de același fel, săvârșite în afara teritoriului statului român, sau atunci când statul solicitant face dovada că statul terț pe teritoriul căruia s-a săvârșit infracțiunea nu va cere extrădarea pentru fapta respectivă.
+România nu va acorda extrădarea în cazurile în care persoana extrădabilă ar fi judecată în statul solicitant de un tribunal care nu asigură garanțiile fundamentale de procedură și de protecție a drepturilor la apărare sau de un tribunal național instituit anume pentru cazul respectiv, ori dacă extrădarea este cerută în vederea executării unei pedepse pronunțate de acel tribunal.

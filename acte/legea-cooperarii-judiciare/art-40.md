@@ -1,25 +1,9 @@
 ---
 articol: 40
-titlu: "Examenul de regularitate internațională"
+titlu: "Sesizarea procurorului competent"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 40 - Examenul de regularitate internațională
+# Articolul 40 - Sesizarea procurorului competent
 
-(1) Examenul de regularitate internațională are ca scop verificarea conformității cererii de extrădare și a actelor anexate acesteia cu dispozițiile tratatelor internaționale aplicabile, inclusiv cu declarațiile formulate de România în baza dispozițiilor unor convenții multilaterale.
-
-(2) Ministerul Justiției, prin direcția de specialitate, efectuează, în termen de 3 zile lucrătoare de la data primirii cererii, examenul de regularitate internațională prevăzut la alin. (1), spre a constata dacă:
-
-a) între România și statul solicitant există norme convenționale ori reciprocitate pentru extrădare;
-
-b) la cererea de extrădare sunt anexate actele prevăzute de tratatul internațional aplicabil;
-
-c) cererea și actele anexate acesteia sunt însoțite de traduceri, conform prevederilor art. 17;
-
-d) există una dintre limitele acordării cooperării judiciare prevăzute la art. 3.
-
-(3) De asemenea, în cadrul examenului de regularitate internațională, Ministerul Justiției verifică existența reciprocității în privința extrădării propriilor cetățeni, în cazul în care se solicită extrădarea unui cetățean român.
-
-(4) În cazul în care constată neîndeplinirea condițiilor de regularitate internațională menționate la alin. (2) lit. a) și b) și la alin. (3), precum și în cazul în care se constată existența situației prevăzute la alin. (2) lit. d), Ministerul Justiției restituie cererea și actele anexe, explicând motivele. În situația în care cererea de extrădare și documentele anexe nu sunt însoțite de traduceri în limba română, urmează ca parchetul competent să ia măsuri pentru efectuarea unei traduceri cât mai urgente.
-
-(5) În cazul cererilor de arestare provizorie în vederea extrădării, examenul de regularitate internațională se efectuează în termen de 24 de ore de la primirea cererii.
+Cu excepția cazurilor de restituire prevăzute la art. 38 alin. (4), cererea de extrădare și actele anexe se transmit de Ministerul Justiției, în cel mult 48 de ore, procurorului general al parchetului de pe lângă curtea de apel în a cărui circumscripție a fost localizată persoana extrădabilă sau, în cazul în care nu se cunoaște locul unde se află persoana, procurorului general al Parchetului de pe lângă Curtea de Apel București.

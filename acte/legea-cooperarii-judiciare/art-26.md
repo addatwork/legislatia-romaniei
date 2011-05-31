@@ -1,13 +1,9 @@
 ---
 articol: 26
-titlu: "Dubla incriminare"
+titlu: "Gravitatea pedepsei"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 26 - Dubla incriminare
+# Articolul 26 - Gravitatea pedepsei
 
-(1) Extrădarea poate fi admisă numai dacă fapta pentru care este învinuită sau a fost condamnată persoana a cărei extrădare se solicită este prevăzută ca infracțiune atât de legea statului solicitant, cât și de legea română.
-
-(2) Prin derogare de la dispozițiile alin. (1), extrădarea poate fi acordată și dacă fapta respectivă nu este prevăzută de legea română, dacă pentru această faptă este exclusă cerința dublei incriminări printr-o convenție internațională la care România este parte.
-
-(3) Diferențele existente între calificarea juridică și denumirea dată aceleiași infracțiuni de legile celor două state nu prezintă relevanță, dacă prin convenție internațională sau, în lipsa acesteia, prin declarație de reciprocitate nu se prevede altfel.
+Extrădarea este acordată de România, în vederea urmăririi penale sau a judecății, pentru fapte a căror săvârșire atrage potrivit legislației statului solicitant și legii române o pedeapsă privativă de libertate de cel puțin un an, iar în vederea executării unei pedepse, numai dacă aceasta este de cel puțin 4 luni.

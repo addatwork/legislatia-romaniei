@@ -1,11 +1,11 @@
 ---
 articol: 63
-titlu: "Reextrădarea către un stat terț"
-cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
+titlu: "Cadrul juridic"
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
 ---
 
-# Articolul 63 - Reextrădarea către un stat terț
+# Articolul 63 - Cadrul juridic
 
-(1) În afara cazului prevăzut la art. 11 alin. (1) lit. b), consimțământul statului român este necesar pentru a ingadui statului solicitant să predea unui alt stat persoana care i-a fost predata și care ar fi cautata de către statul terț pentru infracțiuni anterioare predării. Statul român va putea cere prezentarea actelor prevăzute la art. 38 alin. (2).
+(1) Dispozițiile secțiunii 1 a cap. I din prezentul titlu se aplică în mod corespunzător în cazul în care România are calitatea de stat solicitant.
 
-(2) Dispozițiile art. 54 și art. 55 se aplică în mod corespunzător.
+(2) În afara condiției privind gravitatea pedepsei prevăzute la art. 26, o condiție suplimentară pentru ca România să poată solicita extrădarea unei persoane, în vederea efectuării urmăririi penale, este ca împotriva acelei persoane să fie pusă în mișcare acțiunea penală, în condițiile prevăzute în Codul de procedură penală.

@@ -1,15 +1,11 @@
 ---
 articol: 61
-titlu: "Predarea temporară sau sub condiție"
+titlu: "Reextrădarea către un stat terț"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
-# Articolul 61 - Predarea temporară sau sub condiție
+# Articolul 61 - Reextrădarea către un stat terț
 
-(1) În cazul prevăzut la alin. (1) al art. 60, persoana extradata poate fi predata temporar, în cazul în care statul solicitant face dovada ca amânarea predării ar provoca un prejudiciu grav, cum ar fi împlinirea prescripției, cu condiția ca aceasta predare sa nu dauneze desfășurării procesului penal în curs în România și ca statul solicitant să dea asigurări ca, o dată îndeplinite actele procesuale pentru care a fost acordată extrădarea, va retrimite extradatul.
+(1) În afara cazului prevăzut la art. 74 alin. (1) lit. b), consimțământul statului român este necesar pentru a îngădui statului solicitant să predea unui alt stat persoana care i-a fost predată și care ar fi căutată de către statul terț pentru infracțiuni anterioare predării. Statul român va putea cere prezentarea actelor prevăzute la art. 36 alin. (2).
 
-(2) La cererea statului solicitant, transmisă pe una din căile prevăzute de prezenta lege, predarea temporară se aprobă prin încheiere dată în camera de consiliu, de către președintele secției penale a curții de apel care a judecat, în primă instanță, cererea de extrădare.
-
-(3) În vederea soluționării cererii, instanța va analiza îndeplinirea criteriilor prevăzute la alin. (1), solicitând și avizul autorității judiciare pe rolul căreia se află cauza ori, după caz, al instanței de executare.
-
-(4) Dacă persoana predată temporar se află în executarea unei pedepse sau a unei măsuri de siguranță, executarea acesteia se consideră suspendată de la data când persoana a fost predată autorităților competente ale statului solicitant și până la data când este retrimisă autorităților române.
+(2) Dispozițiile art. 52 și 53 se aplică în mod corespunzător.

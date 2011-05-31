@@ -1,9 +1,9 @@
 ---
 articol: 28
-titlu: "Gravitatea pedepsei"
+titlu: "Pedeapsa cu suspendarea executării"
 cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 28 - Gravitatea pedepsei
+# Articolul 28 - Pedeapsa cu suspendarea executării
 
-Extrădarea este acordată de România, în vederea urmăririi penale sau a judecății, pentru fapte a căror săvârșire atrage potrivit legislației statului solicitant și legii române o pedeapsă privativă de libertate de cel puțin un an, iar în vederea executării unei pedepse, numai dacă aceasta este de cel puțin 4 luni.
+Persoana condamnată la o pedeapsă privativă de libertate cu suspendarea condiționată a executării poate fi extrădată în caz de suspendare parțială, dacă fracțiunea de pedeapsă rămasă de executat răspunde exigențelor de gravitate prevăzute la art. 26 și nu există alte impedimente legale la extrădare.

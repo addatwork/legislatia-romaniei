@@ -1,21 +1,9 @@
 ---
 articol: 62
-titlu: "Tranzitul"
-cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
+titlu: "Obligația de a solicita extrădarea"
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
 ---
 
-# Articolul 62 - Tranzitul
+# Articolul 62 - Obligația de a solicita extrădarea
 
-(1) Tranzitul pe teritoriul României al unui extrădat care nu este cetățean român poate fi acordat cu condiția ca motive de ordine publică să nu se opună și să fie vorba despre o infracțiune care permite extrădarea, conform legii române.
-
-(2) Dacă persoana extrădată are cetățenia română, tranzitul nu este acordat decât în situațiile în care se poate aproba extrădarea cetățenilor români.
-
-(3) Tranzitul este acordat la cererea statului interesat, formulată și transmisă pe calea prevăzută la art. 38 alin. (1), la care se anexează cel puțin mandatul de arestare preventivă sau mandatul de executare a pedepsei închisorii care a justificat acordarea extradarii.
-
-(4) Hotărârea asupra tranzitului este luată de Ministerul Justiției.
-
-(5) Ministerul Justiției comunică de îndată hotărârea luată autorității competente a statului solicitant și Ministerului Administrației și Internelor.
-
-(6) În cazul tranzitului aerian, atunci când nu este prevăzută o aterizare pe teritoriul statului român, este suficientă o notificare transmisă de autoritatea competentă a statului solicitant Ministerului Justiției al României. În caz de aterizare forțată, această notificare va produce efectele cererii de arestare provizorie în vederea extrădării, iar statul solicitant va adresa de îndată o cerere formală de tranzit. Dispozițiile alin. (3) se aplică în mod corespunzător.
-
-(7) Extrădatul în tranzit rămâne în stare de arestare provizorie pe perioada șederii sale pe teritoriul român.
+Extrădarea unei persoane împotriva căreia autoritățile judiciare române competente au emis un mandat de arestare preventivă sau un mandat de executare a pedepsei închisorii ori căreia i s-a aplicat o măsură de siguranță va fi solicitată statului străin pe teritoriul căreia aceasta a fost localizată în toate cazurile în care sunt întrunite condițiile prevăzute de prezenta lege.

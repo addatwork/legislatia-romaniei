@@ -1,11 +1,11 @@
 ---
 articol: 84
-titlu: "Transferul temporar și audierea persoanei solicitate în timpul executării mandatului european de arestare"
-cale: ["Titlul III", "Capitolul II"]
+titlu: "Definiția mandatului european de arestare"
+cale: ["Titlul III", "Capitolul I"]
 ---
 
-# Articolul 84 - Transferul temporar și audierea persoanei solicitate în timpul executării mandatului european de arestare
+# Articolul 84 - Definiția mandatului european de arestare
 
-(1) Atunci când s-a emis un mandat european în situația prevăzută la art. 81 alin. (1) lit. a), autoritatea judiciară emitentă română va putea solicita autorității judiciare de executare, înainte ca aceasta să se fi pronunțat asupra predării definitive, predarea temporară în România a persoanei urmărite, în vederea ascultării sale, sau va putea solicita să fie autorizată luarea declarației acestei persoane pe teritoriul statului de executare a mandatului.
+(1) Mandatul european de arestare este o decizie judiciară prin care o autoritate judiciară competentă a unui stat membru al Uniunii Europene solicită arestarea și predarea de către un alt stat membru a unei persoane, în scopul efectuării urmăririi penale, judecății sau executării unei pedepse ori a unei măsuri de siguranță privative de libertate.
 
-(2) Dacă autoritatea judiciară de executare, după ce a aprobat predarea persoanei urmărite, dispune suspendarea predării până la terminarea unui proces în curs sau până la executarea pedepsei aplicate în statul de executare a mandatului pentru o faptă diferită de cea care face obiectul mandatului european, autoritatea judiciară română emitentă va putea solicita predarea temporară a persoanei în vederea ascultării sale sau a judecății.
+(2) Mandatul european de arestare se execută pe baza principiului recunoașterii și încrederii reciproce, în conformitate cu dispozițiile Deciziei-cadru a Consiliului nr. 2002/584/JAI din 13 iunie 2002, publicată în Jurnalul Oficial al Comunităților Europene nr. L 190/1 din 18 iulie 2002.

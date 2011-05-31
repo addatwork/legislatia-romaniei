@@ -1,11 +1,19 @@
 ---
 articol: 53
-titlu: "Informații suplimentare"
+titlu: "Judecarea recursului și comunicarea hotărârii"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 53 - Informații suplimentare
+# Articolul 53 - Judecarea recursului și comunicarea hotărârii
 
-(1) Dacă informațiile comunicate de statul solicitant se dovedesc insuficiente pentru a permite statului român sa pronunțe o hotărâre în aplicarea prezentei legi, instanța competența va solicita complinirea informațiilor necesare. În acest scop, va fixa un termen de 2 luni.
+(1) După motivarea sentinței curții de apel, dosarul cauzei se înaintează, de îndată, Secției penale a Înaltei Curți de Casație și Justiție.
 
-(2) Transmiterea solicitării privind informațiile suplimentare, precum și a răspunsului se realizează pe una din căile prevăzute la art. 38.
+(2) Președintele Secției penale a Înaltei Curți de Casație și Justiție, primind dosarul, fixează termen de judecată independent de înscrierea pe rol a altor cauze, cu prioritate.
+
+(3) Judecarea recursului se face într-un termen de cel mult 10 zile, de un complet format din 3 judecători.
+
+(4) În scopul soluționării recursului, președintele completului poate desemna pe unul din judecători sau pe un magistrat asistent să facă un raport scris.
+
+(5) Dosarul cauzei se restituie curții de apel în cel mult 3 zile de la soluționarea recursului.
+
+(6) Hotărârea definitivă asupra extrădării se comunică procurorului general al parchetului de pe lângă curtea de apel care a judecat cauza în primă instanță și direcției de specialitate din Ministerul Justiției.

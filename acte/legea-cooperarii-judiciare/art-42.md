@@ -1,9 +1,15 @@
 ---
 articol: 42
-titlu: "Sesizarea procurorului competent"
+titlu: "Procedura judiciară și reguli speciale de competență"
 cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 ---
 
-# Articolul 42 - Sesizarea procurorului competent
+# Articolul 42 - Procedura judiciară și reguli speciale de competență
 
-Cu excepția cazurilor de restituire prevăzute la art. 39 alin. (2), cererea de extradare și actele anexe se transmit de Ministerul Justiției, în cel mult 48 de ore, procurorului general al parchetului de pe lângă curtea de apel în a cărei circumscripție domiciliază ori a fost semnalata prezenta persoanei extradabile sau, în cazul când nu se cunoaște locul unde se afla persoana, procurorului general al Parchetului de pe lângă Curtea de Apel București.
+(1) Procedura judiciară de extrădare este de competența curții de apel în a cărei circumscripție a fost localizată persoana extrădabilă și a parchetului de pe lângă aceasta.
+
+(2) Cererea de arestare provizorie în vederea extrădării și cererea de extrădare se soluționează de un complet format dintr-un judecător al secției penale a curții de apel competente.
+
+(3) Hotărârea pronunțată asupra cererii de extrădare este supusă recursului, în condițiile prevăzute la art. 52 alin. (8) și art. 53.
+
+(4) Normele de procedură penală privind urmărirea, judecata și punerea în executare sunt aplicabile și în procedura de extrădare, în măsura în care prin prezenta lege nu se dispune altfel.

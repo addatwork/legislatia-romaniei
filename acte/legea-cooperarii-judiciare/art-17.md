@@ -1,15 +1,17 @@
 ---
 articol: 17
-titlu: "Limbile utilizate"
+titlu: "Remiterea de obiecte și bunuri"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 17 - Limbile utilizate
+# Articolul 17 - Remiterea de obiecte și bunuri
 
-(1) Cererile prevăzute de titlurile II și IV-VII adresate României și actele anexe trebuie însoțite de o traducere în limba română sau în limba engleza ori franceza. În cazul în care documentele menționate sunt traduse într-o altă limba decât limba română, autoritatea centrală competența potrivit dispozițiilor art. 13 sau autoritatea judiciară competența, în cazul transmiterii directe, ia măsuri pentru traducerea acestora în regim de urgență.
+(1) În cazul în care cererea are ca obiect sau implică remiterea de obiecte sau de alte bunuri, acestea pot fi predate atunci când nu sunt indispensabile dovedirii unei fapte penale a cărei urmărire și judecată ține de competența autorităților judiciare române.
 
-(2) Cererile menționate la alin. (1), formulate de autoritățile române, și actele anexe vor fi însoțite de traduceri în una dintre limbile prevăzute în instrumentul juridic aplicabil în relația cu statul solicitat. Cererile formulate în temeiul curtoaziei internaționale și actele anexe se vor traduce în limba oficială a statului solicitat. Traducerea cererilor și a actelor anexe se realizează de autoritatea care are competența de a formula cererea.
+(2) Remiterea obiectelor și a altor bunuri poate fi amânată sau efectuată sub condiția restituirii.
 
-(3) Răspunsul la cererile adresate României va fi redactat în limba română, traducerea acestuia în limba oficială a statului solicitant sau în una dintre limbile engleză ori franceză fiind facultativă, cu excepția cazului în care prin instrumentul juridic internațional aplicabil se dispune altfel.
+(3) Dispozițiile alin. (1) și (2) nu aduc atingere drepturilor terților de bună-credință și drepturilor statului român atunci când aceste obiecte și bunuri pot reveni acestuia.
 
-(4) În cazul în care răspunsul la cererile formulate de autoritățile române nu este redactat în limba română sau însoțit de o traducere în limba română, autoritatea centrală competența potrivit dispozițiilor art. 13 sau autoritatea judiciară competența, în cazul transmiterii directe, ia măsuri pentru traducerea acestuia.
+(4) Obiectele și bunurile nu vor fi predate decât în temeiul unei hotărâri definitive pronunțate în acest sens de autoritatea judiciară competentă.
+
+(5) În cazul cererilor de extrădare, predarea obiectelor și a bunurilor prevăzute la alin. (1) se poate efectua chiar dacă nu se acordă extrădarea, în special din cauza fugii sau decesului persoanei extrădabile.

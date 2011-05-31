@@ -1,35 +1,35 @@
 ---
 articol: 88
-titlu: "Motive de refuz al executării"
-cale: ["Titlul III", "Capitolul III"]
+titlu: "Procedura de emitere a mandatului european de arestare"
+cale: ["Titlul III", "Capitolul II"]
 ---
 
-# Articolul 88 - Motive de refuz al executării
+# Articolul 88 - Procedura de emitere a mandatului european de arestare
 
-(1) Autoritatea judiciară română de executare refuză executarea mandatului european de arestare în următoarele cazuri:
+(1) În situația prevăzută la art. 65 alin. (1), se emite un mandat european de arestare ori de câte ori nu a intervenit, potrivit legii române, prescripția răspunderii penale sau a executării pedepsei ori amnistia sau grațierea, și este îndeplinită, după caz, una dintre următoarele condiții:
 
-a) când, din informațiile de care dispune, reiese că persoana urmărită a fost judecată definitiv pentru aceleași fapte de către un stat membru, altul decât statul emitent, cu condiția ca, în cazul condamnării, sancțiunea să fi fost executată ori să fie în acel moment în curs de executare sau executarea să fie prescrisă, pedeapsa să fi fost grațiată ori infracțiunea să fi fost amnistiată sau să fi intervenit o altă cauză care împiedică executarea, potrivit legii statului de condamnare;
+a) pedeapsa prevăzută de lege este de cel puțin un an, dacă arestarea și predarea se solicită în vederea exercitării urmăririi penale ori a judecății;
 
-b) când infracțiunea pe care se bazează mandatul european de arestare este acoperită de amnistie în România, dacă autoritățile române au, potrivit legii române, competența de a urmări acea infracțiune;
+b) pedeapsa sau măsura de siguranță privativă de libertate aplicată este de cel puțin 4 luni, dacă arestarea și predarea se solicită în vederea executării pedepsei sau a măsurii de siguranță privative de libertate.
 
-c) când persoana care este supusă mandatului european de arestare nu răspunde penal, datorită vârstei sale, pentru faptele pe care se bazează mandatul de arestare în conformitate cu legea română.
+(2) Mandatul european de arestare este emis, în faza de urmărire penală, de către judecătorul delegat de președintele instanței căreia i-ar reveni competența să judece cauza în fond, iar în faza de judecată și de executare, de către judecătorul delegat de președintele primei instanțe ori de cel al instanței de executare, în următoarele situații:
 
-(2) Autoritatea judiciară română de executare poate refuza executarea mandatului european de arestare în următoarele cazuri:
+a) la sesizarea procurorului care efectuează sau supraveghează urmărirea penală a persoanei solicitate, dacă arestarea și predarea se solicită în vederea efectuării urmăririi penale;
 
-a) în situația prevăzută la art. 85 alin. (2) din prezenta lege; în mod excepțional, în materie de taxe și impozite, de vama și de schimb valutar, executarea mandatului european nu va putea fi refuzata pentru motivul ca legislația română nu impune același tip de taxe sau de impozite sau nu conține același tip de reglementări în materie de taxe și impozite, de vama și de schimb valutar ca legislația statului membru emitent;
+b) la sesizarea instanței care a dispus asupra luării măsurii arestării preventive a inculpatului ori care a hotărât cu privire la măsurile de siguranță, după caz, sau a organului la care se află spre executare mandatul, dacă arestarea și predarea se solicită în vederea judecății ori executării pedepsei închisorii sau a unei măsuri de siguranță privative de libertate.
 
-b) când persoana care face obiectul mandatului european de arestare este supusă unei proceduri penale în România pentru aceeași faptă care a motivat mandatul european de arestare;
+(3) Judecătorul competent verifică îndeplinirea condițiilor prevăzute la alin. (1) și procedează, după caz, astfel:
 
-c) când împotriva persoanei care face obiectul mandatului european s-a pronunțat în alt stat membru al Uniunii Europene o hotărâre definitivă pentru aceleași fapte;
+a) emite mandatul european de arestare și supraveghează luarea măsurilor pentru transmiterea acestuia, potrivit dispozițiilor art. 89 și 90; în cazul în care persoana este localizată pe teritoriul unui stat membru al Uniunii Europene, dispune traducerea mandatului european de arestare, în termen de 24 de ore, potrivit alin. (6);
 
-c^1) când mandatul european de arestare a fost emis în scopul executării unei pedepse, dacă persoana solicitată este cetățean român și instanța română competența dispune executarea pedepsei în România, potrivit legii române.
+b) constată, prin încheiere motivată, că nu sunt îndeplinite condițiile prevăzute la alin. (1) pentru a emite un mandat european de arestare. Încheierea poate fi atacată cu recurs de procuror, în termen de 3 zile de la comunicare. Recursul se judecă de instanța superioară, în termen de 3 zile de la înregistrarea cauzei, iar în caz de admitere a acestuia, prima instanță este obligată să emită un mandat european de arestare.
 
-d) când persoana care face obiectul mandatului european a fost judecată definitiv pentru aceleași fapte într-un alt stat terț care nu este membru al Uniunii Europene, cu condiția ca, în caz de condamnare, sancțiunea să fi fost executată sau să fie în acel moment în curs de executare sau executarea să fie prescrisă, ori infracțiunea să fi fost amnistiată sau pedeapsa să fi fost grațiată potrivit legii statului de condamnare;
+(4) În cazul prevăzut la alin. (3) lit. a), judecătorul competent informează procurorul care efectuează sau supraveghează urmărirea penală ori instanța pe rolul căreia se află cauza penală despre emiterea mandatului european de arestare, iar în cazul prevăzut la alin. (3) lit. b) comunică încheierea procurorului care efectuează sau supraveghează urmărirea penală ori procurorului de pe lângă instanța de executare.
 
-e) când mandatul european de arestare se referă la infracțiuni care, potrivit legii române, sunt comise pe teritoriul României;
+(5) În cazul emiterii unui mandat european de arestare, judecătorul poate solicita autorității judiciare de executare remiterea bunurilor care constituie mijloace materiale de probă.
 
-f) când mandatul european cuprinde infracțiuni care au fost comise în afara teritoriului statului emitent și legea română nu permite urmărirea acestor fapte atunci când s-au comis în afara teritoriului român;
+(6) În situația prevăzută la art. 90 alin. (2), mandatul european de arestare în limba română se transmite Centrului de Cooperare Polițienească Internațională din cadrul Inspectoratului General al Poliției Române, în vederea difuzării pe canale specifice. Acesta va fi tradus, prin grija instanței emitente, în limba impusă de statul membru de executare, după ce se confirmă localizarea persoanei solicitate pe teritoriul unui anumit stat membru al Uniunii Europene. În cazul în care în circumscripția instanței emitente nu există un traducător autorizat pentru limba străină în care este necesară traducerea, autoritatea judiciară emitentă solicită sprijinul Ministerului Justiției, urmând ca traducerea să se efectueze prin grija acestuia.
 
-g) când, conform legislației române, răspunderea pentru infracțiunea pe care se întemeiază mandatul european de arestare ori executarea pedepsei aplicate s-au prescris, dacă faptele ar fi fost de competența autorităților române;
+(7) Pentru evidența activității instanței, se întocmește și se păstrează Registrul de evidență a mandatelor europene de arestare. În acest registru se fac următoarele mențiuni: numărul curent; numele, prenumele și cetățenia persoanei solicitate; numărul și data adresei parchetului ori a instanței pe rolul căreia se află cauza penală; numărul dosarului instanței de executare; data emiterii mandatului european de arestare; data transmiterii mandatului european de arestare; informații asupra executării mandatului european de arestare; motivele neexecutării mandatului european de arestare; data predării persoanei solicitate; data retragerii mandatului european de arestare. Registrul nu este destinat publicității.
 
-h) când autoritatea judiciară română competența a decis fie să nu urmareasca, fie să înceteze urmărirea persoanei solicitate pentru infracțiunea pe care se bazează mandatul de arestare european.
+(8) Procedura prevăzută în prezentul articol are caracter confidențial până la arestarea persoanei solicitate în statul membru de executare.

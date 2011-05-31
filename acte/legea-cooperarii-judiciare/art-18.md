@@ -1,11 +1,9 @@
 ---
 articol: 18
-titlu: "Computarea arestării"
-cale: ["Titlul I", "Capitolul II"]
+titlu: "Persoane supuse extrădării"
+cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 18 - Computarea arestării
+# Articolul 18 - Persoane supuse extrădării
 
-(1) Durata arestului efectuat în străinătate în îndeplinirea unei cereri formulate de autoritățile române în temeiul prezentei legi este luată în calcul în cadrul procedurii penale române și se compută din durata pedepsei aplicate de instanțele române.
-
-(2) Autoritățile române solicitate sunt obligate să comunice autorităților competente ale statului solicitant informațiile necesare computării duratei arestului executat în România, în baza unei cereri adresate autorităților judiciare române.
+Pot fi extrădate din România, în condițiile prezentei legi, la cererea unui stat străin, persoanele aflate pe teritoriul său care sunt urmărite penal sau sunt trimise în judecată pentru săvârșirea unei infracțiuni ori sunt căutate în vederea executării unei pedepse sau a unei măsuri de siguranță în statul solicitant.

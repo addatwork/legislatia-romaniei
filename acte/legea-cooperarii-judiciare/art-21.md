@@ -1,17 +1,37 @@
 ---
 articol: 21
-titlu: "Remiterea de obiecte și bunuri"
-cale: ["Titlul I", "Capitolul II"]
+titlu: "Motive obligatorii de refuz al extrădării"
+cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 ---
 
-# Articolul 21 - Remiterea de obiecte și bunuri
+# Articolul 21 - Motive obligatorii de refuz al extrădării
 
-(1) În cazul în care cererea are ca obiect sau implică remiterea de obiecte sau de alte bunuri, acestea pot fi predate atunci când nu sunt indispensabile dovedirii unei fapte penale a cărei urmărire și judecată ține de competența autorităților judiciare române.
+(1) Extrădarea va fi refuzată dacă:
 
-(2) Remiterea obiectelor și a altor bunuri poate fi amânată sau efectuată sub condiția restituirii.
+a) nu a fost respectat dreptul la un proces echitabil în sensul Convenției europene pentru apărarea drepturilor omului și a libertăților fundamentale, încheiată la Roma la 4 noiembrie 1950, sau al oricărui alt instrument internațional pertinent în domeniu, ratificat de România;
 
-(3) Dispozițiile alin. (1) și (2) nu aduc atingere drepturilor terților de bună-credință și drepturilor statului român atunci când aceste obiecte și bunuri pot reveni acestuia.
+b) există motive serioase să se creadă că extrădarea este solicitată în scopul urmăririi sau pedepsirii unei persoane pe motive de rasă, religie, sex, naționalitate, limbă, opinii politice sau ideologice ori de apartenență la un anumit grup social;
 
-(4) Obiectele și bunurile nu vor fi predate decât în temeiul unei hotărâri definitive pronunțate în acest sens de autoritatea judiciară competentă.
+c) situația persoanei riscă să se agraveze din unul dintre motivele enunțate la lit. b);
 
-(5) În cazul cererilor de extrădare, predarea obiectelor și a bunurilor prevăzute la alin. (1) se poate efectua chiar dacă nu se acordă extrădarea, în special din cauza fugii sau decesului persoanei extrădabile.
+d) cererea este formulată într-o cauză aflată pe rolul unor tribunale extraordinare, altele decât cele constituite prin instrumentele internaționale pertinente, sau în vederea executării unei pedepse aplicate de un asemenea tribunal;
+
+e) se referă la o infracțiune de natură politică sau la o infracțiune conexă unei infracțiuni politice;
+
+f) se referă la o infracțiune militară care nu constituie infracțiune de drept comun.
+
+(2) Nu sunt considerate infracțiuni de natură politică:
+
+a) atentatul la viața unui șef de stat sau a unui membru al familiei sale;
+
+b) crimele împotriva umanității prevăzute de Convenția pentru prevenirea și reprimarea crimei de genocid, adoptată la 9 decembrie 1948 de Adunarea Generală a Națiunilor Unite;
+
+c) infracțiunile prevăzute la art. 50 din Convenția de la Geneva din 1949 pentru îmbunătățirea sorții răniților și bolnavilor din forțele armate în campanie, la art. 51 din Convenția de la Geneva din 1949 pentru îmbunătățirea sorții răniților, bolnavilor și naufragiaților forțelor armate maritime, la art. 129 din Convenția de la Geneva din 1949 cu privire la tratamentul prizonierilor de război și la art. 147 din Convenția de la Geneva din 1949 cu privire la protecția persoanelor civile în timp de război;
+
+d) orice violări similare ale legilor războiului, care nu sunt prevăzute de dispozițiile din convențiile de la Geneva prevăzute la lit. c);
+
+e) infracțiunile prevăzute la art. 1 din Convenția europeană pentru reprimarea terorismului, adoptată la Strasbourg la 27 ianuarie 1997, și în alte instrumente internaționale pertinente;
+
+f) infracțiunile prevăzute în Convenția împotriva torturii și a altor pedepse sau tratamente crude, inumane sau degradante, adoptată la 17 decembrie 1984 de Adunarea Generală a Națiunilor Unite;
+
+g) orice altă infracțiune al cărei caracter politic a fost eliminat de tratatele, convențiile sau acordurile internaționale la care România este parte.
