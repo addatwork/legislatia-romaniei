@@ -18,4 +18,4 @@ b) actele de comandament cu caracter militar.
 
 (4) În litigiile prevăzute la alin. (3) nu sunt aplicabile prevederile art. 14 și 21.
 
-> Sintagma „cele care privesc apărarea și securitatea națională” din alin. (3) este suspendat din 9 mai 2011: declarat neconstituțional prin Decizia Curții Constituționale nr. 302/2011 (Monitorul Oficial nr. 316 din 9 mai 2011).
+> Sintagma „cele care privesc apărarea și securitatea națională” din alin. (3) nu mai produce efecte din 23 iunie 2011: declarat neconstituțional prin Decizia Curții Constituționale nr. 302/2011 (Monitorul Oficial nr. 316 din 9 mai 2011).
