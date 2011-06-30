@@ -14,6 +14,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (4) Creditele bugetare aprobate pentru un ordonator principal de credite nu pot fi virate și utilizate pentru finanțarea altui ordonator principal de credite. De asemenea, creditele bugetare aprobate la un capitol nu pot fi utilizate pentru finanțarea altui capitol.
 
+(4^1) Pentru creditele bugetare aprobate în bugetul asigurărilor sociale de stat, Ministerul Finanțelor Publice este autorizat să efectueze, pe parcursul întregului an, redistribuiri de credite bugetare între ordonatorii principali de credite ai acestui buget, la propunerea acestora, cu încadrarea în nivelul total al cheltuielilor aprobate la capitolul „Asigurări și asistență socială”, titlul „Asistență socială”.
+
 (5) Virările de credite bugetare între celelalte subdiviziuni ale clasificației bugetare, care nu contravin dispozițiilor prezentului articol sau legii bugetare anuale, sunt în competența fiecărui ordonator principal de credite, pentru bugetul propriu și bugetele instituțiilor subordonate, și se pot efectua în limita a 10% din prevederile capitolului bugetar la nivelul ordonatorului principal de credite, care urmează a se suplimenta, cu cel puțin o luna înainte de angajarea cheltuielilor.
 
 (6) Pe baza justificarilor corespunzătoare virările de credite de la un capitol la alt capitol al clasificației bugetare, precum și între programe se pot efectua, în limita de 10% din prevederile capitolului bugetar, la nivelul ordonatorului principal de credite și, respectiv, de 5% din prevederile programului, care urmează a se suplimenta, cu cel puțin o luna înainte de angajarea cheltuielilor, cu acordul Ministerului Finanțelor Publice.
