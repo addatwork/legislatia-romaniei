@@ -8,7 +8,7 @@ cale: []
 
 (1) Drepturile prevăzute de prezenta ordonanță de urgență reprezentând indemnizație, stimulent de inserție sau alocație de stat pentru copii se acordă la cerere, însoțită în mod obligatoriu de:
 
-a) copia actului de identitate al solicitantului și a certificatului de naștere al copilului pentru care se solicită dreptul ori, după caz, de livretul de familie, certificate pentru conformitate cu originalul;
+a) copia actului de identitate al solicitantului și a certificatului de naștere al copilului pentru care se solicită dreptul ori, după caz, de livretul de familie, certificate pentru conformitate cu originalul de către persoana care primește documentele;
 
 b) actele doveditoare privind calitatea solicitantului și relația acestuia cu copilul/copiii pentru care solicită dreptul, pentru situațiile prevăzute la art. 8 alin. (2);
 

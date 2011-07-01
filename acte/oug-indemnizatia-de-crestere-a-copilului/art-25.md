@@ -10,7 +10,7 @@ cale: []
 
 (2) Este interzis angajatorului să dispună încetarea raporturilor de muncă sau de serviciu în cazul:
 
-a) salariatei/salariatului care se află în concediu pentru creșterea copilului în vârstă de până la un an, respectiv 3 ani, în cazul copilului cu handicap;
+a) salariatei/salariatului care se află, după caz, în concediu pentru creșterea copilului în vârstă de până la un an sau de până la 2 ani, respectiv 3 ani, în cazul copilului cu handicap;
 
 b) salariatei/salariatului care se află în plata stimulentului de inserție prevăzut la art. 7.
 

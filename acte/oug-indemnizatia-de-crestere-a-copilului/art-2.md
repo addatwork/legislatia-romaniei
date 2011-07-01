@@ -40,11 +40,11 @@ i) au beneficiat de concediu fără plată pentru creșterea copilului;
 
 j) se află în perioada de 3 luni de la încetarea unui contract de muncă pe durată determinată și începerea unui alt contract de muncă pe durată determinată, așa cum este aceasta definită de Legea nr. 53/2003 - Codul muncii, cu modificările și completările ulterioare;
 
-k) și-au însoțit soțul/soția trimis/trimisă în misiune permanentă în străinătate;
+k) au însoțit soțul/soția trimis/trimisă în misiune permanentă în străinătate;
 
 l) au efectuat sau efectuează serviciul militar pe bază de voluntariat, au fost concentrați, mobilizați sau în prizonierat;
 
-m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar sau, după caz, universitar și postuniversitar la nivelul studiilor universitare de masterat, organizat potrivit legii, în țară sau într-un alt stat membru al Uniunii Europene, într-un domeniu recunoscut de Ministerul Educației, Cercetării, Tineretului și Sportului, cu excepția situației de întrerupere a cursurilor din motive medicale;
+m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației, Cercetării, Tineretului și Sportului, cu excepția situației de întrerupere a cursurilor din motive medicale;
 
 n) au calitatea de doctorand, în condițiile prevăzute de art. 20 și 21 din Hotărârea Guvernului nr. 567/2005 privind organizarea și desfășurarea studiilor universitare de doctorat, cu modificările ulterioare;
 
@@ -54,11 +54,11 @@ p) se află în perioada cuprinsă între absolvirea cursurilor de zi ale învă
 
 q) se află în perioada cuprinsă între încheierea unei forme de învățământ universitar, cursuri de zi, cu sau fără examen de licență sau de diplomă, și începerea, în același an calendaristic, a unei alte forme de învățământ universitar, cursuri de zi, organizate potrivit legii, frecventate fără întrerupere;
 
-r) se află în perioada cuprinsă între încheierea unei forme de învățământ universitar, cursuri de zi, cu sau fără examen de licență sau de diplomă, și începerea, în același an calendaristic, a învățământului postuniversitar la nivelul studiilor universitare de masterat, cursuri de zi, organizate potrivit legii, frecventate fără întrerupere;
+r) se află în perioada cuprinsă între încheierea unei forme de învățământ universitar, la nivelul studiilor universitare de licență sau de master, precum și ale învățământului postuniversitar la nivel de masterat, cursuri de zi, și începerea, în același an calendaristic, a unei alte forme de învățământ universitar la nivelul studiilor universitare de licență sau de master, cursuri de zi, organizate potrivit legii, frecventate fără întrerupere;
 
 s) se află în perioada cuprinsă între încheierea unei forme de învățământ postuniversitar, cursuri de zi, și începerea, în același an calendaristic, a unei alte forme de învățământ postuniversitar, cursuri de zi, organizate potrivit legii, frecventate fără întrerupere;
 
-t) se află în perioada de 60 de zile de la finalizarea cursurilor învățământului obligatoriu sau, după caz, de la absolvirea cursurilor de zi ale învățământului preuniversitar, universitar și postuniversitar la nivelul studiilor universitare de masterat, organizat potrivit legii, cu sau fără examen de absolvire, în vederea angajării ori, după caz, trecerii în șomaj, calculate începând cu data de 1 a lunii următoare finalizării studiilor;
+t) se află în perioada de 60 de zile de la finalizarea cursurilor învățământului obligatoriu sau, după caz, de la absolvirea cursurilor de zi ale învățământului preuniversitar, universitar la nivelul studiilor universitare de licență sau de master și postuniversitar la nivel de masterat, organizate potrivit legii, cu sau fără examen de absolvire, în vederea angajării ori, după caz, trecerii în șomaj, calculate începând cu data de 1 a lunii următoare finalizării studiilor;
 
 u) au beneficiat de concediu fără plată pentru a participa la cursuri de formare și perfecționare profesională din inițiativa angajatorului sau la care acesta și-a dat acordul, organizate în condițiile legii;
 
