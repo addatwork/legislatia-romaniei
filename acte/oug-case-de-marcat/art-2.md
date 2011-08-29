@@ -41,3 +41,5 @@ p) serviciile medicale cu plată prestate la domiciliul sau la locul de muncă a
 r) abrogată;
 
 s) abrogată;
+
+ș) serviciile de transport feroviar public de călători în trafic intern și internațional, prestate de societăți comerciale persoane juridice române.
