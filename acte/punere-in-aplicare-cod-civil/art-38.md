@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 38
+
+Dispozițiile art. 370-372 din Codul civil privind separația judiciară de bunuri sunt aplicabile și căsătoriilor în ființă la data intrării în vigoare a Codului civil, dacă actele prin care se pun în pericol interesele patrimoniale ale familiei sunt încheiate de unul dintre soți după această dată.

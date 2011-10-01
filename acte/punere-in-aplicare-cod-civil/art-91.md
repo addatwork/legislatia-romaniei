@@ -1,0 +1,9 @@
+---
+articol: 91
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 91
+
+Moștenirile deschise înainte de intrarea în vigoare a Codului civil sunt supuse legii în vigoare la data deschiderii moștenirii.

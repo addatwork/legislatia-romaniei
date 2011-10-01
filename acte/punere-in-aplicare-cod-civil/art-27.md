@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 27
+
+Indiferent de data încheierii căsătoriei, în ceea ce privește relațiile lor personale și patrimoniale, soții sunt supuși dispozițiilor Codului civil, de la data intrării sale în vigoare.

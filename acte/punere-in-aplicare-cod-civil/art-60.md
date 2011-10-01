@@ -1,0 +1,11 @@
+---
+articol: 60
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 60
+
+(1) Valabilitatea și efectele juridice ale clauzei de inalienabilitate instituite prin convenție sunt guvernate de legea în vigoare la momentul încheierii convenției.
+
+(2) Valabilitatea clauzei de inalienabilitate instituite prin testament este guvernată de legea în vigoare la data încheierii acestuia, iar efectele clauzei sunt guvernate de legea în vigoare la data deschiderii succesiunii.

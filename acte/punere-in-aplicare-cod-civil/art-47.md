@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 47
+
+Stabilirea filiației, tăgăduirea paternității sau orice altă acțiune privitoare la filiație este supusă dispozițiilor Codului civil și produce efectele prevăzute de acesta numai în cazul copiilor născuți după intrarea lui în vigoare.

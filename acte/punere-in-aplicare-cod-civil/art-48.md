@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 48
+
+Dispozițiile art. 455 din Codul civil sunt aplicabile și în cazul în care minorul dobândește capacitate de exercițiu anticipată, potrivit art. 40 din Codul civil.

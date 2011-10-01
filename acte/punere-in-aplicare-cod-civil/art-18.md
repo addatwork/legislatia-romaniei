@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 18
+
+Dispozițiile Codului civil privitoare la regimul juridic general aplicabil persoanelor juridice se aplică și persoanelor juridice în ființă la data intrării sale în vigoare, însă numai în măsura în care prin legile aplicabile fiecărei persoane juridice nu se prevede altfel.

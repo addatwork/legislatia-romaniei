@@ -1,0 +1,172 @@
+{
+  "cod": "punere-in-aplicare-cod-civil",
+  "titlu": "Punerea în aplicare a Codului civil (Legea nr. 71/2011)",
+  "in_vigoare_din": "2011-10-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 409 din 10 iunie 2011",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/132429",
+  "articole": 230,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții cu privire la titlul preliminar al Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții de punere în aplicare a titlului preliminar al Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea unor dispoziții ale titlului preliminar \"Despre legea civilă\" al Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Modificarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții cu privire la cartea I \"Despre persoane\" a Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții I \"Despre persoane\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea și completarea unor dispoziții ale cărții I \"Despre persoane\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Modificarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții cu privire la cartea a II-a \"Despre familie\" a Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții a II-a \"Despre familie\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea și completarea unor dispoziții ale cărții a II-a \"Despre familie\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Modificarea și completarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Dispoziții cu privire la cartea a III-a \"Despre bunuri\" a Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții a III-a \"Despre bunuri\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea și completarea unor dispoziții ale cărții a III-a \"Despre bunuri\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Modificarea și completarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dispoziții cu privire la cartea a IV-a \"Despre moștenire și liberalități\" a Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții a IV-a \"Despre moștenire și liberalități\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea și completarea unor dispoziții ale cărții a IV-a \"Despre moștenire și liberalități\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Modificarea și completarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții cu privire la cartea a V-a \"Despre obligații\" a Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții a V-a \"Despre obligații\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea și completarea unor dispoziții ale cărții a V-a \"Despre obligații\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Modificarea și completarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Dispoziții cu privire la cartea a VI-a \"Despre prescripția extinctivă, decăderea și calculul termenelor\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții a VI-a \"Despre prescripția extinctivă, decăderea și calculul termenelor\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dispoziții de modificare și completare a cărții a VI-a \"Despre prescripția extinctivă, decăderea și calculul termenelor\" a Codului civil"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IX",
+      "denumire": "Dispoziții cu privire la cartea a VII-a \"Dispoziții de drept internațional privat\" a Codului civil și cu privire la unele legi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare a cărții a VII-a \"Dispoziții de drept internațional privat\" a Codului civil"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dispoziții de modificare a cărții a VII-a \"Dispoziții de drept internațional privat\" a Codului civil"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul X",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

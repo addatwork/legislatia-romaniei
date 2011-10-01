@@ -1,0 +1,9 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 70
+
+Dispozițiile art. 714 din Codul civil se aplică indiferent de data constituirii uzufructului. În cazul uzufructului constituit prin convenție încheiată anterior intrării în vigoare a Codului civil, acesta este și rămâne incesibil, mai puțin în cazul în care părțile convin altfel.

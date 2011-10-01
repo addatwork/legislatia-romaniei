@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 28
+
+Dispozițiile art. 315 alin. (1) din Codul civil sunt aplicabile și în cazul căsătoriilor încheiate înainte de intrarea în vigoare a Codului civil, dacă imposibilitatea unuia dintre soți de a-și manifesta voința intervine sau se menține și după intrarea în vigoare a Codului civil.

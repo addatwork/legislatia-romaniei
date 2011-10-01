@@ -1,0 +1,9 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 62
+
+Dispozițiile art. 641 din Codul civil se aplică numai actelor juridice încheiate după intrarea în vigoare a Codului civil.

@@ -1,0 +1,9 @@
+---
+articol: 93
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 93
+
+Prevederile art. 958 și 959 din Codul civil se aplică numai faptelor săvârșite după intrarea în vigoare a Codului civil.

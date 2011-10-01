@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 16
+
+Persoanele aflate la data intrării în vigoare a Codului civil sub tutelă, curatelă, interdicție sau alte măsuri de ocrotire sunt supuse, în ceea ce privește capacitatea lor, dispozițiilor Codului civil.

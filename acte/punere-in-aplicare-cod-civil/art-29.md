@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 29
+
+Dispozițiile art. 316 din Codul civil sunt aplicabile și în cazul căsătoriilor în ființă la data intrării în vigoare a Codului civil, dacă actele juridice care pun în pericol grav interesele familiei sunt săvârșite de unul dintre soți după această dată.

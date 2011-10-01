@@ -1,0 +1,9 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 46
+
+Dispozițiile hotărârilor judecătorești privitoare la relațiile personale și patrimoniale dintre copii și părinții lor divorțați înainte de intrarea în vigoare a Codului civil pot fi modificate potrivit dispozițiilor art. 403 din Codul civil.

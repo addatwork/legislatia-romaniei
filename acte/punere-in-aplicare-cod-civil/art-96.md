@@ -1,0 +1,9 @@
+---
+articol: 96
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 96
+
+Prevederile art. 829 din Codul civil din 1864 nu se aplică în cazul în care copilul s-a născut după intrarea în vigoare a Codului civil.

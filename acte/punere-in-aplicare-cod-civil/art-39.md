@@ -1,0 +1,11 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 39
+
+(1) Dispozițiile Codului civil privind divorțul se aplică fără a se deosebi între căsătoriile încheiate înainte sau după intrarea sa în vigoare.
+
+(2) Divorțul pronunțat anterior intrării în vigoare a Codului civil produce efectele stabilite de legea în vigoare la data când s-a pronunțat hotărârea rămasă irevocabilă.

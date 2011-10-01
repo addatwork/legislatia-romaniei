@@ -1,0 +1,9 @@
+---
+articol: 92
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 92
+
+Dispozițiile art. 954 alin. (3) și (4) din Codul civil se aplică numai procedurilor succesorale notariale sau judiciare începute după intrarea în vigoare a Codului civil.
