@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 21
 
-Modificarea conținutului unui drept ce grevează un drept real imobiliar se înscrie, dacă legea nu dispune altfel, potrivit regulilor stabilite pentru dobândirea și stingerea drepturilor reale.
+Abrogat.

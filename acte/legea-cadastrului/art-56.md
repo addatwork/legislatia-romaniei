@@ -10,4 +10,4 @@ cale: ["Titlul III", "Capitolul I"]
 
 (2) Toate documentele de evidență și publicitate imobiliară se preiau și se conservă de către birourile teritoriale din cadrul oficiilor teritoriale în a căror rază de activitate se află imobilele.
 
-(3) Executarea silită imobiliară va urma dispozițiile Codului de procedură civilă și pentru actele de executare începute potrivit Legii LX din anul 1881, cu modificările aduse prin Legea nr. 54 din anul 1912.
+(3) Abrogat.

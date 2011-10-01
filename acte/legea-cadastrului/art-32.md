@@ -6,8 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 32
 
-Efectul de opozabilitate al înscrierilor este inoperant cu referire la:
-
-a) suprafața terenurilor, destinația, categoria de folosință, valoarea sau alte asemenea aspecte;
-
-b) restricții aduse dreptului de proprietate prin raporturile de vecinătate, expropriere sau prin prevederi legale privind protecția ecologică, sistematizarea localităților și alte asemenea aspecte.
+Abrogat.

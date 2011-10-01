@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 (3) Cererile de înscriere se vor înregistra de îndată în registrul de intrare, cu menționarea datei și a numărului care rezultă din ordinea cronologică a depunerii lor.
 
-(4) Dacă mai multe cereri au fost depuse deodată la același birou teritorial, drepturile de ipotecă și privilegiile vor avea același rang, iar celelalte drepturi vor primi numai provizoriu rang egal, urmând ca prin judecată să se hotărască asupra rangului și asupra radierii încheierii nevalabile.
+(4) Abrogat.
 
 (5) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se îndreaptă la biroul unde se află cartea funciară în care urmează să se facă înscrierea.
 

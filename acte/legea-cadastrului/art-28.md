@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 28
 
-Dobânditorul anterior poate cere instanței judecătorești să acorde înscrierii sale rang preferențial față de înscrierea efectuată la cererea unui terț care a dobândit ulterior imobilul cu titlu gratuit sau care a fost de rea-credință la data încheierii actului.
+Abrogat.
