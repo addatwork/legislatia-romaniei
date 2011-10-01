@@ -18,7 +18,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (6) Actul constitutiv se încheie sub semnătură privată, se semnează de toți asociații sau, în caz de subscripție publică, de fondatori. Forma autentică a actului constitutiv este obligatorie atunci când:
 
-a) printre bunurile subscrise ca aport la capitalul social se află un teren;
+a) printre bunurile subscrise ca aport la capitalul social se află un imobil;
 
 b) se constituie o societate în nume colectiv sau în comandită simplă;
 
