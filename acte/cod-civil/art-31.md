@@ -1,0 +1,13 @@
+---
+articol: 31
+titlu: "Patrimoniul. Mase patrimoniale și patrimonii de afectațiune"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 31 - Patrimoniul. Mase patrimoniale și patrimonii de afectațiune
+
+(1) Orice persoană fizică sau persoană juridică este titulară a unui patrimoniu care include toate drepturile și datoriile ce pot fi evaluate în bani și aparțin acesteia.
+
+(2) Acesta poate face obiectul unei diviziuni sau unei afectațiuni numai în cazurile și condițiile prevăzute de lege.
+
+(3) Patrimoniile de afectațiune sunt masele patrimoniale fiduciare, constituite potrivit dispozițiilor titlului IV al cărții a III-a, cele afectate exercitării unei profesii autorizate, precum și alte patrimonii determinate potrivit legii.

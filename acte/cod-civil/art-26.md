@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: "Recunoașterea drepturilor și libertăților civile"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 26 - Recunoașterea drepturilor și libertăților civile
+
+Drepturile și libertățile civile ale persoanelor fizice, precum și drepturile și libertățile civile ale persoanelor juridice sunt ocrotite și garantate de lege.

@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: "Consultarea registrelor publice"
+cale: ["Titlul PRELIMINAR", "Capitolul IV"]
+---
+
+# Articolul 24 - Consultarea registrelor publice
+
+Orice persoană, chiar fără a justifica un interes, poate, în condițiile legii, să consulte registrele publice privitoare la un drept, act, fapt sau o anumită situație juridică și să obțină extrase sau copii certificate de pe acestea.

@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: "Abuzul de drept"
+cale: ["Titlul PRELIMINAR", "Capitolul III"]
+---
+
+# Articolul 15 - Abuzul de drept
+
+Niciun drept nu poate fi exercitat în scopul de a vătăma sau păgubi pe altul ori într-un mod excesiv și nerezonabil, contrar bunei-credințe.

@@ -1,0 +1,11 @@
+---
+articol: 2
+titlu: "Obiectul și conținutul Codului civil"
+cale: ["Titlul PRELIMINAR", "Capitolul I"]
+---
+
+# Articolul 2 - Obiectul și conținutul Codului civil
+
+(1) Dispozițiile prezentului cod reglementează raporturile patrimoniale și nepatrimoniale dintre persoane, ca subiecte de drept civil.
+
+(2) Prezentul cod este alcătuit dintr-un ansamblu de reguli care constituie dreptul comun pentru toate domeniile la care se referă litera sau spiritul dispozițiilor sale.

@@ -1,0 +1,13 @@
+---
+articol: 25
+titlu: "Subiectele de drept civil"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 25 - Subiectele de drept civil
+
+(1) Subiectele de drept civil sunt persoanele fizice și persoanele juridice.
+
+(2) Persoana fizică este omul, privit individual, ca titular de drepturi și de obligații civile.
+
+(3) Persoana juridică este orice formă de organizare care, întrunind condițiile cerute de lege, este titulară de drepturi și de obligații civile.

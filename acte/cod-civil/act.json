@@ -1,0 +1,2971 @@
+{
+  "cod": "cod-civil",
+  "titlu": "Codul civil (Legea nr. 287/2009)",
+  "in_vigoare_din": "2011-10-01",
+  "forma": "republicată, la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 505 din 15 iulie 2011",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 79/2011",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 696 din 30 septembrie 2011",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/131860"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137240",
+  "articole": 2664,
+  "cuprins": [
+    {
+      "nivel": 1,
+      "eticheta": "Titlul PRELIMINAR",
+      "denumire": "Despre legea civilă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Aplicarea legii civile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Interpretarea și efectele legii civile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Publicitatea drepturilor, a actelor și a faptelor juridice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea I",
+      "denumire": "Despre persoane"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Persoana fizică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Capacitatea civilă a persoanei fizice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Capacitatea de folosință"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Capacitatea de exercițiu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Declararea judecătorească a morții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Respectul datorat ființei umane și drepturilor ei inerente"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Drepturile la viață, la sănătate și la integritate ale persoanei fizice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Respectul vieții private și al demnității persoanei umane"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Respectul datorat persoanei și după decesul său"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Identificarea persoanei fizice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Numele"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Domiciliul și reședința"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Actele de stare civilă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Ocrotirea persoanei fizice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Tutela minorului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Deschiderea tutelei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Tutorele"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Consiliul de familie"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Exercitarea tutelei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Exercitarea tutelei cu privire la persoana minorului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Exercitarea tutelei cu privire la bunurile minorului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Controlul exercitării tutelei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Încetarea tutelei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Ocrotirea interzisului judecătoresc"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Curatela"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Persoana juridică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Înființarea persoanei juridice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Nulitatea persoanei juridice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Înregistrarea persoanei juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Capacitatea civilă a persoanei juridice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Capacitatea de folosință a persoanei juridice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Capacitatea de exercițiu și funcționarea persoanei juridice"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Capacitatea de exercițiu"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Funcționarea persoanei juridice"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Dispoziții speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Identificarea persoanei juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Reorganizarea persoanei juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Încetarea persoanei juridice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dizolvarea persoanei juridice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dispoziții speciale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Apărarea drepturilor nepatrimoniale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea a II-a",
+      "denumire": "Despre familie"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Căsătoria"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Logodna"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Încheierea căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Condițiile de fond pentru încheierea căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Formalitățile pentru încheierea căsătoriei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Formalități ulterioare încheierii căsătoriei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Nulitatea căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Nulitatea absolută a căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Nulitatea relativă a căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Efectele nulității căsătoriei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturile și îndatoririle personale ale soților"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Drepturile și obligațiile patrimoniale ale soților"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Despre regimul matrimonial în general"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Locuința familiei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Cheltuielile căsătoriei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Alegerea regimului matrimonial"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Regimul comunității legale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Regimul separației de bunuri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Regimul comunității convenționale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Modificarea regimului matrimonial"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Modificarea convențională"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Modificarea judiciară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Desfacerea căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Cazurile de divorț"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Divorțul prin acordul soților pe cale judiciară"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Divorțul prin acordul soților pe cale administrativă sau prin procedură notarială"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Divorțul din culpă"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Divorțul din cauza stării sănătății unui soț"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Efectele divorțului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Data desfacerii căsătoriei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele divorțului cu privire la raporturile nepatrimoniale dintre soți"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Efectele divorțului cu privire la raporturile patrimoniale dintre soți"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Efecte cu privire la regimul matrimonial"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Dreptul la despăgubiri"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Obligația de întreținere între foștii soți"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "IV",
+      "denumire": "Prestația compensatorie"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Efectele divorțului cu privire la raporturile dintre părinți și copiii lor minori"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Rudenia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Filiația"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Stabilirea filiației"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Prezumția de paternitate"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Recunoașterea copilului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Acțiuni privind filiația"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Contestarea filiației"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Acțiunea în stabilirea filiației față de mamă"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Acțiunea în stabilirea paternității din afara căsătoriei"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "IV",
+      "denumire": "Acțiuni privind filiația față de tatăl din căsătorie"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "V",
+      "denumire": "Dispoziții comune privind acțiunile referitoare la filiație"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reproducerea umană asistată medical cu terț donator"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Situația legală a copilului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Adopția"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Condițiile de fond ale adopției"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Persoanele care pot fi adoptate"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Persoanele care pot adopta"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Consimțământul la adopție"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Efectele adopției"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Încetarea adopției"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Autoritatea părintească"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Drepturile și îndatoririle părintești"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Exercitarea autorității părintești"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Decăderea din exercițiul drepturilor părintești"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Obligația de întreținere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Persoanele între care există obligația de întreținere și ordinea în care aceasta se datorează"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Condițiile obligației de întreținere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Stabilirea și executarea obligației de întreținere"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea a III-a",
+      "denumire": "Despre bunuri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Bunurile și drepturile reale în general"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Despre bunuri în general"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Despre distincția bunurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Produsele bunurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Drepturile reale în general"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Proprietatea privată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Conținutul, întinderea și stingerea dreptului de proprietate privată"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Apărarea dreptului de proprietate privată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Accesiunea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Accesiunea imobiliară naturală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Accesiunea imobiliară artificială"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Realizarea lucrării cu materialele altuia"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Realizarea unei lucrări autonome cu caracter durabil asupra imobilului altuia"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Realizarea unei lucrări adăugate cu caracter durabil asupra imobilului altuia"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Înțelesul unor termeni"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§6",
+      "denumire": "Dispoziții speciale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Accesiunea mobiliară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Limitele juridice ale dreptului de proprietate privată"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Limite legale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Folosirea apelor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Picătura streșinii"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Distanța și lucrările intermediare cerute pentru anumite construcții, lucrări și plantații"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Vederea asupra proprietății vecinului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§6",
+      "denumire": "Dreptul de trecere"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§7",
+      "denumire": "Alte limite legale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Limite convenționale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Limite judiciare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Proprietatea comună"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Coproprietatea obișnuită"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Coproprietatea forțată"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Coproprietatea asupra părților comune din clădirile cu mai multe etaje sau apartamente"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Părțile comune"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Drepturile și obligațiile coproprietarilor"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Asociația de proprietari"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Coproprietatea asupra despărțiturilor comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Proprietatea comună în devălmășie"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Partajul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Proprietatea periodică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Dezmembrămintele dreptului de proprietate privată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Superficia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Uzufructul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Drepturile și obligațiile uzufructuarului și ale nudului proprietar"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Drepturile uzufructuarului și ale nudului proprietar"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Obligațiile uzufructuarului și ale nudului proprietar"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Dispoziții speciale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stingerea uzufructului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Uzul și abitația"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Servituțile"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Drepturile și obligațiile proprietarilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stingerea servituților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Fiducia"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Administrarea bunurilor altuia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Formele de administrare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Administrarea simplă"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Administrarea deplină"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Regimul juridic al administrării"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Obligațiile administratorului față de beneficiar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Obligațiile administratorului și ale beneficiarului în raporturile cu terții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Inventar, garanții și asigurare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Administrarea colectivă și delegarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Plasamentele considerate sigure"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Repartiția profiturilor și a pierderilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Darea de seamă anuală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Încetarea administrării"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Cauzele de încetare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Darea de seamă și predarea bunurilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Proprietatea publică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Drepturile reale corespunzătoare proprietății publice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dreptul de administrare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dreptul de concesiune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Dreptul de folosință cu titlu gratuit"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VII",
+      "denumire": "Cartea funciară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Înscrierea drepturilor tabulare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Notarea unor drepturi, fapte și raporturi juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Rectificarea înscrierilor de carte funciară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VIII",
+      "denumire": "Posesia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Viciile posesiei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Efectele posesiei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Uzucapiunea imobiliară"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dobândirea proprietății mobiliare prin posesia de bună-credință"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Ocupațiunea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dobândirea fructelor prin posesia de bună-credință"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Acțiunile posesorii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea a IV-a",
+      "denumire": "Despre moștenire și liberalități"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții referitoare la moștenire în general"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Condițiile generale ale dreptului de a moșteni"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Moștenirea legală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Reprezentarea succesorală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Moștenitorii legali"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Soțul supraviețuitor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Descendenții defunctului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Ascendenții privilegiați și colateralii privilegiați"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Ascendenții ordinari"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Colateralii ordinari"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Liberalitățile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții preliminare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Capacitatea în materie de liberalități"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Substituțiile fideicomisare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Liberalitățile reziduale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Revizuirea condițiilor și sarcinilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Dispoziții speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Donația"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Încheierea contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Efectele donației"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Revocarea donației"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Revocarea pentru ingratitudine"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Revocarea pentru neexecutarea sarcinii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Donațiile făcute viitorilor soți în vederea căsătoriei și donațiile între soți"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Testamentul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Formele testamentului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Revocarea voluntară a testamentului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Legatul"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Categorii de legate"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele legatelor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Ineficacitatea legatelor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dezmoștenirea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Execuțiunea testamentară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Rezerva succesorală, cotitatea disponibilă și reducțiunea liberalităților excesive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Rezerva succesorală și cotitatea disponibilă"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reducțiunea liberalităților excesive"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Transmisiunea și partajul moștenirii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Transmisiunea moștenirii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Acceptarea moștenirii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Renunțarea la moștenire"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Sezina"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Petiția de ereditate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Certificatul de moștenitor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Moștenirea vacantă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Amintirile de familie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Partajul succesoral și raportul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale referitoare la partajul succesoral"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Raportul donațiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Plata datoriilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Partajul de ascendent"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea a V-a",
+      "denumire": "Despre obligații"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Izvoarele obligațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Contractul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Diferite categorii de contracte"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Încheierea contractului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții preliminare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Capacitatea părților"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Consimțământul"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Formarea contractului"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Valabilitatea consimțământului"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Viciile consimțământului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Obiectul contractului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Cauza"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§6",
+      "denumire": "Forma contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Nulitatea contractului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Cauzele de nulitate"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Efectele nulității"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Validarea contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Interpretarea contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Efectele contractului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Efectele între părți"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele față de terți"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Promisiunea faptei altuia"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Stipulația pentru altul"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "IV",
+      "denumire": "Simulația"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Reprezentarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Cesiunea contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Încetarea contractului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Actul juridic unilateral"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Actul unilateral ca izvor de obligații"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Faptul juridic licit"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Gestiunea de afaceri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Plata nedatorată"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Îmbogățirea fără justă cauză"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Răspunderea civilă"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Cauze exoneratoare de răspundere"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Răspunderea pentru fapta proprie"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Răspunderea pentru fapta altuia"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Răspunderea pentru prejudiciul cauzat de animale sau de lucruri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Repararea prejudiciului în cazul răspunderii delictuale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Modalitățile obligațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Condiția"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Termenul"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Obligațiile complexe"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Obligațiile divizibile și obligațiile indivizibile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Obligațiile solidare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Obligațiile solidare între creditori"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Obligațiile solidare între debitori"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele solidarității în raporturile dintre creditor și debitorii solidari"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Efectele principale în raporturile dintre creditor și debitorii solidari"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Efectele secundare în raporturile dintre creditor și debitorii solidari"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Efectele solidarității în raporturile dintre debitori"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Obligațiile alternative și facultative"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Obligațiile alternative"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Obligațiile facultative"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Executarea obligațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Plata"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Subiectele plății"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Condițiile plății"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Dovada plății"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Imputația plății"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Punerea în întârziere a creditorului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Executarea silită a obligațiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Punerea în întârziere a debitorului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Executarea silită în natură"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Executarea prin echivalent"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Prejudiciul"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Evaluarea prejudiciului"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Clauza penală și arvuna"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Vinovăția debitorului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Rezoluțiunea, rezilierea și reducerea prestațiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Cauze justificate de neexecutare a obligațiilor contractuale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Mijloacele de protecție a drepturilor creditorului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Măsurile conservatorii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Acțiunea oblică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Acțiunea revocatorie"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Transmisiunea și transformarea obligațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Cesiunea de creanță"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Cesiunea de creanță în general"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Cesiunea unei creanțe constatate printr-un titlu nominativ, la ordin sau la purtător"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Subrogația"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Preluarea datoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Preluarea datoriei prin contract încheiat cu debitorul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Novația"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VII",
+      "denumire": "Stingerea obligațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Compensația"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Confuziunea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Remiterea de datorie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Imposibilitatea fortuită de executare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VIII",
+      "denumire": "Restituirea prestațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Modalitățile de restituire"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Efectele restituirii față de terți"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IX",
+      "denumire": "Diferite contracte speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Contractul de vânzare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Domeniul de aplicare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Cine poate cumpăra sau vinde"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Obiectul vânzării"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Pactul de opțiune privind contractul de vânzare și promisiunea de vânzare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Obligațiile vânzătorului"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Transmiterea proprietății sau a dreptului vândut"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Predarea bunului"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "IV",
+      "denumire": "Garanția contra evicțiunii"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "V",
+      "denumire": "Garanția contra viciilor bunului vândut"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "VI",
+      "denumire": "Garanția pentru buna funcționare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§6",
+      "denumire": "Obligațiile cumpărătorului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§7",
+      "denumire": "Dreptul de preempțiune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Vânzarea bunurilor imobile"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Reguli speciale aplicabile vânzării imobilelor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Vânzarea terenurilor forestiere"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Vânzarea moștenirii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Alte varietăți de vânzare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Vânzarea cu plata prețului în rate și rezerva proprietății"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Vânzarea cu opțiune de răscumpărare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Contractul de schimb"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Contractul de furnizare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Contractul de report"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Contractul de locațiune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Cuprinsul contractului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Obligațiile locatorului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Obligațiile locatarului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Sublocațiunea și cesiunea contractului de locațiune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Expirarea termenului și tacita relocațiune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§6",
+      "denumire": "Înstrăinarea bunului dat în locațiune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§7",
+      "denumire": "Încetarea contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reguli particulare în materia închirierii locuințelor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Reguli particulare în materia arendării"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Contractul de antrepriză"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli comune privind contractul de antrepriză"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Obligațiile părților"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Încetarea contractului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Contractul de antrepriză pentru lucrări de construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Contractul de societate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Societatea simplă"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Încheierea contractului de societate"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele contractului de societate"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Drepturile și obligațiile asociaților între ei"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Administrarea societății"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Obligațiile asociaților față de terți"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Pierderea calității de asociat"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Încetarea contractului de societate și dizolvarea societății"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Lichidarea societății"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Asocierea în participație"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Contractul de transport"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Contractul de transport de bunuri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Contractul de transport de persoane și bagaje"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IX",
+      "denumire": "Contractul de mandat"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Mandatul cu reprezentare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Forma și întinderea mandatului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Obligațiile mandatarului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Obligațiile mandantului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Încetarea mandatului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Mandatul fără reprezentare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Contractul de comision"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Contractul de consignație"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Contractul de expediție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul X",
+      "denumire": "Contractul de agenție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XI",
+      "denumire": "Contractul de intermediere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XII",
+      "denumire": "Contractul de depozit"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli comune privind contractul de depozit"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Obligațiile depozitarului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Obligațiile deponentului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Depozitul necesar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Depozitul hotelier"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Sechestrul convențional"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XIII",
+      "denumire": "Contractul de împrumut"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Împrumutul de folosință"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Împrumutul de consumație"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Împrumutul cu dobândă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XIV",
+      "denumire": "Contractul de cont curent"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XV",
+      "denumire": "Contul bancar curent și alte contracte bancare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contul bancar curent"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Depozitul bancar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Facilitatea de credit"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Închirierea casetelor de valori"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XVI",
+      "denumire": "Contractul de asigurare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Asigurarea de bunuri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Asigurările de credite și garanții și asigurările de pierderi financiare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Asigurarea de răspundere civilă"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Asigurarea de persoane"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Coasigurarea, reasigurarea și retrocesiunea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XVII",
+      "denumire": "Contractul de rentă viageră"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XVIII",
+      "denumire": "Contractul de întreținere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XIX",
+      "denumire": "Jocul și pariul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XX",
+      "denumire": "Tranzacția"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul X",
+      "denumire": "Garanțiile personale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Fideiusiunea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Efectele fideiusiunii"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Efectele fideiusiunii între creditor și fideiusor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele fideiusiunii între debitor și fideiusor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Efectele fideiusiunii între mai mulți fideiusori"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Încetarea fideiusiunii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Garanțiile autonome"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul XI",
+      "denumire": "Privilegiile și garanțiile reale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Privilegiile"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Privilegiile generale și privilegiile speciale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Concursul privilegiilor între ele și concursul dintre privilegii și ipoteci"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Ipoteca"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Obiectul și întinderea ipotecii"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Efectele ipotecii față de terți"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Ipotecile convenționale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Ipoteca imobiliară"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Constituirea ipotecii imobiliare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Drepturile și obligațiile părților"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Ipotecile legale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Ipoteca mobiliară"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Constituirea ipotecii"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Drepturile și obligațiile părților"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Ipotecile asupra creanțelor"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Drepturile și obligațiile părților"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Perfectarea ipotecilor mobiliare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Înscrierea ipotecilor mobiliare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Concursul între creditorii ipotecari"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Stingerea ipotecilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Executarea ipotecii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Executarea ipotecii mobiliare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Executarea ipotecii asupra bunurilor mobile corporale"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "I",
+      "denumire": "Deposedarea debitorului"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "II",
+      "denumire": "Vânzarea bunului ipotecat"
+    },
+    {
+      "nivel": 5,
+      "eticheta": "III",
+      "denumire": "Preluarea bunului ipotecat în contul creanței"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Executarea ipotecii asupra titlurilor reprezentative"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Executarea ipotecii asupra creanțelor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§4",
+      "denumire": "Preluarea bunului în vederea administrării"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§5",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Executarea ipotecilor imobiliare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Gajul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Constituirea gajului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Drepturile și obligațiile creditorului gajist"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dreptul de retenție"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea a VI-a",
+      "denumire": "Despre prescripția extinctivă, decădere și calculul termenelor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Prescripția extinctivă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Termenul prescripției extinctive"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Cursul prescripției extinctive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Începutul prescripției extinctive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Suspendarea prescripției extinctive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Întreruperea prescripției extinctive"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Împlinirea prescripției"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Regimul general al termenelor de decădere"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Calculul termenelor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Cartea a VII-a",
+      "denumire": "Dispoziții de drept internațional privat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Conflicte de legi"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Persoane"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Persoana fizică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Persoana juridică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Familia"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Căsătoria"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Încheierea căsătoriei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Efectele căsătoriei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Desfacerea căsătoriei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Filiația"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Filiația copilului din căsătorie"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Filiația copilului din afara căsătoriei"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3",
+      "denumire": "Adopția"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Autoritatea părintească. Protecția copiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Obligația de întreținere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Bunurile"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Bunurile mobile corporale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Mijloacele de transport"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Titlurile de valoare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Bunurile incorporale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Formele de publicitate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Ipotecile mobiliare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Moștenirea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Actul juridic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Obligațiile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Cambia, biletul la ordin și cecul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Cambia și biletul la ordin"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Cecul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Fiducia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IX",
+      "denumire": "Prescripția extinctivă"
+    }
+  ]
+}

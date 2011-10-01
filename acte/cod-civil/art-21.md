@@ -1,0 +1,11 @@
+---
+articol: 21
+titlu: "Prezumțiile"
+cale: ["Titlul PRELIMINAR", "Capitolul IV"]
+---
+
+# Articolul 21 - Prezumțiile
+
+(1) Dacă un drept, act sau fapt a fost înscris într-un registru public, se prezumă că el există, cât timp nu a fost radiat sau modificat în condițiile legii.
+
+(2) În cazul în care un drept, act sau fapt a fost radiat, se prezumă că el nu există.

@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: "Egalitatea în fața legii civile"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 30 - Egalitatea în fața legii civile
+
+Rasa, culoarea, naționalitatea, originea etnică, limba, religia, vârsta, sexul sau orientarea sexuală, opinia, convingerile personale, apartenența politică, sindicală, la o categorie socială ori la o categorie defavorizată, averea, originea socială, gradul de cultură, precum și orice altă situație similară nu au nicio influență asupra capacității civile.

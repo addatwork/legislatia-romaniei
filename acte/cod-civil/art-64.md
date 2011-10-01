@@ -1,0 +1,11 @@
+---
+articol: 64
+titlu: "Inviolabilitatea corpului uman"
+cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 64 - Inviolabilitatea corpului uman
+
+(1) Corpul uman este inviolabil.
+
+(2) Orice persoană are dreptul la integritatea sa fizică și psihică. Nu se poate aduce atingere integrității ființei umane decât în cazurile și în condițiile expres și limitativ prevăzute de lege.

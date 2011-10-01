@@ -1,0 +1,11 @@
+---
+articol: 27
+titlu: "Cetățenii străini și apatrizii"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 27 - Cetățenii străini și apatrizii
+
+(1) Cetățenii străini și apatrizii sunt asimilați, în condițiile legii, cu cetățenii români, în ceea ce privește drepturile și libertățile lor civile.
+
+(2) Asimilarea se aplică în mod corespunzător și persoanelor juridice străine.

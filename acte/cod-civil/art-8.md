@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: "Extrateritorialitatea legii civile"
+cale: ["Titlul PRELIMINAR", "Capitolul II"]
+---
+
+# Articolul 8 - Extrateritorialitatea legii civile
+
+În cazul raporturilor juridice cu element de extraneitate, determinarea legii civile aplicabile se face ținându-se seama de normele de drept internațional privat cuprinse în cartea a VII-a din prezentul cod.
