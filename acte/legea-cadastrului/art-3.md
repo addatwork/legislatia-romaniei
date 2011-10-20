@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 3
 
-(1) Se înființează Agenția Națională de Cadastru și Publicitate Imobiliară, denumită în continuare Agenția Națională, ca instituție publică cu personalitate juridică, unica autoritate în domeniu, aflată în subordinea Ministerului Administrației și Internelor, prin reorganizarea Oficiului Național de Cadastru, Geodezie și Cartografie și preluarea activității privind publicitatea imobiliară de la Ministerul Justiției.
+(1) Agenția Națională de Cadastru și Publicitate Imobiliară, denumită în continuare Agenția Națională, se organizează ca instituție publică cu personalitate juridică, unica autoritate în domeniu, aflată în subordinea Ministerului Dezvoltării Regionale și Turismului.
 
 (2) La nivelul fiecărui județ și în municipiul București se înființează oficiile de cadastru și publicitate imobiliară, denumite în continuare oficii teritoriale, ca unități cu personalitate juridică în subordinea Agenției Naționale, prin reorganizarea actualelor oficii județene de cadastru, geodezie și cartografie și al municipiului București și a birourilor de carte funciară.
 
@@ -16,8 +16,8 @@ cale: ["Titlul I", "Capitolul I"]
 
 (5) Agenția Națională este condusă de un consiliu de administrație format din 9 membri, incluzând reprezentanți din sectorul public și privat, numiți exclusiv pe criterii de competență profesională, dintre care unul este directorul general al Agenției Naționale și președinte al consiliului de administrație.
 
-(6) Membrii consiliului de administrație și directorul general sunt numiți și revocați din funcție de ministrul administrației și internelor.
+(6) Membrii consiliului de administrație și directorul general sunt numiți și revocați din funcție de ministrul dezvoltării regionale și turismului.
 
-(7) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se vor stabili prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin ordin al ministrului administrației și internelor.
+(7) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se vor stabili prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin ordin al ministrului dezvoltării regionale și turismului.
 
 (8) Directorul general este ordonator de credite și reprezintă Agenția Națională pe plan intern și internațional. În îndeplinirea atribuțiilor și responsabilităților, directorul general emite ordine cu caracter individual și normativ. Ordinele cu caracter normativ se publică în Monitorul Oficial al României, Partea I.
