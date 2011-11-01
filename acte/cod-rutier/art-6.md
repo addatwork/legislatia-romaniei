@@ -20,6 +20,8 @@ cale: ["Capitolul I"]
 
 6. autovehicul - vehiculul echipat cu motor în scopul deplasării pe drum. Troleibuzele și tractoarele rutiere sunt considerate autovehicule. Mopedele, vehiculele care se deplasează pe șine, denumite tramvaie, tractoarele folosite în exploatările agricole și forestiere, precum și vehiculele pentru efectuarea de servicii sau lucrări, care se deplasează numai ocazional pe drumul public, nu sunt considerate autovehicule;
 
+6^1. anvelope de iarnă - anvelope omologate conform Directivei 92/23/CE a Consiliului din 31 martie 1992 privind pneurile autovehiculelor și ale remorcilor acestora, precum și montarea lor, Regulamentului Comisiei Economice pentru Europa a Organizației Națiunilor Unite (CEE-ONU) nr. 30 sau Regulamentului Comisiei Economice pentru Europa a Organizației Națiunilor Unite CEE-ONU nr. 54, după caz.
+
 7. bandă de circulație - subdiviziunea longitudinală a părții carosabile, materializată prin marcaje rutiere sau alte mijloace, dacă are o lățime corespunzătoare pentru circulația într-un sens a unui șir de vehicule, altele decât vehiculele care se deplasează pe două roți;
 
 8. bandă de urgență - subdiviziunea longitudinală suplimentară, situată la extremitatea din partea dreaptă a autostrăzii, în sensul de circulație, destinată exclusiv staționării autovehiculelor în cazuri justificate, precum și circulației autovehiculelor cu regim prioritar care se deplasează la intervenții sau în misiuni cu caracter de urgență;
