@@ -40,7 +40,7 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (7) Nu pot beneficia de prevederile alin. (4) lit. a) adulții cu handicap grav sau accentuat care nu realizează venituri, aflați în îngrijirea și protecția asistentului personal profesionist.
 
-(8) Nu pot beneficia de dreptul prevăzut la alin. (1) copiii cu handicap care se află în internate sau centre de plasament aferente unităților ori instituțiilor de învățământ special sau în alte tipuri de instituții publice cu caracter social, cu excepția centrului de tip respiro, în care se asigură întreținere completă din partea autorității administrației publice.
+(8) Abrogat.
 
 (9) De dreptul prevăzut la alin. (2) poate beneficia copilul bolnav de SIDA numai pe perioada în care este îngrijit în familie.
 
@@ -52,4 +52,4 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (13) Cuantumul drepturilor se actualizează anual cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
 
-(14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii, Familiei și Protecției Sociale prin direcțiile de muncă și protecție socială județene, respectiv a municipiului București.
+(14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii, Familiei și Protecției Sociale prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.
