@@ -10,6 +10,6 @@ cale: ["Capitolul V"]
 
 (2) Guvernul va stabili reglementări în domeniul protecției consumatorilor pentru organele de specialitate ale administrației publice centrale și, respectiv, pentru unele servicii publice ale ministerelor și altor autorități ale administrației publice centrale, organizate în județe și în municipiul București.
 
-(3) Guvernul va stabili, prin hotărâri, reglementări-cadru în domeniul protecției consumatorilor, inclusiv reglementări privind modul de constituire, repartizare și utilizare a unui fond de stimulare a personalului Autorității Naționale pentru Protecția Consumatorilor.
+(3) Guvernul va stabili, prin hotărâri, reglementări-cadru în domeniul protecției consumatorilor.
 
 (4) Taxele care se percep de către serviciile sau organele administrației publice, cu rol în domeniul protecției consumatorilor, se stabilesc conform legii, iar tarifele pentru încercările efectuate în laboratoare proprii, subordonate sau agreate, conform actelor normative în vigoare.
