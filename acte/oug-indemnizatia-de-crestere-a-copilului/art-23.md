@@ -12,7 +12,7 @@ cale: []
 
 (3) Drepturile prevăzute de prezenta ordonanță de urgență se achită lunar beneficiarului, reprezentantului legal ori mandatarului acestora, împuternicit prin procură, pe bază de mandat poștal sau, după caz, în cont curent personal ori cont de card.
 
-(4) În cazul achitării drepturilor prin mandat poștal, cheltuielile pentru transmiterea drepturilor se stabilesc în condițiile prevăzute de Ordonanța Guvernului nr. 24/2007 privind reglementarea unor măsuri financiar-fiscale în domeniul social și al locuințelor de serviciu, aprobată prin Legea nr. 206/2007.
+(4) În cazul achitării drepturilor prin mandat poștal, cheltuielile pentru transmiterea drepturilor se stabilesc în condițiile prevăzute de legea bugetară anuală pentru drepturile asigurate din bugetul de stat.
 
 (5) În cazul achitării drepturilor prevăzute de prezenta ordonanță de urgență în cont curent personal sau în cont de card, agențiile teritoriale efectuează plata prin unitățile bancare pe bază de borderou, cu plata unui comision bancar.
 

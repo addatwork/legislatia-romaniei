@@ -6,13 +6,7 @@ cale: []
 
 # Articolul 26
 
-(1) Următoarele fapte constituie contravenții și se sancționează după cum urmează:
-
-a) încălcarea prevederilor art. 14 alin. (2), cu amendă de 1.000 lei;
-
-b) încălcarea prevederilor art. 19 alin. (2), cu amendă de 2.500 lei;
-
-c) încălcarea prevederilor art. 25, cu amendă de 10.000 lei.
+(1) Constituie contravenție nerespectarea prevederilor art. 14 alin. (2), art. 19 alin. (2), art. 25 și art. 38 alin. (3) și se sancționează cu amendă de la 1.000 lei la 2.500 lei.
 
 (2) Constatarea contravențiilor prevăzute la alin. (1) și aplicarea amenzilor corespunzătoare se fac de către organele cu atribuții de control ale Ministerului Muncii, Familiei și Protecției Sociale.
 

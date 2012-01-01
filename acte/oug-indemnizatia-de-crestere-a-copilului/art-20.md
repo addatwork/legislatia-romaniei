@@ -10,4 +10,4 @@ cale: []
 
 (2) Asupra drepturilor prevăzute de prezenta ordonanță de urgență nu se datorează impozit și nici contribuțiile sociale obligatorii stabilite de lege.
 
-(3) Nivelurile drepturilor prevăzute de prezenta ordonanță de urgență se pot actualiza, pe bază de hotărâre a Guvernului, la propunerea Ministerului Muncii, Familiei și Protecției Sociale.
+(3) Abrogat.

@@ -8,7 +8,7 @@ cale: []
 
 (1) Veniturile din salarii, din activități independente și din activități agricole prevăzute la art. 2 alin. (1) sunt cele definite la art. 46, art. 55 alin. (1) și (2) și art. 71 din Legea nr. 571/2003, cu modificările și completările ulterioare, și reprezintă valoarea obținută după aplicarea cotei de impozitare asupra venitului impozabil stabilit conform legii, corespunzător fiecărei categorii de venit.
 
-(2) Veniturile care se iau în considerare pentru stabilirea cuantumului indemnizației pentru creșterea copilului reprezintă, după caz:
+(2) Veniturile care se iau în considerare pentru stabilirea nivelului indemnizației pentru creșterea copilului reprezintă, după caz:
 
 a) suma încasată de persoana îndreptățită, rezultată după aplicarea cotei de 16% asupra bazei de calcul al impozitului determinate ca diferență între venitul net din salarii calculat prin deducerea din venitul brut a contribuțiilor obligatorii aferente unei luni și a deducerii personale acordate pentru luna respectivă și contribuțiile la fondurile de pensii facultative, precum și cotizația sindicală plătită în luna respectivă pentru veniturile din salarii, la locul unde se află funcția de bază;
 
@@ -27,3 +27,5 @@ f) suma rezultată după aplicarea cotei de impozitare asupra venitului net din 
 (4) În cazul în care o persoană realizează concomitent venituri supuse impozitului din mai multe surse, se vor lua în calcul toate veniturile lunare încasate de aceasta.
 
 (5) În situația prevăzută la art. 2 alin. (6), dacă persoana realizează concomitent venituri supuse impozitului atât în țară, cât și în statele care aplică Regulamentul, se iau în calcul doar veniturile realizate în țară.
+
+(6) Pentru luna nașterii copilului se iau în calcul veniturile cuvenite pentru acea lună, respectiv venitul pe care l-ar fi primit persoana dacă ar fi lucrat în toată luna, sau cumulul dintre venitul aferent zilelor lucrate cu indemnizația de maternitate.

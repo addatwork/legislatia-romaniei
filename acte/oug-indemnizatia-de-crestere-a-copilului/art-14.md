@@ -6,9 +6,9 @@ cale: []
 
 # Articolul 14
 
-(1) Cererile pentru acordarea drepturilor prevăzute de prezenta ordonanță de urgență, reprezentând indemnizație, stimulent de inserție sau alocație de stat pentru copii, și documentele din care rezultă îndeplinirea condițiilor legale de acordare a acestora se depun la primăria comunei, orașului, municipiului, respectiv sectoarelor municipiului București, pe raza căreia/căruia solicitantul își are domiciliul sau reședința.
+(1) Cererile pentru acordarea drepturilor prevăzute de prezenta ordonanță de urgență, reprezentând indemnizație sau stimulent de inserție, și documentele din care rezultă îndeplinirea condițiilor legale de acordare a acestora se depun la primăria comunei, orașului, municipiului, respectiv sectoarelor municipiului București pe raza căreia solicitantul își are domiciliul sau reședința.
 
-(2) Până la data de 10 a fiecărei luni, primăriile au obligația de a transmite pe bază de borderou cererile înregistrate în luna anterioară, însoțite de documentele justificative, la agențiile pentru prestații sociale județene, respectiv a municipiului București, denumite în continuare agenții teritoriale.
+(2) Până la data de 5 a fiecărei luni, primăriile au obligația de a transmite pe bază de borderou cererile înregistrate în luna anterioară, însoțite de documentele justificative, la agențiile pentru prestații sociale județene, respectiv a municipiului București, denumite în continuare agenții teritoriale.
 
 (3) Cererile prevăzute la alin. (1) se soluționează în termen de 15 zile lucrătoare de la data înregistrării la agenția teritorială, prin decizie de admitere sau, după caz, de respingere, emisă de directorul executiv.
 

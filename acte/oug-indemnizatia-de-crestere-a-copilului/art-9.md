@@ -13,7 +13,3 @@ cale: []
 (3) Situația copilului născut mort sau situația în care acesta moare în perioada corespunzătoare concediului de maternitate nu se are în vedere la stabilirea primelor 3 nașteri pentru care se acordă drepturile prevăzute de prezenta ordonanță de urgență.
 
 (4) Durata de acordare a concediului prevăzut la art. 2 alin. (1) se prelungește corespunzător în cazul suprapunerii a două sau trei situații de natură a genera acest drept, în condițiile prevăzute la alin. (1) și (2).
-
-(5) În cazurile prevăzute la alin. (4) se acordă o singură indemnizație, în cuantumul prevăzut de prezenta ordonanță de urgență.
-
-(6) Pe perioada suprapunerii situațiilor prevăzute la alin. (4), cuantumul indemnizației lunare se majorează cu suma de 600 lei pentru fiecare dintre copii, începând cu cel de-al doilea.

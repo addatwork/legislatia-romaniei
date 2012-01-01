@@ -6,13 +6,15 @@ cale: []
 
 # Articolul 16
 
-(1) Plata indemnizațiilor prevăzute la art. 2 alin. (1), respectiv la art. 5 alin. (1) și art. 9 alin. (5) și (6) încetează cu ziua următoare celei în care:
+(1) Dreptul la indemnizațiile prevăzute la art. 2 alin. (1), respectiv la art. 5 și art. 9 alin. (5) și (6) încetează cu ziua următoare celei în care:
 
 a) copilul a împlinit vârsta de un an sau, după caz, 2 ani, respectiv de 3 ani, în cazul copilului cu handicap;
 
 b) a avut loc decesul copilului.
 
-(2) Plata indemnizației prevăzute la art. 2 alin. (1), respectiv la art. 5 alin. (1) și art. 9 alin. (5) și (6) se suspendă începând cu luna următoare celei în care:
+c) beneficiarul se află în situația prevăzută la art. 38 alin. (7).
+
+(2) Dreptul la indemnizațiile prevăzute la art. 2 alin. (1), respectiv la art. 5 și art. 9 alin. (5) și (6) se suspendă începând cu ziua următoare celei în care:
 
 a) beneficiarul este decăzut din drepturile părintești;
 
@@ -32,6 +34,6 @@ h) în situația în care beneficiarul nu mai îndeplinește condițiile prevăz
 
 i) beneficiarul realizează venituri supuse impozitului și copilul nu a împlinit vârsta de un an, respectiv 3 ani în cazul copilului cu handicap;
 
-j) se constată că timp de 3 luni consecutive se înregistrează mandate poștale returnate.
+k) beneficiarul se află în situația prevăzută la art. 38 alin. (4).
 
-(3) Plata indemnizației pentru creșterea copilului nu se suspendă în situația în care beneficiarii acestei indemnizații primesc diverse sume în baza legii, contractului colectiv de muncă sau a contractului individual de muncă, acordate în perioada concediului pentru creșterea copilului, altele decât cele rezultate din desfășurarea efectivă a unei activități în perioada de concediu.
+(3) Plata indemnizației pentru creșterea copilului nu se suspendă în situația în care beneficiarii acestei indemnizații primesc diverse sume în baza legii, contractului colectiv de muncă sau a contractului individual de muncă, acordate în perioada concediului pentru creșterea copilului, altele decât cele rezultate din desfășurarea efectivă a unei activități în perioada de concediu. Prevederile se aplică și în cazul consilierilor locali.

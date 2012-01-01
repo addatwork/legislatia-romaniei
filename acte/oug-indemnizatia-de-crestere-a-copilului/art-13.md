@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 13
 
-(1) Drepturile prevăzute de prezenta ordonanță de urgență reprezentând indemnizație, stimulent de inserție sau alocație de stat pentru copii se acordă la cerere, însoțită în mod obligatoriu de:
+(1) Drepturile prevăzute de prezenta ordonanță de urgență, reprezentând indemnizație sau stimulent de inserție, se acordă pe bază de cerere, însoțită în mod obligatoriu de:
 
 a) copia actului de identitate al solicitantului și a certificatului de naștere al copilului pentru care se solicită dreptul ori, după caz, de livretul de familie, certificate pentru conformitate cu originalul de către persoana care primește documentele;
 

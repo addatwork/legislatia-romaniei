@@ -8,15 +8,17 @@ cale: []
 
 (1) Începând cu data de 1 ianuarie 2011, persoanele care, în ultimul an anterior datei nașterii copilului, au realizat timp de 12 luni venituri din salarii, venituri din activități independente, venituri din activități agricole supuse impozitului pe venit potrivit prevederilor Legii nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare, denumite în continuare venituri supuse impozitului, pot beneficia opțional de următoarele drepturi:
 
-a) concediu pentru creșterea copilului în vârstă de până la un an, precum și de o indemnizație lunară;
+a) concediu pentru creșterea copilului în vârstă de până la un an, respectiv 3 ani în cazul copilului cu handicap, precum și de o indemnizație lunară;
 
 b) concediu pentru creșterea copilului în vârstă de până la 2 ani, precum și de o indemnizație lunară.
 
-(2) Indemnizația lunară prevăzută la alin. (1) lit. a) se stabilește în cuantum de 75% din media veniturilor nete realizate pe ultimele 12 luni și nu poate fi mai mică de 600 lei și nici mai mare de 3.400 lei.
+(1^1) Limitele minimă și maximă ale indemnizației se stabilesc prin raportare la indicatorul social de referință, denumit în continuare ISR
 
-(3) Indemnizația lunară prevăzută la alin. (1) lit. b) se stabilește în cuantum de 75% din media veniturilor nete realizate pe ultimele 12 luni și nu poate fi mai mică de 600 lei și nici mai mare de 1.200 lei.
+(2) Indemnizația lunară prevăzută la alin. (1) lit. a) se stabilește în cuantum de 75% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 6,8 ISR.
 
-(4) Pentru copilul cu handicap concediul pentru creșterea copilului se acordă până la împlinirea de către acesta a vârstei de 3 ani, iar indemnizația aferentă se acordă în cuantum de 75% din media veniturilor nete realizate pe ultimele 12 luni și nu poate fi mai mică de 600 lei și nici mai mare de 3.400 lei.
+(3) Indemnizația lunară prevăzută la alin. (1) lit. b) se stabilește în cuantum de 75% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 2,4 ISR.
+
+(4) Abrogat.
 
 (5) Cele 12 luni prevăzute la alin. (1) pot fi constituite integral și din perioadele în care persoanele s-au aflat în una sau mai multe dintre următoarele situații:
 
@@ -46,7 +48,7 @@ l) au efectuat sau efectuează serviciul militar pe bază de voluntariat, au fos
 
 m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației, Cercetării, Tineretului și Sportului, cu excepția situației de întrerupere a cursurilor din motive medicale;
 
-n) au calitatea de doctorand, în condițiile prevăzute de art. 20 și 21 din Hotărârea Guvernului nr. 567/2005 privind organizarea și desfășurarea studiilor universitare de doctorat, cu modificările ulterioare;
+n) au calitatea de doctorand, în condițiile prevăzute de Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare;
 
 o) se află în perioada cuprinsă între încheierea unei forme de învățământ preuniversitar și începerea, în același an calendaristic, a unei alte forme de învățământ preuniversitar, cursuri de zi, organizate potrivit legii, frecventate fără întrerupere;
 
