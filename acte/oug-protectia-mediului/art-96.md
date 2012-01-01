@@ -158,4 +158,4 @@ cale: ["Capitolul XV"]
 
 15. obligația persoanelor fizice și juridice să nu deverseze în apele de suprafață sau subterane ape uzate, substanțe petroliere sau periculoase, ape care conțin substanțe periculoase.
 
-(4) Amenzile aplicate în temeiul unei legi, ordonanțe de urgență, ordonanțe sau hotărâri ale Guvernului din domeniul protecției mediului și gospodăririi apelor se fac 100% venit la bugetul de stat, din care o cotă de 25%, aferentă fondului de stimulare a personalului, se virează de către unitățile Trezoreriei Statului în contul autorității din care face parte agentul constatator, pe baza situațiilor financiare lunare întocmite și prezentate de către autoritățile competente pentru protecția mediului, în termen de cinci zile lucrătoare de la primirea acestora, și este evidențiată într-un cont distinct care se gestionează în regim extrabugetar.
+(4) Amenzile aplicate în temeiul unei legi, ordonanțe de urgență, ordonanțe sau hotărâri ale Guvernului din domeniul protecției mediului și gospodăririi apelor se fac venit la bugetul de stat.

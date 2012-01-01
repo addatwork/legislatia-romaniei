@@ -10,10 +10,10 @@ cale: ["Capitolul II"]
 
 (2) Nomenclatorul lucrărilor și serviciilor prestate, precum și cuantumul tarifelor se stabilesc prin ordin al conducătorului autorității publice centrale pentru protecția mediului, în termen de 6 luni de la data intrării în vigoare a prezentei ordonanțe de urgență.
 
-(3) Autoritățile publice pentru protecția mediului constituie un fond de stimulare a personalului prin utilizarea unui procent de 25%, obținut din încasarea tarifelor prevăzute la alin. (1), iar diferența de 75% se varsă la bugetul de stat.
+(3) Sumele obținute din încasarea tarifelor prevăzute la alin. (1) se varsă la bugetul de stat.
 
-(4) Metodologia de utilizare a fondului de stimulare este stabilită prin hotărâre a Guvernului, la propunerea autorității publice centrale pentru protecția mediului.
+(4) Abrogat.
 
-(5) Disponibilitățile înregistrate și neutilizate la finele anului se reportează în anul următor și se utilizează cu aceleași destinații prevăzute la alineatul (3).
+(5) Abrogat.
 
 (6) Autoritățile competente pentru protecția mediului au dreptul să primească și să utilizeze fonduri provenite din sponsorizări și donații de la persoane fizice și juridice, române sau străine, în condițiile legii.
