@@ -10,7 +10,7 @@ cale: ["Capitolul IX"]
 
 (2) Constituie contravenție și se sancționează cu amendă de la 5.000 lei la 10.000 lei încălcarea dispozițiilor art. 13 lit. b), c), p) și r).
 
-(3) Constituie contravenție și se sancționează cu amendă de la 3.000 lei la 10.000 lei încălcarea dispozițiilor art. 13 lit. n).
+(3) Abrogat.
 
 (4) Constituie contravenție și se sancționează cu amendă de la 4.000 lei la 8.000 lei încălcarea dispozițiilor art. 12 alin. (1) lit. a) și b), art. 13 lit. a), d)-f), h)-m) și o), art. 20, art. 29 alin. (1) lit. a) și ale art. 32 alin. (2).
 

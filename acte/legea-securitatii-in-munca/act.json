@@ -1,11 +1,15 @@
 {
   "cod": "legea-securitatii-in-munca",
   "titlu": "Legea securității și sănătății în muncă (Legea nr. 319/2006)",
-  "in_vigoare_din": "2006-10-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2012-03-24",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 646 din 26 iulie 2006",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/73772",
+  "act_modificator": {
+    "titlu": "Legea nr. 51/2012",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 182 din 21 martie 2012",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/136372"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/136504",
   "articole": 53,
   "cuprins": [
     {
