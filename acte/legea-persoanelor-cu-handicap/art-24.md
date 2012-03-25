@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 5-a"]
 
 # Articolul 24
 
-(1) Persoanele cu handicap grav beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 12 călătorii dus-întors pe an calendaristic.
+(1) Persoanele cu handicap grav beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren interregio IR cu regim de rezervare la clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 12 călătorii dus-întors pe an calendaristic.
 
 (2) Beneficiază de prevederile alin. (1) și următoarele persoane:
 
@@ -14,11 +14,11 @@ a) însoțitorii persoanelor cu handicap grav, numai în prezența acestora;
 
 b) asistenții personali ai persoanelor cu handicap grav.
 
-(3) Persoanele cu handicap accentuat beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 6 călătorii dus-întors pe an calendaristic.
+(3) Persoanele cu handicap accentuat beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren interregio IR cu regim de rezervare la clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial, pentru 6 călătorii dus-întors pe an calendaristic.
 
 (4) Beneficiază de prevederile alin. (3) și însoțitorii copiilor cu handicap accentuat, numai în prezența acestora.
 
-(5) Persoanele cu afecțiuni renale care necesită hemodializă în alte localități decât cele de domiciliu beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren accelerat clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial și peste numărul de călătorii prevăzut, în funcție de recomandarea centrului de dializă.
+(5) Persoanele cu afecțiuni renale care necesită hemodializă în alte localități decât cele de domiciliu beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet la tren interregio IR cu regim de rezervare la clasa a II-a, cu autobuzele sau cu navele pentru transport fluvial și peste numărul de călătorii prevăzut, în funcție de recomandarea centrului de dializă.
 
 (6) Beneficiază de prevederile alin. (5) și asistenții personali sau însoțitorii persoanelor cu handicap care necesită hemodializă.
 
