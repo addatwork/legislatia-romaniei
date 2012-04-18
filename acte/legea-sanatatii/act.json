@@ -1,14 +1,21 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2012-03-24",
+  "in_vigoare_din": "2012-04-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 372 din 28 aprilie 2006",
-  "act_modificator": {
-    "titlu": "Legea nr. 45/2012",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 183 din 21 martie 2012",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/136388"
-  },
+  "act_modificator": [
+    {
+      "titlu": "Decizia Curții Constituționale nr. 223/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 256 din 18 aprilie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137219"
+    },
+    {
+      "titlu": "Decizia Curții Constituționale nr. 224/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 256 din 18 aprilie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137222"
+    }
+  ],
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/136418",
   "articole": 886,
   "cuprins": [
