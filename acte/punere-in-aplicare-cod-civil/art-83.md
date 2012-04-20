@@ -64,7 +64,7 @@ Prin uzucapiune tabulară poate fi dobândită orice servitute, iar prin uzucapi
 
 "ART. 773
 
-Noțiunea
+Noțiune
 
 Fiducia este operațiunea juridică prin care unul sau mai mulți constituitori transferă drepturi reale, drepturi de creanță, garanții ori alte drepturi patrimoniale sau un ansamblu de asemenea drepturi, prezente ori viitoare, către unul sau mai mulți fiduciari care le exercită cu un scop determinat, în folosul unuia sau mai multor beneficiari. Aceste drepturi alcătuiesc o masă patrimonială autonomă, distinctă de celelalte drepturi și obligații din patrimoniile fiduciarilor."
 

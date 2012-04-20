@@ -1,12 +1,16 @@
 {
   "cod": "punere-in-aplicare-cod-civil",
   "titlu": "Punerea în aplicare a Codului civil (Legea nr. 71/2011)",
-  "in_vigoare_din": "2011-10-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2012-04-20",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 409 din 10 iunie 2011",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/132429",
-  "articole": 230,
+  "act_modificator": {
+    "titlu": "Legea nr. 60/2012",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 255 din 17 aprilie 2012",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137177"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137336",
+  "articole": 247,
   "cuprins": [
     {
       "nivel": 0,

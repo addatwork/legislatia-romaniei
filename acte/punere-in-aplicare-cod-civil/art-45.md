@@ -6,4 +6,4 @@ cale: ["Capitolul IV", "Secțiunea 1"]
 
 # Articolul 45
 
-Dispozițiile art. 388 din Codul civil privind acordarea despăgubirilor sunt aplicabile în cazul în care motivele de divorț s-au ivit după intrarea în vigoare a Codului civil.
+Dispozițiile art. 388 din Codul civil privind acordarea despăgubirilor și cele ale art. 390 din Codul civil privind acordarea prestației compensatorii sunt aplicabile în cazul în care motivele de divorț s-au ivit după intrarea în vigoare a Codului civil.

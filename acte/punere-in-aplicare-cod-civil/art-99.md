@@ -20,7 +20,7 @@ Cartea a IV-a "Despre moștenire și liberalități" a Codului civil se modific�
 
 "ART. 993
 
-Noțiunea
+Noțiune
 
 Dispoziția prin care o persoană, denumită instituit, este însărcinată să administreze bunul sau bunurile care constituie obiectul liberalității și să le transmită unui terț, denumit substituit, desemnat de dispunător, nu produce efecte decât în cazul în care este permisă de lege."
 
@@ -60,7 +60,7 @@ Donația poate fi revocată pentru ingratitudine și pentru neexecutarea fără 
 
 Înregistrarea testamentului autentic
 
-În scop de informare a persoanelor care justifică existența unui interes legitim, notarul care autentifică testamentul are obligația să îi înscrie, de îndată, în Registrul național notarial ținut în format electronic, potrivit legii. Informații cu privire la existența unui testament se pot da numai după decesul testatorului."
+În scop de informare a persoanelor care justifică existența unui interes legitim, notarul care autentifică testamentul are obligația să îl înscrie, de îndată, în Registrul național notarial ținut în format electronic, potrivit legii. Informații cu privire la existența unui testament se pot da numai după decesul testatorului."
 
 9. Articolul 1.049 se modifică și va avea următorul cuprins:
 
@@ -140,7 +140,7 @@ Prezumția de renunțare
 
 "ART. 1.125
 
-Noțiunea
+Noțiune
 
 Pe lângă stăpânirea de fapt exercitată asupra patrimoniului succesoral, sezina le conferă moștenitorilor sezinari și dreptul de a administra acest patrimoniu și de a exercita drepturile și acțiunile defunctului."
 

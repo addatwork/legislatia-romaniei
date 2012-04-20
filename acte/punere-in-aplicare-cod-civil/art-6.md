@@ -12,18 +12,10 @@ cale: ["Capitolul I"]
 
 a) Legea nr. 84/1998 privind mărcile și indicațiile geografice, republicată;
 
-b) Ordonanța Guvernului nr. 130/2000 privind protecția consumatorilor la încheierea și executarea contractelor la distanță, republicată, cu modificările ulterioare;
+b) Legea pomiculturii nr. 348/2003, republicată, cu modificările ulterioare;
 
-c) Legea nr. 193/2000 privind clauzele abuzive din contractele încheiate între comercianți și consumatori, republicată, cu modificările ulterioare;
+c) Legea nr. 321/2009 privind comercializarea produselor alimentare, cu modificările și completările ulterioare;
 
-d) Legea pomiculturii nr. 348/2003, republicată, cu modificările ulterioare;
+d) orice alte acte normative în care termenul "comerciant" are un înțeles specific dispozițiilor cuprinse în aceste din urmă acte normative.
 
-e) Legea nr. 296/2004 privind Codul consumului, republicată, cu modificările ulterioare;
-
-f) Legea nr. 363/2007 privind combaterea practicilor incorecte ale comercianților în relația cu consumatorii și armonizarea reglementărilor cu legislația europeană privind protecția consumatorilor, cu modificările ulterioare;
-
-g) Legea nr. 158/2008 privind publicitatea înșelătoare și publicitatea comparativă;
-
-h) Legea nr. 321/2009 privind comercializarea produselor alimentare, cu modificările și completările ulterioare;
-
-i) orice alte acte normative în care termenul "comerciant" are un înțeles specific dispozițiilor cuprinse în aceste din urmă acte normative.
+(3) În legislația privind protecția drepturilor consumatorilor, termenul "comerciant" se înlocuiește cu cel de "profesionist".

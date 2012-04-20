@@ -84,7 +84,7 @@ Domiciliul persoanei fizice, în vederea exercitării drepturilor și libertăț
 
 "ART. 93
 
-Cazurile speciale
+Cazuri speciale
 
 Domiciliul copilului lipsit, temporar sau definitiv, de ocrotirea părinților săi și supus unor măsuri de protecție specială, în cazurile prevăzute de lege, se află la instituția, la familia sau la persoanele cărora le-a fost dat în plasament."
 
