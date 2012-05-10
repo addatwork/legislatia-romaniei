@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 64
 
-(1) Ministerul Dezvoltării Regionale și Turismului, prin Agenția Națională, este împuternicit să controleze activitatea tuturor persoanelor fizice și juridice, care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei.
+(1) Agenția Națională este împuternicită să controleze activitatea tuturor persoanelor fizice și juridice care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei.
 
 (2) Constituie contravenții următoarele fapte:
 
@@ -30,4 +30,4 @@ i) întocmirea de acte translative de proprietate fără extras de carte funciar
 
 (3) Faptele prevăzute la alin. (2) lit. a) și b) se sancționează cu amendă de la 200 lei (RON) la 500 lei (RON), iar cele prevăzute la alin. (2) lit. c)-i) cu amendă de la 1.000 lei (RON) la 2.000 lei (RON) și/sau suspendarea autorizației.
 
-(4) Amenzile se aplică persoanelor fizice și juridice, după caz, și se vor actualiza prin ordin al ministrului dezvoltării regionale și turismului, pe baza indicilor de inflație stabiliți de Institutul Național de Statistică.
+(4) Amenzile se aplică persoanelor fizice și juridice, după caz, și limitele acestora se vor actualiza, pe baza indicilor de inflație stabiliți de Institutul Național de Statistică, prin ordin al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.

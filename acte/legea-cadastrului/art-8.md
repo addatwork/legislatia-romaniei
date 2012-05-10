@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 8
 
-(1) Activitatea Agenției Naționale și a unităților subordonate este finanțată integral de la bugetul de stat, prin bugetul Ministerului Dezvoltării Regionale și Turismului. Agenția Națională poate beneficia de programe cu finanțare internațională.
+(1) Activitatea Agenției Naționale și a unităților subordonate este finanțată integral de la bugetul de stat, prin bugetul Secretariatului General al Guvernului. Agenția Națională poate beneficia de programe cu finanțare internațională.
 
 (2) Toate încasările Agenției Naționale și ale unităților subordonate se fac venit la bugetul de stat. Agenția Națională și unitățile subordonate încasează sume din:
 
@@ -26,17 +26,17 @@ d) alte sume încasate în condițiile legii.
 
 (6) Tarifele pentru servicii de publicitate imobiliară pot fi încasate și de alte instituții sau persoane, în baza protocoalelor de colaborare încheiate cu Agenția Națională.
 
-(7) Tarifele se stabilesc, se modifică și se actualizează prin ordin al ministrului dezvoltării regionale și turismului, la propunerea Consiliului de administrație al Agenției Naționale.
+(7) Tarifele se stabilesc, se modifică și se actualizează prin ordin al directorului general al Agenției Naționale, la propunerea consiliului de administrație al Agenției Naționale.
 
 (8) Veniturile încasate se virează în contul Agenției Naționale deschis la Trezoreria Statului.
 
 (9) Agenția Națională poate colabora cu persoane fizice și juridice române sau străine de specialitate, în condițiile legii, pentru realizarea unor obiective de interes comun, corespunzătoare domeniului său de activitate.
 
-(13) Ministerul Dezvoltării Regionale și Turismului, prin Agenția Națională, își va asuma întreaga responsabilitate în implementarea Proiectului cadastrului și publicității imobiliare, finanțat prin împrumut de la Banca Internațională pentru Reconstrucție și Dezvoltare (BIRD), și a celorlalte acorduri internaționale ce implică împrumuturi nerambursabile sau garanții de la stat, asumate anterior de Oficiul Național de Cadastru, Geodezie și Cartografie, inclusiv pentru partea preluată de la Ministerul Justiției.
+(13) Agenția Națională își asumă întreaga responsabilitate în implementarea Proiectului cadastrului și publicității imobiliare, finanțat prin împrumut de la Banca Internațională pentru Reconstrucție și Dezvoltare (BIRD), și a celorlalte acorduri internaționale ce implică împrumuturi nerambursabile sau garanții de la stat, asumate anterior de Oficiul Național de Cadastru, Geodezie și Cartografie, inclusiv pentru partea preluată de la Ministerul Justiției.
 
 (14) Agenția Națională va face toate demersurile necesare amendării acordurilor de împrumut internaționale pentru a se realiza înlocuirea Oficiului Național de Cadastru, Geodezie și Cartografie și a Ministerului Justiției cu Agenția Națională.
 
-(15) Se instituie Programul național de înregistrare a proprietăților imobiliare, care se realizează pe baza planului multianual propus de Agenția Națională și aprobat de Guvern. Finanțarea cheltuielilor privind realizarea Programului se asigură de la bugetul de stat, prin bugetul Ministerului Dezvoltării Regionale și Turismului, și se aprobă într-un program, anexă la bugetul Ministerului Dezvoltării Regionale și Turismului.
+(15) Se instituie Programul național de înregistrare a proprietăților imobiliare, care se realizează pe baza planului multianual propus de Agenția Națională și aprobat de Guvern. Finanțarea cheltuielilor privind realizarea programului se asigură de la bugetul de stat, prin bugetul Secretariatului General al Guvernului, și se aprobă într-un program, anexă la bugetul Secretariatului General al Guvernului.
 
 (16) Organele și autoritățile administrației publice centrale, unitățile administrativ-teritoriale, precum și alte persoane fizice și juridice interesate, care au resurse financiare pentru realizarea Programului național de înregistrare a proprietăților imobiliare, în afara planului aprobat de Guvern, încheie protocoale de colaborare cu Agenția Națională cu privire la caietul de sarcini, modalitățile de avizare, de verificare, de recepție și de înscriere în cartea funciară, precum și cu privire la utilizarea acestor informații.
 
