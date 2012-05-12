@@ -6,4 +6,4 @@ cale: ["Capitolul IV"]
 
 # Articolul 18
 
-Ministerul Educației și Cercetării realizează, cu sprijinul celorlalte ministere implicate și în colaborare cu organizațiile neguvernamentale cu activitate în domeniu, programe educative pentru părinți și copii, în vederea prevenirii violenței în familie.
+Abrogat.

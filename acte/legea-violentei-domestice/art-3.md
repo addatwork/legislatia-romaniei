@@ -6,8 +6,4 @@ cale: ["Capitolul I"]
 
 # Articolul 3
 
-În sensul prezentei legi, prin membru de familie se înțelege:
-
-a) soțul;
-
-b) ruda apropiată, astfel cum este definită la art. 149 din Codul penal.
+Abrogat.

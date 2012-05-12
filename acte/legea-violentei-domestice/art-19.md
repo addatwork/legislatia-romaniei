@@ -6,4 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 19
 
-Cazurile de violenta în familie pot fi supuse medierii la cererea părților. Persoanele cu atribuții în instrumentarea unui caz de violenta în familie vor îndruma părțile în acest sens.
+Abrogat.

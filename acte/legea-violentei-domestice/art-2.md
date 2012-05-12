@@ -6,6 +6,6 @@ cale: ["Capitolul I"]
 
 # Articolul 2
 
-(1) În sensul prezentei legi, violenta în familie reprezintă orice acțiune fizica sau verbală săvârșită cu intenție de către un membru de familie împotriva altui membru al aceleiași familii, care provoacă o suferinta fizica, psihică, sexuală sau un prejudiciu material.
+(1) În sensul prezentei legi, violența în familie reprezintă orice acțiune sau inacțiune intenționată, cu excepția acțiunilor de autoapărare ori de apărare, manifestată fizic sau verbal, săvârșită de către un membru de familie împotriva altui membru al aceleiași familii, care provoacă ori poate cauza un prejudiciu sau suferințe fizice, psihice, sexuale, emoționale ori psihologice, inclusiv amenințarea cu asemenea acte, constrângerea sau privarea arbitrară de libertate.
 
 (2) Constituie, de asemenea, violență în familie împiedicarea femeii de a-și exercita drepturile și libertățile fundamentale.

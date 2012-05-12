@@ -6,4 +6,4 @@ cale: ["Capitolul III"]
 
 # Articolul 14
 
-Asistenții familiali instrumenteaza cazul împreună cu persoana desemnată de Ministerul de Interne, în condițiile prevăzute la art. 5.
+Abrogat.
