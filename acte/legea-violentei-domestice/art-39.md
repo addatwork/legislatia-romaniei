@@ -1,10 +1,10 @@
 ---
-articol: 28^3
+articol: 39
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 28^3
+# Articolul 39
 
 Finanțarea unităților pentru prevenirea și combaterea violenței în familie se asigură din:
 

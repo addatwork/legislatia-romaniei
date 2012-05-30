@@ -1,12 +1,12 @@
 ---
-articol: 28^2
+articol: 38
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 28^2
+# Articolul 38
 
-Programele de interes național prevăzute la art. 28^1 alin. (1), complementare acțiunilor finanțate la nivel local, au următoarele obiective:
+Programele de interes național prevăzute la art. 37 alin. (1), complementare acțiunilor finanțate la nivel local, au următoarele obiective:
 
 a) realizarea investițiilor necesare pentru dezvoltarea, diversificarea, restructurarea și buna funcționare a unităților de prevenire și combatere a violenței în familie;
 

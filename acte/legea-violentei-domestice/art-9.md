@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 9
 
-Abrogat.
+Ministerul Sănătății, împreună cu Ministerul Administrației și Internelor, elaborează și difuzează materiale documentare privind cauzele și consecințele violenței în familie.

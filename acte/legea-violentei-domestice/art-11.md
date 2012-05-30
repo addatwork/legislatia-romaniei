@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 11
 
-Abrogat.
+Serviciul de probațiune din cadrul tribunalului, în colaborare cu organizațiile neguvernamentale care desfășoară activități specifice în domeniu sau cu specialiștii, va desfășura activități de reinserție socială a infractorilor condamnați pentru infracțiuni de violență în familie.

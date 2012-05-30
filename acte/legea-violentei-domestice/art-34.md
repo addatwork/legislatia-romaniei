@@ -1,10 +1,10 @@
 ---
-articol: 27^10
+articol: 34
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 27^10
+# Articolul 34
 
 (1) Persoana împotriva căreia s-a dispus o măsură prin ordinul de protecție pe durata maximă poate solicita revocarea ordinului sau înlocuirea măsurii dispuse.
 

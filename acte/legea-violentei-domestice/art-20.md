@@ -6,4 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 20
 
-Abrogat.
+Centrele pentru prevenirea și combaterea violenței în familie sunt unități de asistență socială în regim de zi, cu sau fără personalitate juridică, care asigură asistență socială, consiliere psihologică, juridică, precum și informarea și orientarea victimelor violenței în familie.

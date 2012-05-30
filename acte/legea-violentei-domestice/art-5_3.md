@@ -1,9 +1,0 @@
----
-articol: 5^3
-titlu: ""
-cale: ["Capitolul I"]
----
-
-# Articolul 5^3
-
-Serviciul de probațiune din cadrul tribunalului, în colaborare cu organizațiile neguvernamentale care desfășoară activități specifice în domeniu sau cu specialiștii, va desfășura activități de reinserție socială a infractorilor condamnați pentru infracțiuni de violență în familie.

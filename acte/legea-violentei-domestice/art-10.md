@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 10
 
-Abrogat.
+Ministerul Educației, Cercetării, Tineretului și Sportului realizează, cu sprijinul celorlalte ministere implicate și în colaborare cu organizațiile neguvernamentale cu activitate în domeniu, programe educative pentru părinți și copii, în vederea prevenirii violenței în familie.

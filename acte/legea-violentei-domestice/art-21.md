@@ -6,4 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 21
 
-Abrogat.
+Centrele pentru servicii de informare și sensibilizare a populației sunt unități de asistență socială, cu sau fără personalitate juridică, care oferă servicii de informare și educare, asistență socială și un serviciu telefonic de urgență pentru informare și consiliere.

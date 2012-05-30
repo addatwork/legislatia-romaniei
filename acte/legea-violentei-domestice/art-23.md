@@ -6,16 +6,24 @@ cale: ["Capitolul VI"]
 
 # Articolul 23
 
-(1) Unitățile pentru prevenirea și combaterea violenței în familie sunt:
+(1) Persoana a cărei viață, integritate fizică sau psihică ori libertate este pusă în pericol printr-un act de violență din partea unui membru al familiei poate solicita instanței ca, în scopul înlăturării stării de pericol, să emită un ordin de protecție, prin care să se dispună, cu caracter provizoriu, una ori mai multe dintre următoarele măsuri - obligații sau interdicții:
 
-a) centre de primire în regim de urgență;
+a) evacuarea temporară a agresorului din locuința familiei, indiferent dacă acesta este titularul dreptului de proprietate;
 
-b) centre de recuperare pentru victimele violenței în familie;
+b) reintegrarea victimei și, după caz, a copiilor, în locuința familiei;
 
-c) centre de asistență destinate agresorilor;
+c) limitarea dreptului de folosință al agresorului numai asupra unei părți a locuinței comune atunci când aceasta poate fi astfel partajată încât agresorul să nu vină în contact cu victima;
 
-d) centre pentru prevenirea și combaterea violenței în familie;
+d) obligarea agresorului la păstrarea unei distanțe minime determinate față de victimă, față de copiii acesteia sau față de alte rude ale acesteia ori față de reședința, locul de muncă sau unitatea de învățământ a persoanei protejate;
 
-e) centre pentru servicii de informare și sensibilizare a populației.
+e) interdicția pentru agresor de a se deplasa în anumite localități sau zone determinate pe care persoana protejată le frecventează ori le vizitează periodic;
 
-(2) Unitățile pentru prevenirea și combaterea violenței în familie oferă gratuit servicii sociale destinate victimelor violenței în familie.
+f) interzicerea oricărui contact, inclusiv telefonic, prin corespondență sau în orice alt mod, cu victima;
+
+g) obligarea agresorului de a preda poliției armele deținute;
+
+h) încredințarea copiilor minori sau stabilirea reședinței acestora.
+
+(2) Prin aceeași hotărâre, instanța poate dispune și suportarea de către agresor a chiriei și/sau a întreținerii pentru locuința temporară unde victima, copiii minori sau alți membri de familie locuiesc ori urmează să locuiască din cauza imposibilității de a rămâne în locuința familială.
+
+(3) Pe lângă oricare dintre măsurile dispuse potrivit alin. (1), instanța poate dispune și obligarea agresorului de a urma consiliere psihologică, psihoterapie sau poate recomanda luarea unor măsuri de control, efectuarea unui tratament ori a unor forme de îngrijire, în special în scopul dezintoxicării.

@@ -1,9 +1,9 @@
 ---
-articol: 27^9
+articol: 33
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 27^9
+# Articolul 33
 
 La expirarea duratei măsurilor de protecție, persoana protejată poate solicita un nou ordin de protecție, dacă există indicii că, în lipsa măsurilor de protecție, viața, integritatea fizică sau psihică ori libertatea i-ar fi puse în pericol.

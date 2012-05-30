@@ -8,6 +8,6 @@ cale: ["Capitolul I"]
 
 (1) Ocrotirea și sprijinirea familiei, dezvoltarea și consolidarea solidarității familiale, bazată pe prietenie, afecțiune și întrajutorare morală și materială a membrilor familiei, constituie un obiectiv de interes național.
 
-(1^1) Prevenirea și combaterea violenței în familie fac parte din politica integrată de ocrotire și sprijinire a familiei și reprezintă o importantă problemă de sănătate publică.
+(2) Prevenirea și combaterea violenței în familie fac parte din politica integrată de ocrotire și sprijinire a familiei și reprezintă o importantă problemă de sănătate publică.
 
-(2) Statul român, prin autoritățile competente, elaborează și implementează politici și programe destinate prevenirii și combaterii violenței în familie, precum și protecției victimelor violenței în familie.
+(3) Statul român, prin autoritățile competente, elaborează și implementează politici și programe destinate prevenirii și combaterii violenței în familie, precum și protecției victimelor violenței în familie.

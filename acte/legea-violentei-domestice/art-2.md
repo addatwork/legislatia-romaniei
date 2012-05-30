@@ -6,6 +6,16 @@ cale: ["Capitolul I"]
 
 # Articolul 2
 
-(1) În sensul prezentei legi, violența în familie reprezintă orice acțiune sau inacțiune intenționată, cu excepția acțiunilor de autoapărare ori de apărare, manifestată fizic sau verbal, săvârșită de către un membru de familie împotriva altui membru al aceleiași familii, care provoacă ori poate cauza un prejudiciu sau suferințe fizice, psihice, sexuale, emoționale ori psihologice, inclusiv amenințarea cu asemenea acte, constrângerea sau privarea arbitrară de libertate.
+Protecția și promovarea drepturilor victimelor violenței în familie se realizează în conformitate cu următoarele principii:
 
-(2) Constituie, de asemenea, violență în familie împiedicarea femeii de a-și exercita drepturile și libertățile fundamentale.
+a) principiul legalității;
+
+b) principiul respectării demnității umane;
+
+c) principiul prevenirii săvârșirii actelor de violență în familie;
+
+d) principiul celerității;
+
+e) principiul parteneriatului;
+
+f) principiul egalității de șanse și de tratament.

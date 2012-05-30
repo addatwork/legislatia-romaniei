@@ -1,10 +1,10 @@
 ---
-articol: 28^1
+articol: 37
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 28^1
+# Articolul 37
 
 (1) Ministerul Muncii, Familiei și Protecției Sociale poate finanța sau, după caz, cofinanța programe de interes național care au ca scop prevenirea și combaterea violenței în familie, precum și ocrotirea și sprijinirea familiei în vederea creșterii calității vieții acesteia, din fonduri alocate de la bugetul de stat cu această destinație, din fonduri externe rambursabile și nerambursabile, precum și din alte resurse, în condițiile legii.
 

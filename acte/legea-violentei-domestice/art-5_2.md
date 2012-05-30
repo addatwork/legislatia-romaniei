@@ -1,9 +1,0 @@
----
-articol: 5^2
-titlu: ""
-cale: ["Capitolul I"]
----
-
-# Articolul 5^2
-
-Ministerul Educației, Cercetării, Tineretului și Sportului realizează, cu sprijinul celorlalte ministere implicate și în colaborare cu organizațiile neguvernamentale cu activitate în domeniu, programe educative pentru părinți și copii, în vederea prevenirii violenței în familie.

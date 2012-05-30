@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 41
+
+Prezenta lege intră în vigoare la 90 de zile de la data publicării ei în Monitorul Oficial al României, Partea I.

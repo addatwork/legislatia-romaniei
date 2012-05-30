@@ -1,9 +1,9 @@
 ---
-articol: 27^11
+articol: 35
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IX"]
 ---
 
-# Articolul 27^11
+# Articolul 35
 
 Dacă, odată cu soluționarea cererii, instanța constată existența uneia dintre situațiile care necesită instituirea unei măsuri de protecție specială a copilului, va sesiza de îndată autoritatea publică locală cu atribuții privind protecția copilului.
