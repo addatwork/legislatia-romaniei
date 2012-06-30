@@ -8,6 +8,8 @@ cale: ["Titlul I", "Capitolul IV"]
 
 (1) Activitatea de control în sănătatea publică se exercită de către personalul de specialitate împuternicit de instituțiile cu atribuții în domeniul controlului în sănătatea publică, conform normelor generale și specifice elaborate de către acestea și aprobate prin ordin al ministrului sănătății.
 
+(1^1) Furnizorii de servicii medicale din sectorul public și privat, precum și toate unitățile supuse inspecției sanitare, conform legislației în vigoare din domeniul sănătății publice, au obligația de a permite accesul persoanelor împuternicite de către Ministerul Sănătății în vederea efectuării controlului.
+
 (2) Pentru exercitarea activității de control în sănătatea publică, personalul împuternicit are drept de:
 
 a) acces în orice tip de unități, la documente, informații, conform competențelor;
@@ -23,3 +25,5 @@ c) a constata și a sancționa contravențiile prevăzute de legislația din dom
 (5) Concluziile activităților de control, abaterile de la normele legale, recomandările și termenele de remediere a deficiențelor, precum și alte măsuri legale aplicate se consemnează în procese-verbale de constatare a condițiilor igienico-sanitare, rapoarte de inspecție și procese-verbale de constatare a contravențiilor, dacă este cazul.
 
 (6) În exercitarea activității, personalul împuternicit asigură păstrarea confidențialității datelor, cu excepția situațiilor care constituie un risc pentru sănătatea publică, caz în care comunicarea se va face prin reprezentantul legal.
+
+(7) Refuzul de a permite accesul personalului împuternicit în vederea efectuării controlului sau de a accepta efectuarea controlului ori de a pune la dispoziția acestui personal documentele și informațiile necesare realizării atribuțiilor de control se sancționează conform legislației în vigoare.
