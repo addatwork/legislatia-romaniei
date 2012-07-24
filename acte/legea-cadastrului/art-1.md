@@ -10,20 +10,22 @@ cale: ["Titlul I", "Capitolul I"]
 
 a) determinarea informațiilor tehnice, economice și juridice referitoare la imobile;
 
-b) asigurarea publicității drepturilor reale imobiliare în baza actelor prin care s-au constituit, transferat, modificat sau stins aceste drepturi;
+b) asigurarea publicității drepturilor reale imobiliare, a drepturilor personale, a actelor și faptelor juridice, precum și a oricăror altor raporturi juridice, prin cartea funciară;
 
-c) susținerea sistemului de impozitare și a pieței imobiliare;
+c) furnizarea de date instituțiilor publice ale statului, necesare sistemului de impozitare și pieței imobiliare;
 
-d) contribuția la asigurarea securității tranzacțiilor imobiliare și facilitarea creditului ipotecar.
+d) contribuie la asigurarea securității tranzacțiilor imobiliare și la facilitarea creditului ipotecar.
 
-(2) Cadastrul realizează descrierea proprietăților imobiliare și reprezentarea lor în planul cadastral.
+(2) Cadastrul realizează identificarea, măsurarea, descrierea și înregistrarea imobilelor în documentele cadastrale și reprezentarea acestora pe hărți și planuri cadastrale.
 
-(3) Cartea funciară cuprinde descrierea proprietăților funciare, cu arătarea drepturilor reale imobiliare.
+(3) Cartea funciară cuprinde descrierea imobilelor și înscrierile referitoare la drepturile reale imobiliare, la drepturile personale, la actele, faptele sau la raporturile juridice care au legătură cu imobilele.
 
-(4) Evidența imobilelor înscrise în planul cadastral și în cartea funciară se actualizează la cererea persoanelor interesate sau la inițiativa autorităților publice ori din oficiu. Autoritățile publice și titularii de drepturi asupra imobilelor au obligația de a sprijini crearea și actualizarea cadastrului prin punerea la dispoziție cu titlu gratuit a datelor și informațiilor deținute. Autoritățile administrației publice locale sunt obligate să acorde sprijin informațional, tehnic și de altă natură, în limitele competențelor, la crearea și actualizarea sistemului de cadastru și carte funciară.
+(4) Evidența imobilelor înscrise în planul cadastral și în cartea funciară se realizează și se actualizează din oficiu, la cererea persoanelor interesate sau la inițiativa autorităților publice. Autoritățile publice și titularii de drepturi asupra imobilelor au obligația de a sprijini crearea și actualizarea cadastrului prin punerea la dispoziție cu titlu gratuit a datelor și informațiilor deținute. Autoritățile administrației publice locale sunt obligate să acorde sprijin informațional, tehnic și de altă natură, în limitele competențelor, la crearea și actualizarea sistemului de cadastru și carte funciară.
 
-(5) Prin imobil, în sensul prezentei legi, se înțelege una sau mai multe parcele alăturate, cu sau fără construcții, de pe teritoriul unei unități administrativ-teritoriale, indiferent de categoria de folosință, aparținând unui proprietar sau mai multor proprietari, în cazul coproprietății, care se identifică printr-un număr cadastral unic și se înscrie într-o carte funciară.
+(5) Prin imobil, în sensul prezentei legi, se înțelege terenul, cu sau fără construcții, de pe teritoriul unei unități administrativ-teritoriale, aparținând unuia sau mai multor proprietari, care se identifică printr-un număr cadastral unic.
 
-(6) Entitățile de bază ale acestui sistem sunt parcela, construcția și proprietarul.
+(5^1) Imobilul definit la alin. (5) se înscrie într-o carte funciară.
 
-(7) Prin parcelă se înțelege suprafața de teren cu o singură categorie de folosință.
+(6) Entitățile de bază ale acestui sistem sunt imobilul și proprietarul.
+
+(7) Abrogat.

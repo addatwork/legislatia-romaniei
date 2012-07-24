@@ -14,7 +14,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 (4) Abrogat.
 
-(5) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se îndreaptă la biroul unde se află cartea funciară în care urmează să se facă înscrierea.
+(5) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se va transmite la biroul teritorial în circumscripția căruia este situat imobilul.
 
 (6) Intabularea sau înscrierea provizorie poate fi cerută de orice persoană care, potrivit înscrisului original, hotărârii judecătorești sau hotărârii autorității administrative, urmează să strămute, să constituie, să modifice, să dobândească sau să stingă un drept tabular.
 

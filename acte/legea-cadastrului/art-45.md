@@ -19,3 +19,5 @@ cale: ["Titlul II", "Capitolul I"]
 (6) Constatarea încetării destinației de folosință comună pentru aceste părți se face prin hotărâre a adunării generale a asociației de proprietari, adoptată cu o majoritate de două treimi din numărul coproprietarilor.
 
 (7) Imobilul, respectiv partea din imobil rezultat/ă din înstrăinare se va înscrie în cartea funciară urmând procedura cadastral-juridică reglementată la alin. (1).
+
+(8) Operațiunea de împărțire a unei construcții - condominiu în mai multe unități individuale se numește apartamentare. Operațiunea de împărțire a unei unități individuale în mai multe unități individuale noi se numește subapartamentare. Aceste operațiuni se fac în baza unei documentații cadastrale și a actului autentic, întocmite în condițiile legii.

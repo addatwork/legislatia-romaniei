@@ -28,6 +28,16 @@ h) nerespectarea prevederilor legale cu privire la întocmirea, evidența, multi
 
 i) întocmirea de acte translative de proprietate fără extras de carte funciară.
 
-(3) Faptele prevăzute la alin. (2) lit. a) și b) se sancționează cu amendă de la 200 lei (RON) la 500 lei (RON), iar cele prevăzute la alin. (2) lit. c)-i) cu amendă de la 1.000 lei (RON) la 2.000 lei (RON) și/sau suspendarea autorizației.
+j) nerespectarea de către reprezentantul unității administrativ-teritoriale a obligației de a furniza și de a actualiza datele cu privire la nomenclatura stradală proprie, conform art. 4^1 alin. (3);
+
+k) nerespectarea obligației de către secretarul unității administrativ-teritoriale sau de către delegatul acestuia de a comunica Camerei Notarilor Publici competente sesizarea pentru deschiderea procedurii succesorale privind defuncții cu ultimul domiciliu în unitatea administrativ-teritorială în cauză;
+
+l) refuzul semnării sau eliberării de către reprezentantul unității administrativ-teritoriale a documentelor necesare realizării lucrărilor de cadastru sau pentru înscrierea în cartea funciară;
+
+m) refuzul emiterii certificatului fiscal sau a certificatului prevăzut la art. 55 alin. (1), (1^1) și (1^2);
+
+n) refuzul avizării planului parcelar de către primar.
+
+(3) Faptele prevăzute la alin. (2) lit. a) și b) se sancționează cu amendă de la 400 lei la 1.000 lei, iar cele prevăzute la alin. (2) lit. c)-n) cu amendă de la 2.000 lei la 4.000 lei și/sau suspendarea ori retragerea autorizației de a desfășura lucrări de specialitate.
 
 (4) Amenzile se aplică persoanelor fizice și juridice, după caz, și limitele acestora se vor actualiza, pe baza indicilor de inflație stabiliți de Institutul Național de Statistică, prin ordin al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.

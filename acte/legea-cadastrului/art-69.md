@@ -10,7 +10,9 @@ cale: ["Titlul III", "Capitolul III"]
 
 (2) Abrogat.
 
-(3) Titularii sarcinilor înscrise în registrele de transcripțiuni-inscripțiuni care vor solicita deschiderea cărților funciare pentru imobilele în cauză, în condițiile prezentei legi, și reînnoirea sarcinilor până la data de 31 decembrie 2016 vor beneficia de scutire de la plata tarifelor.
+(3) Până la data de 31 decembrie 2020, titularii sarcinilor înscrise în registrele de transcripțiuni-inscripțiuni vor solicita deschiderea cărților funciare pentru imobilele în cauză, în condițiile prezentei legi, și transcrierea sarcinilor valabile, cu scutire de la plata tarifelor.
+
+(3^1) Sarcinile care sunt stinse prin împlinirea termenului sau din orice altă cauză nu vor mai fi înscrise în cărțile funciare, iar dacă s-au înscris, acestea vor putea fi radiate la cererea persoanelor menționate în cuprinsul art. 11^3 alin. (2) sau din oficiu.
 
 (4) La data intrării în vigoare a prezentei legi se abrogă:
 

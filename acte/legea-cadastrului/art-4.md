@@ -38,9 +38,9 @@ n) asigură înscrierea căilor de atac împotriva înregistrărilor de carte fu
 
 o) asigură înscrierea altor raporturi juridice, drepturi personale, interdicții, incapacități și litigii judiciare în legătură cu bunul imobil;
 
-p) asigură formarea și specializarea personalului de specialitate prin intermediul Centrului de Pregătire Profesională al Agenției Naționale, instituție fără personalitate juridică;
+p) asigură formarea profesională continuă și pregătirea personalului prin intermediul Centrului de Pregătire Profesională al Agenției Naționale, instituție fără personalitate juridică, prin Institutul Notarial Român sau prin alte entități abilitate;
 
-p^1) realizează și actualizează registrul electronic național al nomenclaturilor stradale. Registrul național al nomenclaturilor stradale constituie documentul unitar de evidență în care sunt înscrise nomenclaturile stradale de la nivelul comunelor, orașelor și al municipiilor;
+p^1) realizează, actualizează și administrează registrul electronic național al nomenclaturilor stradale;
 
 p^2) realizează și întreține geoportalul INSPIRE al României și asigură compatibilitatea acestuia cu geoportalul INSPIRE al Comunității Europene, îndeplinește alte atribuții care îi revin prin Ordonanța Guvernului nr. 4/2010 privind instituirea Infrastructurii naționale pentru informații spațiale în România.
 
