@@ -18,4 +18,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (6) Direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, vor comunica angajatorului, în termen de 5 zile, acordul pentru opțiunea exprimată în condițiile prevăzute la alin. (5).
 
-(7) În situația în care angajatorul nu poate asigura angajarea asistentului personal, se acordă indemnizația prevăzută la alin. (4), indiferent de opțiunea exprimată potrivit prevederilor alin. (1) și (4).
+(7) Abrogat.

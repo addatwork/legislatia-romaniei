@@ -18,6 +18,6 @@ d) transport urban gratuit, în condițiile prevăzute la art. 23;
 
 e) transport interurban, în condițiile prevăzute la art. 24.
 
-(2) Pe perioada concediului de odihnă al asistentului personal, angajatorul are obligația de a asigura persoanei cu handicap grav un înlocuitor al asistentului personal.
+(2) Pe perioada absenței temporare a asistentului personal, angajatorul are obligația de a asigura persoanei cu handicap grav un înlocuitor al asistentului personal.
 
 (3) În situația în care angajatorul nu poate asigura un înlocuitor al asistentului personal, persoanei cu handicap grav i se acordă indemnizația prevăzută la art. 43 alin. (1) sau găzduirea într-un centru de tip respiro.
