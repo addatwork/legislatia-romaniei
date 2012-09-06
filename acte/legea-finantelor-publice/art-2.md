@@ -14,6 +14,8 @@ cale: ["Capitolul I"]
 
 3. angajament legal - faza în procesul execuției bugetare reprezentând orice act juridic din care rezultă sau ar putea rezultă o obligație pe seama fondurilor publice;
 
+3^1. arierate - plăți restante cu o vechime mai mare de 90 de zile, calculată de la data scadenței;
+
 4. articol bugetar - subdiviziune a clasificației cheltuielilor bugetare, determinata în funcție de caracterul economic al operațiunilor în care acestea se concretizează și care desemnează natura unei cheltuieli, indiferent de acțiunea la care se referă;
 
 5. autorizare bugetară - aprobare data ordonatorilor de credite de a angaja și/sau de a efectua plati, într-o perioadă dată, în limita creditelor bugetare aprobate;
@@ -77,6 +79,8 @@ cale: ["Capitolul I"]
 34. ordonanțarea cheltuielilor - faza în procesul execuției bugetare în care se confirma ca livrările de bunuri și de servicii au fost efectuate sau alte creanțe au fost verificate și ca plata poate fi realizată;
 
 35. plata cheltuielilor - faza în procesul execuției bugetare reprezentând actul final prin care instituția publică achită obligațiile sale față de terți;
+
+35^1. plăți restante - sume datorate și neachitate care au depășit termenul de plată prevăzut de actele normative sau de contract/factură. Pentru sumele datorate și neachitate, reeșalonate la plată, cu acordul părților, se modifică termenul de plată în mod corespunzător;
 
 36. proces bugetar - etape consecutive de elaborare, aprobare, executare, control și raportare ale bugetului, care se încheie cu aprobarea contului general de execuție a acestuia;
 

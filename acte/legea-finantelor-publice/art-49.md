@@ -8,6 +8,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (1) Creditele bugetare aprobate prin bugetul de stat, bugetul asigurărilor sociale de stat și bugetele fondurilor speciale pot fi folosite, la cererea ordonatorilor principali de credite, numai după deschiderea de credite, repartizarea creditelor bugetare și/sau alimentarea cu fonduri a conturilor deschise pe seama acestora.
 
+(1^1) Creditele bugetare aprobate prin bugetul activităților finanțate integral din venituri proprii, bugetul Trezoreriei Statului, precum și bugetul instituțiilor publice finanțate integral sau parțial din venituri proprii vor fi utilizate în condițiile prezentului articol, potrivit procedurilor și calendarului aprobat prin ordin al ministrului finanțelor publice.
+
 (2) Aprobarea deschiderii de credite se face în limita creditelor bugetare și potrivit destinațiilor aprobate pe capitole, subcapitole, titluri de cheltuieli sau alte subdiviziuni ale clasificației bugetare, după caz, în raport cu gradul de folosire a fondurilor puse la dispoziție anterior, cu respectarea dispozițiilor legale care reglementează efectuarea cheltuielilor respective, precum și în funcție de gradul de încasare a veniturilor bugetare și de posibilitățile de finanțare a deficitului bugetar.
 
 (3) Deschiderile de credite pentru transferurile către bugetele locale, în cadrul limitelor prevăzute în bugetul de stat, se efectuează de Ministerul Finanțelor Publice prin direcțiile generale ale finanțelor publice, la cererea ordonatorilor principali de credite ai bugetelor locale și în funcție de necesitățile execuției bugetare, cu respectarea destinației.
