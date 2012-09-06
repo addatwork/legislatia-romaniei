@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 # Articolul 51 - Deschiderea de credite bugetare
 
-(1) Creditele bugetare aprobate prin bugetele locale pot fi folosite prin deschideri de credite efectuate de ordonatorii principali de credite ai acestora, în limita sumelor aprobate, potrivit destinației stabilite și cu respectarea dispozițiilor legale care reglementează efectuarea cheltuielilor respective.
+(1) Creditele bugetare aprobate prin bugetele prevăzute la art. 1 alin. (2) pot fi folosite prin deschideri de credite efectuate de ordonatorii de credite ai acestora, în limita sumelor aprobate, potrivit destinației stabilite și cu respectarea dispozițiilor legale care reglementează efectuarea cheltuielilor respective, precum și cu respectarea procedurilor și calendarului aprobat prin ordin al ministrului finanțelor publice.
 
 (2) Deschiderile de credite bugetare pentru transferurile de la bugetul de stat sau de la alte bugete către bugetele locale, în cadrul limitelor prevăzute în bugetele respective, se efectuează de către Ministerul Finanțelor Publice, pentru cele prevăzute la art. 34 alin. (1), prin direcțiile generale ale finanțelor publice, la cererea ordonatorilor principali de credite ai bugetelor locale, în funcție de necesitățile execuției bugetare, cu respectarea destinației, sau de către ceilalți ordonatori principali de credite, pentru transferurile prevăzute la art. 34 alin. (2).
 

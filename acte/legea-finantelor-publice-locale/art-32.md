@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 32 - Cote defalcate din impozitul pe venit
 
-(1) Din impozitul pe venit încasat la bugetul de stat la nivelul fiecărei unități administrativ-teritoriale, cu excepția impozitului pe veniturile din pensii, se alocă lunar, în termen de 5 zile lucrătoare de la finele lunii în care s-a încasat acest impozit, o cotă de:
+(1) Din impozitul pe venit încasat la bugetul de stat la nivelul fiecărei unități administrativ-teritoriale în luna anterioară, cu excepția impozitului pe veniturile din pensii, se alocă lunar, până cel târziu la data de 8 a lunii în curs, o cotă de:
 
 a) 41,75% la bugetele locale ale comunelor, orașelor și municipiilor pe al căror teritoriu își desfășoară activitatea plătitorii de impozit pe venit;
 

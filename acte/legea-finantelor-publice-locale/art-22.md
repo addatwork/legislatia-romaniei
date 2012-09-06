@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 # Articolul 22 - Rolul ordonatorilor de credite
 
-(1) Ordonatorii principali de credite analizează modul de utilizare a creditelor bugetare aprobate prin bugetele locale și prin bugetele instituțiilor publice, ai căror conducători sunt ordonatori secundari sau terțiari de credite, după caz, și aproba efectuarea cheltuielilor din bugetele proprii, cu respectarea dispozițiilor legale.
+(1) Ordonatorii principali de credite repartizează creditele bugetare aprobate prin bugetele locale, pentru bugetul propriu și pentru bugetele instituțiilor publice subordonate, ai căror conducători sunt ordonatori secundari sau terțiari de credite, după caz, și aprobă efectuarea cheltuielilor din bugetele proprii, cu respectarea dispozițiilor legale.
 
 (2) Ordonatorii secundari de credite repartizează creditele bugetare aprobate potrivit art. 19 alin. (1) lit. b), pentru bugetul propriu și pentru bugetele instituțiilor publice ai căror conducători sunt ordonatori terțiari de credite, și aprobă efectuarea cheltuielilor din bugetele proprii, cu respectarea dispozițiilor legale.
 

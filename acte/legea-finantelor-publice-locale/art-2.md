@@ -16,6 +16,8 @@ cale: ["Capitolul I"]
 
 4. articol bugetar - subdiviziune a clasificației cheltuielilor bugetare, determinată în funcție de caracterul economic al operațiunilor în care acestea se concretizează și care desemnează natura unei cheltuieli, indiferent de acțiunea la care se referă;
 
+4^1. arierate - plăți restante cu o vechime mai mare de 90 de zile, calculată de la data scadenței;
+
 5. autorități ale administrației publice locale - consiliile locale ale comunelor, orașelor, municipiilor, sectoarelor municipiului București, consiliile județene și Consiliul General al Municipiului București, ca autorități deliberative, primarii, primarii de sectoare și primarul general al municipiului București, ca autorități executive;
 
 6. buget - documentul prin care sunt prevăzute și aprobate în fiecare an veniturile și cheltuielile sau, după caz, numai cheltuielile, în funcție de sistemul de finanțare a instituțiilor publice;
