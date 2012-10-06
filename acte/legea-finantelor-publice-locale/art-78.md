@@ -10,9 +10,9 @@ cale: ["Capitolul VIII"]
 
 a) nerespectarea dispozițiilor art. 9 alin. (2), art. 14 alin. (3) și (4), art. 19 alin. (2), art. 40, art. 44, art. 45, art. 57 și ale art. 69 alin. (2) și (4);
 
-b) nerespectarea dispozițiilor art. 5 alin. (2)-(4), art. 14 alin. (6), art. 24 alin. (3), art. 26 alin. (4), art. 32 alin. (1)-(4), art. 33 alin. (3)-(6), art. 39 alin. (2), art. 49 alin. (3)-(5) și (7) art. 51 alin. (1), art. 54 alin. (2)-(6) și (9), art. 55 alin. (1), art. 56 alin. (1), art. 70 alin. (1), art. 72 alin. (2), art. 73 alin. (3), art. 74 alin. (4), (6) și (13), art. 75 alin. (19) și ale art. 76^1;
+b) nerespectarea dispozițiilor art. 5 alin. (2)-(4), art. 24 alin. (3), art. 26 alin. (4), art. 32 alin. (1)-(4), art. 33 alin. (3)-(6), art. 39 alin. (2), art. 49 alin. (3)-(5) și (7), art. 51 alin. (1), art. 54 alin. (2)-(6) și (9), art. 55 alin. (1), art. 56 alin. (1), art. 70 alin. (1), art. 72 alin. (2), art. 73 alin. (3), art. 74 alin. (4), (6) și (13), art. 75 alin. (19) și ale art. 76^1;
 
-c) nerespectarea dispozițiilor art. 4 alin. (4) și (6), art. 14 alin. (1), art. 23, art. 30 alin. (3)-(6), art. 32 alin. (7), art. 38, art. 39 alin. (3)-(6), art. 63, art. 73 alin. (1) și ale art. 75 alin. (4) și (6).
+c) nerespectarea dispozițiilor art. 4 alin. (4) și (6), art. 14 alin. (1) și (6), art. 23, art. 30 alin. (3)-(6), art. 32 alin. (7), art. 38, art. 39 alin. (3)-(6), art. 63, art. 73 alin. (1) și ale art. 75 alin. (4) și (6);
 
 d) nerespectarea dispozițiilor art. 14 alin. (8), art. 49 alin. (8), (9), (12)-(14), art. 61 alin. (3).
 
