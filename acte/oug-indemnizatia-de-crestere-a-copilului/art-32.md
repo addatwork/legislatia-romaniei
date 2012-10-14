@@ -8,9 +8,7 @@ cale: []
 
 (1) Oricare dintre părinții firești sau persoanele prevăzute la art. 8 alin. (2) care au în întreținere un copil cu dizabilitate beneficiază, după caz, de următoarele drepturi:
 
-a) program de lucru redus la 4 ore pentru unul dintre părinți sau pentru persoana aflată în una dintre situațiile prevăzute la art. 8 alin. (2) care se ocupă efectiv de îngrijirea copilului cu dizabilitate (gravă sau accentuată), până la împlinirea de către acesta a vârstei de 18 ani, la solicitarea părintelui, în condițiile prevăzute de Legea nr. 53/2003
-
-- Codul muncii, republicată, fără afectarea drepturilor de asigurări sociale prevăzute de lege;
+a) program de lucru redus la 4 ore pentru unul dintre părinți sau pentru persoana aflată în una dintre situațiile prevăzute la art. 8 alin. (2) care se ocupă efectiv de îngrijirea copilului cu dizabilitate (gravă sau accentuată), până la împlinirea de către acesta a vârstei de 18 ani, la solicitarea părintelui, în condițiile prevăzute de Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare;
 
 b) concedii medicale, acordate în condițiile legii, pentru îngrijirea copilului cu dizabilitate care necesită internare, tratament ambulatoriu sau la domiciliu pentru afecțiuni intercurente, precum și pentru recuperare/reabilitare, până la împlinirea de către copil a vârstei de 18 ani;
 

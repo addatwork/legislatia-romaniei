@@ -14,9 +14,9 @@ b) concediu pentru creșterea copilului în vârstă de până la 2 ani, precum 
 
 (1^1) Limitele minimă și maximă ale indemnizației se stabilesc prin raportare la indicatorul social de referință, denumit în continuare ISR
 
-(2) Indemnizația lunară prevăzută la alin. (1) lit. a) se stabilește în cuantum de 75% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 6,8 ISR.
+(2) Indemnizația lunară prevăzută la alin. (1) lit. a) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 6,8 ISR.
 
-(3) Indemnizația lunară prevăzută la alin. (1) lit. b) se stabilește în cuantum de 75% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 2,4 ISR.
+(3) Indemnizația lunară prevăzută la alin. (1) lit. b) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 2,4 ISR.
 
 (4) Abrogat.
 
@@ -36,7 +36,7 @@ f) se află în perioada de întrerupere temporară a activității, din iniția
 
 g) au beneficiat de concediu și indemnizație lunară pentru creșterea copilului;
 
-h) au beneficiat de concediu și indemnizație lunară pentru creșterea copilului cu handicap;
+h) au beneficiat de concediu și indemnizație lunară pentru creșterea sau, după caz, pentru îngrijirea copilului cu handicap;
 
 i) au beneficiat de concediu fără plată pentru creșterea copilului;
 
@@ -46,7 +46,7 @@ k) au însoțit soțul/soția trimis/trimisă în misiune permanentă în străi
 
 l) au efectuat sau efectuează serviciul militar pe bază de voluntariat, au fost concentrați, mobilizați sau în prizonierat;
 
-m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației, Cercetării, Tineretului și Sportului, cu excepția situației de întrerupere a cursurilor din motive medicale;
+m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației, Cercetării, Tineretului și Sportului, cu excepția situației de întrerupere a cursurilor din motive medicale;
 
 n) au calitatea de doctorand, în condițiile prevăzute de Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare;
 

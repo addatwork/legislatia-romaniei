@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 16
 
-(1) Dreptul la indemnizațiile prevăzute la art. 2 alin. (1), respectiv la art. 5 și art. 9 alin. (5) și (6) încetează cu ziua următoare celei în care:
+(1) Dreptul la indemnizațiile prevăzute la art. 2 alin. (1), respectiv la art. 5 și art. 9 alin. (4) și (5) încetează cu ziua următoare celei în care:
 
 a) copilul a împlinit vârsta de un an sau, după caz, 2 ani, respectiv de 3 ani, în cazul copilului cu handicap;
 
@@ -14,7 +14,7 @@ b) a avut loc decesul copilului.
 
 c) beneficiarul se află în situația prevăzută la art. 38 alin. (7).
 
-(2) Dreptul la indemnizațiile prevăzute la art. 2 alin. (1), respectiv la art. 5 și art. 9 alin. (5) și (6) se suspendă începând cu ziua următoare celei în care:
+(2) Dreptul la indemnizațiile prevăzute la art. 2 alin. (1), respectiv la art. 5 și art. 9 alin. (4) și (5) se suspendă începând cu ziua următoare celei în care:
 
 a) beneficiarul este decăzut din drepturile părintești;
 
@@ -32,7 +32,9 @@ g) beneficiarul a decedat;
 
 h) în situația în care beneficiarul nu mai îndeplinește condițiile prevăzute la art. 12;
 
-i) beneficiarul realizează venituri supuse impozitului și copilul nu a împlinit vârsta de un an, respectiv 3 ani în cazul copilului cu handicap;
+i) beneficiarul realizează venituri supuse impozitului și copilul nu a împlinit vârsta de un an, 2 ani, respectiv 3 ani în cazul copilului cu handicap;
+
+j) se constată că timp de 3 luni consecutive se înregistrează mandate poștale returnate.
 
 k) beneficiarul se află în situația prevăzută la art. 38 alin. (4).
 

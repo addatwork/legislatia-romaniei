@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 25
 
-(1) Angajatorul are obligația de a aproba concediul pentru creșterea copilului prevăzut la art. 2 alin. (1), precum și concediul fără plată prevăzut la art. 6 alin. (1) și art. 10 alin. (1) și (2). Perioada de acordare se stabilește de comun acord cu angajatul.
+(1) Angajatorul are obligația de a aproba concediul pentru creșterea copilului prevăzut la art. 2 alin. (1), precum și concediul fără plată prevăzut la art. 6 alin. (1). Perioada de acordare se stabilește de comun acord cu angajatul.
 
 (2) Este interzis angajatorului să dispună încetarea raporturilor de muncă sau de serviciu în cazul:
 
