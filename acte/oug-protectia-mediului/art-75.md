@@ -28,7 +28,7 @@ i) organizează sistemul național de monitorizare integrată a calității medi
 
 j) creează cadrul instituțional-administrativ pentru identificarea și promovarea programelor de cercetare, pentru formarea și instruirea unui personal calificat pentru supraveghere, analiză, evaluare și control al mediului;
 
-k) implementează politicile, strategiile și reglementările de protecția mediului prin Agenția Națională pentru Protecția Mediului și agențiile regionale și județene pentru protecția mediului;
+k) implementează politicile, strategiile și reglementările de protecție a mediului prin Agenția Națională pentru Protecția Mediului și agențiile județene pentru protecția mediului;
 
 l) numește comisii de experți pentru evaluarea prejudiciului adus mediului prin anumite activități care implică organisme modificate genetic;
 
@@ -61,3 +61,5 @@ x) elaborează Programul Operațional Sectorial Mediu având responsabilitatea m
 y) propune, în situații speciale constatate pe baza datelor obținute din supravegherea mediului, declararea prin hotărâre a Guvernului de zone de risc înalt de poluare în anumite regiuni ale țării și elaborează, împreună cu alte autorități publice centrale și locale, programe speciale pentru înlăturarea riscului survenit în aceste zone, care se aprobă prin hotărâre a Guvernului. După eliminarea factorilor de risc înalt de poluare, pe baza noilor date rezultate din supravegherea evoluției stării mediului, zona respectivă este declarată reintrată în normalitate;
 
 z) autorizarea laboratoarelor pentru controlul calității mediului.
+
+z^1) plătește, în condițiile legii, contribuții obligatorii sau voluntare la organizațiile constituite în baza tratatelor și convențiilor internaționale la care România este parte, prin Ministerul Mediului și Pădurilor, în limita bugetului aprobat.

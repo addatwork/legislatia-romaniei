@@ -28,17 +28,17 @@ b) de a evalua respectarea politicii de mediu, inclusiv realizarea obiectivelor 
 
 9. autorizație de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, prin care sunt stabilite condițiile și/sau parametrii de funcționare ai unei activități existente sau ai unei activități noi cu posibil impact semnificativ asupra mediului, obligatoriu la punerea în funcțiune;
 
-10. autorizație integrată de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, care acordă dreptul de a exploata în totalitate sau în parte o instalație, în anumite condiții, care să garanteze că instalația corespunde prevederilor privind prevenirea și controlul integrat al poluării; autorizația poate fi emisă pentru una sau mai multe instalații ori părți ale acesteia, situate pe același amplasament și exploatate de același operator;
+10. autorizație integrată de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, cu informarea prealabilă a Agenției Naționale pentru Protecția Mediului, care acordă dreptul de a exploata în totalitate sau în parte o instalație, în anumite condiții, care să garanteze că instalația corespunde prevederilor privind prevenirea și controlul integrat al poluării; autorizația poate fi emisă pentru una sau mai multe instalații ori părți ale acesteia, situate pe același amplasament și exploatate de același operator;
 
 11. autorizație privind activități cu organisme modificate genetic - actul administrativ emis de autoritatea competentă pentru protecția mediului, conform dispozițiilor legale în vigoare, care reglementează condițiile de introducere deliberată în mediu și/sau pe piață a organismelor modificate genetic și pentru utilizarea în condiții de izolare a microorganismelor modificate genetic;
 
-12. autoritate competentă pentru protecția mediului autoritatea publică centrală pentru protecția mediului, Agenția Națională pentru Protecția Mediului sau agențiile pentru protecția mediului, respectiv agențiile regionale pentru protecția mediului și agențiile județene pentru protecția mediului, Administrația Rezervației Biosferei „Delta Dunării”, precum și Garda Națională de Mediu și structurile subordonate acesteia;
+12. autoritate competentă pentru protecția mediului - autoritatea publică centrală pentru protecția mediului, Agenția Națională pentru Protecția Mediului, agențiile județene pentru protecția mediului, Administrația Rezervației Biosferei „Delta Dunării”, precum și Garda Națională de Mediu și structurile subordonate acesteia;
 
 13. avize de mediu emise de autoritatea competentă pentru protecția mediului:
 
 a) aviz de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, care confirmă integrarea aspectelor privind protecția mediului în planul sau programul supus adoptării;
 
-b) avizul de mediu pentru produse de protecție a plantelor, respectiv pentru autorizarea îngrășămintelor chimice - act administrativ emis de autoritatea publică centrală pentru protecția mediului, necesar în procedura de omologare a produselor de protecție a plantelor și, respectiv, de autorizare a îngrășămintelor chimice;
+b) avizul de mediu pentru produse de protecție a plantelor, respectiv pentru autorizarea îngrășămintelor - act administrativ emis de autoritatea competentă de implementare pentru protecția mediului, prin compartimentul cu atribuții în domeniul respectiv, necesar în procedura de omologare a produselor de protecție a plantelor și, respectiv, de autorizare a îngrășămintelor;
 
 c) aviz Natura 2000 - actul administrativ emis de autoritatea competentă pentru protecția mediului, care conține concluziile evaluării adecvate și prin care se stabilesc condițiile de realizare a planului sau proiectului din punctul de vedere al impactului asupra ariilor naturale protejate de interes comunitar, incluse sau care urmează să fie incluse în rețeaua ecologică Natura 2000;
 

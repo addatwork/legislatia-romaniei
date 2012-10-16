@@ -14,33 +14,29 @@ a) un reprezentant al autorității publice centrale pentru protecția mediului;
 
 b) un reprezentant al Agenției Naționale pentru Protecția Mediului;
 
-b^1) un reprezentant al Agenției Naționale pentru Ariile Naturale Protejate și Conservarea Biodiversității;
+c) un reprezentant al agențiilor județene pentru protecția mediului din regiunea respectivă, desemnat de către Agenția Națională pentru Protecția Mediului;
 
-c) un reprezentant al agenției regionale pentru protecția mediului;
+d) un reprezentant al Gărzii Naționale de Mediu;
 
-d) un reprezentant al agențiilor județene pentru protecția mediului din regiunea respectivă, desemnat de către Agenția Națională pentru Protecția Mediului;
+e) un reprezentant desemnat de autoritatea publică centrală din domeniul finanțelor publice din cadrul unui județ din regiunea respectivă;
 
-e) un reprezentant al Comisariatului regional din regiunea respectivă al Gărzii Naționale de Mediu;
+f) un reprezentant al autorității publice din domeniul sănătății din regiunea respectivă;
 
-f) un reprezentant desemnat de autoritatea publică centrală în domeniul finanțelor publice, din cadrul unui județ din regiunea respectivă;
+g) un reprezentant al autorității publice centrale din domeniul agriculturii și dezvoltării rurale;
 
-g) un reprezentant al autorității publice în domeniul sănătății, din regiunea respectivă;
+h) un prefect din regiunea respectivă, nominalizat de autoritatea publică centrală din domeniul administrației publice;
 
-h) un reprezentant al autorității publice centrale din domeniul agriculturii, pădurilor și dezvoltării rurale, din regiunea respectiva;
+i) un președinte de consiliu județean, nominalizat de președinții consiliilor județene din regiunea respectivă;
 
-i) un prefect din regiunea respectivă, nominalizat de autoritatea publică centrală în domeniul administrației publice;
+j) un reprezentant al administrației bazinale din regiunea respectivă;
 
-j) un președinte de consiliu județean, nominalizat de președinții consiliilor județene din regiunea respectivă;
+k) un reprezentant al operatorilor din regiunea respectivă, desemnat de agenția județeană pentru protecția mediului;
 
-k) un reprezentant al Direcției Apelor din regiunea respectivă;
+l) un reprezentant al autorității publice centrale din domeniul transporturilor și infrastructurii;
 
-l) un reprezentant al operatorilor din regiunea respectivă, desemnat de agenția regională pentru protecția mediului;
+m) un reprezentant ales de organizațiile neguvernamentale cu sediul în regiunea respectivă;
 
-m) un reprezentant al autorității publice centrale în domeniul transporturilor, construcțiilor și turismului;
-
-n) un reprezentant ales de organizațiile neguvernamentale cu sediul în regiunea respectivă.
-
-o) un primar de municipiu reședință de județ, nominalizat de primării celorlalte municipii reședință de județ din regiunea respectivă.
+n) un primar de municipiu reședință de județ, nominalizat de primarii celorlalte municipii reședință de județ din regiunea respectivă.
 
 (3) Reprezentanții autorităților publice sunt desemnați de conducătorii autorităților respective.
 

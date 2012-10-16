@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 7
 
-(1) Coordonarea, reglementarea și implementarea în domeniul protecției mediului revin autorității publice centrale pentru protecția mediului, Agenției Naționale pentru Protecția Mediului, agențiilor regionale și județene pentru protecția mediului, Administrației Rezervației Biosferei „Delta Dunării”.
+(1) Coordonarea, reglementarea și implementarea în domeniul protecției mediului revin autorității publice centrale pentru protecția mediului, Agenției Naționale pentru Protecția Mediului, agențiilor județene pentru protecția mediului, Administrației Rezervației Biosferei „Delta Dunării”.
 
 (2) În perimetrul Rezervației Biosferei "Delta Dunării" autoritatea publică teritorială pentru protecția mediului este reprezentată de Administrația Rezervației Biosferei "Delta Dunării".
 

@@ -6,7 +6,7 @@ cale: ["Capitolul XIV", "Secțiunea 1"]
 
 # Articolul 79
 
-(1) În exercitarea atribuțiilor ce le revin, comisarii regionali, comisarii șefi și comisarii Gărzii Naționale de Mediu, precum și persoane împuternicite din cadrul acesteia, au acces, în condițiile legii, oricând și în orice incintă unde se desfășoară o activitate generatoare de impact asupra mediului.
+(1) În exercitarea atribuțiilor ce le revin, comisarii-șefi și comisarii Gărzii Naționale de Mediu, precum și persoane împuternicite din cadrul acesteia au acces, în condițiile legii, oricând și în orice incintă unde se desfășoară o activitate generatoare de impact asupra mediului.
 
 (2) Mijloacele de transport și intervenție auto și navale din dotarea autorităților competente pentru protecția mediului sunt prevăzute cu girofar de culoare albastră și avertizare acustică.
 

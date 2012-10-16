@@ -8,7 +8,7 @@ cale: ["Capitolul X"]
 
 Autoritatea publică centrală pentru protecția mediului are următoarele atribuții și responsabilități:
 
-a) elaborează politica națională și coordonează acțiunile la nivel național, regional și local privind protecția atmosferei, schimbările climatice, precum și pentru protecția populației față de nivelurile de expunere la zgomotul ambiental ce poate avea efecte negative asupra sănătății umane, în conformitate cu politicile europene și internaționale specifice;
+a) elaborează politica națională și coordonează acțiunile la nivel național și local privind protecția atmosferei, schimbările climatice, precum și protecția populației față de nivelurile de expunere la zgomotul ambiental ce pot avea efecte negative asupra sănătății umane, în conformitate cu politicile europene și internaționale specifice;
 
 b) elaborează, promovează și actualizează Strategia națională în domeniul protecției atmosferei și Planul național de acțiune în domeniul protecției atmosferei;
 
