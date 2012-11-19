@@ -26,7 +26,7 @@ h) patrimoniul de afectațiune profesională - totalitatea bunurilor, drepturilo
 
 i) praxisul de medicină de familie - reunește patrimoniul de afectațiune profesională, infrastructura cabinetului, aflată în proprietatea sau în folosința medicului, și clientela;
 
-j) episodul de îngrijire - totalitatea consultatiilor/ intervențiilor determinate de o problemă de sănătate, din momentul apariției sale până la remisiunea completa;
+j) episodul de îngrijire - totalitatea consultațiilor/intervențiilor determinate de o problemă de sănătate, din momentul apariției sale până la remisiunea completă;
 
 k) serviciile de medicină de familie - serviciile furnizate de un cabinet de medicină de familie unei populații desemnate;
 
