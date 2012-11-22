@@ -1,15 +1,11 @@
 {
   "cod": "oug-case-de-marcat",
   "titlu": "Casele de marcat (OUG nr. 28/1999)",
-  "in_vigoare_din": "2011-08-29",
+  "in_vigoare_din": "2012-11-22",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 75 din 21 ianuarie 2005",
-  "act_modificator": {
-    "titlu": "Ordonanța Guvernului nr. 14/2011",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 604 din 26 august 2011",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/131038"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/131154",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/143067",
   "articole": 15,
   "cuprins": []
 }
