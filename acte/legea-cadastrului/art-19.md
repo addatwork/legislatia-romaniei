@@ -6,17 +6,17 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 19
 
-(1) Cartea funciară este alcătuită din titlu, indicând numărul ei și numele localității în care este situat imobilul, precum și din trei părți:
+(1) Cartea funciară este alcătuită din titlu, indicând numărul ei și numele localității în care este situat imobilul, precum și din 3 părți:
 
-A. Partea I, referitoare la descrierea imobilelor, care va cuprinde elementele evidențiate în documentația cadastrală:
+A. partea I, referitoare la descrierea imobilelor, care va cuprinde:
 
 a) numărul de ordine și cel cadastral al imobilului;
 
-b) suprafața imobilului, reieșită din măsurători cadastrale, destinația, categoriile de folosință și, după caz, construcțiile. Conținutul documentațiilor referitoare la scoaterea din circuitul agricol, precum și la schimbarea categoriei de folosință a imobilelor care fac obiectul înscrierii în sistemul integrat de cadastru și carte funciară se stabilește prin regulament aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
+b) suprafața imobilului, reieșită din măsurători cadastrale, destinația, categoriile de folosință și, după caz, construcțiile. Scoaterea definitivă și temporară din circuitul agricol a imobilelor situate în intravilanul aprobat potrivit legii se face prin autorizația de construire. Conținutul documentațiilor de scoatere definitivă/temporară din circuitul agricol, precum și schimbarea categoriei de folosință a imobilelor situate în intravilan se stabilesc prin regulament aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I. Scoaterea definitivă/temporară din circuitul agricol și schimbarea categoriei de folosință a imobilelor situate în extravilan se stabilesc prin regulament aprobat prin ordin comun al ministrului agriculturii și dezvoltării rurale și al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I;
 
-c) planul imobilului cu vecinătățile și descrierea imobilului constituie anexa la partea I a cărții funciare, întocmită conform regulamentului aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
+c) planul imobilului cu descrierea imobilului constituie anexa la partea I a cărții funciare, întocmită conform regulamentului aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I;
 
-B. Partea a II-a, referitoare la înscrierile privind dreptul de proprietate, care cuprinde:
+B. partea a II-a, referitoare la înscrierile privind dreptul de proprietate și alte drepturi reale, care cuprinde:
 
 a) numele proprietarului;
 
@@ -24,23 +24,25 @@ b) actul sau faptul juridic care constituie titlul dreptului de proprietate, pre
 
 c) strămutările proprietății;
 
-d) servituțile constituite în folosul imobilului;
+d) dreptul de administrare, dreptul de concesiune și dreptul de folosință cu titlu gratuit, corespunzătoare proprietății publice;
 
-e) faptele juridice, drepturile personale sau alte raporturi juridice, precum și acțiunile privitoare la proprietate;
+e) servituțile constituite în folosul imobilului;
 
-e^1) suprapunerea imobilelor înregistrate în planul cadastral de carte funciară, recepția propunerii de dezmembrare ori de comasare și respingerea acesteia, respingerea cererii de recepție și/sau de înscriere, în cazul imobilelor cu carte funciară deschisă;
+f) faptele juridice, drepturile personale sau alte raporturi juridice, precum și acțiunile privitoare la proprietate;
 
-e^2) obligații de a nu face: interdicțiile de înstrăinare, grevare, închiriere, dezmembrare, comasare, construire, demolare, restructurare și amenajare;
+g) recepția propunerii de dezmembrare ori de comasare și respingerea acesteia, respingerea cererii de recepție și/sau de înscriere, în cazul imobilelor cu carte funciară deschisă;
 
-e^3) clauza de inalienabilitate a imobilului, potrivit art. 628 alin. (2) din Codul civil, și clauza de insesizabilitate, potrivit art. 2.329 alin. (3) din Codul civil.
+h) obligații de a nu face; interdicțiile de înstrăinare, grevare, închiriere, dezmembrare, comasare, construire, demolare, restructurare și amenajare;
 
-f) orice modificări, îndreptări sau însemnări ce s-ar face în titlu, în partea I sau a II-a a cărții funciare, cu privire la înscrierile făcute.
+i) clauza de inalienabilitate a imobilului, potrivit art. 628 alin. (2) din Codul civil și clauza de insesizabilitate, potrivit art. 2.329 alin. (3) din Codul civil;
 
-C. Partea a III-a, referitoare la înscrierile privind dezmembrămintele dreptului de proprietate și sarcini, care va cuprinde:
+j) orice modificări, îndreptări sau însemnări ce s-ar face în titlu, în partea I sau a II-a a cărții funciare, cu privire la înscrierile făcute;
 
-a) dreptul de superficie, uzufruct, uz, folosință, abitație, concesiune, administrare, servituțile în sarcina fondului aservit, ipoteca și privilegiile imobiliare, precum și locațiunea și cesiunea de creanță sau de venituri;
+C. partea a III-a, referitoare la înscrierile privind dezmembrămintele dreptului de proprietate, drepturile reale de garanție și sarcini, care va cuprinde:
 
-b) faptele juridice, drepturile personale sau alte raporturi juridice, precum și acțiunile privitoare la drepturile reale înscrise în această parte;
+a) dreptul de superficie, uzufruct, uz, abitație, servituțile în sarcina fondului aservit, ipoteca și privilegiile imobiliare, precum și locațiunea și cesiunea de creanță;
+
+b) faptelejuridice, drepturile personale sau alte raporturi juridice, precum și acțiunile privitoare la drepturile reale înscrise în această parte;
 
 c) sechestrul, urmărirea imobilului sau a veniturilor sale;
 

@@ -26,4 +26,6 @@ cale: ["Titlul I", "Capitolul I"]
 
 (7) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se stabilesc prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin hotărâre a Guvernului.
 
+(7^1) Membrii consiliului de administrație primesc o indemnizație de ședință, care se plătește din bugetul Agenției Naționale. Cuantumul indemnizației de ședință se aprobă prin ordin al directorului general, la propunerea consiliului de administrație, și este de 20% din salariul de bază al directorului general. Secretarul consiliului de administrație primește o indemnizație de ședință aprobată de consiliul de administrație, la propunerea directorului general; cuantumul acesteia este de 7% din salariul de bază al directorului general al Agenției Naționale.
+
 (8) Directorul general este ordonator de credite și reprezintă Agenția Națională pe plan intern și internațional. În îndeplinirea atribuțiilor și responsabilităților, directorul general emite ordine cu caracter individual și normativ. Ordinele cu caracter normativ se publică în Monitorul Oficial al României, Partea I.
