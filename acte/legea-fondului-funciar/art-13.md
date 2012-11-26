@@ -11,3 +11,5 @@ cale: ["Capitolul II"]
 (2) Moștenitorii care nu-și pot dovedi aceasta calitate, întrucât terenurile nu s-au găsit în circuitul civil, sunt socotiți repuși de drept în termenul de acceptare cu privire la cota ce li se cuvine din terenurile ce au aparținut autorului lor. Ei sunt considerați că au acceptat moștenirea prin cererea pe care o fac comisiei.
 
 (3) Titlul de proprietate se emite cu privire la suprafața de teren determinata pe numele tuturor moștenitorilor, urmând ca ei să procedeze potrivit dreptului comun.
+
+(4) Pentru fiecare poziție dintr-o anexă pot fi emise mai multe titluri de proprietate, cu condiția ca suprafețele înscrise în aceste titluri să nu depășească suprafața totală validată în anexă.
