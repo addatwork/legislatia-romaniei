@@ -18,7 +18,7 @@ d) asigură îmbunătățirea accesului întreprinderilor mici și mijlocii la i
 
 e) asigură, în condițiile legii, transferul tehnologic cu titlu gratuit către întreprinderile mici și mijlocii, la propunerea autorității administrației publice centrale cu atribuții în domeniul întreprinderilor mici și mijlocii.
 
-(2) Ministerul Educației, Cercetării și Inovării, în calitate de autoritate de stat pentru cercetare-dezvoltare, susține activitatea de cercetare-dezvoltare desfășurată de întreprinderile mici și mijlocii, prin:
+(2) Ministerul Educației Naționale, în calitate de autoritate de stat pentru cercetare-dezvoltare, susține activitatea de cercetare-dezvoltare desfășurată de întreprinderile mici și mijlocii, prin:
 
 a) stabilirea ca obiectiv prioritar, în cadrul Strategiei naționale de cercetare-dezvoltare și inovare, a promovării și dezvoltării activității de cercetare-dezvoltare și inovare desfășurate de întreprinderi mici și mijlocii;
 
