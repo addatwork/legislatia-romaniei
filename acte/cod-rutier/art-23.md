@@ -6,9 +6,9 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 23
 
-(1) Dreptul de a conduce un autovehicul sau tramvai pe drumurile publice îl are numai persoana care posedă permis de conducere valabil, corespunzător categoriei ori subcategoriei din care face parte vehiculul respectiv, sau dovada înlocuitoare a acestuia cu drept de circulație.
+(1) Dreptul de a conduce un autovehicul sau tramvai pe drumurile publice îl are numai persoana care posedă permis de conducere valabil, corespunzător categoriei din care face parte vehiculul respectiv, sau dovada înlocuitoare a acestuia cu drept de circulație.
 
-(2) Au dreptul de a conduce autovehicule sau tramvaie pe drumurile publice, în condițiile stabilite prin regulament, și persoanele care urmează un curs de pregătire practică, în vederea obținerii permisului de conducere, numai în prezența și sub supravegherea directă a unui instructor auto atestat în acest sens, precum și a examinatorului din cadrul autorității competente în timpul desfășurării probelor practice ale examenului pentru obținerea permisului de conducere pentru oricare dintre categoriile ori subcategoriile prevăzute de lege.
+(2) Au dreptul de a conduce autovehicule sau tramvaie pe drumurile publice, în condițiile stabilite prin regulament, și persoanele care urmează un curs de pregătire practică, în vederea obținerii permisului de conducere, numai în prezența și sub supravegherea directă a unui instructor auto atestat în acest sens, precum și a examinatorului din cadrul autorității competente în timpul desfășurării probelor practice ale examenului pentru obținerea permisului de conducere pentru oricare dintre categoriile prevăzute de lege.
 
 (3) Pe parcursul activității de pregătire practică sau de examinare în vederea obținerii permisului de conducere, instructorul auto atestat ori, după caz, examinatorul împreună cu persoana pe care o supraveghează sau o examinează răspund pentru încălcarea de către aceasta a regulilor de circulație sau, după caz, pentru pagubele produse terților ca urmare a producerii unui accident de circulație.
 
@@ -22,7 +22,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (3^5) Lista laboratoarelor de specialitate autorizate se stabilește și se actualizează prin ordin al ministrului transporturilor, construcțiilor și turismului, care se publică în Monitorul Oficial al României, Partea I.
 
-(4) Persoanele care solicită prezentarea la examen pentru obținerea permisului de conducere sau a unor noi categorii ori subcategorii ale acestuia trebuie să îndeplinească, potrivit legii, condițiile de vârstă, să fie apte din punct de vedere medical și să facă dovada pregătirii teoretice și practice prin cursuri organizate de unități autorizate, potrivit legii.
+(4) Persoanele care solicită prezentarea la examen pentru obținerea permisului de conducere sau a unor noi categorii ale acestuia trebuie să îndeplinească, potrivit legii, condițiile de vârstă, să fie apte din punct de vedere medical și să facă dovada pregătirii teoretice și practice prin cursuri organizate de unități autorizate, potrivit legii.
 
 (5) Pregătirea teoretică și practică a persoanelor în vederea obținerii permisului de conducere se efectuează de către profesori de legislație rutieră și instructori auto atestați de autoritatea competentă, conform normelor metodologice aprobate prin ordin comun al ministrului transporturilor, construcțiilor și turismului, al ministrului educației și cercetării și al ministrului administrației și internelor, care se publică în Monitorul Oficial al României, Partea I.
 
@@ -32,6 +32,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (8) Programa de învățământ pe baza căreia se organizează cursuri de pregătire, precum și metodologia de organizare și desfășurare a cursurilor în vederea obținerii permisului de conducere se stabilesc prin ordin comun al ministrului educației și cercetării, al ministrului transporturilor, construcțiilor și turismului și al ministrului administrației și internelor, care se publică în Monitorul Oficial al României, Partea I.
 
-(9) Categoriile sau subcategoriile de vehicule pentru care este necesară obținerea permisului de conducere, precum și condițiile concrete de obținere a acestuia se stabilesc prin regulament.
+(9) Examenul pentru obținerea permisului de conducere constă în susținerea unei probe teoretice de verificare a cunoștințelor și a unei probe practice de verificare a aptitudinilor și comportamentului, corespunzător categoriei de permis solicitat. Proba practică pentru categoria AM constă numai în verificarea aptitudinilor în poligoane special amenajate. Condițiile de obținere a permisului de conducere se stabilesc prin regulament.
 
 (10) Procedura de examinare pentru obținerea permisului de conducere se stabilește prin ordin al ministrului administrației și internelor, care se publică în Monitorul Oficial al României, Partea I.

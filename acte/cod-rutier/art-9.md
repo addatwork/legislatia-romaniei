@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 9
 
-(1) Pentru a fi înmatriculate, înregistrate sau admise în circulație, autovehiculele, mopedele, remorcile și tramvaiele trebuie să fie omologate în condițiile legii.
+(1) Pentru a fi înmatriculate, înregistrate sau admise în circulație, autovehiculele, remorcile și tramvaiele trebuie să fie omologate în condițiile legii.
 
 (2) Categoriile de vehicule care pot fi admise în circulație fără a fi omologate se stabilesc prin ordin al ministrului transporturilor, construcțiilor și turismului, cu avizul Ministerului Administrației și Internelor - Inspectoratul General al Poliției Române, care se publică în Monitorul Oficial al României, Partea I.
 

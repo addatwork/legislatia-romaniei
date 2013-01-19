@@ -6,10 +6,20 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 20
 
-(1) Pentru a conduce un autovehicul pe drumurile publice, conducătorul acestuia trebuie să posede permis de conducere corespunzător și să aibă vârsta minimă de 18 ani împliniți, cu excepția celor care conduc autovehiculele din subcategoriile A1 și B1, care trebuie să aibă vârsta minimă de 16 ani împliniți.
+(1) Pentru a conduce pe drumurile publice autovehicule, tramvaie, tractoare folosite exclusiv la exploatările agricole și forestiere sau mașini autopropulsate, conducătorii acestora trebuie să posede permis de conducere corespunzător.
 
-(2) Pentru a conduce pe drumurile publice tractoare, mașini și utilaje autopropulsate agricole, forestiere sau pentru lucrări, conducătorii acestora trebuie să posede permis de conducere valabil pentru categoriile sau subcategoriile prevăzute în regulament.
+(2) Permisele de conducere se eliberează pentru următoarele categorii de vehicule: AM, A1, A2, A, B1, B, BE, C1, C1E, C, CE, D1, D1E, D, DE, Tr, Tb sau Tv.
 
-(3) Conducătorii de tramvaie sau vehicule care efectuează transport public de persoane, precum și cei care conduc autovehicule cu masa maximă autorizată mai mare de 7,5 tone sau cu gabarite depășite ori care transportă produse sau substanțe periculoase trebuie să aibă vârsta minimă de 21 de ani împliniți.
+(3) Descrierea categoriilor de vehicule prevăzute la alin. (2), pentru care se eliberează permise de conducere, este prevăzută în anexa nr. 1.
 
-(4) Condițiile de obținere a permisului de conducere se stabilesc prin regulament.
+(4) Vârsta minimă pentru obținerea permisului de conducere este de:
+
+a) 16 ani împliniți, pentru categoriile de vehicule AM, A1 și B1;
+
+b) 18 ani împliniți, pentru categoriile de vehicule A2, B, BE, C1, C1E și Tr;
+
+c) 20 de ani împliniți, dacă persoana are o experiență de cel puțin 2 ani de conducere a motocicletelor din categoria A2, sau 24 de ani împliniți, pentru motocicletele din categoria A;
+
+d) 21 de ani pentru categoriile de vehicule C, CE, D1 și D1E, precum și pentru triciclurile cu motor din categoria A;
+
+e) 24 de ani pentru categoriile de vehicule D, DE, Tb și Tv.

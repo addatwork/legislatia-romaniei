@@ -18,7 +18,7 @@ cale: ["Capitolul I"]
 
 5. autostradă - drumul național de mare capacitate și viteză, semnalizat special, rezervat exclusiv circulației autovehiculelor, cu sau fără remorci, care nu servește proprietății riverane, prevăzut cu două căi unidirecționale, separate printr-o zonă mediană sau, în mod excepțional, prin alte modalități, cu excepția unor locuri speciale sau cu caracter temporar, având cel puțin două benzi de circulație pe sens și bandă de urgență, intersecții denivelate și accese limitate, intrarea și ieșirea fiind permise numai prin locuri special amenajate;
 
-6. autovehicul - vehiculul echipat cu motor în scopul deplasării pe drum. Troleibuzele și tractoarele rutiere sunt considerate autovehicule. Mopedele, vehiculele care se deplasează pe șine, denumite tramvaie, tractoarele folosite în exploatările agricole și forestiere, precum și vehiculele pentru efectuarea de servicii sau lucrări, care se deplasează numai ocazional pe drumul public, nu sunt considerate autovehicule;
+6. autovehicul - orice vehicul echipat, prin construcție, cu un motor cu propulsie, în scopul deplasării pe drum. Mopedele, troleibuzele și tractoarele rutiere sunt considerate autovehicule. Vehiculele care se deplasează pe șine, denumite tramvaie, tractoarele folosite exclusiv în exploatările agricole și forestiere, precum și vehiculele destinate pentru efectuarea de servicii sau lucrări, denumite mașini autopropulsate, care se deplasează numai ocazional pe drumul public, nu sunt considerate autovehicule;
 
 6^1. anvelope de iarnă - anvelope omologate conform Directivei 92/23/CE a Consiliului din 31 martie 1992 privind pneurile autovehiculelor și ale remorcilor acestora, precum și montarea lor, Regulamentului Comisiei Economice pentru Europa a Organizației Națiunilor Unite (CEE-ONU) nr. 30 sau Regulamentului Comisiei Economice pentru Europa a Organizației Națiunilor Unite CEE-ONU nr. 54, după caz.
 
@@ -58,7 +58,7 @@ cale: ["Capitolul I"]
 
 20. mijloc tehnic omologat și verificat metrologic - dispozitivul care stabilește concentrația de alcool în aerul expirat ori destinat măsurării vitezei;
 
-21. moped - vehiculul cu două, trei sau patru roți, a cărui viteză maximă prin construcție nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală este de cel mult 4 kW;
+21. moped - vehicul, cu două sau trei roți, a cărui viteză maximă prin construcție este mai mare de 25 km/h, dar nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală continuă maximă nu depășește 4 kW, iar masa proprie a vehiculului nu depășește 350 kg, neincluzând masa bateriilor în cazul vehiculului electric. Este asimilat mopedului cvadriciclul ușor, astfel cum este definit la pct. 6 partea A din anexa nr. 1 la secțiunea 4 din Reglementările privind omologarea de tip și eliberarea cărții de identitate a vehiculelor rutiere, precum și omologarea de tip a produselor utilizate la acestea - RNTR 2, aprobate prin Ordinul ministrului lucrărilor publice, transporturilor și locuinței nr. 211/2003, cu modificările și completările ulterioare;
 
 22. motocicletă - autovehiculul cu două roți, cu sau fără ataș, echipat cu un motor care are o capacitate cilindrică mai mare de 50 cmc și/sau a cărui viteză maximă, prin construcție, depășește 45 km/h;
 
@@ -81,6 +81,8 @@ cale: ["Capitolul I"]
 31. tractor rutier - tractorul pe roți, cu cel puțin două axe, utilizat pentru executarea de lucrări, precum și pentru tractarea unor remorci folosite pentru transportul de persoane sau bunuri și care se deplasează, de regulă, pe drumul public;
 
 32. trecere la nivel - încrucișarea la nivel dintre un drum public și o cale ferată sau linie de tramvai, care dispune de o platformă independentă;
+
+32^1. triciclu cu motor - autovehicul cu trei roți dispuse simetric, a cărui viteză maximă prin construcție depășește 45 km/h, care este echipat cu un motor având o cilindree de peste 50 cmc, în cazul unui motor cu ardere internă, sau cu un motor electric cu putere nominală continuă ce depășește 4 kW;
 
 33. trotuar - spațiul longitudinal situat în partea laterală a drumului, separat în mod vizibil de partea carosabilă prin diferență sau fără diferență de nivel, destinat circulației pietonilor;
 

@@ -10,4 +10,4 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§1"]
 
 (2) Numerotarea benzilor de circulație pe fiecare sens se efectuează în ordine crescătoare de la marginea din partea dreaptă a drumului către axa acestuia. În cazul autostrăzilor, banda de urgență nu intră în numerotarea benzilor de circulație.
 
-(3) Dacă un drum este prevăzut cu o pistă specială destinată circulației bicicletelor, acestea, precum și mopedele vor fi conduse numai pe pista respectivă.
+(3) Dacă un drum este prevăzut cu o pistă specială destinată circulației bicicletelor, acestea vor fi conduse numai pe pista respectivă.
