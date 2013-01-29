@@ -14,7 +14,7 @@ cale: ["Capitolul II"]
 
 (3) Este îndreptățită să introducă plângere prealabilă și persoana vătămată într-un drept al său sau într-un interes legitim, printr-un act administrativ cu caracter individual, adresat altui subiect de drept, din momentul în care a luat cunoștință, pe orice cale, de existența acestuia, în limitele termenului de 6 luni prevăzut la alin. (7).
 
-(4) Plângerea prealabilă, formulată potrivit prevederilor alin. (1), se soluționează în termenul prevăzut la art. 2 alin. (1) lit. g).
+(4) Plângerea prealabilă, formulată potrivit prevederilor alin. (1), se soluționează în termenul prevăzut la art. 2 alin. (1) lit. h).
 
 (5) În cazul acțiunilor introduse de prefect, Avocatul Poporului, Ministerul Public, Agenția Națională a Funcționarilor Publici sau al celor care privesc cererile persoanelor vătămate prin ordonanțe sau dispoziții din ordonanțe, precum și în cazurile prevăzute la art. 2 alin. (2) și la art. 4 nu este obligatorie plângerea prealabilă.
 
