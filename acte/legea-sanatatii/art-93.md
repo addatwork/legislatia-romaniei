@@ -6,13 +6,13 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 # Articolul 93
 
-(1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății, bugetul Ministerului Administrației și Internelor, precum și prin bugetele altor ministere și instituții cu rețea sanitară proprie, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
+(1) Finanțarea acordării asistenței medicale publice de urgență se face de la bugetul de stat, prin bugetul Ministerului Sănătății, bugetul Ministerului Afacerilor Interne, precum și prin bugetele altor ministere și instituții cu rețea sanitară proprie, din bugetul Fondului național unic de asigurări sociale de sănătate, din bugetul autorităților publice locale, precum și din alte surse prevăzute prin lege, inclusiv donații și sponsorizări.
 
 (1^1) Din bugetul Ministerului Sănătății, respectiv din fondurile alocate de la bugetul de stat și din veniturile proprii, se asigură serviciilor publice de ambulanță cheltuielile aferente medicamentelor și materialelor sanitare necesare intervențiilor de urgență, precum și cheltuielile aferente asigurării mijloacelor de intervenție operaționale din dotare.
 
 (2) Donațiile și sponsorizările către serviciile publice de urgență nu pot fi efectuate în vederea obținerii unor privilegii care duc la discriminare în acordarea asistenței de urgență, cum ar fi: asigurarea asistenței medicale de urgență sau a primului ajutor calificat în mod preferențial donatorului, sponsorului sau altor persoane.
 
-(3) Serviciile medicale publice de urgență pot achiziționa echipamente, autospeciale și alte mijloace de intervenție direct, în sistem leasing sau contractand credite având ca sursa de finanțare veniturile proprii și/sau bugetul de stat, precum și alte surse prevăzute de lege, inclusiv donații și sponsorizări.
+(3) Abrogat.
 
 (4) Din bugetul Ministerului Sănătății, de la bugetul de stat și din venituri proprii, se asigură fonduri pentru spitalele regionale de urgență și spitalele județene de urgență de grad II, pentru îngrijirea cazurilor critice ale căror costuri nu pot fi acoperite din fondurile obținute pe baza contractelor cu casele de asigurări de sănătate.
 
@@ -38,7 +38,7 @@ g) cheltuieli cu medicamente și materiale sanitare, precum și cheltuieli de î
 
 h) cheltuieli de funcționare și întreținere ale autospecialei/autospecialelor utilizate în cadrul structurii de coordonare și intervenție medicală regională a SMURD, dacă astfel de autospecială sau autospeciale există în dotare.
 
-(5^2) Detalierea cheltuielilor prevăzute la alin. (5^1) și modalitățile de decontare a acestora se stabilesc prin norme aprobate prin ordin comun al ministrului sănătății și al ministrului administrației și internelor.
+(5^2) Detalierea cheltuielilor prevăzute la alin. (5^1) și modalitățile de decontare a acestora se stabilesc prin norme aprobate prin ordin comun al ministrului sănătății și al ministrului afacerilor interne.
 
 (5^3) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor cu structuri de urgență aprobate potrivit dispozițiilor legale, alte decât cele prevăzute la alin. (5), precum și activitățile desfășurate în camera de gardă, sunt finanțate din bugetul FNUASS și sunt cuprinse în structura tarifului pe caz rezolvat.
 
