@@ -14,10 +14,10 @@ cale: ["Titlul II", "Capitolul II"]
 
 (2^2) Plângerea împotriva încheierii se poate depune de cei interesați sau notarul public și direct la judecătoria în a cărei rază de competență teritorială se află imobilul, situație în care instanța va solicita din oficiu biroului teritorial comunicarea dosarului încheierii și copia cărții funciare, precum și notarea plângerii în cartea funciară.
 
-(3) Hotărârea pronunțată de judecătorie poate fi atacată cu apel.
+(3) Hotărârea pronunțată de judecătorie poate fi atacată numai cu apel.
 
-(4) Hotărârea judecătorească definitivă și irevocabilă se comunică, din oficiu, biroului teritorial de către instanța care s-a pronunțat ultima asupra fondului.
+(4) Hotărârea judecătorească definitivă se comunică, din oficiu, biroului teritorial de către instanța care s-a pronunțat ultima asupra fondului.
 
 (5) Înscrierea făcută în temeiul acestei hotărâri judecătorești își produce efectele de la înregistrarea cererii de înscriere la biroul teritorial.
 
-(6) În cazul respingerii plângerii prin hotărâre judecătorească definitivă și irevocabilă, notările făcute se radiază din oficiu.
+(6) În cazul respingerii plângerii prin hotărâre judecătorească definitivă, notările făcute se radiază din oficiu.
