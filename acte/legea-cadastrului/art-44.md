@@ -1,9 +1,11 @@
 ---
 articol: 44
 titlu: ""
-cale: ["Titlul II", "Capitolul I"]
+cale: ["Titlul III", "Capitolul I"]
 ---
 
 # Articolul 44
 
-Abrogat.
+(1) Agenția Națională întocmește, în termen de 30 de zile de la data intrării în vigoare a prezentei legi, regulamentul de organizare și funcționare a birourilor teritoriale din cadrul oficiilor teritoriale.
+
+(2) Persoanele autorizate privind desfășurarea activității de realizare și de verificare a lucrărilor de specialitate din domeniul cadastrului, geodeziei și cartografiei de către persoanele fizice și juridice autorizate pe teritoriul României, vor proceda, în baza legii speciale, la constituirea unei uniuni profesionale.

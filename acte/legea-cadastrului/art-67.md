@@ -1,9 +1,0 @@
----
-articol: 67
-titlu: ""
-cale: ["Titlul III", "Capitolul III"]
----
-
-# Articolul 67
-
-Sistemele informaționale specifice domeniilor de activitate proprii ale ministerelor se realizează de către autoritățile publice centrale care răspund de domeniile respective. Autoritățile publice centrale colaborează cu Agenția Națională în cadrul programului prevăzut la art. 8 alin. (15).

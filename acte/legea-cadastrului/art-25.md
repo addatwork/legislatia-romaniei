@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 25
 
-Abrogat.
+Proprietarii unor imobile învecinate, în vederea unei mai bune exploatări a acestora, pot să le alipească într-un imobil, în baza unei documentații cadastrale și a actului autentic, întocmite în condițiile legii.

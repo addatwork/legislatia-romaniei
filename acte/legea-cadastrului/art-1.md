@@ -24,8 +24,6 @@ d) contribuie la asigurarea securității tranzacțiilor imobiliare și la facil
 
 (5) Prin imobil, în sensul prezentei legi, se înțelege terenul, cu sau fără construcții, de pe teritoriul unei unități administrativ-teritoriale, aparținând unuia sau mai multor proprietari, care se identifică printr-un număr cadastral unic.
 
-(5^1) Imobilul definit la alin. (5) se înscrie într-o carte funciară.
+(6) Imobilul definit la alin. (5) se înscrie într-o carte funciară.
 
-(6) Entitățile de bază ale acestui sistem sunt imobilul și proprietarul.
-
-(7) Abrogat.
+(7) Entitățile de bază ale acestui sistem sunt imobilul și proprietarul.

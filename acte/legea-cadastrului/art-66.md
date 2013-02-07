@@ -1,9 +1,0 @@
----
-articol: 66
-titlu: ""
-cale: ["Titlul III", "Capitolul III"]
----
-
-# Articolul 66
-
-(2) Oficiile teritoriale și birourile teritoriale realizează, păstrează și asigură conservarea copiilor de siguranță de pe documentele de cadastru, geodezie, cartografie și publicitate imobiliară, inclusiv de pe microfilme sau suporturi informatice.

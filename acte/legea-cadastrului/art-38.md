@@ -1,9 +1,9 @@
 ---
 articol: 38
 titlu: ""
-cale: ["Titlul II", "Capitolul I"]
+cale: ["Titlul III", "Capitolul I"]
 ---
 
 # Articolul 38
 
-Abrogat.
+Actul juridic privind constituirea sau transmiterea unui drept real imobiliar, valabil încheiat anterior intrării în vigoare a prezentei legi, netranscris în registrul de transcripțiuni și inscripțiuni ori, după caz, neînscris în cartea funciară, își produce efectele la data înscrierii în cartea funciară, potrivit prevederilor prezentei legi. Actul sub semnătură privată, valabil încheiat, va fi luat în considerare dacă are dată certă anterioară intrării în vigoare a Legii fondului funciar nr. 18/1991, republicată, cu modificările și completările ulterioare.

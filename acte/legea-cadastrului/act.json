@@ -1,23 +1,12 @@
 {
   "cod": "legea-cadastrului",
   "titlu": "Legea cadastrului (Legea nr. 7/1996)",
-  "in_vigoare_din": "2013-02-06",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 201 din 3 martie 2006",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 187/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-    },
-    {
-      "titlu": "Legea nr. 76/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 365 din 30 mai 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/138484"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/143172",
-  "articole": 75,
+  "in_vigoare_din": "2013-02-07",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 83 din 7 februarie 2013",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145401",
+  "articole": 51,
   "cuprins": [
     {
       "nivel": 0,
@@ -37,7 +26,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Realizarea, întreținerea și avizarea lucrărilor de cadastru"
+      "denumire": "Organizarea lucrărilor sistematice de cadastru în vederea înscrierii în cartea funciară"
     },
     {
       "nivel": 0,

@@ -1,9 +1,9 @@
 ---
 articol: 32
 titlu: ""
-cale: ["Titlul II", "Capitolul I"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 32
 
-Abrogat.
+Soluționarea plângerii împotriva încheierii de carte funciară, a acțiunii în justificare tabulară, în rectificare, precum și prestație tabulară se face fără citarea oficiului teritorial.

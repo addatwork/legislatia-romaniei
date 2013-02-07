@@ -40,8 +40,8 @@ o) asigură înscrierea altor raporturi juridice, drepturi personale, interdicț
 
 p) asigură formarea profesională continuă și pregătirea personalului prin intermediul Centrului de Pregătire Profesională al Agenției Naționale, instituție fără personalitate juridică, prin Institutul Notarial Român sau prin alte entități abilitate;
 
-p^1) realizează, actualizează și administrează registrul electronic național al nomenclaturilor stradale;
+q) realizează, actualizează și administrează registrul electronic național al nomenclaturilor stradale;
 
-p^2) realizează și întreține geoportalul INSPIRE al României și asigură compatibilitatea acestuia cu geoportalul INSPIRE al Comunității Europene, îndeplinește alte atribuții care îi revin prin Ordonanța Guvernului nr. 4/2010 privind instituirea Infrastructurii naționale pentru informații spațiale în România.
+r) realizează și întreține geoportalul INSPIRE al României și asigură compatibilitatea acestuia cu geoportalul INSPIRE al Uniunii Europene, îndeplinește alte atribuții care îi revin prin Ordonanța Guvernului nr. 4/2010 privind instituirea Infrastructurii naționale pentru informații spațiale în România, aprobată cu modificări și completări prin Legea nr. 190/2010, cu modificările și completările ulterioare;
 
-r) îndeplinește și alte atribuții ce au legătură cu activitatea specifică.
+s) îndeplinește și alte atribuții ce au legătură cu activitatea specifică.
