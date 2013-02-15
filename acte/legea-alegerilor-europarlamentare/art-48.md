@@ -1,0 +1,11 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 48
+
+(1) La ora 21,00 președintele biroului electoral al secției de votare declară votarea încheiată și dispune închiderea sălii unde se votează.
+
+(2) Alegătorii care la ora 21,00 se află în sala unde se votează pot să își exercite dreptul de vot.

@@ -1,0 +1,11 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 55
+
+(1) Împiedicarea prin orice mijloace a liberului exercițiu al dreptului de vot sau de afi ales constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 5 ani și interzicerea unor drepturi.
+
+(2) Tentativa se pedepsește.

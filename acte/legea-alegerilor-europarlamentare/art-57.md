@@ -1,0 +1,11 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 57
+
+(1) Violarea prin orice mijloace a secretului votului de către membrii biroului electoral al secției de votare ori de către alte persoane constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 3 ani.
+
+(2) Tentativa se pedepsește.

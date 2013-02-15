@@ -1,0 +1,11 @@
+---
+articol: 61
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 61
+
+(1) Atacul prin orice mijloace asupra localului secției de votare, furtul urnei sau al documentelor electorale constituie infracțiuni și se pedepsesc cu închisoare de la 2 la 7 ani, dacă fapta nu constituie o infracțiune mai gravă.
+
+(2) Tentativa se pedepsește.

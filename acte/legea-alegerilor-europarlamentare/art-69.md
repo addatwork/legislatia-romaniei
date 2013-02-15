@@ -1,0 +1,11 @@
+---
+articol: 69
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 69
+
+(1) Judecarea de către instanțe a întâmpinărilor, a contestațiilor sau a oricăror altor cereri privind procesul electoral se face potrivit regulilor stabilite de lege pentru ordonanța președințială, cu participarea obligatorie a procurorului.
+
+(2) Împotriva hotărârilor definitive pronunțate de instanțele judecătorești potrivit prezentei legi nu există cale de atac.

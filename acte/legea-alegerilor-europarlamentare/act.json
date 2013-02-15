@@ -1,0 +1,36 @@
+{
+  "cod": "legea-alegerilor-europarlamentare",
+  "titlu": "Legea alegerilor europarlamentare (Legea nr. 33/2007)",
+  "in_vigoare_din": "2013-02-15",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 627 din 31 august 2012",
+  "act_modificator": {
+    "titlu": "Legea nr. 76/2012",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 365 din 30 mai 2012",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/138484"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/140957",
+  "articole": 76,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Exercitarea dreptului de vot și de a fi ales ca membru din România în Parlamentul European"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Organizarea și desfășurarea alegerilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}
