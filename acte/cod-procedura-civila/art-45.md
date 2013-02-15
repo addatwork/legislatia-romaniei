@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: "Invocarea incompatibilității absolute"
+cale: ["Cartea I", "Titlul II", "Capitolul I"]
+---
+
+# Articolul 45 - Invocarea incompatibilității absolute
+
+În cazurile prevăzute la art. 41, judecătorul nu poate participa la judecată, chiar dacă nu s-a abținut ori nu a fost recuzat. Neregularitatea poate fi invocată în orice stare a pricinii.

@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: "Respectarea principiilor fundamentale"
+cale: ["Titlul PRELIMINAR", "Capitolul II"]
+---
+
+# Articolul 20 - Respectarea principiilor fundamentale
+
+Judecătorul are îndatorirea să asigure respectarea și să respecte el însuși principiile fundamentale ale procesului civil, sub sancțiunile prevăzute de lege.

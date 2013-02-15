@@ -1,0 +1,11 @@
+---
+articol: 10
+titlu: "Obligațiile părților în desfășurarea procesului"
+cale: ["Titlul PRELIMINAR", "Capitolul II"]
+---
+
+# Articolul 10 - Obligațiile părților în desfășurarea procesului
+
+(1) Părțile au obligația să îndeplinească actele de procedură în condițiile, ordinea și termenele stabilite de lege sau de judecător, să își probeze pretențiile și apărările, să contribuie la desfășurarea fără întârziere a procesului, urmărind, tot astfel, finalizarea acestuia.
+
+(2) Dacă o parte deține un mijloc de probă, judecătorul poate, la cererea celeilalte părți sau din oficiu, să dispună înfățișarea acestuia, sub sancțiunea plății unei amenzi judiciare.

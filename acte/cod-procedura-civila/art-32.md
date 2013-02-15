@@ -1,0 +1,19 @@
+---
+articol: 32
+titlu: "Condiții de exercitare a acțiunii civile"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 32 - Condiții de exercitare a acțiunii civile
+
+(1) Orice cerere poate fi formulată și susținută numai dacă autorul acesteia:
+
+a) are capacitate procesuală, în condițiile legii;
+
+b) are calitate procesuală;
+
+c) formulează o pretenție;
+
+d) justifică un interes.
+
+(2) Dispozițiile alin. (1) se aplică, în mod corespunzător, și în cazul apărărilor.

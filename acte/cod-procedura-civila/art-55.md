@@ -1,0 +1,9 @@
+---
+articol: 55
+titlu: "Enumerare"
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 55 - Enumerare
+
+Sunt părți reclamantul și pârâtul, precum și, în condițiile legii, terțele persoane care intervin voluntar sau forțat în proces.

@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: "Interesul de a acționa"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 33 - Interesul de a acționa
+
+Interesul trebuie să fie determinat, legitim, personal, născut și actual. Cu toate acestea, chiar dacă interesul nu este născut și actual, se poate formula o cerere cu scopul de a preveni încălcarea unui drept subiectiv amenințat sau pentru a preîntâmpina producerea unei pagube iminente și care nu s-ar putea repara.

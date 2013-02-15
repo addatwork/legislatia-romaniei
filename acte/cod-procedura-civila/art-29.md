@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: "Noțiune"
+cale: ["Cartea I", "Titlul I"]
+---
+
+# Articolul 29 - Noțiune
+
+Acțiunea civilă este ansamblul mijloacelor procesuale prevăzute de lege pentru protecția dreptului subiectiv pretins de către una dintre părți sau a unei alte situații juridice, precum și pentru asigurarea apărării părților în proces.

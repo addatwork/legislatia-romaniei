@@ -1,0 +1,13 @@
+---
+articol: 56
+titlu: "Capacitatea procesuală de folosință"
+cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 56 - Capacitatea procesuală de folosință
+
+(1) Poate fi parte în judecată orice persoană care are folosința drepturilor civile.
+
+(2) Cu toate acestea, pot sta în judecată asociațiile, societățile sau alte entități fără personalitate juridică, dacă sunt constituite potrivit legii.
+
+(3) Lipsa capacității procesuale de folosință poate fi invocată în orice stare a procesului. Actele de procedură îndeplinite de cel care nu are capacitate de folosință sunt lovite de nulitate absolută.

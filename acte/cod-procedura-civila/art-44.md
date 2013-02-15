@@ -1,0 +1,11 @@
+---
+articol: 44
+titlu: "Recuzarea"
+cale: ["Cartea I", "Titlul II", "Capitolul I"]
+---
+
+# Articolul 44 - Recuzarea
+
+(1) Judecătorul aflat într-o situație de incompatibilitate poate fi recuzat de oricare dintre părți înainte de începerea oricărei dezbateri.
+
+(2) Când motivele de incompatibilitate s-au ivit ori au fost cunoscute de parte doar după începerea dezbaterilor, aceasta trebuie să solicite recuzarea de îndată ce acestea îi sunt cunoscute.

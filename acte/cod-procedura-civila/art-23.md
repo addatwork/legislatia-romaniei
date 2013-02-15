@@ -1,0 +1,11 @@
+---
+articol: 23
+titlu: "Respectul cuvenit justiției"
+cale: ["Titlul PRELIMINAR", "Capitolul II"]
+---
+
+# Articolul 23 - Respectul cuvenit justiției
+
+(1) Cei prezenți la ședința de judecată sunt datori să manifeste respectul cuvenit față de instanță și să nu tulbure buna desfășurare a ședinței de judecată.
+
+(2) Președintele veghează ca ordinea și solemnitatea ședinței să fie respectate, putând lua în acest scop orice măsură prevăzută de lege.

@@ -1,0 +1,11 @@
+---
+articol: 7
+titlu: "Legalitatea"
+cale: ["Titlul PRELIMINAR", "Capitolul II"]
+---
+
+# Articolul 7 - Legalitatea
+
+(1) Procesul civil se desfășoară în conformitate cu dispozițiile legii.
+
+(2) Judecătorul are îndatorirea de a asigura respectarea dispozițiilor legii privind realizarea drepturilor și îndeplinirea obligațiilor părților din proces.

@@ -1,0 +1,11 @@
+---
+articol: 2
+titlu: "Aplicabilitatea generală a Codului de procedură civilă"
+cale: ["Titlul PRELIMINAR", "Capitolul I"]
+---
+
+# Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă
+
+(1) Dispozițiile prezentului cod constituie procedura de drept comun în materie civilă.
+
+(2) De asemenea, dispozițiile prezentului cod se aplică și în alte materii, în măsura în care legile care le reglementează nu cuprind dispoziții contrare.
