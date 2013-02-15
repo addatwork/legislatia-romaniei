@@ -1,15 +1,15 @@
 {
   "cod": "legea-societatilor",
   "titlu": "Legea societăților (Legea nr. 31/1990)",
-  "in_vigoare_din": "2012-09-06",
+  "in_vigoare_din": "2013-02-15",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 47/2012",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 635 din 6 septembrie 2012",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/141063"
+    "titlu": "Legea nr. 76/2012",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 365 din 30 mai 2012",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/138484"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/139596",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/141163",
   "articole": 396,
   "cuprins": [
     {
@@ -20,7 +20,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul II",
-      "denumire": "Constituirea societăților comerciale"
+      "denumire": "Constituirea societăților"
     },
     {
       "nivel": 1,
@@ -50,7 +50,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul III",
-      "denumire": "Funcționarea societăților comerciale"
+      "denumire": "Funcționarea societăților"
     },
     {
       "nivel": 1,
@@ -160,7 +160,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul VI",
-      "denumire": "Dizolvarea, fuziunea și divizarea societăților comerciale"
+      "denumire": "Dizolvarea, fuziunea și divizarea societăților"
     },
     {
       "nivel": 1,
@@ -190,7 +190,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul VII",
-      "denumire": "Lichidarea societăților comerciale"
+      "denumire": "Lichidarea societăților"
     },
     {
       "nivel": 1,

@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul V"]
 
 (2) Dispozițiile art. 133 referitoare la suspendare se aplică în mod corespunzător. Opoziția se judecă în camera de consiliu, cu citarea părților, fiind aplicabile dispozițiile art. 114 alin. 5 din Codul de procedură civilă.
 
-(3) Hotărârea pronunțată asupra opoziției este supusă numai recursului.
+(3) Hotărârea pronunțată asupra opoziției este supusă numai apelului.

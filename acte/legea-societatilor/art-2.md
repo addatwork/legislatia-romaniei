@@ -6,7 +6,7 @@ cale: ["Titlul I"]
 
 # Articolul 2
 
-Societățile comerciale se vor constitui în una dintre următoarele forme:
+Dacă prin lege nu se prevede altfel, societățile cu personalitate juridică se constituie în una dintre următoarele forme:
 
 a) societate în nume colectiv;
 

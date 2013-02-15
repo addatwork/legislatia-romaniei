@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul III"]
 
 (2) Fondatorii vor depune raportul în termen de 15 zile de la data aprobării sale la oficiul registrului comerțului. Registrul comerțului va transmite o notificare cu privire la această depunere către Regia Autonomă «Monitorul Oficial», pentru a fi publicată pe cheltuiala societății.
 
-(3) În cazul societăților comerciale constituite prin fuziune sau divizare nu este necesară întocmirea raportului prevăzut la alin. (1) și depunerea sa la oficiul registrului comerțului în condițiile dispozițiilor alin. (2), dacă proiectul de fuziune sau divizare a fost supus examinării unui expert independent potrivit dispozițiilor art. 243^3 alin. (1)-(4).
+(3) În cazul societăților constituite prin fuziune sau divizare nu este necesară întocmirea raportului prevăzut la alin. (1) și depunerea sa la oficiul registrului comerțului în condițiile dispozițiilor alin. (2), dacă proiectul de fuziune sau divizare a fost supus examinării unui expert independent potrivit dispozițiilor art. 243^3 alin. (1)-(4).

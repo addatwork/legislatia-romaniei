@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul III"]
 
 # Articolul 44
 
-Societățile comerciale străine pot înființa în România, cu respectarea legii române, filiale, precum și sucursale, agenții, reprezentanțe sau alte sedii secundare, dacă acest drept le este recunoscut de legea statutului lor organic.
+Societățile străine pot înființa în România, cu respectarea legii române, filiale, precum și sucursale, agenții, reprezentanțe sau alte sedii secundare, dacă acest drept le este recunoscut de legea statutului lor organic.

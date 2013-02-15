@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul IV"]
 
 # Articolul 58
 
-(1) Pe data la care hotărârea judecătorească de declarare a nulității a devenit irevocabilă, societatea încetează fără efect retroactiv și intră în lichidare. Dispozițiile legale privind lichidarea societăților ca urmare a dizolvării se aplică în mod corespunzător.
+(1) La data la care hotărârea judecătorească de constatare sau declarare a nulității a devenit definitivă, societatea încetează fără efect retroactiv și intră în lichidare. Dispozițiile legale privind lichidarea societăților ca urmare a dizolvării se aplică în mod corespunzător.
 
 (2) Prin hotărârea judecătorească de declarare a nulității se vor numi și lichidatorii societății.
 

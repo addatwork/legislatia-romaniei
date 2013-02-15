@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Notarul public va refuza autentificarea actului constitutiv sau, după caz, persoana care dă dată certă va refuza operațiunile solicitate, dacă din documentația prezentată rezultă că nu sunt îndeplinite condițiile prevăzute la alin. (1).
 
-(3) La înmatricularea societății comerciale și la schimbarea sediului social se va prezenta la sediul oficiului registrului comerțului:
+(3) La înmatricularea societății și la schimbarea sediului social se va prezenta la sediul oficiului registrului comerțului:
 
 a) documentul care atestă dreptul de folosință asupra spațiului cu destinație de sediu social înregistrat la organul fiscal din cadrul Agenției Naționale de Administrare Fiscală în a cărui circumscripție se situează imobilul cu destinație de sediu social;
 
@@ -18,6 +18,6 @@ b) un certificat emis de organul fiscal prevăzut la lit. a), care certifică fa
 
 c) în cazul în care din certificatul emis potrivit lit. b) rezultă că sunt deja înregistrate la organul fiscal alte documente care atestă cedarea dreptului de folosință asupra aceluiași imobil cu destinație de sediu social, o declarație pe propria răspundere în formă autentică privind respectarea condițiilor referitoare la sediul social, prevăzute la alin. (4).
 
-(4) La același sediu vor putea funcționa mai multe societăți numai dacă imobilul, prin structura lui și suprafața sa utilă, permite funcționarea mai multor societăți în încăperi diferite sau în spații distinct partajate. Numărul societăților comerciale ce funcționează într-un imobil nu poate depăși numărul de încăperi sau spații distincte obținute prin partajare.
+(4) La același sediu vor putea funcționa mai multe societăți numai dacă imobilul, prin structura lui și suprafața sa utilă, permite funcționarea mai multor societăți în încăperi diferite sau în spații distinct partajate. Numărul societăților ce funcționează într-un imobil nu poate depăși numărul de încăperi sau spații distincte obținute prin partajare.
 
 (5) Informațiile privind calitatea de asociat unic și îndeplinirea condițiilor privind sediul social se înregistrează în registrul comerțului pe cheltuiala solicitantului.
