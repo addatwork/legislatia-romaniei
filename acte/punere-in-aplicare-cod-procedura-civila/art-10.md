@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 10
+
+Ori de câte ori printr-un act normativ se prevede învestirea cu formulă executorie a unei hotărâri judecătorești sau a altui înscris, acestea vor fi puse în executare, de la data intrării în vigoare a Codului de procedură civilă, fără a fi necesară învestirea cu formulă executorie.

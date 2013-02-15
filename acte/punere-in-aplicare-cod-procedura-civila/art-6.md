@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 6
+
+Termenele procedurale prevăzute de legile speciale, aflate în curs la data intrării în vigoare a Codului de procedură civilă, rămân supuse legii în vigoare la data la care au început să curgă.

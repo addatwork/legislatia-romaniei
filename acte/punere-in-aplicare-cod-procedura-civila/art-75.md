@@ -1,0 +1,9 @@
+---
+articol: 75
+titlu: ""
+cale: ["Titlul V"]
+---
+
+# Articolul 75
+
+În sensul art. 375 din Codul civil, în cazul căsătoriilor încheiate în străinătate, prin locul încheierii căsătoriei se înțelege localitatea în al cărei registru de stare civilă s-a transcris certificatul de căsătorie.

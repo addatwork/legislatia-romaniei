@@ -1,0 +1,9 @@
+---
+articol: 82
+titlu: ""
+cale: ["Titlul V"]
+---
+
+# Articolul 82
+
+Prezenta lege intră în vigoare la data prevăzută la art. 81 alin. (1), cu excepția dispozițiilor art. 80, care intră în vigoare la 3 zile de la data publicării prezentei legi în Monitorul Oficial al României, Partea I.

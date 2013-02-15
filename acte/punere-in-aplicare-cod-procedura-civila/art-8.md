@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 8
+
+De la data intrării în vigoare a Codului de procedură civilă, referirile din cuprinsul actelor normative la hotărârea judecătorească "definitivă și irevocabilă" sau, după caz, "irevocabilă" se vor înțelege ca fiind făcute la hotărârea judecătorească "definitivă".

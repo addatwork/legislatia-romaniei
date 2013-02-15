@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 9
+
+Dacă legea specială nu cuprinde dispoziții referitoare la procedura de judecată, felul hotărârii instanței ori calea de atac și termenul de exercitare a acesteia, se aplică în mod corespunzător prevederile Codului de procedură civilă.

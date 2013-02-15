@@ -1,0 +1,47 @@
+{
+  "cod": "punere-in-aplicare-cod-procedura-civila",
+  "titlu": "Punerea în aplicare a Codului de procedură civilă (Legea nr. 76/2012)",
+  "in_vigoare_din": "2013-02-15",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 365 din 30 mai 2012",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145085",
+  "articole": 83,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Dispoziții tranzitorii și de punere în aplicare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții tranzitorii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții de punere în aplicare"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Modificarea și completarea unor dispoziții ale Legii nr. 134/2010 privind Codul de procedură civilă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Modificarea și completarea unor legi speciale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}
