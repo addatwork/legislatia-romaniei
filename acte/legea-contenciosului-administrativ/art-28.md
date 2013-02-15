@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 28 - Completarea cu dreptul comun
 
-(1) Dispozițiile prezentei legi se completează cu prevederile Codului de procedură civilă, în măsura în care nu sunt incompatibile cu specificul raporturilor de putere dintre autoritățile publice, pe de o parte, și persoanele vătămate în drepturile sau interesele lor legitime, pe de altă parte. Compatibilitatea aplicării normelor de procedură civilă se stabilește de instanță, cu prilejul soluționării cauzei.
+(1) Dispozițiile prezentei legi se completează cu prevederile Codului civil și cu cele ale Codului de procedură civilă, în măsura în care nu sunt incompatibile cu specificul raporturilor de putere dintre autoritățile publice, pe de o parte, și persoanele vătămate în drepturile sau interesele lor legitime, pe de altă parte.
 
 (2) Instanța de contencios administrativ nu poate suspenda judecarea pricinii când s-a început urmărirea penală pentru o infracțiune săvârșită în legătură cu actul administrativ atacat, dacă reclamantul - persoană vătămată - stăruie în continuarea judecării pricinii.
 
