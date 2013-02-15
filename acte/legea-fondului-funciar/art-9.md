@@ -34,7 +34,7 @@ c) o declarație în care se va menționa, pe propria răspundere, suprafața to
 
 (8) Primarul sau secretarul consiliului local este obligat să primească cererea și să o înregistreze, indiferent dacă aceasta cuprinde sau nu cuprinde toate mențiunile precizate la alin. (4) și dacă nu este însoțită de toate actele prevăzute la alin. (5). În acest caz, primarul sau secretarul este obligat să comunice solicitantului ca, până la data de 31 decembrie 1998, să depună toate actele menționate la alin. (5), sub sancțiunea decăderii acestuia din termen.
 
-(9) Nerespectarea obligațiilor prevăzute la alin. (6) de către primar sau secretar atrage după sine atât răspunderea administrativă și disciplinară a acestuia, potrivit legii, cât și plata de daune cominatorii sau, după caz, și de daune-interese.
+(9) Nerespectarea obligațiilor prevăzute la alin. (6) de către primar sau secretar atrage atât răspunderea administrativă și disciplinară a acestuia, potrivit legii, cât și plata de penalități în condițiile prevăzute la art. 894 din Codul de procedură civilă sau, după caz, și de daune-interese potrivit Codului civil.
 
 (10) După data de 31 decembrie 1998, prevăzută la alin. (3), primarul este obligat ca, în termen de 30 de zile, să întocmească situația privind categoriile de persoane, terenurile agricole solicitate și balanța fondului funciar pe localitate - comuna, oraș sau municipiu - în vederea reconstituirii dreptului de proprietate, potrivit legii. Înlăuntrul acestui termen primarul le va transmite prefectului, sub semnătură.
 

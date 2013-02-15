@@ -8,6 +8,6 @@ cale: ["Capitolul IV"]
 
 (1) În cazul în care comisia locală refuză înmânarea titlului de proprietate emis de comisia județeană sau punerea efectivă în posesie, persoana nemulțumită poate face plângere la instanța în a cărei rază teritorială este situat terenul.
 
-(2) Dacă instanța admite plângerea, primarul va fi obligat să execute de îndată înmânarea titlului de proprietate sau, după caz, punerea efectivă în posesie, sub sancțiunea condamnării la daune cominatorii pentru fiecare zi de întârziere, anume stabilite de instanța.
+(2) Dacă instanța admite plângerea, primarul va fi obligat să execute de îndată înmânarea titlului de proprietate sau, după caz, punerea efectivă în posesie, sub sancțiunea plății de penalități în condițiile prevăzute la art. 894 din Codul de procedură civilă.
 
 (3) Dispozițiile art. 53 alin. (2) se aplică în mod corespunzător.
