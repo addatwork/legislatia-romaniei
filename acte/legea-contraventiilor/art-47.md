@@ -6,4 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 47
 
-Dispozițiile prezentei ordonanțe se completează cu dispozițiile Codului de procedura civilă.
+Dispozițiile prezentei ordonanțe se completează cu dispozițiile Codului penal și ale Codului de procedură civilă, după caz.

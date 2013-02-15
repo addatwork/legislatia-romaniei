@@ -16,4 +16,4 @@ cale: ["Capitolul I"]
 
 (5) În cazul în care contravenientul nu achită amenda în termenul prevăzut la alin. (4), instanța procedează la înlocuirea amenzii cu sancțiunea obligării la prestarea unei activități în folosul comunității.
 
-(6) Hotărârea prin care s-a aplicat sancțiunea prestării unei activități în folosul comunității este supusă recursului.
+(6) Hotărârea prin care s-a aplicat sancțiunea prestării unei activități în folosul comunității este supusă numai apelului.
