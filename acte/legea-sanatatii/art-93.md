@@ -10,6 +10,8 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 (1^1) Din bugetul Ministerului Sănătății, respectiv din fondurile alocate de la bugetul de stat și din veniturile proprii, se asigură serviciilor publice de ambulanță cheltuielile aferente medicamentelor și materialelor sanitare necesare intervențiilor de urgență, precum și cheltuielile aferente asigurării mijloacelor de intervenție operaționale din dotare.
 
+Până la data de 31 decembrie 2013 plata drepturilor prevăzute la alin. (1) se asigură din bugetul aprobat Ministerului Sănătății pe anul 2013 la titlul 10 "Cheltuieli de personal".
+
 (2) Donațiile și sponsorizările către serviciile publice de urgență nu pot fi efectuate în vederea obținerii unor privilegii care duc la discriminare în acordarea asistenței de urgență, cum ar fi: asigurarea asistenței medicale de urgență sau a primului ajutor calificat în mod preferențial donatorului, sponsorului sau altor persoane.
 
 (3) Abrogat.
