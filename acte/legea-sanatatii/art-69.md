@@ -8,7 +8,7 @@ cale: ["Titlul III", "Capitolul III"]
 
 (1) Înființarea unui nou cabinet de medicină de familie într-o localitate se realizează în conformitate cu prevederile legale. Metodologia se stabilește prin norme aprobate prin ordin al ministrului sănătății.
 
-(2) Contractarea și decontarea serviciilor de medicină de familie de către casele de asigurări de sănătate județene și a municipiului București, Casa Asigurărilor de Sănătate a Apărării, Ordinii Publice, Siguranței Naționale și Autorității Judecătorești, precum și Casa Asigurărilor de Sănătate a Ministerului Transporturilor, Construcțiilor și Turismului se fac pentru următoarele categorii de medici:
+(2) Contractarea și decontarea serviciilor de medicină de familie de către casele de asigurări de sănătate județene și a municipiului București, Casa Asigurărilor de Sănătate a Apărării, Ordinii Publice, Siguranței Naționale și Autorității Judecătorești se fac pentru următoarele categorii de medici:
 
 a) medicii prevăzuți la art. 60 lit. d);
 
