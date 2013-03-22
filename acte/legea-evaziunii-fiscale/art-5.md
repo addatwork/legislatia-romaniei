@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 5
 
-Constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 3 ani sau cu amendă împiedicarea, sub orice formă, a organelor competente de a intra, în condițiile prevăzute de lege, în sedii, incinte ori pe terenuri, cu scopul efectuării verificărilor financiare, fiscale sau vamale.
+Constituie infracțiune și se pedepsește cu închisoare de la un an la 6 ani împiedicarea, sub orice formă, a organelor competente de a intra, în condițiile prevăzute de lege, în sedii, incinte ori pe terenuri, cu scopul efectuării verificărilor financiare, fiscale sau vamale.

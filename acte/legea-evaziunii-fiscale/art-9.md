@@ -22,6 +22,6 @@ f) sustragerea de la efectuarea verificărilor financiare, fiscale sau vamale, p
 
 g) substituirea, degradarea sau înstrăinarea de către debitor ori de către terțe persoane a bunurilor sechestrate în conformitate cu prevederile Codului de procedură fiscală și ale Codului de procedură penală.
 
-(2) Dacă prin faptele prevăzute la alin. (1) s-a produs un prejudiciu mai mare de 100.000 euro, în echivalentul monedei naționale, limita minima a pedepsei prevăzute de lege și limita maxima a acesteia se majorează cu 2 ani.
+(2) Dacă prin faptele prevăzute la alin. (1) s-a produs un prejudiciu mai mare de 100.000 euro, în echivalentul monedei naționale, limita minimă a pedepsei prevăzute de lege și limita maximă a acesteia se majorează cu 5 ani.
 
-(3) Dacă prin faptele prevăzute la alin. (1) s-a produs un prejudiciu mai mare de 500.000 euro, în echivalentul monedei naționale, limita minima a pedepsei prevăzute de lege și limita maxima a acesteia se majorează cu 3 ani.
+(3) Dacă prin faptele prevăzute la alin. (1) s-a produs un prejudiciu mai mare de 500.000 euro, în echivalentul monedei naționale, limita minimă a pedepsei prevăzute de lege și limita maximă a acesteia se majorează cu 7 ani.
