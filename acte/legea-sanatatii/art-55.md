@@ -6,6 +6,8 @@ cale: ["Titlul II", "Capitolul III"]
 
 # Articolul 55
 
-(1) Sumele alocate pentru programele naționale de sănătate, respectiv pentru subprograme, sunt cuprinse în bugetele de venituri și cheltuieli ale unităților sanitare prin care acestea se derulează și se utilizează potrivit destinațiilor stabilite.
+(1) Sumele alocate pentru programele naționale de sănătate sunt cuprinse în bugetele de venituri și cheltuieli ale unităților de specialitate prin care acestea se implementează.
 
-(2) Sumele menționate la alin. (1) vor fi publicate pe site-ul Ministerului Sănătății împreună cu bugetul de venituri și cheltuieli și execuția acestuia.
+(2) Sumele prevăzute la alin. (1) se publică pe site-ul Ministerului Sănătății.
+
+(3) Unitățile de specialitate publică pe site-ul propriu bugetul de venituri și cheltuieli și execuția bugetului de venituri și cheltuieli, pentru programele naționale de sănătate.

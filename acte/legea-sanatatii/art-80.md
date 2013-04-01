@@ -14,7 +14,7 @@ b) contracte încheiate cu direcțiile teritoriale de sănătate publică, pentr
 
 c) contracte încheiate cu societățile de asigurări private de sănătate;
 
-d) contracte încheiate cu direcțiile teritoriale de sănătate publică pentru servicii furnizate în cadrul unor programe naționale de sănătate publică;
+d) contracte încheiate cu autoritățile teritoriale de sănătate publică sau instituții publice din subordinea Ministerului Sănătății, pentru implementarea programelor naționale de sănătate publică;
 
 e) contracte încheiate cu direcțiile teritoriale de sănătate publică, pentru servicii de medicină comunitară;
 

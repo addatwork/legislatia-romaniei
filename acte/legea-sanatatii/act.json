@@ -1,14 +1,14 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2013-03-01",
+  "in_vigoare_din": "2013-04-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 372 din 28 aprilie 2006",
   "act_modificator": [
     {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 35/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 434 din 30 iunie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/139239"
+      "titlu": "Ordonanța de urgență a Guvernului nr. 7/2013",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 111 din 26 februarie 2013",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145758"
     },
     {
       "titlu": "Ordonanța de urgență a Guvernului nr. 91/2012",
@@ -16,7 +16,7 @@
       "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/144169"
     }
   ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145832",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145833",
   "articole": 925,
   "cuprins": [
     {

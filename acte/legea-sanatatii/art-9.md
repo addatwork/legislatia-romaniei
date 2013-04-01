@@ -10,11 +10,11 @@ cale: ["Titlul I", "Capitolul II"]
 
 (2) Programele naționale de sănătate se adresează populației și sunt orientate către promovarea sănătății, prevenirea îmbolnăvirilor și prelungirea vieții de bună calitate.
 
-(3) Programele naționale de sănătate publică se adresează domeniilor de intervenție ale sănătății publice și răspund prioritatilor naționale identificate.
+(3) Programele naționale de sănătate se adresează principalelor domenii de intervenție ale sănătății publice și răspund priorităților naționale identificate prin Strategia națională de sănătate.
 
 (4) Programele naționale de sănătate sunt finanțate de la bugetul de stat, bugetul Fondului național unic de asigurări sociale de sănătate, din fonduri externe rambursabile și nerambursabile, din venituri proprii, donații și sponsorizări, precum și din alte surse, potrivit legii.
 
-(5) Programele naționale de sănătate sunt organizate, monitorizate și supuse controlului Ministerului Sănătății.
+(5) Programele naționale de sănătate sunt elaborate de către Ministerul Sănătății, cu participarea Casei Naționale de Asigurări de Sănătate; derularea acestora se realizează de către Ministerul Sănătății și/sau Casa Națională de Asigurări de Sănătate, după caz.
 
 a) achitarea obligațiilor de plată înregistrate în limita creditelor de angajament aprobate pentru programele naționale de sănătate a căror finanțare se asigură până la data de 1 martie 2013 prin transfer din bugetul Ministerului Sănătății în bugetul Fondului național unic de asigurări sociale de sănătate;
 

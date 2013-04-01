@@ -6,12 +6,18 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 50
 
-Ministerul Sănătății, ca autoritate centrală în domeniul asistenței de sănătate, asigură coordonarea tuturor programelor naționale de sănătate prin îndeplinirea următoarelor atribuții:
+Atribuțiile Ministerului Sănătății în domeniul programelor naționale de sănătate sunt următoarele:
 
-a) aprobă domeniile prioritare de acțiune și strategia programelor naționale de sănătate pe termen scurt, mediu și lung;
+a) aprobă strategia programelor naționale de sănătate, parte integrantă a Strategiei naționale de sănătate;
 
-b) propune obiectivele anuale ale programelor naționale de sănătate și ale subprogramelor de sănătate, structura programelor naționale de sănătate și a subprogramelor de sănătate, necesarul de resurse financiare pentru realizarea programelor naționale de sănătate;
+b) propune Guvernului spre aprobare programele naționale de sănătate;
 
-c) aproba normele tehnice de implementare a programelor naționale de sănătate, după caz, împreună cu CNAS;
+c) aprobă normele metodologice de realizare a programelor naționale de sănătate publică;
 
-d) propune Guvernului spre aprobare programele naționale de sănătate.
+d) avizează normele metodologice de realizare a programelor naționale curative elaborate de Casa Națională de Asigurări de Sănătate;
+
+e) organizează la nivel național proceduri de achiziții publice pentru achiziționarea de bunuri și servicii necesare implementării programelor naționale de sănătate, cu respectarea dispozițiilor legale în vigoare privind achizițiile publice;
+
+f) realizează organizarea, monitorizarea, evaluarea și controlul implementării programelor naționale de sănătate publică;
+
+g) asigură finanțarea programelor naționale de sănătate publică.

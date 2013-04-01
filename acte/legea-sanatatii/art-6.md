@@ -88,4 +88,10 @@ h) servicii de sănătate publică specifice:
 
 7. servicii de consiliere în domeniul sănătății publice;
 
-8. servicii de sănătate publică în transporturi.
+8. servicii de sănătate publică în transporturi;
+
+9. servicii de sănătate destinate copiilor;
+
+10. servicii de securitate transfuzională.
+
+i) servicii medicale și tratament specific în cazul bolilor cu impact major asupra sănătății publice (TBC, HIV/SIDA, boli rare, cancer, diabet zaharat), precum și în cazul transplantului de organe, țesuturi sau celule.

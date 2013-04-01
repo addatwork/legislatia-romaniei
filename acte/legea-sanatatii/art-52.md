@@ -6,10 +6,14 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 52
 
-CNAS asigură organizarea și monitorizarea programelor naționale de sănătate, aprobate prin hotărâre a Guvernului, având următoarele atribuții:
+Atribuțiile Casei Naționale de Asigurări de Sănătate în domeniul programelor naționale de sănătate sunt următoarele:
 
-a) implementează și derulează programele naționale de sănătate, conform strategiei aprobate de Ministerul Sănătății;
+a) participă la elaborarea proiectului de hotărâre a Guvernului pentru aprobarea programelor naționale de sănătate;
 
-b) răspunde de asigurarea, urmărirea, evidențierea și controlul fondurilor alocate pentru derularea programelor naționale de sănătate, precum și de monitorizarea, controlul și analiza indicatorilor fizici și de eficiență, prin intermediul caselor de asigurări de sănătate, și raportează Ministerului Sănătății modul de utilizare a sumelor transferate din bugetul Ministerului Sănătății;
+b) elaborează și aprobă normele tehnice de realizare a programelor naționale de sănătate curative, cu avizul conform al Ministerului Sănătății;
 
-c) transmite structurii cu atribuții în elaborarea și coordonarea programelor naționale de sănătate, trimestrial, anual și ori de câte ori este nevoie, analiza modului în care au fost derulate programele naționale de sănătate.
+c) realizează organizarea, monitorizarea, evaluarea și controlul implementării programelor naționale de sănătate curative;
+
+d) asigură finanțarea programelor naționale de sănătate curative;
+
+e) transmite structurii cu atribuții în elaborarea și coordonarea programelor naționale de sănătate, trimestrial, anual și ori de câte ori este nevoie, indicatorii programelor naționale curative, precum și analiza modului în care acestea sunt derulate.

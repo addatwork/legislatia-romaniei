@@ -6,16 +6,16 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 51
 
-Structura cu atribuții în elaborarea și coordonarea programelor naționale de sănătate are următoarele atribuții:
+Atribuțiile structurii din cadrul Ministerului Sănătății, responsabile de elaborarea și coordonarea programelor naționale de sănătate, sunt următoarele:
 
-a) propune spre aprobare ministrului sănătății domeniile prioritare de acțiune în structurarea programelor naționale de sănătate, pe baza evaluării nevoilor reale ale populației și a problemelor de sănătate identificate;
+a) participă la elaborarea strategiei programelor naționale de sănătate, parte integrantă a Strategiei naționale de sănătate;
 
-b) elaborează și propune spre aprobare ministrului sănătății strategia programelor naționale de sănătate, de organizare și desfășurare a acestora;
+b) elaborează structura programelor naționale de sănătate, în colaborare cu direcțiile de specialitate din Ministerul Sănătății și Casa Națională de Asigurări de Sănătate;
 
-c) elaborează structura programelor și subprogramelor de sănătate, în colaborare cu direcțiile de specialitate din Ministerul Sănătății și Casa Naționala de Asigurări de Sănătate;
+c) fundamentează necesarul de resurse financiare pentru implementarea programelor naționale de sănătate publică pe baza propunerilor unităților regionale/naționale de asistență tehnică și management al programelor naționale de sănătate și/sau direcțiilor de specialitate ale Ministerului Sănătății, după caz;
 
-d) fundamentează necesarul de resurse financiare în raport cu obiectivele și activitățile cuprinse în programele de sănătate;
+d) propune spre aprobare ministrului sănătății norme tehnice de realizare a programelor naționale de sănătate publică, elaborate în colaborare cu direcțiile de specialitate din Ministerul Sănătății;
 
-e) elaborează și propune spre aprobare ministrului sănătății norme tehnice de implementare și evaluare a programelor naționale de sănătate;
+e) realizează coordonarea, monitorizarea, evaluarea și controlul implementării programelor naționale de sănătate publică direct sau prin unitățile regionale/naționale de asistență tehnică și management al programelor naționale de sănătate, în colaborare cu direcțiile de specialitate din Ministerul Sănătății;
 
-f) evaluează trimestrial și anual realizarea obiectivelor programelor naționale de sănătate și face propuneri pentru îmbunătățirea acestora în scopul îndeplinirii obiectivelor aprobate.
+f) propune ministrului sănătății măsuri pentru îmbunătățirea derulării programelor naționale de sănătate.

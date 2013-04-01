@@ -12,8 +12,6 @@ a) activitatea de reglementare în domeniile sănătății publice;
 
 b) activitatea de control în sănătate publică;
 
-c) activitățile desfășurate în cadrul programelor de sănătate publică;
-
 d) avizarea/autorizarea/notificarea activităților și produselor cu impact asupra sănătății populației;
 
 e) evaluarea impactului asupra sănătății în relație cu programe, strategii, politici ale altor sectoare de activitate cu efecte conexe asupra sănătății populației.
