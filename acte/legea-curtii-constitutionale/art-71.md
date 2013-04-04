@@ -11,3 +11,5 @@ cale: ["Capitolul VI"]
 (2) Judecătorii Curții Constituționale, la data pensionării sau recalculării pensiilor anterior stabilite, beneficiază de pensie de serviciu egală cu 80% din indemnizația lor brută lunară. Pensia astfel stabilită se actualizează în raport cu indemnizația judecătorilor Curții Constituționale și se impozitează potrivit legii.
 
 (3) Judecătorii Curții Constituționale au dreptul la pașaport diplomatic, în condițiile legii.
+
+> Alin. (2) teza întâi este constituțional în măsura în care se aplică judecătorilor Curții care au exercitat această funcție, indiferent de data pensionării: Decizia Curții Constituționale nr. 163/2013 (Monitorul Oficial nr. 190 din 4 aprilie 2013).
