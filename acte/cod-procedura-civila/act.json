@@ -1,22 +1,15 @@
 {
   "cod": "cod-procedura-civila",
   "titlu": "Codul de procedură civilă (Legea nr. 134/2010)",
-  "in_vigoare_din": "2013-02-15",
-  "forma": "republicată, la intrarea în vigoare",
+  "in_vigoare_din": "2013-04-05",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 545 din 3 august 2012",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 206/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 762 din 13 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142740"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 4/2013",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 68 din 31 ianuarie 2013",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145075"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145083",
+  "act_modificator": {
+    "titlu": "Legea nr. 72/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 182 din 2 aprilie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/146555"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/146656",
   "articole": 1133,
   "cuprins": [
     {
