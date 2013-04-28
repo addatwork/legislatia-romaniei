@@ -62,4 +62,4 @@ y) propune, în situații speciale constatate pe baza datelor obținute din supr
 
 z) autorizarea laboratoarelor pentru controlul calității mediului.
 
-z^1) plătește, în condițiile legii, contribuții obligatorii sau voluntare la organizațiile constituite în baza tratatelor și convențiilor internaționale la care România este parte, prin Ministerul Mediului și Pădurilor, în limita bugetului aprobat.
+z^1) plătește, în condițiile legii, contribuții obligatorii sau voluntare la organizațiile constituite în baza tratatelor și convențiilor internaționale la care România este parte, prin Ministerul Mediului și Schimbărilor Climatice, în limita bugetului aprobat.

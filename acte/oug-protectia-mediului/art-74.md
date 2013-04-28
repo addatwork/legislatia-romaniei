@@ -10,7 +10,7 @@ cale: ["Capitolul XIII"]
 
 (2) Componența Comitetului regional este următoarea:
 
-a) un reprezentant al autorității publice centrale pentru protecția mediului;
+a) 2 reprezentanți ai autorității publice centrale pentru protecția mediului, dintre care un specialist pe probleme de protecția mediului și un specialist pe probleme de silvicultură;
 
 b) un reprezentant al Agenției Naționale pentru Protecția Mediului;
 
