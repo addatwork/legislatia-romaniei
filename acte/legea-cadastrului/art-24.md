@@ -12,10 +12,12 @@ cale: ["Titlul II", "Capitolul I"]
 
 (3) Dreptul de proprietate și celelalte drepturi reale asupra unui imobil se vor înscrie în cartea funciară pe baza înscrisului autentic notarial sau a certificatului de moștenitor, încheiate de un notar public în funcție în România, a hotărârii judecătorești rămase definitivă și irevocabilă sau pe baza unui act emis de autoritățile administrative, în cazurile în care legea prevede aceasta, prin care s-au constituit ori transmis în mod valabil.
 
-(4) Drepturile reale înscrise în baza unor acte juridice în care părțile au stipulat rezilierea sau rezoluțiunea în baza unor pacte comisorii se radiază în baza unei:
+(4) Drepturile reale imobiliare și promisiunea de a încheia un contract având ca obiect dreptul de proprietate asupra imobilului sau un alt drept în legătură cu acesta, înscrise în baza unor acte juridice în care părțile au stipulat rezilierea sau rezoluțiunea în baza unor pacte comisorii, se radiază în baza unei:
 
 a) declarații în formă autentică a părților;
 
-b) încheieri întocmite în formă autentică prin care notarul public constată îndeplinirea pactului comisoriu;
+b) încheieri de certificare fapte, prin care notarul public constată îndeplinirea pactului comisoriu, la solicitarea părții interesate;
 
-c) hotărâri judecătorești irevocabile.
+c) hotărâri judecătorești.
+
+(5) Promisiunea de a încheia un contract având ca obiect dreptul de proprietate asupra imobilului sau un alt drept real în legătură cu acesta și actele de alipire și dezlipire a imobilelor înscrise în cartea funciară se încheie în formă autentică, sub sancțiunea nulității absolute.
