@@ -30,13 +30,13 @@ Subsemnatul/Subsemnata, .........., având funcția de .............. la .......
 
 4.1.
 
-5. Contracte, inclusiv cele de asistență juridică, consultanță și civile, obținute sau aflate în derulare în timpul exercitării funcțiilor, mandatelor sau demnităților publice finanțate de la bugetul de stat, local și din fonduri externe ori încheiate cu societăți comerciale cu capital de stat sau unde statul este acționar majoritar/minoritar:
+5. Contracte, inclusiv cele de asistență juridică, consultanță juridică, consultanță și civile, obținute ori aflate în derulare în timpul exercitării funcțiilor, mandatelor sau demnităților publice finanțate de la bugetul de stat, local și din fonduri externe ori încheiate cu societăți comerciale cu capital de stat sau unde statul este acționar majoritar/minoritar:
 
-| 5.1 Beneficiarul de contract: numele, prenumele/denumirea și adresa | Instituția contractantă: denumirea și adresa | Procedura prin care a fost încredințat contractul | Tipul contractului | Data încheierii contractului | Durata contractului | Valoarea totală a contractului |
+| 5.1. Beneficiarul de contract: numele, prenumele/denumirea și adresa | Instituția contractantă: denumirea și adresa | Procedura prin care a fost încredințat contractul | Tipul contractului | Data încheierii contractului | Durata contractului | Valoarea totală a contractului |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titular .............. |  |  |  |  |  |  |
 | Soț/soție ............. |  |  |  |  |  |  |
-| Rude de gradul I*1) ale titularului ...... |  |  |  |  |  |  |
+| Rude de gradul 1*1) ale titularului ...... |  |  |  |  |  |  |
 | Societăți comerciale/Persoană fizică autorizată/Asociații familiale/Cabinete individuale, cabinete asociate, societăți civile profesionale sau societăți civile profesionale cu răspundere limitată care desfășoară profesia de avocat/Organizații neguvernamentale/Fundații/Asociații*2) |  |  |  |  |  |  |
 
 *1) Prin rude de gradul I se înțelege părinți pe linie ascendentă și copii pe linie descendentă.

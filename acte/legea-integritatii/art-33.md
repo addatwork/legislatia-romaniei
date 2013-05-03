@@ -16,31 +16,31 @@ Legea nr. 144/2007 privind înființarea, organizarea și funcționarea Agenție
 
 4. La articolul 15, alineatele (2) și (3) se modifică și vor avea următorul cuprins:
 
-(2) Agenția este condusă de un președinte, ajutat de un vicepreședinte, numiți de Senat, pe bază de concurs, organizat de Consiliul Național de Integritate. Mandatul președintelui și al vicepreședintelui se mențin până la sfârșitul perioadei de exercitare a acestora.
+"(2) Agenția este condusă de un președinte, ajutat de un vicepreședinte, numiți de Senat, pe bază de concurs, organizat de Consiliul Național de Integritate. Mandatul președintelui și al vicepreședintelui se mențin până la sfârșitul perioadei de exercitare a acestora.
 
-(3) Potrivit principiului independenței operaționale, președintele, vicepreședintele și inspectorii de integritate nu vor solicita sau primi dispoziții referitoare la evaluările privind averea persoanelor, conflictele de interese și incompatibilitățile de la nicio autoritate publică, instituție sau persoană.
+(3) Potrivit principiului independenței operaționale, președintele, vicepreședintele și inspectorii de integritate nu vor solicita sau primi dispoziții referitoare la evaluările privind averea persoanelor, conflictele de interese și incompatibilitățile de la nicio autoritate publică, instituție sau persoană."
 
 5. La articolul 16, alineatele (2) și (4) se modifică și vor avea următorul cuprins:
 
-(2) Președintele Agenției are calitatea de ordonator principal de credite. În cazul în care funcția de președinte al Agenției este vacantă, precum și în orice alte cazuri în care președintele se află în imposibilitate de a-și exercita funcția, calitatea de ordonator principal de credite este exercitată de vicepreședintele Agenției sau de secretarul general al Agenției.
+"(2) Președintele Agenției are calitatea de ordonator principal de credite. În cazul în care funcția de președinte al Agenției este vacantă, precum și în orice alte cazuri în care președintele se află în imposibilitate de a-și exercita funcția, calitatea de ordonator principal de credite este exercitată de vicepreședintele Agenției sau de secretarul general al Agenției.
 
 ..........................................................................
 
-(4) Structura organizatorică a Agenției, atribuțiile, sarcinile și răspunderile personalului din aparatul propriu al acesteia se stabilesc prin Regulamentul de organizare și funcționare, aprobat prin ordin al președintelui Agenției, și se publică în Monitorul Oficial al României, Partea I.
+(4) Structura organizatorică a Agenției, atribuțiile, sarcinile și răspunderile personalului din aparatul propriu al acesteia se stabilesc prin Regulamentul de organizare și funcționare, aprobat prin ordin al președintelui Agenției, și se publică în Monitorul Oficial al României, Partea I."
 
 6. Articolul 17 se abrogă.
 
 7. La articolul 26, alineatul (2) se modifică și va avea următorul cuprins:
 
-(2) Constatarea situației prevăzute la art. 25 lit. b) se face de o comisie alcătuită din 5 membri desemnați de Consiliu, la propunerea președintelui Consiliului care, pe baza raportului de audit extern independent prevăzut la alin. (3), asigură evaluarea capacității manageriale a funcțiilor Agenției. Concluziile comisiei de evaluare se prezintă Consiliului și se înaintează Senatului de către președintele Consiliului.
+"(2) Constatarea situației prevăzute la art. 25 lit. b) se face de o comisie alcătuită din 5 membri desemnați de Consiliu, la propunerea președintelui Consiliului care, pe baza raportului de audit extern independent prevăzut la alin. (3), asigură evaluarea capacității manageriale a funcțiilor Agenției. Concluziile comisiei de evaluare se prezintă Consiliului și se înaintează Senatului de către președintele Consiliului."
 
 8. La articolul 28 alineatul (1), litera h) se modifică și va avea următorul cuprins:
 
-h) asigură întocmirea strategiei privind procedurile de evaluare a averii, a conflictelor de interese și a incompatibilităților de către Agenție, ținând seama și de recomandările Consiliului; strategia se întocmește anual și se prezintă pentru aprobare Consiliului;
+"h) asigură întocmirea strategiei privind procedurile de evaluare a averii, a conflictelor de interese și a incompatibilităților de către Agenție, ținând seama și de recomandările Consiliului; strategia se întocmește anual și se prezintă pentru aprobare Consiliului;".
 
 9. La articolul 28, alineatul (3) se modifică și va avea următorul cuprins:
 
-(3) Președintele, vicepreședintele și secretarul general al Agenției nu îndeplinesc atribuții operative referitoare la evaluările privind averea persoanelor, conflictele de interese și incompatibilitățile.
+"(3) Președintele, vicepreședintele și secretarul general al Agenției nu îndeplinesc atribuții operative referitoare la evaluările privind averea persoanelor, conflictele de interese și incompatibilitățile."
 
 10. Articolul 29 se modifică și va avea următorul cuprins:
 
@@ -54,7 +54,7 @@ Articolul 29
 
 (4) Agenția suportă, pentru membrii Consiliului, cheltuielile de deplasare de la domiciliu, în cazul în care domiciliul acestora se află în altă localitate decât municipiul București, precum și celelalte cheltuieli necesare efectuării deplasărilor în țară și în străinătate, în interesul realizării obiectivelor prezentei legi, în limitele bugetului aprobat.
 
-(5) Membrii Consiliului au dreptul la o indemnizație de ședință, conform dispozițiilor Ordonanței de urgență a Guvernului nr. 27/2010 privind modificarea art. II din Legea nr. 203/2009 pentru aprobarea Ordonanței de urgență a Guvernului nr. 79/2008 privind măsuri economico-financiare la nivelul unor operatori economici, aprobată prin Legea nr. 148/2010, respectiv 1% din venitul salarial brut al președintelui Agenției. Aceste drepturi se impozitează în condițiile legii.
+(5) Membrii Consiliului au dreptul la o indemnizație de ședință, conform dispozițiilor Ordonanței de urgență a Guvernului nr. 27/2010 privind modificarea art. II din Legea nr. 203/2009 pentru aprobarea Ordonanței de urgență a Guvernului nr. 79/2008 privind măsuri economico-financiare la nivelul unor operatori economici, aprobată prin Legea nr. 148/2010, respectiv 1% din venitul salarial brut al președintelui Agenției. Aceste drepturi se impozitează în condițiile legii."
 
 11. La articolul 31, alineatele (1) și (5) se modifică și vor avea următorul cuprins:
 
@@ -64,7 +64,7 @@ Articolul 31
 
 .........................................................................
 
-(5) Dacă se dispune revocarea măsurii arestării preventive, suspendarea încetează, iar persoana respectivă va fi reintegrată în funcția deținută anterior și îi vor fi achitate drepturile salariale aferente perioadei de suspendare.
+(5) Dacă se dispune revocarea măsurii arestării preventive, suspendarea încetează, iar persoana respectivă va fi reintegrată în funcția deținută anterior și îi vor fi achitate drepturile salariale aferente perioadei de suspendare."
 
 12. După articolul 35 se introduce un nou articol, articolul 35^1, cu următorul cuprins:
 
@@ -86,7 +86,7 @@ f) nu a fost condamnat pentru infracțiuni săvârșite cu intenție, pentru car
 
 g) este apt din punct de vedere medical și psihologic pentru exercitarea funcției.
 
-(2) Dovada îndeplinirii condițiilor prevăzute la alin. (1) lit. d) se face pe baza declarației pe propria răspundere, autentificată de un notar public.
+(2) Dovada îndeplinirii condițiilor prevăzute la alin. (1) lit. d) se face pe baza declarației pe propria răspundere, autentificată de un notar public."
 
 13. La articolul 37, alineatele (1) și (3) se modifică și vor avea următorul cuprins:
 
@@ -96,15 +96,15 @@ Articolul 37
 
 ..........................................................................
 
-(3) Mandatul de membru încetează, înainte de termen, prin revocare de către Senat, pentru neîndeplinirea atribuțiilor legale, prin demisie ori în caz de deces. Reprezintă neîndeplinirea atribuțiilor legale și cazul în care un membru al Consiliului absentează nemotivat la 3 ședințe consecutive sau la oricare 6 ședințe ale Consiliului în cursul unui an.
+(3) Mandatul de membru încetează, înainte de termen, prin revocare de către Senat, pentru neîndeplinirea atribuțiilor legale, prin demisie ori în caz de deces. Reprezintă neîndeplinirea atribuțiilor legale și cazul în care un membru al Consiliului absentează nemotivat la 3 ședințe consecutive sau la oricare 6 ședințe ale Consiliului în cursul unui an."
 
 14. La articolul 38 alineatul (2), literele c) și f) se modifică și vor avea următorul cuprins:
 
-c) aprobă prin hotărâre regulamentele de organizare și funcționare ale Consiliului și comisiilor Consiliului, precum și norme interne de conduită;
+"c) aprobă prin hotărâre regulamentele de organizare și funcționare ale Consiliului și comisiilor Consiliului, precum și norme interne de conduită;
 
 ...........................................................................
 
-f) formulează recomandări referitoare la strategia și activitatea Agenției de evaluare a averilor, a conflictelor de interese și a incompatibilităților;
+f) formulează recomandări referitoare la strategia și activitatea Agenției de evaluare a averilor, a conflictelor de interese și a incompatibilităților;".
 
 15. După articolul 38 se introduce un nou articol, articolul 38^1, cu următorul cuprins:
 

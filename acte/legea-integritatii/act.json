@@ -1,11 +1,15 @@
 {
   "cod": "legea-integritatii",
   "titlu": "Legea integrității (Legea nr. 176/2010)",
-  "in_vigoare_din": "2010-09-05",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2013-05-03",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 621 din 2 septembrie 2010",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/121924",
+  "act_modificator": {
+    "titlu": "Legea nr. 116/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 247 din 30 aprilie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147464"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147564",
   "articole": 38,
   "anexe": 2,
   "cuprins": [

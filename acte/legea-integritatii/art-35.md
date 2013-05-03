@@ -22,17 +22,13 @@ b) un procuror de la parchetul care funcționează pe lângă curtea de apel, de
 
 (2) Președintele și membrii comisiei de cercetare sunt desemnați pe o perioadă de 3 ani. Pe aceeași perioadă și de către aceleași persoane vor fi desemnați și 3 supleanți, care îi vor înlocui pe titulari în cazul în care aceștia, din motive legale, nu vor putea lua parte la lucrările comisiei de cercetare.
 
-(3) Comisia de cercetare are un secretar, desemnat de președintele curții de apel dintre grefierii acestei instanțe.
+(3) Comisia de cercetare are un secretar, desemnat de președintele curții de apel dintre grefierii acestei instanțe."
 
 3. După articolul 10 se introduc patru noi articole, articolele 10^1-10^4, cu următorul cuprins:
 
-Articolul 10^1
+"Art. 10^1. - Comisia de cercetare va începe acțiunea de control de îndată ce este sesizată de Agenția Națională de Integritate cu raportul de evaluare.
 
-Comisia de cercetare va începe acțiunea de control de îndată ce este sesizată de Agenția Națională de Integritate cu raportul de evaluare.
-
-Articolul 10^2
-
-(1) Actele și lucrările comisiei de cercetare nu sunt publice. Persoana în cauză poate lua cunoștință de actele și lucrările dosarului și poate fi asistată de avocat.
+Art. 10^2. - (1) Actele și lucrările comisiei de cercetare nu sunt publice. Persoana în cauză poate lua cunoștință de actele și lucrările dosarului și poate fi asistată de avocat.
 
 (2) Președintele dispune citarea de urgență, în fața comisiei de cercetare, a reprezentantului Agenției Naționale de Integritate, precum și a persoanei a cărei avere este supusă controlului și a soțului sau soției, după caz, pentru a fi ascultați. Comisia de cercetare poate cita orice persoană care ar putea da relații utile pentru lămurirea provenienței bunurilor persoanei controlate și poate solicita autorităților publice sau oricărei alte persoane juridice informații necesare pentru soluționarea cauzei. Cei care, în perioada supusă controlului, au dobândit bunuri de la persoana în cauză vor fi ascultați în mod obligatoriu.
 
@@ -60,7 +56,7 @@ c) suspendarea controlului și trimiterea cauzei parchetului competent, dacă î
 
 a) după clasarea cauzei apar elemente noi care pot conduce la o soluție contrară;
 
-b) organul de urmărire penală, după efectuarea cercetărilor, în situația prevăzută la alin. (1) lit. c), nu sesizează instanța penală.
+b) organul de urmărire penală, după efectuarea cercetărilor, în situația prevăzută la alin. (1) lit. c), nu sesizează instanța penală."
 
 4. La articolul 14, alineatul (2) se abrogă.
 
@@ -74,4 +70,4 @@ Articolul 26
 
 7. La articolul 28, alineatul (3) se modifică și va avea următorul cuprins:
 
-(3) Cererea de cercetare a averii unei persoane, care a deținut o demnitate sau o funcție publică dintre cele prevăzute în prezenta lege, poate fi făcută în termen de cel mult 3 ani de la data încheierii mandatului ori a eliberării din funcție.
+"(3) Cererea de cercetare a averii unei persoane, care a deținut o demnitate sau o funcție publică dintre cele prevăzute în prezenta lege, poate fi făcută în termen de cel mult 3 ani de la data încheierii mandatului ori a eliberării din funcție."
