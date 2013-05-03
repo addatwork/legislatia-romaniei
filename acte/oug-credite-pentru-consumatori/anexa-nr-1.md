@@ -54,9 +54,9 @@ b) În cazul în care prin contractul de credit se oferă, în general, consumat
 
 c) În cazul în care prin contractul de credit se prevăd modalități de tragere diferite, cu costuri diferite sau cu rate ale dobânzii aferente creditului diferite, se consideră că valoarea totală a creditului este trasă la nivelul cel mai mare al costurilor și al ratei dobânzii aferente creditului aplicate mecanismului de tragere cel mai frecvent utilizat pentru respectivul tip de contract de credit.
 
-d) În cazul unui contract de credit sub forma «descoperit de cont», se consideră că valoarea totală a creditului este trasă în totalitate și pe întreaga durată a contractului de credit. În cazul în care durata facilității de tip «descoperit de cont», nu este cunoscută, dobânda anuală efectivă se calculează pe baza ipotezei că durata creditului este de 3 luni.
+d) În cazul unui contract de credit sub forma "descoperit de cont", se consideră că valoarea totală a creditului este trasă în totalitate și pe întreaga durată a contractului de credit. În cazul în care durata facilității de tip "descoperit de cont" nu este cunoscută, dobânda anuală efectivă se calculează pe baza ipotezei că durata creditului este de 3 luni.
 
-e) În cazul unui contract de credit cu durată nedeterminată, altul decât cel sub forma «descoperitului de cont», se prezumă că:
+e) În cazul unui contract de credit cu durată nedeterminată, altul decât cel sub forma "descoperitului de cont", se prezumă că:
 
 1. creditul se acordă pentru o perioadă de un an, începând de la data tragerii inițiale, și că plata finală efectuată de consumator lichidează soldul valorii totale a creditului, dobânzile și alte eventuale costuri;
 
@@ -64,7 +64,7 @@ e) În cazul unui contract de credit cu durată nedeterminată, altul decât cel
 
 În sensul prezentei litere, un contract de credit pe durată nedeterminată este un contract de credit fără durată fixă și care include creditele care trebuie să fie rambursate în totalitate în cadrul unei perioade de timp sau după o perioadă de timp, dar care, odată ce au fost rambursate, devin disponibile pentru o altă tragere.
 
-f) În cazul unor contracte de credit, altele decât cele privind «descoperitul de cont» și creditele pe durată nedeterminată, astfel cum sunt menționate în ipotezele stabilite la lit. d) și e):
+f) În cazul unor contracte de credit, altele decât cele privind "descoperitul de cont" și creditele pe durată nedeterminată, astfel cum sunt menționate în ipotezele stabilite la lit. d) și e):
 
 1. se presupune că rambursarea se efectuează la prima dată prevăzută pentru aceasta în contractul de credit și pentru suma cea mai mică prevăzută în acest contract, dacă data sau valoarea unei rambursări din valoarea totală a creditului, care trebuie să fie efectuată de către consumator, nu poate fi stabilită;
 
