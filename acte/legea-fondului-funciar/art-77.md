@@ -14,6 +14,6 @@ b) terenurile arabile din zonele de șes, necesare completării masivelor vitico
 
 c) terenurile arabile cu soluri nisipoase pot fi amenajate și transformate în plantații viticole și pomicole;
 
-d) terenurile înregistrate la arabil, situate în zonele de deal și munte pe pante nemecanizabile, afectate de eroziune de suprafața și adâncime, de alunecări active sau semistabilizate, care nu mai pot fi ameliorate și menținute la aceasta folosință, se pot amenaja și transforma în pasuni și fanete;
+d) terenurile înregistrate la arabil, situate în zonele de deal și munte pe pante nemecanizabile, afectate de eroziune de suprafața și adâncime, de alunecări active sau semistabilizate, care nu mai pot fi ameliorate și menținute la aceasta folosință, se pot amenaja și transforma în pajiști;
 
 e) terenurile arabile situate în albiile râurilor și a Dunării, care nu pot fi folosite rentabil pentru alte destinații agricole, pot fi amenajate în bazine piscicole.
