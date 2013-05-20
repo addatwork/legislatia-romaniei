@@ -1,15 +1,22 @@
 {
   "cod": "legea-fondului-funciar",
   "titlu": "Legea fondului funciar (Legea nr. 18/1991)",
-  "in_vigoare_din": "2013-05-13",
+  "in_vigoare_din": "2013-05-20",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1 din 5 ianuarie 1998",
-  "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 34/2013",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 267 din 13 mai 2013",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147761"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/143339",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 165/2013",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 278 din 17 mai 2013",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147937"
+    },
+    {
+      "titlu": "Legea nr. 247/2005",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 653 din 22 iulie 2005",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/63447"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147797",
   "articole": 128,
   "anexe": 2,
   "cuprins": [

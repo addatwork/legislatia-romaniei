@@ -6,4 +6,10 @@ cale: ["Capitolul IV"]
 
 # Articolul 51
 
-Comisia judeteana este competența sa soluționeze contestațiile și să valideze ori să invalideze măsurile stabilite de comisiile locale.
+(1) Comisia județeană este competenta să soluționeze contestațiile și să valideze ori să invalideze măsurile stabilite de comisiile locale.
+
+(2) În cazul existenței unei suprapuneri totale sau parțiale ca urmare a emiterii a două sau mai multe titluri de proprietate pe aceleași amplasamente, comisia județeană este competentă să dispună anularea totală sau parțială a titlurilor emise ulterior primului titlu.
+
+(3) Comisia județeană va dispune emiterea unui nou titlu în locul celui anulat sau, după caz, va propune acordarea de măsuri compensatorii potrivit legii privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate abuziv în perioada regimului comunist în România.
+
+(4) Dispozițiile art. 53 alin. (2) rămân aplicabile.
