@@ -6,11 +6,11 @@ cale: ["Capitolul VI"]
 
 # Articolul 75 - Insolvența
 
-(1) Unitatea administrativ-teritorială este considerată în stare de insolvență dacă se afla în una dintre următoarele situații:
+(1) Insolvența este starea patrimoniului unității administrativ-teritoriale caracterizată prin existența unor dificultăți financiare, prin lipsa acută de disponibilități bănești, ce conduce la neachitarea obligațiilor de plată, lichide și exigibile, pe o anumită perioadă de timp. Insolvența este prezumată în următoarele situații:
 
-a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 120 de zile și care depășesc 50% din bugetul anual, fără a se lua în calcul cele aflate în litigiu contractual;
+a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 120 de zile și care depășesc 50% din bugetul general al unităților administrativ-teritoriale, fără a se lua în calcul cele aflate în litigiu comercial;
 
-b) neachitarea drepturilor salariale prevăzute în bugetul de venituri și cheltuieli, pe o perioadă mai mare de 120 de zile de la data scadenței.
+b) neachitarea drepturilor salariale izvorâte din raporturile de muncă și prevăzute în bugetul de venituri și cheltuieli, pe o perioadă mai mare de 120 de zile de la data scadenței.
 
 (2) Orice creditor sau grup de creditori care are una ori mai multe creanțe certe, lichide și exigibile împotriva unei unități administrativ-teritoriale, cu o valoare însumată care depășește 50% din bugetul acesteia pe o perioadă de 120 de zile consecutive, poate introduce la tribunalul în a cărui circumscripție își are sediul unitatea administrativ-teritorială o cerere de deschidere a procedurii insolvenței acestei unități administrativ-teritoriale.
 
@@ -22,7 +22,7 @@ b) neachitarea drepturilor salariale prevăzute în bugetul de venituri și chel
 
 (6) Judecătorul-sindic, prin hotărârea de deschidere a procedurii de insolvență, va numi un administrator.
 
-(7) În termen de 60 de zile lucrătoare de la numirea administratorului, acesta întocmește, împreună cu structura teritorială a Curții de Conturi, un plan de redresare a insolvenței unității administrativ-teritoriale.
+(7) În termen de 30 de zile calendaristice administratorul judiciar elaborează planul de redresare a insolvenței, împreună cu ordonatorul principal de credite, cu avizul direcției generale a finanțelor publice județene sau al Direcției Generale a Finanțelor Publice a Municipiului București și al camerei de conturi teritoriale.
 
 (8) Administratorul sau ordonatorul principal de credite, după caz, are obligația ca în perioada desfășurării procedurii de insolvență să asigure furnizarea eficientă și eficace a serviciilor publice esențiale, în condițiile legii.
 
@@ -44,7 +44,7 @@ c) planul de achitare a debitelor către creditori.
 
 (14) Ordonatorului principal de credite și autorității deliberative a unității administrativ-teritoriale le este interzisă exercitarea oricăror atribuții cu implicații financiare pe toată perioada gestionării situației de insolvență, conform prevederilor alin. (11)-(13), atribuții care se exercita exclusiv de administratorul numit în condițiile alin. (6), (11) sau (13).
 
-(15) În cazul în care se constata încetarea stării de insolvență prevăzute la alin. (1), judecătorul-sindic, la propunerea administratorului, va pronunță o sentinta de închidere a procedurii de insolvență a unității administrativ-teritoriale. Administratorul are obligația de a notifica sentinta de închidere a procedurii de insolvență ordonatorului principal de credite, creditorilor și oricăror persoane interesate.
+(15) În cazul în care nu mai sunt îndeplinite condițiile stării de insolvență a unității administrativ-teritoriale, judecătorul-sindic pronunță o sentință de închidere a procedurii, chiar dacă nu au fost stinse toate creanțele cuprinse în planul de redresare a stării de insolvență. Restul creanțelor nestinse în procedura de insolvență vor fi cuprinse în planul de redresare a stării de criză financiară. Sentința de închidere a procedurii este notificată de administratorul judiciar direcției generale a finanțelor publice județene, respectiv a municipiului București, după caz, pentru efectuarea mențiunii în registrul local al situațiilor de insolvență a unităților administrativ-teritoriale.
 
 (16) Prin închiderea procedurii insolvenței, administratorul este descărcat de orice îndatoriri sau responsabilității cu privire la aplicarea procedurii față de ordonatorul principal de credite, față de patrimoniul unității administrativ-teritoriale, precum și față de creditori. În termen de 30 de zile de la notificarea prevăzută la alin. (15), între administrator și ordonatorul principal de credite se încheie un proces-verbal de predare-primire cu privire la operațiunile derulate în timpul procedurii insolvenței.
 

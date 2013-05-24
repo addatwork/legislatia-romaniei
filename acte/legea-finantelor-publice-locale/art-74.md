@@ -6,46 +6,56 @@ cale: ["Capitolul VI"]
 
 # Articolul 74 - Criza financiară
 
-(1) Unitatea administrativ-teritorială este considerată în criza financiară dacă se afla în una dintre următoarele situații:
+(1) Criza financiară este starea patrimoniului unității administrativ-teritoriale, caracterizată prin existența unor dificultăți financiare, prin lipsa acută de disponibilități bănești, ce conduce la neachitarea obligațiilor de plată, lichide și exigibile pe o anumită perioadă de timp. Criza financiară este prezumată în următoarele situații:
 
-a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 90 de zile și care depășesc 15% din bugetul anual;
+a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 90 de zile, și care depășesc 15% din bugetul general al unității administrativ-teritoriale respective, cu excepția celor aflate în litigiu comercial;
 
-b) neachitarea drepturilor salariale prevăzute în bugetul de venituri și cheltuieli pe o perioadă mai mare de 90 de zile de la data scadenței;
-
-c) la calculul criteriului prevăzut la lit. a) nu se iau în calcul obligațiile de plată, lichide și exigibile, care se afla în litigiu contractual.
+b) neachitarea drepturilor salariale prevăzute în bugetul local de venituri și cheltuieli sau în bugetele instituțiilor sau serviciilor publice de interes local sau județean, după caz, pe o perioadă mai mare de 90 de zile de la data scadenței;
 
 (2) Situația de criză financiară poate fi sesizată de ordonatorul principal de credite al unității administrativ-teritoriale, conducătorul compartimentului financiar-contabil din cadrul aparatului propriu de specialitate al autorităților administrației publice locale, de ordonatorii secundari de credite și ordonatorii terțiari de credite din cadrul serviciilor publice subordonate consiliului local, de conducătorii societăților comerciale sau ai regiilor autonome din subordinea consiliului local, de diverși creditori, de directorul direcției generale a finanțelor publice județene, respectiv a municipiului București și de structurile teritoriale ale Curții de Conturi. Sesizarea se face la direcția generală a finanțelor publice județene sau a municipiului București și la ordonatorul principal de credite al unității administrativ-teritoriale care se află în situația de criză financiară.
 
 (3) În termen de 30 de zile de la solicitarea oricărei persoane interesate, ordonatorul principal de credite al unității administrativ-teritoriale are obligația furnizării situației economico-financiare și a concluziei de încadrare sau neîncadrare în prevederile alin. (1).
 
-(4) Ordonatorul principal de credite, din oficiu sau după ce a primit sesizarea situației de criza financiară conform alin. (2), are obligația convocării autorității deliberative în termen de 5 zile lucrătoare.
+(4) Ordonatorul principal de credite, în termen de 5 zile lucrătoare de la constatarea crizei financiare, convoacă autoritatea deliberativă și sesizează direcția generală a finanțelor publice județeană sau a municipiului București, după caz.
 
 (5) Autoritatea deliberativă ia act, în condițiile legii, de existența situației de criză financiară, mandatează ordonatorul principal de credite pentru elaborarea planului de redresare financiară și analizează propuneri care să fie cuprinse în planul de redresare financiară prezentat de ordonatorul principal de credite.
 
-(6) Planul de redresare financiară va fi elaborat de către ordonatorul principal de credite, împreună cu direcția generală a finanțelor publice județene sau a municipiului București și cu structurile teritoriale ale Curții de Conturi, în termen de 30 de zile de la stabilirea stării de criza de către autoritatea deliberativa.
+(6) În termen de 30 zile calendaristice de la adoptarea hotărârii prin care a fost declarată starea de criză financiară, ordonatorul principal de credite împreună cu ceilalți membrii ai comitetului pentru situații de criză financiară pregătesc un plan de redresare financiară a unității administrativ-teritoriale.
 
-(7) Planul de redresare financiară va conține:
+(7) Planul de redresare financiară cuprinde planificarea economico-financiară și bugetară pe perioada procedurii de redresare financiară, care presupune:
 
-a) analiza economico-financiară a unității administrativ-teritoriale;
+1. o prezentare a situației economico-financiare a unității administrativ-teritoriale;
 
-b) măsurile de menținere a serviciilor publice esențiale de către autoritățile administrației publice locale pe toata durata aplicării planului de redresare financiară;
+2. măsuri care să asigure prestarea serviciilor publice esențiale de către autoritățile administrației publice locale pe durata aplicării planului de redresare financiară;
 
-c) măsurile de creștere a gradului de colectare a veniturilor proprii, precum și de atragere a altor venituri;
+3. măsuri de îmbunătățire a managementului financiar și a mecanismelor de control necesare pentru eficientizarea furnizării serviciilor publice esențiale;
 
-d) măsurile pentru reducerea cheltuielilor;
+4. măsuri de creștere a gradului de colectare a veniturilor proprii, precum și de generare de venituri suplimentare;
 
-e) planificarea economico-financiară și bugetară până la redresare;
+5. măsuri pentru reducerea cheltuielilor;
 
-f) stabilirea sarcinilor pentru îndeplinirea prevederilor din planul de redresare financiară pe obiective, persoane responsabile și termene.
+6. planificarea economico-financiară și bugetară pe perioada procedurii de redresare financiară, care presupune:
 
-(8) Controlul executării și îndeplinirii măsurilor cuprinse în planul de redresare financiară este în sarcina structurilor teritoriale ale Curții de Conturi.
+a) analiza tuturor veniturilor și cheltuielilor bugetare, recomandări pentru creșterea veniturilor și reducerea cheltuielilor, precum și elaborarea de rectificări ale bugetului local;
+
+b) proiecția veniturilor și cheltuielilor pentru anul curent și pentru următorii 2 ani;
+
+c) restructurarea conducerii, organizării și gestionării aparatului de specialitate al primarului, respectiv al consiliului județean, a serviciilor și instituțiilor publice de interes local sau județean, după caz;
+
+7. stabilirea sarcinilor pentru îndeplinirea prevederilor din planul de redresare financiară pe obiective, persoane responsabile și termene.
+
+(8) Controlul executării și îndeplinirii măsurilor cuprinse în planul de redresare financiară este realizat de comitetul pentru situații de criză financiară.
 
 (9) Planul de redresare financiară este supus spre aprobare autorității deliberative în termen de 3 zile lucrătoare de la elaborare și va fi adoptat în termen de cel mult 5 zile lucrătoare de la depunere. În cazul în care planul de redresare financiară nu este adoptat, autoritatea deliberativă se întrunește în termen de 3 zile lucrătoare de la data dezbaterii în ultima ședință pentru reanalizarea acestuia. Dacă planul de redresare financiară nu se adoptă, acesta se consideră aprobat în forma propusă de inițiator.
 
-(10) Planul de redresare financiară poate fi modificat cu aprobarea autorității deliberative, în condițiile alin. (6), ori de câte ori va fi necesar, în cazul în care apar date, informații sau fapte necunoscute la momentul sesizării crizei financiare, dacă acestea pot împiedica procesul de redresare financiară.
+(10) Planul de redresare financiară poate fi modificat, la cererea ordonatorului principal de credite, ori de câte ori este necesar, în cazul în care apar date, informații sau fapte necunoscute la momentul aprobării acestuia, dacă acestea pot împiedica procesul de redresare financiară. Noul plan este elaborat de ordonatorul principal de credite împreună cu membrii comitetului pentru situații de criză financiară și se supune aprobării autorității deliberative.
 
 (11) Ordonatorul principal de credite are obligația ca în perioada desfășurării procedurii de redresare a crizei financiare să asigure funcționarea eficientă și eficace a serviciilor publice esențiale.
 
-(12) În condițiile încetării situației prevăzute la alin. (1), la propunerea ordonatorului principal de credite și a structurilor teritoriale ale Curții de Conturi, autoritatea deliberativa aproba încetarea stării de criza financiară.
+(12) Autoritatea deliberativă declară, la cererea ordonatorului principal de credite și cu avizul consultativ al comitetului pentru situații de criză financiară, încetarea situației de criză financiară, prin adoptarea unei hotărâri, dacă:
+
+a) criteriile prevăzute la alin. (1) nu s-au mai evidențiat timp de 180 de zile calendaristice;
+
+b) sunt îndeplinite criteriile pentru declararea stării de insolvență, prevăzute de art. 75, caz în care unitatea administrativ-teritorială este supusă procedurii insolvenței, prevăzută de prezenta lege.
 
 (13) Situația de criză financiară, respectiv încetarea acesteia, se înregistrează, în termen de 5 zile de la declararea situației de criză financiară, de către ordonatorul principal de credite, respectiv de la aprobarea încetării stării de criză financiară, în registrul local al situațiilor de criză financiară a unităților administrativ-teritoriale, care este gestionat de direcțiile generale ale finanțelor publice județene, respectiv a municipiului București. Acestea vor comunica lunar situațiile de deschidere sau de închidere a crizelor financiare înregistrate Ministerului Finanțelor Publice, pentru a fi înregistrate în registrul național al situațiilor de criză financiară a unităților administrativ-teritoriale.
