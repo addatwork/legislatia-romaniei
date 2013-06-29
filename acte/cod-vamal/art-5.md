@@ -6,12 +6,6 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea 1"]
 
 # Articolul 5
 
-(1) Activitatea autorității vamale se exercită prin:
-
-a) Autoritatea Națională a Vămilor;
-
-b) direcțiile regionale vamale;
-
-c) birourile vamale.
+(1) Activitatea autorității vamale se exercită prin Agenția Națională de Administrare Fiscală și structurile subordonate.
 
 (2) În cadrul birourilor vamale se pot înființa puncte vamale.

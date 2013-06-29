@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
 
 # Articolul 30
 
-Autoritatea Națională a Vămilor realizează formarea și perfecționarea personalului vamal prin Școala de Finanțe Publice și Vamă, precum și prin programe de formare specializată în administrația publică.
+Agenția Națională de Administrare Fiscală realizează formarea și perfecționarea personalului vamal prin Școala de Finanțe Publice și Vamă, precum și prin programe de formare specializată în administrația publică.
