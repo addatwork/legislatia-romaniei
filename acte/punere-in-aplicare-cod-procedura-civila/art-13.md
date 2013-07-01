@@ -2026,7 +2026,7 @@ Reguli aplicabile
 
 Măsuri provizorii în materia drepturilor de proprietate intelectuală
 
-Art. 964^1
+Articolul 964^1
 
 Domeniu de aplicare
 
@@ -2034,7 +2034,7 @@ Domeniu de aplicare
 
 (2) Măsurile provizorii necesare pentru protecția altor drepturi nepatrimoniale sunt prevăzute la art. 255 din Codul civil.
 
-Art. 964^2
+Articolul 964^2
 
 Măsuri provizorii
 

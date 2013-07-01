@@ -1,11 +1,15 @@
 {
   "cod": "punere-in-aplicare-cod-procedura-civila",
   "titlu": "Punerea în aplicare a Codului de procedură civilă (Legea nr. 76/2012)",
-  "in_vigoare_din": "2013-02-15",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2013-07-01",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 365 din 30 mai 2012",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/145085",
+  "act_modificator": {
+    "titlu": "Legea nr. 214/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 388 din 28 iunie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/149294"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/149435",
   "articole": 83,
   "cuprins": [
     {
