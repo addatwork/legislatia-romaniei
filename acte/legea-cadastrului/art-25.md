@@ -6,4 +6,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 25
 
-Proprietarii unor imobile învecinate, în vederea unei mai bune exploatări a acestora, pot să le alipească într-un imobil, în baza unei documentații cadastrale și a actului autentic, întocmite în condițiile legii.
+(1) Proprietarii unor imobile învecinate, în vederea unei mai bune exploatări a acestora, pot să le alipească într-un imobil, în baza unei documentații cadastrale și a actului autentic, întocmite în condițiile legii.
+
+(2) Actele de alipire și dezlipire a imobilelor înscrise în cartea funciară se încheie în formă autentică.
