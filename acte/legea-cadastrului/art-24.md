@@ -20,4 +20,4 @@ b) încheieri de certificare fapte, prin care notarul public constată îndeplin
 
 c) hotărâri judecătorești.
 
-(5) Promisiunea de a încheia un contract având ca obiect dreptul de proprietate asupra imobilului sau un alt drept real în legătură cu acesta și actele de alipire și dezlipire a imobilelor înscrise în cartea funciară se încheie în formă autentică, sub sancțiunea nulității absolute.
+(5) Abrogat.
