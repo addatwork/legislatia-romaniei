@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 17
 
-(1) În situația în care se decide revizuirea actelor de reglementare, autoritatea competentă poate solicita refacerea raportului privind impactul asupra mediului sau a bilanțului de mediu, după caz.
+(1) În situația în care se decide revizuirea actelor de reglementare, autoritatea competentă poate solicita refacerea raportului de mediu, a raportului privind impactul asupra mediului sau a bilanțului de mediu, după caz.
 
 (2) Autorizația integrată de mediu se revizuiește în condițiile prevăzute de legislația specifică privind prevenirea și controlul integrat al poluării.
 

@@ -20,6 +20,8 @@ cale: ["Capitolul I"]
 
 6. arie naturală protejată - zonă terestră, acvatică și/sau subterană, cu perimetru legal stabilit și având un regim special de ocrotire și conservare, în care există specii de plante și animale sălbatice, elemente și formațiuni biogeografice, peisagistice, geologice, paleontologice, speologice sau de altă natură, cu valoare ecologică, științifică sau culturală deosebită;
 
+7. abrogat;
+
 8. audit de mediu - instrument managerial de evaluare sistematică, documentată, periodică și obiectivă a performanței organizației, a sistemului de management și a proceselor destinate protecției mediului, cu scopul:
 
 a) de a facilita controlul managementului practicilor cu posibil impact asupra mediului;
@@ -38,7 +40,7 @@ b) de a evalua respectarea politicii de mediu, inclusiv realizarea obiectivelor 
 
 a) aviz de mediu - actul administrativ emis de autoritatea competentă pentru protecția mediului, care confirmă integrarea aspectelor privind protecția mediului în planul sau programul supus adoptării;
 
-b) avizul de mediu pentru produse de protecție a plantelor, respectiv pentru autorizarea îngrășămintelor - act administrativ emis de autoritatea competentă de implementare pentru protecția mediului, prin compartimentul cu atribuții în domeniul respectiv, necesar în procedura de omologare a produselor de protecție a plantelor și, respectiv, de autorizare a îngrășămintelor;
+b) avizul de mediu pentru produse de protecție a plantelor, respectiv pentru autorizarea îngrășămintelor - act administrativ emis de autoritatea competentă de implementare pentruprotecția mediului, prin compartimentul cu atribuții în domeniul respectiv, necesar în procedura de omologare a produselor de protecție a plantelor și, respectiv, de autorizare a îngrășămintelor;
 
 c) aviz Natura 2000 - actul administrativ emis de autoritatea competentă pentru protecția mediului, care conține concluziile evaluării adecvate și prin care se stabilesc condițiile de realizare a planului sau proiectului din punctul de vedere al impactului asupra ariilor naturale protejate de interes comunitar, incluse sau care urmează să fie incluse în rețeaua ecologică Natura 2000;
 
@@ -104,6 +106,10 @@ d) să aibă impact negativ nesemnificativ asupra mediului natural și socio-cul
 
 35. habitat natural - arie terestra, acvatică sau subterană, în stare naturală sau seminaturală, ce se diferențiază prin caracteristici geografice, abiotice și biotice;
 
+36. abrogat;
+
+37. abrogat;
+
 38. - informația privind mediul - orice informație scrisă, vizuală, audio, electronică sau sub orice formă materială despre:
 
 a) starea elementelor de mediu, cum sunt aerul și atmosfera, apa, solul, suprafața terestră, peisajul și ariile naturale, inclusiv zonele umede, marine și costiere, diversitatea biologică și componentele sale, inclusiv organismele modificate genetic, precum și interacțiunea dintre aceste elemente;
@@ -122,6 +128,8 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 40. instalație - orice unitate tehnică staționară sau mobilă precum și orice altă activitate direct legată, sub aspect tehnic, cu activitățile unităților staționare/mobile aflate pe același amplasament, care poate produce emisii și efecte asupra mediului;
 
+41. abrogat
+
 42. mediu geologic - ansamblul structurilor geologice de la suprafața pământului în adâncime: sol, ape subterane, formațiuni geologice;
 
 43. microorganism - orice entitate microbiologică, celulară sau necelulară, capabilă de replicare sau de transfer de material genetic, inclusiv virusurile, viroizii și celulele vegetale și animale în culturi;
@@ -132,7 +140,7 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 46. organism modificat genetic - orice organism, cu excepția ființelor umane, în care materialul genetic a fost modificat printr-o modalitate ce nu se produce natural prin împerechere și/sau recombinare naturală;
 
-46^1. autorizație privind emisiile de gaze cu efect de seră - actul administrativ emis de autoritatea competentă pentru protecția mediului, prin care se stabilesc obligațiile privind monitorizarea și raportarea emisiilor de gaze cu efect de seră; de asemenea, se stabilește obligația de a returna anual în Registrul național al emisiilor de gaze cu efect de seră un număr de certificate de emisii de gaze cu efect de seră egal cu cantitatea de emisii de gaze cu efect de seră, monitorizate și verificate pentru anul anterior;
+46^1. autorizație privind emisiile de gaze cu efect de seră - actul administrativ emis de autoritatea publică centrală pentru protecția mediului, prin care se stabilesc obligațiile privind monitorizarea și raportarea emisiilor de gaze cu efect de seră; de asemenea, se stabilește obligația de a returna anual în conturile din Registrul unic al emisiilor de gaze cu efect de seră un număr de certificate de emisii de gaze cu efect de seră egal cu cantitatea de emisii de gaze cu efect de seră, monitorizate și verificate pentru anul anterior;
 
 47. plafon național de emisie - cantitatea maximă dintr-o substanță care poate fi emisă la nivel național, în decursul unui an calendaristic;
 
@@ -164,6 +172,14 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 61. sistem de management de mediu - componentă a sistemului de management general, care include structura organizatorică, activitățile de planificare, responsabilitățile, practicile, procedurile, procesele și resursele pentru elaborarea, aplicarea, realizarea, analizarea și menținerea politicii de mediu;
 
+62. abrogat.
+
+63. abrogat.
+
+64. abrogat.
+
+65. abrogat.
+
 66. substanță - element chimic și compuși ai acestuia, în înțelesul reglementărilor legale în vigoare, cu excepția substanțelor radioactive și a organismelor modificate genetic;
 
 67. substanța periculoasă - orice substanță clasificată ca periculoasă de legislația specifică în vigoare din domeniul chimicalelor;
@@ -177,5 +193,7 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 71. trasabilitate - posibilitatea identificării și urmăririi organismelor modificate genetic și a produselor rezultate din acestea pe parcursul tuturor etapelor activităților care implică astfel de organisme și produse;
 
 72. utilizare în condiții de izolare - orice operațiune prin care microorganismele sunt modificate genetic, cultivate, multiplicate, stocate, folosite, transportate, distruse și/sau anihilate în condiții controlate, în spații/medii închise. Pentru toate aceste operațiuni se iau măsuri specifice de izolare, pentru a se evita/limita contactul lor cu oamenii și cu mediul;
+
+73. abrogat.
 
 74. zonă umedă - întindere de bălți, mlaștini, turbării, de ape naturale sau artificiale, permanente sau temporare, unde apa este stătătoare sau curgătoare, dulce, salmastră sau sărată, inclusiv întinderea de apă marină a cărei adâncime la reflux nu depășește 6 m.

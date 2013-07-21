@@ -12,7 +12,7 @@ cale: ["Capitolul VIII"]
 
 (3) Pe suprafața ariilor naturale protejate, pe lângă interdicțiile prevăzute în planurile de management și regulamente, este interzisă exploatarea oricăror resurse minerale neregenerabile din parcurile naționale, rezervațiile naturale, rezervațiile științifice, monumentele naturii și din zonele de protecție strictă, zonele de protecție integrală și zonele de management durabil ale parcurilor naturale.
 
-(4) În ariile naturale protejate sunt interzise: orice activități de obținere, cultivare, depozitare, prelucrare, comercializare a organismelor vii modificate genetic.
+(4) În ariile naturale protejate de interes comunitar, național și internațional este interzisă cultivarea plantelor superioare modificate genetic. Excepție fac ariile naturale protejate de interes comunitar, sit Natura 2000, în baza avizului emis de Academia Română.
 
 (5) Orice plan ori proiect care nu are o legătură directă cu sau nu este necesar pentru managementul ariei naturale protejate de interes comunitar, dar care ar putea afecta în mod semnificativ aria, în mod individual ori în combinație cu alte planuri sau proiecte, este supus unei evaluări adecvate a efectelor potențiale asupra ariei naturale protejate de interes comunitar, ținându-se cont de obiectivele de conservare a acesteia, potrivit legislației specifice în domeniu.
 

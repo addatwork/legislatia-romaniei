@@ -8,7 +8,7 @@ cale: ["Capitolul II"]
 
 (1) Avizul de mediu și acordul de mediu își păstrează valabilitatea pe toată perioada punerii în aplicare a planului sau programului, respectiv proiectului.
 
-(2) Autorizația de mediu și autorizația integrată de mediu sunt valabile 10 ani.
+(2) Autorizația de mediu este valabilă 5 ani, iar autorizația integrată de mediu este valabilă 10 ani.
 
 (3) Prin excepție de la prevederile alin. (2), autorizațiile de mediu emise cu program pentru conformare sunt valabile pe toată perioada derulării programului, dar nu mai mult de 60 de zile de la data scadentă de realizare a ultimei măsuri din programul respectiv.
 
