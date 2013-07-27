@@ -6,6 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 32
 
-(1) În cazul neachitării contribuțiilor pentru constituirea bugetului asigurărilor pentru șomaj, a majorărilor de întârziere și a penalităților, Agenția Națională pentru Ocuparea Forței de Muncă va proceda la aplicarea măsurilor de executare silită prevăzute de lege.
-
-(2) Recuperarea debitelor din contribuții și majorări se poate face și prin compensarea cu active imobile din patrimoniul debitorilor, evaluate de instituții autorizate în condițiile legii, cu condiția ca acestea să fie necesare funcționarii Agenției Naționale pentru Ocuparea Forței de Muncă și să fie prevăzute în programul de investiții.
+În cazul neachitării contribuțiilor pentru constituirea bugetului asigurărilor pentru șomaj, a majorărilor de întârziere și a penalităților, se aplică, conform legii, măsurile de executare silită, stabilite potrivit prevederilor legale în vigoare privind executarea creanțelor bugetare.

@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 Încetarea plății indemnizațiilor de șomaj acordate beneficiarilor are loc după cum urmează:
 
-a) la data încadrării în muncă, conform legii, pentru o perioadă mai mare de 12 luni;
+a) la data încadrării în muncă, conform legii, pe perioadă nedeterminată sau pe perioadă determinată mai mare de 12 luni;
 
 b) la data când realizează, din activități autorizate potrivit legii, venituri lunare mai mari decât valoarea indicatorului social de referință, în vigoare;
 
@@ -22,7 +22,7 @@ f) dacă perioada de pensionare pentru invaliditate depășește 12 luni;
 
 g) la data îndeplinirii condițiilor de pensionare pentru limita de vârstă, de la data solicitării pensiei anticipate sau la data când pensia de invaliditate devine nerevizuibilă;
 
-h) la data plecării în străinătate a beneficiarului pentru o perioadă mai mare de 3 luni;
+h) la data plecării din țară a beneficiarului pentru o perioadă mai mare de 3 luni;
 
 i) la data începerii executării unei pedepse privative de libertate pentru o perioadă mai mare de 12 luni;
 

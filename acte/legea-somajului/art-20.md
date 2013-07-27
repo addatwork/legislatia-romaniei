@@ -12,10 +12,8 @@ a) asociat unic, asociați;
 
 b) administratori care au încheiat contracte potrivit legii;
 
-c) persoane autorizate să desfășoare activități independente;
+c) persoane fizice autorizate, întreprinzători persoane fizice, titulari ai întreprinderilor individuale, precum și membrii întreprinderilor familiale;
 
-d) membri ai asociației familiale;
+d) cetățeni români care lucrează în străinătate, conform legii;
 
-e) cetățeni români care lucrează în străinătate, conform legii;
-
-f) alte persoane care realizează venituri din activități desfășurate potrivit legii și care nu se regăsesc în una dintre situațiile prevăzute la lit. a)-e).
+e) alte persoane care realizează venituri din activități desfășurate potrivit legii și care nu se regăsesc în una dintre situațiile prevăzute la lit. a)-d).

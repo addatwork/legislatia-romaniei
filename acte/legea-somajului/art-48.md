@@ -11,3 +11,5 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 (2) Contribuția pentru asigurările sociale de stat și contribuția pentru asigurările sociale de sănătate se suportă din bugetul asigurărilor pentru șomaj și se virează caselor de asigurări respective de către agențiile pentru ocuparea forței de muncă.
 
 (3) Drepturile de asigurări sociale de stat ale persoanelor beneficiare de indemnizație de șomaj se suportă din bugetul asigurărilor sociale de stat.
+
+(4) Pentru contribuțiile de asigurări sociale obligatorii, care se suportă din bugetul asigurărilor pentru șomaj și se plătesc pentru drepturile la indemnizație de șomaj și alte drepturi bănești, stabilite și acordate din bugetul asigurărilor pentru șomaj pentru perioadele anterioare lunii în care se plătesc drepturile respective, în condițiile legii, nu se datorează dobânzi și penalități de întârziere.

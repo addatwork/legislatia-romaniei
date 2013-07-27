@@ -9,3 +9,5 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 (1) Nu beneficiază de indemnizație de șomaj persoanele care, la data solicitării dreptului, refuză un loc de muncă potrivit pregătirii sau nivelului studiilor sau refuză participarea la servicii pentru stimularea ocupării și de formare profesională oferite de agențiile pentru ocuparea forței de muncă.
 
 (2) Nu beneficiază de indemnizație de șomaj absolvenții care, la data solicitării dreptului, urmează o formă de învățământ.
+
+(3) Nu beneficiază de indemnizație de șomaj absolvenții licențiați ai facultăților de medicină, medicină dentară și farmacie care, la data solicitării dreptului, au promovat concursul național de rezidențiat pe locuri sau pe posturi, în condițiile legi.
