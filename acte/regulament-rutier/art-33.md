@@ -6,20 +6,10 @@ cale: ["Capitolul III"]
 
 # Articolul 33
 
-(1) Persoana care solicită examinarea în vederea obținerii permisului de conducere trebuie să îndeplinească următoarele condiții:
+Persoana care solicită examinarea în vederea obținerii permisului de conducere, denumită în continuare candidat, trebuie să îndeplinească următoarele condiții:
 
-a) să aibă vârsta de cel puțin 16 ani împliniți, pentru subcategoriile A1 și B1;
+a) să aibă vârsta minimă prevăzută de art. 20 alin. (4) din Ordonanța de urgență a Guvernului nr. 195/2002 privind circulația pe drumurile publice, republicată, cu modificările și completările ulterioare;
 
-b) să aibă vârsta de cel puțin 18 ani împliniți, pentru categoriile A, B, BE, C, C1, CE, C1E și Tr;
+b) să fie aptă din punct de vedere medical pentru conducerea autovehiculelor din categoria pentru care solicită examinarea;
 
-c) să aibă vârsta de cel puțin 21 ani împliniți, pentru categoriile D, DE, Tb și Tv, precum și pentru subcategoriile D1 și D1E;
-
-d) să fie apta din punct de vedere medical pentru conducerea autovehiculelor din categoriile și subcategoriile pentru care solicită examinarea;
-
-e) să nu fi fost condamnată, prin hotărâre judecătorească rămasă definitivă, pentru o infracțiune la regimul circulației pe drumurile publice sau de omor, lovire ori vătămare cauzatoare de moarte, vătămare corporală grava, talharie sau de furt al unui autovehicul;
-
-f) să facă dovada ca îndeplinește condițiile prevăzute de art. 116 din Ordonanța de urgență a Guvernului nr. 195/2002, republicată, cu modificările și completările ulterioare, pentru prezentarea la examen în vederea obținerii unui nou permis de conducere, în cazul în care a fost condamnată printr-o hotărâre judecătorească definitivă, pentru una dintre infracțiunile prevăzute la lit. e);
-
-g) să fie apta din punct de vedere psihologic pentru a conduce autovehicule sau tramvaie pe drumurile publice.
-
-(2) Condiția prevăzută la lit. g) a alin. (1) operează până la data aderării României la Uniunea Europeană.
+c) să nu se găsească sub incidența prevederilor art. 24 alin. (6) din Ordonanța de urgență a Guvernului nr. 195/2002, republicată, cu modificările și completările ulterioare, cu excepția situațiilor când face dovada că îndeplinește condițiile prevăzute de art. 116 din același act normativ;

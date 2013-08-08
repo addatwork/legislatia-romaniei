@@ -1,15 +1,15 @@
 {
   "cod": "regulament-rutier",
   "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
-  "in_vigoare_din": "2011-12-20",
+  "in_vigoare_din": "2013-08-08",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
   "act_modificator": {
-    "titlu": "Rectificarea Hotărârii Guvernului nr. 1.391/2006",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 902 din 20 decembrie 2011",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/133895"
+    "titlu": "Hotărârea Guvernului nr. 480/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 454 din 24 iulie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150048"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150097",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150099",
   "articole": 225,
   "anexe": 5,
   "cuprins": [
@@ -206,7 +206,7 @@
     {
       "nivel": 2,
       "eticheta": "§1",
-      "denumire": "Circulația bicicletelor și a mopedelor"
+      "denumire": "Circulația bicicletelor"
     },
     {
       "nivel": 2,
