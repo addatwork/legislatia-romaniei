@@ -34,4 +34,4 @@ i) derularea sistematică în unitățile școlare de programe de educație pent
 
 (5) În situația excepțională în care viața copilului se află în pericol iminent ori există riscul producerii unor consecințe grave cu privire la sănătatea sau integritatea acestuia, medicul are dreptul de a efectua acele acte medicale de strictă necesitate pentru a salva viața copilului, chiar fără a avea acordul părinților sau al altui reprezentant legal al acestuia.
 
-(6) Vizitele periodice ale personalului medical de specialitate la domiciliul gravidelor și al copiilor până la împlinirea vârstei de un an sunt obligatorii, în vederea ocrotirii sănătății mamei și copilului, educației pentru sănătate, prevenirii abandonului, abuzului sau neglijării copilului.
+(6) Vizitele periodice ale personalului medical de specialitate la domiciliul gravidelor și al copiilor până la împlinirea vârstei de un an sunt obligatorii, în vederea ocrotirii sănătății mamei și copilului, educației pentru sănătate, prevenirii abandonului, abuzului, neglijării, exploatării și orice formă de violență asupra copilului.

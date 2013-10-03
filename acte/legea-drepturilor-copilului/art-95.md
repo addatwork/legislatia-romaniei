@@ -6,7 +6,7 @@ cale: ["Capitolul VI", "Secțiunea a 3-a"]
 
 # Articolul 95
 
-(1) În cadrul procesului prevăzut la art. 94 alin. (3) și (4), se poate administra, din oficiu, ca probă, declarația scrisă a copilului referitoare la abuzul sau neglijarea la care a fost supus. Declarația copilului poate fi înregistrată, potrivit legii, prin mijloace tehnice audio-video. Înregistrările se realizează în mod obligatoriu cu asistența unui psiholog.
+(1) În cadrul procesului prevăzut la art. 94 alin. (3) și (4), se poate administra, din oficiu, ca probă, declarația scrisă a copilului referitoare la abuzul, neglijarea, exploatarea și orice formă de violență la care a fost supus. Declarația copilului poate fi înregistrată, potrivit legii, prin mijloace tehnice audio-video. Înregistrările se realizează în mod obligatoriu cu asistența unui psiholog.
 
 (2) Acordul copilului este obligatoriu pentru realizarea înregistrării declarației sale.
 

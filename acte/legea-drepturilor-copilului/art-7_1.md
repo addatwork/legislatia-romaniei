@@ -1,0 +1,9 @@
+---
+articol: 7^1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 7^1
+
+În orice cauză care privește drepturi ale copilului, instanța verifică dacă înțelegerile dintre părinți sau ale acestora cu alte persoane respectă interesul superior al copilului.

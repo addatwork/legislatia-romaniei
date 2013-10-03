@@ -12,6 +12,6 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (3) Planul de servicii se aprobă prin dispoziția primarului.
 
-(4) Planul de servicii are ca obiectiv prevenirea separării copilului de părinții săi. În acest scop serviciul public de asistență socială ori, după caz, direcția generală de asistență socială și protecția copilului de la nivelul fiecărui sector al municipiului București sprijină accesul copilului și al familiei sale la serviciile și prestațiile destinate menținerii copilului în familie.
+(4) Planul de servicii are ca obiectiv prevenirea abuzului, neglijării, exploatării și a oricăror forme de violență asupra copilului sau separarea copilului de familia sa. În acest scop, serviciul public de asistență socială ori, după caz, direcția generală de asistență socială și protecția copilului de la nivelul fiecărui sector al municipiului București are obligația de a oferi servicii și prestații destinate menținerii copilului în familie și de a sprijini accesul copilului și al familiei sale la alte servicii.
 
 (5) Planul de servicii poate avea ca finalitate transmiterea către direcția generală de asistență socială și protecția copilului a cererii de instituire a unei măsuri de protecție specială a copilului, numai dacă, după acordarea serviciilor prevăzute de acest plan, se constată că menținerea copilului alături de părinții săi nu este posibilă.

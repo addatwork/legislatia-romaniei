@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 73
 
-(1) În situația în care copilul care solicită statutul de refugiat este neînsoțit de către părinți sau de un alt reprezentant legal, susținerea intereselor acestuia pe parcursul procedurii de acordare a statutului de refugiat se asigură de către direcția generală de asistență socială și protecția copilului în a cărei rază administrativ-teritorială se află organul teritorial al Ministerului Administrației și Internelor unde urmează a fi depusă cererea.
+(1) În situația în care copilul care solicită statutul de refugiat este neînsoțit de către părinți sau de un alt reprezentant legal, susținerea intereselor acestuia pe parcursul procedurii de acordare a statutului de refugiat se asigură de către direcția generală de asistență socială și protecția copilului în a cărei rază administrativ-teritorială se află organul teritorial al Ministerului Dezvoltării Regionale și Administrației Publice unde urmează a fi depusă cererea.
 
 (2) Cererea pentru acordarea statutului de refugiat al copilului aflat în situația prevăzută la alin. (1) se analizează cu prioritate.
 

@@ -6,8 +6,8 @@ cale: ["Capitolul VI", "Secțiunea a 3-a"]
 
 # Articolul 92
 
-În vederea asigurării protecției speciale a copilului abuzat sau neglijat, direcția generală de asistență socială și protecția copilului este obligată:
+În vederea asigurării respectării dreptului prevăzut la art. 85 alin. (1), direcția generală de asistență socială și protecția copilului este obligată:
 
-a) să verifice și să soluționeze toate sesizările privind cazurile de abuz și neglijare, inclusiv cele venite din partea asistenților familiali;
+a) să verifice și să soluționeze toate sesizările privind posibilele cazuri de abuz, neglijare, exploatare și orice formă de violență asupra copilului;
 
-b) să asigure prestarea serviciilor prevăzute la art. 107, specializate pentru nevoile copiilor victime ale abuzului sau neglijării și ale familiilor acestora.
+b) să asigure prestarea serviciilor prevăzute la art. 107, specializate pentru nevoile copiilor, victime ale abuzului sau neglijării, și ale familiilor acestora.

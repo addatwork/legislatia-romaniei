@@ -10,7 +10,7 @@ cale: ["Capitolul VI", "Secțiunea a 2-a"]
 
 (2) Este interzisă vânzarea de solvenți copiilor, fără acordul părintelui ori al altui reprezentant legal.
 
-(3) Agenția Națională Antidrog, în colaborare cu Autoritatea Națională pentru Protecția Drepturilor Copiilor, și, după caz, cu alte autorități sau organe de specialitate ale administrației publice centrale, are obligația de a lua măsurile corespunzătoare pentru:
+(3) Agenția Națională Antidrog, în colaborare cu Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, și, după caz, cu alte autorități sau organe de specialitate ale administrației publice centrale, are obligația de a lua măsurile corespunzătoare pentru:
 
 a) prevenirea folosirii copiilor la producția și traficul ilicit al acestor substanțe;
 

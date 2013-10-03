@@ -12,8 +12,8 @@ a) copilul ai cărui părinți sunt decedați, necunoscuți, decăzuți din exer
 
 b) copilul care, în vederea protejării intereselor sale, nu poate fi lăsat în grija părinților din motive neimputabile acestora;
 
-c) copilul abuzat sau neglijat;
+c) copilul abuzat, neglijat, exploatat și supus oricărei forme de violență;
 
-d) copilul găsit sau copilul abandonat de către mamă în unități sanitare;
+d) copilul găsit sau copilul părăsit în unități sanitare;
 
 e) copilul care a săvârșit o faptă prevăzută de legea penală și care nu răspunde penal.

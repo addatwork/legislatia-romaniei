@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 78
 
-(1) În situația existenței unui conflict armat, Autoritatea Națională pentru Protecția Drepturilor Copilului, în colaborare cu Ministerul Administrației și Internelor, cu Ministerul Apărării Naționale, precum și cu alte instituții cu atribuții specifice, are obligația de a iniția și de a implementa strategii și programe, inclusiv la nivel familial și comunitar, pentru a asigura demobilizarea copiilor soldați și, respectiv, pentru a remedia efectele fizice și psihice ale conflictelor asupra copilului și pentru a promova reintegrarea socială a acestuia.
+(1) În situația existenței unui conflict armat, Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, în colaborare cu Ministerul Dezvoltării Regionale și Administrației Publice, cu Ministerul Apărării Naționale, precum și cu alte instituții cu atribuții specifice, are obligația de a iniția și de a implementa strategii și programe, inclusiv la nivel familial și comunitar, pentru a asigura demobilizarea copiilor soldați și, respectiv, pentru a remedia efectele fizice și psihice ale conflictelor asupra copilului și pentru a promova reintegrarea socială a acestuia.
 
 (2) Organele administrației publice centrale menționate la alin. (1), în colaborare cu Agenția Națională de Ocupare a Forței de Muncă și cu Ministerul Educației, Cercetării, Tineretului și Sportului, vor promova măsurile corespunzătoare pentru:
 

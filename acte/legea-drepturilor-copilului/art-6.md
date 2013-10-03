@@ -28,6 +28,6 @@ i) asigurarea stabilității și continuității în îngrijirea, creșterea și
 
 j) celeritate în luarea oricărei decizii cu privire la copil;
 
-k) asigurarea protecției împotriva abuzului și exploatării copilului;
+k) asigurarea protecției împotriva abuzului, neglijării, exploatării și oricărei forme de violență asupra copilului;
 
 l) interpretarea fiecărei norme juridice referitoare la drepturile copilului în corelație cu ansamblul reglementărilor din această materie.

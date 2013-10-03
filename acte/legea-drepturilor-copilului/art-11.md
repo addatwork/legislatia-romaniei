@@ -18,4 +18,4 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (6) În termen de 5 zile de la primirea documentației prevăzute la alin. (5), serviciul public de asistență socială are obligația de a obține dispoziția de stabilire a numelui și prenumelui copilului, în conformitate cu prevederile Legii nr. 119/1996 cu privire la actele de stare civilă, cu modificările ulterioare, și de a face declarația de înregistrare a nașterii la serviciul de stare civilă competent.
 
-(7) După înregistrarea nașterii copilului, serviciul public de asistență socială are obligația de a transmite direcției generale de asistență socială și protecția copilului actul de înregistrare a nașterii copilului.
+(7) În termen de 24 de ore de la înregistrarea nașterii copilului, serviciul public de asistență socială are obligația de a transmite direcției generale de asistență socială și protecția copilului actul de înregistrare a nașterii copilului.
