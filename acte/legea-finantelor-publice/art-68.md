@@ -12,4 +12,4 @@ cale: ["Capitolul IV"]
 
 (3) În situația nerealizării veniturilor prevăzute în bugetele activităților finanțate integral din venituri proprii cheltuielile vor fi efectuate în limita veniturilor realizate.
 
-(4) Excedentele anuale rezultate din execuția bugetelor de venituri și cheltuieli ale activităților finanțate integral din venituri proprii se reportează în anul următor.
+(4) Excedentele anuale rezultate din execuția bugetelor de venituri și cheltuieli ale activităților finanțate integral din venituri proprii se reportează în anul următor, cu aceeași destinație.

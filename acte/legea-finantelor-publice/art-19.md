@@ -12,9 +12,15 @@ a) coordonează acțiunile care sunt în responsabilitatea Guvernului cu privire
 
 b) dispune măsurile necesare pentru aplicarea politicii fiscal-bugetare;
 
+b^1) elaborează previziuni bugetare bazate pe previziunile macroeconomice elaborate și comunicate de către Comisia Națională de Prognoză;
+
+b^2) participarea la concursul pentru ocuparea postului de conducător al compartimentului financiar-contabil este condiționată de deținerea certificatului de atestare a cunoștințelor dobândite în domeniul Sistemului European de Conturi, precum și de cunoașterea reglementărilor europene în domeniu; modul de dobândire sau retragere a certificatului va fi stabilit prin norme metodologice. Pentru conducătorii compartimentelor financiar-contabile aflați în funcție, cursurile și atestarea se fac gratuit, prin intermediul Școlii de Finanțe Publice și Vamă din cadrul Ministerului Finanțelor Publice, prin organizarea de cursuri în fiecare reședință de județ;
+
+b^3) dobândirea și menținerea certificatului de atestare reprezintă condiție specifică obligatorie pentru ocuparea postului de conducător al compartimentului financiar-contabil, ordonatorii de credite având obligația modificării corespunzătoare a fișelor de post respective;
+
 c) emite norme metodologice privind elaborarea bugetelor și forma de prezentare a acestora;
 
-d) emite norme metodologice, precizări și instrucțiuni prin care se stabilesc practicile și procedurile pentru încasarea veniturilor, angajarea, lichidarea, ordonanțarea și plata cheltuielilor, controlul cheltuirii acestora, încheierea exercițiului bugetar anual, contabilizarea și raportarea;
+d) emite norme metodologice, precizări și instrucțiuni prin care se stabilesc practicile și procedurile pentru încasarea veniturilor, angajarea, lichidarea, ordonanțarea și plata cheltuielilor, activitățile de control intern și audit intern privind modul de gestionare a acestora, încheierea exercițiului bugetar anual, contabilizarea și raportarea acestuia;
 
 e) solicita rapoarte și informații oricăror instituții care gestionează fonduri publice;
 
@@ -28,7 +34,7 @@ i) asigura monitorizarea execuției bugetare, iar în cazul în care se constata
 
 j) avizează, în faza de proiect, acordurile, memorandumurile, protocoalele sau alte asemenea înțelegeri încheiate cu partenerii externi, precum și proiectele de acte normative, care conțin implicații financiare;
 
-k) stabilește conținutul, forma de prezentare și structura programelor elaborate de ordonatorii principali de credite;
+k) abrogată;
 
 l) blochează sau reduce utilizarea unor credite bugetare constatate ca fiind fără temei legal sau fără justificare în bugetele ordonatorilor de credite;
 

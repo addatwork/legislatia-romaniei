@@ -1,9 +1,9 @@
 ---
 articol: 55
-titlu: "Monitorizarea periodică exercitată de Ministerul Finanțelor Publice"
+titlu: ""
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 55 - Monitorizarea periodică exercitată de Ministerul Finanțelor Publice
+# Articolul 55
 
-Ministerul Finanțelor Publice solicita ordonatorilor principali de credite, în cursul anului, rapoarte periodice privind gradul de utilizare a fondurilor publice în vederea monitorizării execuției bugetare.
+Ministerul Finanțelor Publice solicită ordonatorilor principali de credite, atât în cursul anului, cât și cu ocazia încheierii execuției bugetare, rapoarte de audit intern prevăzute în actele normative în vigoare, precum și alte rapoarte periodice privind utilizarea fondurilor publice, care se publică pe site-ul ordonatorilor principali de credite.

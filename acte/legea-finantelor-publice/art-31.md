@@ -1,9 +1,9 @@
 ---
 articol: 31
-titlu: "Elaborarea indicatorilor macroeconomici"
+titlu: "Calendarul bugetar"
 cale: ["Capitolul III", "Secțiunea a 2-a"]
 ---
 
-# Articolul 31 - Elaborarea indicatorilor macroeconomici
+# Articolul 31 - Calendarul bugetar
 
-Indicatorii macroeconomici și sociali prevăzuți la art. 28 lit. a), pentru anul bugetar pentru care se elaborează proiectul de buget, precum și pentru următorii 3 ani, vor fi elaborați de organele abilitate până la data de 31 martie a anului curent. Acești indicatori vor fi actualizati pe parcursul desfășurării procesului bugetar.
+Prognozele indicatorilor macroeconomici și sociali, în conformitate cu prevederile art. 28 lit. a), se elaborează de către Comisia Națională de Prognoză, până la data de 1 iunie a anului curent. Aceste prognoze vor fi actualizate, după caz, pe parcursul desfășurării procesului bugetar și vor fi publicate pe site-ul Comisiei Naționale de Prognoză.

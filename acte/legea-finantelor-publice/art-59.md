@@ -8,4 +8,6 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (1) Excedentul sau deficitul bugetului de stat, al bugetului asigurărilor sociale de stat și al bugetelor fondurilor speciale se stabilește ca diferența între veniturile încasate și plățile efectuate până la încheierea exercițiului bugetar.
 
-(2) Cu excedentele definitive rezultate după încheierea exercițiului bugetar și cu alte surse prevăzute de lege se diminuează deficitele din anii precedenți, respectiv și datoria publică în situația bugetului de stat.
+(2) Cu excedentele definitive rezultate după încheierea exercițiului bugetar și cu alte surse prevăzute de lege se diminuează deficitele din anii precedenți și, după caz, datoria publică guvernamentală.
+
+(3) Deficitul bugetului de stat se finanțează temporar din disponibilitățile contului curent general al Trezoreriei Statului și definitiv prin împrumuturi de stat.

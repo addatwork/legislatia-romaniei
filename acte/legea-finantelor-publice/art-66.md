@@ -1,11 +1,11 @@
 ---
 articol: 66
-titlu: "Excedentele bugetelor instituțiilor publice"
+titlu: ""
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 66 - Excedentele bugetelor instituțiilor publice
+# Articolul 66
 
-(1) Excedentele rezultate din execuția bugetelor instituțiilor publice, finanțate în condițiile art. 62 alin. (1) lit. b), se regularizează la sfârșitul anului cu bugetul din care sunt finanțate, în limita sumelor primite de la acesta.
+(1) Excedentele rezultate din execuția bugetelor instituțiilor publice, finanțate în condițiile art. 62 alin. (1) lit. b), se regularizează la sfârșitul anului cu bugetul din care sunt finanțate, în limita sumelor primite de la acesta, dacă legea nu prevede altfel.
 
-(2) Excedentele anuale rezultate din execuția bugetelor instituțiilor publice, finanțate integral din venituri proprii, se reportează în anul următor.
+(2) Excedentele anuale rezultate din execuția bugetelor instituțiilor publice, finanțate integral din venituri proprii, se reportează în anul următor, cu aceeași destinație.

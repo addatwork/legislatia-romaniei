@@ -8,4 +8,4 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (1) Ministerul Finanțelor Publice întocmește anual contul general al datoriei publice a statului. Contul general al datoriei publice a statului va fi anexat la contul general anual de execuție a bugetului de stat, ce se depune la Parlament, potrivit prevederilor prezentei legi.
 
-(2) Contul general al datoriei publice a statului cuprinde conturile datoriei publice interne și datoriei publice externe directe a statului și situația garanțiilor guvernamentale pentru credite interne și pentru credite externe primite de către alte persoane juridice.
+(2) Contul general al datoriei publice a statului cuprinde Contul general al datoriei publice guvernamentale și Contul general al datoriei publice locale.

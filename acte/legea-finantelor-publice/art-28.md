@@ -12,6 +12,10 @@ a) prognozelor indicatorilor macroeconomici și sociali pentru anul bugetar pent
 
 b) politicilor fiscale și bugetare;
 
+b^1) legii pentru aprobarea limitelor specificate în cadrul fiscal-bugetar prevăzute la art. 18 din Legea nr. 69/2010
+
+;
+
 c) prevederilor memorandumurilor de finanțare, ale memorandumurilor de înțelegere sau ale altor acorduri internaționale cu organisme și instituții financiare internaționale, semnate și/sau ratificate;
 
 d) politicilor și strategiilor sectoriale, a priorităților stabilite în formularea propunerilor de buget, prezentate de ordonatorii principali de credite;

@@ -12,7 +12,7 @@ a) bugetul de stat, bugetul asigurărilor sociale de stat, bugetele fondurilor s
 
 b) bugetele instituțiilor publice autonome, de către organele abilitate în acest scop prin legi speciale;
 
-c) bugetele instituțiilor publice finanțate parțial din bugetele prevăzute la lit. a), prin lege, ca anexe la bugetele ordonatorilor principali de credite;
+c) bugetele centralizate ale instituțiilor publice finanțate parțial de la bugetele prevăzute la lit. a), prin lege, ca anexe la bugetele ordonatorilor principali de credite, detaliate la nivel de capitol și de titluri de cheltuieli; aprobarea bugetelor pe instituții și detalierea acestora la nivel de subcapitol și paragraf, precum și la nivel de articol și alineat se realizează de ordonatorul principal de credite, în termenul prevăzut la alin. (2).
 
 d) bugetele instituțiilor publice finanțate integral din bugetele prevăzute la lit. a), de către ordonatorul de credite ierarhic superior al acestora;
 

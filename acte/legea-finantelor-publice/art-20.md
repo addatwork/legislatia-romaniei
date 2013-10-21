@@ -1,15 +1,17 @@
 ---
 articol: 20
-titlu: "Categorii de ordonatori de credite"
+titlu: ""
 cale: ["Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 20 - Categorii de ordonatori de credite
+# Articolul 20
 
-(1) Ordonatorii principali de credite sunt miniștrii, conducătorii celorlalte organe de specialitate ale administrației publice centrale, conducătorii altor autorități publice și conducătorii instituțiilor publice autonome.
+(1) Ordonatorii de credite sunt de 3 categorii: ordonatori principali, ordonatori secundari și ordonatori terțiari.
 
-(2) Ordonatorii principali de credite pot delega aceasta calitate inlocuitorilor de drept, secretarilor generali sau altor persoane împuternicite în acest scop. Prin actul de delegare ordonatorii principali de credite vor preciza limitele și condițiile delegării.
+(2) Ordonatorii principali de credite sunt miniștrii, conducătorii celorlalte organe de specialitate ale administrației publice centrale, conducătorii altor autorități publice și conducătorii instituțiilor publice autonome.
 
-(3) În cazurile prevăzute de legi speciale ordonatorii principali de credite sunt secretarii generali sau persoanele desemnate prin aceste legi.
+(3) Conducătorii instituțiilor publice cu personalitate juridică din subordinea/coordonarea ordonatorilor principali de credite sunt ordonatori secundari sau terțiari de credite, după caz.
 
-(4) Conducătorii instituțiilor publice cu personalitate juridică din subordinea ordonatorilor principali de credite sunt ordonatori secundari sau terțiari de credite, după caz.
+(4) Ordonatorii de credite pot delega această calitate înlocuitorilor de drept, secretarului general sau altor persoane împuternicite în acest scop, cu excepția conducătorului compartimentului financiar-contabil. Prin actul de delegare, ordonatorii de credite vor preciza competențele delegate și condițiile delegării acestora.
+
+(5) În cazurile prevăzute de legi speciale, ordonatorii principali de credite sunt secretarii generali sau persoanele desemnate prin aceste legi.

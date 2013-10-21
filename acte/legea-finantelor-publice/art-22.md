@@ -6,15 +6,15 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 22 - Responsabilitățile ordonatorilor de credite
 
-(1) Ordonatorii de credite au obligația de a angaja și de a utiliza creditele bugetare numai în limita prevederilor și destinațiilor aprobate, pentru cheltuieli strict legate de activitatea instituțiilor publice respective și cu respectarea dispozițiilor legale.
+(1) Ordonatorii de credite au obligația de a angaja cheltuieli în limita creditelor de angajament și de a utiliza creditele bugetare numai în limita prevederilor și destinațiilor aprobate, pentru cheltuieli strict legate de activitatea instituțiilor publice respective și cu respectarea dispozițiilor legale.
 
 (2) Ordonatorii de credite răspund, potrivit legii, de:
 
-a) angajarea, lichidarea și ordonanțarea cheltuielilor în limita creditelor bugetare repartizate și aprobate potrivit prevederilor art. 21;
+a) angajarea, lichidarea și ordonanțarea cheltuielilor în limita creditelor de angajament și creditelor bugetare repartizate și aprobate potrivit prevederilor art. 21;
 
 b) realizarea veniturilor;
 
-c) angajarea și utilizarea creditelor bugetare pe baza bunei gestiuni financiare;
+c) angajarea și utilizarea cheltuielilor în limita creditelor de angajament și creditelor bugetare pe baza bunei gestiuni financiare;
 
 d) integritatea bunurilor încredințate instituției pe care o conduc;
 
