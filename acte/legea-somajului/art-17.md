@@ -36,4 +36,4 @@ a) sunt absolvenți ai instituțiilor de învățământ, în vârstă de minimu
 
 b) sunt absolvenți ai școlilor speciale pentru persoane cu handicap în vârstă de minimum 16 ani, care nu au reușit să se încadreze în muncă potrivit pregătirii profesionale;
 
-c) abrogată.
+c) abrogată;
