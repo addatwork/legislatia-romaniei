@@ -10,7 +10,17 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (2) Sumele defalcate din unele venituri ale bugetului de stat pentru echilibrarea bugetelor locale vor fi repartizate pe județe, potrivit următoarelor criterii:
 
-a) capacitatea financiară determinată pe baza impozitului pe venit încasat pe locuitor, în proporție de 70%, potrivit următoarei formule de calcul: unde:
+a) capacitatea financiară determinată pe baza impozitului pe venit încasat pe locuitor, în proporție de 70%, potrivit următoarei formule de calcul:
+
+Ivm.tj Nr.loc.j
+
+- ------- x ---------
+
+Ivm.j Nr.loc.tj
+
+Sr.j = ------------------------------- x Sr.tj, n Ivm.tj Nr.loc.j
+
+Σ [ ------- x --------- ] j=1 Ivm.j Nr.loc.tj unde:
 
 Sr.j - sume defalcate repartizate județului;
 
@@ -86,7 +96,15 @@ Nr.loc.l - numărul locuitorilor din unitatea administrativ-teritorială.
 
 Sumele rămase nerepartizate în prima etapă se reportează pentru etapa a doua;
 
-e) sumele rămase nerepartizate în prima etapă se repartizeaza la toate unitățile administrativ-teritoriale din județ, în funcție de capacitatea financiară a acestora, determinată pe baza impozitului pe venit încasat pe locuitor în anul anterior anului de calcul, folosindu-se următoarea formula: unde:
+e) sumele rămase nerepartizate în prima etapă se repartizează la toate unitățile administrativ-teritoriale din județ, în funcție de capacitatea financiară a acestora, determinată pe baza impozitului pe venit încasat pe locuitor în anul anterior anului de calcul, folosindu-se următoarea formulă:
+
+Ivm.j Nr.loc.l
+
+Ivm.l Nr.loc.j
+
+Sr.e2 = ------------------------------- x Sr.j.e2, n Ivm.j Nr.loc.l
+
+Σ [ ------- x --------- ] l=1 Ivm.l Nr.loc.j unde:
 
 Sr.e2 - sume repartizate unității administrativ-teritoriale în etapa a doua;
 

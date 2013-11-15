@@ -56,7 +56,7 @@ b) diferența dintre tragerile autorizate în anul respectiv și suma dintre pl�
 
 (13^8) Ordonatorii de credite ai instituțiilor publice de subordonare locală, finanțate integral din venituri proprii, care înregistrează arierate au obligația să diminueze lunar volumul acestora cu cel puțin 3%, calculat la soldul lunii anterioare, potrivit situațiilor prezentate conform alin. (13^1) pentru fiecare instituție în parte.
 
-(13^9) În cazul nerespectării prevederilor alin. (13^1) și (13^8), unitățile teritoriale ale Trezoreriei Statului au obligația să nu opereze plăți din conturile instituțiilor publice de subordonare locală, finanțate integral din venituri proprii, cu excepția plăților pentru achitarea drepturilor salariale și a contribuțiilor aferente acestora, respectiv pentru stingerea arieratelor.
+(13^9) În cazul nerespectării prevederilor alin. (13^1) și (13^8), unitățile teritoriale ale Trezoreriei Statului au obligația să nu opereze plăți din conturile instituțiilor publice de subordonare locală, finanțate integral din venituri proprii, cu excepția plăților pentru achitarea drepturilor salariale și a contribuțiilor aferente acestora, respectiv pentru stingerea arieratelor, precum și a plăților efectuate pentru implementarea programelor naționale de sănătate.
 
 (13^10) Măsura prevăzută la alin. (13^9) încetează la data respectării prevederilor alin. (13^1) și (13^8).
 
