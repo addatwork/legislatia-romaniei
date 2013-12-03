@@ -6,6 +6,4 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 9
 
-(1) Adoptarea deciziilor administrative ține de competența exclusivă a autorităților publice.
-
-(2) Punctele de vedere exprimate în cadrul ședințelor publice de persoanele menționate la art. 8 au valoare de recomandare.
+Persoana care prezidează ședința publică oferă invitaților și persoanelor care participă din proprie inițiativă posibilitatea de a se exprima cu privire la problemele aflate pe ordinea de zi.

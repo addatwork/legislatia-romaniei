@@ -14,7 +14,7 @@ b) consultarea cetățenilor și a asociațiilor legal constituite, la inițiati
 
 c) participarea activă a cetățenilor la luarea deciziilor administrative și în procesul de elaborare a proiectelor de acte normative, cu respectarea următoarelor reguli:
 
-1. ședințele autorităților și instituțiilor publice care fac obiectul prezentei legi sunt publice, în condițiile legii;
+1. ședințele și dezbaterile autorităților și instituțiilor publice care fac obiectul prezentei legi sunt publice, în condițiile legii;
 
 2. dezbaterile vor fi consemnate și făcute publice;
 

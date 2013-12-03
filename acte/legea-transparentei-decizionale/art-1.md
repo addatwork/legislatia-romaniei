@@ -12,6 +12,6 @@ cale: ["Capitolul I"]
 
 a) să sporească gradul de responsabilitate a administrației publice față de cetățean, ca beneficiar al deciziei administrative;
 
-b) sa stimuleze participarea activa a cetățenilor în procesul de luare a deciziilor administrative și în procesul de elaborare a actelor normative;
+b) să implice participarea activă a cetățenilor în procesul de luare a deciziilor administrative și în procesul de elaborare a actelor normative;
 
 c) să sporească gradul de transparență la nivelul întregii administrații publice.

@@ -6,10 +6,4 @@ cale: ["Capitolul I"]
 
 # Articolul 5
 
-Prevederile prezentei legi nu se aplică procesului de elaborare a actelor normative și ședințelor în care sunt prezentate informații privind:
-
-a) apărarea națională, siguranța națională și ordinea publică, interesele strategice economice și politice ale țării, precum și deliberările autorităților, dacă fac parte din categoria informațiilor clasificate, potrivit legii;
-
-b) valorile, termenele de realizare și datele tehnico-economice ale activităților comerciale sau financiare, dacă publicarea acestora aduce atingere principiului concurenței loiale, potrivit legii;
-
-c) datele personale, potrivit legii.
+Dispozițiile prezentei legi se aplică și documentelor de politici publice elaborate de autoritățile administrației publice centrale, așa cum sunt acestea prevăzute la art. 4 lit. a).

@@ -20,10 +20,12 @@ e) obligația de transparență - obligația autorităților administrației pub
 
 f) asociație legal constituită - orice organizație civică, sindicală, patronală sau orice alt grup asociativ de reprezentare civică;
 
-g) minuta - documentul scris în care se consemnează în rezumat punctele de vedere exprimate de participanți la o ședința, precum și rezultatul dezbaterilor;
+g) minută - documentul scris în care se consemnează în rezumat punctele de vedere exprimate de participanți la o ședință publică sau la o dezbatere publică;
 
 h) ordine de precădere - ordinea care determină prioritatea participării la ședințele publice, în raport cu interesul manifestat față de subiectul ședinței;
 
-i) ședință publică - ședința desfășurată în cadrul autorităților administrației publice și la care are acces orice persoană interesată.
+i) ședință publică - ședința desfășurată în cadrul autorităților administrației publice și la care are acces orice persoană interesată;
 
-j) documente de politici publice - instrumentele de decizie prin intermediul cărora sunt identificate posibilele soluții pentru rezolvarea problemelor de politici publice, astfel cum acestea sunt definite și structurate în Hotărârea Guvernului nr. 870/2006 privind aprobarea Strategiei pentru îmbunătățirea sistemului de elaborare, coordonare și planificare a politicilor publice la nivelul administrației publice centrale și în Hotărârea Guvernului nr. 775/2005 pentru aprobarea Regulamentului privind procedurile de elaborare, monitorizare și evaluare a politicilor publice la nivel central, cu modificările ulterioare.
+j) documente de politici publice - instrumentele de decizie prin intermediul cărora sunt identificate posibilele soluții pentru rezolvarea problemelor de politici publice, astfel cum acestea sunt definite și structurate în Hotărârea Guvernului nr. 870/2006 privind aprobarea Strategiei pentru îmbunătățirea sistemului de elaborare, coordonare și planificare a politicilor publice la nivelul administrației publice centrale și în Hotărârea Guvernului nr. 775/2005 pentru aprobarea Regulamentului privind procedurile de elaborare, monitorizare și evaluare a politicilor publice la nivel central, cu modificările ulterioare;
+
+k) dezbatere publică - întâlnirea publică, organizată conform art. 7.
