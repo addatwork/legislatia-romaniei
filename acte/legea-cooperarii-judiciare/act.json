@@ -1,13 +1,17 @@
 {
   "cod": "legea-cooperarii-judiciare",
   "titlu": "Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004)",
-  "in_vigoare_din": "2011-05-31",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2013-12-26",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 377 din 31 mai 2011",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/128922",
-  "articole": 270,
-  "anexe": 4,
+  "act_modificator": {
+    "titlu": "Legea nr. 300/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 772 din 11 decembrie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/153510"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/153660",
+  "articole": 328,
+  "anexe": 10,
   "cuprins": [
     {
       "nivel": 0,

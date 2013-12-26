@@ -312,21 +312,33 @@ Atunci când confiscarea bunului (bunurilor) determinat (determinate) implică a
 
 2.4. În măsura în care infracțiunea/infracțiunile la care se referă ordinul de confiscare, identificată/identificate la pct. 2.2, nu este (sunt) cuprinsă (cuprinse) în punctul 2.3, descrieți în detaliu infracțiunea respectivă (aceasta ar trebui să prezinte activitatea infracțională efectivă în opoziție cu, de exemplu, încadrarea juridică):
 
-j) Procedurile ce rezultă din ordinul de confiscare
+j) Proceduri care au condus la hotărârea de confiscare
 
-Indicați ce proceduri rezultă din ordinul de confiscare (bifați varianta relevantă):
+1. [] Da, persoana a fost prezentă în persoană la procesul în urma căruia a fost emis ordinul de confiscare.
 
-[] a) Persoana în cauză a fost prezentă personal în cursul judecății.
+2. [] Nu, persoana nu a fost prezentă în persoană la procesul în urma căruia a fost emis ordinul de confiscare.
 
-[] b) Persoana în cauză a fost prezentă personal în cursul judecății, dar a fost reprezentată de un consilier juridic/avocat.
+3. Dacă ați bifat căsuța de la pct. 2, vă rugăm confirmați existența unuia dintre următoarele elemente:
 
-[] c) Persoana în cauză nu a fost prezentă personal în cursul judecății și nu a fost/este reprezentată de un consilier juridic/avocat.
+3.1a. [] persoana a fost citată personal la ... (ziua/luna/anul) și, prin urmare, informată cu privire la data și locul stabilite pentru procesul în urma căruia a fost emis ordinul de confiscare și a fost informată că poate fi pronunțată o decizie în cazul în care nu se prezintă la proces;
 
-Se confirmă că:
+sau
 
-[] persoana a fost informată, în conformitate cu legislația din statul emitent, personal sau printr-un reprezentant competent, în conformitate cu dreptul intern, despre judecată;
+3.1b. [] persoana nu a fost citată personal, dar a primit efectiv, prin alte mijloace, o informare oficială cu privire la data și locul stabilite pentru procesul în urma căruia a fost emis ordinul de confiscare, în așa fel încât s-a stabilit fără echivoc faptul că a avut cunoștință de procesul stabilit și a fost informată cu privire la faptul că poate fi pronunțată o decizie în cazul în care nu se prezintă la proces;
 
-[] persoana a indicat că nu contestă ordinul de confiscare.
+sau
+
+3.2. [] având cunoștință de procesul stabilit, a mandatat un avocat care a fost numit fie de către persoana în cauză, fie din oficiu, pentru a o apăra la proces și a fost într-adevăr apărată de avocatul respectiv la proces;
+
+sau
+
+3.3. [] persoanei i s-a înmânat personal hotărârea de confiscare la ... (ziua/luna/anul) și a fost informată în mod expres cu privire la dreptul la rejudecarea cauzei sau la o cale de atac, în cadrul căreia are dreptul de a fi prezentă și care permite ca situația de fapt a cauzei, inclusiv dovezile noi, să fie reexaminate și care poate conduce la desființarea deciziei inițiale; și persoana a declarat în mod expres că nu contestă hotărârea;
+
+sau
+
+[] persoana nu a solicitat rejudecarea cauzei sau promovarea unei căi de atac în intervalul de timp corespunzător.
+
+4. Dacă ați bifat caseta de la pct. 3.1b, 3.2 sau 3.3, vă rugăm să furnizați informații cu privire la modul în care a fost îndeplinită condiția relevantă:
 
 k) Conversia și transferul de bunuri
 

@@ -20,7 +20,7 @@ a) în situația prevăzută la art. 96 alin. (2) din prezenta lege; în mod exc
 
 b) când persoana care face obiectul mandatului european de arestare este supusă unei proceduri penale în România pentru aceeași faptă care a motivat mandatul european de arestare;
 
-c) când mandatul european de arestare a fost emis în scopul executării unei pedepse cu închisoarea sau a unei măsuri de siguranță privative de libertate, dacă persoana solicitată este cetățean român și aceasta declară că refuză să execute pedeapsa ori măsura de siguranță în statul membru emitent;
+c) când mandatul european de arestare a fost emis în scopul executării unei pedepse cu închisoarea sau a unei măsuri de siguranță privative de libertate, dacă persoana solicitată este cetățean român sau trăiește în România și are o rezidență continuă și legală pe teritoriul României pentru o perioadă de cel puțin 5 ani și aceasta declară că refuză să execute pedeapsa ori măsura de siguranță în statul membru emitent;
 
 d) când persoana care face obiectul mandatului european a fost judecată definitiv pentru aceleași fapte într-un alt stat terț care nu este membru al Uniunii Europene, cu condiția ca, în caz de condamnare, sancțiunea să fi fost executată sau să fie în acel moment în curs de executare sau executarea să fie prescrisă, ori infracțiunea să fi fost amnistiată sau pedeapsa să fi fost grațiată potrivit legii statului de condamnare;
 
@@ -31,6 +31,16 @@ f) când mandatul european cuprinde infracțiuni care au fost comise în afara t
 g) când, conform legislației române, răspunderea pentru infracțiunea pe care se întemeiază mandatul european de arestare ori executarea pedepsei aplicate s-au prescris, dacă faptele ar fi fost de competența autorităților române;
 
 h) când o autoritate judiciară română a decis fie să nu înceapă urmărirea penală, fie încetarea urmăririi penale, scoaterea de sub urmărire penală sau clasarea pentru infracțiunea pe care se întemeiază mandatul european de arestare, sau a pronunțat, față de persoana solicitată, o hotărâre definitivă, cu privire la aceleași fapte, care împiedică viitoare proceduri.
+
+i) când persoana condamnată nu a fost prezentă personal la judecată, în afară de cazul în care autoritatea judiciară emitentă informează că, în conformitate cu legislația statului emitent:
+
+(i) persoana a fost încunoștințată, în timp util, prin citație scrisă înmânată personal sau prin notificare telefonică, fax, e-mail sau prin orice alte asemenea mijloace, cu privire la ziua, luna, anul și locul de înfățișare și la faptul că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces; sau
+
+(ii) persoana, având cunoștință de ziua, luna, anul și locul de înfățișare, l-a mandatat pe avocatul său ales sau desemnat din oficiu să o reprezinte, iar reprezentarea juridică în fața instanței de judecată a fost realizată în mod efectiv de către avocatul respectiv; sau
+
+(iii) după ce i s-a înmânat personal hotărârea de condamnare și i s-a adus la cunoștință că, potrivit legii, cauza poate fi rejudecată sau că hotărârea este supusă unei căi de atac și că poate fi verificată inclusiv pe baza unor probe noi, iar, în eventualitatea admiterii căii de atac, poate fi desființată, persoana condamnată fie a renunțat în mod expres la rejudecarea cauzei ori la exercitarea căii de atac, fie nu a solicitat rejudecarea ori nu a declarat, în termenul prevăzut de lege, respectiva cale de atac; sau
+
+(iv) persoanei condamnate nu i s-a înmânat personal hotărârea de condamnare, însă, imediat după predarea sa, acesteia i se va înmâna personal respectiva hotărâre și i se va aduce la cunoștință că hotărârea de condamnare este supusă, într-un termen determinat, unei căi de atac, ocazie cu care instanța competentă va putea verifica hotărârea atacată inclusiv pe baza unor probe noi, iar, în urma soluționării căii de atac, la judecarea căreia poate participa personal, hotărârea de condamnare poate fi desființată.
 
 (3) În situația în care, în cauză, este incident exclusiv cazul prevăzut la alin. (2) lit. c), anterior pronunțării hotărârii prevăzute la art. 107, autoritatea judiciară română de executare solicită autorității judiciare de emitere transmiterea unei copii certificate a hotărârii de condamnare, precum și orice alte informații necesare, informând autoritatea judiciară emitentă cu privire la scopul pentru care astfel de documente sunt solicitate. Recunoașterea hotărârii penale străine de condamnare se face, pe cale incidentală, de instanța de judecată în fața căreia procedura executării mandatului european de arestare este pendinte. În cazul în care autoritatea judiciară română de executare a recunoscut hotărârea penală străină de condamnare, mandatul de executare a pedepsei se emite la data pronunțării hotărârii prevăzute la art. 107.
 

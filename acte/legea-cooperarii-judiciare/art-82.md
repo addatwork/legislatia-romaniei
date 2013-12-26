@@ -1,9 +1,9 @@
 ---
 articol: 82
-titlu: "Semnalarea în Sistemul Informatic Schengen"
+titlu: "Semnalarea în Sistemul de Informații Schengen cu privire la o persoană căutată pentru a fi arestată"
 cale: ["Titlul II", "Capitolul IV"]
 ---
 
-# Articolul 82 - Semnalarea în Sistemul Informatic Schengen
+# Articolul 82 - Semnalarea în Sistemul de Informații Schengen cu privire la o persoană căutată pentru a fi arestată
 
-Semnalarea introdusă în Sistemul Informatic Schengen are același efect ca și o cerere de arestare provizorie în vederea extrădării, în sensul art. 16 din Convenția europeană de extrădare, încheiată la Paris la 13 decembrie 1957.
+Semnalarea introdusă în Sistemul de Informații Schengen cu privire la o persoană căutată pentru a fi arestată echivalează cu un mandat european de arestare în toate cazurile în care se aplică Decizia-cadru 2002/584/JAI a Consiliului din 13 iunie 2002 privind mandatul european de arestare și procedurile de predare între statele membre, publicată în Jurnalul Oficial al Uniunii Europene seria L nr. 190 din 18 iulie 2002. Atunci când nu se aplică respectiva decizie-cadru, o semnalare introdusă în Sistemul de Informații Schengen produce aceleași efecte juridice ca o cerere de arestare provizorie în vederea extrădării.

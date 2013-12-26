@@ -276,17 +276,37 @@ h) Statutul deciziei prin care s-a aplicat sancțiunea pecuniară
 
 [] b) da, a făcut. Se confirmă că persoana în cauză a fost, în conformitate cu legea statului emitent, informată, personal sau printr-un reprezentant împuternicit conform legii naționale, referitor la dreptul său de a contesta cauza și la termenele de exercitare a căii de atac.
 
-3. Precizați dacă persoana în cauză s-a prezentat personal la proces:
+3. Specificați dacă persoana în cauză a fost prezentă în persoană la procesul în urma căruia a fost pronunțată hotărârea:
 
-[] a) da, s-a prezentat;
+1. [] Da, persoana a fost prezentă în persoană la procesul în urma căruia a fost pronunțată hotărârea.
 
-[] b) nu, nu s-a prezentat. Se confirmă:
+2. [] Nu, persoana nu a fost prezentă în persoană la procesul în urma căruia a fost pronunțată hotărârea.
 
-[] că persoana a fost informată personal sau printr-un reprezentant împuternicit potrivit legii naționale, referitor la procedura desfășurată în conformitate cu legea statului emitent;
+3. Dacă ați bifat caseta de la pct. 2, vă rugăm confirmați existența unuia dintre următoarele elemente:
+
+3.1a. [] persoana a fost citată personal la ... (ziua/luna/anul) și, prin urmare, informată cu privire la data și locul stabilite pentru procesul în urma căruia a fost pronunțată hotărârea și a fost informată că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces;
 
 sau
 
-[] că persoana a specificat că nu contestă cauza.
+3.1b. [] persoana nu a fost citată personal, dar a primit efectiv prin alte mijloace o informare oficială cu privire la data și locul stabilite pentru procesul în urma căruia a fost pronunțată hotărârea, în așa fel încât s-a stabilit fără echivoc faptul că a avut cunoștință de procesul stabilit și a fost informată cu privire la faptul că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces;
+
+sau
+
+3.2. [] având cunoștință de procesul stabilit, a mandatat un avocat care a fost numit fie de către persoana în cauză, fie din oficiu, pentru a o apăra la proces și a fost într-adevăr apărată de avocatul respectiv la proces;
+
+sau
+
+3.3. [] persoanei i s-a înmânat personal hotărârea la ... (ziua/luna/anul) și a fost informată în mod expres cu privire la dreptul la rejudecarea cauzei sau la o cale de atac, în cadrul căreia are dreptul de a fi prezentă și care permite ca situația de fapt a cauzei, inclusiv dovezile noi, să fie reexaminate și care poate conduce la desființarea hotărârii inițiale; și persoana a indicat în mod expres că nu contestă această hotărâre;
+
+sau
+
+[] persoana nu a solicitat rejudecarea cauzei sau promovarea unei căi de atac în intervalul de timp corespunzător;
+
+sau
+
+3.4. [] persoana, după ce a fost informată în mod expres cu privire la proceduri și la posibilitatea de a se prezenta în persoană la proces, a declarat în mod expres că renunță la dreptul la o audiere și a indicat în mod expres că nu contestă cauza.
+
+4. Dacă ați bifat caseta de la pct. 3.1b, 3.2, 3.3 sau 3.4, vă rugăm să furnizați informații cu privire la modul în care a fost îndeplinită condiția relevantă:
 
 4. Executarea parțială a sancțiunii
 
