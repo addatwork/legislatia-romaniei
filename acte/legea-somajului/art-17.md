@@ -14,7 +14,7 @@ b) le-au încetat raporturile de serviciu din motive neimputabile lor;
 
 c) le-a încetat mandatul pentru care au fost numiți sau aleși, dacă anterior nu au fost încadrați în muncă sau dacă reluarea activității nu mai este posibilă din cauza încetării definitive a activității angajatorului;
 
-d) a expirat durata pentru care militarii au fost angajați pe bază de contract sau li s-a desfăcut contractul din motive neimputabile lor;
+d) abrogată;
 
 e) le-a încetat raportul de muncă în calitate de membru cooperator, din motive neimputabile lor;
 
@@ -28,7 +28,7 @@ i) abrogată;
 
 j) reintegrarea în muncă, dispusă prin hotărâre judecătorească definitiva, nu mai este posibilă la unitățile la care au fost încadrate în muncă anterior, din cauza încetării definitive a activității, sau la unitățile care au preluat patrimoniul acestora;
 
-k) le-a încetat activitatea desfășurată exclusiv pe baza convenției civile.
+k) le-a încetat activitatea desfășurată exclusiv în baza unui raport juridic, altul decât cel de natura celor prevăzute la lit. a)-e), g) și h), în considerarea căruia s-a datorat, potrivit legii, contribuția individuală de asigurări pentru șomaj.
 
 (2) Sunt asimilate șomerilor persoanele aflate în situațiile prevăzute la art. 16 lit. b), dacă îndeplinesc următoarele condiții:
 
@@ -36,4 +36,4 @@ a) sunt absolvenți ai instituțiilor de învățământ, în vârstă de minimu
 
 b) sunt absolvenți ai școlilor speciale pentru persoane cu handicap în vârstă de minimum 16 ani, care nu au reușit să se încadreze în muncă potrivit pregătirii profesionale;
 
-c) abrogată;
+c) abrogată.

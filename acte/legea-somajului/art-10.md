@@ -9,3 +9,5 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 (1) Angajatorii au obligația să comunice agențiilor pentru ocuparea forței de muncă județene, respectiv a municipiului București, denumite în continuare agenții pentru ocuparea forței de muncă, în căror rază își au sediul, respectiv domiciliul, toate locurile de muncă vacante, în termen de 5 zile lucrătoare de la vacantarea acestora.
 
 (2) Furnizorii de servicii de ocupare acreditați au obligația de a comunica lunar agențiilor pentru ocuparea forței de muncă în a căror rază își au sediul date privind numărul șomerilor mediați și încadrați în muncă.
+
+(3) Angajatorii au obligația să comunice agențiilor pentru ocuparea forței de muncă teritoriale, ocuparea locurilor de muncă vacante care au fost comunicate potrivit alin. (1), în termen de o zi de la data ocupării acestora, în condițiile legii.

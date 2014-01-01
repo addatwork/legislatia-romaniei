@@ -14,6 +14,8 @@ b) medierea muncii;
 
 c) formarea profesională;
 
+c^1) evaluarea și certificarea competențelor profesionale dobândite pe alte căi decât cele formale;
+
 d) consultanță și asistență pentru începerea unei activități independente sau pentru inițierea unei afaceri;
 
 e) completarea veniturilor salariale ale angajaților;

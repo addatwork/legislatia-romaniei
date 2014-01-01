@@ -1,16 +1,16 @@
 {
   "cod": "legea-somajului",
   "titlu": "Legea șomajului (Legea nr. 76/2002)",
-  "in_vigoare_din": "2013-10-22",
+  "in_vigoare_din": "2014-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 103 din 6 februarie 2002",
   "act_modificator": {
-    "titlu": "Legea nr. 118/2010",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 441 din 30 iunie 2010",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/119960"
+    "titlu": "Legea nr. 250/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 457 din 24 iulie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150102"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150191",
-  "articole": 144,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150192",
+  "articole": 158,
   "cuprins": [
     {
       "nivel": 0,
@@ -86,6 +86,11 @@
       "nivel": 1,
       "eticheta": "Secțiunea a 3-a",
       "denumire": "Stimularea angajatorilor pentru încadrarea în muncă a șomerilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 3^1",
+      "denumire": "Promovarea participării pe piața muncii a tinerilor cu risc de marginalizare socială"
     },
     {
       "nivel": 1,

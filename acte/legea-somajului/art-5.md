@@ -26,6 +26,22 @@ d) este disponibilă să înceapă lucrul în perioada imediat următoare, dacă
 
 IV^1. șomer înregistrat - persoana care îndeplinește cumulativ condițiile prevăzute la pct. IV și se înregistrează la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința ori la alt furnizor de servicii de ocupare, care funcționează în condițiile prevăzute de lege, în vederea obținerii unui loc de muncă.
 
+IV^2. șomer de lungă durată - persoana care este șomer pe o perioadă mai mare de 12 luni, în cazul persoanelor cu vârsta de minimum 25 de ani și pe o perioadă de 6 luni, în cazul persoanelor cu vârsta cuprinsă între 16 ani și până la împlinirea vârstei de 25 de ani;
+
+IV^3. tânăr cu risc de marginalizare socială - persoana cu vârsta cuprinsă între 16-26 de ani, care îndeplinește condițiile prevăzute la punctul IV, se înregistrează la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința și se încadrează în una dintre următoarele categorii:
+
+a) se află în sistemul de protecție a copilului sau provine din acest sistem;
+
+b) are dizabilități;
+
+c) nu are familie sau a cărui familie nu îi poate asigura întreținerea;
+
+d) are copii în întreținere;
+
+e) a executat una sau mai multe pedepse privative de libertate;
+
+f) este victimă a traficului de persoane.
+
 V. stagiu de cotizare - perioada de timp pentru care s-a datorat contribuția de asigurări pentru șomaj atât de către asigurat, cât și de angajator sau, după caz, numai de către asigurat, precum și perioada pentru care persoanele asigurate în sistemul asigurărilor pentru șomaj prin încheierea unui contract de asigurare pentru șomaj au datorat și au plătit contribuția de asigurări pentru șomaj;
 
 VI. asigurat - persoana fizică ce realizează venituri, potrivit legii, și pentru care angajatorul este obligat să rețină și să plătească contribuția individuală de asigurări pentru șomaj, precum și persoana care se asigură prin încheierea unui contract de asigurare pentru șomaj;

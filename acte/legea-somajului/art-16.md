@@ -16,6 +16,6 @@ c) ocupa un loc de muncă și, din diferite motive, doresc schimbarea acestuia;
 
 d) au obținut statutul de refugiat sau altă formă de protecție internațională, conform legii;
 
-e) cetățeni străini sau apatrizi care au fost încadrați în muncă sau au realizat venituri în România, conform legii;
+e) sunt cetățeni străini sau apatrizi care au fost încadrați în muncă sau au realizat venituri în România sau care au drept de muncă pe teritoriul României, conform legii;
 
 f) nu au putut ocupa loc de muncă după repatriere sau după eliberarea din detenție.

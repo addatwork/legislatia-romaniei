@@ -10,9 +10,9 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 (2) Serviciile de formare profesională se asigură, gratuit, la cererea persoanelor angajate, cu acordul angajatorului, sau la cererea angajatorului, și pentru persoanele aflate în următoarele situații:
 
-a) au reluat activitatea ca urmare a încetării concediului pentru creșterea copilului până la împlinirea vârstei de 2 ani, respectiv 3 ani în cazul copilului cu handicap;
+a) au reluat activitatea ca urmare a încetării concediului pentru creșterea copilului până la împlinirea vârstei de 2 ani, respectiv 3 ani sau 7 ani în cazul copilului cu handicap;
 
-b) au reluat activitatea după satisfacerea stagiului militar;
+b) au reluat activitatea după perioada îndeplinirii serviciului militar activ;
 
 c) au reluat activitatea ca urmare a recuperării capacității de muncă după pensionarea pentru invaliditate.
 

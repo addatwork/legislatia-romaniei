@@ -6,13 +6,13 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 80
 
-(1) Angajatorii care încadrează în muncă pe durată nedeterminată absolvenți ai unor instituții de învățământ sunt scutiți, pe o perioadă de 12 luni, de plata contribuției datorate la bugetul asigurărilor pentru șomaj, aferentă absolvenților încadrați, și primesc lunar, pe această perioadă, pentru fiecare absolvent:
+(1) Angajatorii care încadrează în muncă, pe durată nedeterminată, absolvenți ai unor instituții de învățământ primesc lunar, pe o perioadă de 12 luni, pentru fiecare absolvent încadrat:
 
 a) o sumă egală cu valoarea indicatorului social de referință în vigoare la data încadrării în muncă, pentru absolvenții ciclului inferior al liceului sau ai școlilor de arte și meserii;
 
-b) o sumă egală cu de 1,2 ori valoarea indicatorului social de referință în vigoare la data încadrării în muncă, pentru absolvenții de învățământ secundar superior sau învățământ postliceal;
+b) o sumă egală cu de 1,2 ori valoarea indicatorului social de referință, în vigoare la data încadrării în muncă, pentru absolvenții de învățământ secundar superior sau învățământ postliceal;
 
-c) o sumă egală cu de 1,5 ori valoarea indicatorului social de referință în vigoare la data încadrării în muncă, pentru absolvenții de învățământ superior.
+c) o sumă egală cu de 1,5 ori valoarea indicatorului social de referință, în vigoare la data încadrării în muncă, pentru absolvenții de învățământ superior.
 
 (2) Angajatorii care încadrează în muncă pe durată nedeterminată absolvenți din rândul persoanelor cu handicap primesc lunar, pentru fiecare absolvent, sumele prevăzute la alin. (1) pe o perioadă de 18 luni.
 
