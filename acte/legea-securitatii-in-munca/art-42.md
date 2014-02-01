@@ -10,4 +10,4 @@ cale: ["Capitolul IX"]
 
 (2) Constatarea contravențiilor și aplicarea amenzilor prevăzute la art. 39 alin. (6) lit. b) și alin. (8) lit. b) se fac și de către inspectorii sanitari din cadrul Ministerului Sănătății Publice și al unităților subordonate.
 
-(3) În caz de constatare a unei situații care se încadrează în prevederile art. 37 și 38, inspectorii prevăzuți la alin. (1) și (2) vor sesiza de îndată organele de urmărire penală competente, potrivit legii.
+(3) Abrogat.
