@@ -34,7 +34,7 @@ l) acceptarea de către o persoană de mai multe ori a candidaturii la aceleași
 
 m) nerespectarea deciziilor și hotărârilor birourilor electorale; nerespectarea hotărârilor și instrucțiunilor Autorității Electorale Permanente;
 
-n) refuzul de a permite alegătorului, care face dovada faptului că are dreptul, să voteze la secția de votare la care se prezintă pentru exercitarea dreptului de vot;
+n) tipărirea, fără drept, de buletine de vot în vederea utilizării acestora în ziua alegerilor;
 
 o) refuzul de a permite accesul persoanelor acreditate în localul secției de votare, cu excepția cazurilor în care președintele biroului electoral al secției de votare limitează accesul persoanelor acreditate în localul secției de votare datorită mărimii acestuia;
 
@@ -42,7 +42,7 @@ p) refuzul de a primi și înregistra o sesizare scrisă înaintată în conform
 
 q) refuzul de a se conforma dispozițiilor președintelui biroului electoral al secției de votare cu privire la asigurarea ordinii în localul de vot și în împrejurimi;
 
-r) refuzul de a înmâna buletinul de vot și ștampila cu mențiunea "VOTAT" alegătorului care a semnat în lista electorală; înmânarea buletinului de vot unui alegător care nu prezintă actul sau, după caz, documentul de identitate ori care refuză să semneze pentru primirea acestora în lista electorală în care este înscris; nerespectarea dispozițiilor art. 46 alin. (8);
+r) înmânarea buletinului de vot unui alegător care nu prezintă actul sau, după caz, documentul de identitate ori care refuză să semneze în lista electorală în care este înscris pentru primirea buletinului de vot și a ștampilei cu mențiunea «VOTAT»; nerespectarea dispozițiilor art. 46 alin. (8);
 
 s) neaplicarea ștampilei cu mențiunea "VOTAT" sau a timbrului autocolant pe actul sau, după caz, documentul de identitate, precum și reținerea acestora, fără motive întemeiate, de către membrii biroului electoral al secției de votare;
 
