@@ -6,4 +6,4 @@ cale: ["Capitolul V"]
 
 # Articolul 71 - Infracțiuni și pedepse
 
-Nerespectarea prevederilor art. 4 alin. (2) și (3) constituie infracțiune și se pedepsește cu închisoare de la o luna la 3 luni sau cu amendă de la 50 milioane lei la 100 milioane lei.
+Nerespectarea prevederilor art. 4 alin. (2) și (3) constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
