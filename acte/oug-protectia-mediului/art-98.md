@@ -6,64 +6,54 @@ cale: ["Capitolul XV"]
 
 # Articolul 98
 
-(1) Constituie infracțiuni și se pedepsesc cu închisoare de la 3 luni la un an sau cu amendă penală de la 30.000 lei (RON) la 60.000 lei (RON) următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
+(1) Constituie infracțiuni și se pedepsesc cu închisoare de la 3 luni la un an sau cu amendă următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
-1. arderea miriștilor, stufului, tufărișurilor și vegetației ierboase din ariile protejate și de pe terenurile supuse refacerii ecologice;
+a) arderea miriștilor, stufului, tufărișurilor și vegetației ierboase din ariile protejate și de pe terenurile supuse refacerii ecologice;
 
-2. poluarea accidentală datorită nesupravegherii executării lucrărilor noi, funcționării instalațiilor, echipamentelor tehnologice și de tratare și neutralizare, menționate în prevederile acordului de mediu și/sau autorizației/autorizației integrate de mediu.
+b) poluarea accidentală datorită nesupravegherii executării lucrărilor noi, funcționării instalațiilor, echipamentelor tehnologice și de tratare și neutralizare, menționate în prevederile acordului de mediu și/sau autorizației/autorizației integrate de mediu.
 
-(2) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani sau cu amendă penală de la 50.000 lei (RON) la 100.000 lei (RON) următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
+(2) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani sau cu amendă următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
-1. poluarea prin evacuarea, cu știință, în apă, în atmosferă sau pe sol a unor deșeuri sau substanțe periculoase;
+a) poluarea prin evacuarea, în atmosferă sau pe sol, a unor deșeuri ori substanțe periculoase;
 
-2. nerespectarea restricțiilor sau interdicțiilor stabilite pentru protecția apei și a atmosferei, prevăzute de actele normative în vigoare;
+b) producerea de zgomote peste limitele admise, dacă prin aceasta se pune în pericol grav sănătatea umană;
 
-3. folosirea de momeli periculoase și de mijloace electrice pentru omorârea animalelor sălbatice și a peștilor, în scopul consumului sau al comercializării;
+c) continuarea activității după suspendarea acordului de mediu sau a autorizației, respectiv a autorizației integrate de mediu;
 
-4. producerea de zgomote peste limitele admise, dacă prin aceasta se pune în pericol grav sănătatea umană;
+d) importul și exportul unor substanțe și preparate periculoase interzise sau restricționate;
 
-5. nerespectarea restricțiilor și a interdicțiilor la vânat și pescuit ale unor specii protejate sau oprite temporar prin lege și în zonele cu regim de protecție integrală, potrivit reglementărilor specifice;
+e) omisiunea de a raporta imediat despre orice accident major de către persoane ce au în atribuții această obligație;
 
-6. continuarea activității după suspendarea acordului de mediu sau autorizației/autorizației integrate de mediu;
+f) producerea, livrarea sau utilizarea îngrășămintelor chimice, precum și a oricăror produse de protecție a plantelor neautorizate, pentru culturi destinate comercializării;
 
-7. nesupravegherea și neasigurarea depozitelor de deșeuri și substanțe periculoase, precum și nerespectarea obligației de depozitare a îngrășămintelor chimice și produselor de protecție a plantelor numai ambalate și în locuri protejate;
+g) nerespectarea interdicțiilor privind utilizarea pe terenuri agricole de produse de protecție a plantelor sau îngrășăminte chimice.
 
-8. prezentarea, în lucrările privind evaluarea de mediu, evaluarea impactului asupra mediului, a bilanțului de mediu sau a raportului de amplasament a unor concluzii și informații false;
+(3) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
-9. producerea și/sau importul în scopul introducerii pe piață și utilizarea unor substanțe și preparate periculoase, fără respectarea prevederilor actelor normative în vigoare și introducerea pe teritoriul României a deșeurilor de orice natură în scopul eliminării acestora;
+a) nesupravegherea și neasigurarea depozitelor de deșeuri și substanțe periculoase, precum și nerespectarea obligației de depozitare a îngrășămintelor chimice și produselor de protecție a plantelor numai ambalate și în locuri protejate;
 
-10. importul și exportul unor substanțe și preparate periculoase interzise sau restricționate;
+b) producerea sau importul în scopul introducerii pe piață, precum și utilizarea unor substanțe și preparate periculoase fără respectarea prevederilor actelor normative în vigoare și introducerea pe teritoriul României a deșeurilor de orice natură în scopul eliminării acestora;
 
-11. transportul și tranzitul de substanțe și preparate periculoase, cu încălcarea prevederilor legale în vigoare;
+c) transportul și tranzitul de substanțe și preparate periculoase, cu încălcarea prevederilor legale în vigoare;
 
-12. omisiunea de a raporta imediat despre orice accident major;
+d) desfășurarea de activități cu organisme modificate genetic sau produse ale acestora, fără a solicita și a obține acordul de import/export sau autorizațiile prevăzute de reglementările specifice;
 
-13. producerea, livrarea și utilizarea îngrășămintelor chimice și a produselor de protecție a plantelor neautorizate;
+e) cultivarea plantelor superioare modificate genetic în vederea testării sau în scop comercial, fără înregistrarea prevăzută de lege.
 
-14. desfășurarea de către persoanele juridice de activități cu organisme modificate genetic sau produse ale acestora, fără a solicita și obține acordul de import/export și/sau autorizațiile prevăzute de reglementările specifice;
+(4) Constituie infracțiuni și se pedepsesc cu închisoare de la un an la 5 ani următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
-(3) Constituie infracțiuni și se pedepsesc cu închisoare de la 1 la 5 ani, următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
+a) provocarea, datorită nesupravegherii surselor de radiații ionizante, a contaminării mediului și/sau a expunerii populației la radiații ionizante, omisiunea de a raporta prompt creșterea peste limitele admise a contaminării mediului, aplicarea necorespunzătoare ori neluarea măsurilor de intervenție în caz de accident nuclear;
 
-1. nerespectarea interdicțiilor privind utilizarea pe terenuri agricole de produse de protecție a plantelor sau îngrășăminte chimice;
+b) descărcarea apelor uzate și a deșeurilor de pe nave sau platforme plutitoare direct în apele naturale ori provocarea, cu știință, de poluare, prin evacuarea sau scufundarea în apele naturale, direct ori de pe nave sau platforme plutitoare, a unor substanțe ori deșeuri periculoase.
 
-2. provocarea, datorită nesupravegherii surselor de radiații ionizante, a contaminării mediului și/sau a expunerii populației la radiații ionizante, omisiunea de a raporta prompt creșterea peste limitele admise a contaminării mediului, aplicarea necorespunzătoare sau neluarea măsurilor de intervenție în caz de accident nuclear;
+(5) Constituie infracțiuni și se pedepsesc cu închisoare de la 2 la 7 ani următoarele fapte:
 
-3. descărcarea apelor uzate și a deșeurilor de pe nave sau platforme plutitoare direct în apele naturale sau provocarea, cu știință, de poluare prin evacuarea sau scufundarea în apele naturale, direct sau de pe nave ori platforme plutitoare, a unor substanțe sau deșeuri periculoase.
+a) continuarea activității care a cauzat poluarea după dispunerea încetării acestei activități;
 
-(4) Constituie infracțiuni și se pedepsesc cu închisoare de la 2 la 7 ani, următoarele fapte:
+b) neluarea măsurilor de eliminare totală a substanțelor și preparatelor periculoase care au devenit deșeuri;
 
-1. continuarea activității după dispunerea încetării acesteia;
+c) refuzul intervenției în cazul poluării accidentale a apelor și a zonelor de coastă;
 
-2. neluarea măsurilor de eliminare totală a substanțelor și preparatelor periculoase care au devenit deșeuri;
-
-3. refuzul intervenției în cazul poluării accidentale a apelor și a zonelor de coastă;
-
-4. refuzul controlului, la introducerea și scoaterea din țară a substanțelor și preparatelor periculoase precum și introducerea în țară a culturilor de microorganisme, plante și animale vii din flora și fauna sălbatică, fără acordul eliberat de autoritatea publică centrală pentru protecția mediului;
-
-5. aplicarea necorespunzătoare sau neluarea măsurilor de intervenție în caz de accident nuclear;
-
-6. provocarea, cu știință, de poluare prin evacuarea sau scufundarea în apele naturale, direct sau de pe nave ori platforme plutitoare, a unor substanțe sau deșeuri periculoase.
-
-(5) În situația în care infracțiunile pedepsite conform alin. (3) și (4) au pus în pericol sănătatea sau integritatea corporală a unui număr mare de persoane, au avut vreuna dintre urmările prevăzute în art. 182 din Codul penal ori au cauzat o pagubă materială importantă, pedeapsa este închisoarea de la 3 la 10 ani și interzicerea unor drepturi, iar în cazul în care s-a produs moartea uneia sau mai multor persoane ori pagube importante economiei naționale, pedeapsa este închisoarea de la 7 la 20 de ani și interzicerea unor drepturi.
+d) refuzul controlului la introducerea și scoaterea din țară a substanțelor și preparatelor periculoase sau introducerea în țară a culturilor de microorganisme, plante și animale vii din flora și fauna sălbatică, fără acordul eliberat de autoritatea publică centrală pentru protecția mediului.
 
 (6) Tentativa se pedepsește.
