@@ -1,0 +1,13 @@
+---
+articol: 47
+titlu: "Modul de executare a pedepselor privative de libertate de categoriile speciale de persoane condamnate"
+cale: ["Titlul III", "Capitolul IV"]
+---
+
+# Articolul 47 - Modul de executare a pedepselor privative de libertate de categoriile speciale de persoane condamnate
+
+(1) Femeile condamnate execută pedeapsa separat de bărbații condamnați.
+
+(2) Tinerii condamnați execută pedeapsa separat de condamnații cu vârsta mai mare de 21 de ani sau în locuri de deținere speciale.
+
+(3) Administrația Națională a Penitenciarelor dispune măsuri specifice pentru protecția sănătății fizice și psihice a persoanelor cu dizabilități.

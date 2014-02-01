@@ -1,0 +1,11 @@
+---
+articol: 66
+titlu: "Dreptul la comunicări on-line"
+cale: ["Titlul III", "Capitolul V"]
+---
+
+# Articolul 66 - Dreptul la comunicări on-line
+
+(1) Pentru anumite categorii de persoane condamnate, se poate facilita comunicarea on-line cu membrii de familie sau alte persoane.
+
+(2) Categoriile de persoane condamnate, numărul și durata comunicărilor on-line, precum și modalitatea de acordare a acestora se stabilesc prin regulamentul de aplicare a prezentei legi.

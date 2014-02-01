@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: "Recoltarea de probe biologice"
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 22 - Recoltarea de probe biologice
+
+În cazul în care există indicii că un deținut a consumat substanțe stupefiante, alcool ori substanțe toxice sau a ingerat fără prescripție medicală medicamente de natură a crea tulburări de comportament, directorul penitenciarului dispune, cu avizul judecătorului de supraveghere a privării de libertate, ca acesta să fie supus recoltării probelor biologice prin mijloace noninvazive ale corpului, în vederea testării, în condițiile regulamentului de aplicare a prezentei legi.

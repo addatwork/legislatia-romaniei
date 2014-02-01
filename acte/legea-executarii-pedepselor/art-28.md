@@ -1,0 +1,13 @@
+---
+articol: 28
+titlu: "Protecția martorilor amenințați și deținuților vulnerabili"
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 28 - Protecția martorilor amenințați și deținuților vulnerabili
+
+(1) Administrația Națională a Penitenciarelor și administrația penitenciarului au obligația de a asigura, în condițiile legii, protecția și asistența martorului amenințat sau vulnerabil, care execută o pedeapsă sau o măsură privativă de libertate.
+
+(2) Protecția și asistența deținuților vulnerabili se asigură în condițiile prevăzute la alin. (1).
+
+(3) Criteriile privind vulnerabilitatea și măsurile de protecție se stabilesc prin regulamentul de aplicare a prezentei legi.

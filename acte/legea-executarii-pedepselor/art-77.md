@@ -1,0 +1,11 @@
+---
+articol: 77
+titlu: "Dreptul la odihnă și repausul săptămânal"
+cale: ["Titlul III", "Capitolul V"]
+---
+
+# Articolul 77 - Dreptul la odihnă și repausul săptămânal
+
+(1) Persoanelor condamnate li se asigură minimum 7 ore de somn pe zi.
+
+(2) Persoanele condamnate care muncesc au dreptul la repaus săptămânal, potrivit legislației muncii.

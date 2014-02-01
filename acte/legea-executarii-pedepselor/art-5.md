@@ -1,0 +1,11 @@
+---
+articol: 5
+titlu: "Interzicerea supunerii la tortură, la tratamente inumane sau degradante ori la alte rele tratamente"
+cale: ["Titlul I"]
+---
+
+# Articolul 5 - Interzicerea supunerii la tortură, la tratamente inumane sau degradante ori la alte rele tratamente
+
+(1) Se interzice supunerea oricărei persoane aflate în executarea unei pedepse sau a unei alte măsuri privative de libertate la tortură, la tratamente inumane sau degradante ori la alte rele tratamente.
+
+(2) Încălcarea prevederilor alin. (1) se pedepsește potrivit legii penale.

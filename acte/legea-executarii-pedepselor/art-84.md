@@ -1,0 +1,9 @@
+---
+articol: 84
+titlu: "Munca prestată în cazuri speciale"
+cale: ["Titlul III", "Capitolul VI"]
+---
+
+# Articolul 84 - Munca prestată în cazuri speciale
+
+Femeile condamnate care sunt însărcinate, cele care au născut în perioada executării pedepsei privative de libertate și au în îngrijire copii în vârstă de până la un an nu pot presta muncă în timpul nopții sau în locuri vătămătoare, periculoase ori care prezintă risc pentru sănătatea sau integritatea acestora.

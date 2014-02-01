@@ -1,0 +1,9 @@
+---
+articol: 80
+titlu: "Dreptul la hrană, ținută, cazarmament și condiții minime de cazare"
+cale: ["Titlul III", "Capitolul V"]
+---
+
+# Articolul 80 - Dreptul la hrană, ținută, cazarmament și condiții minime de cazare
+
+Persoanelor condamnate li se asigură dreptul la hrană, ținută, cazarmament și condiții minime de cazare, conform art. 48-50.

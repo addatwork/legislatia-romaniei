@@ -1,0 +1,21 @@
+---
+articol: 12
+titlu: "Penitenciarele speciale"
+cale: ["Titlul III", "Capitolul I"]
+---
+
+# Articolul 12 - Penitenciarele speciale
+
+(1) Pentru anumite categorii de deținuți se pot înființa penitenciare speciale, în condițiile art. 11 alin. (2) și (3).
+
+(2) Penitenciarele speciale sunt:
+
+a) penitenciare pentru tineri;
+
+b) penitenciare pentru femei;
+
+c) penitenciare-spital.
+
+(3) În condițiile art. 11 alin. (2) și (3), se pot stabili penitenciare cu rol de coordonare a penitenciarelor dintr-o zonă geografică.
+
+(4) Atribuțiile penitenciarelor cu rol de coordonare a penitenciarelor dintr-o zonă geografică se stabilesc prin regulamentul de aplicare a prezentei legi.

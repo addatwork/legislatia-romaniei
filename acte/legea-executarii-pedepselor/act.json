@@ -1,0 +1,172 @@
+{
+  "cod": "legea-executarii-pedepselor",
+  "titlu": "Legea executării pedepselor (Legea nr. 254/2013)",
+  "in_vigoare_din": "2014-02-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 514 din 14 august 2013",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150699",
+  "articole": 191,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Judecătorul de supraveghere a privării de libertate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Executarea pedepselor privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Organizarea executării pedepselor privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Siguranța penitenciarelor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Regimurile de executare a pedepselor privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Condițiile de detenție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturile persoanelor condamnate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Munca prestată de persoanele condamnate la pedepse privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Activitățile educative, de asistență psihologică și asistență socială, instruirea școlară, învățământul universitar și formarea profesională a persoanelor condamnate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Liberarea condiționată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Recompense, abateri și sancțiuni disciplinare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Documente întocmite de administrația penitenciarului"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Executarea măsurilor preventive privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Executarea măsurilor preventive privative de libertate în centrele de reținere și arestare preventivă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Executarea măsurilor preventive privative de libertate în centrele de arestare preventivă și în secțiile de arestare preventivă din penitenciare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Executarea măsurii preventive a arestului la domiciliu"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Dispoziții privind executarea măsurilor educative privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea executării măsurii internării într-un centru educativ și într-un centru de detenție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Regimurile de executare a măsurilor educative privative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Condițiile internării"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturile și obligațiile persoanelor internate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Munca prestată de către persoanele internate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Activități și programe de reintegrare socială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Recompensele, învoirea din motive umanitare, abaterile și sancțiunile disciplinare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Siguranța centrelor educative și a centrelor de detenție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Liberarea persoanelor internate, înlocuirea măsurii internării în centrul de detenție sau în centrul educativ cu măsura educativă a asistării zilnice, continuarea executării măsurii educative privative de libertate în penitenciar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Documentele întocmite de administrația centrelor educative și de detenție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XII",
+      "denumire": "Amânarea sau întreruperea executării măsurii educative a internării într-un centru educativ sau într-un centru de detenție"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Infracțiuni și contravenții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VII",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

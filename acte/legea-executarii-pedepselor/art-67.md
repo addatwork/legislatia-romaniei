@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: "Dreptul la plimbare zilnică"
+cale: ["Titlul III", "Capitolul V"]
+---
+
+# Articolul 67 - Dreptul la plimbare zilnică
+
+Fiecărei persoane condamnate i se asigură zilnic plimbarea în aer liber timp de minimum o oră, în funcție de regimul de executare a pedepsei privative de libertate.

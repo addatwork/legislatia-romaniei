@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: "Deținuții care prezintă risc"
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 24 - Deținuții care prezintă risc
+
+Deținuților care prezintă risc pentru siguranța penitenciarului li se aplică măsuri de pază, supraveghere și escortare sporite, fără a le fi afectate drepturile prevăzute de prezenta lege.

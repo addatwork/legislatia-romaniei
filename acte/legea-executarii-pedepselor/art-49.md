@@ -1,0 +1,13 @@
+---
+articol: 49
+titlu: "Ținuta persoanelor condamnate"
+cale: ["Titlul III", "Capitolul IV"]
+---
+
+# Articolul 49 - Ținuta persoanelor condamnate
+
+(1) Persoanele condamnate poartă ținută civilă decentă, indiferent de regimul de executare a pedepselor privative de libertate.
+
+(2) În cazul în care persoanele condamnate nu dispun de ținută civilă personală și nici de mijloace financiare suficiente, ținuta civilă se asigură gratuit de către administrația penitenciarului.
+
+(3) Normele de echipare și durata de folosință a ținutei asigurate de administrația penitenciarului sunt stabilite prin ordin al ministrului justiției.

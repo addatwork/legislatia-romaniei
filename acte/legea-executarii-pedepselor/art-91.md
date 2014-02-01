@@ -1,0 +1,13 @@
+---
+articol: 91
+titlu: "Accesul la programe de studii universitare"
+cale: ["Titlul III", "Capitolul VII"]
+---
+
+# Articolul 91 - Accesul la programe de studii universitare
+
+(1) Persoanele condamnate pot urma programe de studii universitare la distanță sau în forma frecvenței reduse.
+
+(2) La programele de studii universitare în forma frecvenței reduse pot participa numai persoanele condamnate care execută pedeapsa privativă de libertate în regimul deschis.
+
+(3) Cheltuielile aferente accesului și participării la programele de studii universitare sunt suportate de persoanele condamnate sau de alte persoane fizice ori juridice.

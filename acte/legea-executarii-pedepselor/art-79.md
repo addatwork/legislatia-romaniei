@@ -1,0 +1,9 @@
+---
+articol: 79
+titlu: "Dreptul la învățământ"
+cale: ["Titlul III", "Capitolul V"]
+---
+
+# Articolul 79 - Dreptul la învățământ
+
+Persoanele condamnate pot participa, în funcție de posibilitățile penitenciarului, la cursuri de instruire școlară sau universitare, în condițiile protocolului de colaborare încheiat cu Ministerul Educației Naționale, ținându-se cont de nevoile prioritare de intervenție identificate, de starea de sănătate, de tipul regimului de executare și de măsurile de siguranță aplicate.

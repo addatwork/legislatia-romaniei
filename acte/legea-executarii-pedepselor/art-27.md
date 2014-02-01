@@ -1,0 +1,11 @@
+---
+articol: 27
+titlu: "Supravegherea electronică la distanță"
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 27 - Supravegherea electronică la distanță
+
+(1) Deținuții pot fi supravegheați electronic la distanță.
+
+(2) Categoriile de deținuți și cazurile în care pot fi supravegheați electronic la distanță se stabilesc prin regulamentul de aplicare a prezentei legi.

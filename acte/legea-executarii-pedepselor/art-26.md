@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: "Informarea judecătorului de supraveghere a privării de libertate"
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 26 - Informarea judecătorului de supraveghere a privării de libertate
+
+Folosirea mijloacelor de imobilizare și a armamentului, cazarea temporară a deținutului în camera de protecție și supravegherea prin intermediul camerelor de luat vederi sunt aduse, în scris, la cunoștința judecătorului de supraveghere a privării de libertate.
