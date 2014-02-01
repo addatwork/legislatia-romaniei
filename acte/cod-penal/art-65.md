@@ -1,0 +1,15 @@
+---
+articol: 65
+titlu: "Conținutul și modul de executare a pedepsei accesorii a interzicerii exercitării unor drepturi"
+cale: ["Partea generală", "Titlul III", "Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 65 - Conținutul și modul de executare a pedepsei accesorii a interzicerii exercitării unor drepturi
+
+(1) Pedeapsa accesorie constă în interzicerea exercitării drepturilor prevăzute la art. 66 alin. (1) lit. a), b) și d)-o), a căror exercitare a fost interzisă de instanță ca pedeapsă complementară.
+
+(2) În cazul detențiunii pe viață, pedeapsa accesorie constă în interzicerea de către instanță a exercitării drepturilor prevăzute la art. 66 alin. (1) lit. a)-o) sau a unora dintre acestea.
+
+(3) Pedeapsa accesorie a interzicerii exercitării unor drepturi se execută din momentul rămânerii definitive a hotărârii de condamnare și până când pedeapsa principală privativă de libertate a fost executată sau considerată ca executată.
+
+(4) În cazul detențiunii pe viață, pedeapsa accesorie având conținutul prevăzut la art. 66 alin. (1) lit. c) se pune în executare la data liberării condiționate sau după ce pedeapsa a fost considerată ca executată.

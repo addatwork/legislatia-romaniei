@@ -1,0 +1,11 @@
+---
+articol: 98
+titlu: "Efectele suspendării executării pedepsei sub supraveghere"
+cale: ["Partea generală", "Titlul III", "Capitolul V", "Secțiunea a 5-a"]
+---
+
+# Articolul 98 - Efectele suspendării executării pedepsei sub supraveghere
+
+(1) În cazul în care condamnatul nu a săvârșit o nouă infracțiune descoperită până la expirarea termenului de supraveghere, nu s-a dispus revocarea suspendării executării pedepsei sub supraveghere și nu s-a descoperit o cauză de anulare, pedeapsa se consideră executată.
+
+(2) Suspendarea executării pedepsei sub supraveghere nu produce efecte asupra măsurilor de siguranță și a obligațiilor civile prevăzute în hotărârea de condamnare.

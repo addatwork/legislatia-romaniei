@@ -1,0 +1,15 @@
+---
+articol: 42
+titlu: "Condamnări care nu atrag starea de recidivă"
+cale: ["Partea generală", "Titlul II", "Capitolul V"]
+---
+
+# Articolul 42 - Condamnări care nu atrag starea de recidivă
+
+La stabilirea stării de recidivă nu se ține seama de hotărârile de condamnare privitoare la:
+
+a) faptele care nu mai sunt prevăzute de legea penală;
+
+b) infracțiunile amnistiate;
+
+c) infracțiunile săvârșite din culpă.

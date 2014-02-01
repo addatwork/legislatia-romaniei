@@ -1,0 +1,11 @@
+---
+articol: 18
+titlu: "Dispoziții generale"
+cale: ["Partea generală", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 18 - Dispoziții generale
+
+(1) Nu constituie infracțiune fapta prevăzută de legea penală, dacă există vreuna dintre cauzele justificative prevăzute de lege.
+
+(2) Efectul cauzelor justificative se extinde și asupra participanților.

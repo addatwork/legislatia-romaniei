@@ -1,0 +1,498 @@
+{
+  "cod": "cod-penal",
+  "titlu": "Codul penal (Legea nr. 286/2009)",
+  "in_vigoare_din": "2014-02-01",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 24 iulie 2009",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 27/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 180 din 20 martie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/136303"
+    },
+    {
+      "titlu": "Legea nr. 63/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 258 din 19 aprilie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137234"
+    },
+    {
+      "titlu": "Legea nr. 187/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/143710",
+  "articole": 447,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Partea generală",
+      "denumire": ""
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Legea penală și limitele ei de aplicare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Principii generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Aplicarea legii penale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Aplicarea legii penale în timp"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Aplicarea legii penale în spațiu"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Infracțiunea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Cauzele justificative"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Cauzele de neimputabilitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Tentativa"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Unitatea și pluralitatea de infracțiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Autorul și participanții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Pedepsele"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Categoriile pedepselor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Pedepsele principale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Detențiunea pe viață"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Închisoarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Amenda"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Pedeapsa accesorie și pedepsele complementare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Pedeapsa accesorie"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Pedepsele complementare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Calculul duratei pedepselor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Individualizarea pedepselor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Circumstanțele atenuante și circumstanțele agravante"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Renunțarea la aplicarea pedepsei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Amânarea aplicării pedepsei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Suspendarea executării pedepsei sub supraveghere"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Liberarea condiționată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Măsurile de siguranță"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Regimul măsurilor de siguranță"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Minoritatea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Regimul răspunderii penale a minorului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Regimul măsurilor educative neprivative de libertate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Regimul măsurilor educative privative de libertate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Răspunderea penală a persoanei juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Regimul pedepselor complementare aplicate persoanei juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VII",
+      "denumire": "Cauzele care înlătură răspunderea penală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VIII",
+      "denumire": "Cauzele care înlătură sau modifică executarea pedepsei"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IX",
+      "denumire": "Cauzele care înlătură consecințele condamnării"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul X",
+      "denumire": "Înțelesul unor termeni sau expresii în legea penală"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea specială",
+      "denumire": ""
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Infracțiuni contra persoanei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni contra vieții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni contra integrității corporale sau sănătății"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Infracțiuni săvârșite asupra unui membru de familie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Agresiuni asupra fătului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Infracțiuni privind obligația de asistență a celor în primejdie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Infracțiuni contra libertății persoanei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Traficul și exploatarea persoanelor vulnerabile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Infracțiuni contra libertății și integrității sexuale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IX",
+      "denumire": "Infracțiuni ce aduc atingere domiciliului și vieții private"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Infracțiuni contra patrimoniului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Furtul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Tâlhăria și pirateria"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Infracțiuni contra patrimoniului prin nesocotirea încrederii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Fraude comise prin sisteme informatice și mijloace de plată electronice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Distrugerea și tulburarea de posesie"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Infracțiuni privind autoritatea și frontiera de stat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni contra autorității"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni privind frontiera de stat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Infracțiuni contra înfăptuirii justiției"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Infracțiuni de corupție și de serviciu"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni de corupție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni de serviciu"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Infracțiuni de fals"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Falsificarea de monede, timbre sau de alte valori"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Falsificarea instrumentelor de autentificare sau de marcare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Falsuri în înscrisuri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VII",
+      "denumire": "Infracțiuni contra siguranței publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni contra siguranței circulației pe căile ferate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni contra siguranței circulației pe drumurile publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Nerespectarea regimului armelor, munițiilor, materialelor nucleare și al materiilor explozive"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Infracțiuni privitoare la regimul stabilit pentru alte activități reglementate de lege"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Infracțiuni contra sănătății publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Infracțiuni contra siguranței și integrității sistemelor și datelor informatice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VIII",
+      "denumire": "Infracțiuni care aduc atingere unor relații privind conviețuirea socială"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni contra ordinii și liniștii publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni contra familiei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Infracțiuni contra libertății religioase și respectului datorat persoanelor decedate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IX",
+      "denumire": "Infracțiuni electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul X",
+      "denumire": "Infracțiuni contra securității naționale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul XI",
+      "denumire": "Infracțiuni contra capacității de luptă a forțelor armate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni săvârșite de militari"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni săvârșite de militari sau de civili"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul XII",
+      "denumire": "Infracțiuni de genocid, contra umanității și de război"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Infracțiuni de genocid și contra umanității"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Infracțiuni de război"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul XIII",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

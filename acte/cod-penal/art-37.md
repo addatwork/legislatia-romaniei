@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: "Recalcularea pedepsei pentru infracțiunea continuată sau complexă"
+cale: ["Partea generală", "Titlul II", "Capitolul V"]
+---
+
+# Articolul 37 - Recalcularea pedepsei pentru infracțiunea continuată sau complexă
+
+Dacă cel condamnat definitiv pentru o infracțiune continuată sau complexă este judecat ulterior și pentru alte acțiuni sau inacțiuni care intră în conținutul aceleiași infracțiuni, ținându-se seama de infracțiunea săvârșită în întregul ei, se stabilește o pedeapsă corespunzătoare, care nu poate fi mai ușoară decât cea pronunțată anterior.

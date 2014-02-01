@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: "Pedeapsa în cazul participanților"
+cale: ["Partea generală", "Titlul II", "Capitolul VI"]
+---
+
+# Articolul 49 - Pedeapsa în cazul participanților
+
+Coautorul, instigatorul și complicele la o infracțiune săvârșită cu intenție se sancționează cu pedeapsa prevăzută de lege pentru autor. La stabilirea pedepsei se ține seama de contribuția fiecăruia la săvârșirea infracțiunii, precum și de dispozițiile art. 74.

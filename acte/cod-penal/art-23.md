@@ -1,0 +1,11 @@
+---
+articol: 23
+titlu: "Dispoziții generale"
+cale: ["Partea generală", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 23 - Dispoziții generale
+
+(1) Nu constituie infracțiune fapta prevăzută de legea penală, dacă a fost comisă în condițiile vreuneia dintre cauzele de neimputabilitate.
+
+(2) Efectul cauzelor de neimputabilitate nu se extinde asupra participanților, cu excepția cazului fortuit.

@@ -1,0 +1,11 @@
+---
+articol: 34
+titlu: "Desistarea și împiedicarea producerii rezultatului"
+cale: ["Partea generală", "Titlul II", "Capitolul IV"]
+---
+
+# Articolul 34 - Desistarea și împiedicarea producerii rezultatului
+
+(1) Nu se pedepsește autorul care, înainte de descoperirea faptei, s-a desistat ori a încunoștințat autoritățile de comiterea acesteia, astfel încât consumarea să poată fi împiedicată, sau a împiedicat el însuși consumarea infracțiunii.
+
+(2) Dacă actele îndeplinite până în momentul desistării sau împiedicării producerii rezultatului constituie o altă infracțiune, se aplică pedeapsa pentru această infracțiune.

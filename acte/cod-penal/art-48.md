@@ -1,0 +1,11 @@
+---
+articol: 48
+titlu: "Complicele"
+cale: ["Partea generală", "Titlul II", "Capitolul VI"]
+---
+
+# Articolul 48 - Complicele
+
+(1) Complice este persoana care, cu intenție, înlesnește sau ajută în orice mod la săvârșirea unei fapte prevăzute de legea penală.
+
+(2) Este de asemenea complice persoana care promite, înainte sau în timpul săvârșirii faptei, că va tăinui bunurile provenite din aceasta sau că va favoriza pe făptuitor, chiar dacă după săvârșirea faptei promisiunea nu este îndeplinită.

@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: "Iresponsabilitatea"
+cale: ["Partea generală", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 28 - Iresponsabilitatea
+
+Nu este imputabilă fapta prevăzută de legea penală săvârșită de persoana care, în momentul comiterii acesteia, nu putea să-și dea seama de acțiunile sau inacțiunile sale ori nu putea să le controleze, fie din cauza unei boli psihice, fie din alte cauze.

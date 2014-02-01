@@ -1,0 +1,11 @@
+---
+articol: 32
+titlu: "Tentativa"
+cale: ["Partea generală", "Titlul II", "Capitolul IV"]
+---
+
+# Articolul 32 - Tentativa
+
+(1) Tentativa constă în punerea în executare a intenției de a săvârși infracțiunea, executare care a fost însă întreruptă sau nu și-a produs efectul.
+
+(2) Nu există tentativă atunci când imposibilitatea de consumare a infracțiunii este consecința modului cum a fost concepută executarea.

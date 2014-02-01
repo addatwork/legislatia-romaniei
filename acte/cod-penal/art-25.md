@@ -1,0 +1,9 @@
+---
+articol: 25
+titlu: "Constrângerea morală"
+cale: ["Partea generală", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 25 - Constrângerea morală
+
+Nu este imputabilă fapta prevăzută de legea penală săvârșită din cauza unei constrângeri morale, exercitată prin amenințare cu un pericol grav pentru persoana făptuitorului ori a altuia și care nu putea fi înlăturat în alt mod.
