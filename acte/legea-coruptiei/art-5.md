@@ -6,10 +6,8 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 5
 
-(1) În înțelesul prezentei legi, sunt infracțiuni de corupție infracțiunile prevăzute la art. 254-257 din Codul penal, la art. 6^1 și 8^2 din prezenta lege, precum și infracțiunile prevăzute în legi speciale, ca modalități specifice ale infracțiunilor prevăzute la art. 254-257 din Codul penal, și la art. 6^1 și 8^2 din prezenta lege.
+(1) În înțelesul prezentei legi, sunt infracțiuni de corupție infracțiunile prevăzute la art. 289-292 din Codul penal, inclusiv atunci când acestea sunt comise de persoanele prevăzute la art. 308 din Codul penal.
 
 (2) În înțelesul prezentei legi, sunt infracțiuni asimilate infracțiunilor de corupție infracțiunile prevăzute la art. 10-13.
 
-(3) Prevederile prezentei legi sunt aplicabile și infracțiunilor menționate la art. 17, care sunt în legătură directa cu infracțiunile de corupție sau cu cele asimilate acestora.
-
-(4) Dispozițiile prezentei legi sunt aplicabile și infracțiunilor împotriva intereselor financiare ale Comunităților Europene prevăzute la art. 18^1-18^5, prin sancționarea cărora se asigura protecția fondurilor și a resurselor Comunităților Europene.
+(3) Dispozițiile prezentei legi sunt aplicabile și infracțiunilor împotriva intereselor financiare ale Uniunii Europene prevăzute la art. 18^1-18^5, prin sancționarea cărora se asigură protecția fondurilor și a resurselor Uniunii Europene.

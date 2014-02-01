@@ -1,15 +1,22 @@
 {
   "cod": "legea-coruptiei",
   "titlu": "Legea privind faptele de corupție (Legea nr. 78/2000)",
-  "in_vigoare_din": "2007-04-01",
+  "in_vigoare_din": "2014-02-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 219 din 18 mai 2000",
-  "act_modificator": {
-    "titlu": "Legea nr. 69/2007",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 215 din 29 martie 2007",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/80705"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/81128",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 187/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
+    },
+    {
+      "titlu": "Legea nr. 255/2013",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150812",
   "articole": 44,
   "cuprins": [
     {
@@ -46,6 +53,11 @@
       "nivel": 1,
       "eticheta": "Secțiunea a 4-a",
       "denumire": "Infracțiuni în legătură directa cu infracțiunile de corupție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4^1-a",
+      "denumire": "Infracțiuni împotriva intereselor financiare ale Uniunii Europene"
     },
     {
       "nivel": 1,

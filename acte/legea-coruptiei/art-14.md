@@ -6,4 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 14
 
-Dacă faptele prevăzute la art. 12 și 13 sunt săvârșite în condițiile art. 9, maximul pedepsei prevăzute de lege se majorează cu 3 ani.
+Abrogat.

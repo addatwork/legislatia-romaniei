@@ -12,4 +12,6 @@ cale: ["Capitolul IV", "Secțiunea a 2-a"]
 
 (3) Abrogat.
 
-(4) Neîndeplinirea cu rea-credința a obligațiilor prevăzute la art. 23 și 24 constituie infracțiuni și se pedepsesc potrivit art. 262 din Codul penal.
+(4) Neîndeplinirea cu rea-credință a obligațiilor prevăzute la art. 23 și 24 constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 5 ani, dacă fapta nu constituie o infracțiune mai gravă.
+
+(5) Dacă fapta prevăzută la alin. (4) a fost săvârșită din culpă, pedeapsa este închisoarea de la 3 luni la 2 ani sau amenda.

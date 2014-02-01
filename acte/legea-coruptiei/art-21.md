@@ -6,6 +6,4 @@ cale: ["Capitolul IV", "Secțiunea 1"]
 
 # Articolul 21
 
-(1) Infracțiunile prevăzute de prezenta lege ca infracțiuni de corupție sau ca infracțiuni asimilate acestora ori ca infracțiuni în legătură directă cu infracțiunile de corupție, dacă sunt flagrante, se urmăresc și se judecă potrivit dispozițiilor art. 465 și art. 467-479 din Codul de procedură penală.
-
-(2) Dacă infracțiunile prevăzute la alin. (1) nu sunt flagrante, urmărirea penală și judecata se efectuează potrivit procedurii de drept comun.
+Abrogat.

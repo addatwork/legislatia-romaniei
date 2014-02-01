@@ -6,4 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 8
 
-Constituie infracțiunile prevăzute la art. 254-257 din Codul penal, art. 6^1 și 8^2 din prezenta lege și faptele incriminate în aceste texte săvârșite de manageri, directori, administratori, cenzori sau alte persoane cu atribuții de control la societățile comerciale, companiile și societățile naționale, regiile autonome și la orice alți agenți economici.
+Abrogat.

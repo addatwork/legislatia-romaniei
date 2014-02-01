@@ -6,8 +6,12 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 7
 
-(1) Fapta de luare de mită, prevăzută la art. 254 din Codul penal, dacă a fost săvârșită de o persoană care, potrivit legii, are atribuții de constatare sau de sancționare a contravențiilor ori de constatare, urmărire sau judecare a infracțiunilor, se sancționează cu pedeapsa prevăzută la art. 254 alin. 2 din Codul penal privind săvârșirea infracțiunii de către un funcționar cu atribuții de control.
+Faptele de luare de mită sau trafic de influență săvârșite de o persoană care:
 
-(2) Fapta de dare de mită săvârșită față de una dintre persoanele prevăzute la alin. (1) sau față de un funcționar cu atribuții de control se sancționează cu pedeapsa prevăzută la art. 255 din Codul penal, al cărei maxim se majorează cu 2 ani.
+a) exercită o funcție de demnitate publică;
 
-(3) Dacă infracțiunile prevăzute la art. 256 și 257 din Codul penal, precum și infracțiunile prevăzute la art. 6^1 și 8^2 din prezenta lege au fost săvârșite de una dintre persoanele menționate la alin. (1) și (2), maximul special al pedepsei se majorează cu 2 ani.
+b) este judecător sau procuror;
+
+c) este organ de cercetare penală sau are atribuții de constatare ori de sancționare a contravențiilor;
+
+d) este una dintre persoanele prevăzute la art. 293 din Codul penal se sancționează cu pedeapsa prevăzută la art. 289 sau 291 din Codul penal, ale cărei limite se majorează cu o treime.

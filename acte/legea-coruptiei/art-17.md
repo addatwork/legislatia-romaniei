@@ -6,28 +6,4 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 # Articolul 17
 
-În înțelesul prezentei legi, următoarele infracțiuni sunt în legătură directa cu infracțiunile de corupție, cu infracțiunile asimilate acestora sau cu infracțiunile împotriva intereselor financiare ale Comunităților Europene:
-
-a) tăinuirea bunurilor provenite din săvârșirea unei infracțiuni prevăzute în secțiunile a 2-a și a 3-a, precum și favorizarea persoanelor care au comis o astfel de infracțiune;
-
-b) asocierea în vederea săvârșirii unei infracțiuni prevăzute în secțiunile a 2-a și a 3-a sau la lit. a) din prezentul articol;
-
-c) falsul și uzul de fals săvârșite în scopul de a ascunde comiterea uneia dintre infracțiunile prevăzute în secțiunile a 2-a și a 3-a sau săvârșite în realizarea scopului urmărit printr-o asemenea infracțiune;
-
-d) abuzul în serviciu contra intereselor publice, abuzul în serviciu contra intereselor persoanelor și abuzul în serviciu prin îngrădirea unor drepturi, săvârșite în realizarea scopului urmărit, printr-o infracțiune prevăzută în secțiunile a 2-a și a 3-a;
-
-d^1) șantajul, săvârșit în legătură cu infracțiunile prevăzute în secțiunile a 2-a și a 3-a;
-
-e) infracțiunile de spălare a banilor, prevăzute în Legea nr. 656/2002 pentru prevenirea și sancționarea spălării banilor, atunci când banii, bunurile sau alte valori provin din săvârșirea unei infracțiuni prevăzute în secțiunile a 2-a și a 3-a;
-
-f) contrabanda cu bunuri provenite din săvârșirea unei infracțiuni prevăzute în secțiunile a 2-a și a 3-a sau săvârșită în realizarea scopului urmărit printr-o asemenea infracțiune;
-
-g) infracțiunile prevăzute în Legea nr. 87/1994 pentru combaterea evaziunii fiscale, cu modificările ulterioare, săvârșite în legătură cu infracțiunile prevăzute în secțiunile a 2-a și a 3-a;
-
-h) infracțiunea de bancruta frauduloasă și celelalte infracțiuni prevăzute în Legea nr. 31/1990 privind societățile comerciale, republicată, cu modificările și completările ulterioare, săvârșite în legătură cu infracțiunile prevăzute în secțiunile a 2-a și a 3-a;
-
-i) traficul de droguri, traficul de substanțe toxice și nerespectarea regimului armelor de foc și al munițiilor, săvârșite în legătură cu o infracțiune prevăzută în secțiunile a 2-a și a 3-a;
-
-j) infracțiunile de trafic de persoane, prevăzute în Legea nr. 678/2001 privind prevenirea și combaterea traficului de persoane, săvârșite în legătură cu o infracțiune prevăzută în secțiunile a 2-a și a 3-a;
-
-k) infracțiunea prevăzută în Ordonanța de urgenta a Guvernului nr. 159/2001 pentru prevenirea și combaterea utilizării sistemului financiar-bancar în scopul finanțării de acte de terorism, aprobată prin Legea nr. 466/2002, săvârșită în legătură cu o infracțiune prevăzută în secțiunile a 2-a și a 3-a.
+Abrogat.
