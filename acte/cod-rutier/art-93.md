@@ -6,8 +6,4 @@ cale: ["Capitolul VI"]
 
 # Articolul 93
 
-(1) Îndeplinirea defectuoasă sau neîndeplinirea atribuțiilor de verificare tehnică ori inspecție tehnică periodică a autovehiculelor, remorcilor sau tramvaielor ori a celor referitoare la efectuarea unor reparații sau intervenții tehnice de către persoanele care au asemenea atribuții, dacă din cauza stării tehnice a vehiculului s-a produs un accident de circulație care a avut ca rezultat uciderea sau vătămarea integrității corporale ori a sănătății unei persoane, se pedepsește conform legii penale.
-
-(2) Repararea autovehiculelor, remorcilor, tramvaielor sau mopedelor având urme de avarii, fără documentele de constatare eliberate de poliția rutieră sau, după caz, de societățile din domeniul asigurărilor, se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
-
-(3) Abrogat.
+Abrogat.
