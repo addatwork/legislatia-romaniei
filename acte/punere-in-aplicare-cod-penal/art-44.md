@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 44
+
+Articolul 64 din Legea nr. 94/1992 privind organizarea și funcționarea Curții de Conturi, republicată în Monitorul Oficial al României, Partea I, nr. 282 din 29 aprilie 2009, cu modificările ulterioare, se modifică și va avea următorul cuprins: "Art. 64. - (1) Nerecuperarea prejudiciilor, ca urmare a nedispunerii și a neurmăririi de conducerea entității a măsurilor transmise de Curtea de Conturi, constituie infracțiune și se pedepsește cu închisoare de la 3 luni la un an sau cu amendă. (2) Dacă fapta prevăzută la alin. (1) a fost săvârșită din culpă, pedeapsa este amenda."

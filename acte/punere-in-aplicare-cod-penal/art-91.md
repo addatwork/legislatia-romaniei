@@ -1,0 +1,9 @@
+---
+articol: 91
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 91
+
+Alineatul (3) al articolului 20 din Legea nr. 257/2001 privind modul de acțiune împotriva aeronavelor care utilizează neautorizat spațiul aerian al României, republicată în Monitorul Oficial al României, Partea I, nr. 684 din 29 iulie 2005, se abrogă.

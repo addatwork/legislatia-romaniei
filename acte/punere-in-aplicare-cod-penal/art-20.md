@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 20
+
+Pedeapsa amenzii executabilă, aplicată pentru infracțiuni comise în timpul minorității în baza Codului penal din 1969 și neexecutată în tot sau în parte până la intrarea în vigoare a Codului penal, se înlocuiește cu măsura educativă a consemnării la sfârșit de săptămână, ținând seama și de partea care a fost executată din amendă.

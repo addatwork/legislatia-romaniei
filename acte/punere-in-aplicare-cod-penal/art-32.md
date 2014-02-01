@@ -1,0 +1,9 @@
+---
+articol: 32
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 32
+
+Articolul 48 din Legea nr. 26/1990 privind registrul comerțului, republicată în Monitorul Oficial al României, Partea I, nr. 49 din 4 februarie 1998, cu modificările și completările ulterioare, se abrogă.

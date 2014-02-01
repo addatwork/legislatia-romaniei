@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 27
+
+Decretul-lege nr. 15/1990 privind urmărirea, judecarea și pedepsirea unor infracțiuni de speculă, publicat în Monitorul Oficial al României, Partea I, nr. 7 din 12 ianuarie 1990, se abrogă.

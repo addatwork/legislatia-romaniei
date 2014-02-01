@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 8
+
+Dispozițiile art. 4 se aplică în mod corespunzător și pedepselor aplicate prin hotărâri care au rămas definitive anterior intrării în vigoare a prezentei legi, pentru fapte incriminate de actele normative prevăzute în titlul II.

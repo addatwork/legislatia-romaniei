@@ -1,0 +1,63 @@
+{
+  "cod": "punere-in-aplicare-cod-penal",
+  "titlu": "Punerea în aplicare a Codului penal (Legea nr. 187/2012)",
+  "in_vigoare_din": "2014-02-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/165236",
+  "articole": 250,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții privind aplicarea în timp a legii penale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Domeniul de reglementare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții generale privind aplicarea în timp a legii penale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții privind aplicarea și executarea sancțiunilor penale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții speciale privind regimul sancționator aplicabil minorilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Dispoziții privind modificarea și completarea unor acte normative care cuprind dispoziții penale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Dispoziții referitoare la Codul penal"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții interpretative"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții de modificare și completare a unor prevederi ale Codului penal"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

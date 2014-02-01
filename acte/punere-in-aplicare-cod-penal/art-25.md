@@ -1,0 +1,9 @@
+---
+articol: 25
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 25
+
+Articolul 11 din Decretul nr. 588/1973 privind valorificarea florilor de mină care nu conțin aur nativ, republicat în Buletinul Oficial nr. 195 din 8 decembrie 1973, cu modificările ulterioare, se abrogă.

@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 1
+
+Prezenta lege cuprinde dispozițiile privind punerea în aplicare a Legii nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare, denumită în continuare Codul penal, având ca principal obiect punerea de acord a legislației penale existente cu prevederile acestuia, precum și stabilirea regulilor pentru soluționarea conflictului de legi rezultând din intrarea în vigoare a Codului penal.

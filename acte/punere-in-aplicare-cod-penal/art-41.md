@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 41
+
+Articolul 43 din Legea contabilității nr. 82/1991, republicată în Monitorul Oficial al României, Partea I, nr. 454 din 18 iunie 2008, cu modificările și completările ulterioare, se abrogă.

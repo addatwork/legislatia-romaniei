@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 29
+
+Decretul-lege nr. 41/1990 privind asigurarea unui climat de ordine și legalitate, publicat în Monitorul Oficial al României, Partea I, nr. 16 din 27 ianuarie 1990, se abrogă.

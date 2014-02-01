@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 4
+
+Pedeapsa aplicată pentru o infracțiune printr-o hotărâre ce a rămas definitivă sub imperiul Codului penal din 1969, care nu depășește maximul special prevăzut de Codul penal, nu poate fi redusă în urma intrării în vigoare a acestei legi.
