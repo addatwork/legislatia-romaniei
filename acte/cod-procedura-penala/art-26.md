@@ -1,0 +1,17 @@
+---
+articol: 26
+titlu: "Disjungerea acțiunii civile"
+cale: ["Partea generală", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 26 - Disjungerea acțiunii civile
+
+(1) Instanța poate dispune disjungerea acțiunii civile, când soluționarea acesteia determină depășirea termenului rezonabil de soluționare a acțiunii penale. Soluționarea acțiunii civile rămâne în competența instanței penale.
+
+(2) Disjungerea se dispune de către instanță din oficiu ori la cererea procurorului sau a părților.
+
+(3) Probele administrate până la disjungere vor fi folosite la soluționarea acțiunii civile disjunse.
+
+(4) Abrogat.
+
+(5) Încheierea prin care se disjunge acțiunea civilă este definitivă.

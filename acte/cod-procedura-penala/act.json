@@ -1,0 +1,636 @@
+{
+  "cod": "cod-procedura-penala",
+  "titlu": "Codul de procedură penală (Legea nr. 135/2010)",
+  "in_vigoare_din": "2014-02-01",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 486 din 15 iulie 2010",
+  "act_modificator": {
+    "titlu": "Legea nr. 255/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150783",
+  "articole": 622,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Partea generală",
+      "denumire": ""
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Principiile și limitele aplicării legii procesuale penale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Acțiunea penală și acțiunea civilă în procesul penal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Acțiunea penală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Acțiunea civilă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Participanții în procesul penal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Competența organelor judiciare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Competența funcțională, după materie și după calitatea persoanei a instanțelor judecătorești"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Competența teritorială a instanțelor judecătorești"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dispoziții speciale privind competența instanțelor judecătorești"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Competența judecătorului de drepturi și libertăți și a judecătorului de cameră preliminară"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Organele de urmărire penală și competența acestora"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Incompatibilitatea și strămutarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Subiecții procesuali principali și drepturile acestora"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Inculpatul și drepturile acestuia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Partea civilă și drepturile acesteia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Partea responsabilă civilmente și drepturile acesteia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Avocatul. Asistența juridică și reprezentarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Probele, mijloacele de probă și procedeele probatorii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Audierea persoanelor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale în materia audierii persoanelor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Audierea suspectului sau a inculpatului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Audierea persoanei vătămate, a părții civile și a părții responsabile civilmente"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Audierea martorilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Protecția martorilor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§1",
+      "denumire": "Protecția martorilor amenințați"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§2",
+      "denumire": "Protecția martorilor vulnerabili"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Confruntarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Identificarea persoanelor și a obiectelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Metode speciale de supraveghere sau cercetare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Conservarea datelor informatice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Percheziția și ridicarea de obiecte și înscrisuri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Percheziția domiciliară"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Alte forme de percheziție"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Ridicarea de obiecte și înscrisuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Expertiza și constatarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Cercetarea locului faptei și reconstituirea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IX",
+      "denumire": "Fotografierea și luarea amprentelor suspectului, inculpatului sau ale altor persoane"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul X",
+      "denumire": "Mijloace materiale de probă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul XI",
+      "denumire": "Înscrisurile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Măsurile preventive și alte măsuri procesuale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Măsurile preventive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reținerea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Controlul judiciar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Controlul judiciar pe cauțiune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Arestul la domiciliu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Arestarea preventivă"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Încetarea de drept, revocarea și înlocuirea măsurilor preventive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Dispoziții speciale privind măsurile preventive aplicate minorilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Aplicarea provizorie a măsurilor de siguranță cu caracter medical"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Obligarea provizorie la tratament medical"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Internarea medicală provizorie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Măsurile asigurătorii, restituirea lucrurilor și restabilirea situației anterioare săvârșirii infracțiunii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Acte procesuale și procedurale comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Citarea, comunicarea actelor procedurale și mandatul de aducere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Termenele"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Cheltuielile judiciare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Modificarea actelor procedurale, îndreptarea erorilor materiale și înlăturarea unor omisiuni vădite"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Nulitățile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Amenda judiciară"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea specială",
+      "denumire": ""
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Urmărirea penală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Sesizarea organelor de urmărire penală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reglementări generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Plângerea prealabilă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Conducerea și supravegherea activității organelor de cercetare penală de către procuror"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Efectuarea urmăririi penale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Desfășurarea urmăririi penale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Suspendarea urmăririi penale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Clasarea și renunțarea la urmărirea penală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Terminarea urmăririi penale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dispoziții privind efectuarea urmăririi penale de către procuror"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Rezolvarea cauzelor și sesizarea instanței"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Reluarea urmăririi penale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Plângerea împotriva măsurilor și actelor de urmărire penală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Camera preliminară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Judecata"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Judecata în primă instanță"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Desfășurarea judecării cauzelor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Deliberarea și hotărârea instanței"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Apelul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Căile extraordinare de atac"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contestația în anulare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Recursul în casație"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Revizuirea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Redeschiderea procesului penal în cazul judecării în lipsa persoanei condamnate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dispoziții privind asigurarea unei practici judiciare unitare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Recursul în interesul legii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Sesizarea Înaltei Curți de Casație și Justiție în vederea pronunțării unei hotărâri prealabile pentru dezlegarea unor chestiuni de drept"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Proceduri speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Acordul de recunoaștere a vinovăției"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I^1",
+      "denumire": "Contestația privind durata procesului penal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Procedura privind tragerea la răspundere penală a persoanei juridice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Procedura în cauzele cu infractori minori"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Procedura dării în urmărire"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Procedura reabilitării"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Procedura reparării pagubei materiale sau a daunei morale în caz de eroare judiciară sau în caz de privare nelegală de libertate ori în alte cazuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Procedura în caz de dispariție a dosarelor judiciare și a înscrisurilor judiciare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Procedura privind cooperarea judiciară internațională și punerea în aplicare a tratatelor internaționale în materie penală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Recunoașterea unor acte judiciare străine"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IX",
+      "denumire": "Procedura de confiscare sau desființare a unui înscris în cazul clasării"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Executarea hotărârilor penale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Punerea în executare a hotărârilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Punerea în executare a pedepselor principale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Punerea în executare a pedepselor complementare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Punerea în executare a măsurilor de siguranță"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Punerea în executare a altor dispoziții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Punerea în executare a amenzii judiciare și a cheltuielilor judiciare avansate de stat"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Punerea în executare a dispozițiilor civile din hotărâre"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Alte dispoziții privind executarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Condamnarea în cazul anulării sau revocării renunțării la amânarea pedepsei sau a amânării aplicării pedepsei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1^1",
+      "denumire": "Schimbări în executarea unor hotărâri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Amânarea executării pedepsei închisorii sau a detențiunii pe viață"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Întreruperea executării pedepsei închisorii sau a detențiunii pe viață"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Înlăturarea sau modificarea pedepsei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

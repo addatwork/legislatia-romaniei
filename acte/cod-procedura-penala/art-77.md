@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: "Suspectul"
+cale: ["Partea generală", "Titlul III", "Capitolul III"]
+---
+
+# Articolul 77 - Suspectul
+
+Persoana cu privire la care, din datele și probele existente în cauză, rezultă bănuiala rezonabilă că a săvârșit o faptă prevăzută de legea penală se numește suspect.

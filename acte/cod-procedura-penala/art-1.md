@@ -1,0 +1,11 @@
+---
+articol: 1
+titlu: "Normele de procedură penală și scopul acestora"
+cale: ["Partea generală", "Titlul I"]
+---
+
+# Articolul 1 - Normele de procedură penală și scopul acestora
+
+(1) Normele de procedură penală reglementează desfășurarea procesului penal și a altor proceduri judiciare în legătură cu o cauză penală.
+
+(2) Normele de procedură penală urmăresc asigurarea exercitării eficiente a atribuțiilor organelor judiciare cu garantarea drepturilor părților și ale celorlalți participanți în procesul penal astfel încât să fie respectate prevederile Constituției, ale tratatelor constitutive ale Uniunii Europene, ale celorlalte reglementări ale Uniunii Europene în materie procesual penală, precum și ale pactelor și tratatelor privitoare la drepturile fundamentale ale omului la care România este parte.

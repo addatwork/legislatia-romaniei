@@ -1,0 +1,13 @@
+---
+articol: 45
+titlu: "Procedura de reunire a cauzelor"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 45 - Procedura de reunire a cauzelor
+
+(1) Reunirea cauzelor se poate dispune la cererea procurorului sau a părților și din oficiu de către instanța competentă.
+
+(2) Cauzele se pot reuni dacă ele se află în fața primei instanțe, chiar după desființarea sau casarea hotărârii, sau în fața instanței de apel.
+
+(3) Instanța se pronunță prin încheiere care poate fi atacată numai odată cu fondul.

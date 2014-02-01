@@ -1,0 +1,13 @@
+---
+articol: 85
+titlu: "Drepturile părții civile"
+cale: ["Partea generală", "Titlul III", "Capitolul V"]
+---
+
+# Articolul 85 - Drepturile părții civile
+
+(1) În cursul procesului penal, partea civilă are drepturile prevăzute la art. 81.
+
+(2) Calitatea de parte civilă a persoanei care a suferit o vătămare prin infracțiune nu înlătură dreptul acestei persoane de a participa în calitate de persoană vătămată în aceeași cauză.
+
+(3) Dispozițiile art. 80 se aplică în mod corespunzător în cazul în care există un număr foarte mare de părți civile.

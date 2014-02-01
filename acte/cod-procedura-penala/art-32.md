@@ -1,0 +1,11 @@
+---
+articol: 32
+titlu: "Părțile"
+cale: ["Partea generală", "Titlul III", "Capitolul I"]
+---
+
+# Articolul 32 - Părțile
+
+(1) Părțile sunt subiecții procesuali care exercită sau împotriva cărora se exercită o acțiune judiciară.
+
+(2) Părțile din procesul penal sunt inculpatul, partea civilă și partea responsabilă civilmente.

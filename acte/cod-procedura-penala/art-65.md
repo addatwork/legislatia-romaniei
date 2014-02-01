@@ -1,0 +1,15 @@
+---
+articol: 65
+titlu: "Incompatibilitatea procurorului, a organului de cercetare penală, a magistratului-asistent și a grefierului"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 65 - Incompatibilitatea procurorului, a organului de cercetare penală, a magistratului-asistent și a grefierului
+
+(1) Dispozițiile art. 64 alin. (1) lit. a)-d) și f) se aplică procurorului și organului de cercetare penală.
+
+(2) Dispozițiile art. 64 alin. (1) se aplică magistratului-asistent și grefierului.
+
+(3) Dispozițiile art. 64 alin. (2) se aplică procurorului și magistratului-asistent sau, după caz, grefierului, când cauza de incompatibilitate există între ei sau între vreunul dintre ei și judecătorul de drepturi și libertăți, judecătorul de cameră preliminară sau unul dintre membrii completului de judecată.
+
+(4) Procurorul care a participat ca judecător într-o cauză nu poate, în aceeași cauză, să exercite funcția de urmărire penală sau să pună concluzii la judecarea acelei cauze în primă instanță și în căile de atac.

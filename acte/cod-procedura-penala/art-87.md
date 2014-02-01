@@ -1,0 +1,11 @@
+---
+articol: 87
+titlu: "Drepturile părții responsabile civilmente"
+cale: ["Partea generală", "Titlul III", "Capitolul VI"]
+---
+
+# Articolul 87 - Drepturile părții responsabile civilmente
+
+(1) În cursul procesului penal, partea responsabilă civilmente are drepturile prevăzute la art. 81.
+
+(2) Drepturile părții responsabile civilmente se exercită în limitele și în scopul soluționării acțiunii civile.

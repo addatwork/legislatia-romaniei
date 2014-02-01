@@ -1,0 +1,11 @@
+---
+articol: 33
+titlu: "Subiecții procesuali principali"
+cale: ["Partea generală", "Titlul III", "Capitolul I"]
+---
+
+# Articolul 33 - Subiecții procesuali principali
+
+(1) Subiecții procesuali principali sunt suspectul și persoana vătămată.
+
+(2) Subiecții procesuali principali au aceleași drepturi și obligații ca și părțile, cu excepția celor pe care legea le acordă numai acestora.

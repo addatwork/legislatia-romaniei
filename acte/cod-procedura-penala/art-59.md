@@ -1,0 +1,11 @@
+---
+articol: 59
+titlu: "Extinderea competenței teritoriale"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 5-a"]
+---
+
+# Articolul 59 - Extinderea competenței teritoriale
+
+(1) Când anumite acte de urmărire penală trebuie să fie efectuate în afara razei teritoriale în care se face urmărirea, procurorul sau, după caz, organul de cercetare penală poate să le efectueze el însuși ori procurorul poate dispune efectuarea lor prin comisie rogatorie sau prin delegare.
+
+(2) În cuprinsul aceleiași localități, procurorul sau organul de cercetare penală, după caz, efectuează toate actele de urmărire, chiar dacă unele dintre acestea trebuie îndeplinite în afara razei sale teritoriale.

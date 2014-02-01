@@ -1,0 +1,19 @@
+---
+articol: 30
+titlu: "Organele judiciare"
+cale: ["Partea generală", "Titlul III", "Capitolul I"]
+---
+
+# Articolul 30 - Organele judiciare
+
+Organele specializate ale statului care realizează activitatea judiciară sunt:
+
+a) organele de cercetare penală;
+
+b) procurorul;
+
+c) judecătorul de drepturi și libertăți;
+
+d) judecătorul de cameră preliminară;
+
+e) instanțele judecătorești.

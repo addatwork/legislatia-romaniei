@@ -1,0 +1,19 @@
+---
+articol: 74
+titlu: "Soluționarea cererii"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 74 - Soluționarea cererii
+
+(1) Înalta Curte de Casație și Justiție sau curtea de apel competentă soluționează cererea de strămutare prin sentință.
+
+(2) În cazul în care găsește cererea întemeiată, Înalta Curte de Casație și Justiție dispune strămutarea judecării cauzei la o curte de apel învecinată curții de la care se solicită strămutarea, iar curtea de apel dispune strămutarea judecării cauzei la una dintre instanțele de același grad cu instanța de la care se solicită strămutarea din circumscripția sa.
+
+(3) Înalta Curte de Casație și Justiție sau curtea de apel competentă hotărăște în ce măsură se mențin actele îndeplinite în fața instanței de la care s-a strămutat cauza.
+
+(4) Instanța de la care a fost strămutată cauza, precum și instanța la care s-a strămutat cauza vor fi înștiințate de îndată despre admiterea cererii de strămutare.
+
+(5) Dacă instanța de la care a fost strămutată cauza a procedat între timp la judecarea cauzei, hotărârea pronunțată este desființată prin efectul admiterii cererii de strămutare.
+
+(6) Sentința prevăzută la alin. (1) nu este supusă niciunei căi de atac.

@@ -1,0 +1,17 @@
+---
+articol: 98
+titlu: "Obiectul probațiunii"
+cale: ["Partea generală", "Titlul IV", "Capitolul I"]
+---
+
+# Articolul 98 - Obiectul probațiunii
+
+Constituie obiect al probei:
+
+a) existența infracțiunii și săvârșirea ei de către inculpat;
+
+b) faptele privitoare la răspunderea civilă, atunci când există parte civilă;
+
+c) faptele și împrejurările de fapt de care depinde aplicarea legii;
+
+d) orice împrejurare necesară pentru justa soluționare a cauzei.

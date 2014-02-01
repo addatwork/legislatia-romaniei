@@ -1,0 +1,11 @@
+---
+articol: 46
+titlu: "Disjungerea cauzelor"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 46 - Disjungerea cauzelor
+
+(1) Pentru motive temeinice privind mai buna desfășurare a judecății, instanța poate dispune disjungerea acesteia cu privire la unii dintre inculpați sau la unele dintre infracțiuni.
+
+(2) Disjungerea cauzei se dispune de instanță, prin încheiere, din oficiu sau la cererea procurorului ori a părților.

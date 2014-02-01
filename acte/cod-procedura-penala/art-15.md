@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: "Condițiile de punere în mișcare sau de exercitare a acțiunii penale"
+cale: ["Partea generală", "Titlul II", "Capitolul I"]
+---
+
+# Articolul 15 - Condițiile de punere în mișcare sau de exercitare a acțiunii penale
+
+Acțiunea penală se pune în mișcare și se exercită când există probe din care rezultă presupunerea rezonabilă că o persoană a săvârșit o infracțiune și nu există cazuri care împiedică punerea în mișcare sau exercitarea acesteia.

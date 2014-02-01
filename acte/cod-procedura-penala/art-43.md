@@ -1,0 +1,19 @@
+---
+articol: 43
+titlu: "Reunirea cauzelor"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 43 - Reunirea cauzelor
+
+(1) Instanța dispune reunirea cauzelor în cazul infracțiunii continuate, al concursului formal de infracțiuni sau în orice alte cazuri când două sau mai multe acte materiale alcătuiesc o singură infracțiune.
+
+(2) Instanța poate dispune reunirea cauzelor, dacă prin aceasta nu se întârzie judecata, în următoarele situații:
+
+a) când două sau mai multe infracțiuni au fost săvârșite de aceeași persoană;
+
+b) când la săvârșirea unei infracțiuni au participat două sau mai multe persoane;
+
+c) când între două sau mai multe infracțiuni există legătură și reunirea cauzelor se impune pentru buna înfăptuire a justiției.
+
+(3) Dispozițiile alin. (1) și (2) sunt aplicabile și în cazurile în care în fața aceleiași instanțe sunt mai multe cauze cu același obiect.

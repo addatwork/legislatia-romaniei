@@ -1,0 +1,25 @@
+---
+articol: 97
+titlu: "Proba și mijloacele de probă"
+cale: ["Partea generală", "Titlul IV", "Capitolul I"]
+---
+
+# Articolul 97 - Proba și mijloacele de probă
+
+(1) Constituie probă orice element de fapt care servește la constatarea existenței sau inexistenței unei infracțiuni, la identificarea persoanei care a săvârșit-o și la cunoașterea împrejurărilor necesare pentru justa soluționare a cauzei și care contribuie la aflarea adevărului în procesul penal.
+
+(2) Proba se obține în procesul penal prin următoarele mijloace:
+
+a) declarațiile suspectului sau ale inculpatului;
+
+b) declarațiile persoanei vătămate;
+
+c) declarațiile părții civile sau ale părții responsabile civilmente;
+
+d) declarațiile martorilor;
+
+e) înscrisuri, rapoarte de expertiză sau constatare, procese-verbale, fotografii, mijloace materiale de probă;
+
+f) orice alt mijloc de probă care nu este interzis prin lege.
+
+(3) Procedeul probatoriu este modalitatea legală de obținere a mijlocului de probă.

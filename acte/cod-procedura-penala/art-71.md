@@ -1,0 +1,9 @@
+---
+articol: 71
+titlu: "Temeiul strămutării"
+cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 71 - Temeiul strămutării
+
+Înalta Curte de Casație și Justiție strămută judecarea unei cauze de la curtea de apel competentă la o altă curte de apel, iar curtea de apel strămută judecarea unei cauze de la un tribunal sau, după caz, de la o judecătorie din circumscripția sa la o altă instanță de același grad din circumscripția sa, atunci când există o suspiciune rezonabilă că imparțialitatea judecătorilor instanței este afectată datorită împrejurărilor cauzei, calității părților ori atunci când există pericol de tulburare a ordinii publice. Strămutarea judecării unei cauze de la o instanță militară competentă la o altă instanță militară de același grad se dispune de curtea militară de apel, prevederile prezentei secțiuni privind strămutarea judecării cauzei de către curtea de apel competentă fiind aplicabile.
