@@ -6,6 +6,6 @@ cale: ["Capitolul II"]
 
 # Articolul 7
 
-(1) Constituie infracțiune și se pedepsește cu închisoare de la 2 ani la 7 ani și interzicerea unor drepturi deținerea sau punerea în circulație, fără drept, a timbrelor, banderolelor sau formularelor tipizate, utilizate în domeniul fiscal, cu regim special.
+(1) Constituie infracțiune și se pedepsește cu închisoare de la un an la 5 ani și interzicerea unor drepturi deținerea sau punerea în circulație, fără drept, a timbrelor, banderolelor ori formularelor tipizate, utilizate în domeniul fiscal, cu regim special.
 
-(2) Constituie infracțiune și se pedepsește cu închisoare de la 3 ani la 12 ani și interzicerea unor drepturi tipărirea, deținerea sau punerea în circulație, cu știință, de timbre, banderole sau formulare tipizate, utilizate în domeniul fiscal, cu regim special, falsificate.
+(2) Constituie infracțiune și se pedepsește cu închisoare de la 2 la 7 ani și interzicerea unor drepturi tipărirea, folosirea, deținerea sau punerea în circulație, cu știință, de timbre, banderole ori formulare tipizate, utilizate în domeniul fiscal, cu regim special, falsificate.
