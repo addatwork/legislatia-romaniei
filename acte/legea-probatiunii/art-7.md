@@ -1,0 +1,11 @@
+---
+articol: 7
+titlu: "Respectarea demnității umane"
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 7 - Respectarea demnității umane
+
+(1) Pedepsele, măsurile educative și celelalte măsuri prevăzute la art. 1, dispuse de organele judiciare în cursul procesului penal, neprivative de libertate, se execută în condiții care să asigure respectarea demnității umane.
+
+(2) Executarea pedepselor și a măsurilor prevăzute la alin. (1) nu poate implica aplicarea unor tratamente inumane sau degradante.

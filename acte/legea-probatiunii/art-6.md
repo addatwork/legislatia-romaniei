@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: "Respectarea drepturilor și libertăților fundamentale"
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 6 - Respectarea drepturilor și libertăților fundamentale
+
+Pedepsele, măsurile educative și celelalte măsuri prevăzute la art. 1 dispuse de organele judiciare în cursul procesului penal, neprivative de libertate, sunt puse în executare în condiții care să asigure respectarea drepturilor și a libertăților fundamentale, cu limitările inerente naturii și conținutului acestor pedepse și măsuri.

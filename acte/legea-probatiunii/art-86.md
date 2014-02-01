@@ -1,0 +1,11 @@
+---
+articol: 86
+titlu: "Nerespectarea măsurilor preventive luate față de persoana juridică"
+cale: ["Titlul VII", "Capitolul II"]
+---
+
+# Articolul 86 - Nerespectarea măsurilor preventive luate față de persoana juridică
+
+(1) Efectuarea de către persoana juridică a unor operațiuni cu încălcarea măsurii preventive dispuse atrage nulitatea absolută a actelor juridice încheiate.
+
+(2) Nerespectarea măsurilor preventive luate față de persoana juridică atrage și nerestituirea cauțiunii stabilite potrivit art. 493 alin. (2) din Legea nr. 135/2010.

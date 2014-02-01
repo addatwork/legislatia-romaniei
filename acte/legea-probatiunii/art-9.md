@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: "Respectarea confidențialității și a datelor cu caracter personal"
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 9 - Respectarea confidențialității și a datelor cu caracter personal
+
+Persoanele fizice și juridice implicate în executarea pedepselor, a măsurilor educative și a celorlalte măsuri prevăzute la art. 1 sunt obligate la respectarea confidențialității și a regulilor de protecție a datelor cu caracter personal, prevăzute de reglementările în materie.

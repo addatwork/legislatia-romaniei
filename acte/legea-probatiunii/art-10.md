@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: "Interzicerea discriminării"
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 10 - Interzicerea discriminării
+
+În timpul executării pedepselor, măsurilor educative și a celorlalte măsuri prevăzute la art. 1 dispuse de organele judiciare în cursul procesului penal, neprivative de libertate, este interzisă orice formă de discriminare pe temei de rasă, naționalitate, etnie, limbă, religie, gen, orientare sexuală, opinie ori apartenență politică, avere, origine socială, vârstă, dizabilitate, boală cronică necontagioasă sau infecție HIV/SIDA ori pentru alte împrejurări de același fel.

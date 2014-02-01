@@ -1,0 +1,13 @@
+---
+articol: 14
+titlu: "Judecătorul delegat cu executarea"
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 14 - Judecătorul delegat cu executarea
+
+(1) Instanța de executare deleagă anual unul sau mai mulți dintre judecătorii acesteia pentru coordonarea activităților privind punerea în executare a hotărârilor judecătorești.
+
+(2) Judecătorul delegat cu executarea unei pedepse sau măsuri neprivative de libertate rămâne, de regulă, același pe toată perioada executării.
+
+(3) Activitatea specifică procesului de supraveghere efectuată de către serviciul de probațiune sau de către celelalte autorități responsabile de punerea în executare a pedepselor, măsurilor educative sau a altor măsuri prevăzute la art. 1 și de către instituțiile din comunitate se desfășoară sub îndrumarea și controlul judecătorului delegat cu executarea.

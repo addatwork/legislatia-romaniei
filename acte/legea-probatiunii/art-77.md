@@ -1,0 +1,11 @@
+---
+articol: 77
+titlu: "Executarea măsurilor de siguranță cu caracter medical"
+cale: ["Titlul V"]
+---
+
+# Articolul 77 - Executarea măsurilor de siguranță cu caracter medical
+
+(1) Executarea măsurii de siguranță a obligării la tratament medical sau a internării medicale se execută potrivit dispozițiilor art. 566-571 din Legea nr. 135/2010.
+
+(2) Costurile tratamentului medical sunt acoperite de la bugetul de stat.
