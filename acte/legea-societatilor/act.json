@@ -1,15 +1,22 @@
 {
   "cod": "legea-societatilor",
   "titlu": "Legea societăților (Legea nr. 31/1990)",
-  "in_vigoare_din": "2013-02-15",
+  "in_vigoare_din": "2014-02-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
-  "act_modificator": {
-    "titlu": "Legea nr. 76/2012",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 365 din 30 mai 2012",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/138484"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/141163",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 187/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
+    },
+    {
+      "titlu": "Legea nr. 255/2013",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/143107",
   "articole": 396,
   "cuprins": [
     {
