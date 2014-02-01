@@ -12,4 +12,4 @@ cale: ["Capitolul III"]
 
 (2^1) Dispozițiile Codului de procedură civilă privind executarea silită rămân aplicabile.
 
-(3) Neexecutarea din motive imputabile sau nerespectarea hotărârilor judecătorești definitive și irevocabile pronunțate de instanța de contencios administrativ, în termen de 30 de zile de la data aplicării amenzii prevăzute la alin. (2), constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 3 ani sau cu amendă de la 2.500 lei la 10.000 lei.
+(3) Abrogat.
