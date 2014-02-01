@@ -14,6 +14,8 @@ b) în cazul în care angajatorul a formulat plângere penală împotriva salari
 
 c) în cazul întreruperii sau reducerii temporare a activității, fără încetarea raportului de muncă, pentru motive economice, tehnologice, structurale sau similare;
 
+c^1) în cazul în care împotriva salariatului s-a luat, în condițiile Codului de procedură penală, măsura controlului judiciar ori a controlului judiciar pe cauțiune, dacă în sarcina acestuia au fost stabilite obligații care împiedică executarea contractului de muncă, precum și în cazul în care salariatul este arestat la domiciliu, iar conținutul măsurii împiedică executarea contractului de muncă;
+
 d) pe durata detașării;
 
 e) pe durata suspendării de către autoritățile competente a avizelor, autorizațiilor sau atestărilor necesare pentru exercitarea profesiilor.
