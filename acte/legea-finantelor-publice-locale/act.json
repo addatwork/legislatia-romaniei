@@ -1,15 +1,22 @@
 {
   "cod": "legea-finantelor-publice-locale",
   "titlu": "Legea finanțelor publice locale (Legea nr. 273/2006)",
-  "in_vigoare_din": "2013-11-15",
+  "in_vigoare_din": "2014-02-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 618 din 18 iulie 2006",
-  "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 103/2013",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 703 din 15 noiembrie 2013",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/152643"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/148428",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 187/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 47/2012",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 635 din 6 septembrie 2012",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/141063"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/152913",
   "articole": 90,
   "anexe": 2,
   "cuprins": [

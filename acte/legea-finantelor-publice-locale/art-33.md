@@ -100,6 +100,8 @@ e) sumele rămase nerepartizate în prima etapă se repartizează la toate unit�
 
 Ivm.j Nr.loc.l
 
+- ------- x ---------
+
 Ivm.l Nr.loc.j
 
 Sr.e2 = ------------------------------- x Sr.j.e2, n Ivm.j Nr.loc.l

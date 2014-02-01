@@ -6,12 +6,10 @@ cale: ["Capitolul VIII"]
 
 # Articolul 77 - Infracțiuni și pedepse
 
-(1) Constituie infracțiuni următoarele fapte:
+Constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă:
 
 a) angajarea, ordonanțarea și efectuarea de plăți peste limitele maxime ale sumelor aprobate la partea de cheltuieli, prin bugetele prevăzute la art. 1 alin. (2);
 
 b) angajarea cheltuielilor din bugetele prevăzute la art. 1 alin. (2) peste limita creditelor bugetare aprobate;
 
-e) exercitarea oricăror atribuții cu implicații financiare pe toată perioada gestionării situației de insolvență, conform prevederilor art. 75 alin. (11)-(13), de către ordonatorul principal de credite sau de către autoritatea deliberativa a unității administrativ-teritoriale aflate în procedura de insolvență.
-
-(2) Infracțiunile prevăzute la alin. (1) lit. a) se pedepsesc cu închisoare de la o lună la 3 luni sau cu amendă de la 5.000 lei la 10.000 lei, iar infracțiunile prevăzute la alin. (1) lit. b) și e) se pedepsesc cu închisoare de la un an la 3 ani sau cu amendă de la 10.000 lei la 25.000 lei.
+c) exercitarea oricăror atribuții cu implicații financiare pe toată perioada gestionării situației de insolvență, conform prevederilor art. 75 alin. (11)-(13), de către ordonatorul principal de credite sau de către autoritatea deliberativă a unității administrativ-teritoriale aflate în procedură de insolvență.
