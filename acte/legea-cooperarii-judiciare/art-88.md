@@ -26,17 +26,17 @@ d) atunci când arestarea și predarea se solicită:
 
 (3) Mandatul european de arestare este emis:
 
-a) în faza de urmărire penală, de către instanța care a emis mandatul de arestare preventivă, din oficiu sau la sesizarea procurorului care efectuează sau supraveghează urmărirea penală a persoanei solicitate;
+a) în faza de urmărire penală, de către judecătorul de drepturi și libertăți desemnat de președintele instanței căreia i-ar reveni competența să judece cauza în fond, din oficiu sau la sesizarea procurorului care efectuează sau supraveghează urmărirea penală a persoanei solicitate;
 
-b) în faza de judecată, de către instanța pe rolul căreia se află cauza spre soluționare, din oficiu sau la sesizarea procurorului ori a organului la care se află spre executare mandatul de arestare preventivă sau hotărârea prin care s-a luat măsura privativă de libertate;
+b) în faza de judecată, de către judecătorul desemnat de președintele primei instanțe, din oficiu sau la sesizarea procurorului ori a organului la care se află spre executare mandatul de arestare preventivă sau hotărârea prin care s-a luat măsura privativă de libertate;
 
-c) în faza de executare, de către instanța de executare, din oficiu sau la sesizarea procurorului ori a organului la care se află spre executare mandatul de executare a pedepsei detențiunii pe viață sau a închisorii sau hotărârea prin care s-a luat măsura privativă de libertate.
+c) în faza de executare, de către judecătorul desemnat de președintele instanței de executare, din oficiu sau la sesizarea procurorului ori a organului la care se află spre executare mandatul de executare a pedepsei detențiunii pe viață sau a închisorii sau hotărârea prin care s-a luat măsura privativă de libertate.
 
-(4) Instanța verifică îndeplinirea condițiilor prevăzute la alin. (1) și procedează, după caz, astfel:
+(4) Judecătorul competent verifică îndeplinirea condițiilor prevăzute la alin. (1) și procedează, dup caz, astfel:
 
-a) emite mandatul european de arestare și supraveghează luarea măsurilor pentru traducerea și transmiterea acestuia, potrivit dispozițiilor art. 86 alin. (3), art. 89 și 90;
+a) emite mandatul european de arestare și supraveghează luarea măsurilor pentru transmiterea acestuia, potrivit dispozițiilor art. 86 alin. (3), art. 89 și 90;
 
-b) constată, prin încheiere motivată, că nu sunt îndeplinite condițiile prevăzute la alin. (1) pentru a emite un mandat european de arestare. Încheierea poate fi atacată cu recurs de procuror, în termen de 3 zile de la comunicare. Recursul se judecă de instanța superioară, în termen de 3 zile de la înregistrarea cauzei, în camera de consiliu, fără citarea părților, cu participarea procurorului. În caz de admitere a recursului, prima instanță este obligată să emită un mandat european de arestare.
+b) constată, prin încheiere motivată, că nu sunt îndeplinite condițiile prevăzute la alin. (1) pentru a emite un mandat european de arestare. Încheierea poate fi atacată cu contestație de procuror, în termen de 3 zile de la comunicare. Contestația se judecă de instanța superioară, în termen de 3 zile de la înregistrarea cauzei, în camera de consiliu, fără citarea părților, cu participarea procurorului. În caz de admitere a contestației, judecătorul de drepturi și libertăți sesizat inițial este obligat să emită un mandat european de arestare.
 
 (5) În cazul prevăzut la alin. (4) lit. a), instanța emitentă informează procurorul care efectuează sau supraveghează urmărirea penală ori instanța pe rolul căreia se află cauza spre soluționare despre emiterea mandatului european de arestare, iar în cazurile prevăzute la alin. (4) lit. b) comunică încheierea procurorului competent.
 

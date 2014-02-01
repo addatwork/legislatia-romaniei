@@ -30,7 +30,7 @@ f) când mandatul european cuprinde infracțiuni care au fost comise în afara t
 
 g) când, conform legislației române, răspunderea pentru infracțiunea pe care se întemeiază mandatul european de arestare ori executarea pedepsei aplicate s-au prescris, dacă faptele ar fi fost de competența autorităților române;
 
-h) când o autoritate judiciară română a decis fie să nu înceapă urmărirea penală, fie încetarea urmăririi penale, scoaterea de sub urmărire penală sau clasarea pentru infracțiunea pe care se întemeiază mandatul european de arestare, sau a pronunțat, față de persoana solicitată, o hotărâre definitivă, cu privire la aceleași fapte, care împiedică viitoare proceduri.
+h) când o autoritate judiciară română a decis fie renunțarea la urmărirea penală, fie clasarea pentru infracțiunea pe care se întemeiază mandatul european de arestare sau a pronunțat, față de persoana solicitată, o hotărâre definitivă, cu privire la aceleași fapte, care împiedică viitoare proceduri;
 
 i) când persoana condamnată nu a fost prezentă personal la judecată, în afară de cazul în care autoritatea judiciară emitentă informează că, în conformitate cu legislația statului emitent:
 

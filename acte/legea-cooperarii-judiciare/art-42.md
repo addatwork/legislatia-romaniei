@@ -12,6 +12,6 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (2) Cererea de arestare provizorie în vederea extrădării și cererea de extrădare se soluționează de un complet format dintr-un judecător al secției penale a curții de apel competente.
 
-(3) Hotărârea pronunțată asupra cererii de extrădare este supusă recursului, în condițiile prevăzute la art. 52 alin. (8) și art. 53.
+(3) Hotărârea pronunțată asupra cererii de extrădare este supusă apelului, în condițiile prevăzute la art. 52 alin. (8) și art. 53.
 
 (4) Normele de procedură penală privind urmărirea, judecata și punerea în executare sunt aplicabile și în procedura de extrădare, în măsura în care prin prezenta lege nu se dispune altfel.

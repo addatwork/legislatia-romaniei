@@ -1,11 +1,11 @@
 ---
 articol: 15
-titlu: "Computarea arestării"
+titlu: "Computarea duratei pedepselor și măsurilor privative de libertate"
 cale: ["Titlul I", "Capitolul II"]
 ---
 
-# Articolul 15 - Computarea arestării
+# Articolul 15 - Computarea duratei pedepselor și măsurilor privative de libertate
 
-(1) Durata arestului efectuat în străinătate în îndeplinirea unei cereri formulate de autoritățile române în temeiul prezentei legi este luată în calcul în cadrul procedurii penale române și se compută din durata pedepsei aplicate de instanțele române.
+(1) Durata pedepselor și a măsurilor privative de libertate, în îndeplinirea unei cereri formulate de autoritățile române în temeiul prezentei legi, este luată în calcul în cadrul procedurii penale române și se compută din durata pedepsei aplicate de instanțele române.
 
-(2) Autoritățile române solicitate sunt obligate să comunice autorităților competente ale statului solicitant informațiile necesare computării duratei arestului executat în România, în baza unei cereri adresate autorităților judiciare române.
+(2) Autoritățile române solicitate sunt obligate să comunice autorităților competente ale statului solicitant informațiile necesare duratei pedepselor și măsurilor privative de libertate executate în România, în baza unei cereri adresate autorităților judiciare române.

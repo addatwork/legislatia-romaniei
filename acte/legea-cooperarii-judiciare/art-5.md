@@ -14,6 +14,6 @@ cale: ["Titlul I", "Capitolul I"]
 
 a) se dovedește necesară datorită naturii faptei sau nevoii de a lupta împotriva anumitor forme grave ale criminalității;
 
-b) poate contribui la îmbunătățirea situației inculpatului ori condamnatului sau la reintegrarea sa socială;
+b) poate contribui la îmbunătățirea situației suspectului, inculpatului ori condamnatului sau la reintegrarea sa socială;
 
 c) poate servi la clarificarea situației judiciare a unui cetățean român.

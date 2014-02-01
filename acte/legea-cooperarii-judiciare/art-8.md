@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 a) printr-o hotărâre definitivă s-a dispus achitarea sau încetarea procesului penal;
 
-b) pedeapsa aplicată în cauză, printr-o hotărâre definitivă de condamnare, a fost executată sau a format obiectul unei grațieri sau amnistii, în totalitatea ei ori asupra părții neexecutate.
+b) pedeapsa aplicată în cauză, printr-o hotărâre definitivă de condamnare, a fost executată sau a format obiectul unei grațieri sau amnistii, în totalitatea ei ori asupra părții neexecutate sau dacă s-a dispus renunțarea la aplicarea pedepsei ori amânarea aplicării pedepsei și a expirat termenul prevăzut la art. 82 alin. (3) din Codul penal, respectiv termenul de supraveghere prevăzut la art. 84 din Codul penal fără a interveni revocarea sau anularea acestora.
 
 (2) Dispozițiile alin. (1) nu se aplică dacă asistența este solicitată în scopul revizuirii hotărârii definitive, pentru unul din motivele care justifică promovarea uneia din căile extraordinare de atac prevăzute de Codul de procedură penală al României.
 

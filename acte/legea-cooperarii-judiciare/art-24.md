@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 
 # Articolul 24 - Dubla incriminare
 
-(1) Extrădarea poate fi admisă numai dacă fapta pentru care este învinuită sau a fost condamnată persoana a cărei extrădare se solicită este prevăzută ca infracțiune atât de legea statului solicitant, cât și de legea română.
+(1) Extrădarea poate fi admisă numai dacă fapta pentru care este suspectată sau acuzată ori a fost condamnată persoana a cărei extrădare se solicită este prevăzută ca infracțiune atât de legea statului solicitant, cât și de legea română.
 
 (2) Prin derogare de la dispozițiile alin. (1), extrădarea poate fi acordată și dacă fapta respectivă nu este prevăzută de legea română, dacă pentru această faptă este exclusă cerința dublei incriminări printr-o convenție internațională la care România este parte.
 
