@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 13
+
+Hotărârile rămase definitive anterior intrării în vigoare a legii noi nu pot fi atacate cu recurs în casație în condițiile legii noi.

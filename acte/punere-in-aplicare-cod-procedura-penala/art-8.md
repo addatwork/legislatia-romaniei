@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 8
+
+Hotărârile pronunțate în primă instanță după intrarea în vigoare a legii noi sunt supuse căilor de atac, termenelor și condițiilor de exercitare ale acestora, prevăzute de legea nouă.

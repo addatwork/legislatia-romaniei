@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 36
+
+La articolul 25 alineatul (1) din Legea nr. 121/1996 privind organizarea și funcționarea Corpului Pompierilor Militari, publicată în Monitorul Oficial al României, Partea I, nr. 257 din 23 octombrie 1996, cu modificările ulterioare, litera e) se modifică și va avea următorul cuprins:
+
+"e) să constate și să sesizeze, în condițiile art. 61 din Codul de procedură penală, fapte care pot constitui infracțiuni în domeniul prevenirii și stingerii incendiilor;"
