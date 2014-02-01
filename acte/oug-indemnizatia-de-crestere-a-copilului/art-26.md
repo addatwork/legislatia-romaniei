@@ -12,4 +12,4 @@ cale: []
 
 (3) În baza controlului intern, Agenția Națională pentru Prestații Sociale verifică, prin sondaj, la nivelul agențiilor teritoriale corectitudinea datelor introduse și stabilirea drepturilor de indemnizație lunară și stimulent de inserție. Neregulile constatate se sancționează în condițiile legii.
 
-(4) Declararea unor informații eronate cu privire la îndeplinirea condițiilor de eligibilitate sau declararea unor venituri mai mari decât cele reale, în scopul de a obține foloase materiale necuvenite, constituie infracțiune și se pedepsește potrivit dispozițiilor Codului penal.
+(4) Abrogat.
