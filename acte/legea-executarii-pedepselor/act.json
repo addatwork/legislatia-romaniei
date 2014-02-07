@@ -1,11 +1,15 @@
 {
   "cod": "legea-executarii-pedepselor",
   "titlu": "Legea executării pedepselor (Legea nr. 254/2013)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2014-02-07",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 514 din 14 august 2013",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150699",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 3/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 98 din 7 februarie 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/155316"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/155349",
   "articole": 191,
   "cuprins": [
     {
