@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-penala",
   "titlu": "Codul de procedură penală (Legea nr. 135/2010)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "la intrarea în vigoare",
+  "in_vigoare_din": "2014-02-07",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 486 din 15 iulie 2010",
   "act_modificator": {
-    "titlu": "Legea nr. 255/2013",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 3/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 98 din 7 februarie 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/155316"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150783",
-  "articole": 622,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/155318",
+  "articole": 623,
   "cuprins": [
     {
       "nivel": 0,
@@ -441,6 +441,11 @@
       "nivel": 2,
       "eticheta": "Capitolul III",
       "denumire": "Apelul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III^1",
+      "denumire": "Contestația"
     },
     {
       "nivel": 2,

@@ -14,7 +14,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 5-a"]
 
 a) în cazul infracțiunilor pentru care competența de judecată în primă instanță aparține Înaltei Curți de Casație și Justiție sau curții de apel;
 
-b) în cazul infracțiunilor prevăzute la art. 188-191, art. 279 și art. 289-294 din Codul penal;
+b) în cazul infracțiunilor prevăzute la art. 188-191, art. 257, art. 276, art. 277, art. 279, art. 280-283 și art. 289-294 din Codul penal;
 
 c) în cazul infracțiunilor săvârșite cu intenție depășită, care au avut ca urmare moartea unei persoane;
 
@@ -25,3 +25,5 @@ e) în alte cazuri prevăzute de lege.
 (4) Urmărirea penală în cazul infracțiunilor săvârșite de militari se efectuează, în mod obligatoriu, de procurorul militar.
 
 (5) Procurorii militari din cadrul parchetelor militare sau secțiilor militare ale parchetelor efectuează urmărirea penală potrivit competenței parchetului din care fac parte, față de toți participanții la săvârșirea infracțiunilor comise de militari, urmând a fi sesizată instanța competentă potrivit art. 44.
+
+(6) Este competent să efectueze ori, după caz, să conducă și să supravegheze urmărirea penală procurorul de la parchetul corespunzător instanței care, potrivit legii, judecă în primă instanță cauza cu excepția cazurilor în care legea prevede altfel.
