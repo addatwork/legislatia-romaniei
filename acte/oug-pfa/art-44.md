@@ -15,33 +15,3 @@ b) Hotărârea Guvernului nr. 1.766/2004 pentru aprobarea Normelor metodologice 
 c) art. 17 lit. a) din Legea nr. 26/1990 privind registrul comerțului, republicată în Monitorul Oficial al României, Partea I, nr. 49 din 4 februarie 1998, cu modificările și completările ulterioare;
 
 d) orice alte dispoziții contrare.
-
-PRIM-MINISTRU
-
-CĂLIN POPESCU-TĂRICEANU
-
-Contrasemnează: p. Ministrul pentru întreprinderi mici și mijlocii, comerț, turism și profesii liberale,
-
-Ștefan Imre, secretar de stat
-
-Ministrul economiei și finanțelor,
-
-Varujan Vosganian
-
-Ministrul internelor și reformei administrative,
-
-Cristian David
-
-Departamentul pentru Afaceri Europene,
-
-Adrian Ciocănea, secretar de stat p. Ministrul justiției,
-
-Katalin-Barbara Kibedi, secretar de stat
-
-Ministrul comunicațiilor și tehnologiei informației,
-
-Karoly Borbely
-
-București, 16 aprilie 2008.
-
-Nr. 44.
