@@ -16,12 +16,10 @@ c) supravegherea - activitatea de colectare sistematică și continuă, analiza,
 
 d) evaluarea riscurilor pentru sănătate - estimarea gradului în care expunerea la factorii de risc din mediul natural, de viață și de muncă și la cei rezultați din stilul de viață individual și comunitar influențează starea de sănătate a populației;
 
-e) controlul în sănătate publică - exercitarea activităților de control privind aplicarea prevederilor legale de sănătate publică;
+e) inspecția sanitară de stat - exercitarea activităților de inspecție privind aplicarea prevederilor legale de sănătate publică;
 
 f) principiul precauției - instrumentul prin care direcția de sănătate publică decide și intervine în situații în care se apreciază că există un potențial risc pentru sănătatea populației, în condițiile unei argumentații științifice insuficiente.
 
-(2) În sensul prevederilor prezentei legi, prin ministere și instituții cu rețele sanitare proprii se înțelege autoritățile și instituțiile care au în subordine unități sanitare, altele decât Ministerul Sănătății, respectiv Ministerul Apărării Naționale, Ministerul Afacerilor Interne, Ministerul Justiției, Ministerul Transporturilor, Serviciul Român de Informații, Serviciul de Informații Externe, Serviciul de Telecomunicații Speciale, Academia Română și autoritățile administrației publice locale.
+g) protocoale standardizate la nivel național - documente elaborate de comisiile de specialitate ale Ministerului Sănătății cu consultarea societăților medicale de profil și cu avizul Colegiului Medicilor din România, cu rol operațional care structurează transpunerea la nivel național a recomandărilor pentru practica clinică, dezvoltate în mod transparent și sistematic prin metodele medicinei bazate pe dovezi cu scopul orientării deciziei privind intervențiile în sănătate.
 
-b) Ministerul Administrației și Internelor cu Ministerul Dezvoltării Regionale și Administrației Publice în cazul prevederilor care reglementează domeniul administrație publică și cu Ministerul Afacerilor Interne în cazul prevederilor care reglementează domeniul interne;
-
-j) Ministerul Transporturilor și Infrastructurii cu Ministerul Transporturilor;
+(2) În sensul prevederilor prezentei legi, prin ministere și instituții cu rețele sanitare proprii se înțelege autoritățile și instituțiile care au în subordine unități sanitare, altele decât Ministerul Sănătății, respectiv Ministerul Apărării Naționale, Ministerul Afacerilor Interne, Ministerul Justiției, Ministerul Transporturilor, Serviciul Român de Informații, Serviciul de Informații Externe, Serviciul de Telecomunicații Speciale, Academia Română, autoritățile administrației publice locale și universitățile de medicină și farmacie acreditate și facultățile de medicină acreditate.

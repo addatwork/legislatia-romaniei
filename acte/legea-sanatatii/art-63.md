@@ -16,7 +16,7 @@ c) este orientată către individ, familie și comunitate;
 
 d) se bazează pe comunicarea directă medic-pacient, care conduce în timp la stabilirea unei relații interumane de încredere, în care pacientul devine un partener responsabil al medicului pentru menținerea/restabilirea propriei sănătăți;
 
-e) asigura continuitatea actului medical și a îngrijirilor determinate de nevoile pacienților;
+e) asigură continuitatea asistenței medicale primare prin consultații de urgență înregistrate prin sistemul național de urgență, în afara programului normal de lucru al cabinetelor de medicină de familie, precum și în regim de gardă, prin intermediul centrelor de permanență;
 
 f) rezolvă problemele de sănătate acute și cronice ale pacienților;
 

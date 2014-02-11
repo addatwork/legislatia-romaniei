@@ -20,6 +20,6 @@ cale: ["Titlul I", "Capitolul I"]
 
 (7) Asistența de sănătate publică este coordonata de către Ministerul Sănătății și se realizează prin toate tipurile de unități sanitare de stat sau private, constituite și organizate conform legii.
 
-(8) Responsabilitatea pentru asigurarea sănătății publice revine Ministerului Sănătății, autorităților de sănătate publică teritoriale, autorităților de sănătate publică din cadrul ministerelor și instituțiilor cu rețea sanitară proprie, precum și autorităților din administrația publică locală.
+(8) Responsabilitatea pentru asigurarea sănătății publice revine Ministerului Sănătății, direcțiilor de sănătate publică județene și a municipiului București și altor structuri de specialitate ale Ministerului Sănătății, Casei Naționale de Asigurări de Sănătate, structurilor de specialitate din cadrul ministerelor și instituțiilor cu rețea sanitară proprie, precum și autorităților din administrația publică locală.
 
 (9) Asistența de sănătate publică este garantată de stat și finanțată de la bugetul de stat, bugetele locale, bugetul Fondului național unic de asigurări sociale de sănătate sau din alte surse, după caz, potrivit legii.

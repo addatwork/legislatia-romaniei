@@ -24,7 +24,7 @@ a) prin ordin al ministrului sănătății pentru programele naționale de săn�
 
 b) prin ordin al președintelui Casei Naționale de Asigurări de Sănătate, cu avizul Ministerului Sănătății, pentru programele naționale de sănătate curative.
 
-(4) În situații de risc epidemiologic, beneficiarii programelor naționale de sănătate publică, cu excepția procedurilor de transplant de organe, țesuturi sau celule, sunt toți cetățenii români cu domiciliul în țară, cetățenii străini și apatrizii care au solicitat și obținut prelungirea dreptului de ședere temporară sau au domiciliul în România, precum și toți cetățenii aflați în tranzit pe teritoriul României.
+(4) Abrogat.
 
 (5) Abrogat.
 

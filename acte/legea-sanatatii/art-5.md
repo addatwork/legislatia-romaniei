@@ -36,6 +36,6 @@ m) evaluarea calității, eficacității, eficienței și accesului la serviciil
 
 n) dezvoltarea și planificarea resurselor umane și dezvoltarea instituțională pentru sănătate publică;
 
-o) integrarea priorităților de sănătate publică în politicile și strategiile sectoriale de dezvoltare durabilă;
+o) integrarea priorităților de sănătate publică în politicile și strategiile naționale și în strategiile sectoriale de dezvoltare durabilă;
 
 p) asigurarea capacităților de răspuns la dezastre sau la amenințările la adresa vieții și sănătății populației, inclusiv prin introducerea de restricții de circulație a persoanelor și bunurilor.

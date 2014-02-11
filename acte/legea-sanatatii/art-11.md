@@ -10,4 +10,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 a) Ministerul Sănătății, organ de specialitate al administrației publice centrale, cu personalitate juridică, în subordinea Guvernului;
 
-b) alte instituții care desfășoară activități în domeniul sănătății publice la nivel național, regional, județean sau local.
+b) alte instituții și structuri de specialitate ale Ministerului Sănătății care desfășoară activități în domeniul sănătății publice la nivel național, regional sau local.

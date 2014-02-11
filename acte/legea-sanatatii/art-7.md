@@ -25,3 +25,9 @@ g) în condiții specifice, decizii fundamentate conform principiului precauție
 h) descentralizarea sistemului de sănătate publică;
 
 i) existența unui sistem informațional și informatic integrat pentru managementul sănătății publice.
+
+j) creșterea capacității de răspuns la calamități, dezastre și situații de urgență, inclusiv cele determinate de schimbările climatice;
+
+k) evaluarea impactului la nivelul tuturor sectoarelor de activitate ce influențează determinanții stării de sănătate;
+
+l) abordarea intersectorială pentru sănătate prin acțiunea coordonată a tuturor instituțiilor în vederea îmbunătățirii sănătății populației.

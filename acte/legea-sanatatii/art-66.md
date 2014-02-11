@@ -6,4 +6,4 @@ cale: ["Titlul III", "Capitolul III"]
 
 # Articolul 66
 
-Asistența medicală primară se desfășoară în cabinete de medicină de familie înființate în condițiile legii.
+Asistența medicală primară și continuitatea în acest domeniu se desfășoară în cabinete de medicină de familie și centre de permanență înființate în condițiile legii.

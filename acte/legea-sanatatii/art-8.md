@@ -6,12 +6,18 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 8
 
+(1) Modalitățile de implementare a principiilor de sănătate publică sunt:
+
 Modalitățile de implementare a principiilor de sănătate publică sunt:
 
 a) activitatea de reglementare în domeniile sănătății publice;
+
+b) activitatea de inspecție sanitară de stat;
 
 b) activitatea de control în sănătate publică;
 
 d) avizarea/autorizarea/notificarea activităților și produselor cu impact asupra sănătății populației;
 
 e) evaluarea impactului asupra sănătății în relație cu programe, strategii, politici ale altor sectoare de activitate cu efecte conexe asupra sănătății populației.
+
+(2) Proiectele de acte normative care conțin prevederi ce influențează determinanții stării de sănătate vor fi însoțite de studii de impact asupra sănătății, ca instrument de fundamentare a deciziei, efectuate conform metodologiei aprobate prin ordin al ministrului sănătății.

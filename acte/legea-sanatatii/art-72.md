@@ -8,7 +8,7 @@ cale: ["Titlul III", "Capitolul IV"]
 
 Cabinetul de medicină de familie poate desfășura următoarele activități:
 
-a) intervenții de primă necesitate în urgențele medico-chirurgicale;
+a) intervenții de primă necesitate în urgențele medico-chirurgicale, precum și în afecțiunile acute;
 
 b) activități de medicină preventivă;
 
@@ -27,3 +27,5 @@ h) activități de învățământ în specialitatea medicină de familie, în c
 i) activități de cercetare științifică;
 
 j) activități de suport.
+
+k) acordarea de consultații prevăzute la lit. a) înregistrate prin sistemul național de urgență, în afara programului normal de lucru al cabinetelor de medicină de familie.
