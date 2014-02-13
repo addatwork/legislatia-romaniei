@@ -8,7 +8,7 @@ cale: ["Capitolul II"]
 
 (1) Biroul Electoral Central verifică îndeplinirea condițiilor de fond și de formă prevăzute de prezenta lege pentru candidaturi, admite candidaturile care îndeplinesc aceste condiții sau respinge candidaturile care nu îndeplinesc condițiile legale.
 
-(2) Admiterea sau respingerea candidaturilor de către Biroul Electoral Central se face prin decizie, în termen de cel mult 5 zile de la înregistrarea acestora.
+(2) Admiterea sau respingerea candidaturilor de către Biroul Electoral Central se face prin decizie, în termen de 10 zile de la înregistrarea acestora.
 
 (3) Biroul Electoral Central întocmește procese-verbale din care rezultă data și ora afișării deciziilor de admitere sau, după caz, de respingere a candidaturii.
 

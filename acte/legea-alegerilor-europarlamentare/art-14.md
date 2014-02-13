@@ -6,15 +6,17 @@ cale: ["Capitolul II"]
 
 # Articolul 14
 
-(1) La depunerea candidaturii, un cetățean al unui stat membru al Uniunii Europene, altul decât România, prezintă următoarele:
+(1) Propunerea de candidatură sau cererea de admitere a candidaturii independente a cetățeanului unui stat membru al Uniunii Europene, altul decât România, trebuie să fie însoțită, pe lângă documentele prevăzute la art. 16 sau art. 17, după caz, de o declarație pe propria răspundere care să precizeze următoarele:
 
-a) o declarație pe propria răspundere, prin care precizează cetățenia, adresa de domiciliu sau de reședință din România, colectivitatea locală ori circumscripția din statul al cărui cetățean este unde a fost înscris ultima dată în lista electorală și că nu mai candidează la alegerile pentru Parlamentul European într-un alt stat membru al Uniunii Europene;
+a) cetățenia, data și locul nașterii, ultima adresă în statul membru de origine, adresa de domiciliu sau de reședință din România;
 
-b) o adeverință eliberată de autoritatea competentă din statul al cărui cetățean este, care să ateste că nu a fost lipsit de dreptul de a fi ales în acel stat printr-o hotărâre judecătorească definitivă sau că o asemenea interdicție nu este cunoscută de această autoritate;
+b) că nu mai candidează la alegerile pentru Parlamentul European într-un alt stat membru al Uniunii Europene;
 
-c) un document de identitate valabil.
+c) că nu a fost decăzut din dreptul de a fi ales în statul membru de origine în baza unei hotărâri judecătorești individuale sau a unei decizii administrative, sub condiția ca aceasta din urmă să facă obiectul unor căi de atac;
 
-(2) Declarația prevăzută la alin. (1) lit. a) constituie un act public și se află sub incidența art. 292 din Codul penal.
+d) colectivitatea locală ori circumscripția din statul al cărui cetățean este unde a fost înscris ultima dată în lista electorală.
+
+(2) Declarația prevăzută la alin. (1) se află sub incidența art. 326 din Legea nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare.
 
 (3) Dispozițiile art. 16 și 17 se aplică în mod corespunzător.
 
