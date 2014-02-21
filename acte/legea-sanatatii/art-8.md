@@ -8,13 +8,11 @@ cale: ["Titlul I", "Capitolul II"]
 
 (1) Modalitățile de implementare a principiilor de sănătate publică sunt:
 
-Modalitățile de implementare a principiilor de sănătate publică sunt:
-
 a) activitatea de reglementare în domeniile sănătății publice;
 
 b) activitatea de inspecție sanitară de stat;
 
-b) activitatea de control în sănătate publică;
+c) activitățile desfășurate în cadrul programelor naționale de sănătate;
 
 d) avizarea/autorizarea/notificarea activităților și produselor cu impact asupra sănătății populației;
 

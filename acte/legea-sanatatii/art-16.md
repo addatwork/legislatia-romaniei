@@ -8,7 +8,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 (1) Ministerul Sănătății, ca autoritate centrală în domeniul asistenței de sănătate publică, are în principal următoarele atribuții și responsabilități:
 
-a) stabilește prioritățile naționale de sănătate publică, elaborează programele naționale de sănătate și realizează coordonarea, monitorizarea, evaluarea și controlul programelor finanțate din bugetul Ministerului Sănătății, de la bugetul de stat și din venituri proprii;
+a) stabilește prioritățile naționale de sănătate publică;
 
 b) elaborează și avizează reglementări în domeniul sanitar;
 
