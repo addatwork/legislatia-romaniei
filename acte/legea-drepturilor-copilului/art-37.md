@@ -6,6 +6,14 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 37
 
-(1) Direcția generală de asistență socială și protecția copilului va lua toate măsurile necesare pentru ca părinții decăzuți din drepturile părintești, precum și cei cărora le-a fost limitat exercițiul anumitor drepturi să beneficieze de asistență specializată pentru creșterea capacității acestora de a se ocupa de copii, în vederea redobândirii exercițiului drepturilor părintești.
+Copilul are dreptul să fie crescut în condiții care să permită dezvoltarea sa fizică, mentală, spirituală, morală și socială. În acest scop părinții sunt obligați:
 
-(2) Părinții care solicită redarea exercițiului drepturilor părintești beneficiază de asistență juridică gratuită, în condițiile legii.
+a) să supravegheze copilul;
+
+b) să coopereze cu copilul și să îi respecte viața intimă, privată și demnitatea;
+
+c) să informeze copilul despre toate actele și faptele care l-ar putea afecta și să ia în considerare opinia acestuia;
+
+d) să întreprindă toate măsurile necesare pentru realizarea drepturilor copilului lor;
+
+e) să coopereze cu persoanele fizice și persoanele juridice care exercită atribuții în domeniul îngrijirii, educării și formării profesionale a copilului.

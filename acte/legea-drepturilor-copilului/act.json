@@ -1,16 +1,12 @@
 {
   "cod": "legea-drepturilor-copilului",
   "titlu": "Legea drepturilor copilului (Legea nr. 272/2004)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 557 din 23 iunie 2004",
-  "act_modificator": {
-    "titlu": "Legea nr. 187/2012",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/152033",
-  "articole": 163,
+  "in_vigoare_din": "2014-03-05",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 159 din 5 martie 2014",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/156097",
+  "articole": 155,
   "cuprins": [
     {
       "nivel": 0,
@@ -85,7 +81,7 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul VI",
-      "denumire": "Protecția copilului împotriva exploatării"
+      "denumire": "Protecția copilului împotriva abuzului, neglijării, exploatării și a oricărei forme de violență"
     },
     {
       "nivel": 1,
@@ -105,11 +101,16 @@
     {
       "nivel": 1,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Protecția copilului împotriva răpirii sau oricăror forme de traficare"
+      "denumire": "Protecția copilului cu părinți plecați la muncă în străinătate"
     },
     {
       "nivel": 1,
       "eticheta": "Secțiunea a 5-a",
+      "denumire": "Protecția copilului împotriva răpirii sau oricăror forme de traficare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
       "denumire": "Protecția copilului împotriva altor forme de exploatare"
     },
     {
@@ -135,26 +136,21 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul IX",
-      "denumire": "Licențierea și inspecția serviciilor de prevenire a separării copilului de familia sa, precum și a celor de protecție specială a copilului lipsit, temporar sau definitiv, de ocrotirea părinților săi"
-    },
-    {
-      "nivel": 0,
-      "eticheta": "Capitolul X",
       "denumire": "Finanțarea sistemului de protecție a copilului"
     },
     {
       "nivel": 0,
-      "eticheta": "Capitolul XI",
+      "eticheta": "Capitolul X",
       "denumire": "Reguli speciale de procedură"
     },
     {
       "nivel": 0,
-      "eticheta": "Capitolul XII",
+      "eticheta": "Capitolul XI",
       "denumire": "Răspunderi și sancțiuni"
     },
     {
       "nivel": 0,
-      "eticheta": "Capitolul XIII",
+      "eticheta": "Capitolul XII",
       "denumire": "Dispoziții tranzitorii și finale"
     }
   ]

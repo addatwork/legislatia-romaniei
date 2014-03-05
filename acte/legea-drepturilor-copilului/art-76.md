@@ -6,6 +6,6 @@ cale: ["Capitolul IV"]
 
 # Articolul 76
 
-(1) Copiii afectați de conflicte armate beneficiază de protecție și asistență în condițiile prezentei legi.
+(1) Copiii care solicită obținerea statutului de refugiat, precum și cei care au obținut acest statut beneficiază de protecție și asistență umanitară corespunzătoare pentru realizarea drepturilor lor.
 
-(2) În caz de conflicte armate, instituțiile statului iau măsurile necesare pentru dezvoltarea de mecanisme speciale menite să asigure monitorizarea măsurilor adoptate pentru protejarea drepturilor copilului.
+(2) Copiii prevăzuți la alin. (1) beneficiază de una dintre formele de protecție prevăzute de Legea nr. 122/2006 privind azilul în România, cu modificările și completările ulterioare.

@@ -1,9 +1,15 @@
 ---
 articol: 59
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 2-a"]
+cale: ["Capitolul III", "Secțiunea 1"]
 ---
 
 # Articolul 59
 
-Pe toată durata plasamentului, domiciliul copilului se află, după caz, la persoana, familia, asistentul maternal sau la serviciul de tip rezidențial care îl are în îngrijire.
+Măsurile de protecție specială a copilului sunt:
+
+a) plasamentul;
+
+b) plasamentul în regim de urgență;
+
+c) supravegherea specializată.

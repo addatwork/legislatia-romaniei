@@ -1,19 +1,19 @@
 ---
 articol: 60
 titlu: ""
-cale: ["Capitolul III", "Secțiunea a 2-a"]
+cale: ["Capitolul III", "Secțiunea 1"]
 ---
 
 # Articolul 60
 
-(1) Plasamentul copilului care nu a împlinit vârsta de 2 ani poate fi dispus numai la familia extinsă sau substitutivă, plasamentul acestuia într-un serviciu de tip rezidențial fiind interzis.
+De măsurile de protecție specială, instituite de prezenta lege, beneficiază:
 
-(2) Prin excepție de la prevederile alin. (1), se poate dispune plasamentul într-un serviciu de tip rezidențial al copilului mai mic de 2 ani, în situația în care acesta prezintă handicapuri grave, cu dependență de îngrijiri în servicii de tip rezidențial specializate.
+a) copilul ai cărui părinți sunt decedați, necunoscuți, decăzuți din exercițiul drepturilor părintești sau cărora li s-a aplicat pedeapsa interzicerii drepturilor părintești, puși sub interdicție, declarați judecătorește morți sau dispăruți, când nu a putut fi instituită tutela;
 
-(3) La stabilirea măsurii de plasament se va urmări:
+b) copilul care, în vederea protejării intereselor sale, nu poate fi lăsat în grija părinților din motive neimputabile acestora;
 
-a) plasarea copilului, cu prioritate, la familia extinsă sau la familia substitutivă;
+c) copilul abuzat sau neglijat;
 
-b) menținerea fraților împreună;
+d) copilul găsit sau copilul părăsit în unități sanitare;
 
-c) facilitarea exercitării de către părinți a dreptului de a vizita copilul și de a menține legătura cu acesta.
+e) copilul care a săvârșit o faptă prevăzută de legea penală și care nu răspunde penal.

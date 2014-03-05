@@ -1,13 +1,11 @@
 ---
 articol: 92
 titlu: ""
-cale: ["Capitolul VI", "Secțiunea a 3-a"]
+cale: ["Capitolul VI", "Secțiunea 1"]
 ---
 
 # Articolul 92
 
-În vederea asigurării respectării dreptului prevăzut la art. 85 alin. (1), direcția generală de asistență socială și protecția copilului este obligată:
+(1) Prestarea de către copii a activităților remunerate în domeniile cultural, artistic, sportiv, publicitar și de modeling prevăzute la art. 91 alin. (1) este condiționată de informarea prealabilă a serviciului public de asistență socială de la domiciliul copilului.
 
-a) să verifice și să soluționeze toate sesizările privind posibilele cazuri de abuz, neglijare, exploatare și orice formă de violență asupra copilului;
-
-b) să asigure prestarea serviciilor prevăzute la art. 107, specializate pentru nevoile copiilor, victime ale abuzului sau neglijării, și ale familiilor acestora.
+(2) Condițiile de muncă pentru situațiile prevăzute la alin. (1) și modalitățile procedurii de informare prealabilă se stabilesc prin hotărâre a Guvernului.

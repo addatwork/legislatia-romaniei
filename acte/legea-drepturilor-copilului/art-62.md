@@ -6,10 +6,12 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 62
 
-(1) Drepturile și obligațiile părintești față de copil se mențin pe toată durata măsurii plasamentului dispus de către comisia pentru protecția copilului.
+(1) Plasamentul copilului constituie o măsură de protecție specială, având caracter temporar, care poate fi dispusă, în condițiile prezentei legi, după caz, la:
 
-(2) Drepturile și obligațiile părintești față de copil se mențin pe toată durata măsurii plasamentului dispus de către instanță în situația copilului prevăzut la art. 56 lit. b) și e), atunci când nu există acordul părinților sau, după caz, al unuia dintre părinți, pentru instituirea acestei măsuri, dacă în vederea respectării interesului superior al copilului instanța nu dispune altfel, în funcție de circumstanțele cazului.
+a) o persoană sau familie;
 
-(3) Drepturile și obligațiile părintești față de copil pe toată durata măsurii plasamentului dispus de către instanță în situația copilului prevăzut la art. 56 lit. a), precum și în situația copilului prevăzut la art. 56 lit. c) și d) sunt exercitate de către directorul direcției generale de asistență socială și protecția copilului.
+b) un asistent maternal;
 
-(4) Dispozițiile prevăzute de legislația în vigoare referitoare la dreptul părintelui firesc de a consimți la adopția copilului se aplică în mod corespunzător.
+c) un serviciu de tip rezidențial, prevăzut la art. 123 alin. (2) și licențiat în condițiile legii.
+
+(2) Persoana sau familia care primește un copil în plasament trebuie să aibă domiciliul în România și să fie evaluată de către direcția generală de asistență socială și protecția copilului cu privire la garanțiile morale și condițiile materiale pe care trebuie să le îndeplinească pentru a primi un copil în plasament.
