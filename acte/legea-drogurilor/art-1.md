@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 În prezenta lege termenii și expresiile de mai jos au următorul înțeles:
 
-a) substanțe aflate sub control național - drogurile și precursorii înscriși în tabelele-anexă nr. I-IV, care fac parte integrantă din prezenta lege; tabelele pot fi modificate prin înscrierea unei noi plante sau substanțe, prin radierea unei plante sau substanțe ori prin transferarea acestora dintr-un tabel în altul, la propunerea ministrului sănătății sau a ministrului administrației și internelor;
+a) substanțe aflate sub control național - drogurile și precursorii înscriși în tabelele-anexă nr. I-IV, care fac parte integrantă din prezenta lege; tabelele pot fi modificate prin înscrierea unei noi plante sau substanțe, prin radierea unei plante sau substanțe ori prin transferarea acestora dintr-un tabel în altul, la propunerea ministrului sănătății sau a ministrului afacerilor interne;
 
 b) droguri - plantele și substanțele stupefiante ori psihotrope sau amestecurile care conțin asemenea plante și substanțe, înscrise în tabelele nr. I-III;
 
@@ -24,20 +24,16 @@ g) consum ilicit de droguri - consumul de droguri aflate sub control național, 
 
 h) consumator - persoana care își administrează sau permite să i se administreze droguri, în mod ilicit, prin înghițire, fumat, injectare, prizare, inhalare sau alte căi prin care drogul poate ajunge în organism;
 
-h^1) consumator dependent - consumatorul care, ca urmare a administrării drogului în mod repetat și sub necesitate ori nevoie, prezintă consecințe fizice și psihice conform criteriilor medicale și sociale;
+i) consumator dependent - consumatorul care, ca urmare a administrării drogului în mod repetat și sub necesitate ori nevoie, prezintă consecințe fizice și psihice conform criteriilor medicale și sociale;
 
-h^2) program integrat de asistența a consumatorilor și a consumatorilor dependenti de droguri - totalitatea serviciilor de sănătate și a serviciilor de asistența psihologică și socială asigurate în mod integrat și coordonat persoanelor consumatoare de droguri, prin unitățile medicale, psihologice și sociale, publice, private și mixte;
+j) program integrat de asistență a consumatorilor și a consumatorilor dependenți de droguri - totalitatea serviciilor de sănătate și a serviciilor de asistență psihologică și socială asigurate în mod integrat și coordonat persoanelor consumatoare de droguri, prin unitățile medicale, psihologice și sociale, publice, private și mixte;
 
-h^3) circuit integrat de asistența a consumatorilor și a consumatorilor dependenti de droguri - totalitatea programelor integrate de asistența asigurate consumatorilor și consumatorilor dependenti în vederea ameliorării stării de sănătate în sensul bunăstării fizice, psihice și sociale a individului.
+k) circuit integrat de asistență a consumatorilor și a consumatorilor dependenți de droguri - totalitatea programelor integrate de asistență asigurate consumatorilor și consumatorilor dependenți în vederea ameliorării stării de sănătate în sensul bunăstării fizice, psihice și sociale a individului;
 
-i) program terapeutic - totalitatea serviciilor și a măsurilor medicale și psihologice integrate, individualizate prin evaluare, planificare, monitorizare și adaptare continua pentru fiecare consumator dependent, în vederea întreruperii consumului, a înlăturării dependentei psihice și/sau fizice și/sau a reducerii riscurilor asociate consumului;
+l) program terapeutic - totalitatea serviciilor și a măsurilor medicale și psihologice integrate, individualizate prin evaluare, planificare, monitorizare și adaptare continuă pentru fiecare consumator dependent, în vederea întreruperii consumului, a înlăturării dependenței psihice și/sau fizice și/sau a reducerii riscurilor asociate consumului;
 
-j) livrarea supravegheată - metoda folosită de instituțiile sau organele legal abilitate, cu autorizarea și sub controlul procurorului, care constă în permiterea trecerii sau circulației pe teritoriul țării de droguri ori precursori, suspecți de a fi expediati ilegal, sau de substanțe care au înlocuit drogurile ori precursorii, în scopul descoperirii activităților infracționale și al identificării persoanelor implicate în aceste activități;
+m) program psihologic și social - totalitatea serviciilor de evaluare, consiliere și psihoterapie individuală sau de grup și a serviciilor și măsurilor sociale, individualizate prin evaluare, planificare, monitorizare și adaptare continuă pentru fiecare consumator, în vederea înlăturării dependenței, reabilitării și reinserției lui sociale;
 
-k) investigatori acoperiți - polițiștii special desemnați să efectueze, cu autorizarea procurorului, activități specifice, în vederea strangerii datelor privind existenta infracțiunii și identificarea faptuitorilor, și acte premergătoare, sub o alta identitate decât cea reală, atribuită pentru o perioadă determinata;
+n) circuit terapeutic - ansamblul de programe terapeutice aplicate consumatorului dependent de droguri în mod complex, multidisciplinar, multisectorial și continuu, având ca scop ameliorarea stării de sănătate;
 
-l) program psihologic și social - totalitatea serviciilor de evaluare, consiliere și psihoterapie individuală sau de grup și a serviciilor și măsurilor sociale, individualizate prin evaluare, planificare, monitorizare și adaptare continua pentru fiecare consumator în vederea înlăturării dependentei, reabilitării și reinsertiei lui sociale;
-
-m) circuit terapeutic - ansamblul de programe terapeutice aplicate consumatorului dependent de droguri în mod complex, multidisciplinar, multisectorial și continuu, având ca scop ameliorarea stării de sănătate;
-
-n) evaluare - determinarea caracteristicilor psihologice și sociale ale consumatorului de către centrele de prevenire, evaluare și consiliere antidrog, în vederea includerii și supravegherii consumatorului într-un program psihologic și social de către managerul de caz.
+o) evaluare - determinarea caracteristicilor psihologice și sociale ale consumatorului de către centrele de prevenire, evaluare și consiliere antidrog, în vederea includerii și supravegherii consumatorului într-un program psihologic și social de către managerul de caz.

@@ -6,4 +6,6 @@ cale: ["Capitolul III"]
 
 # Articolul 20
 
-Parchetul de pe lângă Curtea Suprema de Justiție poate autoriza, la solicitarea instituțiilor sau organelor legal abilitate, efectuarea de livrări supravegheate, cu sau fără substituirea totală a drogurilor ori a precursorilor.
+(1) Dacă, până în momentul pronunțării hotărârii, inculpatul menționat la art. 19 respectă protocolul programului integrat de asistență a persoanelor consumatoare de droguri, instanța de judecată poate dispune renunțarea la aplicarea pedepsei sau amânarea aplicării pedepsei, chiar dacă nu sunt îndeplinite condițiile prevăzute la art. 80, respectiv art. 83 din Codul penal.
+
+(2) Nerespectarea, pe durata termenului de supraveghere, a programului integrat de asistență a persoanelor consumatoare de droguri atrage în mod corespunzător aplicarea dispozițiilor art. 88 alin. (1) din Codul penal.

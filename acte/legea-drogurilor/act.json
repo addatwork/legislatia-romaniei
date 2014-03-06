@@ -1,23 +1,12 @@
 {
   "cod": "legea-drogurilor",
   "titlu": "Legea drogurilor (Legea nr. 143/2000)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 362 din 3 august 2000",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 187/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-    },
-    {
-      "titlu": "Legea nr. 522/2004",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1.155 din 7 decembrie 2004",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/57376"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150889",
-  "articole": 33,
+  "in_vigoare_din": "2014-03-06",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 163 din 6 martie 2014",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/156116",
+  "articole": 27,
   "anexe_lipsa": 3,
   "cuprins": [
     {

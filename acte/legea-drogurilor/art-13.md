@@ -6,6 +6,16 @@ cale: ["Capitolul II"]
 
 # Articolul 13
 
-(1) Tentativa la infracțiunile prevăzute la art. 2-7, la art. 9 și 10 se pedepsește.
+(1) Cu privire la infracțiunile cuprinse în prezentul capitol, pe lângă situațiile prevăzute în Codul penal, constituie circumstanțe agravante următoarele situații:
 
-(2) Se consideră tentativă și producerea sau procurarea mijloacelor ori instrumentelor, precum și luarea de măsuri în vederea comiterii infracțiunilor prevăzute la alin. (1).
+a) persoana care a comis infracțiunea îndeplinea o funcție ce implică exercițiul autorității publice, iar fapta a fost comisă în exercitarea acestei funcții;
+
+b) fapta a fost comisă de un cadru medical sau de o persoană care are, potrivit legii, atribuții în lupta împotriva drogurilor;
+
+c) drogurile au fost trimise sau livrate, distribuite sau oferite unui minor, unui bolnav psihic, unei persoane aflate într-un program terapeutic ori s-au efectuat alte asemenea activități interzise de lege cu privire la una dintre aceste persoane ori dacă fapta a fost comisă într-o instituție sau unitate medicală, de învățământ, militară, loc de detenție, centre de asistență socială, de reeducare sau instituție medical-educativă, locuri în care elevii, studenții și tinerii desfășoară activități educative, sportive, sociale ori în apropierea acestora;
+
+d) folosirea minorilor în săvârșirea faptelor prevăzute la art. 2-10;
+
+e) drogurile au fost amestecate cu alte substanțe care le-au mărit pericolul pentru viața și integritatea persoanelor.
+
+(2) În cazul circumstanței agravante prevăzute la alin. (1) lit. c), referitoare la săvârșirea faptelor într-o instituție de învățământ ori în locuri în care elevii, studenții și tinerii desfășoară activități educative, sportive, sociale sau în apropierea acestora, la maximul special prevăzut de lege se poate adăuga un spor care nu poate depăși 5 ani, în cazul închisorii, sau maximul general, în cazul amenzii.

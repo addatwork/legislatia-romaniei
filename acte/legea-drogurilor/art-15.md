@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 15
 
-Nu se pedepsește persoana care, mai înainte de a fi începută urmărirea penală, denunta autorităților competente participarea sa la o asociație sau înțelegere în vederea comiterii uneia dintre infracțiunile prevăzute la art. 2-10, permitand astfel identificarea și tragerea la răspundere penală a celorlalți participanți.
+Persoana care a comis una dintre infracțiunile prevăzute la art. 2-9, iar în timpul urmăririi penale denunță și facilitează identificarea și tragerea la răspundere penală a altor persoane care au săvârșit infracțiuni legate de droguri beneficiază de reducerea la jumătate a limitelor pedepsei prevăzute de lege.

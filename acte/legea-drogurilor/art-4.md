@@ -6,6 +6,6 @@ cale: ["Capitolul II"]
 
 # Articolul 4
 
-(1) Cultivarea, producerea, fabricarea, experimentarea, extragerea, prepararea, transformarea, cumpărarea sau deținerea de droguri de risc pentru consum propriu, fără drept, se pedepsește cu închisoare de la 6 luni la 2 ani sau amenda.
+(1) Cultivarea, producerea, fabricarea, experimentarea, extragerea, prepararea, transformarea, cumpărarea sau deținerea de droguri de risc pentru consum propriu, fără drept, se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
 
-(2) Dacă faptele prevăzute la alin. (1) privesc droguri de mare risc, pedeapsa este închisoarea de la 2 la 5 ani.
+(2) Dacă faptele prevăzute la alin. (1) privesc droguri de mare risc, pedeapsa este închisoarea de la 6 luni la 3 ani.

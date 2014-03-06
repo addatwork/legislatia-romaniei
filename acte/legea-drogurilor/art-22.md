@@ -1,11 +1,19 @@
 ---
 articol: 22
 titlu: ""
-cale: ["Capitolul III"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 22
 
-(1) Polițiștii din formațiunile de specialitate, care acționează ca investigatori acoperiți, precum și colaboratorii acestora pot procura droguri, substanțe chimice, esențiale și precursori, cu autorizarea prealabilă a procurorului, în vederea descoperirii activităților infracționale și a identificării persoanelor implicate în astfel de activități.
+(1) Consumul de droguri aflate sub control național, fără prescripție medicală, este interzis pe teritoriul României.
 
-(2) Actele încheiate de polițiștii și colaboratorii acestora, prevăzuți la alin. (1), pot constitui mijloace de proba.
+(2) Persoana care consumă ilicit droguri aflate sub control național poate fi inclusă, cu acordul său, într-un program integrat de asistență a persoanelor consumatoare de droguri. Manifestarea acordului de includere în circuitul integrat de asistență a persoanelor consumatoare de droguri se face prin semnarea unui document, potrivit regulamentului pentru aplicarea dispozițiilor prezentei legi.
+
+(3) Stabilirea programului psihologic și social individualizat se face de către centrul de prevenire, evaluare și consiliere antidrog, pe baza evaluării psihologice și sociale și în concordanță cu rezultatele examinării medicale solicitate unei unități medicale, conform criteriilor prevăzute în regulamentul de aplicare a prezentei legi.
+
+(4) Stabilirea programului terapeutic individualizat se face conform protocoalelor de practică, elaborate de Ministerul Sănătății, prin structurile sale specializate și Colegiul Medicilor din România.
+
+(5) Unitățile medicale în care se desfășoară programe terapeutice pentru consumatorii dependenți transmit centrelor de prevenire, evaluare și consiliere antidrog datele necesare în vederea menținerii continuității programului integrat de asistență a persoanelor consumatoare de droguri, pe baza unui raport medical.
+
+(6) Programul terapeutic și programul psihologic și social se desfășoară integrat, astfel încât consumatorul și consumatorul dependent să poată beneficia de o asistență medicală, psihologică și socială concomitentă și continuă, cu respectarea drepturilor omului și a drepturilor pacientului, potrivit legii.

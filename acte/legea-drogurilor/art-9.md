@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 9
+
+Finanțarea săvârșirii faptelor prevăzute la art. 2-5 se sancționează cu pedepsele prevăzute de lege pentru aceste fapte, limitele speciale ale acestora majorându-se cu o treime.
