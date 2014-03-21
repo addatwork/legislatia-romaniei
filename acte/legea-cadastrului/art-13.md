@@ -14,7 +14,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 a) adeverință din care să rezulte că:
 
-(i) s-a îndeplinit procedura de afișare a documentelor tehnice ale cadastrului în care se înscriu informațiile cu privire la imobile și posesorii acestora, precum și faptul că posesorii nu au fost contestații;
+(i) s-a îndeplinit procedura de afișare a documentelor tehnice ale cadastrului în care se înscriu informațiile cu privire la imobile și posesorii acestora, precum și faptul că posesorii nu au fost contestați;
 
 (ii) nu s-au formulat contestații sau cereri de rectificare cu privire la posesie;
 

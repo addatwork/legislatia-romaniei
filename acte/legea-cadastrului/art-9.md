@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 9
 
-(1) Activitatea Agenției Naționale și a unităților subordonate este finanțată integral de la bugetul de stat, prin bugetul Secretariatului General al Guvernului. Agenția Națională poate beneficia de programe cu finanțare internațională.
+(1) Activitatea Agenției Naționale și a unităților subordonate este finanțată integral de la bugetul de stat, prin bugetul Ministerului Dezvoltării Regionale și Administrației Publice. Agenția Națională poate beneficia de programe cu finanțare internațională.
 
 (2) Toate încasările Agenției Naționale și ale unităților subordonate se fac venit la bugetul de stat. Agenția Națională și unitățile subordonate încasează sume din:
 

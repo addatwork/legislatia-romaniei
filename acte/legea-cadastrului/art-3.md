@@ -22,7 +22,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 (8) Agenția Națională este condusă de un consiliu de administrație format din 9 membri, incluzând reprezentanți din sectorul public și privat, numiți exclusiv pe criterii de competență profesională, dintre care unul este directorul general al Agenției Naționale și președinte al consiliului de administrație.
 
-(9) Membrii consiliului de administrație și directorul general sunt numiți și revocați din funcție prin decizie a prim-ministrului.
+(9) Membrii consiliului de administrație și directorul general sunt numiți și revocați din funcție prin decizie a prim-ministrului, la propunerea ministrului dezvoltării regionale și administrației publice.
 
 (10) Organizarea, funcționarea, atribuțiile și competențele consiliului de administrație și ale directorului general se stabilesc prin regulamentul de organizare și funcționare a Agenției Naționale, care se aprobă prin hotărâre a Guvernului.
 
