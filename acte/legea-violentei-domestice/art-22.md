@@ -1,7 +1,7 @@
 ---
 articol: 22
 titlu: ""
-cale: ["Capitolul V"]
+cale: ["Capitolul III"]
 ---
 
 # Articolul 22

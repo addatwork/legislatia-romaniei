@@ -1,15 +1,11 @@
 {
   "cod": "legea-violentei-domestice",
   "titlu": "Legea violenței domestice (Legea nr. 217/2003)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 367 din 29 mai 2003",
-  "act_modificator": {
-    "titlu": "Legea nr. 187/2012",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142780",
+  "in_vigoare_din": "2014-03-24",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 205 din 24 martie 2014",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/156613",
   "articole": 41,
   "anexe": 1,
   "cuprins": [
@@ -21,41 +17,31 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul II",
-      "denumire": "Agenția Naționala pentru Protecția Familiei"
+      "denumire": "Instituții cu atribuții în prevenirea și combaterea violenței în familie"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul III",
-      "denumire": "Asistenții familiali"
+      "denumire": "Unități pentru prevenirea și combaterea violenței în familie"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul IV",
-      "denumire": "Măsuri de prevenire și combatere a violenței în familie"
+      "denumire": "Ordinul de protecție"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul V",
-      "denumire": "Medierea în cazurile de violenta în familie"
+      "denumire": "Finanțarea în domeniul prevenirii și combaterii violenței în familie"
     },
     {
       "nivel": 0,
       "eticheta": "Capitolul VI",
-      "denumire": "Centrele pentru adăpostirea victimelor violenței în familie"
-    },
-    {
-      "nivel": 0,
-      "eticheta": "Capitolul VII",
-      "denumire": "Măsuri de protejare a victimelor violenței în familie"
-    },
-    {
-      "nivel": 0,
-      "eticheta": "Capitolul VIII",
       "denumire": "Sancțiuni"
     },
     {
       "nivel": 0,
-      "eticheta": "Capitolul IX",
+      "eticheta": "Capitolul VII",
       "denumire": "Dispoziții finale"
     }
   ]

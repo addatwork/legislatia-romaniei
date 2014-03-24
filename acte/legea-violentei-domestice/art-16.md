@@ -1,7 +1,7 @@
 ---
 articol: 16
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul III"]
 ---
 
 # Articolul 16

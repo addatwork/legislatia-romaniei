@@ -168,7 +168,7 @@ DA/NU
 
 DA/NU
 
-e) interdicția pentru pârât de a se deplasa în anumite localități sau zone determinate pe care victima le frecventează sau le vizitează periodic;
+e) interdicția pentru pârât de a se deplasa în anumite localități sau zone determinate pe care victima le frecventează ori le vizitează periodic;
 
 În caz afirmativ, se vor identifica aceste localități și zone.
 
@@ -188,7 +188,7 @@ h) încredințarea copiilor minori sau stabilirea reședinței acestora;
 
 DA/NU
 
-i) suportarea de către pârât a chiriei și/sau a întreținerii pentru locuința temporară unde victima, copiii minori sau alți membri ai familiei locuiesc sau urmează să locuiască din cauza imposibilității de a rămâne în locuința familială.
+i) suportarea de către pârât a chiriei și/sau a întreținerii pentru locuința temporară unde victima, copiii minori sau alți membri ai familiei locuiesc ori urmează să locuiască din cauza imposibilității de a rămâne în locuința familială.
 
 În caz afirmativ, care este suma considerată necesară și ce reprezintă?
 
@@ -198,7 +198,7 @@ IX. Alte măsuri
 
 1. Victima are o activitate remunerată?
 
-În caz afirmativ, se va indica, cu aproximație, suma pe care o primește.
+În caz afirmativ, se va indica, cu aproximație, suma pe care o primește
 
 DA/NU
 
@@ -216,12 +216,8 @@ DA/NU
 
 X. Alte precizări considerate ca relevante
 
-Data
+Data .............................
 
-Semnătura
-
-.....................
-
-.....................
+Semnătura .............................
 
 Domnului președinte al Judecătoriei ............................

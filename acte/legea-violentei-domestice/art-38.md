@@ -1,7 +1,7 @@
 ---
 articol: 38
 titlu: ""
-cale: ["Capitolul IX"]
+cale: ["Capitolul V"]
 ---
 
 # Articolul 38
@@ -26,4 +26,4 @@ h) asistarea agresorilor prin tratamente de dezalcoolizare, dezintoxicare, psiho
 
 i) inițierea și coordonarea parteneriatelor sociale în scopul prevenirii și combaterii violenței în familie;
 
-j) orice alte obiective corespunzătoare domeniului de activitate al Ministerului Muncii, Familiei și Protecției Sociale.
+j) orice alte obiective corespunzătoare domeniului de activitate al Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.

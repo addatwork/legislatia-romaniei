@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 9
 
-Ministerul Sănătății, împreună cu Ministerul Administrației și Internelor, elaborează și difuzează materiale documentare privind cauzele și consecințele violenței în familie.
+Ministerul Sănătății, împreună cu Ministerul Afacerilor Interne și cu Ministerul Dezvoltării Regionale și Administrației Publice, elaborează și difuzează materiale documentare privind cauzele și consecințele violenței în familie.

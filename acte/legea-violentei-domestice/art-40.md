@@ -1,12 +1,12 @@
 ---
 articol: 40
 titlu: ""
-cale: ["Capitolul IX"]
+cale: ["Capitolul VI"]
 ---
 
 # Articolul 40
 
-(1) Constituie contravenții, dacă, potrivit legii penale, nu constituie infracțiuni, și se sancționează cu amendă între 1.000 lei și 5.000 lei următoarele fapte:
+(1) Constituie contravenții, dacă potrivit legii penale nu constituie infracțiuni, și se sancționează cu amendă între 1.000 lei și 5.000 lei următoarele fapte:
 
 a) refuzul primirii în adăpost ori refuzul de a acorda, la solicitarea motivată a asistentului social, îngrijire medicală gratuită celui aflat în suferință vizibilă, pentru înlăturarea consecințelor violențelor;
 
@@ -18,4 +18,4 @@ b) schimbarea destinației adăpostului.
 
 (4) Contravențiile se constată și sancțiunile se aplică, conform legii, de către asistenții sociali, primar sau împuterniciții acestuia.
 
-(5) Contravențiilor le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare. Capitolul VIIDispoziții finale
+(5) Contravențiilor le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

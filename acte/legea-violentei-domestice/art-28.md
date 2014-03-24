@@ -1,9 +1,9 @@
 ---
 articol: 28
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul IV"]
 ---
 
 # Articolul 28
 
-În cazurile prevăzute la art. 25 alin. (3), victima poate renunța, potrivit art. 246 din Codul de procedură civilă, la judecarea cererii privind ordinul de protecție.
+În cazurile prevăzute la art. 25 alin. (3), victima poate renunța, potrivit art. 406 din Legea nr. 134/2010 privind Codul de procedură civilă, republicată, cu modificările și completările ulterioare, la judecarea cererii privind ordinul de protecție.
