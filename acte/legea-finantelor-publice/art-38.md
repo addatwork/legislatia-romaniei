@@ -1,10 +1,10 @@
 ---
 articol: 38
-titlu: "Prevederi referitoare la investiții publice"
+titlu: "Prezentarea investițiilor publice în proiectul de buget"
 cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 38 - Prevederi referitoare la investiții publice
+# Articolul 38 - Prezentarea investițiilor publice în proiectul de buget
 
 (1) Cheltuielile de investiții finanțate din fonduri publice se cuprind în proiectele de buget, în baza programelor de investiții publice, care se prezintă ca anexă la bugetul fiecărui ordonator principal de credite.
 

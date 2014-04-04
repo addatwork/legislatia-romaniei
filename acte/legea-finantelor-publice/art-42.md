@@ -1,10 +1,10 @@
 ---
 articol: 42
-titlu: ""
+titlu: "Aprobarea proiectelor de investiții publice"
 cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 42
+# Articolul 42 - Aprobarea proiectelor de investiții publice
 
 (1) Documentațiile tehnico-economice aferente obiectivelor/proiectelor de investiții noi, documentațiile de avizare a lucrărilor de intervenții, respectiv notele de fundamentare privind necesitatea și oportunitatea efectuării cheltuielilor aferente celorlalte categorii de investiții incluse la poziția C „Alte cheltuieli de investiții” care se finanțează, potrivit legii, din fonduri publice, se aprobă de către:
 

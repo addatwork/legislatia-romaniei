@@ -1,10 +1,10 @@
 ---
 articol: 43
-titlu: ""
+titlu: "Condiții pentru includerea proiectelor de investiții în proiectul de buget"
 cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 43
+# Articolul 43 - Condiții pentru includerea proiectelor de investiții în proiectul de buget
 
 (1) Obiectivele/Proiectele de investiții și celelalte categorii de investiții se cuprind în programele de investiții anuale, anexe la buget, numai dacă, în prealabil, documentațiile tehnico-economice, documentațiile de avizare a lucrărilor de intervenții, respectiv notele de fundamentare privind necesitatea și oportunitatea efectuării cheltuielilor aferente categoriilor de investiții incluse la poziția C „Alte cheltuieli de investiții” au fost elaborate și aprobate potrivit dispozițiilor legale.
 

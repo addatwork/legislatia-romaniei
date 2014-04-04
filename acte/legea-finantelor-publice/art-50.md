@@ -1,9 +1,9 @@
 ---
 articol: 50
-titlu: ""
+titlu: "Transferurile între ordonatorii principali de credite"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 50
+# Articolul 50 - Transferurile între ordonatorii principali de credite
 
 În situațiile în care, în timpul exercițiului bugetar, pe baza dispozițiilor legale, au loc treceri de unități, acțiuni sau sarcini de la un ordonator principal de credite la altul sau în cadrul aceluiași ordonator principal de credite, Ministerul Finanțelor Publice este autorizat să introducă modificările corespunzătoare în bugetele acestora și în structura bugetului de stat, inclusiv în execuția bugetară, fără afectarea echilibrului bugetar și a Fondului de rezervă bugetară la dispoziția Guvernului.

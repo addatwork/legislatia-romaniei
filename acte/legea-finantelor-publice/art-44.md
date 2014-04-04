@@ -1,10 +1,10 @@
 ---
 articol: 44
-titlu: ""
+titlu: "Monitorizarea de către ordonatorii principali de credite a proiectelor de investiții"
 cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 44
+# Articolul 44 - Monitorizarea de către ordonatorii principali de credite a proiectelor de investiții
 
 (1) Pe parcursul execuției bugetare, ordonatorii principali de credite vor urmări derularea procesului investițional, în conformitate cu dispozițiile prezentei legi, și vor întocmi rapoarte lunare de monitorizare, pe care le vor transmite centralizat, în format electronic, la Ministerul Finanțelor Publice, până cel târziu în a zecea zi lucrătoare inclusiv a lunii curente pentru luna anterioară, detaliate în structura aprobată potrivit programelor de investiții publice, anexe la bugetele acestora.
 

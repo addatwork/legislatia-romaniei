@@ -1,10 +1,10 @@
 ---
 articol: 20
-titlu: ""
+titlu: "Categorii de ordonatori de credite"
 cale: ["Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 20
+# Articolul 20 - Categorii de ordonatori de credite
 
 (1) Ordonatorii de credite sunt de 3 categorii: ordonatori principali, ordonatori secundari și ordonatori terțiari.
 

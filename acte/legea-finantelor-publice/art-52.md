@@ -1,10 +1,10 @@
 ---
 articol: 52
-titlu: ""
+titlu: "Execuția bugetară"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 52
+# Articolul 52 - Execuția bugetară
 
 (1) În procesul execuției bugetare, cheltuielile bugetare parcurg următoarele faze: angajare, lichidare, ordonanțare, plată.
 
@@ -23,6 +23,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 (8) Guvernul poate stabili, prin hotărâre, acțiunile și categoriile de cheltuieli pentru care se pot efectua plăți în avans de până la 30% din fondurile publice, criteriile, procedurile, precum și limitele care se vor folosi în acest scop.
 
 (9) Prin excepție de la prevederile alin. (8), pentru proiectele de cercetare științifică obținute prin competiții naționale se pot efectua plăți în avans de maximum 90%, din fonduri publice, la începutul fiecărei etape de cercetare.
+
+(9^1) Prin excepție de la prevederile alin. (8), pentru finanțarea activităților specifice de producere și difuzare a emisiunilor radiofonice și de televiziune în străinătate, în limba română, precum și pentru amenajarea spațiilor de producție și emisie ale posturilor de radio și televiziune din străinătate controlate de Societatea Română de Radiodifuziune, respectiv de Societatea Română de Televiziune, se pot efectua plăți în avans de până la 100% din fonduri publice. Prin hotărâre a Guvernului se stabilesc categoriile de cheltuieli pentru care se efectuează plăți în avans, procedurile, precum și limitele care se folosesc în acest scop.
 
 (10) Sumele reprezentând plăți în avans, efectuate potrivit alin. (8) și (9) și nejustificate prin bunuri livrate, lucrări executate și servicii prestate până la sfârșitul anului, în condițiile prevederilor contractuale, vor fi recuperate de către instituția publică ce a acordat avansurile și se vor restitui bugetului din care au fost avansate. În cazul nelivrării bunurilor, neefectuării lucrărilor și serviciilor angajate pentru care s-au plătit avansuri, recuperarea sumelor de către instituția publică se face cu perceperea de dobânzi și penalități de întârziere sau majorări de întârziere, după caz, aplicabile pentru veniturile bugetare, calculate pentru perioada de când s-au acordat și până s-au recuperat.
 

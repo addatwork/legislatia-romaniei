@@ -1,10 +1,10 @@
 ---
 articol: 47
-titlu: "Execuția bugetară"
+titlu: "Principii în execuția bugetară"
 cale: ["Capitolul III", "Secțiunea a 4-a"]
 ---
 
-# Articolul 47 - Execuția bugetară
+# Articolul 47 - Principii în execuția bugetară
 
 (1) Prin legile bugetare anuale se prevăd și se aprobă creditele bugetare pentru cheltuielile fiecărui exercițiu bugetar, precum și structura funcțională și economică a acestora.
 

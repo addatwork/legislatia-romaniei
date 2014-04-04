@@ -1,10 +1,10 @@
 ---
 articol: 15
-titlu: ""
+titlu: "Limite privind micșorarea veniturilor și majorarea cheltuielilor bugetare"
 cale: ["Capitolul II", "Secțiunea 1"]
 ---
 
-# Articolul 15
+# Articolul 15 - Limite privind micșorarea veniturilor și majorarea cheltuielilor bugetare
 
 (1) În cazurile în care se fac propuneri de elaborare a unor proiecte de acte normative/măsuri/politici a căror aplicare atrage micșorarea veniturilor sau majorarea cheltuielilor aprobate prin buget, se va întocmi o fișă financiară, care va respecta condițiile prevăzute de Legea nr. 69/2010
 

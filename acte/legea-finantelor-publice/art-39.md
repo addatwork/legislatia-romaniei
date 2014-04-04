@@ -1,10 +1,10 @@
 ---
 articol: 39
-titlu: ""
+titlu: "Informații privind programele de investiții publice"
 cale: ["Capitolul III", "Secțiunea a 3-a"]
 ---
 
-# Articolul 39
+# Articolul 39 - Informații privind programele de investiții publice
 
 (1) Ordonatorii principali de credite vor prezenta anual programul de investiții publice pe surse de finanțare, pe capitole de cheltuieli și, detaliat, pe clasificația economică.
 

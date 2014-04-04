@@ -1,10 +1,10 @@
 ---
 articol: 21
-titlu: ""
+titlu: "Rolul ordonatorilor de credite"
 cale: ["Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 21
+# Articolul 21 - Rolul ordonatorilor de credite
 
 (1) Ordonatorii principali de credite repartizează creditele de angajament și creditele bugetare aprobate pentru bugetul propriu și pentru bugetele instituțiilor publice din subordine sau coordonare, ai căror conducători sunt ordonatori secundari sau terțiari de credite, după caz, în raport cu sarcinile acestora, potrivit legii.
 
