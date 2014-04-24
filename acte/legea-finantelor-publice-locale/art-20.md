@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 # Articolul 20 - Rolul, competențele și responsabilitățile autorităților administrației publice locale
 
-(1) Autoritățile administrației publice locale au următoarele competente și responsabilității în ceea ce privește finanțele publice locale:
+(1) Autoritățile administrației publice locale au următoarele competente și responsabilități în ceea ce privește finanțele publice locale:
 
 a) elaborarea și aprobarea bugetelor locale, în condiții de echilibru bugetar, la termenele și potrivit prevederilor stabilite prin prezenta lege;
 
@@ -28,6 +28,6 @@ i) stabilirea opțiunilor și a priorităților în aprobarea și în efectuarea
 
 j) elaborarea, aprobarea, modificarea și urmărirea realizării programelor de dezvoltare în perspectiva a unităților administrativ-teritoriale ca bază a gestionării bugetelor locale anuale;
 
-k) îndeplinirea și a altor atribuții, competente și responsabilității prevăzute de dispozitile legale.
+k) îndeplinirea și a altor atribuții, competente și responsabilități prevăzute de dispozițiile legale.
 
 (2) Președinților consiliilor județene li se aplică prevederile prezentei legi, similar cu autoritățile executive.

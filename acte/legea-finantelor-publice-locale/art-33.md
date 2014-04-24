@@ -62,11 +62,7 @@ Iv.j - impozitul pe venit încasat pe ansamblul județului în anul anterior anu
 
 Nr. loc.j - numărul locuitorilor din județ;
 
-a^1) în situația în care datele privind impozitul pe venit nu sunt disponibile la finele anului anterior anului pentru care se face repartizarea, impozitul pe venit pe unitățile administrativ-teritoriale componente ale județului, utilizat în calculele prevăzute la lit. a), se determină după următoarea formulă:
-
-Σ[Iv(l)+.... + Iv(n)]
-
-Iv.l = ────────────────────── x 12, n unde:
+a^1) în situația în care datele privind impozitul pe venit nu sunt disponibile la finele anului anterior anului pentru care se face repartizarea, impozitul pe venit pe unitățile administrativ-teritoriale componente ale județului, utilizat în calculele prevăzute la lit. a), se determină după următoarea formulă: unde:
 
 Iv.l - impozitul pe venit încasat pe o unitate administrativ-teritorială componentă a județului;
 
@@ -99,8 +95,6 @@ Sumele rămase nerepartizate în prima etapă se reportează pentru etapa a doua
 e) sumele rămase nerepartizate în prima etapă se repartizează la toate unitățile administrativ-teritoriale din județ, în funcție de capacitatea financiară a acestora, determinată pe baza impozitului pe venit încasat pe locuitor în anul anterior anului de calcul, folosindu-se următoarea formulă:
 
 Ivm.j Nr.loc.l
-
-- ------- x ---------
 
 Ivm.l Nr.loc.j
 

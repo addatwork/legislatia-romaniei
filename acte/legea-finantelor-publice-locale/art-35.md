@@ -16,4 +16,4 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (5) Guvernul derulează programe naționale de dezvoltare în vederea stimulării asocierii unităților administrativ-teritoriale și a creșterii capacității administrative a acestora, finanțate anual din bugetul de stat, prin bugetul Ministerului Administrației și Internelor.
 
-(6) Oblibațiile financiare rezultate din acorduri de cooperare, de infratire sau de aderare a unităților administrativ-teritoriale la asociații interne organizate la nivel național ori la organizații internaționale cu personalitate juridică, hotarate de autoritățile deliberative, în condițiile legii, se suportă din bugetele locale ale acestora.
+(6) Obligațiile financiare rezultate din acorduri de cooperare, de înfrățire sau de aderare a unităților administrativ-teritoriale la asociații interne organizate la nivel național ori la organizații internaționale cu personalitate juridică, hotărâte de autoritățile deliberative, în condițiile legii, se suporta din bugetele locale ale acestora.
