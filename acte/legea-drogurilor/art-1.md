@@ -37,3 +37,7 @@ m) program psihologic și social - totalitatea serviciilor de evaluare, consilie
 n) circuit terapeutic - ansamblul de programe terapeutice aplicate consumatorului dependent de droguri în mod complex, multidisciplinar, multisectorial și continuu, având ca scop ameliorarea stării de sănătate;
 
 o) evaluare - determinarea caracteristicilor psihologice și sociale ale consumatorului de către centrele de prevenire, evaluare și consiliere antidrog, în vederea includerii și supravegherii consumatorului într-un program psihologic și social de către managerul de caz.
+
+p) program național de prevenire și asistență medicală, psihologică și socială a consumatorilor de droguri - instrument de planificare strategică și financiară a politicilor publice antidrog, reprezentând ansamblul de acțiuni multianuale care au ca scop dezvoltarea și consolidarea sistemului național integrat de prevenire a consumului de droguri și serviciilor de asistență pentru consumatorii de droguri, implementate de către Agenția Națională Antidrog;
+
+q) program de interes național de prevenire și asistență medicală, psihologică și socială a consumatorilor de droguri - instrument de planificare strategică și financiară a politicilor publice antidrog, reprezentând ansamblul de acțiuni multianuale care răspund priorităților naționale în domeniu prin asigurarea complementarității proiectelor de prevenire a consumului de droguri și serviciilor de asistență pentru consumatorii de droguri, implementate de către societatea civilă.
