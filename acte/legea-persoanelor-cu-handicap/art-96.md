@@ -20,7 +20,9 @@ d) informarea opiniei publice despre drepturile adulților cu handicap prin camp
 
 e) transcrierea sau traducerea materialelor informative și culturale în sistemele de acces la informație, specifice persoanelor încadrate în anumite categorii de handicap: alfabet Braille, înregistrări audio, scriere vizuală cu litere mărite, limbaj mimico-gestual, pictograme;
 
-f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Handicap.
+f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Handicap;
+
+g) dezvoltarea de servicii de asistență vie și alte forme sau servicii de asistență adecvată a handicapului.
 
 (3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii, Familiei și Protecției Sociale, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
 
