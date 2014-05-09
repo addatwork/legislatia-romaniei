@@ -18,4 +18,4 @@ b) universități sau centre de cercetare fără scop lucrativ;
 
 c) investitori instituționali, inclusiv fonduri de dezvoltare regională;
 
-d) autorități ale administrației publice locale, respectiv primăriile;
+d) autorități ale administrației publice locale, respectiv consilii locale ale unităților administrativ-teritoriale cu un buget anual mai mic de echivalentul în lei a 10 milioane euro și cu o populație mai mică de 5.000 de locuitori.

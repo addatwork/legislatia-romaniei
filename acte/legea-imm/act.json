@@ -1,16 +1,16 @@
 {
   "cod": "legea-imm",
   "titlu": "Legea IMM-urilor (Legea nr. 346/2004)",
-  "in_vigoare_din": "2013-04-01",
+  "in_vigoare_din": "2014-05-09",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 681 din 29 iulie 2004",
   "act_modificator": {
-    "titlu": "Legea nr. 71/2013",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 171 din 29 martie 2013",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/146469"
+    "titlu": "Legea nr. 62/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 328 din 6 mai 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/157929"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/146609",
-  "articole": 41,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/158004",
+  "articole": 43,
   "cuprins": [
     {
       "nivel": 0,
@@ -50,7 +50,7 @@
     {
       "nivel": 1,
       "eticheta": "Secțiunea a 6-a",
-      "denumire": "Formarea profesională"
+      "denumire": "Formarea profesională și antreprenorială"
     },
     {
       "nivel": 1,
