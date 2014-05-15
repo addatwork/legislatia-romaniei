@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul VII"]
 
 # Articolul 39
 
-(1) Informațiile privind sănătatea persoanelor se păstrează la direcțiile de sănătate publică teritoriale, la direcțiile de sănătate publică ale ministerelor cu rețea sanitară proprie, precum și la instituțiile desemnate și pot fi folosite în scopul întocmirii rapoartelor statistice nenominalizate, în vederea evaluării stării de sănătate a populației.
+(1) Informațiile privind sănătatea persoanelor se păstrează la direcțiile de sănătate publică teritoriale, la autoritățile de sănătate publică ale ministerelor cu rețea sanitară proprie, precum și la instituțiile desemnate și pot fi folosite în scopul întocmirii rapoartelor statistice nenominalizate, în vederea evaluării stării de sănătate a populației.
 
 (2) Folosirea în alte scopuri a informațiilor înregistrate se poate admite numai dacă este îndeplinită una dintre următoarele condiții:
 

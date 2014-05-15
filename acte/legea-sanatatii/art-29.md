@@ -13,3 +13,5 @@ a) cabinete medicale ambulatorii ale medicilor de familie și de alte specialit�
 b) unități sanitare publice și private cu paturi.
 
 (2) Unitățile prevăzute la alin. (1) au obligația asigurării condițiilor de mobilitate a informației medicale în format electronic, prin utilizarea sistemului dosarului electronic de sănătate al pacientului. În situația în care se utilizează un alt sistem informatic, acesta trebuie să fie compatibil cu acest sistem din platforma informatică din asigurările de sănătate, caz în care furnizorii sunt obligați să asigure condițiile de securitate și confidențialitate în procesul de transmitere a datelor.
+
+(3) Modalitatea de utilizare și completare a dosarului electronic de sănătate al pacientului va fi stabilită prin norme metodologice de aplicare a prevederilor referitoare la dosarul electronic de sănătate al pacientului, care se aprobă prin hotărâre a Guvernului.

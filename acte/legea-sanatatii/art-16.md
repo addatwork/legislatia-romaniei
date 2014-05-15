@@ -18,7 +18,7 @@ d) asigură activitatea de inspecție sanitară de stat;
 
 e) coordonează, implementează și monitorizează proiectele finanțate în cadrul fondurilor comunitare, precum și acorduri bilaterale, Pactul de stabilitate în domeniul sănătății și alte acorduri internaționale în domeniul de competență;
 
-f) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății, rețeaua de asistență medicală.
+f) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății, rețeaua de asistență medicală;
 
 g) aprobă, prin ordin al ministrului, protocoalele standardizate la nivel național, elaborate de comisiile de specialitate ale Ministerului Sănătății, cu consultarea societăților medicale de profil.
 

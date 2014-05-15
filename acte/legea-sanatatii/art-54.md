@@ -25,3 +25,5 @@ c) din alte surse, inclusiv din donații și sponsorizări, în condițiile legi
 (6) Achiziționarea medicamentelor, materialelor sanitare, dispozitivelor medicale și altele asemenea prevăzute la alin. (5) se realizează prin proceduri de achiziție publică organizate de Ministerul Sănătății sau de unitățile sanitare cu paturi care implementează programele naționale de sănătate, după caz, cu respectarea dispozițiilor legale în vigoare privind achizițiile publice.
 
 (7) Lista medicamentelor care se asigură în cadrul programelor naționale de sănătate se aprobă prin hotărâre a Guvernului.
+
+(8) Modalitatea privind includerea, extinderea indicațiilor, neincluderea sau excluderea medicamentelor în/din lista menționată la alin. (7) este prevăzută la art. 232^1.
