@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 a) este încheiat cu respectarea condițiilor de formă prevăzute de lege;
 
-b) identifică corect numele sau denumirea părților și menționează codul numeric personal, dacă este atribuit, numărul de identificare fiscală, codul de înregistrare fiscală ori codul unic de înregistrare, după caz, atribuit acestora;
+b) identifică corect numele sau denumirea părților și menționează codul numeric personal sau, după caz, numărul de identificare fiscală, dacă este atribuit, codul de înregistrare fiscală ori codul unic de înregistrare, după caz, atribuit acestora;
 
 c) individualizează imobilul printr-un număr de carte funciară și un număr cadastral sau topografic, după caz;
 
