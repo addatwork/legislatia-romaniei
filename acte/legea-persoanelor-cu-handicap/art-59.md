@@ -6,13 +6,13 @@ cale: ["Capitolul III", "Secțiunea a 6-a"]
 
 # Articolul 59
 
-Persoanele cu handicap au următoarele obligații:
+(1) Persoanele cu handicap au următoarele obligații:
 
 a) să se prezinte din oficiu pentru evaluare/reevaluare la structurile competente în domeniu;
 
 b) să se prezinte din oficiu pentru reevaluare la comisiile de evaluare pentru încadrarea în grad și tip de handicap, cu cel puțin 30 de zile înainte de expirarea termenului de valabilitate al certificatului de încadrare în grad și tip de handicap;
 
-c) să se prezinte pentru reevaluare, la solicitarea structurilor competente în domeniu, indiferent de termenul de valabilitate al certificatului de încadrare în grad și tip de handicap;
+c) să se prezinte pentru reevaluare, la solicitarea structurilor competente în domeniu, cu excepția persoanelor cu handicap a căror afecțiune a generat deficiențe funcționale și/sau structural-anatomice într-un stadiu ireversibil, care nu pot urma programe de recuperare și pentru care comisia de evaluare a stabilit un termen permanent de valabilitate a certificatului de încadrare în grad și tip de handicap;
 
 d) să depună diligențele necesare pentru a beneficia de drepturile prevăzute de lege;
 
@@ -23,3 +23,9 @@ f) să depună diligențe pentru încadrarea în muncă, în condițiile legii, 
 g) să colaboreze cu asistenții sociali și echipele de specialiști, în scopul recuperării, reabilitării, orientării profesionale și integrării sociale;
 
 h) să aducă la cunoștința direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în termen de 48 de ore de la luarea la cunoștință, orice modificare cu privire la gradul de handicap, domiciliu sau reședință, starea materială și alte situații de natură să modifice acordarea drepturilor prevăzute de lege.
+
+(2) Persoanele pentru care comisia de evaluare a stabilit un termen permanent de valabilitate a certificatului de încadrare în grad și tip de handicap se prezintă pentru reevaluare în următoarele situații:
+
+a) solicită acest lucru ca urmare a agravării condiției lor medico-psihosociale;
+
+b) sunt convocate de către structurile competente în cazul existenței unor suspiciuni justificate privind încălcarea prevederilor legale referitoare la încadrarea în grad și tip de handicap.
