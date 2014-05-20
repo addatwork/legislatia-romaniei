@@ -1,27 +1,15 @@
 {
   "cod": "cod-penal",
   "titlu": "Codul penal (Legea nr. 286/2009)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "la intrarea în vigoare",
+  "in_vigoare_din": "2014-05-20",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 24 iulie 2009",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 27/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 180 din 20 martie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/136303"
-    },
-    {
-      "titlu": "Legea nr. 63/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 258 din 19 aprilie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/137234"
-    },
-    {
-      "titlu": "Legea nr. 187/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/143710",
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 265/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 372 din 20 mai 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/158344"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/158408",
   "articole": 447,
   "cuprins": [
     {

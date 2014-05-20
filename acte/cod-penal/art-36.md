@@ -6,7 +6,7 @@ cale: ["Partea generală", "Titlul II", "Capitolul V"]
 
 # Articolul 36 - Pedeapsa pentru infracțiunea continuată și infracțiunea complexă
 
-(1) Infracțiunea continuată se sancționează cu pedeapsa prevăzută de lege pentru infracțiunea săvârșită, al cărei maxim se poate majoră cu cel mult 3 ani în cazul pedepsei închisorii, respectiv cu cel mult o treime în cazul pedepsei amenzii.
+(1) Infracțiunea continuată se sancționează cu pedeapsa prevăzută de lege pentru infracțiunea săvârșită, al cărei maxim se poate majora cu cel mult 3 ani în cazul pedepsei închisorii, respectiv cu cel mult o treime în cazul pedepsei amenzii.
 
 (2) Infracțiunea complexă se sancționează cu pedeapsa prevăzută de lege pentru acea infracțiune.
 

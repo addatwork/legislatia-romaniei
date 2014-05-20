@@ -34,7 +34,7 @@ l) dreptul de a se afla în anumite localități stabilite de instanță;
 
 m) dreptul de a se afla în anumite locuri sau la anumite manifestări sportive, culturale ori la alte adunări publice, stabilite de instanță;
 
-n) dreptul de a comunică cu victima sau cu membri de familie ai acesteia, cu persoanele cu care a comis infracțiunea sau cu alte persoane, stabilite de instanță, ori de a se apropia de acestea;
+n) dreptul de a comunica cu victima sau cu membri de familie ai acesteia, cu persoanele cu care a comis infracțiunea sau cu alte persoane, stabilite de instanță, ori de a se apropia de acestea;
 
 o) dreptul de a se apropia de locuința, locul de muncă, școala sau alte locuri unde victima desfășoară activități sociale, în condițiile stabilite de instanța de judecată.
 
