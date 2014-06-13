@@ -1,0 +1,11 @@
+---
+articol: 21
+titlu: "Comunicarea prin telefon"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 21 - Comunicarea prin telefon
+
+(1) În cazul în care un profesionist operează o linie telefonică pentru a putea fi contactat prin telefon cu privire la contractul încheiat, consumatorul nu este obligat să plătească, la contactarea profesionistului, mai mult decât tariful de bază.
+
+(2) Alineatul (1) nu aduce atingere dreptului furnizorilor de servicii de comunicații electronice de a taxa aceste apeluri.

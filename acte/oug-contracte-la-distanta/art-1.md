@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: "Obiect"
+cale: ["Capitolul I"]
+---
+
+# Articolul 1 - Obiect
+
+Prezenta ordonanță de urgență reglementează drepturile consumatorilor în cadrul contractelor încheiate cu profesioniștii, pentru asigurarea unui nivel înalt de protecție a consumatorilor și o bună funcționare a pieței.

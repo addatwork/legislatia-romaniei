@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: "Sarcina probei"
+cale: ["Capitolul II"]
+---
+
+# Articolul 5 - Sarcina probei
+
+Sarcina probei în ceea ce privește îndeplinirea cerințelor în materie de informare stabilite în prezentul capitol revine profesionistului.
