@@ -40,7 +40,7 @@ i) distribuitorul produsului, în cazul în care importatorul nu poate fi identi
 
 7. prestator - operatorul economic care furnizează servicii;
 
-8. produs - bun material a cărui destinație finală este consumul sau utilizarea individuală ori colectivă; sunt considerate produse energia electrică, energia termică, apa și gazele livrate pentru consumul individual;
+8. abrogat;
 
 9. produs sigur - produsul care, folosit în condiții normale sau previzibile, nu prezintă riscuri sau care prezintă riscuri minime, ținând seama de întrebuințarea acestuia; riscul se consideră acceptabil și compatibil cu un grad înalt de protecție pentru siguranța și sănătatea consumatorilor, în funcție de următoarele aspecte:
 
