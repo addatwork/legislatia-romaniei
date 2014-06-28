@@ -1,0 +1,11 @@
+---
+articol: 37
+titlu: ""
+cale: ["Titlul I", "Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 37
+
+(1) Măsurile prevăzute de prezentul titlu se vor aplica cu respectarea regulilor în materia ajutorului de stat.
+
+(2) Prevederile prezentului titlu nu sunt aplicabile în privința contractelor financiare calificate și a operațiunilor de compensare bilaterală în baza unui contract financiar calificat sau a unui acord de compensare bilaterală.

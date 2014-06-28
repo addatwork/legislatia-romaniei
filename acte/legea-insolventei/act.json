@@ -1,0 +1,262 @@
+{
+  "cod": "legea-insolventei",
+  "titlu": "Legea insolvenței (Legea nr. 85/2014)",
+  "in_vigoare_din": "2014-06-28",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 466 din 25 iunie 2014",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/159286",
+  "articole": 344,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul preliminar",
+      "denumire": ""
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Domeniul de reglementare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Principiile fundamentale ale procedurilor de prevenire a insolvenței și de insolvență. Definiții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Principii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Proceduri de prevenire a insolvenței"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Mandatul ad-hoc"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Concordatul preventiv"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Beneficiarii procedurii. Organele care aplică procedura"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Încheierea și omologarea concordatului preventiv"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Închiderea procedurii concordatului preventiv"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Procedura insolvenței"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Aspecte generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Organele care aplică procedura. Participanții la procedură"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Deschiderea procedurii și efectele acesteia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Primele măsuri. Întocmirea tabelului de creanțe. Contestațiile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Situația unor acte juridice ale debitorului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Reorganizarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Falimentul și lichidarea activelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Atragerea răspunderii pentru intrarea în insolvență"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Închiderea procedurii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții speciale privind procedura insolvenței grupului de societăți"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Prevederi speciale privind competența și organele care aplică procedura"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Deschiderea procedurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Măsuri procedurale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții privind falimentul instituțiilor de credit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Deschiderea procedurii și efectele acesteia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Tranzacții privind cumpărarea de active și asumarea de pasive"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Răspunderea organelor de conducere, a cenzorilor și a personalului de execuție sau cu atribuții de control din instituția de credit ajunsă în faliment"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Închiderea procedurii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Alte dispoziții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții privind falimentul societăților de asigurare/reasigurare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Răspunderea organelor de conducere ale societății de asigurare/reasigurare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Închiderea procedurii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Insolvența transfrontalieră"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Raporturile cu statele terțe"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții privind coordonarea procedurii insolvenței grupurilor de societăți"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Reglementarea raporturilor de drept internațional privat în domeniul falimentului instituțiilor de credit"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Reglementarea raporturilor de drept internațional privat în domeniul falimentului societăților de asigurare/reasigurare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Domeniul de aplicare. Competențe și legea aplicabilă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Informarea și drepturile creditorilor de asigurări"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Reguli privind procedura falimentului, aplicabilă sucursalelor societăților de asigurare/reasigurare din alte state membre ale Uniunii Europene, care au sediul în România"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Sucursalele societăților de asigurare/reasigurare din statele terțe"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

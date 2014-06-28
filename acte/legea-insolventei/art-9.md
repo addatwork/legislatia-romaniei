@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 9
+
+Curtea de apel este instanța de apel pentru hotărârile pronunțate de președintele tribunalului sau de judecătorul-sindic, după caz. Hotărârile curții de apel sunt definitive.
