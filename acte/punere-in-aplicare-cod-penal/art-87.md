@@ -16,7 +16,7 @@ Ordonanța de urgență a Guvernului nr. 244/2000 privind siguranța barajelor, 
 
 "Art. 23. - (1) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani sau cu amendă următoarele fapte:
 
-a) executarea barajelor fără acordul de funcționare în siguranță a barajului, de natură să punăîn pericol populația sau mediul;
+a) executarea barajelor fără acordul de funcționare în siguranță a barajului, de natură să pună în pericol populația sau mediul;
 
 b) funcționarea barajelor fără autorizație de funcționare în condiții de siguranță, punând în pericol populația sau mediul;
 

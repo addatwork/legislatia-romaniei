@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 6
 
-Decăderile, interdicțiile și incapacitățile decurgând din condamnări pronunțate în baza legii vechi își produc efectele până la intervenirea reabilitării de drept sau dispunerea reabilitării judecătorești, în măsura în care fapta pentru care să pronunțat condamnarea este prevăzută și de legea penală nouă și dacă decăderile, interdicțiile și incapacitățile sunt prevăzute de lege.
+Decăderile, interdicțiile și incapacitățile decurgând din condamnări pronunțate în baza legii vechi își produc efectele până la intervenirea reabilitării de drept sau dispunerea reabilitării judecătorești, în măsura în care fapta pentru care s-a pronunțat condamnarea este prevăzută și de legea penală nouă și dacă decăderile, interdicțiile și incapacitățile sunt prevăzute de lege.
