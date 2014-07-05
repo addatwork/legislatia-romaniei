@@ -6,10 +6,10 @@ cale: ["Capitolul III"]
 
 # Articolul 47
 
-(1) Consiliile parohiale sau organele reprezentative ale schiturilor și manastirilor, precum și ale instituțiilor de învățământ, pot cere restituirea terenurilor cu vegetație forestieră, păduri, zavoaie, tufarisuri, pajiști împădurite, care le-au aparținut în proprietate, în limita suprafețelor pe care le-au avut în proprietate, dar nu mai mult de 30 ha, indiferent dacă sunt situate pe raza mai multor localități.
+(1) Consiliile parohiale sau organele reprezentative ale schiturilor și mănăstirilor, precum și ale instituțiilor de învățământ, pot cere restituirea terenurilor cu vegetație forestieră, păduri, zăvoaie, tufărișuri, pajiști permanente împădurite, care le-au aparținut în proprietate, în limita suprafețelor pe care le-au avut în proprietate, dar nu mai mult de 30 ha, indiferent dacă sunt situate pe raza mai multor localități.
 
 (2) Cererile împreună cu actele doveditoare de proprietate se fac în termenul, cu procedura și în condițiile prevăzute la art. 9 alin. (3)-(9).
 
-(3) Consiliile locale ale comunelor, orașelor și municipiilor pot cere restituirea în proprietate privată a terenurilor cu vegetație forestieră, păduri, zavoaie, tufarisuri, pajiști împădurite, în baza actelor care le atesta această calitate, cu procedura și în condițiile prevăzute la art. 9 alin. (3)-(9).
+(3) Consiliile locale ale comunelor, orașelor și municipiilor pot cere restituirea în proprietate privată a terenurilor cu vegetație forestieră, păduri, zăvoaie, tufărișuri, pajiști permanente împădurite, în baza actelor care le atesta aceasta calitate, cu procedura și în condițiile prevăzute la art. 9 alin. (3)-(9).
 
 (4) Dispozițiile art. 45 alin. (2) rămân aplicabile.
