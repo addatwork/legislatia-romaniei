@@ -6,7 +6,7 @@ cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 3-a", "§1"]
 
 # Articolul 64 - Procedura de judecată. Căi de atac
 
-(1) Instanța va comunică părților cererea de intervenție și copii de pe înscrisurile care o însoțesc.
+(1) Instanța va comunica părților cererea de intervenție și copii de pe înscrisurile care o însoțesc.
 
 (2) După ascultarea intervenientului și a părților, instanța se va pronunța asupra admisibilității în principiu a intervenției, printr-o încheiere motivată.
 

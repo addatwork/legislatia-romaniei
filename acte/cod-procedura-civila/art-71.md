@@ -10,4 +10,4 @@ cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 3-a", "§2", "I"]
 
 (2) Tot astfel, pârâtul, chemat în judecată pentru predarea unui bun sau a folosinței acestuia, va fi scos din proces dacă declară că va preda bunul celui al cărui drept va fi stabilit prin hotărâre judecătorească. Bunul în litigiu va fi pus sub sechestru judiciar de către instanța învestită cu judecarea cauzei, dispozițiile art. 971 și următoarele fiind aplicabile.
 
-(3) În aceste cazuri, judecata va continua numai între reclamant și terțul chemat în judecată. Hotărârea se va comunică și pârâtului, căruia îi este opozabilă.
+(3) În aceste cazuri, judecata va continua numai între reclamant și terțul chemat în judecată. Hotărârea se va comunica și pârâtului, căruia îi este opozabilă.

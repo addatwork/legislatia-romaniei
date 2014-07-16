@@ -6,7 +6,7 @@ cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 3-a", "§2", "II"]
 
 # Articolul 74 - Procedura de judecată
 
-(1) Instanța va comunică celui chemat în garanție cererea și copii de pe înscrisurile ce o însoțesc, precum și copii de pe cererea de chemare în judecată, întâmpinare și de pe înscrisurile de la dosar.
+(1) Instanța va comunica celui chemat în garanție cererea și copii de pe înscrisurile ce o însoțesc, precum și copii de pe cererea de chemare în judecată, întâmpinare și de pe înscrisurile de la dosar.
 
 (2) Dispozițiile art. 64 și art. 65 alin. (1) și (2) se aplică în mod corespunzător.
 
