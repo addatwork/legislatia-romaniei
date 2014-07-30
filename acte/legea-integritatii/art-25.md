@@ -13,3 +13,5 @@ cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 (3) Fapta persoanei cu privire la care s-a constatat starea de incompatibilitate sau de conflict de interese constituie temei pentru eliberarea din funcție ori, după caz, constituie abatere disciplinară și se sancționează potrivit reglementării aplicabile demnității, funcției sau activității respective.
 
 (4) Prin derogare de la dispozițiile legilor speciale care reglementează răspunderea disciplinară, sancțiunile disciplinare care pot fi aplicate ca urmare a săvârșirii unor abateri dintre cele cuprinse în prezenta lege nu pot consta în mustrare sau avertisment.
+
+> Alin. (2) teza a doua este constituțional în măsura în care „aceeași funcție” se referă la toate funcțiile eligibile prevăzute la art. 1: Decizia Curții Constituționale nr. 418/2014 (Monitorul Oficial nr. 563 din 30 iulie 2014).
