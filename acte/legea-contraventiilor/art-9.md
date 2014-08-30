@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 (2) Sancțiunea prevăzută la alin. (1) se stabilește alternativ cu amenda.
 
-(3) În cazul în care contravenientul nu a achitat amenda în termen de 30 de zile de la rămânerea definitivă a sancțiunii și nu există posibilitatea executării silite, organul din care face parte agentul constatator va sesiza instanța de judecată pe a cărei rază teritorială s-a săvârșit contravenția, în vederea înlocuirii amenzii cu sancțiunea obligării contravenientului la prestarea unei activități în folosul comunității, ținându-se seama de partea din amendă care a fost achitată.
+(3) În cazul în care contravenientul persoană fizică nu a achitat amenda în termen de 30 de zile de la rămânerea definitivă a sancțiunii și nu există posibilitatea executării silite, organul de specialitate al unității administrativ-teritoriale prevăzut la art. 39 alin. (2) lit. a) în a cărui rază teritorială domiciliază contravenientul va sesiza instanța judecătorească în a cărei circumscripție domiciliază acesta, în vederea înlocuirii amenzii cu sancțiunea obligării contravenientului la prestarea unei activități în folosul comunității, ținându-se seama de partea din amendă care a fost achitată.
 
 (4) La primul termen de judecată, instanța, cu citarea contravenientului, poate acorda acestuia, la cerere, un termen de 30 de zile, în vederea achitării integrale a amenzii.
 
