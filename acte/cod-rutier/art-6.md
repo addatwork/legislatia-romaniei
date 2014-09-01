@@ -18,7 +18,7 @@ cale: ["Capitolul I"]
 
 5. autostradă - drumul național de mare capacitate și viteză, semnalizat special, rezervat exclusiv circulației autovehiculelor, cu sau fără remorci, care nu servește proprietății riverane, prevăzut cu două căi unidirecționale, separate printr-o zonă mediană sau, în mod excepțional, prin alte modalități, cu excepția unor locuri speciale sau cu caracter temporar, având cel puțin două benzi de circulație pe sens și bandă de urgență, intersecții denivelate și accese limitate, intrarea și ieșirea fiind permise numai prin locuri special amenajate;
 
-6. autovehicul - orice vehicul echipat, prin construcție, cu un motor cu propulsie, în scopul deplasării pe drum. Mopedele, troleibuzele și tractoarele rutiere sunt considerate autovehicule. Vehiculele care se deplasează pe șine, denumite tramvaie, tractoarele folosite exclusiv în exploatările agricole și forestiere, precum și vehiculele destinate pentru efectuarea de servicii sau lucrări, denumite mașini autopropulsate, care se deplasează numai ocazional pe drumul public, nu sunt considerate autovehicule;
+6. autovehicul - orice vehicul echipat cu motor de propulsie, utilizat în mod obișnuit pentru transportul persoanelor sau mărfurilor pe drum ori pentru tractarea, pe drum, a vehiculelor utilizate pentru transportul persoanelor sau mărfurilor. Vehiculele care se deplasează pe șine, denumite tramvaie, precum și tractoarele agricole sau forestiere nu sunt considerate autovehicule. Troleibuzele sunt considerate autovehicule;
 
 6^1. anvelope de iarnă - anvelope omologate conform Directivei 92/23/CE a Consiliului din 31 martie 1992 privind pneurile autovehiculelor și ale remorcilor acestora, precum și montarea lor, Regulamentului Comisiei Economice pentru Europa a Organizației Națiunilor Unite (CEE-ONU) nr. 30 sau Regulamentului Comisiei Economice pentru Europa a Organizației Națiunilor Unite CEE-ONU nr. 54, după caz.
 
@@ -40,7 +40,7 @@ cale: ["Capitolul I"]
 
 14. drum public - orice cale de comunicație terestră, cu excepția căilor ferate, special amenajată pentru traficul pietonal sau rutier, deschisă circulației publice; drumurile care sunt închise circulației publice sunt semnalizate la intrare cu inscripții vizibile;
 
-15. unități de asistență medicală autorizate - unitățile sanitare cu personal calificat și cu dotare corespunzătoare pentru examinarea medicală ambulatorie a candidaților la obținerea permisului de conducere și a conducătorilor de autovehicule sau de tramvai, autorizate de autoritatea de sănătate publică județeană sau de cea a municipiului București, după caz;
+15. unități de asistență medicală autorizate - unitățile sanitare cu personal calificat și cu dotare corespunzătoare pentru examinarea medicală ambulatorie a candidaților la obținerea permisului de conducere și a conducătorilor de autovehicule, de tractoare agricole sau forestiere ori de tramvaie, autorizate de autoritatea de sănătate publică județeană sau de cea a municipiului București, după caz;
 
 16. intersecție - orice încrucișare, joncțiune sau bifurcare de drumuri la nivel, inclusiv spațiile formate de acestea;
 
@@ -54,11 +54,11 @@ cale: ["Capitolul I"]
 
 18. masă totală maximă autorizată - masa maximă a unui vehicul încărcat, declarată admisibilă în urma omologării de către autoritatea competentă;
 
-19. mijloc tehnic certificat - dispozitivul care dovedește consumul de produse ori substanțe stupefiante sau al medicamentelor cu efecte similare acestora ori prezența în aerul expirat a alcoolului sau prin care se probează încălcări ale unor reguli de circulație;
+19. mijloc tehnic certificat - dispozitivul care dovedește consumul de substanțe psihoactive ori prezența în aerul expirat a alcoolului sau prin care se probează încălcări ale unor reguli de circulație;
 
 20. mijloc tehnic omologat și verificat metrologic - dispozitivul care stabilește concentrația de alcool în aerul expirat ori destinat măsurării vitezei;
 
-21. moped - vehicul, cu două sau trei roți, a cărui viteză maximă prin construcție este mai mare de 25 km/h, dar nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală continuă maximă nu depășește 4 kW, iar masa proprie a vehiculului nu depășește 350 kg, neincluzând masa bateriilor în cazul vehiculului electric. Este asimilat mopedului cvadriciclul ușor, astfel cum este definit la pct. 6 partea A din anexa nr. 1 la secțiunea 4 din Reglementările privind omologarea de tip și eliberarea cărții de identitate a vehiculelor rutiere, precum și omologarea de tip a produselor utilizate la acestea - RNTR 2, aprobate prin Ordinul ministrului lucrărilor publice, transporturilor și locuinței nr. 211/2003, cu modificările și completările ulterioare;
+21. moped - autovehicul, cu două sau trei roți, a cărui viteză maximă prin construcție este mai mare de 25 km/h, dar nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală continuă maximă nu depășește 4 kW, iar masa proprie a vehiculului nu depășește 350 kg, neincluzând masa bateriilor în cazul vehiculului electric. Este asimilat mopedului cvadriciclul ușor, astfel cum este definit la pct. 6 partea A din anexa nr. 1 la secțiunea 4 din Reglementările privind omologarea de tip și eliberarea cărții de identitate a vehiculelor rutiere, precum și omologarea de tip a produselor utilizate la acestea - RNTR 2, aprobate prin Ordinul ministrului lucrărilor publice, transporturilor și locuinței nr. 211/2003, cu modificările și completările ulterioare;
 
 22. motocicletă - autovehiculul cu două roți, cu sau fără ataș, echipat cu un motor care are o capacitate cilindrică mai mare de 50 cmc și/sau a cărui viteză maximă, prin construcție, depășește 45 km/h;
 
@@ -70,15 +70,15 @@ cale: ["Capitolul I"]
 
 26. prioritate de trecere - dreptul unui participant la trafic de a trece înaintea celorlalți participanți la trafic cu care se intersectează, în conformitate cu prevederile legale privind circulația pe drumurile publice;
 
-27. remorcă - vehiculul fără motor destinat a fi tractat de un autovehicul sau de un tractor;
+27. remorcă - vehiculul fără motor destinat a fi tractat de un autovehicul sau de un tractor agricol sau forestier;
 
 28. remorcă ușoară - remorca a cărei masă totală maximă autorizată nu depășește 750 kg;
 
-29. semiremorcă - remorca a cărei masă totală maximă autorizată este preluată în parte de către un autovehicul sau de către un tractor;
+29. semiremorcă - remorca a cărei masă totală maximă autorizată este preluată în parte de către un autovehicul sau de către un tractor agricol sau forestier;
 
-30. tractor - vehiculul cu motor, pe roți sau pe șenile, conceput special pentru a trage sau a împinge anumite utilaje sau remorci folosite în exploatările agricole ori forestiere sau pentru alte lucrări, care se deplasează numai ocazional pe drumul public;
+30. tractor agricol sau forestier - orice vehicul cu motor, care circulă pe roți sau pe șenile, având cel puțin două axe, a cărui principală funcție constă în puterea sa de tracțiune, conceput în special pentru a trage, a împinge, a transporta ori a acționa anumite echipamente, utilaje sau remorci utilizate în exploatarea agricolă ori forestieră și a cărui utilizare pentru transportul pe drum al persoanelor sau al mărfurilor ori pentru tractarea, pe drum, a vehiculelor utilizate pentru transportul persoanelor sau al mărfurilor nu este decât o funcție secundară. Sunt asimilate tractorului agricol sau forestier vehiculele destinate efectuării de servicii ori lucrări, denumite mașini autopropulsate;
 
-31. tractor rutier - tractorul pe roți, cu cel puțin două axe, utilizat pentru executarea de lucrări, precum și pentru tractarea unor remorci folosite pentru transportul de persoane sau bunuri și care se deplasează, de regulă, pe drumul public;
+31. Abrogat.
 
 32. trecere la nivel - încrucișarea la nivel dintre un drum public și o cale ferată sau linie de tramvai, care dispune de o platformă independentă;
 

@@ -1,21 +1,14 @@
 {
   "cod": "cod-rutier",
   "titlu": "Codul rutier (OUG nr. 195/2002)",
-  "in_vigoare_din": "2014-02-01",
+  "in_vigoare_din": "2014-09-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 670 din 3 august 2006",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 187/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-    },
-    {
-      "titlu": "Legea nr. 255/2013",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Ordonanța Guvernului nr. 21/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 635 din 29 august 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/160955"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/74028",
   "articole": 142,
   "anexe": 1,

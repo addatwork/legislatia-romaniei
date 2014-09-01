@@ -60,7 +60,7 @@ n) categoria D: autovehiculul destinat transportului de persoane având mai mult
 
 o) categoria DE: ansamblul de vehicule constând dintr-un autovehicul trăgător din categoria D și o remorcă a cărei masă totală maximă autorizată este mai mare de 750 kg. Remorca nu trebuie să fie destinată transportului de persoane;
 
-p) categoria Tr: tractor, mașini și utilaje autopropulsate agricole, forestiere sau pentru lucrări;
+p) categoria Tr: tractoare agricole sau forestiere.
 
 r) categoria Tb: troleibuz;
 

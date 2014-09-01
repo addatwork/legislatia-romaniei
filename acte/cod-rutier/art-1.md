@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 (2) Dispozițiile prevăzute în prezenta ordonanță de urgență au ca scop asigurarea desfășurării fluente și în siguranță a circulației pe drumurile publice, precum și ocrotirea vieții, integrității corporale și a sănătății persoanelor participante la trafic sau aflate în zona drumului public, protecția drepturilor și intereselor legitime ale persoanelor respective, a proprietății publice și private, cât și a mediului.
 
-(3) Autoritatea competentă în domeniul circulației pe drumurile publice privind inițierea și avizarea unor reglementări, precum și aplicarea și exercitarea controlului privind respectarea normelor din acest domeniu este Ministerul Administrației și Internelor, prin Inspectoratul General al Poliției Române.
+(3) Autoritatea competentă în domeniul circulației pe drumurile publice privind inițierea și avizarea unor reglementări, precum și aplicarea și exercitarea controlului privind respectarea normelor din acest domeniu este Ministerul Afacerilor Interne, prin Inspectoratul General al Poliției Române.
 
 (4) Reglementările privind circulația pe drumurile publice se emit, după caz, de către autoritățile publice centrale sau locale cu atribuții în acest domeniu, numai cu avizul Inspectoratului General al Poliției Române și cu respectarea acordurilor și convențiilor internaționale la care România este parte.
 

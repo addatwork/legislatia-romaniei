@@ -14,6 +14,6 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (3) Pentru vehiculele prevăzute la art. 13 alin. (2) și art. 14 alin. (1), autoritatea care le înregistrează eliberează proprietarilor acestora certificate și plăcuțe cu numere de înregistrare, conform categoriei din care fac parte vehiculele respective.
 
-(4) Forma, dimensiunile și conținutul certificatului de înmatriculare și ale certificatului de înregistrare se stabilesc prin ordin al ministrului administrației și internelor, care se publică în Monitorul Oficial al României, Partea I.
+(4) Forma, dimensiunile și conținutul certificatului de înmatriculare și ale certificatului de înregistrare se stabilesc prin ordin al ministrului afacerilor interne, care se publică în Monitorul Oficial al României, Partea I.
 
 (5) Este interzisă punerea în circulație a unui vehicul, înmatriculat sau înregistrat, care nu are montate plăcuțe cu numărul de înmatriculare sau de înregistrare atribuite de autoritatea competentă ori dacă acestea nu sunt conforme cu standardele în vigoare, precum și în cazul în care certificatul de înmatriculare sau de înregistrare este reținut, iar dovada înlocuitoare a acestuia este eliberată fără drept de circulație sau termenul de valabilitate a expirat.

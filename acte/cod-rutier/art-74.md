@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 4-a"]
 
 # Articolul 74
 
-(1) Pe autostrăzi este interzisă circulația pietonilor, a autovehiculelor cu gabarite sau mase depășite, fără autorizație specială de transport eliberată de administratorul drumului public, conform reglementărilor în vigoare, a vehiculelor cu tracțiune animală, a animalelor, a vehiculelor trase sau împinse cu mâna, a bicicletelor și mopedelor, a tractoarelor și mașinilor autopropulsate pentru lucrări agricole, precum și a vehiculelor care, prin construcție sau din alte cauze, nu pot depăși viteza de 50 km/h.
+(1) Pe autostrăzi este interzisă circulația pietonilor, a autovehiculelor cu gabarite sau mase depășite, fără autorizație specială de transport eliberată de administratorul drumului public, conform reglementărilor în vigoare, a vehiculelor cu tracțiune animală, a animalelor, a vehiculelor trase sau împinse cu mâna, a bicicletelor și mopedelor, a tractoarelor agricole sau forestiere și mașinilor autopropulsate pentru lucrări agricole, precum și a vehiculelor care, prin construcție sau din alte cauze, nu pot depăși viteza de 50 km/h.
 
 (2) De asemenea, pe autostrăzi sunt interzise învățarea conducerii unui vehicul, încercările prototipurilor de șasiuri și de autovehicule, manifestațiile, defilările, caravanele publicitare, antrenamentele și competițiile sportive de orice fel, precum și cortegiile.
 

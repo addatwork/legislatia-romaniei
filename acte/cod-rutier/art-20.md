@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 20
 
-(1) Pentru a conduce pe drumurile publice autovehicule, tramvaie, tractoare folosite exclusiv la exploatările agricole și forestiere sau mașini autopropulsate, conducătorii acestora trebuie să posede permis de conducere corespunzător.
+(1) Pentru a conduce pe drumurile publice autovehicule, tramvaie ori tractoare agricole sau forestiere, conducătorii acestora trebuie să posede permis de conducere corespunzător.
 
 (2) Permisele de conducere se eliberează pentru următoarele categorii de vehicule: AM, A1, A2, A, B1, B, BE, C1, C1E, C, CE, D1, D1E, D, DE, Tr, Tb sau Tv.
 

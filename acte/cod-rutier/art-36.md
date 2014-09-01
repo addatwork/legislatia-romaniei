@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 # Articolul 36
 
-(1) Conducătorii de autovehicule și persoanele care ocupă locuri prevăzute prin construcție cu centuri sau dispozitive de siguranță omologate trebuie să le poarte în timpul circulației pe drumurile publice, cu excepția cazurilor prevăzute în regulament.
+(1) Conducătorii de autovehicule și tractoare agricole sau forestiere și persoanele care ocupă locuri prevăzute prin construcție cu centuri sau dispozitive de siguranță omologate trebuie să le poarte în timpul circulației pe drumurile publice, cu excepția cazurilor prevăzute în regulament.
 
 (2) Pe timpul deplasării pe drumurile publice, conducătorii motocicletelor, mopedelor și persoanele transportate pe acestea au obligația să poarte cască de protecție omologată.
 

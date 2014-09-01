@@ -14,7 +14,7 @@ b) 110 km/h pe autostrăzi, 90 km/h pe drumurile expres sau pe cele naționale e
 
 c) 90 km/h pe autostrăzi, 80 km/h pe drumurile expres sau pe cele naționale europene (E) și 70 km/h pentru celelalte categorii de drumuri, pentru autovehiculele din categoriile A1, B1 și C1;
 
-d) 45 km/h, pentru tractoare și mopede.
+d) 45 km/h, pentru tractoare agricole sau forestiere și mopede.
 
 (2) Viteza maximă admisă în afara localităților pentru autovehiculele care tractează remorci sau semiremorci este cu 10 km/h mai mică decât viteza maximă admisă pentru categoria din care face parte autovehiculul trăgător.
 

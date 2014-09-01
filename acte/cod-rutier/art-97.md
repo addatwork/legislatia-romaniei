@@ -18,7 +18,7 @@ d) ridicarea vehiculelor staționate neregulamentar.
 
 (2) Reținerea permisului de conducere ori a certificatului de înmatriculare sau de înregistrare se face de către polițistul rutier, de regulă odată cu constatarea faptei, eliberându-se titularului o dovadă înlocuitoare cu sau fără drept de circulație."
 
-(3) Perioada în care titularul permisului de conducere nu are dreptul de a conduce un autovehicul sau tramvai se consideră suspendare, conform dispozițiilor art. 96 alin. (2) lit. b).
+(3) Perioada în care titularul permisului de conducere nu are dreptul de a conduce un autovehicul, tractor agricol sau forestier ori tramvai se consideră perioadă de suspendare a exercitării dreptului de a conduce.
 
 (4) Retragerea permisului de conducere se dispune de către poliția rutieră dacă titularul acestuia a fost declarat inapt pentru a conduce vehicule pe drumurile publice de către o unitate de asistență medicală autorizată.
 

@@ -14,7 +14,7 @@ cale: ["Capitolul VII"]
 
 3. nerespectarea de către pietoni a normelor privind circulația pe drumurile publice;
 
-4. neîndeplinirea obligației proprietarului sau a utilizatorului de autovehicul de a solicita documentul de constatare a avariilor produse acestuia în alte împrejurări decât în urma unui accident de circulație;
+4. neîndeplinirea obligației proprietarului sau a utilizatorului de autovehicul și tractor agricol sau forestier de a solicita documentul de constatare a avariilor produse acestuia în alte împrejurări decât în urma unui accident de circulație;
 
 5. nerespectarea normelor privind circulația pe drumurile publice de către conducătorii coloanelor militare, ai grupurilor organizate autorizate și cortegiilor;
 
@@ -22,7 +22,7 @@ cale: ["Capitolul VII"]
 
 7. conducerea unui vehicul avariat peste termenul de 30 de zile de la data eliberării documentului de constatare a avariei;
 
-8. nerespectarea obligației pasagerilor aflați într-un autovehicul de a purta, în timpul deplasării pe drumurile publice, centura sau dispozitivele de siguranță omologate;
+8. nerespectarea obligației pasagerilor aflați într-un autovehicul și tractor agricol sau forestier de a purta, în timpul deplasării pe drumurile publice, centura sau dispozitivele de siguranță omologate;
 
 9. nerespectarea obligației de către persoana transportată pe motocicletă sau pe moped de a purta, în timpul deplasării pe drumurile publice, casca de protecție omologată;
 
@@ -30,7 +30,7 @@ cale: ["Capitolul VII"]
 
 11. nerespectarea regulilor de circulație de către conducătorii de animale;
 
-12. nerespectarea obligației de a aplica semnul distinctiv pe autovehicule conduse de persoane care au mai puțin de un an vechime de la dobândirea permisului de conducere;
+12. nerespectarea obligației de a aplica semnul distinctiv pe autovehicule și tractoare agricole sau forestiere conduse de persoane care au mai puțin de un an vechime de la dobândirea permisului de conducere;
 
 13. lăsarea liberă în timpul conducerii a volanului, ghidonului sau a manetei de comandă a vehiculului;
 
@@ -44,4 +44,4 @@ cale: ["Capitolul VII"]
 
 18. conducerea pe drumurile publice a unui vehicul cu defecțiuni tehnice, altele decât cele prevăzute la art. 102 alin. (3) lit. b), ori care are lipsă unul sau mai multe elemente de caroserie sau aceasta este deteriorată vizibil.
 
-(2) Amenda contravențională prevăzută la alin. (1) se aplică și conducătorului de autovehicul sau tramvai care săvârșește o faptă pentru care se aplică 2 puncte de penalizare, conform art. 108 alin. (1) lit. a).
+(2) Amenda contravențională prevăzută la alin. (1) se aplică și conducătorului de autovehicul, tractor agricol sau forestier ori tramvai care săvârșește o faptă pentru care se aplică 2 puncte de penalizare, conform art. 108 alin. (1) lit. a).
