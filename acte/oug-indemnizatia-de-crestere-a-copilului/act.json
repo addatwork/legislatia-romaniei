@@ -1,15 +1,22 @@
 {
   "cod": "oug-indemnizatia-de-crestere-a-copilului",
   "titlu": "Indemnizația de creștere a copilului (OUG nr. 111/2010)",
-  "in_vigoare_din": "2014-02-01",
+  "in_vigoare_din": "2014-09-27",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 830 din 10 decembrie 2010",
-  "act_modificator": {
-    "titlu": "Legea nr. 187/2012",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/154818",
+  "act_modificator": [
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 124/2011",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 938 din 30 decembrie 2011",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/134179"
+    },
+    {
+      "titlu": "Legea nr. 132/2011",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 452 din 28 iunie 2011",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/129633"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/161566",
   "articole": 39,
   "cuprins": []
 }
