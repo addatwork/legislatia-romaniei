@@ -18,7 +18,7 @@ Până la data de 31 decembrie 2013 plata drepturilor prevăzute la alin. (1) se
 
 (3) Abrogat.
 
-(4) Din bugetul Ministerului Sănătății, de la bugetul de stat și din venituri proprii, se asigură fonduri pentru spitalele regionale de urgență și spitalele județene de urgență de grad II, pentru îngrijirea cazurilor critice ale căror costuri nu pot fi acoperite din fondurile obținute pe baza contractelor cu casele de asigurări de sănătate.
+(4) Fondurile pentru îngrijirea cazurilor critice ale căror costuri nu pot fi acoperite din sumele obținute pe baza contractelor cu casele de asigurări de sănătate vor fi asigurate de la bugetul de stat, prin bugetul Ministerului Sănătății, și din venituri proprii.
 
 (4^1) Lista spitalelor, a secțiilor din structura acestora, detalierea cheltuielilor, modalitatea de distribuire a fondurilor prevăzute la alin. (4), precum și orice alte termene și condiții se stabilesc prin ordin al ministrului sănătății.
 
