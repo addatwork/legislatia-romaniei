@@ -15,3 +15,5 @@ cale: ["Capitolul II"]
 (2) Instanța de contencios administrativ este competentă să soluționeze litigiile care apar în fazele premergătoare încheierii unui contract administrativ, precum și orice litigii legate de încheierea, modificarea, interpretarea, executarea și încetarea contractului administrativ.
 
 (3) La soluționarea litigiilor prevăzute la alin. (2) se are în vedere regula după care principiul libertății contractuale este subordonat principiului priorității interesului public.
+
+> Alin. (1) este constituțional în măsura în care decretele de numire a judecătorilor Curții Constituționale nu sunt controlate sub aspectul „înaltei competențe profesionale”: Decizia Curții Constituționale nr. 459/2014 (Monitorul Oficial nr. 712 din 30 septembrie 2014).
