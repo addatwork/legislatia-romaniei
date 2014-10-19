@@ -14,6 +14,6 @@ Ordonanța Guvernului nr. 94/1999 privind participarea României la procedurile 
 
 2. La articolul 7, după alineatul (3) se introduc două noi alineate, alineatele (3^1) și (3^2), cu următorul cuprins:
 
-"(3^1) Intimatul va depune întâmpinare în termen de cel mult 5 zile de la comunicarea cererii de apel. Apelantul va depune răspuns la întâmpinare în termen de cel mult 3 zile de la comunicarea întâmpinării depuse de intimați.
+"(3^1) Intimatul va depune întâmpinare în termen de cel mult 5 zile de la comunicarea cererii de apel. Apelantul va depune răspuns la întâmpinare în termen de cel mult 3 zile de la comunicarea întâmpinării depuse de intimat.
 
 (3^2) Apelul se judecă în termen de 20 de zile de la înregistrarea dosarului la instanța de apel."

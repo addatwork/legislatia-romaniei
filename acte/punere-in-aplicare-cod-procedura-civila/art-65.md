@@ -22,7 +22,7 @@ Legea nr. 33/2007 privind organizarea și desfășurarea alegerilor pentru Parla
 
 4. La articolul 19^1, alineatul (7) se modifică și va avea următorul cuprins:
 
-"(7) Contestațiile privind admiterea sau respingerea semnelor electorale se depun, în scris, la Tribunalul București, în cel mult 24 de ore de la expirarea termenului prevăzut la alin. (6), și se soluționează de către acesta în cel mult două zile de la înregistrarea contestației. Hotărârea este definitivă și se comunică contestatarilor și Biroului Electoral Central în cel mult 24 de ore."
+"(7) Contestațiile privind admiterea sau respingerea semnelor electorale se depun, în scris, la Tribunalul București, în cel mult 24 de ore de la expirarea termenului prevăzut la alin. (6), și se soluționează de către acesta în cel mult două zile de la înregistrarea contestației. Hotărârea este definitivă și se comunică contestatorilor și Biroului Electoral Central în cel mult 24 de ore."
 
 5. La articolul 23^4, alineatele (2) și (3) vor avea următorul cuprins:
 
