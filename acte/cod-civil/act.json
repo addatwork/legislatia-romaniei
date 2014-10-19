@@ -1,15 +1,15 @@
 {
   "cod": "cod-civil",
   "titlu": "Codul civil (Legea nr. 287/2009)",
-  "in_vigoare_din": "2013-04-29",
+  "in_vigoare_din": "2014-10-19",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 505 din 15 iulie 2011",
   "act_modificator": {
-    "titlu": "Rectificarea Legii nr. 287/2009",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 246 din 29 aprilie 2013",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147460"
+    "titlu": "Legea nr. 138/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 753 din 16 octombrie 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/162199"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/147552",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/162242",
   "articole": 2664,
   "cuprins": [
     {
