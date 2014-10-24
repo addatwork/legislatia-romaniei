@@ -13,3 +13,5 @@ cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 4-a", "§2"]
 (3) La redactarea cererii și a motivelor de recurs, precum și în exercitarea și susținerea recursului, persoanele fizice vor fi asistate și, după caz, reprezentate, sub sancțiunea nulității, numai de către un avocat, în condițiile legii, cu excepția cazurilor prevăzute la art. 13 alin. (2).
 
 (4) În cazul contestației în anulare și al revizuirii, dispozițiile prezentului articol se aplică în mod corespunzător.
+
+> Alin. (3) este suspendat din 24 octombrie 2014, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs prin avocat: declarat neconstituțional prin Decizia Curții Constituționale nr. 462/2014 (Monitorul Oficial nr. 775 din 24 octombrie 2014).
