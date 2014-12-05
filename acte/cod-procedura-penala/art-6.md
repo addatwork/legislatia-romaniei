@@ -1,9 +1,9 @@
 ---
 articol: 6
-titlu: "Ne bis în idem"
+titlu: "Ne bis in idem"
 cale: ["Partea generală", "Titlul I"]
 ---
 
-# Articolul 6 - Ne bis în idem
+# Articolul 6 - Ne bis in idem
 
 Nicio persoană nu poate fi urmărită sau judecată pentru săvârșirea unei infracțiuni atunci când față de acea persoană s-a pronunțat anterior o hotărâre penală definitivă cu privire la aceeași faptă, chiar și sub altă încadrare juridică.

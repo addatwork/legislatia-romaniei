@@ -22,7 +22,7 @@ f) dreptul de a fi ascultată;
 
 g) dreptul de a adresa întrebări inculpatului, martorilor și experților;
 
-g^1) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunică în limba română;
+g^1) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunica în limba română;
 
 h) dreptul de a fi asistată de avocat sau reprezentată;
 

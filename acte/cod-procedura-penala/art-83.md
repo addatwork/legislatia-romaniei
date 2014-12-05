@@ -20,7 +20,7 @@ d) dreptul de a propune administrarea de probe în condițiile prevăzute de leg
 
 e) dreptul de a formula orice alte cereri ce țin de soluționarea laturii penale și civile a cauzei;
 
-f) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunică în limba română;
+f) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunica în limba română;
 
 g) dreptul de a apela la un mediator, în cazurile permise de lege;
 
