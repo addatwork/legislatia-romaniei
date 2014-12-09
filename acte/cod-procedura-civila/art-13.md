@@ -14,4 +14,4 @@ cale: ["Titlul PRELIMINAR", "Capitolul II"]
 
 (4) Instanța poate dispune înfățișarea în persoană a părților, chiar atunci când acestea sunt reprezentate.
 
-> Alin. (2) teza a doua este suspendat din 24 octombrie 2014, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs prin avocat: declarat neconstituțional prin Decizia Curții Constituționale nr. 462/2014 (Monitorul Oficial nr. 775 din 24 octombrie 2014).
+> Alin. (2) teza a doua nu mai produce efecte din 9 decembrie 2014, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs prin avocat: declarat neconstituțional prin Decizia Curții Constituționale nr. 462/2014 (Monitorul Oficial nr. 775 din 24 octombrie 2014).

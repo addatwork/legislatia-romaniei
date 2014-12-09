@@ -14,4 +14,4 @@ cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 4-a", "§2"]
 
 (4) În cazul contestației în anulare și al revizuirii, dispozițiile prezentului articol se aplică în mod corespunzător.
 
-> Alin. (3) este suspendat din 24 octombrie 2014, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs prin avocat: declarat neconstituțional prin Decizia Curții Constituționale nr. 462/2014 (Monitorul Oficial nr. 775 din 24 octombrie 2014).
+> Alin. (3) nu mai produce efecte din 9 decembrie 2014, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs prin avocat: declarat neconstituțional prin Decizia Curții Constituționale nr. 462/2014 (Monitorul Oficial nr. 775 din 24 octombrie 2014).
