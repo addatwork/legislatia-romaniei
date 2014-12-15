@@ -1,23 +1,16 @@
 {
   "cod": "cod-procedura-penala",
   "titlu": "Codul de procedură penală (Legea nr. 135/2010)",
-  "in_vigoare_din": "2014-12-05",
+  "in_vigoare_din": "2014-12-15",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 486 din 15 iulie 2010",
-  "act_modificator": [
-    {
-      "titlu": "Decizia Curții Constituționale nr. 599/2014",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 886 din 5 decembrie 2014",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/163597"
-    },
-    {
-      "titlu": "Decizia Curții Constituționale nr. 641/2014",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 887 din 5 decembrie 2014",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/163600"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/163653",
-  "articole": 623,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 82/2014",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 911 din 15 decembrie 2014",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/163828"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/163895",
+  "articole": 624,
   "cuprins": [
     {
       "nivel": 0,
