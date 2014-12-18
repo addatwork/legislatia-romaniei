@@ -10,8 +10,6 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 (1^1) Finanțarea serviciilor de ambulanță județene, respectiv a Serviciului de Ambulanță București-Ilfov se asigură de la bugetul de stat prin bugetul Ministerului Sănătății. Criteriile de alocare a fondurilor se aprobă prin ordin al ministrului sănătății.
 
-Până la data de 31 decembrie 2013 plata drepturilor prevăzute la alin. (1) se asigură din bugetul aprobat Ministerului Sănătății pe anul 2013 la titlul 10 "Cheltuieli de personal".
-
 (1^2) Consultațiile de urgență la domiciliu și transportul sanitar neasistat pot fi realizate și de furnizori privați prin relație contractuală directă cu casa de asigurări de sănătate, sub coordonarea serviciilor publice de ambulanță.
 
 (2) Donațiile și sponsorizările către serviciile publice de urgență nu pot fi efectuate în vederea obținerii unor privilegii care duc la discriminare în acordarea asistenței de urgență, cum ar fi: asigurarea asistenței medicale de urgență sau a primului ajutor calificat în mod preferențial donatorului, sponsorului sau altor persoane.
