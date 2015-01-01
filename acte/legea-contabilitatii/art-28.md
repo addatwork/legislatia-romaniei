@@ -6,7 +6,9 @@ cale: ["Capitolul IV"]
 
 # Articolul 28
 
-(1) Persoanele prevăzute la art. 1 alin. (1)-(4) au obligația să întocmească situații financiare anuale, inclusiv în situația fuziunii, divizării sau lichidării acestora, în condițiile legii.
+(1) Persoanele prevăzute la art. 1 alin. (1)-(4) au obligația să întocmească situații financiare anuale.
+
+(1^1) Prevederile alin. (1) se aplică și în cazul fuziunii, divizării sau lichidării, în condițiile legii, caz în care situațiile financiare au aceleași componente cu situațiile financiare anuale.
 
 (2) Ministerul Finanțelor Publice poate stabili întocmirea și depunerea la unitățile teritoriale ale Ministerului Finanțelor Publice a situațiilor financiare sau a unor raportări contabile și la alte perioade decât anual, în cadrul exercițiului financiar.
 
@@ -28,7 +30,7 @@ cale: ["Capitolul IV"]
 
 (11) Situațiile financiare anuale și raportările contabile pot fi întocmite și semnate de persoane fizice sau juridice, autorizate potrivit legii, membre ale Corpului Experților Contabili și Contabililor Autorizați din România.
 
-(12) Situațiile financiare anuale și raportările contabile ale persoanelor prevăzute la art. 5 alin. (1^1) se întocmesc și se semnează de către persoanele care organizează și conduc contabilitatea acestora.
+(12) Abrogat.
 
 (13) Situațiile financiare anuale și raportările contabile se semnează și de către administratorul sau persoana care are obligația gestionării entității.
 

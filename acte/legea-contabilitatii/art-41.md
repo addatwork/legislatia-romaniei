@@ -24,7 +24,7 @@ e) întocmirea, semnarea și depunerea în termenul legal la unitățile teritor
 
 f) întocmirea, semnarea și depunerea la Ministerul Finanțelor Publice și la unitățile teritoriale ale acestuia, precum și la instituțiile publice ierarhic superioare a situațiilor financiare trimestriale și anuale ale instituțiilor publice, potrivit legii;
 
-g) depunerea declarației din care să rezulte că persoanele prevăzute la art. 1 alin. (1)-(3) nu au desfășurat activitate, respectiv a înștiințării prevăzute la art. 27 alin. (3^1) lit. b);
+g) depunerea declarației din care să rezulte că persoanele prevăzute la art. 1 alin. (1)-(3) nu au desfășurat activitate, respectiv a înștiințării prevăzute la art. 27 alin. (6) lit. b);
 
 3. prezentarea de situații financiare care conțin date eronate sau necorelate, inclusiv cu privire la identificarea persoanei raportoare;
 
@@ -38,4 +38,4 @@ g) depunerea declarației din care să rezulte că persoanele prevăzute la art.
 
 8. nedepunerea, potrivit prezentei legi, a situațiilor financiare anuale, a situațiilor financiare anuale consolidate, precum și a raportărilor contabile;
 
-9. nerespectarea prevederilor art. 10 cu privire la organizarea și conducerea contabilității.
+9. nerespectarea prevederilor art. 10 și 36^1.

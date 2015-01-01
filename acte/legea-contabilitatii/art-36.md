@@ -18,7 +18,7 @@ b) celelalte persoane juridice, în termen de 120 de zile de la încheierea exer
 
 (4) Situațiile financiare anuale întocmite în vederea efectuării operațiunilor de fuziune, divizare sau a lichidării persoanelor respective se depun la unitățile teritoriale ale Ministerului Finanțelor Publice în condițiile prevăzute de reglementările contabile emise în acest sens.
 
-(5) Consiliul de administrație, respectiv directoratul societății-mamă, definită astfel de reglementările contabile aplicabile, este obligat ca în termen de 15 zile de la data aprobării acestora să depună la unitățile teritoriale ale Ministerului Finanțelor Publice situațiile financiare anuale consolidate, potrivit prevederilor legale în vigoare.
+(5) Consiliul de administrație, respectiv directoratul societății-mamă, definită astfel de reglementările contabile aplicabile, este obligat să depună la unitățile teritoriale ale Ministerului Finanțelor Publice situațiile financiare anuale consolidate, potrivit prevederilor legale în vigoare, în termen de 15 zile de la aprobarea acestora, dar nu mai târziu de 8 luni de la încheierea exercițiului financiar al societății-mamă.
 
 (6) Instituțiile publice ai căror conducători au calitatea de ordonatori de credite, precum și direcțiile generale ale finanțelor publice județene și a municipiului București depun un exemplar al situațiilor financiare trimestriale și anuale la instituțiile ierarhic superioare la termenele prevăzute la alin. (7)-(10).
 

@@ -12,12 +12,8 @@ cale: ["Capitolul I"]
 
 (3) Normele și reglementările contabile specifice anumitor domenii de activitate se elaborează și se emit de instituțiile cu atribuții în acest sens, cu avizul Ministerului Finanțelor Publice, după cum urmează:
 
-a) de către Banca Națională a României, pentru instituțiile de credit, instituțiile financiare nebancare, definite potrivit reglementărilor legale, înscrise în Registrul general, instituțiile de plată și instituțiile emitente de monedă electronică, definite potrivit legii, care acordă credite legate de serviciile de plată și a căror activitate este limitată la prestarea de servicii de plată, respectiv emitere de monedă electronică și prestare de servicii de plată și pentru Fondul de garantare a depozitelor în sistemul bancar;
+a) de către Banca Națională a României, pentru instituțiile de credit, instituțiile financiare nebancare, definite potrivit reglementărilor legale, înscrise în Registrul general, instituțiile de plată și instituțiile emitente de monedă electronică, definite potrivit legii, care acordă credite legate de serviciile de plată și a căror activitate este limitată la prestarea de servicii de plată, respectiv emitere de monedă electronică și prestare de servicii de plată, și pentru Fondul de garantare a depozitelor în sistemul bancar;
 
-b) de către Comisia de Supraveghere a Asigurărilor, pentru entitățile autorizate, reglementate și supravegheate de această instituție;
-
-c) de către Comisia de Supraveghere a Sistemului de Pensii Private, pentru entitățile autorizate, reglementate și supravegheate de această instituție;
-
-d) de către Comisia Națională a Valorilor Mobiliare, pentru entitățile autorizate, reglementate și supravegheate de această instituție.
+b) de către Autoritatea de Supraveghere Financiară, pentru entitățile autorizate, reglementate și supravegheate de această instituție.
 
 (4) Elaborarea reglementărilor prevăzute la alin. (1), (2) și (3) se face cu consultarea organismelor profesionale de profil.

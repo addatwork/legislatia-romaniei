@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) Pentru instituțiile publice documentul oficial de prezentare a situației patrimoniului aflat în administrarea statului și a unităților administrativ-teritoriale și a execuției bugetului de venituri și cheltuieli este situația financiară trimestrială și anuală.
 
-(3) Societățile-mamă, definite astfel în reglementările contabile aplicabile grupurilor de societăți, întocmesc și prezintă și situații financiare anuale consolidate.
+(3) Societățile-mamă, definite astfel în reglementările contabile aplicabile grupurilor de societăți, întocmesc și prezintă și situații financiare anuale consolidate, în condițiile prevăzute de reglementările contabile aplicabile.
