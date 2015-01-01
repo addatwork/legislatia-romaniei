@@ -16,17 +16,17 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 a) indemnizație lunară, indiferent de venituri:
 
-1. în cuantum de 202 lei, pentru adultul cu handicap grav;
+1. 234 lei, pentru adultul cu handicap grav;
 
-2. în cuantum de 166 lei, pentru adultul cu handicap accentuat;
+2. 193 lei, pentru adultul cu handicap accentuat;
 
 b) buget personal complementar lunar, indiferent de venituri:
 
-1. în cuantum de 91 lei, pentru adultul cu handicap grav;
+1. 106 lei, pentru adultul cu handicap grav;
 
-2. în cuantum de 68 lei, pentru adultul cu handicap accentuat;
+2. 79 lei, pentru adultul cu handicap accentuat;
 
-3. în cuantum de 33,5 lei, pentru adultul cu handicap mediu.
+3. 39 lei, pentru adultul cu handicap mediu.
 
 (5) Beneficiază de prestația socială prevăzută la alin. (4) lit. b) și familia sau reprezentantul legal al copilului cu handicap grav, accentuat ori mediu pe perioada în care îl are în îngrijire, supraveghere și întreținere.
 
@@ -44,7 +44,7 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (9) De dreptul prevăzut la alin. (2) poate beneficia copilul bolnav de SIDA numai pe perioada în care este îngrijit în familie.
 
-(10) Sumele aferente drepturilor prevăzute la alin. (1)-(5) și cheltuielilor de administrare se vor asigura prin bugetele proprii ale județelor/sectoarelor municipiului București din transferuri de la bugetul de stat către bugetele locale, prevăzute cu această destinație în bugetul Ministerului Muncii, Familiei și Protecției Sociale.
+(10) Sumele aferente drepturilor prevăzute la alin. (1)-(5) și cheltuielilor de administrare se vor asigura prin bugetele proprii ale județelor/sectoarelor municipiului București din transferuri de la bugetul de stat către bugetele locale, prevăzute cu această destinație în bugetul Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.
 
 (11) Plata drepturilor prevăzute la alin. (1)-(5) se realizează prin direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.
 
@@ -52,4 +52,4 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (13) Cuantumul drepturilor se actualizează anual cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
 
-(14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii, Familiei și Protecției Sociale prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.
+(14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.

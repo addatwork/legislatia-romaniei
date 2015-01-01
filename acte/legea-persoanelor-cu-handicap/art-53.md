@@ -12,7 +12,7 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (3) Coordonarea serviciilor sociale furnizate în sistem integrat se face de autoritatea administrației publice locale sau de furnizorul de servicii sociale care înființează, administrează și finanțează centrul.
 
-(4) Ministerul Ministerul Educației, Cercetării și Inovării alocă fonduri de la buget pentru finanțarea cheltuielilor aferente:
+(4) Ministerul Educației Naționale alocă fonduri de la buget pentru finanțarea cheltuielilor aferente:
 
 a) activităților de educație desfășurate în centrele pentru persoanele cu handicap;
 

@@ -24,6 +24,6 @@ f) orice alte obiective corespunzătoare domeniului de activitate al Autorităț
 
 g) dezvoltarea de servicii de asistență vie și alte forme sau servicii de asistență adecvată a handicapului.
 
-(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii, Familiei și Protecției Sociale, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
+(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
 
 (4) Metodologia de selectare și finanțare a programelor de interes național se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.

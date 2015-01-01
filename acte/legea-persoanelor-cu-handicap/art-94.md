@@ -18,7 +18,7 @@ d) contribuții lunare de întreținere a persoanelor cu handicap care beneficia
 
 e) donații, sponsorizări și alte surse, în condițiile legii.
 
-(2) Pentru a garanta primirea de către persoanele cu handicap a sumelor reprezentând prestații sociale, acestea vor fi constituite numai din sume provenind de la bugetul de stat și vor fi gestionate de Ministerul Muncii, Familiei și Protecției Sociale prin agențiile teritoriale pentru plăți și inspecție socială.
+(2) Pentru a garanta primirea de către persoanele cu handicap a sumelor reprezentând prestații sociale, acestea vor fi constituite numai din sume provenind de la bugetul de stat și vor fi gestionate de Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice prin agențiile teritoriale pentru plăți și inspecție socială.
 
 (3) Costul mediu lunar de întreținere în centrele rezidențiale pentru persoane cu handicap, precum și nivelul contribuției lunare de întreținere datorate de adulții cu handicap asistați în centre sau de susținătorii acestora se stabilesc prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
 

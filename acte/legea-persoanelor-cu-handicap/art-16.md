@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 16
 
-(1) Educația persoanelor cu handicap este parte integrantă a sistemului național de educație, coordonat de Ministerul Ministerul Educației, Cercetării și Inovării.
+(1) Educația persoanelor cu handicap este parte integrantă a sistemului național de educație, coordonat de Ministerul Educației Naționale.
 
 (2) Educația persoanelor cu handicap se realizează prin:
 
@@ -18,7 +18,7 @@ c) grupe sau clase speciale compacte, integrate în unități preșcolare și ș
 
 d) servicii educaționale prin cadrele didactice itinerante/de sprijin;
 
-e) școlarizare la domiciliu până la absolvirea studiilor liceale, dar nu mai târziu de împlinirea vârstei de 26 de ani, prin grija Ministerului Ministerul Educației, Cercetării și Inovării;
+e) școlarizare la domiciliu până la absolvirea studiilor liceale, dar nu mai târziu de împlinirea vârstei de 26 de ani, prin grija Ministerului Educației Naționale;
 
 f) educația "la patul de spital", pe durata spitalizării;
 

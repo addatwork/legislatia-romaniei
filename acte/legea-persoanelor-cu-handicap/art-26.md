@@ -8,6 +8,8 @@ cale: ["Capitolul II", "Secțiunea a 7-a"]
 
 Persoanele cu handicap grav sau accentuat beneficiază de următoarele facilități fiscale:
 
+a) scutire de impozit pe veniturile din salarii, indemnizații de natură salarială și pensii;
+
 b) scutire de la plata impozitului pe clădire și teren;
 
 c) scutire de la plata taxei asupra autoturismelor, motocicletelor cu ataș și mototriciclurilor, adaptate handicapului;
