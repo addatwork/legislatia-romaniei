@@ -1,10 +1,10 @@
 ---
 articol: 10
-titlu: "Principiul unității"
+titlu: ""
 cale: ["Capitolul II", "Secțiunea 1"]
 ---
 
-# Articolul 10 - Principiul unității
+# Articolul 10
 
 (1) Veniturile și cheltuielile bugetare se înscriu într-un singur document, pentru a se asigura utilizarea eficientă și monitorizarea fondurilor publice.
 

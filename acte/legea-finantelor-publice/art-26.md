@@ -10,7 +10,7 @@ Legile bugetare cuprind:
 
 a) la venituri, estimările anului bugetar;
 
-b) la cheltuieli, creditele bugetare determinate de autorizările conținute în legi specifice, în structura funcțională și economică a acestora;
+b) la cheltuieli, creditele de angajament și creditele bugetare determinate de autorizările conținute în legi specifice, în structură funcțională și economică a acestora;
 
 c) deficitul sau excedentul bugetar, după caz;
 

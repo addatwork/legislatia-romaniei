@@ -10,4 +10,4 @@ Conturile anuale de execuție a bugetului de stat, bugetului asigurărilor socia
 
 a) la venituri: prevederi bugetare inițiale: prevederi bugetare definitive; încasări realizate;
 
-b) la cheltuieli: credite bugetare inițiale; credite bugetare definitive; plati efectuate.
+b) la cheltuieli: credite de angajament inițiale; credite de angajament definitive; credite bugetare inițiale; credite bugetare definitive; plăți efectuate.

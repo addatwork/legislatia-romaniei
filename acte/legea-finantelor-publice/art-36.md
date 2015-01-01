@@ -6,6 +6,8 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 36 - Aprobarea bugetului de către Parlament
 
-(1) Bugetele se aproba de Parlament pe ansamblu, pe părți, capitole, subcapitole, titluri, articole, precum și alineate, după caz, și pe ordonatorii principali de credite, pentru anul bugetar, precum și creditele de angajament pentru acțiuni multianuale.
+(1) Bugetele se aprobă de Parlament pe ansamblu, pe părți, capitole, subcapitole, titluri, articole, precum și alineate, după caz, și pe ordonatorii principali de credite, pentru anul bugetar, precum și creditele de angajament pentru acțiuni anuale și multianuale.
 
-(2) Estimările pentru următorii 3 ani reprezintă informații privind necesarul de finanțare pe termen mediu și nu vor face obiectul autorizării pentru anii bugetari respectivi.
+(2) Creditele bugetare și creditele de angajament estimate pentru următorii 3 ani sunt prezentate Parlamentului și publicate în Monitorul Oficial al României, având valoare orientativă.
+
+(3) Estimările pentru următorii 3 ani reprezintă informații privind necesarul de finanțare pe termen mediu și nu vor face obiectul autorizării pentru anii bugetari respectivi.
