@@ -8,7 +8,7 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (1) Copiii cu vârsta sub 12 ani sau cu înălțimea sub 150 cm trebuie să poarte centuri de siguranță adaptate greutății și dimensiunilor lor, iar cei cu vârsta sub 3 ani se transporta numai în dispozitive de reținere omologate.
 
-(2) Conducătorilor de autovehicule le este interzis sa transporte copii cu vârsta de până la 12 ani pe scaunul din fața, chiar dacă sunt ținuți în brate de persoane majore, în timpul deplasării pe drumurile publice.
+(2) Copiii în vârstă de până la 3 ani nu pot fi transportați în autovehicule care nu sunt echipate cu sisteme de siguranță.
 
 (3) Se interzice conducătorilor de autovehicule, precum și persoanelor care ocupă scaunul din față să țină în brațe animale în timpul deplasării pe drumurile publice.
 
