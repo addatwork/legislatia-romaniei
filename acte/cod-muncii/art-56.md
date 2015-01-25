@@ -12,7 +12,7 @@ a) la data decesului salariatului sau al angajatorului persoană fizică, precum
 
 b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului sau a angajatorului persoană fizică;
 
-c) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare; la data comunicării deciziei de pensie în cazul pensiei de invaliditate, pensiei anticipate parțiale, pensiei anticipate, pensiei pentru limită de vârstă cu reducerea vârstei standard de pensionare;
+c) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare; la data comunicării deciziei de pensie în cazul pensiei de invaliditate de gradul III, pensiei anticipate parțiale, pensiei anticipate, pensiei pentru limită de vârstă cu reducerea vârstei standard de pensionare; la data comunicării deciziei medicale asupra capacității de muncă în cazul invalidității de gradul I sau II;
 
 d) ca urmare a constatării nulității absolute a contractului individual de muncă, de la data la care nulitatea a fost constatată prin acordul părților sau prin hotărâre judecătorească definitivă;
 

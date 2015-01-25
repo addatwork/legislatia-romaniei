@@ -13,3 +13,7 @@ cale: ["Titlul II", "Capitolul I"]
 (3) Angajatorul este obligat ca, anterior începerii activității, să înmâneze salariatului un exemplar din contractul individual de muncă.
 
 (4) Munca prestată în temeiul unui contract individual de muncă constituie vechime în muncă.
+
+(5) Absențele nemotivate și concediile fără plată se scad din vechimea în muncă.
+
+(6) Fac excepție de la prevederile alin. (5) concediile pentru formare profesională fără plată, acordate în condițiile art. 155 și 156.
