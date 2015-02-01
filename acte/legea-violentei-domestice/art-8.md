@@ -12,6 +12,8 @@ cale: ["Capitolul II"]
 
 (3) Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice este autoritatea publică centrală care elaborează politica de asistență socială și promovează drepturile victimelor violenței în familie.
 
+(3^1) Departamentul pentru Egalitate de Șanse între Femei și Bărbați, organ de specialitate al administrației publice centrale, cu personalitate juridică, în subordinea Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, exercită funcțiile de strategie, reglementare, reprezentare și autoritate de stat în domeniul violenței în familie, cu atribuții în elaborarea, coordonarea și aplicarea strategiilor și politicilor Guvernului în domeniul violenței în familie.
+
 (4) Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, prin structurile sale specializate de la nivel central și teritorial, elaborează și aplică măsuri speciale de integrare pe piața muncii a victimelor violenței în familie.
 
 (5) Ministerele și celelalte organe centrale de specialitate ale administrației publice au responsabilitatea elaborării unei strategii la nivel național pentru prevenirea și combaterea fenomenului violenței în familie, inclusiv a unui mecanism intern de coordonare și monitorizare a activităților întreprinse, care se aprobă prin hotărâre a Guvernului, la propunerea Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, a Ministerului Afacerilor Interne și a Ministerului Dezvoltării Regionale și Administrației Publice.
