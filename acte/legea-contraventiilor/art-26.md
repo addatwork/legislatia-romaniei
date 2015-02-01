@@ -10,4 +10,4 @@ cale: ["Capitolul III"]
 
 (2) Dispozițiile alin. (1) se aplică și față de celelalte persoane cărora trebuie să li se comunice copia de pe procesul-verbal, dacă sunt prezente la încheierea acestuia.
 
-(3) În cazul în care contravenientul nu este prezent sau, deși prezent, refuză să semneze procesul-verbal, comunicarea acestuia, precum și a înștiințării de plată se face de către agentul constatator în termen de cel mult o luna de la data încheierii.
+(3) În cazul în care contravenientul nu este prezent sau, deși prezent, refuză să semneze procesul-verbal, comunicarea acestuia, precum și a înștiințării de plată se face de către agentul constatator în termen de cel mult două luni de la data încheierii.
