@@ -6,6 +6,8 @@ cale: ["Capitolul II"]
 
 # Articolul 14
 
+(1) Abrogat.
+
 (2) Funcționarea fără autorizație de mediu este interzisă pentru activitățile care fac obiectul procedurii de autorizare din punct de vedere al protecției mediului.
 
 (3) Funcționarea fără autorizație integrată de mediu este interzisă pentru activitățile supuse legislației privind prevenirea și controlul integrat al poluării.

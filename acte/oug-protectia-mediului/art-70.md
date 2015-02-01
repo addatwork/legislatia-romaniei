@@ -24,6 +24,6 @@ g) să reglementeze, inclusiv prin interzicerea temporară sau permanentă, acce
 
 h) să nu degradeze mediul natural sau amenajat, prin depozitări necontrolate de deșeuri de orice fel;
 
-i) să adopte măsuri obligatorii, pentru persoanele fizice și juridice, cu privire la întreținerea și înfrumusețarea, după caz, a clădirilor, curților și împrejurimilor acestora, a spațiilor verzi din curți și dintre clădiri, a arborilor și arbuștilor decorativi;
+i) să adopte măsuri obligatorii, pentru persoanele fizice și juridice, cu privire la întreținerea și înframusețarea, după caz, a clădirilor, curților și împrejurimilor acestora, a spațiilor verzi din curți și dintre clădiri, a arborilor și arbuștilor decorativi;
 
 j) să inițieze, pe plan local, proiecte de amenajare, de întreținere și dezvoltare a canalizării.

@@ -40,15 +40,27 @@ cale: ["Capitolul XV"]
 
 16. obligația desfășurării pe suprafața ariilor naturale protejate numai a acelor activități conforme prevederilor planurilor de management și regulamentelor ariilor naturale protejate;
 
+17. abrogat;
+
+18. abrogat;
+
+19. abrogat;
+
+20. abrogat;
+
 21. obligația de a nu intra pe suprafața ariilor naturale protejate și a nu practica sporturi în afară drumurilor permise accesului public cu mijloace motorizate bazate pe folosirea combustibililor fosili;
 
 22. obligația de a respecta prevederile planurilor de management și ale regulamentelor ariilor naturale protejate aprobate conform prevederilor legale;
 
 23. obligația de a se legitima la solicitarea expresă a personalului de inspecție și control prevăzut în prezenta ordonanță de urgență;
 
+24. abrogat.
+
 25. obligația de a permite accesul în aria protejată a administratorilor sau custozilor precum și a împuterniciților acestora pe terenurile deținute cu orice titlu.
 
 26. obligația persoanelor fizice de a nu deversa în apele de suprafață sau subterane ape uzate, fecaloid menajere;
+
+27. abrogat;
 
 28. obligația persoanelor fizice și juridice de a marca individual specimenele aparținând speciilor de floră și faună sălbatică pentru care există astfel de prevederi în regulamentele Comisiei Europene privind conservarea speciilor de faună și floră sălbatică prin reglementarea comerțului cu acestea sau în legislația națională specifică, conform metodelor aprobate ori recomandate de Conferința Părților a Convenției privind comerțul internațional cu specii sălbatice de faună și floră pe cale de dispariție, și, în particular, marcarea prin etichetare a caviarului atât pentru comerțul intern, cât și pentru cel internațional.
 
@@ -57,6 +69,8 @@ cale: ["Capitolul XV"]
 1. obligația persoanelor fizice și juridice de solicitare și obținere a actelor de reglementare conform prevederilor legale, precum și a acordului de import/export și a autorizațiilor privind organismele modificate genetic, conform prevederilor legale, în termenele stabilite de autoritate;
 
 1^1. obligația autorităților publice locale de a nu schimba destinația terenurilor amenajate ca spații verzi și/sau prevăzute ca atare în documentațiile de urbanism, de a nu reduce suprafețele acestora ori obligația de a nu le strămuta;
+
+2. abrogat;
 
 3. obligațiile autorităților administrației publice locale privind îmbunătățirea microclimatului urban, prin amenajarea și întreținerea izvoarelor și a luciilor de apă din interiorul localităților și din zonele limitrofe acestora, de a înfrumuseța și proteja peisajul, de a menține curățenia localităților;
 
@@ -85,6 +99,8 @@ cale: ["Capitolul XV"]
 15. obligațiile persoanelor fizice și juridice de a livra, manipula, transporta și de comercializa îngrășămintele chimice și produsele de protecție a plantelor ambalate cu inscripții de identificare, avertizare, prescripții de siguranță și folosire, în condiții în care să nu provoace contaminarea mijloacelor de transport și a mediului;
 
 16. obligațiile persoanelor juridice de a stoca temporar îngrășămintele chimice și produsele de protecție a plantelor numai ambalate și în locuri unde s-au prevăzut toate măsurile de securitate;
+
+17. abrogat;
 
 18. obligațiile persoanelor fizice și juridice de a nu folosi îngrășămintele chimice și produsele de protecție a plantelor în zonele sau pe suprafețele unde sunt instituite măsuri speciale de protecție;
 
@@ -131,6 +147,8 @@ cale: ["Capitolul XV"]
 1^2. obligația titularului de a nu desfășura activități sau de a nu realiza proiecte, planuri ori programe care ar rezulta în urma modificărilor care fac obiectul notificării prevăzute la art. 15 alin. (2) lit. a) până la adoptarea unei decizii potrivit prevederilor art. 16 alin. (4);
 
 2. obligația titularilor activităților care fac obiectul procedurilor de reglementare, din punct de vedere al protecției mediului de a respecta termenele impuse de autoritatea competentă de protecția mediului în derularea acestor proceduri;
+
+3. abrogat;
 
 4. obligațiile persoanelor fizice și juridice de a diminua, modifica sau înceta activitățile generatoare de poluare la cererea motivată a autorităților pentru protecția mediului;
 
