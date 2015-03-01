@@ -26,4 +26,6 @@ cale: []
 
 (10) În cazul în care operatorii economici prevăzuți la alin. (1) nu înmânează clientului bonul fiscal sau înmânează un alt document decât bonul fiscal, cu excepția situației prevăzute la alin. (8), clientul este obligat să solicite operatorului economic înmânarea bonului fiscal.
 
-(11) Operatorii economici prevăzuți la alin. (1) sunt obligați să afișeze la loc vizibil un anunț detaliat de atenționare a clienților cu privire la obligația respectării dispozițiilor prevăzute la alin. (9) și (10).
+(10^1) În cazul în care operatorii economici prevăzuți la alin. (1) refuză emiterea și înmânarea bonului fiscal clientului, cu excepția situației prevăzute la alin. (8), acesta din urmă are dreptul de a beneficia de bunul achiziționat sau de serviciul prestat fără plata contravalorii acestuia.
+
+(11) Operatorii economici prevăzuți la alin. (1) sunt obligați să afișeze la loc vizibil un anunț detaliat de atenționare a clienților cu privire la obligația respectării dispozițiilor prevăzute la alin. (9), (10) și (10^1). Modelul și conținutul anunțului se aprobă prin ordin al ministrului finanțelor publice.
