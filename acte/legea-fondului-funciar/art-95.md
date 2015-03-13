@@ -6,4 +6,4 @@ cale: ["Capitolul VII"]
 
 # Articolul 95
 
-Folosirea definitiva sau folosirea temporara a terenurilor forestiere în alte scopuri decât silvice se aproba de organul silvic județean, până la 1 ha, de Ministerul Mediului și Pădurilor, pentru terenurile în suprafață de până la 100 ha, și de Guvern, pentru cele ce depășesc aceasta suprafață.
+Folosirea definitivă sau folosirea temporară a terenurilor forestiere în alte scopuri decât silvice se aproba de organul silvic județean, până la 1 ha, de Ministerul Mediului și Schimbărilor Climatice, pentru terenurile în suprafață de până la 100 ha, și de Guvern, pentru cele ce depășesc aceasta suprafață.

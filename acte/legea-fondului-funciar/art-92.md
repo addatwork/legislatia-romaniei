@@ -12,7 +12,7 @@ cale: ["Capitolul VII"]
 
 (3) Scoaterea definitivă din circuitul agricol a terenurilor agricole din extravilan, de clasa I și clasa a II-a de calitate, a celor amenajate cu lucrări de îmbunătățiri funciare, precum și a celor plantate cu vii și livezi, prin extinderea intravilanului localităților, se face la propunerea consiliilor locale, prin ordin al directorului Direcției Agricole și de Dezvoltare Rurală, cu avizul Ministerului Agriculturii și Dezvoltării Rurale.
 
-(4) Scoaterea definitiva din circuitul agricol și silvic a terenurilor situate în extravilanul localităților se face cu plata, de către persoanele fizice sau juridice solicitante, a taxelor prevăzute în anexele nr. 1 și 2 la prezenta lege. Din aceste taxe se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Dezvoltării Rurale și, respectiv, a Ministerului Mediului și Pădurilor.
+(4) Scoaterea definitivă din circuitul agricol și silvic a terenurilor situate în extravilanul localităților se face cu plata, de către persoanele fizice sau juridice solicitante, a taxelor prevăzute în anexele nr. 1 și 2 la prezenta lege. Din aceste taxe se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Dezvoltării Rurale și, respectiv, a Ministerului Mediului și Schimbărilor Climatice.
 
 (5) Abrogat.
 
