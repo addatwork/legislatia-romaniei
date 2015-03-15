@@ -1,32 +1,15 @@
 {
   "cod": "legea-fondului-funciar",
   "titlu": "Legea fondului funciar (Legea nr. 18/1991)",
-  "in_vigoare_din": "2015-03-13",
+  "in_vigoare_din": "2015-03-15",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1 din 5 ianuarie 1998",
-  "act_modificator": [
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 209/2005",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1.194 din 30 decembrie 2005",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/67528"
-    },
-    {
-      "titlu": "Legea nr. 247/2005",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 653 din 22 iulie 2005",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/63447"
-    },
-    {
-      "titlu": "Legea nr. 54/1998",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 102 din 4 martie 1998",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/14220"
-    },
-    {
-      "titlu": "Decizia Curții Constituționale nr. 13/2015",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 175 din 13 martie 2015",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/166366"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/166389",
+  "act_modificator": {
+    "titlu": "Legea nr. 38/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 172 din 12 martie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/166322"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/166390",
   "articole": 128,
   "anexe": 2,
   "cuprins": [
