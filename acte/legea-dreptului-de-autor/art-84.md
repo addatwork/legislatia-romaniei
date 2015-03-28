@@ -8,4 +8,4 @@ cale: ["Partea a II-a", "Capitolul X"]
 
 (1) Studiile și proiectele de arhitectură și urbanism expuse în apropierea șantierului operei de arhitectură, precum și construcția realizată după acestea trebuie să poarte scris numele autorului, la loc vizibil, dacă prin contract nu s-a convenit altfel.
 
-(2) Construirea unei opere de arhitectura, realizată total sau parțial după un alt proiect, nu poate fi făcuta decît cu acordul titularului dreptului de autor asupra acelui proiect.
+(2) Construirea unei opere de arhitectură, realizată total sau parțial după un alt proiect, nu poate fi făcută decât cu acordul titularului dreptului de autor asupra acelui proiect.

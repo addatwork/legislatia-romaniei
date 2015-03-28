@@ -8,7 +8,7 @@ cale: ["Partea a II-a", "Capitolul X"]
 
 (1) Contractul de reproducere a unei opere de artă trebuie să conțină indicații care să permită identificarea operei, cum ar fi o descriere sumară, o schiță, un desen, o fotografie, precum și referiri la semnătura autorului.
 
-(2) Reproducerile nu vor putea fi puse în vînzare fără ca titularul dreptului de autor sa fi aprobat exemplarul ce i-a fost supus spre examinare.
+(2) Reproducerile nu vor putea fi puse în vânzare fără ca titularul dreptului de autor să fi aprobat exemplarul ce i-a fost supus spre examinare.
 
 (3) Pe toate exemplarele trebuie să figureze numele ori pseudonimul autorului sau orice alt semn convenit care să permită identificarea acestuia.
 

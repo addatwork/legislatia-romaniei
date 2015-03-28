@@ -1,23 +1,33 @@
 {
   "cod": "legea-dreptului-de-autor",
   "titlu": "Legea dreptului de autor (Legea nr. 8/1996)",
-  "in_vigoare_din": "2014-02-01",
+  "in_vigoare_din": "2015-03-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 60 din 26 martie 1996",
   "act_modificator": [
     {
-      "titlu": "Legea nr. 255/2013",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
+      "titlu": "Legea nr. 53/2015",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 198 din 25 martie 2015",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/166598"
     },
     {
-      "titlu": "Legea nr. 187/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
+      "titlu": "Ordonanța de urgență a Guvernului nr. 123/2005",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 843 din 19 septembrie 2005",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/65072"
+    },
+    {
+      "titlu": "Legea nr. 285/2004",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 587 din 30 iunie 2004",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/53120"
+    },
+    {
+      "titlu": "Legea nr. 146/1997",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 173 din 29 iulie 1997",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/11806"
     }
   ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150794",
-  "articole": 210,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/166677",
+  "articole": 211,
   "cuprins": [
     {
       "nivel": 0,

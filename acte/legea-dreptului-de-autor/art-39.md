@@ -16,7 +16,7 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 (5) În cazul cesiunii neexclusive, titularul dreptului de autor poate utiliza el însuși opera și poate transmite dreptul neexclusiv și altor persoane.
 
-(6) Cesionarul neexclusiv nu poate ceda dreptul sau unei alte persoane decît cu consimțământul expres al cedentului.
+(6) Cesionarul neexclusiv nu poate ceda dreptul său unei alte persoane decât cu consimțământul expres al cedentului.
 
 (7) Cesiunea unuia dintre drepturile patrimoniale ale titularului dreptului de autor nu are nici un efect asupra celorlalte drepturi ale sale, dacă nu s-a convenit altfel.
 
