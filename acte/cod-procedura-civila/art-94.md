@@ -26,14 +26,12 @@ g) cererile posesorii;
 
 h) cererile privind obligațiile de a face sau de a nu face neevaluabile în bani, indiferent de izvorul lor contractual sau extracontractual, cu excepția celor date de lege în competența altor instanțe;
 
-h^1) cererile de declarare judecătorească a morții unei persoane;
+i) cererile de declarare judecătorească a morții unei persoane;
 
-i) cererile de împărțeală judiciară, indiferent de valoare;
+j) cererile de împărțeală judiciară, indiferent de valoare;
 
-j) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei inclusiv, indiferent de calitatea părților, profesioniști sau neprofesioniști;
+k) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei inclusiv, indiferent de calitatea părților, profesioniști sau neprofesioniști;
 
-2. Abrogat.
+2. căile de atac împotriva hotărârilor autorităților administrației publice cu activitate jurisdicțională și ale altor organe cu astfel de activitate, în cazurile prevăzute de lege;
 
-3. căile de atac împotriva hotărârilor autorităților administrației publice cu activitate jurisdicțională și ale altor organe cu astfel de activitate, în cazurile prevăzute de lege;
-
-4. orice alte cereri date prin lege în competența lor.
+3. orice alte cereri date prin lege în competența lor.

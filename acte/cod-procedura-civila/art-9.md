@@ -10,4 +10,4 @@ cale: ["Titlul PRELIMINAR", "Capitolul II"]
 
 (2) Obiectul și limitele procesului sunt stabilite prin cererile și apărările părților.
 
-(3) În condițiile legii, partea poate, după caz, renunța la judecarea cererii de chemare în judecată sau la însuși dreptul pretins, poate recunoaște pretențiile părții adverse, se poate învoi cu aceasta pentru a pune capăt, în tot sau în parte, procesului, poate renunța la exercitarea căilor de atac ori la executarea unei hotărâri. De asemenea, partea poate dispune de drepturile sale în orice alt mod permis de lege.
+(3) În condițiile legii, partea poate, după caz, renunța la judecarea cererii de chemare în judecată sau la însuși dreptul pretins, poate recunoaște pretențiile părții adverse, se poate învoi cu aceasta pentru a pune capăt, în tot sau în parte, procesului, poate renunța la exercitarea căilor de atac ori la executarea unei hotărâri. De asemenea, partea poate dispune de drepturile sale în orice alt mod permis de lege

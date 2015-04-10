@@ -1,10 +1,10 @@
 ---
 articol: 42
-titlu: "Alte cazuri de incompatibilitate absolută"
+titlu: "Alte cazuri de incompatibilitate"
 cale: ["Cartea I", "Titlul II", "Capitolul I"]
 ---
 
-# Articolul 42 - Alte cazuri de incompatibilitate absolută
+# Articolul 42 - Alte cazuri de incompatibilitate
 
 (1) Judecătorul este, de asemenea, incompatibil de a judeca în următoarele situații:
 
@@ -30,7 +30,7 @@ cale: ["Cartea I", "Titlul II", "Capitolul I"]
 
 11. dacă este soț sau rudă până la gradul al patrulea inclusiv sau afin, după caz, cu un alt membru al completului de judecată;
 
-12. dacă soțul, o rudă ori un afin al său până la gradul al patrulea inclusiv a reprezentat sau asistat partea în aceeași pricină înaintea altei instanțe;
+12. dacă soțul, o rudă ori un afin al său până la gradul al patrulea inclusiv a reprezentat sau a asistat partea în aceeași pricină înaintea altei instanțe;
 
 13. atunci când există alte elemente care nasc în mod întemeiat îndoieli cu privire la imparțialitatea sa.
 
