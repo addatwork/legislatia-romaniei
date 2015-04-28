@@ -10,11 +10,11 @@ Constituie contravenții următoarele fapte dacă, potrivit legii penale, nu sun
 
 a) comercializarea de către operatorii economici a aparatelor de marcat electronice fiscale fără a deține autorizația prevăzută de prezenta ordonanță de urgență sau fără a face parte din rețeaua de unități acreditate pentru comercializare a unui distribuitor autorizat;
 
-b) neîndeplinirea obligației operatorilor economici de a utiliza aparate de marcat electronice fiscale, cu excepția prevăzută la art. 1 alin. (8);
+b) abrogată;
 
-c) neemiterea bonului fiscal pentru toate bunurile livrate sau serviciile prestate ori emiterea de bonuri cu o valoare inferioară celei reale;
+c) neemiterea bonului fiscal pentru toate bunurile livrate, serviciile prestate sau bacșișurile încasate, emiterea de bonuri cu o valoare inferioară prețului de vânzare a bunului sau tarifului de prestare a serviciului, ori nerespectarea prevederilor art. 1 alin. (8), care determină existența unei sume nejustificate. În sensul acestei prevederi, prin sumă nejustificată se înțelege contravaloarea bunurilor livrate sau serviciilor prestate pentru care nu s-au emis bonuri fiscale, valoarea bacșișurilor încasate pentru care nu s-au emis bonuri fiscale, diferența până la prețul de vânzare a bunului sau tarifului de prestare a serviciului în cazul emiterii de bonuri cu o valoare inferioară ori contravaloarea bunurilor livrate sau serviciilor prestate fără respectarea prevederilor art. 1 alin. (8);
 
-d) neîntocmirea de documente justificative pentru sumele de bani introduse/extrase în/din sertarul casei de marcat, altele decât cele provenite din încasarea cu numerar a contravalorii bunurilor livrate cu amănuntul și a serviciilor efectuate către populație sau cele utilizate pentru a acorda rest clientului;
+d) nerespectarea de către utilizatori a obligației prevăzute la art. 4 alin. (12) lit. h), care determină existența unei sume nejustificate. În sensul acestei prevederi, prin sumă nejustificată se înțelege suma pentru care nu s-au întocmit documente justificative conform art. 4 alin. (12) lit. h);
 
 e) neîndeplinirea obligației operatorilor economici de a se dota cu aparate de marcat electronice fiscale, achiziționate numai de la distribuitori autorizați sau unități acreditate pentru comercializare, conform prevederilor prezentei ordonanțe de urgență;
 
@@ -40,7 +40,7 @@ o) nerespectarea obligației de către utilizatorii aparatelor de marcat electro
 
 p) nerespectarea obligației de a păstra, de a completa și de a actualiza cartea de intervenții prevăzută la art. 5 alin. (3), dosarul de asistență tehnică prevăzut la art. 5 alin. (12);
 
-q) nerespectarea prevederilor art. 1 alin. (8);
+q) abrogată;
 
 r) nerespectarea obligației de a păstra și arhiva memoria fiscală, precum și dispozitivul de memorare a jurnalului electronic, în condiții care să permită citirea acestora de către organul fiscal competent;
 
@@ -56,7 +56,7 @@ u) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale
 
 v) refuzul utilizatorului de a permite accesul tehnicianului de service în unitate pentru efectuarea verificărilor la solicitarea și în prezența organelor de control asupra aparatelor de marcat electronice fiscale;
 
-w) nerespectarea de către utilizatori a obligației prevăzute la art. 4 alin. (12) lit. h);
+w) abrogată;
 
 x) nerespectarea obligației distribuitorilor autorizați prevăzute la art. 5 alin. (6) de a da curs solicitării organelor cu competență în domeniul controlului în vederea citirii datelor din memoria fiscală a aparatelor de marcat electronice fiscale sau din dispozitivul de memorare a aparatelor pentru realizarea activității de control;
 
@@ -76,4 +76,8 @@ ee) încălcarea de către operatorii economici a dispozițiilor prevăzute la a
 
 ff) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale a dispozițiilor prevăzute la art. 3^1 alin. (4);
 
-gg) deținerea la punctele de vânzare a bunurilor sau de prestare a serviciilor a unor sume care nu pot fi justificate prin datele înscrise în documentele emise cu aparate de marcat electronice fiscale, în registrul special sau prin chitanțe.
+gg) deținerea la unitatea de vânzare a bunurilor sau de prestare a serviciilor a unor sume care nu pot fi justificate prin datele înscrise în documentele emise cu aparate de marcat electronice fiscale, în registrul de bani personali, în registrul special și/sau în chitanțe.
+
+hh) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale a obligației prevăzute la art. 4 alin. (12) lit. i);
+
+ii) nerespectarea de către personalul operatorului economic a obligației prevăzute la art. 4 alin. (12^1).
