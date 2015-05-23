@@ -1,0 +1,13 @@
+---
+articol: 3
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 3
+
+(1) Au dreptul de a alege cetățenii români care au împlinit vârsta de 18 ani, inclusiv cei care împlinesc această vârstă în ziua alegerilor.
+
+(2) Pentru alegerea consiliului local, a consiliului județean, precum și a primarului, fiecare alegător are dreptul la câte un singur vot.
+
+(3) Dreptul de vot se exercită numai în comuna, orașul, municipiul sau subdiviziunea administrativ-teritorială a municipiului în care alegătorul își are domiciliul sau reședința, după caz.

@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 13
+
+Numărul circumscripției electorale se aduce la cunoștință alegătorilor de către primar, odată cu aducerea la cunoștință a delimitării și numerotării secțiilor de votare.

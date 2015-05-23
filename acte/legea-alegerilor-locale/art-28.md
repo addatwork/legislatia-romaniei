@@ -1,0 +1,9 @@
+---
+articol: 28
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 28
+
+Biroul electoral de circumscripție a municipiului București organizează alegerea Consiliului General al Municipiului București și a primarului general al municipiului București, îndeplinind în mod corespunzător și celelalte atribuții prevăzute în prezenta lege pentru biroul electoral de circumscripție județeană.

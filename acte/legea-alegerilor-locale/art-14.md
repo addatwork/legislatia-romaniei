@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 14
+
+Operațiunile electorale se desfășoară în secțiile de votare organizate conform Legii nr. 35/2008 pentru alegerea Camerei Deputaților și a Senatului și pentru modificarea și completarea Legii nr. 67/2004 pentru alegerea autorităților administrației publice locale, a Legii administrației publice locale nr. 215/2001 și a Legii nr. 393/2004 privind Statutul aleșilor locali, cu modificările și completările ulterioare.

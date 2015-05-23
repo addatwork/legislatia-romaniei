@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 5-a"]
+---
+
+# Articolul 45
+
+Numărul consilierilor pentru consiliile locale și pentru consiliile județene este cel stabilit prin ordin al prefectului, potrivit prevederilor Legii nr. 215/2001, republicată, cu modificările și completările ulterioare.

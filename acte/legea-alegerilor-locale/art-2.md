@@ -1,0 +1,11 @@
+---
+articol: 2
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 2
+
+(1) Cetățenii români exercită, în mod egal, drepturile electorale, fără privilegii și fără discriminări.
+
+(2) Dreptul de vot se exercită numai pe baza actului de identitate prevăzut la art. 127.

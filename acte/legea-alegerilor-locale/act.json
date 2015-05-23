@@ -1,0 +1,102 @@
+{
+  "cod": "legea-alegerilor-locale",
+  "titlu": "Legea alegerilor locale (Legea nr. 115/2015)",
+  "in_vigoare_din": "2015-05-23",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 349 din 20 mai 2015",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/168136",
+  "articole": 140,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Alegerea autorităților administrației publice locale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea alegerilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Circumscripțiile electorale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Secțiile de votare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Registrul electoral și listele electorale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Birourile electorale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Candidaturile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Buletinele de vot"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Campania electorală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Desfășurarea alegerilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Stabilirea și constatarea rezultatelor alegerilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Stabilirea rezultatelor votării"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Constatarea rezultatelor alegerilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Contravenții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dispoziții tranzitorii și finale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Modificarea Legii administrației publice locale nr. 215/2001"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Modificarea și completarea Legii nr. 393/2004 privind Statutul aleșilor locali"
+    }
+  ]
+}

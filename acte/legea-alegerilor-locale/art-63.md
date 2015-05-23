@@ -1,0 +1,9 @@
+---
+articol: 63
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 63
+
+La cererea partidelor politice, alianțelor politice, alianțelor electorale sau organizații ale cetățenilor aparținând minorităților naționale care participă la alegeri ori a candidaților independenți care participă la alegeri, biroul electoral de circumscripție eliberează, pentru fiecare, câte un buletin de vot din fiecare categorie, vizat și anulat.

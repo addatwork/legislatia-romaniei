@@ -1,0 +1,9 @@
+---
+articol: 62
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 62
+
+La sediul primăriei și al biroului electoral de circumscripție, precum și la sediile secțiilor de votare se afișează, în termen de 3 zile de la expirarea termenului de imprimare, câte un buletin de vot din fiecare categorie, după ce a fost vizat și anulat de președintele biroului electoral de circumscripție.

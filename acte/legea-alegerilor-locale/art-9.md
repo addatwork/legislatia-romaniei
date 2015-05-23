@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 9
+
+Organizațiile prevăzute la art. 8 pot participa la alegeri și pot depune liste de candidați numai sub denumirea și cu semnul electoral ale respectivei organizații.

@@ -1,0 +1,13 @@
+---
+articol: 92
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 92
+
+(1) La ora 21,00 președintele biroului electoral al secției de votare declară votarea încheiată și dispune închiderea localului secției de vot.
+
+(2) Alegătorii care la ora 21,00 se află în localul secției de vot pot să își exercite dreptul de vot.
+
+(3) La ora 21,00, urna specială trebuie să se afle în localul secției de vot.

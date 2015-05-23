@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 5-a"]
+---
+
+# Articolul 53
+
+Candidații pot renunța la candidatură până la data rămânerii definitive a candidaturilor. În acest scop, aceștia depun la biroul electoral de circumscripție o declarație de renunțare, semnată și datată de cel în cauză.

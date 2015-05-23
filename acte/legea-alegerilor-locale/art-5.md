@@ -1,0 +1,13 @@
+---
+articol: 5
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 5
+
+(1) Cetățenii Uniunii Europene care au domiciliul sau reședința în România au dreptul de a alege și de a fi aleși în aceleași condiții ca și cetățenii români, cu îndeplinirea prevederilor prezentei legi.
+
+(2) Cetățenii Uniunii Europene au dreptul de a fi aleși în funcția de primar, consilier local și consilier județean.
+
+(3) În sensul prezentei legi, prin cetățenii Uniunii Europene se înțelege cetățenii statelor membre ale Uniunii Europene, altele decât România.

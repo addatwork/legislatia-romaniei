@@ -1,0 +1,11 @@
+---
+articol: 43
+titlu: ""
+cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 43
+
+(1) Reprezentanții partidelor politice, alianțelor politice și alianțelor electorale sau organizațiilor cetățenilor aparținând minorităților naționale care participă la alegeri în birourile electorale nu pot primi și nu pot exercita alte însărcinări în afara celor prevăzute de prezenta lege.
+
+(2) Pentru motive întemeiate, apreciate de la caz la caz, reprezentanții partidelor politice sau organizațiilor cetățenilor aparținând minorităților naționale care participă la alegeri în birourile electorale pot fi înlocuiți, la cererea celor care i-au propus, cu aprobarea biroului electoral ierarhic superior, până în preziua votării, iar în caz de deces, îmbolnăviri sau accidente, chiar și în ziua alegerilor.
