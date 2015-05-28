@@ -22,7 +22,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (7^1) În cazul autorităților deliberative care sunt dizolvate sau se află în procedură de dizolvare, după caz, în condițiile legii, și care nu și-au aprobat bugetele locale în termenul legal, direcțiile generale ale finanțelor publice, prin excepție de la prevederile alin. (7), alocă cote, respectiv sume defalcate din unele venituri ale bugetului de stat, până la data aprobării bugetelor locale ale noilor autorități deliberative constituite.
 
-(7^2) Primarii, președinții consiliilor județene, respectiv primarul general al municipiului București, aflați în situația prevăzută la alin. (71), aplică în anul financiar în curs bugetul anului precedent, cu încadrarea cheltuielilor în limita lunară de 1/12 din bugetul anului precedent.
+(7^2) Primarii, președinții consiliilor județene, respectiv primarul general al municipiului București, aflați în situația prevăzută la alin. (7^1), aplică în anul financiar în curs ultimul buget aprobat, actualizat cu sumele repartizate, în anul curent, de la bugetul de stat sau de la alte bugete, cu încadrarea cheltuielilor în limita lunară de 1/12 din totalul acestui buget.
 
 (8) Ordonatorii principali de credite au obligația să transmită direcțiilor generale ale finanțelor publice bugetele locale, în condițiile prezentei legi, în termen de 5 zile de la aprobarea acestora.
 

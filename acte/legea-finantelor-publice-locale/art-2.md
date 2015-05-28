@@ -84,6 +84,8 @@ cale: ["Capitolul I"]
 
 33. fond de risc - fondul constituit în afara bugetului local de către autoritățile administrației publice locale din comisioanele suportate de beneficiarii împrumuturilor garantate de aceste autorități și din alte surse, destinat acoperirii riscurilor financiare care decurg din garantarea împrumuturilor respective;
 
+34. Abrogat.
+
 35. fond de rezervă bugetară - fondul prevăzut la partea de cheltuieli a bugetelor locale;
 
 36. garanție locală - angajamentul asumat de o autoritate a administrației publice locale, în calitate de garant, de a plăti la scadență obligațiile neonorate ale garantatului, operatorilor economici și serviciilor publice din subordinea acesteia, în condițiile legii;
