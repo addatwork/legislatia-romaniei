@@ -29,3 +29,5 @@ f) participă activ la programe educaționale, de asistență psihologică și a
 (5) Directorul penitenciarului poate aproba vizite intime între persoane condamnate, în condițiile prezentului articol.
 
 (6) Numărul, periodicitatea și procedura desfășurării vizitelor intime se stabilesc prin regulamentul de aplicare a prezentei legi.
+
+> Alin. (1) lit. b) este suspendat din 2 iunie 2015: declarat neconstituțional prin Decizia Curții Constituționale nr. 222/2015 (Monitorul Oficial nr. 380 din 2 iunie 2015).
