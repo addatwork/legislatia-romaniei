@@ -10,4 +10,4 @@ cale: ["Capitolul IV"]
 
 (2) Situațiile financiare anuale consolidate constituie un tot unitar și au componentele prevăzute de reglementările contabile aplicabile.
 
-(3) Atunci când societatea are obligația să întocmească un raport consolidat al administratorilor, pe lângă raportul administratorilor întocmit pentru situațiile financiare anuale ale societății-mamă, cele două rapoarte pot fi prezentate sub forma unui singur raport.
+(3) Atunci când societatea-mamă are obligația să întocmească și să depună și situații financiare anuale consolidate, raportul administratorilor poate fi prezentat sub forma unui singur raport.

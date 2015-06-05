@@ -14,6 +14,6 @@ cale: ["Capitolul I"]
 
 (4) Organismele de plasament colectiv care nu sunt constituite prin act constitutiv, astfel cum sunt prevăzute în legislația pieței de capital, fondurile de pensii facultative, fondurile de pensii administrate privat și alte entități organizate pe baza Codului civil au obligația să organizeze și să conducă contabilitatea financiară.
 
-(5) Persoanele fizice care desfășoară activități în scopul realizării de venituri au obligația să conducă evidența contabilă pe baza regulilor contabilității în partidă simplă sau, la opțiunea acestora, pe baza regulilor contabilității în partidă dublă, potrivit reglementărilor contabile emise în acest sens, cu excepția situației în care în legislația fiscală se prevede altfel.
+(5) Persoanele fizice care desfășoară activități producătoare de venit, definite de Codul fiscal, și ale căror venituri sunt determinate în sistem real au obligația să conducă evidența contabilă pe baza regulilor contabilității în partidă simplă sau, la opțiunea acestora, pe baza regulilor contabilității în partidă dublă, potrivit reglementărilor contabile emise în acest sens, cu excepția situației în care în legislația fiscală se prevede altfel.
 
 (6) Persoanele prevăzute la alin. (1)-(4) organizează și conduc, după caz, și contabilitatea de gestiune, potrivit reglementărilor elaborate în acest sens.

@@ -8,9 +8,7 @@ cale: ["Capitolul II"]
 
 (1) Răspunderea pentru organizarea și conducerea contabilității la persoanele prevăzute la art. 1 alin. (1)-(4) revine administratorului, ordonatorului de credite sau altei persoane care are obligația gestionării entității respective.
 
-(2) Contabilitatea se organizează și se conduce, de regulă, în compartimente distincte, conduse de către directorul economic, contabilul-șef sau altă persoană împuternicită să îndeplinească această funcție. Aceste persoane trebuie să aibă studii economice superioare.
-
-Prin persoană împuternicită să îndeplinească funcția de director economic sau contabil-șef se înțelege o persoană angajată potrivit legii și care are atribuții privind conducerea contabilității entității.
+(2) Contabilitatea se organizează și se conduce, de regulă, în compartimente distincte, conduse de către directorul economic, contabilul-șef sau altă persoană împuternicită să îndeplinească această funcție. Aceste persoane trebuie să aibă studii economice superioare. Prin persoană împuternicită să îndeplinească funcția de director economic sau contabil-șef se înțelege o persoană angajată potrivit legii, care are studii economice superioare și care are atribuții privind conducerea contabilității entității.
 
 (3) Contabilitatea poate fi organizată și condusă pe bază de contracte de prestări de servicii în domeniul contabilității, încheiate cu persoane fizice sau juridice, autorizate potrivit legii, membre ale Corpului Experților Contabili și Contabililor Autorizați din România.
 

@@ -10,4 +10,4 @@ cale: ["Capitolul IV"]
 
 (2) O societate-mamă trebuie să întocmească atât situații financiare anuale pentru propria activitate, cât și situații financiare anuale consolidate, în condițiile prevăzute de reglementările contabile aplicabile.
 
-(3) Dacă situațiile financiare anuale ale societății-mamă sunt prezentate în vederea aprobării odată cu situațiile financiare anuale consolidate, iar societatea-mamă are obligația de auditare, cele două rapoarte de audit pot fi prezentate sub forma unui singur raport.
+(3) Dacă situațiile financiare anuale ale societății-mamă sunt prezentate în vederea aprobării odată cu situațiile financiare anuale consolidate, societatea-mamă poate prezenta un singur raport de audit asupra situațiilor financiare anuale depuse, în cazul în care societatea-mamă are obligația de auditare.
