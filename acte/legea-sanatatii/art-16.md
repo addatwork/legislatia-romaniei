@@ -24,7 +24,9 @@ g) aprobă, prin ordin al ministrului, protocoalele standardizate la nivel nați
 
 g^1) plătește, în condițiile legii, contribuții obligatorii sau voluntare la organizațiile constituite în baza tratatelor și convențiilor internaționale la care România este parte, prin Ministerul Sănătății, în limita bugetului aprobat;
 
-h) exercită funcția de unitate de achiziții centralizate prin structura de specialitate potrivit Ordonanței de urgență a Guvernului nr. 71/2012 privind desemnarea Ministerului Sănătății ca unitate de achiziții publice centralizată, aprobată cu completări prin Legea nr. 184/2013;
+h) exercită funcția de unitate de achiziții centralizate prin structura de specialitate potrivit Ordonanței de urgență a Guvernului nr. 71/2012 privind desemnarea Ministerului Sănătății ca unitate de achiziții publice centralizată, aprobată cu completări prin Legea nr. 184/2013
+
+;
 
 i) elaborează politica și strategiile în sistemul informatic și informațional din sănătate, în vederea implementării și utilizării integrate și interoperabile a componentelor acestuia.
 

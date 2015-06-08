@@ -14,7 +14,7 @@ a) controlează și evaluează modul de asigurare a asistenței medicale curativ
 
 b) controlează aplicarea normelor de funcționare a unităților medicale și farmaceutice, indiferent de forma de organizare, și aplică măsuri în caz de neconformitate;
 
-c) urmăresc aplicarea criteriilor de control al calității serviciilor medicale;
+c) urmăresc aplicarea criteriilor de control al calității serviciilor medicale pe baza standardelor de acreditare adoptate de către Autoritatea Națională de Management al Calității în Sănătate;
 
 d) coordonează și controlează asistența gravidei, lăuzei și nou-născutului;
 
