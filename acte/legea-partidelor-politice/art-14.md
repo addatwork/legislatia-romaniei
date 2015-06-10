@@ -1,0 +1,13 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 14
+
+(1) Adunarea generală a membrilor partidului politic sau a delegaților acestora, la nivel național, este organul suprem de decizie al partidului. Întrunirea acestuia are loc cel puțin o dată la 4 ani.
+
+(2) Pentru partidele care optează pentru organizații atât la nivel național, cât și la nivel local, delegații la adunare sunt aleși de organizațiile teritoriale, prin vot secret.
+
+(3) În statutul partidelor se pot prevedea și alte modalități de reprezentare a membrilor organizațiilor locale.

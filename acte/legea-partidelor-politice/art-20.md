@@ -1,0 +1,11 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 20
+
+(1) Tribunalul București examinează cererea de înregistrare a partidului politic în ședință publică, cu participarea reprezentantului Ministerului Public.
+
+(2) Persoanele fizice sau juridice interesate pot interveni în proces, dacă depun o cerere de intervenție în interes propriu, potrivit Legii nr. 134/2010 privind Codul de procedură civilă, republicată. Cererea de intervenție se comunică din oficiu persoanelor care au semnat cererea de înregistrare.

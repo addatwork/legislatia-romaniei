@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 47
+
+Documentele privitoare la autodizolvarea partidului politic se depun, în termen de cel mult 10 zile, la Tribunalul București, în vederea radierii din Registrul partidelor politice.

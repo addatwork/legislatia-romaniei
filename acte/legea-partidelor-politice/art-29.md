@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 29
+
+(1) Pentru alianțele politice, prevederile art. 20-22 se aplică în mod corespunzător.
+
+(2) Alianțele politice ale căror cereri de înregistrare au fost admise se înscriu în Registrul alianțelor politice.

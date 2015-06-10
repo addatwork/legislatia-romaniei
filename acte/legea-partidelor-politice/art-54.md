@@ -1,0 +1,9 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 54
+
+Cetățenii Uniunii Europene care nu dețin cetățenia română și au domiciliul în România au dreptul de a se asocia în partide politice sau de a se înscrie în partide politice în aceleași condiții ca și cetățenii români.

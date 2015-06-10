@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 22
+
+Partidul politic dobândește personalitate juridică de la data rămânerii definitive a hotărârii instanței privind admiterea cererii de înregistrare.

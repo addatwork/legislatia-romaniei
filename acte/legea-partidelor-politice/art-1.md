@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Partidele politice sunt asociații cu caracter politic ale cetățenilor români cu drept de vot, care participă în mod liber la formarea și exercitarea voinței lor politice, îndeplinind o misiune publică garantată de Constituție. Ele sunt persoane juridice de drept public.

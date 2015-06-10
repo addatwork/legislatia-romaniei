@@ -1,0 +1,9 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 11
+
+Statutul și programul politic ale partidului trebuie să fie prezentate în formă scrisă și aprobate de organele împuternicite prin statut.

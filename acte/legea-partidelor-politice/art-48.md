@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 48
+
+După primirea documentelor privitoare la partidele politice care îndeplinesc oricare dintre situațiile prevăzute la art. 43, Tribunalul București va proceda imediat la radierea acestora din Registrul partidelor politice.

@@ -1,0 +1,13 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 38
+
+(1) În situația fuziunii prin absorbție, unul dintre partidele politice își păstrează personalitatea juridică, subrogându-se în drepturile și obligațiile partidelor absorbite care își încetează activitatea, inclusiv prin cumularea subvențiilor acestora. În protocolul de fuziune se va preciza care partid își păstrează personalitatea juridică, având drept consecință păstrarea denumirii integrale, a denumirii prescurtate, a semnului permanent și electoral, precum și a programului politic.
+
+(2) Protocolul de fuziune și, dacă este cazul, modificările la statutul partidului care își păstrează personalitatea juridică se comunică, în termen de 10 zile de la adoptarea acestora, Tribunalului București, urmându-se procedura prevăzută la art. 25 și 26.
+
+(3) Partidele politice absorbite vor fi radiate din Registrul partidelor politice.

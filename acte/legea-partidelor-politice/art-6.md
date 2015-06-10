@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 6
+
+Pot fi membri ai partidelor politice cetățenii care, potrivit Constituției, au drept de vot.

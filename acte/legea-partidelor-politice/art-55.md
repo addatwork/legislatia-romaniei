@@ -1,0 +1,9 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 55
+
+Legea partidelor politice nr. 27/1996, publicată în Monitorul Oficial al României, Partea I, nr. 87 din 29 aprilie 1996, cu modificările ulterioare, se abrogă, cu excepția cap. VI - Finanțele partidelor politice.

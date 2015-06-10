@@ -1,0 +1,15 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 19
+
+(1) Lista semnăturilor membrilor fondatori trebuie să conțină numele și prenumele, data nașterii, adresa, felul actului de identitate, seria și numărul acestuia, precum și semnătura. Membrii fondatori ai unui partid politic pot fi numai cetățeni cu drept de vot.
+
+(2) Lista va fi însoțită de o declarație pe propria răspundere a persoanei care a întocmit-o, care să ateste autenticitatea semnăturilor, sub sancțiunea prevăzută la art. 326 din Codul penal.
+
+(3) Lista trebuie să cuprindă cel puțin 3 membri fondatori.
+
+(4) Modelul listei semnăturilor membrilor fondatori și al declarației pe propria răspundere prevăzute la alin. (2) sunt cuprinse în anexa care face parte integrantă din prezenta lege.

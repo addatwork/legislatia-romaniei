@@ -1,0 +1,15 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 4
+
+(1) Partidele politice se pot organiza și funcționa la nivel național, la nivel local sau atât la nivel național, cât și local, conform statutului propriu.
+
+(2) Sunt interzise constituirea de structuri ale partidelor politice după criteriul locului de muncă, precum și desfășurarea de activități politice la nivelul operatorilor economici sau al instituțiilor publice.
+
+(3) Desfășurarea de activități politice la nivelul operatorilor economici sau al instituțiilor publice este permisă, cu acordul acestora, numai în campania electorală, în condițiile legii.
+
+(4) Partidele politice își pot organiza structuri interne potrivit statutului propriu. Structurile interne pot reprezenta partidul politic față de terți la nivelul corespunzător, pot deschide conturi la bancă și răspund de gestionarea acestora.

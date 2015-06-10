@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 34
+
+Obiectivele alianțelor politice, precum și modul lor de organizare trebuie să se conformeze prevederilor art. 2 și 3, cu excepția participării cu candidați în alegeri, care este opțională.

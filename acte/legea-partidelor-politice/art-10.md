@@ -1,0 +1,39 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 10
+
+Statutul partidului politic cuprinde în mod obligatoriu:
+
+a) denumirea integrală și denumirea prescurtată;
+
+b) descrierea semnului permanent;
+
+c) semnul permanent sub formă grafică alb-negru și color, în anexă;
+
+d) sediul central;
+
+e) mențiunea expresă că urmărește numai obiective politice;
+
+f) drepturile și îndatoririle membrilor;
+
+g) sancțiunile disciplinare și procedurile prin care acestea pot fi aplicate membrilor;
+
+h) procedura de alegere a organelor executive și competențele acestora;
+
+i) competența adunării generale a membrilor sau a delegaților acestora;
+
+j) organele împuternicite să prezinte candidaturi în alegerile locale, parlamentare, europarlamentare și prezidențiale;
+
+k) organul competent să propună reorganizarea partidului sau să decidă asocierea într-o alianță politică ori în alte forme de asociere;
+
+l) condițiile în care își încetează activitatea;
+
+m) modul de administrare a patrimoniului și sursele de finanțare, stabilite în condițiile legii;
+
+n) organul care reprezintă partidul în relațiile cu autoritățile publice și terți;
+
+o) alte mențiuni prevăzute ca obligatorii în prezenta lege.

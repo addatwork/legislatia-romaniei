@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 42
+
+Divizarea parțială constă în desprinderea unei părți din patrimoniul unui partid politic, care își păstrează personalitatea juridică, și transmiterea acestei părți către unul sau mai multe partide care există sau care se înființează în acest fel.

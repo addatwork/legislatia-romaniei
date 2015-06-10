@@ -1,0 +1,13 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 52
+
+(1) Denumirea integrală și denumirea prescurtată ale unui partid politic înregistrat legal, precum și semnele permanente folosite de acesta, începând cu anul 1990, îi aparțin de drept, dacă le-a folosit primul, și nu pot fi însușite sau utilizate de alte partide politice înregistrate ulterior.
+
+(2) În accepțiunea prezentei legi, sintagma semn permanent înlocuiește sintagma însemnul partidului, utilizată în Legea partidelor politice nr. 27/1996.
+
+(3) Dispozițiile alin. (1) se aplică și alianțelor politice.

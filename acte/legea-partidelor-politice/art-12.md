@@ -1,0 +1,11 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 12
+
+(1) Partidele politice pot avea ca subdiviziuni organizații teritoriale, care au numărul minim de membri prevăzut de statut.
+
+(2) Organele locale pot reprezenta partidul politic față de terți la nivelul local corespunzător, pot deschide conturi la bancă și răspund de gestionarea acestora.

@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 36
+
+(1) Partidele politice legal constituite pot proceda la reorganizare.
+
+(2) Reorganizarea poate consta în fuziune, prin absorbție sau contopire, ori în divizare, totală sau parțială.

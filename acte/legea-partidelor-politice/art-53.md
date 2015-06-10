@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 53
+
+Organizațiilor cetățenilor aparținând minorităților naționale care participă la alegeri li se aplică în mod corespunzător prevederile prezentei legi, cu excepția art. 6, art. 10 lit. e), art. 12 alin. (1), art. 18, 19, art. 45 alin. (1) lit. e), art. 46 și art. 51.

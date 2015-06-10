@@ -1,0 +1,11 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 50
+
+(1) Registrul alianțelor politice este instrumentul legal de evidență pentru alianțele politice.
+
+(2) Prevederile art. 49 alin. (2)-(4) se aplică în mod corespunzător.

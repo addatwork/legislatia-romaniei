@@ -1,0 +1,17 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 43
+
+Un partid politic își încetează activitatea prin:
+
+a) dizolvare, prin hotărâre pronunțată de Curtea Constituțională, pentru încălcarea art. 30 alin. (7) și art. 40 alin. (2) și (4) din Constituția României, republicată;
+
+b) dizolvare, prin hotărâre pronunțată de Tribunalul București;
+
+c) autodizolvare, hotărâtă de organele competente prevăzute în statut;
+
+d) reorganizare, în situațiile prevăzute la art. 38 alin. (3), art. 39 alin. (4) sau art. 41 alin. (2).

@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 13
+
+(1) Adunarea generală a membrilor și organul executiv, indiferent de denumirea pe care o au în statutul fiecărui partid, sunt foruri obligatorii de conducere ale partidului politic și ale eventualelor organizații teritoriale ale sale. Conducerile organizațiilor teritoriale se aleg pentru o perioadă determinată, prevăzută de statut.
+
+(2) Statutul poate prevedea și alte organe, cu atribuții formulate explicit.

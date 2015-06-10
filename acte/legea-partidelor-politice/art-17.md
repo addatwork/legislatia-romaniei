@@ -1,0 +1,13 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 17
+
+(1) Hotărârile partidului politic și ale organizațiilor sale teritoriale se adoptă cu votul majorității prevăzute în statut.
+
+(2) Alegerea membrilor conducerii partidului politic și ai conducerilor organizațiilor sale teritoriale se face prin vot secret.
+
+(3) Statutul trebuie să prevadă dreptul fiecărui membru la inițiativă politică și posibilitatea examinării acesteia într-un cadru organizat.

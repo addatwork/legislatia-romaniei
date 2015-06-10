@@ -1,0 +1,23 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 45
+
+(1) Un partid politic se dizolvă pe cale judecătorească în următoarele condiții:
+
+a) când se constată încălcarea prevederilor art. 30 alin. (7) și ale art. 40 alin. (2) și (4) din Constituția României, republicată, de către Curtea Constituțională, precum și ale art. 3 alin. (3) și (4) din prezenta lege;
+
+b) când scopul sau activitatea partidului politic a devenit ilicită ori contrară ordinii publice;
+
+c) când realizarea scopului partidului politic este urmărită prin mijloace ilicite sau contrare ordinii publice;
+
+d) când partidul urmărește alt scop decât cel care rezultă din statutul și programul politic ale acestuia;
+
+e) ca urmare a inactivității constatate de Tribunalul București conform art. 46 alin. (1);
+
+f) ca urmare a aplicării art. 26.
+
+(2) Cererea de dizolvare se adresează Tribunalului București de către Ministerul Public și se soluționează potrivit normelor de procedură stabilite la art. 26 alin. (2)-(5).

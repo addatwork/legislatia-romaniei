@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 33
+
+Orice modificare în componența alianței politice sau în protocolul de asociere se comunică la Tribunalul București pentru înregistrare, potrivit prevederilor art. 27 și 28.

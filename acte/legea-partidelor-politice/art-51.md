@@ -1,0 +1,9 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 51
+
+Partidele politice existente la data intrării în vigoare a prezentei legi continuă să funcționeze pe baza actelor legale de înregistrare valabile la data înființării.

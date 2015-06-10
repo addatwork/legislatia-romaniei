@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Prin activitatea lor, partidele politice promovează valorile și interesele naționale, pluralismul politic, contribuie la formarea opiniei publice, participă cu candidați în alegeri și la constituirea unor autorități publice și stimulează participarea cetățenilor la scrutinuri, potrivit legii.

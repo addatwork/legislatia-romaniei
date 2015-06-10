@@ -1,0 +1,9 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 35
+
+Dacă niciunul dintre partidele politice participante la scrutin nu a obținut majoritatea absolută în Parlament, partidele politice cu reprezentare parlamentară pot constitui coaliții pentru asigurarea guvernării. Coalițiile nu sunt supuse înregistrării, iar protocolul de constituire va cuprinde numai dispoziții privind asigurarea guvernării și a sprijinului parlamentar.

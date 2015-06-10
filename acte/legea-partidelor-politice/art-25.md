@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 25
+
+(1) Modificarea statutului sau a programului partidului politic poate avea loc în condițiile prevăzute de statut.
+
+(2) Orice modificare se comunică Tribunalului București, în termen de 30 de zile de la data adoptării, cu îndeplinirea prevederilor art. 18 alin. (2) și (3). Tribunalul București o examinează potrivit procedurii prevăzute la art. 20 și 21.
