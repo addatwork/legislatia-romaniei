@@ -23,3 +23,5 @@ e) pe durata suspendării de către autoritățile competente a avizelor, autori
 (2) În cazurile prevăzute la alin. (1) lit. a) și b), dacă se constată nevinovăția celui în cauză, salariatul își reia activitatea anterioară și i se plătește, în temeiul normelor și principiilor răspunderii civile contractuale, o despăgubire egală cu salariul și celelalte drepturi de care a fost lipsit pe perioada suspendării contractului.
 
 (3) În cazul reducerii temporare a activității, pentru motive economice, tehnologice, structurale sau similare, pe perioade care depășesc 30 de zile lucrătoare, angajatorul va avea posibilitatea reducerii programului de lucru de la 5 zile la 4 zile pe săptămână, cu reducerea corespunzătoare a salariului, până la remedierea situației care a cauzat reducerea programului, după consultarea prealabilă a sindicatului reprezentativ de la nivelul unității sau a reprezentanților salariaților, după caz.
+
+> Alin. (1) lit. b) teza întâi este suspendat din 17 iunie 2015: declarat neconstituțional prin Decizia Curții Constituționale nr. 279/2015 (Monitorul Oficial nr. 431 din 17 iunie 2015).
