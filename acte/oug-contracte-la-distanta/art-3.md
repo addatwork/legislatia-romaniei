@@ -30,7 +30,7 @@ h) care intră sub incidența Ordonanței de urgență a Guvernului nr. 14/2011 
 
 i) având ca obiect furnizarea alimentelor, băuturilor sau a altor bunuri destinate consumului casnic, livrate fizic de un profesionist care se deplasează frecvent și periodic la locuința, reședința sau locul de muncă al consumatorului;
 
-j) de prestare a unor servicii de transport de pasageri, cu excepția art. 8 alin. (2) și a art. 19 și 22 din prezenta ordonanță de urgență;
+j) de prestare a unor servicii de transport de pasageri, cu excepția art. 8 alin. (2) și a art. 22;
 
 k) încheiate prin intermediul automatelor sau incintelor comerciale automatizate;
 

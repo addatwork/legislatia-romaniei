@@ -1,9 +1,9 @@
 ---
 articol: 19
-titlu: "Comisioane pentru folosirea unor mijloace de plată"
+titlu: ""
 cale: ["Capitolul IV"]
 ---
 
-# Articolul 19 - Comisioane pentru folosirea unor mijloace de plată
+# Articolul 19
 
-Se interzice profesioniștilor să perceapă de la consumatori comisioane aferente utilizării unui anumit mijloc de plată care depășesc costul suportat de profesionist pentru utilizarea unor astfel de modalități de plată.
+Abrogat.

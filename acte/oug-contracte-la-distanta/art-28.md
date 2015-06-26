@@ -12,7 +12,7 @@ cale: ["Capitolul VI"]
 
 a) Autoritatea Națională pentru Protecția Consumatorilor, prin reprezentanții împuterniciți, în cazul contravențiilor prevăzute la alin. (5), inclusiv atunci când acestea constau în fapte care vizează contractele încheiate de consumatori pentru a beneficia de servicii de acces și conectare la rețele publice de comunicații electronice ori de servicii de comunicații electronice destinate publicului;
 
-b) Autoritatea Națională pentru Administrare și Reglementare în Comunicații, prin reprezentanții împuterniciți, în cazul contravențiilor prevăzute la alin. (5) lit. e)-k) și m)-y), atunci când acestea constau în fapte care vizează contractele încheiate de consumatori pentru a beneficia de servicii de acces și conectare la rețele publice de comunicații electronice ori de servicii de comunicații electronice destinate publicului.
+b) Autoritatea Națională pentru Administrare și Reglementare în Comunicații, prin reprezentanții împuterniciți, în cazul contravențiilor prevăzute la alin. (5) lit. e)-k), m)-u) și w)-y), atunci când acestea constau în fapte care vizează contractele încheiate de consumatori pentru a beneficia de servicii de acces și conectare la rețele publice de comunicații electronice ori de servicii de comunicații electronice destinate publicului.
 
 (3) Dispozițiile art. 137, 138 și art. 141 alin. (1) și alin. (2) lit. b) și f), art. 144, 146, 147 lit. a), art. 149 și 151 din cadrul Ordonanței de urgență a Guvernului nr. 111/2011 privind comunicațiile electronice, aprobată cu modificări și completări prin Legea nr. 140/2012, se aplică în mod corespunzător contravențiilor constatate de Autoritatea Națională pentru Administrare și Reglementare în Comunicații ca urmare a încălcării dispozițiilor prezentei ordonanțe de urgență.
 
@@ -62,7 +62,7 @@ t) nerespectarea prevederilor art. 15 referitoare la drepturile consumatorilor �
 
 u) nerespectarea prevederilor art. 18 referitoare la livrare se sancționează cu amendă de la 1.000 lei la 4.000 lei;
 
-v) nerespectarea prevederilor art. 19 referitoare la interdicția de a percepe anumite comisioane se sancționează în conformitate cu art. 181 din Ordonanța de urgență a Guvernului nr. 113/2009 privind serviciile de plată, aprobată cu modificări prin Legea nr. 197/2010, cu modificările și completările ulterioare;
+v) abrogată;
 
 w) nerespectarea prevederilor art. 20 referitoare la riscul de pierdere sau de deteriorare a produselor se sancționează cu amendă de la 2.000 lei la 5.000 lei;
 
