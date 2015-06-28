@@ -8,6 +8,8 @@ cale: ["Titlul III", "Capitolul II"]
 
 (1) Constatarea contravențiilor și aplicarea sancțiunilor se realizează de către Agenția Națională, prin împuterniciții săi.
 
+(1^1) Constatarea contravențiilor prevăzute de prezenta lege, săvârșite de către personalul propriu din cadrul instituțiilor din domeniul apărării, ordinii publice și al securității naționale, și aplicarea sancțiunilor se realizează de către împuterniciții acestor instituții.
+
 (2) Contravențiilor prevăzute în prezenta lege le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
 
 (3) Degradarea sau distrugerea bornelor, reperelor, mărcilor de nivelment și a semnalelor din rețeaua geodezică națională, amplasate în subsol, pe sol ori pe construcții, sau împiedicarea unor măsuri de conservare a acestor bunuri constituie infracțiune de distrugere și se pedepsește potrivit prevederilor din Codul penal.

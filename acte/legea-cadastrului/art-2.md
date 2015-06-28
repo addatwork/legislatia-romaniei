@@ -20,7 +20,7 @@ d) publicitatea imobiliară, care asigură opozabilitatea drepturilor reale imob
 
 (3) Planul cadastral conține reprezentarea grafică a limitelor imobilelor dintr-o unitate administrativ-teritorială, care se înscriu în cartea funciară, precum și numerele cadastrale ale acestora. Planul cadastral este actualizat de către inspectorii de cadastru din cadrul oficiilor de cadastru și publicitate imobiliară.
 
-(4) Dacă un imobil este traversat de limita de demarcare între intravilanul și extravilanul unei localități din cadrul unei unități administrativ-teritoriale, acel imobil va fi despărțit în două imobile, pentru care se vor acorda numere cadastrale distincte, unul pentru porțiunea din intravilan și altul pentru cea din extravilan.
+(4) Abrogat.
 
 (5) Rectificarea coordonatelor imobilelor înregistrate în planul cadastral se poate face la cererea persoanelor interesate sau din oficiu, de către oficiul de cadastru și publicitate imobiliară.
 

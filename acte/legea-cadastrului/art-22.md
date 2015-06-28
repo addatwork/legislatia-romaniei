@@ -32,7 +32,7 @@ g) a îndeplinit timp de 5 ani funcția de asistent-registrator sau a exercitat 
 
 (6) Până la data organizării concursului, registratorii pot fi numiți din cadrul angajaților serviciilor de publicitate imobiliară care, deși nu îndeplinesc condițiile de studii, au cel puțin 5 ani de experiență în domeniul publicității imobiliare.
 
-(7) Registratorul răspunde pentru activitatea sa, în condițiile legii.
+(7) Registratorul răspunde pentru activitatea sa, în condițiile legii, fiind subordonat profesional registratorului-șef.
 
 (8) Angajaților Agenției Naționale și ai unităților subordonate le este interzis să instrumenteze cauzele în care beneficiari sunt ei sau soțul/soția, rudele sau afinii până la gradul al treilea inclusiv, persoanele juridice la care ei ori una dintre persoanele menționate anterior dețin calitatea de acționari, asociați, directori sau administratori, precum și cauzele care au ca obiect documentații întocmite de ei anterior dobândirii calității de salariat al instituției, de persoanele fizice autorizate care sunt soț/soție, rudă sau afin până la gradul al treilea inclusiv cu aceștia ori de persoanele juridice autorizate la care ei sau una dintre persoanele menționate anterior dețin calitatea de acționari, asociați, directori sau administratori.
 
@@ -41,3 +41,7 @@ g) a îndeplinit timp de 5 ani funcția de asistent-registrator sau a exercitat 
 (10) Angajaților Agenției Naționale și ai unităților subordonate le este interzis să execute, în calitate de persoane fizice autorizate sau de experți judiciari, lucrări de specialitate de natura celor prevăzute la art. 4 lit. a) și b).
 
 (11) În cadrul Agenției Naționale funcționează Direcția de publicitate imobiliară, care organizează, coordonează și controlează activitatea de publicitate imobiliară din cadrul oficiilor teritoriale, în vederea respectării legilor și reglementărilor în materie.
+
+(12) În exercitarea atribuțiilor de coordonare și control, directorii Direcției de publicitate imobiliară și Direcției de cadastru emit decizii cu caracter obligatoriu a căror nerespectare atrage pentru personalul de specialitate din Agenția Națională și instituțiile subordonate, implicat în soluționarea cererilor de recepție și înscriere, sancțiunile disciplinare prevăzute în regulamentele interne.
+
+(13) În baza protocolului de colaborare privind modul de efectuare a operațiunilor de publicitate imobiliară, în vederea unificării procedurilor de lucru, Agenția Națională și Uniunea Națională a Notarilor Publici din România organizează ședințe de lucru periodice ale căror soluții, consemnate în minutele de ședință, stau la baza emiterii deciziilor prevăzute la alin. (12).

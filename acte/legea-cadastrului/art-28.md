@@ -10,6 +10,8 @@ cale: ["Titlul II", "Capitolul II"]
 
 (2) În cazul hotărârii judecătorești, se va prezenta o copie legalizată, cu mențiunea că este definitivă și irevocabilă.
 
+(2^1) În cazul executărilor silite, în lipsa actelor originale, cererea de recepție și înscriere depusă în condițiile Legii nr. 134/2010 privind Codul de procedură civilă, republicată, poate fi însoțită de copia legalizată a actului de proprietate.
+
 (3) Cererile de înscriere se vor înregistra de îndată în registrul de intrare, cu menționarea datei și a numărului care rezultă din ordinea cronologică a depunerii lor.
 
 (4) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se va transmite la biroul teritorial în circumscripția căruia este situat imobilul.

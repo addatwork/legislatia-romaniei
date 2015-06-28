@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 45
 
-(1) Agenția Națională este împuternicită să controleze activitatea tuturor persoanelor fizice și juridice care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei.
+(1) Agenția Națională este împuternicită să controleze activitatea tuturor persoanelor fizice și juridice autorizate în condițiile prezentei legi, care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei, cu excepția instituțiilor din domeniul apărării, ordinii publice și al securității naționale, care exercită acest atribut prin structurile proprii.
 
 (2) Constituie contravenții următoarele fapte:
 
