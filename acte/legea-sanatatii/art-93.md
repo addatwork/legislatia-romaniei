@@ -42,7 +42,7 @@ h) cheltuieli de funcționare și întreținere ale autospecialei/autospecialelo
 
 (5^2) Detalierea cheltuielilor prevăzute la alin. (5^1) și modalitățile de decontare a acestora se stabilesc prin norme aprobate prin ordin comun al ministrului sănătății și al ministrului afacerilor interne.
 
-(5^3) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor cu structuri de urgență aprobate potrivit dispozițiilor legale, alte decât cele prevăzute la alin. (5), precum și activitățile desfășurate în camera de gardă, sunt finanțate din bugetul FNUASS și sunt cuprinse în structura tarifului pe caz rezolvat.
+(5^3) Unitățile și compartimentele de primire a urgențelor din cadrul spitalelor cu structuri de urgență aprobate potrivit dispozițiilor legale, alte decât cele prevăzute la alin. (5), precum și activitățile desfășurate în camera de gardă, sunt finanțate din bugetul Fondului național unic de asigurări sociale de sănătate și sunt cuprinse în structura tarifului pe caz rezolvat.
 
 (5^4) Unitățile și compartimentele de primire a urgențelor prevăzute la alin. (5^3) pot fi finanțate în condițiile prevăzute la alin. (5) dacă în urma evaluării, efectuată de către Ministerul Sănătății și Comisia de specialitate a Ministerului Sănătății, se constată că acestea îndeplinesc condițiile de organizare și dotare prevăzute de legislația în domeniu.
 

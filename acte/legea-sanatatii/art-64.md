@@ -10,4 +10,4 @@ cale: ["Titlul III", "Capitolul II"]
 
 (2) Începând cu promoția 2005 de absolvenți licențiați ai instituțiilor de învățământ superior medical, competențele profesionale în specialitatea medicină de familie se dobândesc numai prin rezidențiat.
 
-(3) Medicii de medicină generală prevăzuți la art. 60 lit. d), care la data aderării României la Uniunea Europeană furnizează servicii de asistență medicală primară în sistemul asigurărilor sociale de sănătate, își pot continua activitatea în aceleași condiții și după această dată.
+(3) Medicii de medicină generală prevăzuți la art. 60 lit. d), care, la data aderării României la Uniunea Europeană, denumită în continuare UE, furnizează servicii de asistență medicală primară în sistemul asigurărilor sociale de sănătate, își pot continua activitatea în aceleași condiții și după această dată.

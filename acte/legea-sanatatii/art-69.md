@@ -12,7 +12,7 @@ cale: ["Titlul III", "Capitolul III"]
 
 a) medicii prevăzuți la art. 60 lit. d);
 
-b) medicii cetățeni ai unui stat membru al Uniunii Europene, ai unui alt stat aparținând Spațiului Economic European sau ai Confederației Elvețiene, în înțelesul art. 370 lit. b) și al art. 371 alin. (1), formați în profesie în unul dintre aceste state, care la data de 1 ianuarie 2007 erau stabiliți pe teritoriul României și care, în urma recunoașterii calificării profesionale beneficiau, la această dată, de dreptul de exercitare în cadrul sistemului național al asigurărilor de sănătate a activităților din domeniul specialității medicină de familie, fără titlul de medic specialist medicină de familie;
+b) medicii cetățeni ai unui stat membru al UE, ai unui alt stat aparținând Spațiului Economic European, denumit în continuare SEE, sau ai Confederației Elvețiene, în înțelesul art. 370 alin. (1) lit. b) și al art. 371 alin. (1), formați în profesie în unul dintre aceste state, care la data de 1 ianuarie 2007 erau stabiliți pe teritoriul României și care, în urma recunoașterii calificării profesionale, beneficiau, la această dată, de dreptul de exercitare în cadrul sistemului național al asigurărilor de sănătate a activităților din domeniul specialității medicină de familie, fără titlul de medic specialist medicină de familie;
 
 c) medicii confirmați specialiști în una dintre specialitățile medicină generală adulți, medicină generală copii, medicină generală, medicină generală/medicină de familie, medicină de familie;
 
