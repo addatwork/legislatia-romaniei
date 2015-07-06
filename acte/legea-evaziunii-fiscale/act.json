@@ -1,21 +1,14 @@
 {
   "cod": "legea-evaziunii-fiscale",
   "titlu": "Legea evaziunii fiscale (Legea nr. 241/2005)",
-  "in_vigoare_din": "2014-02-01",
+  "in_vigoare_din": "2015-07-06",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 672 din 27 iulie 2005",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 187/2012",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 757 din 12 noiembrie 2012",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/142722"
-    },
-    {
-      "titlu": "Legea nr. 255/2013",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 14 august 2013",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150697"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 363/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 495 din 6 iulie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169462"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/146283",
   "articole": 16,
   "cuprins": [
