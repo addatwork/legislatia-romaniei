@@ -12,7 +12,7 @@ a) comercializarea de către operatorii economici a aparatelor de marcat electro
 
 b) abrogată;
 
-c) neemiterea bonului fiscal pentru toate bunurile livrate, serviciile prestate sau bacșișurile încasate, emiterea de bonuri cu o valoare inferioară prețului de vânzare a bunului sau tarifului de prestare a serviciului, ori nerespectarea prevederilor art. 1 alin. (8), care determină existența unei sume nejustificate. În sensul acestei prevederi, prin sumă nejustificată se înțelege contravaloarea bunurilor livrate sau serviciilor prestate pentru care nu s-au emis bonuri fiscale, valoarea bacșișurilor încasate pentru care nu s-au emis bonuri fiscale, diferența până la prețul de vânzare a bunului sau tarifului de prestare a serviciului în cazul emiterii de bonuri cu o valoare inferioară ori contravaloarea bunurilor livrate sau serviciilor prestate fără respectarea prevederilor art. 1 alin. (8);
+c) neemiterea bonului fiscal pentru toate bunurile livrate sau serviciile prestate, emiterea de bonuri cu o valoare inferioară prețului de vânzare a bunului sau tarifului de prestare a serviciului ori nerespectarea prevederilor art. 1 alin. (8), care determină existența unei sume nejustificate. În sensul acestei prevederi, prin sumă nejustificată se înțelege contravaloarea bunurilor livrate sau serviciilor prestate pentru care nu s-au emis bonuri fiscale, diferența până la prețul de vânzare a bunului sau tarifului de prestare a serviciului în cazul emiterii de bonuri cu o valoare inferioară ori contravaloarea bunurilor livrate sau serviciilor prestate fără respectarea prevederilor art. 1 alin. (8);
 
 d) nerespectarea de către utilizatori a obligației prevăzute la art. 4 alin. (12) lit. h), care determină existența unei sume nejustificate. În sensul acestei prevederi, prin sumă nejustificată se înțelege suma pentru care nu s-au întocmit documente justificative conform art. 4 alin. (12) lit. h);
 
@@ -76,8 +76,8 @@ ee) încălcarea de către operatorii economici a dispozițiilor prevăzute la a
 
 ff) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale a dispozițiilor prevăzute la art. 3^1 alin. (4);
 
-gg) deținerea la unitatea de vânzare a bunurilor sau de prestare a serviciilor a unor sume care nu pot fi justificate prin datele înscrise în documentele emise cu aparate de marcat electronice fiscale, în registrul de bani personali, în registrul special și/sau în chitanțe.
+gg) deținerea la unitatea de vânzare a bunurilor sau de prestare a serviciilor a unor sume care nu pot fi justificate prin datele înscrise în documentele emise cu aparate de marcat electronice fiscale, în registrul special și/sau în chitanțe.
 
-hh) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale a obligației prevăzute la art. 4 alin. (12) lit. i);
+hh) abrogată;
 
-ii) nerespectarea de către personalul operatorului economic a obligației prevăzute la art. 4 alin. (12^1).
+ii) abrogată;

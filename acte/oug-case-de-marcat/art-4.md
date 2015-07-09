@@ -60,9 +60,9 @@ g) abrogată;
 
 h) să întocmească documente justificative pentru sumele introduse în unitatea de vânzare a bunurilor sau de prestare a serviciilor, altele decât cele pentru care au emis bonuri fiscale sau cele înscrise în registrul special, după caz, precum și pentru sumele extrase din unitatea de vânzare a bunurilor sau de prestare a serviciilor, altele decât cele utilizate pentru a acorda rest clientului. În sensul prezentei ordonanțe de urgență, prin unitate de vânzare a bunurilor sau de prestare a serviciilor se înțelege suprafața destinată accesului consumatorilor pentru achiziționarea produsului/serviciului, expunerii/prelucrării/ depozitării produselor oferite, prestării serviciilor, încasării contravalorii acestora și circulației personalului angajat pentru derularea activității;
 
-i) la ora începerii programului de lucru, să asigure înregistrarea sumelor de bani deținute de personalul operatorului economic care își desfășoară activitatea în unitatea de vânzare a bunurilor sau de prestare a serviciilor, într-un registru de bani personali, special întocmit în acest sens. Orice sumă de bani înregistrată în plus față de suma înregistrată la ora începerii programului de lucru, nu reprezintă sumă justificată prin registrul de bani personali. Modelul, conținutul registrului de bani personali, precum și procedura de înregistrare a acestuia la organul fiscal se aprobă prin ordin al ministrului finanțelor publice, în termen de 10 zile de la data intrării în vigoare a prezentei ordonanțe de urgență.
+i) abrogată;
 
-(12^1) La solicitarea organelor de control, atunci când se află în incinta unității de vânzare a bunurilor sau de prestare a serviciilor în care își desfășoară activitatea și în timpul programului de lucru, personalul operatorului economic este obligat să prezinte sumele de bani deținute.
+(12^1) Abrogat.
 
 (13) Distribuitorii autorizați sunt obligați ca, în mod direct sau prin unitățile acreditate, să completeze, la cererea utilizatorilor, manualul de utilizare cu informații privind tipul și caracteristicile tehnice ale consumabilelor, dacă manualul de utilizare a aparatului respectiv nu conține astfel de informații.
 

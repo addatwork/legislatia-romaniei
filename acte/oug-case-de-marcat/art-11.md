@@ -14,7 +14,7 @@ a) cele prevăzute la art. 10 lit. f), h), i), s), ș), t), ț), v), aa) și gg)
 
 (ii) confiscarea veniturilor obținute, pentru contravenția prevăzută la lit. ț);
 
-b) cele prevăzute la art. 10 lit. a), l), m), o), p), u), x), y), z), bb), cc), ee), ff) și hh), cu amendă în cuantum de 9.000 lei, precum și cu:
+b) cele prevăzute la art. 10 lit. a), l), m), o), p), u), x), y), z), bb), cc), ee) și ff), cu amendă în cuantum de 9.000 lei, precum și cu:
 
 (i) confiscarea veniturilor obținute, pentru contravenția prevăzută la lit. a);
 
@@ -44,9 +44,9 @@ e) cele prevăzute la art. 10 lit. c) și d):
 
 (vii) suspendarea activității operatorului economic la unitatea de vânzare a bunurilor sau de prestare a serviciilor, pentru 30 de zile, începând cu cea de-a doua sancțiune aplicată la aceeași unitate într-un interval de 24 de luni în situațiile prevăzute la pct. (iv) și (vi), indiferent pentru care dintre situațiile prevăzute la pct. (i)-(vi) a fost aplicată sancțiunea prima dată în cadrul termenului de 24 de luni;
 
-(viii) în situațiile prevăzute la pct. (vii), dacă operatorul economic achită amenda contravențională sau jumătate din cuantumul acesteia, după caz, precum și o sumă egală cu de zece ori amenda aplicată, sancțiunea complementară încetează de drept la 24 de ore de la prezentarea dovezii achitării la organul constatator. Suma de bani egală cu de zece ori amenda aplicată se face venit la bugetul de stat, poate fi achitată la Casa de Economii și Consemnațiuni - C.E.C. - S.A. sau la unitățile Trezoreriei Statului și nu se restituie în cazul în care, la solicitarea operatorului economic, instanța de judecată anulează procesul-verbal de constatare a contravenției. Termenul de 24 de ore curge de la data înregistrării la registratura organului constatator a dovezii achitării sau de la data confirmării de primire dacă aceasta a fost transmisă prin poștă.
+(viii) în situațiile prevăzute la pct. (vii), dacă operatorul economic achită amenda contravențională sau jumătate din cuantumul acesteia, după caz, precum și o sumă egală cu de zece ori amenda aplicată, sancțiunea complementară încetează de drept la 24 de ore de la prezentarea dovezii achitării la organul constatator. Suma de bani egală cu de zece ori amenda aplicată se face venit la bugetul de stat și poate fi achitată la Casa de Economii și Consemnațiuni - C.E.C. - S.A. sau la unitățile Trezoreriei Statului. Termenul de 24 de ore curge de la data înregistrării la registratura organului constatator a dovezii achitării sau de la data confirmării de primire dacă aceasta a fost transmisă prin poștă.
 
-(2) Contravențiile prevăzute la art. 10 lit. g) și ii) se sancționează cu amendă în cuantum de 1.250 lei, care se aplică persoanelor fizice.
+(2) Contravenția prevăzută la art. 10 lit. g) se sancționează cu amendă în cuantum de 1.250 lei, care se aplică persoanelor fizice.
 
 (3) Pe durata de suspendare a activității, unitatea este sigilată de echipa de control constituită potrivit legii. Concomitent cu sigilarea unității, se afișează la loc vizibil un anunț cu privire la această situație. Anunțul va fi scris cu litere de tipar având înălțimea minimă de 10 cm. Procedura de aplicare a acestei prevederi se aprobă prin ordin al ministrului finanțelor publice, până la data de 1 martie 2015.
 
