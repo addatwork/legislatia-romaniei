@@ -1,11 +1,15 @@
 {
   "cod": "legea-somajului",
   "titlu": "Legea șomajului (Legea nr. 76/2002)",
-  "in_vigoare_din": "2015-01-01",
+  "in_vigoare_din": "2015-07-11",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 103 din 6 februarie 2002",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/164482",
+  "act_modificator": {
+    "titlu": "Legea nr. 250/2013",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 457 din 24 iulie 2013",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150102"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169581",
   "articole": 158,
   "cuprins": [
     {
