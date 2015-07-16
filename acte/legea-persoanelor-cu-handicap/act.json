@@ -1,22 +1,15 @@
 {
   "cod": "legea-persoanelor-cu-handicap",
   "titlu": "Legea persoanelor cu handicap (Legea nr. 448/2006)",
-  "in_vigoare_din": "2015-01-01",
+  "in_vigoare_din": "2015-07-16",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1 din 3 ianuarie 2008",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 360/2009",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 800 din 24 noiembrie 2009",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/113634"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 109/2009",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 689 din 13 octombrie 2009",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/112207"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/165356",
+  "act_modificator": {
+    "titlu": "Legea nr. 193/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 518 din 13 iulie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169664"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169717",
   "articole": 109,
   "cuprins": [
     {

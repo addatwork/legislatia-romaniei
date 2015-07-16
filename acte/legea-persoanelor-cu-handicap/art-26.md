@@ -12,7 +12,7 @@ a) scutire de impozit pe veniturile din salarii, indemnizații de natură salari
 
 b) scutire de la plata impozitului pe clădire și teren;
 
-c) scutire de la plata taxei asupra autoturismelor, motocicletelor cu ataș și mototriciclurilor, adaptate handicapului;
+c) scutire de la plata taxei asupra autoturismelor, motocicletelor cu ataș și mototriciclurilor;
 
 d) scutire de la plata taxei pentru eliberarea autorizației de funcționare pentru activități economice și viza anuală a acestora;
 
