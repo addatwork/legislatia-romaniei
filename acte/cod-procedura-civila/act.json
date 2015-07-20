@@ -1,11 +1,15 @@
 {
   "cod": "cod-procedura-civila",
   "titlu": "Codul de procedură civilă (Legea nr. 134/2010)",
-  "in_vigoare_din": "2015-04-10",
-  "forma": "republicată",
+  "in_vigoare_din": "2015-07-20",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 247 din 10 aprilie 2015",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/167140",
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 485/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 539 din 20 iulie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169906"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169940",
   "articole": 1134,
   "cuprins": [
     {
