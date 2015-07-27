@@ -1,0 +1,11 @@
+---
+articol: 44
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 44
+
+(1) Operațiunile de actualizare a Registrului electoral prevăzute la art. 42 alin. (1) se efectuează de către persoanele autorizate, în termen de cel mult 10 zile lucrătoare de la data înregistrării solicitării.
+
+(2) Operațiunile de actualizare a Registrului electoral prevăzute la art. 42 alin. (2) se efectuează de către persoanele împuternicite, prin ordin al președintelui Autorității Electorale Permanente, în termen de cel mult 10 zile lucrătoare de la data înregistrării solicitării.

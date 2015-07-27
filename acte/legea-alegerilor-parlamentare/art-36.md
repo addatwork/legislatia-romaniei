@@ -1,0 +1,9 @@
+---
+articol: 36
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 36
+
+Radierea din Registrul electoral a unui alegător se face în caz de deces, de pierdere a cetățeniei române, de interzicere a exercitării dreptului de a alege sau de punere sub interdicție.

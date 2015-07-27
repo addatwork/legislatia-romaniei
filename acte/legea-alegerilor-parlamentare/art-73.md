@@ -1,0 +1,15 @@
+---
+articol: 73
+titlu: ""
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 73
+
+Cu 48 de ore înainte de ziua votării sunt interzise:
+
+a) prezentarea de sondaje de opinie sau difuzarea de spoturi de publicitate electorală;
+
+b) invitarea sau prezentarea candidaților în programe, cu excepția situațiilor prevăzute la art. 74 alin. (4);
+
+c) comentarii privind campania electorală.

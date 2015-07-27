@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 1
+
+Prezenta lege reglementează organizarea și desfășurarea alegerilor pentru Senat și Camera Deputaților, precum și organizarea și funcționarea Autorității Electorale Permanente.

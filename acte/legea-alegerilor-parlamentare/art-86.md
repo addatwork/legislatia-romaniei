@@ -1,0 +1,9 @@
+---
+articol: 86
+titlu: ""
+cale: ["Titlul I", "Capitolul VIII"]
+---
+
+# Articolul 86
+
+Pentru secțiile de votare din străinătate, dispozițiile prezentului capitol se aplică, după caz, cu luarea în considerare a condițiilor specifice privind organizarea secțiilor de votare în străinătate.

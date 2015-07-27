@@ -1,0 +1,9 @@
+---
+articol: 32
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 32
+
+Accesul și operațiunile în Registrul electoral se realizează prin intermediul rețelei de internet.

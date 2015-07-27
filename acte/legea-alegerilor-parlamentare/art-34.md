@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 34
+
+În plus față de datele prevăzute la art. 33, în Registrul electoral se poate înscrie și adresa de e-mail furnizată de către alegători. Aceste informații vor fi vizualizate și utilizate exclusiv de către Autoritatea Electorală Permanentă.

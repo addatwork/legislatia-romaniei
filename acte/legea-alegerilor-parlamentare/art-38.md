@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 38
+
+La pierderea cetățeniei române, persoanele care au 18 ani împliniți sunt radiate din Registrul electoral, din oficiu, de către Autoritatea Electorală Permanentă, pe baza comunicării Autorității Naționale pentru Cetățenie.

@@ -1,0 +1,108 @@
+{
+  "cod": "legea-alegerilor-parlamentare",
+  "titlu": "Legea alegerilor parlamentare (Legea nr. 208/2015)",
+  "in_vigoare_din": "2015-07-27",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 553 din 24 iulie 2015",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/170037",
+  "articole": 123,
+  "anexe": 2,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Alegerea Senatului și a Camerei Deputaților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Organismele electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Secțiile de votare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Registrul electoral și listele electorale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Registrul electoral"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Listele electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Candidaturile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Buletinele de vot și ștampilele de vot"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Campania electorală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Votarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Observarea alegerilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Numărarea voturilor și constatarea rezultatelor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Contravenții și sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Organizarea și funcționarea Autorității Electorale Permanente"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Misiunea, organizarea și aparatul de specialitate al Autorității Electorale Permanente"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Atribuțiile Autorității Electorale Permanente"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Organizarea și funcționarea Centrului \"Expert electoral\""
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+articol: 91
+titlu: ""
+cale: ["Titlul I", "Capitolul X"]
+---
+
+# Articolul 91
+
+La toate operațiunile ce țin de numărarea voturilor participă membrii birourilor electorale ale secțiilor de votare și pot asista candidații, persoanele acreditate în condițiile prezentei legi, reprezentanții Autorității Electorale Permanente, membrii birourilor electorale de circumscripție, ai oficiilor electorale și ai Biroului Electoral Central.

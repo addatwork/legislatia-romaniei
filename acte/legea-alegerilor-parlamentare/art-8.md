@@ -1,0 +1,11 @@
+---
+articol: 8
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 8
+
+(1) Birourile și oficiile electorale lucrează în prezența majorității membrilor lor și iau decizii cu votul majorității membrilor prezenți. Biroul Electoral Central lucrează în prezența majorității membrilor săi și adoptă decizii și hotărâri cu votul majorității membrilor prezenți.
+
+(2) În caz de egalitate de voturi, votul președintelui este hotărâtor.

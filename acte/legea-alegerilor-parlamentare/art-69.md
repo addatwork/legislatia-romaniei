@@ -1,0 +1,11 @@
+---
+articol: 69
+titlu: ""
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 69
+
+(1) În perioada campaniei electorale, candidații și reprezentanții partidelor politice aflate în competiție au acces la posturile publice și private de radiodifuziune și de televiziune numai la emisiunile și dezbaterile electorale, în condițiile art. 66-68.
+
+(2) În perioada campaniei electorale, candidații și reprezentanții partidelor politice aflate în competiție nu pot fi producători, realizatori sau moderatori ai emisiunilor realizate de radiodifuzorii publici și privați.
