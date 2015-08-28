@@ -6,12 +6,8 @@ cale: ["Titlul III", "Capitolul IV"]
 
 # Articolul 76
 
-Serviciile medicale extinse sunt acele servicii care pot fi furnizate la nivelul asistenței medicale primare în mod opțional și/sau în anumite condiții de organizare, precum:
+Cabinetul de medicină de familie furnizează servicii medicale către pacienții:
 
-a) servicii speciale de consiliere;
+a) asigurați, înscriși pe lista proprie sau a altor cabinete;
 
-b) planificare familială;
-
-c) unele proceduri de mică chirurgie;
-
-d) servicii medico-sociale: îngrijiri la domiciliu, îngrijiri terminale.
+b) neasigurați.

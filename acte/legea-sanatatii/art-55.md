@@ -1,13 +1,21 @@
 ---
 articol: 55
 titlu: ""
-cale: ["Titlul II", "Capitolul III"]
+cale: ["Titlul II", "Capitolul II"]
 ---
 
 # Articolul 55
 
-(1) Sumele alocate pentru programele naționale de sănătate sunt cuprinse în bugetele de venituri și cheltuieli ale unităților de specialitate prin care acestea se implementează.
+Atribuțiile structurii din cadrul Ministerului Sănătății, responsabile de elaborarea și coordonarea programelor naționale de sănătate, sunt următoarele:
 
-(2) Sumele prevăzute la alin. (1) se publică pe site-ul Ministerului Sănătății.
+a) participă la elaborarea strategiei programelor naționale de sănătate, parte integrantă a Strategiei naționale de sănătate;
 
-(3) Unitățile de specialitate publică pe site-ul propriu bugetul de venituri și cheltuieli și execuția bugetului de venituri și cheltuieli, pentru programele naționale de sănătate.
+b) elaborează structura programelor naționale de sănătate, în colaborare cu direcțiile de specialitate din Ministerul Sănătății și CNAS;
+
+c) fundamentează necesarul de resurse financiare pentru implementarea programelor naționale de sănătate publică pe baza propunerilor unităților regionale/naționale de asistență tehnică și management al programelor naționale de sănătate și/sau direcțiilor de specialitate ale Ministerului Sănătății, după caz;
+
+d) propune spre aprobare ministrului sănătății norme tehnice de realizare a programelor naționale de sănătate publică, elaborate în colaborare cu direcțiile de specialitate din Ministerul Sănătății;
+
+e) realizează coordonarea, monitorizarea, evaluarea și controlul implementării programelor naționale de sănătate publică direct sau prin unitățile regionale/naționale de asistență tehnică și management al programelor naționale de sănătate, în colaborare cu direcțiile de specialitate din Ministerul Sănătății;
+
+f) propune ministrului sănătății măsuri pentru îmbunătățirea derulării programelor naționale de sănătate.

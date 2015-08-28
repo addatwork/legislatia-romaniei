@@ -36,10 +36,8 @@ l) coordonează studii asupra problemelor de sănătate ale populației din teri
 
 m) stabilesc relații de colaborare cu instituții și organizații în vederea desfășurării de acțiuni comune în domeniul sănătății publice;
 
-n) colectează și înregistrează datele privind tipurile, cantitatea și modul de gestionare a deșeurilor generate în unitățile medicale din zona de jurisdicție.
+n) colectează și înregistrează datele privind tipurile, cantitatea și modul de gestionare a deșeurilor generate în unitățile medicale din zona de jurisdicție;
 
-o) asigură implementarea programelor naționale de sănătate publică derulate prin structurile proprii, precum și coordonarea, monitorizarea și controlul implementării programelor naționale de sănătate publică derulate în baza contractelor încheiate cu instituții publice, furnizori de servicii medicale din rețeaua autorităților administrației publice locale și a ministerelor și instituțiilor cu rețea sanitară proprie, precum și cu furnizori de servicii medicale privați, în condițiile prevăzute în normele tehnice de realizare a programelor naționale de sănătate publică;
-
-(2^1) Abrogat.
+o) asigură implementarea programelor naționale de sănătate publică derulate prin structurile proprii, precum și coordonarea, monitorizarea și controlul implementării programelor naționale de sănătate publică derulate în baza contractelor încheiate cu instituții publice, furnizori de servicii medicale din rețeaua autorităților administrației publice locale și a ministerelor și instituțiilor cu rețea sanitară proprie, precum și cu furnizori de servicii medicale privați, în condițiile prevăzute în normele tehnice de realizare a programelor naționale de sănătate publică.
 
 (3) Direcțiile de sănătate publică județene și a municipiului București administrează, în numele Ministerului Sănătății, locuințele construite de către Agenția Națională pentru Locuințe în cadrul Programului de construcții de locuințe pentru tineri, destinate închirierii, Subprogramul privind construcția locuințelor în regim de închiriere, de care pot beneficia medicii rezidenți și alți tineri specialiști din sistemul de sănătate, sau prin alte surse de finanțare pe terenurile aflate în domeniul public al statului și în administrarea Ministerului Sănătății. Activitatea de administrare se reglementează prin norme aprobate prin hotărâre a Guvernului.

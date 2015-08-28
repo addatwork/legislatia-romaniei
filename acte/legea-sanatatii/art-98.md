@@ -1,27 +1,17 @@
 ---
 articol: 98
 titlu: ""
-cale: ["Titlul IV", "Capitolul II"]
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 ---
 
 # Articolul 98
 
-(1) Asistența publică de urgență prespitalicească se organizează la nivel rural, urban, județean/al municipiului București și regional.
+(1) Acordarea asistenței medicale publice de urgență, la toate nivelurile ei, este o datorie a statului și un drept al cetățeanului. Aceasta va include și misiunile de salvare aeriană și navală.
 
-(2) Asistența publică de urgență prespitalicească se acordă la diferite niveluri de competență, începând cu primul ajutor calificat, asigurat de echipajele aflate la nivel rural, până la nivelul intervenției de salvare aeriană cu personal medical specializat, care operează la nivel regional.
+(2) Acordarea asistenței medicale publice de urgență nu poate avea un scop comercial.
 
-(3) Competențele și atribuțiile echipajelor publice de intervenție de diferite niveluri în faza prespitalicească se stabilesc prin ordin comun al ministrului sănătății și al ministrului administrației și internelor.
+(3) Asistența medicală de urgență în prespital va fi organizată astfel încât timpul maxim de sosire la locul intervenției de la apelul de urgență să nu depășească:
 
-(4) Ministerele și instituțiile cu rețele sanitare proprii pot avea în administrarea lor servicii proprii de ambulanță, sub formă de proprietate publică sau privată a statului.
+a) 15 minute, pentru echipajele de urgență sau de terapie intensivă, în zonele urbane, la cel puțin 90% din cazurile de urgență;
 
-(5) La nivel spitalicesc, asistența medicală de urgență se asigură în spitalele orășenești, municipale, județene și regionale și ale municipiului București, precum și ale ministerelor și instituțiilor publice cu rețele sanitare proprii.
-
-(6) În spitale pot opera unități proprii de transport sanitar medicalizat, pentru transportul interclinic al pacienților proprii, precum și al nou-născuților aflați în stare critică. Modul de organizare și funcționare a acestor unități se va stabili prin normele de aplicare a prezentului titlu.
-
-(7) Primul ajutor calificat și asistența medicală de urgență se acordă fără nici o discriminare legată de, dar nu limitată la, venituri, sex, vârsta, etnie, religie, cetățenie sau apartenență politica, indiferent dacă pacientul are sau nu calitatea de asigurat medical.
-
-(8) Personalul medical și cel paramedical instruit în primul ajutor calificat au obligația ca în afara programului, indiferent de loc, să acorde primul ajutor, spontan sau la cerere, persoanelor aflate în pericol vital, până la preluarea acestora de către un echipaj de intervenție specializat.
-
-(9) Echipajele medicale publice de urgență, precum și echipajele de prim ajutor calificat, în cazuri deosebite, pot acorda asistență de urgență și în afara zonelor de responsabilitate, la solicitarea dispeceratelor de urgență.
-
-(10) Asistența medicală de urgență la spectacole în aer liber, festivaluri și manifestări sportive se solicită obligatoriu de către organizator, pe baza unor contracte încheiate cu serviciile private sau publice de urgență prespitalicească. Autoritățile publice aprobă desfășurarea acestor evenimente numai în cazul în care asistența medicală de urgență este asigurată în mod adecvat, conform normelor în vigoare.
+b) 20 de minute, pentru echipajele de urgență sau de terapie intensivă, în zonele rurale, la cel puțin 75% din cazurile de urgență.

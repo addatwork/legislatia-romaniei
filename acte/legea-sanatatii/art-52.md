@@ -1,19 +1,27 @@
 ---
 articol: 52
 titlu: ""
-cale: ["Titlul II", "Capitolul II"]
+cale: ["Titlul II", "Capitolul I"]
 ---
 
 # Articolul 52
 
-Atribuțiile Casei Naționale de Asigurări de Sănătate în domeniul programelor naționale de sănătate sunt următoarele:
+(1) Implementarea programelor naționale de sănătate se realizează prin unități de specialitate selectate în baza criteriilor aprobate în normele tehnice de realizare a programelor naționale de sănătate.
 
-a) participă la elaborarea proiectului de hotărâre a Guvernului pentru aprobarea programelor naționale de sănătate;
+(2) În înțelesul prezentei legi, unitățile de specialitate sunt:
 
-b) elaborează și aprobă normele tehnice de realizare a programelor naționale de sănătate curative, cu avizul conform al Ministerului Sănătății;
+a) instituții publice;
 
-c) realizează organizarea, monitorizarea, evaluarea și controlul implementării programelor naționale de sănătate curative;
+b) furnizori publici de servicii medicale;
 
-d) asigură finanțarea programelor naționale de sănătate curative;
+c) furnizori privați de servicii medicale pentru serviciile medicale care excedează capacității furnizorilor publici de servicii medicale;
 
-e) transmite structurii cu atribuții în elaborarea și coordonarea programelor naționale de sănătate, trimestrial, anual și ori de câte ori este nevoie, indicatorii programelor naționale curative, precum și analiza modului în care acestea sunt derulate.
+d) furnizori privați de medicamente și dispozitive medicale.
+
+(3) Unitățile de specialitate prevăzute la alin. (2) pot angaja personal pentru implementarea programelor naționale de sănătate ca acțiuni multianuale pe toată perioada de implementare a acestora, cu respectarea prevederilor legale în domeniu.
+
+(4) Pentru realizarea atribuțiilor și activităților prevăzute în cadrul programelor naționale de sănătate, unitățile de specialitate prevăzute la alin. (2) pot încheia contracte de prestări de servicii cu medici, asistenți medicali și alte categorii de personal, după caz, precum și cu persoane juridice, potrivit dispozițiilor Legii nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare, și în condițiile stabilite prin Normele tehnice de realizare a programelor naționale de sănătate.
+
+(5) Contractele de prestări de servicii/Convențiile civile încheiate în condițiile alin. (4) de către unitățile de specialitate stabilite la alin. (2) prevăd acțiuni multianuale, sunt de natură civilă și se încheie pentru toată perioada de implementare a programelor naționale de sănătate.
+
+(6) Sumele necesare pentru derularea contractelor prevăzute la alin. (3) și (4) sunt cuprinse în fondurile alocate programelor naționale de sănătate.

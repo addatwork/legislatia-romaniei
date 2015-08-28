@@ -6,4 +6,4 @@ cale: ["Titlul III", "Capitolul IV"]
 
 # Articolul 79
 
-Cabinetele de medicină de familie în care își desfășoară activitatea medici formatori de medicină de familie pot oferi prestații de formare medicală, în cadrul colaborării cu instituții de învățământ superior medical sau cu organizații acreditate ca furnizori de educație medicală continuă, precum și activități de cercetare, conform dispozițiilor legale în vigoare.
+Cabinetul de medicină de familie poate oferi servicii medicale esențiale, servicii medicale extinse și servicii medicale adiționale.

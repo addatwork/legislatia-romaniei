@@ -1,16 +1,12 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2015-07-06",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 372 din 28 aprilie 2006",
-  "act_modificator": {
-    "titlu": "Legea nr. 184/2015",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 490 din 3 iulie 2015",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169404"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169514",
-  "articole": 986,
+  "in_vigoare_din": "2015-08-28",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 652 din 28 august 2015",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/170974",
+  "articole": 941,
   "cuprins": [
     {
       "nivel": 0,
@@ -35,7 +31,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul IV",
-      "denumire": "Inspecția sanitară de stat"
+      "denumire": "Controlul în sănătatea publică"
     },
     {
       "nivel": 1,
@@ -45,7 +41,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul VI",
-      "denumire": "Asistența farmaceutica"
+      "denumire": "Asistența farmaceutică"
     },
     {
       "nivel": 1,
@@ -90,7 +86,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul III",
-      "denumire": "Asistența medicală primara"
+      "denumire": "Asistența medicală primară"
     },
     {
       "nivel": 1,
@@ -105,7 +101,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Cabinetul de medicina de familie"
+      "denumire": "Cabinetul de medicină de familie"
     },
     {
       "nivel": 1,
@@ -130,7 +126,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul IV",
-      "denumire": "Sistemul național de asistența medicală de urgenta și de prim ajutor calificat"
+      "denumire": "Sistemul național de asistență medicală de urgență și de prim ajutor calificat"
     },
     {
       "nivel": 1,
@@ -145,42 +141,42 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Primul ajutor de baza și primul ajutor calificat"
+      "denumire": "Primul ajutor de bază și primul ajutor calificat"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Asistența medicală publică de urgenta"
+      "denumire": "Asistența medicală publică de urgență"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Asistența medicală privată de urgenta"
+      "denumire": "Asistența medicală privată de urgență"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Acordarea asistenței publice medicale și tehnice de urgenta și a primului ajutor calificat"
+      "denumire": "Acordarea asistenței publice medicale și tehnice de urgență și a primului ajutor calificat"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Acordarea asistenței medicale private de urgenta"
+      "denumire": "Acordarea asistenței medicale private de urgență"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul IV",
-      "denumire": "Serviciile de ambulanta județene și al municipiului București"
+      "denumire": "Serviciile de ambulanță județene și al municipiului București"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul V",
-      "denumire": "Serviciile mobile de urgenta, reanimare și descarcerare (SMURD)"
+      "denumire": "Serviciile mobile de urgență, reanimare și descarcerare (SMURD)"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul VI",
-      "denumire": "Asistența de urgenta în caz de accidente colective, calamitati și dezastre în faza prespitaliceasca"
+      "denumire": "Asistența de urgență în caz de accidente colective, calamități și dezastre în faza prespitalicească"
     },
     {
       "nivel": 1,
@@ -190,7 +186,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul V",
-      "denumire": "Asistența medicală comunitara"
+      "denumire": "Asistența medicală ambulatorie de specialitate"
     },
     {
       "nivel": 1,
@@ -200,27 +196,17 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Organizarea și funcționarea asistenței medicale comunitare"
+      "denumire": "Derularea și coordonarea activităților din ambulatoriile de specialitate"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Beneficiarii, obiectivele și acordarea serviciilor și activităților de asistența medicală comunitara"
-    },
-    {
-      "nivel": 1,
-      "eticheta": "Capitolul IV",
-      "denumire": "Finanțare"
-    },
-    {
-      "nivel": 1,
-      "eticheta": "Capitolul V",
-      "denumire": "Dispoziții finale"
+      "denumire": "Finanțarea activității furnizorilor de servicii medicale de specialitate din ambulatoriile de specialitate, laboratoare și centre medicale multifuncționale"
     },
     {
       "nivel": 0,
       "eticheta": "Titlul VI",
-      "denumire": "Efectuarea prelevarii și transplantului de organe, tesuturi și celule de origine umană în scop terapeutic"
+      "denumire": "Efectuarea prelevării și transplantului de organe, țesuturi și celule de origine umană în scop terapeutic"
     },
     {
       "nivel": 1,
@@ -230,12 +216,12 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Donarea și donatorul de organe, tesuturi și celule de origine umană"
+      "denumire": "Donarea și donatorul de organe, țesuturi și celule de origine umană"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Transplantul de organe, tesuturi și celule de origine umană"
+      "denumire": "Transplantul de organe, țesuturi și celule de origine umană"
     },
     {
       "nivel": 1,
@@ -420,22 +406,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Controlul furnizarii serviciilor"
+      "denumire": "Controlul furnizării serviciilor"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": ""
-    },
-    {
-      "nivel": 2,
-      "eticheta": "Secțiunea a 4-a",
       "denumire": "Arbitrajul"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul VIII",
-      "denumire": "Raspunderi și sancțiuni"
+      "denumire": "Răspunderi și sancțiuni"
     },
     {
       "nivel": 2,
@@ -445,11 +426,6 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Infracțiuni"
-    },
-    {
-      "nivel": 2,
-      "eticheta": "Secțiunea a 3-a",
       "denumire": "Contravenții"
     },
     {
@@ -490,7 +466,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Contractul de asigurare voluntara de sănătate"
+      "denumire": "Contractul de asigurare voluntară de sănătate"
     },
     {
       "nivel": 1,
@@ -525,7 +501,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Nedemnitati și incompatibilități"
+      "denumire": "Nedemnități și incompatibilități"
     },
     {
       "nivel": 2,
@@ -535,7 +511,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Dispoziții privind exercitarea profesiei de medic pe teritoriul României de către medicii cetățeni ai unui stat membru al Uniunii Europene, ai unui stat aparținând Spațiului Economic European sau ai Confederatiei Elvetiene"
+      "denumire": "Dispoziții privind exercitarea profesiei de medic pe teritoriul României de către medicii cetățeni ai unui stat membru al UE, ai unui stat aparținând SEE sau ai Confederației Elvețiene"
     },
     {
       "nivel": 2,
@@ -555,7 +531,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Organizarea și funcționarea Colegiului Medicilor din România"
+      "denumire": "Organizarea și funcționarea CMR"
     },
     {
       "nivel": 2,
@@ -565,17 +541,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Atribuțiile Colegiului Medicilor din România"
+      "denumire": "Atribuțiile CMR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Membrii Colegiului Medicilor din România"
+      "denumire": "Membrii CMR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Drepturile și obligațiile membrilor Colegiului Medicilor din România"
+      "denumire": "Drepturile și obligațiile membrilor CMR"
     },
     {
       "nivel": 2,
@@ -605,7 +581,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul XIII",
-      "denumire": "Exercitarea profesiei de medic dentist Organizarea și funcționarea Colegiului Medicilor Dentisti din România"
+      "denumire": "Exercitarea profesiei de medic dentist. Organizarea și funcționarea Colegiului Medicilor Dentiști din România"
     },
     {
       "nivel": 1,
@@ -620,7 +596,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Nedemnitati și incompatibilități"
+      "denumire": "Nedemnități și incompatibilități"
     },
     {
       "nivel": 2,
@@ -630,7 +606,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Dispoziții privind exercitarea profesiei de medic dentist în România de către medicii dentisti cetățeni ai unui stat membru al Uniunii Europene, ai unui stat aparținând Spațiului Economic European sau ai Confederatiei Elvetiene"
+      "denumire": "Dispoziții privind exercitarea profesiei de medic dentist în România de către medicii dentiști cetățeni ai unui stat membru al UE, ai unui stat aparținând SEE sau ai Confederației Elvețiene"
     },
     {
       "nivel": 2,
@@ -650,7 +626,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Organizarea și funcționarea Colegiului Medicilor Dentisti din România"
+      "denumire": "Organizarea și funcționarea CMDR"
     },
     {
       "nivel": 2,
@@ -660,17 +636,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Atribuțiile Colegiului Medicilor Dentisti din România"
+      "denumire": "Atribuțiile CMDR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Membrii Colegiului Medicilor Dentisti din România"
+      "denumire": "Membrii CMDR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Drepturile și obligațiile membrilor Colegiului Medicilor Dentisti din România"
+      "denumire": "Drepturile și obligațiile membrilor CMDR"
     },
     {
       "nivel": 2,
@@ -700,7 +676,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul XIV",
-      "denumire": "Exercitarea profesiei de farmacist. Organizarea și funcționarea Colegiului Farmacistilor din România"
+      "denumire": "Exercitarea profesiei de farmacist. Organizarea și funcționarea Colegiului Farmaciștilor din România"
     },
     {
       "nivel": 1,
@@ -715,7 +691,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Nedemnitati și incompatibilități"
+      "denumire": "Nedemnități și incompatibilități"
     },
     {
       "nivel": 2,
@@ -725,7 +701,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Dispoziții privind exercitarea profesiei de farmacist pe teritoriul României de către farmaciștii cetățeni ai unui stat membru al Uniunii Europene, ai unui stat aparținând Spațiului Economic European sau ai Confederatiei Elvetiene"
+      "denumire": "Dispoziții privind exercitarea profesiei de farmacist pe teritoriul României de către farmaciștii cetățeni ai unui stat membru al UE, ai unui stat aparținând SEE sau ai Confederației Elvețiene"
     },
     {
       "nivel": 2,
@@ -740,7 +716,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Organizarea și funcționarea Colegiului Farmacistilor din România"
+      "denumire": "Organizarea și funcționarea CFR"
     },
     {
       "nivel": 2,
@@ -750,22 +726,22 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Atribuțiile Colegiului Farmacistilor din România"
+      "denumire": "Atribuțiile CFR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Membrii Colegiului Farmacistilor din România"
+      "denumire": "Membrii CFR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Drepturile și obligațiile membrilor Colegiului Farmacistilor din România"
+      "denumire": "Drepturile și obligațiile membrilor CFR"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Organizarea și funcționarea A. Organizarea la nivel teritorial"
+      "denumire": "Organizarea și funcționarea"
     },
     {
       "nivel": 2,
@@ -790,6 +766,11 @@
     {
       "nivel": 0,
       "eticheta": "Titlul XV",
+      "denumire": "Infracțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul XVI",
       "denumire": "Răspunderea civilă a personalului medical și a furnizorului de produse și servicii medicale, sanitare și farmaceutice"
     },
     {
@@ -800,7 +781,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Răspunderea civilă a furnizorilor de servicii medicale, materiale sanitare, aparatura, dispozitive medicale și medicamente"
+      "denumire": "Răspunderea civilă a furnizorilor de servicii medicale, materiale sanitare, aparatură, dispozitive medicale și medicamente"
     },
     {
       "nivel": 1,
@@ -815,12 +796,12 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul V",
-      "denumire": "Asigurarea obligatorie de răspundere civilă profesională pentru medici, farmacisti și alte persoane din domeniul asistenței medicale"
+      "denumire": "Asigurarea obligatorie de răspundere civilă profesională pentru medici, farmaciști și alte persoane din domeniul asistenței medicale"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul VI",
-      "denumire": "Procedura de stabilire a cazurilor de răspundere civilă profesională pentru medici, farmacisti și alte persoane din domeniul asistenței medicale"
+      "denumire": "Procedura de stabilire a cazurilor de răspundere civilă profesională pentru medici, farmaciști și alte persoane din domeniul asistenței medicale"
     },
     {
       "nivel": 1,
@@ -829,18 +810,18 @@
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul XVI",
+      "eticheta": "Titlul XVII",
       "denumire": "Înființarea, organizarea și funcționarea Școlii Naționale de Sănătate Publică și Management Sanitar"
     },
     {
       "nivel": 0,
-      "eticheta": "Titlul XVII",
+      "eticheta": "Titlul XVIII",
       "denumire": "Medicamentul"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul I",
-      "denumire": "Delimitari conceptuale"
+      "denumire": "Delimitări conceptuale"
     },
     {
       "nivel": 1,
@@ -850,12 +831,12 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Punerea pe piața"
+      "denumire": "Punerea pe piață"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Autorizarea de punere pe piața"
+      "denumire": "Autorizarea de punere pe piață"
     },
     {
       "nivel": 2,
@@ -865,17 +846,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Prevederi speciale aplicabile medicamentelor din plante medicinale cu utilizare tradiționala"
+      "denumire": "Prevederi speciale aplicabile medicamentelor din plante medicinale cu utilizare tradițională"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Proceduri privind autorizarea de punere pe piața"
+      "denumire": "Proceduri privind autorizarea de punere pe piață"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Procedura de recunoaștere mutuala și procedura descentralizata"
+      "denumire": "Procedura de recunoaștere mutuală și procedura descentralizată"
     },
     {
       "nivel": 1,
@@ -895,7 +876,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul VII",
-      "denumire": "Distribuția angro a medicamentelor"
+      "denumire": "Distribuția medicamentelor și brokerajul de medicamente"
     },
     {
       "nivel": 1,
@@ -910,12 +891,62 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul X",
-      "denumire": "Farmacovigilenta"
+      "denumire": "Farmacovigilența"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Transparență și comunicare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Înregistrarea, raportarea și evaluarea datelor de farmacovigilență"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Înregistrarea și raportarea reacțiilor adverse suspectate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Rapoarte periodice actualizate privind siguranța"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§3",
+      "denumire": "Detectarea semnalului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§4",
+      "denumire": "Procedura de urgență la nivelul Uniunii Europene"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§5",
+      "denumire": "Publicarea evaluărilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Supravegherea studiilor de siguranță postautorizare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Punere în aplicare și ghiduri"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul XI",
-      "denumire": "Prevederi speciale pentru medicamentele derivate din sânge uman și plasma umană"
+      "denumire": "Prevederi speciale pentru medicamentele derivate din sânge uman și plasmă umană"
     },
     {
       "nivel": 1,
@@ -931,6 +962,101 @@
       "nivel": 1,
       "eticheta": "Capitolul XIV",
       "denumire": "Dispoziții finale și tranzitorii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul XIX",
+      "denumire": "Asistență medicală transfrontalieră"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Delimitări conceptuale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Responsabilități în vederea acordării de asistență medicală transfrontalieră"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Rambursarea costurilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Asistența medicală care face obiectul autorizării prealabile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Cooperarea în domeniul asistenței medicale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Rețelele europene de referință"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Bolile rare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "e-Sănătatea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Cooperarea privind evaluarea tehnologiei medicale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Dispoziții finale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul XX",
+      "denumire": "Dispozitive medicale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Autoritatea competentă în domeniul dispozitivelor medicale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Supravegherea dispozitivelor medicale în utilizare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Baza de date"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dispoziții tranzitorii și finale"
     }
   ]
 }

@@ -1,9 +1,9 @@
 ---
 articol: 82
 titlu: ""
-cale: ["Titlul III", "Capitolul VI"]
+cale: ["Titlul III", "Capitolul IV"]
 ---
 
 # Articolul 82
 
-În procesul de furnizare de servicii cabinetele medicilor de familie colaborează cu toate celelalte specialități medicale, cu respectarea specificului specialității și asigurarea transmiterii reciproce a tuturor datelor relevante cu privire la starea pacientului.
+Serviciile medicale adiționale reprezintă manopere și tehnici însușite de medicii practicieni, certificate prin atestate de studii complementare și/sau care necesită dotări speciale.

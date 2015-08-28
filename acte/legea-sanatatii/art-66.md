@@ -1,9 +1,9 @@
 ---
 articol: 66
 titlu: ""
-cale: ["Titlul III", "Capitolul III"]
+cale: ["Titlul III", "Capitolul II"]
 ---
 
 # Articolul 66
 
-Asistența medicală primară și continuitatea în acest domeniu se desfășoară în cabinete de medicină de familie și centre de permanență înființate în condițiile legii.
+Medicul de familie acordă îngrijiri persoanelor în contextul familiei și, respectiv, familiilor în cadrul comunității, fără discriminare.

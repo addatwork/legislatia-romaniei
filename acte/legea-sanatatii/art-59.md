@@ -1,13 +1,13 @@
 ---
 articol: 59
 titlu: ""
-cale: ["Titlul III", "Capitolul I"]
+cale: ["Titlul II", "Capitolul III"]
 ---
 
 # Articolul 59
 
-(1) Obiectul prezentului titlu îl constituie reglementarea domeniului asistenței medicale primare, asigurată prin serviciile de medicină de familie.
+(1) Sumele alocate pentru programele naționale de sănătate sunt cuprinse în bugetele de venituri și cheltuieli ale unităților de specialitate prin care acestea se implementează.
 
-(2) Termenul asistență medicală primară definește furnizarea îngrijirilor de sănătate cuprinzătoare, de prim-contact, indiferent de natura problemei de sănătate, în contextul unei relații continue cu pacienții, în prezența bolii sau în absența acesteia.
+(2) Sumele prevăzute la alin. (1) se publică pe site-ul Ministerului Sănătății.
 
-(3) Domeniul definit la alin. (2) face obiectul specialității medicină de familie.
+(3) Unitățile de specialitate publică pe site-ul propriu bugetul de venituri și cheltuieli și execuția bugetului de venituri și cheltuieli, pentru programele naționale de sănătate.

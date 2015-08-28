@@ -1,33 +1,19 @@
 ---
 articol: 80
 titlu: ""
-cale: ["Titlul III", "Capitolul V"]
+cale: ["Titlul III", "Capitolul IV"]
 ---
 
 # Articolul 80
 
-Cabinetul de medicină de familie poate realiza venituri din:
+(1) Serviciile medicale esențiale sunt acele servicii, definitorii pentru domeniul de competență al asistenței medicale primare, care sunt oferite de toți medicii de familie în cadrul consultației medicale.
 
-a) contracte încheiate cu casele de asigurări de sănătate din cadrul sistemului de asigurări sociale de sănătate, în condițiile Contractului-cadru;
+(2) Serviciile prevăzute la alin. (1) sunt următoarele:
 
-b) contracte încheiate cu direcțiile teritoriale de sănătate publică, pentru servicii de planificare familială, servicii speciale de consiliere, servicii de îngrijiri medicale la domiciliu în faza terminală și postspitalicești;
+a) intervenții de primă necesitate în urgențele medico-chirurgicale;
 
-c) contracte încheiate cu societățile de asigurări private de sănătate;
+b) asistența curentă a solicitărilor acute;
 
-d) contracte încheiate cu autoritățile teritoriale de sănătate publică sau instituții publice din subordinea Ministerului Sănătății, pentru implementarea programelor naționale de sănătate publică;
+c) monitorizarea bolilor cronice, care cuprinde: supraveghere medicală activă pentru cele mai frecvente boli cronice, prescripții de tratament medicamentos și/sau igieno-dietetic, coordonarea evaluărilor periodice efectuate de către medici de altă specialitate decât cea de medicină de familie;
 
-e) contracte încheiate cu direcțiile teritoriale de sănătate publică, pentru servicii de medicină comunitară;
-
-f) contracte încheiate cu terți, pentru servicii aferente unor competențe suplimentare;
-
-g) plata directă de la consumatori, pentru serviciile necontractate cu terți plătitori;
-
-h) coplata aferentă unor activități medicale;
-
-i) contracte de cercetare;
-
-j) contracte pentru activitatea didactică în educația universitară și postuniversitară;
-
-k) donații, sponsorizări;
-
-l) alte surse, conform dispozițiilor legale, inclusiv din valorificarea aparaturii proprii, uzată fizic sau moral.
+d) servicii medicale preventive, precum: imunizări, monitorizarea evoluției sarcinii și lăuziei, depistare activă a riscului de îmbolnăvire pentru afecțiuni selecționate conform dovezilor științifice, supraveghere medicală activă, la adulți și copii asimptomatici cu risc normal sau ridicat, pe grupe de vârstă și sex.

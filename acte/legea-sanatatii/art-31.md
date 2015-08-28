@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul V"]
 
 # Articolul 31
 
-Asistența medicală de urgență se asigură de unități specializate de urgență și transport sanitar publice sau private, precum și prin structurile de primire a urgențelor, organizate în acest scop.
+Activitatea medicală de recuperare se asigură prin unități medicale de specialitate cu personalitate juridică, secții, compartimente și laboratoare de recuperare, unități ambulatorii de recuperare, publice sau private, precum și prin societăți de turism balnear și de recuperare, constituite conform legii.

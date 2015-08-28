@@ -6,26 +6,38 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 48
 
-(1) Programele naționale de sănătate sunt elaborate de către Ministerul Sănătății, cu participarea Casei Naționale de Asigurări de Sănătate, iar derularea acestora se realizează distinct, după cum urmează:
+(1) În sensul prezentului titlu, termenii și expresiile de mai jos au următoarele semnificații:
 
-a) de către Ministerul Sănătății pentru programele naționale de sănătate publică;
+a) pachetul programelor naționale de sănătate - ansamblul de acțiuni multianuale orientate spre principalele domenii de intervenție ale asistenței de sănătate publică;
 
-b) de către Casa Națională de Asigurări de Sănătate pentru programele naționale de sănătate curative.
+b) derularea programelor naționale de sănătate - procesul de implementare, coordonare, monitorizare, evaluare și control al programelor naționale de sănătate;
 
-(1^1) Se autorizează Ministerul Finanțelor Publice să introducă, la propunerea ordonatorilor principali de credite, modificările corespunzătoare în structura bugetului de stat, a bugetului Ministerului Sănătății și a bugetului activităților finanțate integral din venituri proprii anexat la acesta și în volumul și structura bugetului Fondului național unic de asigurări sociale de sănătate, aprobate pe anul 2008, fără afectarea deficitului bugetului de stat și a deficitului bugetului general consolidat pe anul 2008.
+c) implementarea programelor naționale de sănătate - procesul de organizare a resurselor umane, materiale și financiare, la nivelul unităților de specialitate, în scopul asigurării de bunuri și servicii pentru beneficiarii acestor programe sau schimbări ale comportamentelor acestora, ca răspuns la anumite nevoi de sănătate identificate din date obiective;
 
-(1^2) Se autorizează ordonatorii principali de credite să introducă modificările corespunzătoare în anexele la bugetul Ministerului Sănătății și la bugetul Fondului național unic de asigurări sociale de sănătate aprobate pe anul 2008.
+d) unitate de specialitate - structură din cadrul sistemului de sănătate publică cu atribuții în implementarea programelor naționale de sănătate;
 
-(2) Structura programelor naționale de sănătate, obiectivele acestora, precum și orice alte condiții și termene necesare implementării și derulării se aprobă prin hotărâre a Guvernului, la propunerea Ministerului Sănătății.
+e) unitatea națională/regională de asistență tehnică și management al programelor naționale de sănătate - structura organizatorică fără personalitate juridică din cadrul instituțiilor publice din subordinea Ministerului Sănătății, înființată prin ordin al ministrului sănătății, cu atribuții în asigurarea asistenței tehnice și managementului programelor naționale de sănătate;
 
-(3) Normele tehnice de realizare a programelor naționale de sănătate se aprobă după cum urmează:
+f) asistența tehnică - totalul activităților de pregătire și informare a unităților de specialitate cu atribuții în implementarea programelor naționale de sănătate, precum și orice alte activități întreprinse în vederea îmbunătățirii implementării programelor naționale de sănătate;
 
-a) prin ordin al ministrului sănătății pentru programele naționale de sănătate publică;
+g) cheltuieli eligibile - cheltuielile de natura bunurilor și serviciilor efectuate de către unitățile de specialitate cu atribuții în implementarea programelor naționale de sănătate, potrivit prevederilor normelor tehnice de realizare a programelor naționale de sănătate.
 
-b) prin ordin al președintelui Casei Naționale de Asigurări de Sănătate, cu avizul Ministerului Sănătății, pentru programele naționale de sănătate curative.
+(2) Programele naționale de sănătate se adresează domeniilor de intervenție în sănătatea publică după cum urmează:
 
-(4) Abrogat.
+a) programe naționale de sănătate publică, care au drept scop:
 
-(5) Abrogat.
+(i) prevenirea, supravegherea și controlul bolilor transmisibile și netransmisibile;
 
-(6) Abrogat.
+(ii) monitorizarea stării de sănătate a populației;
+
+(iii) promovarea sănătății și a unui stil de viață sănătos;
+
+(iv) monitorizarea factorilor determinanți din mediul de viață și muncă;
+
+(v) asigurarea serviciilor de sănătate publică specifice;
+
+(vi) asigurarea tratamentului specific pentru TBC și HIV/SIDA;
+
+(vii) realizarea procedurilor de transplant de organe, țesuturi sau celule;
+
+b) programe naționale de sănătate curative care au drept scop asigurarea tratamentului specific în cazul bolilor cu impact major asupra sănătății publice, altele decât TBC și HIV/SIDA și transplant de organe, țesuturi și celule.

@@ -1,9 +1,17 @@
 ---
 articol: 81
 titlu: ""
-cale: ["Titlul III", "Capitolul V"]
+cale: ["Titlul III", "Capitolul IV"]
 ---
 
 # Articolul 81
 
-Sumele alocate pentru finanțarea asistenței medicale primare se stabilesc pe baza obiectivelor politicii naționale de sănătate publică.
+Serviciile medicale extinse sunt acele servicii care pot fi furnizate la nivelul asistenței medicale primare în mod opțional și/sau în anumite condiții de organizare, precum:
+
+a) servicii speciale de consiliere;
+
+b) planificare familială;
+
+c) unele proceduri de mică chirurgie;
+
+d) servicii medico-sociale: îngrijiri la domiciliu, îngrijiri terminale.
