@@ -12,4 +12,4 @@ cale: ["Cartea I", "Titlul II", "Capitolul II", "Secțiunea a 4-a", "§2"]
 
 (3) Dispozițiile alin. (1) și (2) se aplică în mod corespunzător și entităților arătate la art. 56 alin. (2).
 
-> Alin. (2) este suspendat din 20 iulie 2015, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs de către persoanele juridice prin avocat sau consilier juridic: declarat neconstituțional prin Decizia Curții Constituționale nr. 485/2015 (Monitorul Oficial nr. 539 din 20 iulie 2015).
+> Alin. (2) nu mai produce efecte din 4 septembrie 2015, în privința mențiunilor care decurg din obligativitatea formulării și susținerii cererii de recurs de către persoanele juridice prin avocat sau consilier juridic: declarat neconstituțional prin Decizia Curții Constituționale nr. 485/2015 (Monitorul Oficial nr. 539 din 20 iulie 2015).
