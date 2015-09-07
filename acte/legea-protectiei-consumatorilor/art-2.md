@@ -62,7 +62,7 @@ d) categoria de consumatori expusă riscului prin folosirea produsului;
 
 14. serviciu - activitatea, alta decât cea din care rezultă produse, efectuată în scopul satisfacerii unor necesități ale consumatorilor;
 
-15. declarație de conformitate - declarația făcută de către un producător sau un prestator, prin care acesta informează, pe propria răspundere, despre faptul că un produs sau un serviciu este conform cu un document tehnic normativ;
+15. declarație de conformitate - declarația făcută de către un producător, prin care acesta informează, pe propria răspundere, despre faptul că un produs respectă cerințele prevăzute de legislația aplicabilă în domeniu;
 
 16. clauză abuzivă - o clauză contractuală care nu a fost negociată direct cu consumatorul și care prin ea însăși sau împreună cu alte prevederi din contract creează, în detrimentul consumatorului și contrar cerințelor bunei-credințe, un dezechilibru semnificativ între drepturile și obligațiile părților;
 
@@ -78,7 +78,7 @@ d) categoria de consumatori expusă riscului prin folosirea produsului;
 
 21. viciu ascuns - deficiența calitativă a unui produs livrat sau a unui serviciu prestat care nu a fost cunoscută și nici nu putea fi cunoscută de către consumator prin mijloacele obișnuite de verificare;
 
-22. practici comerciale abuzive și/sau incorecte - orice acțiune, inacțiune, conduită, demers sau comunicare comercială, inclusiv publicitate, din partea unui operator economic în relație directă cu promovarea, vânzarea sau furnizarea unui produs sau serviciu, care aduce atingere în mod direct intereselor consumatorilor;
+22. abrogat;
 
 23. punere pe piață - acțiunea de a face disponibil pentru prima dată, contra cost sau gratuit, un produs sau un serviciu în vederea distribuirii sau utilizării.
 

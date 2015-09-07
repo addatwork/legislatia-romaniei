@@ -36,7 +36,7 @@ h) comercializarea alimentelor la care s-a modificat data-limită de consum/term
 
 (3) Sancțiunea complementară prevăzută la alin. (1) lit. b) poate fi aplicată în cazurile în care se constată:
 
-a) folosirea practicilor de comercializare abuzive sau săvârșirea repetată a unor abateri sancționate de organele de control în decurs de 6 luni de la prima constatare;
+a) săvârșirea repetată a unor abateri sancționate de organele de control în decurs de 6 luni de la prima constatare;
 
 b) refuzul operatorului economic de a permite, în prima fază, controlul organelor de specialitate și la care, în urma unui control ulterior, se constată deficiențe grave;
 
