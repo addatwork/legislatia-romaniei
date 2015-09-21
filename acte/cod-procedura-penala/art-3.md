@@ -27,3 +27,5 @@ d) funcția de judecată.
 (6) Asupra legalității actului de trimitere în judecată și probelor pe care se bazează acesta, precum și asupra legalității soluțiilor de netrimitere în judecată se pronunță judecătorul de cameră preliminară, în condițiile legii.
 
 (7) Judecata se realizează de către instanță, în complete legal constituite.
+
+> Alin. (3) teza a doua este suspendat din 21 septembrie 2015, în măsura în care exercitarea funcției de verificare a legalității netrimiterii în judecată este compatibilă cu exercitarea funcției de judecată: declarat neconstituțional prin Decizia Curții Constituționale nr. 552/2015 (Monitorul Oficial nr. 707 din 21 septembrie 2015).
