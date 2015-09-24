@@ -42,6 +42,6 @@ p) asigură formarea profesională continuă și pregătirea personalului prin i
 
 q) realizează, actualizează și administrează registrul electronic național al nomenclaturilor stradale;
 
-r) realizează și întreține geoportalul INSPIRE al României și asigură compatibilitatea acestuia cu geoportalul INSPIRE al Uniunii Europene, îndeplinește alte atribuții care îi revin prin Ordonanța Guvernului nr. 4/2010 privind instituirea Infrastructurii naționale pentru informații spațiale în România, aprobată cu modificări și completări prin Legea nr. 190/2010, cu modificările și completările ulterioare;
+r) realizează și întreține geoportalul INSPIRE al României și asigură compatibilitatea acestuia cu geoportalul INSPIRE al Uniunii Europene, îndeplinește alte atribuții care îi revin prin Ordonanța Guvernului nr. 4/2010 privind instituirea Infrastructurii naționale pentru informații spațiale în România, republicată;
 
 s) îndeplinește și alte atribuții ce au legătură cu activitatea specifică.

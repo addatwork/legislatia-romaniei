@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 10
 
-(1) Înregistrarea sistematică a proprietăților în sistemul integrat de cadastru și carte funciară se realizează pe baza măsurătorilor necesare realizării planului cadastral, în care sunt determinate poziția limitelor dintre imobilele învecinate, din oficiu, gratuit și în mod sistematic, pe baza realității din teren, identificată conform art. 11 alin. (2) lit. e) și f), indiferent de apartenența imobilului la domeniul public sau privat al statului ori al unității administrativ-teritoriale sau de calitatea de proprietar, posesor ori deținător legal sau detentor precar prevăzut la art. 918 din Legea nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare. Lucrările de măsurători se execută prin orice metodă grafică, numerică, fotogrammetrică sau combinate, în îndeplinirea funcției tehnice a cadastrului.
+(1) Înregistrarea sistematică a proprietăților în sistemul integrat de cadastru și carte funciară se realizează pe baza măsurătorilor necesare realizării planului cadastral, în care sunt determinate poziția limitelor dintre imobilele învecinate, din oficiu, gratuit și în mod sistematic, pe baza realității din teren, identificată conform art. 11 alin. (2) lit. e) și f), indiferent de apartenența imobilului la domeniul public sau privat al statului ori al unității administrativ-teritoriale sau de calitatea de proprietar, posesor ori deținător legal sau detentor precar prevăzut la art. 918 din Codul civil. Lucrările de măsurători se execută prin orice metodă grafică, numerică, fotogrammetrică sau combinate, în îndeplinirea funcției tehnice a cadastrului.
 
 (2) Documentațiile cadastrale determină suprafața terenurilor și construcțiilor, rezultată din măsurători.
 

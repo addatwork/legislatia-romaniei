@@ -10,9 +10,9 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Dreptul de proprietate comună forțată și perpetuă pe părțile comune ale unui imobil se valorifică numai împreună cu dreptul de proprietate exclusivă care poartă asupra acestuia sau a unei părți determinate din acesta.
 
-(3) Prin excepție de la dispozițiile alin. (2) și prin derogare de la prevederile art. 39 din Legea nr. 230/2007 privind înființarea, organizarea și funcționarea asociațiilor de proprietari, cu modificările ulterioare, încetarea destinației de folosință comună pentru părțile comune din clădirile cu mai multe etaje sau apartamente se poate hotărî motivat, cu o majoritate de două treimi din numărul coproprietarilor.
+(3) Prin excepție de la dispozițiile alin. (2) și prin derogare de la prevederile art. 39 din Legea nr. 230/2007 privind înființarea, organizarea și funcționarea asociațiilor de proprietari, cu modificările și completările ulterioare, încetarea destinației de folosință comună pentru părțile comune din clădirile cu mai multe etaje sau apartamente se poate hotărî motivat, cu o majoritate de două treimi din numărul coproprietarilor.
 
-4) În cazul prevăzut la alin. (3), devin aplicabile dispozițiile privitoare la coproprietatea obișnuită și temporară. Cu toate acestea, înstrăinarea sau ipotecarea se poate realiza dacă există o majoritate de două treimi din numărul coproprietarilor.
+(4) În cazul prevăzut la alin. (3), devin aplicabile dispozițiile privitoare la coproprietatea obișnuită și temporară. Cu toate acestea, înstrăinarea sau ipotecarea se poate realiza dacă există o majoritate de două treimi din numărul coproprietarilor.
 
 (5) În cazurile prevăzute la alin. (3) și (4), coproprietarii care nu au votat ori, după caz, s-au opus la înstrăinare sau ipotecare au dreptul la o despăgubire justă, stabilită pe cale convențională ori, în caz de neînțelegere, pe cale judecătorească.
 

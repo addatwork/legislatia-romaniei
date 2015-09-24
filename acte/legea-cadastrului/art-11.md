@@ -26,17 +26,15 @@ g) sesizarea camerei notarilor publici de către oficiul teritorial, în cazul s
 
 h) actualizarea informațiilor culese din teren cu cele din înregistrarea sporadică și întocmirea documentelor tehnice cadastrale;
 
-i) recepția documentelor tehnice cadastrale de către personalul de specialitate numit în aplicarea dispozițiilor art. 9 alin. (12^2) din lege;
+i) recepția documentelor tehnice cadastrale de către personalul de specialitate numit în aplicarea dispozițiilor art. 9 alin. (28);
 
-i^1) publicarea, în scop de informare publică, cu cel puțin 5 zile înainte de afișare, a anunțului prealabil privind afișarea publică a documentelor tehnice ale cadastrului, într-un ziar de largă circulație, într-un ziar local, la sediul consiliului local, pe pagina de internet a administrației publice locale, precum și pe cea aparținând Agenției Naționale;
+j) publicarea, în scop de informare publică, cu cel puțin 5 zile înainte de afișare, a anunțului prealabil privind afișarea publică a documentelor tehnice ale cadastrului, într-un ziar de largă circulație, într-un ziar local, la sediul consiliului local, pe pagina de internet a administrației publice locale, precum și pe cea aparținând Agenției Naționale;
 
-j) publicarea și afișarea, la nivel central, pe pagina de internet special creată de către Agenția Națională în acest scop, precum și la nivel local, la sediul consiliului local sau într-un alt loc stabilit în acest scop de către primarul unității administrativ-teritoriale, pe pagina de internet a autorității administrației publice locale a documentelor tehnice cadastrale;
+k) publicarea și afișarea, la nivel central, pe pagina de internet special creată de către Agenția Națională în acest scop, precum și la nivel local, la sediul consiliului local sau într-un alt loc stabilit în acest scop de către primarul unității administrativ-teritoriale, pe pagina de internet a autorității administrației publice locale a documentelor tehnice cadastrale;
 
-k) înregistrarea cererilor de rectificare a documentelor tehnice ale cadastrului, inclusiv în ceea ce privește contestarea calității de posesor, se poate face și electronic, inclusiv pe pagina de internet special creată de către Agenția Națională în acest scop;
+l) înregistrarea cererilor de rectificare a documentelor tehnice ale cadastrului, inclusiv în ceea ce privește contestarea calității de posesor, se poate face și electronic, inclusiv pe pagina de internet special creată de către Agenția Națională în acest scop;
 
-l) modificarea conținutului documentelor tehnice cadastrale, în urma soluționării cererilor de rectificare, și actualizarea evidenței conform lucrărilor de înregistrare în cadastru și în cartea funciară realizate la cerere, în perioada de afișare;
-
-m) abrogată;
+m) modificarea conținutului documentelor tehnice cadastrale, în urma soluționării cererilor de rectificare, și actualizarea evidenței conform lucrărilor de înregistrare în cadastru și în cartea funciară realizate la cerere, în perioada de afișare;
 
 n) închiderea lucrărilor sistematice de cadastru în vederea înscrierii în cartea funciară;
 
@@ -44,11 +42,11 @@ o) deschiderea noilor cărți funciare;
 
 p) închiderea vechilor evidențe, prin ordin al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I;
 
-r) punerea la dispoziția persoanelor interesate conform înscrierilor din cartea funciară a extraselor de carte funciară pentru informare, emise fără a fi semnate de oficiul teritorial, acestea fiind generate automat de sistemul informatic integrat de cadastru și carte funciară, precum și a extrasului din noul plan cadastral, prin intermediul unității administrativ-teritoriale pentru documentele în format analog, sau prin accesarea serviciului destinat acestei operațiuni de pe pagina de internet special creată în acest sens a Agenției Naționale;
+q) punerea la dispoziția persoanelor interesate conform înscrierilor din cartea funciară a extraselor de carte funciară pentru informare, emise fără a fi semnate de oficiul teritorial, acestea fiind generate automat de sistemul informatic integrat de cadastru și carte funciară, precum și a extrasului din noul plan cadastral, prin intermediul unității administrativ-teritoriale pentru documentele în format analog, sau prin accesarea serviciului destinat acestei operațiuni de pe pagina de internet special creată în acest sens a Agenției Naționale;
 
-s) arhivarea documentelor care stau la baza lucrărilor de cadastru și înscriere în cartea funciară;
+r) arhivarea documentelor care stau la baza lucrărilor de cadastru și înscriere în cartea funciară;
 
-s) eliberarea de către notarul public, la cererea posesorilor imobilelor care au făcut obiectul înregistrării sistematice, în termen de maximum 2 ani, dar nu mai devreme de 90 de zile de la data deschiderii cărților funciare, a certificatului pentru înscrierea în cartea funciară a posesorilor ca proprietari;
+s) eliberarea de către notarul public, la cererea posesorilor imobilelor care au făcut obiectul înregistrării sistematice, în termen de maximum 2 ani, dar nu mai devreme de 90 de zile de la data deschiderii cărților funciare, a certificatului pentru înscrierea în cartea funciară a posesorilor ca proprietari.
 
 (3) Lucrările tehnice de cadastru se realizează utilizând limitele unităților administrativ-teritoriale și limitele intravilanelor din sistemul integrat de cadastru și carte funciară.
 
@@ -56,31 +54,31 @@ s) eliberarea de către notarul public, la cererea posesorilor imobilelor care a
 
 (5) Limitele recunoscute reciproc de către reprezentanții unităților administrativ-teritoriale sunt descrise și reprezentate în procesul-verbal de delimitare ce conține și inventarul coordonatelor punctelor ce definesc aceste limite, determinate în sistem național de proiecție. După semnarea și ștampilarea procesului-verbal de delimitare și a tuturor anexelor de către membrii comisiei de delimitare și aprobarea de către prefect, limitele devin oficiale și sunt introduse în sistemul integrat de cadastru și carte funciară.
 
-(5^1) Contestațiile unităților administrativ-teritoriale privind limitele administrative pot fi soluționate pe cale amiabilă, prin mediere de către instituția prefectului sau pe cale judecătorească.
+(6) Contestațiile unităților administrativ-teritoriale privind limitele administrative pot fi soluționate pe cale amiabilă, prin mediere de către instituția prefectului sau pe cale judecătorească.
 
-(5^2) Medierea de către instituția prefectului se finalizează prin semnarea și ștampilarea procesului-verbal de delimitare, precum și a tuturor anexelor, de către membrii comisiei de delimitare.
+(7) Medierea de către instituția prefectului se finalizează prin semnarea și ștampilarea procesului-verbal de delimitare, precum și a tuturor anexelor, de către membrii comisiei de delimitare.
 
-(5^3) În situația în care limitele sunt contestate, până la soluționarea definitivă a litigiului, se utilizează cele din sistemul integrat de cadastru și carte funciară, folosite de oficiile teritoriale în activitatea de recepție a documentațiilor cadastrale și de înscriere în cartea funciară. Dacă există diferențe între limitele gestionate de oficiile teritoriale ale județelor învecinate, până la soluționarea litigiului, Agenția Națională decide asupra limitei care este utilizată.
+(8) În situația în care limitele sunt contestate, până la soluționarea definitivă a litigiului, se utilizează cele din sistemul integrat de cadastru și carte funciară, folosite de oficiile teritoriale în activitatea de recepție a documentațiilor cadastrale și de înscriere în cartea funciară. Dacă există diferențe între limitele gestionate de oficiile teritoriale ale județelor învecinate, până la soluționarea litigiului, Agenția Națională decide asupra limitei care este utilizată.
 
-(5^4) Ulterior stabilirii limitelor unităților administrativ-teritoriale, acestea pot fi rectificate, actualizate sau modificate, după caz.
+(9) Ulterior stabilirii limitelor unităților administrativ-teritoriale, acestea pot fi rectificate, actualizate sau modificate, după caz.
 
-(5^5) Actualizarea limitelor este operațiunea tehnică prin care limita dintre două unități administrativ-teritoriale se schimbă pe o porțiune limitată, pe baza acordului comisiei de delimitare.
+(10) Actualizarea limitelor este operațiunea tehnică prin care limita dintre două unități administrativ-teritoriale se schimbă pe o porțiune limitată, pe baza acordului comisiei de delimitare.
 
-(5^6) Actualizarea limitelor unităților administrativ-teritoriale din sistemul integrat de cadastru și carte funciară se efectuează exclusiv pe baza măsurătorilor în teren.
+(11) Actualizarea limitelor unităților administrativ-teritoriale din sistemul integrat de cadastru și carte funciară se efectuează exclusiv pe baza măsurătorilor în teren.
 
-(5^7) În situația în care se actualizează limitele, comisia de delimitare, numită prin ordin al prefectului, întocmește un nou proces-verbal de delimitare similar celui prevăzut la alin. (5). Aceeași procedură se utilizează și în cazul în care actualizarea limitelor este necesară ca urmare a restabilirii acesteia, prin proces-verbal de delimitare semnat de comisia de delimitare, numită prin ordin al prefectului.
+(12) În situația în care se actualizează limitele, comisia de delimitare, numită prin ordin al prefectului, întocmește un nou proces-verbal de delimitare similar celui prevăzut la alin. (5). Aceeași procedură se utilizează și în cazul în care actualizarea limitelor este necesară ca urmare a restabilirii acesteia, prin proces-verbal de delimitare semnat de comisia de delimitare, numită prin ordin al prefectului.
 
-(5^8) Dacă unitățile administrativ-teritoriale sunt situate în județe diferite, procesul-verbal de delimitare este semnat și ștampilat de comisiile de delimitare numite prin ordin al prefecților celor două județe și aprobat de către aceștia.
+(13) Dacă unitățile administrativ-teritoriale sunt situate în județe diferite, procesul-verbal de delimitare este semnat și ștampilat de comisiile de delimitare numite prin ordin al prefecților celor două județe și aprobat de către aceștia.
 
-(5^9) Rectificarea erorilor de identificare a limitelor este operațiunea tehnică prin care se realizează punerea în concordanță a coordonatelor limitelor existente în sistemul integrat de cadastru al Agenției Naționale cu limita legală și existentă în teren, stabilite inițial de comisia de delimitare pe bază de ortofotoplan.
+(14) Rectificarea erorilor de identificare a limitelor este operațiunea tehnică prin care se realizează punerea în concordanță a coordonatelor limitelor existente în sistemul integrat de cadastru al Agenției Naționale cu limita legală și existentă în teren, stabilite inițial de comisia de delimitare pe bază de ortofotoplan.
 
-(5^10) Operațiunea de rectificare prevăzută la alin. (5^9) se realizează exclusiv prin efectuarea de măsurători la teren de către oficiul teritorial pentru a se identifica și constata aceste erori de integrare a limitelor și doar în situația în care tronsoanele de limită sunt clar identificate în teren. În situația în care tronsoanele nu sunt clar identificate, se procedează la actualizarea limitelor, conform procedurii reglementate la alin. (5^6)-(5^8).
+(15) Operațiunea de rectificare prevăzută la alin. (14) se realizează exclusiv prin efectuarea de măsurători la teren de către oficiul teritorial pentru a se identifica și constata aceste erori de integrare a limitelor și doar în situația în care tronsoanele de limită sunt clar identificate în teren. În situația în care tronsoanele nu sunt clar identificate, se procedează la actualizarea limitelor, conform procedurii reglementate la alin. (11)-(13).
 
-(6) Limitele unităților administrativ-teritoriale sunt afișate pe geoportalul INSPIRE al României și sunt utilizate în activitatea autorităților și instituțiilor publice centrale și locale.
+(16) Limitele unităților administrativ-teritoriale sunt afișate pe geoportalul INSPIRE al României și sunt utilizate în activitatea autorităților și instituțiilor publice centrale și locale.
 
-(7) Modificarea limitelor teritoriale ale unităților administrativ-teritoriale privește înființarea, reînființarea sau reorganizarea, după caz, a unităților administrativ-teritoriale, care se organizează potrivit legii.
+(17) Modificarea limitelor teritoriale ale unităților administrativ-teritoriale privește înființarea, reînființarea sau reorganizarea, după caz, a unităților administrativ-teritoriale, care se organizează potrivit legii.
 
-(8) Lucrările de specialitate stabilite prin ordin cu caracter normativ al directorului general al Agenției Naționale pot fi executate și de către persoanele autorizate în acest scop:
+(18) Lucrările de specialitate stabilite prin ordin cu caracter normativ al directorului general al Agenției Naționale pot fi executate și de către persoanele autorizate în acest scop:
 
 a) din aparatul de specialitate al primarului;
 
@@ -88,14 +86,14 @@ b) de la nivelul structurilor județene cu personalitate juridică ale structuri
 
 c) din cadrul Centrului Național de Cartografie.
 
-(9) În cadrul lucrărilor de înregistrare sistematică în cadastru și cartea funciară, situația tehnică și juridică a imobilelor înregistrate anterior în planul cadastral sau topografic și în cartea funciară se modifică conform situației tehnico-juridice actuale, identificată prin măsurătorile efectuate și actele juridice colectate.
+(19) În cadrul lucrărilor de înregistrare sistematică în cadastru și cartea funciară, situația tehnică și juridică a imobilelor înregistrate anterior în planul cadastral sau topografic și în cartea funciară se modifică conform situației tehnico-juridice actuale, identificată prin măsurătorile efectuate și actele juridice colectate.
 
-(10) Cu ocazia realizării lucrărilor de înregistrare sistematică a imobilelor pentru care au fost emise titluri de proprietate potrivit legilor de restituire a proprietăților funciare, dacă la nivelul unei tarlale se constată un deficit de suprafață, suprafața fiecărui imobil din respectiva tarla se diminuează proporțional cu suprafața din titlul de proprietate. Ulterior finalizării procedurilor de inventariere a terenurilor prevăzute de Legea nr. 165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România, cu modificările și completările ulterioare, se va proceda, la cererea proprietarului, la atribuirea diferenței de suprafață, în condițiile legii.
+(20) Cu ocazia realizării lucrărilor de înregistrare sistematică a imobilelor pentru care au fost emise titluri de proprietate potrivit legilor de restituire a proprietăților funciare, dacă la nivelul unei tarlale se constată un deficit de suprafață, suprafața fiecărui imobil din respectiva tarla se diminuează proporțional cu suprafața din titlul de proprietate. Ulterior finalizării procedurilor de inventariere a terenurilor prevăzute de Legea nr. 165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România, cu modificările și completările ulterioare, se va proceda, la cererea proprietarului, la atribuirea diferenței de suprafață, în condițiile legii.
 
-(10^1) Diferența de suprafață de teren prevăzută la alin. (10) se va acorda din terenurile care pot face obiectul restituirii în natură în limita disponibilului din unitatea administrativ-teritorială unde se efectuează înregistrarea sistematică, iar în cazul în care nu mai există disponibil, comisiile abilitate conform legilor de restituire a proprietății au posibilitatea să propună și să stabilească acordarea de măsuri compensatorii, în condițiile legii.
+(21) Diferența de suprafață de teren prevăzută la alin. (20) se va acorda din terenurile care pot face obiectul restituirii în natură în limita disponibilului din unitatea administrativ-teritorială unde se efectuează înregistrarea sistematică, iar în cazul în care nu mai există disponibil, comisiile abilitate conform legilor de restituire a proprietății au posibilitatea să propună și să stabilească acordarea de măsuri compensatorii, în condițiile legii.
 
-(10^2) În situația imobilelor înregistrate anterior în sistemul integrat de cadastru și carte funciară, suprafața nu se va modifica în condițiile alin. (10), dacă aceasta nu depășește suprafața înscrisă în titlul de proprietate. În situația în care la nivelul unității administrativ-teritoriale se constată un deficit de suprafață, suprafața imobilelor înscrise în sistemul integrat de cadastru și carte funciară se va diminua până la limita suprafeței din titlul de proprietate.
+(22) În situația imobilelor înregistrate anterior în sistemul integrat de cadastru și carte funciară, suprafața nu se va modifica în condițiile alin. (20), dacă aceasta nu depășește suprafața înscrisă în titlul de proprietate. În situația în care la nivelul unității administrativ-teritoriale se constată un deficit de suprafață, suprafața imobilelor înscrise în sistemul integrat de cadastru și carte funciară se va diminua până la limita suprafeței din titlul de proprietate.
 
-(11) La înscrierea în documentele tehnice cadastrale și în cartea funciară este suficientă prezentarea ultimului act doveditor al drepturilor reale privitoare la imobilul în cauză.
+(23) La înscrierea în documentele tehnice cadastrale și în cartea funciară este suficientă prezentarea ultimului act doveditor al drepturilor reale privitoare la imobilul în cauză.
 
-(12) În cadrul lucrărilor de înregistrare sistematică în cartea funciară se înscriu suprafețele rezultate din măsurători.
+(24) În cadrul lucrărilor de înregistrare sistematică în cartea funciară se înscriu suprafețele rezultate din măsurători.

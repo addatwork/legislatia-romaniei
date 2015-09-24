@@ -10,20 +10,20 @@ cale: ["Titlul II", "Capitolul II"]
 
 (2) În cazul hotărârii judecătorești, se va prezenta o copie legalizată, cu mențiunea că este definitivă și irevocabilă.
 
-(2^1) În cazul executărilor silite, în lipsa actelor originale, cererea de recepție și înscriere depusă în condițiile Legii nr. 134/2010 privind Codul de procedură civilă, republicată, poate fi însoțită de copia legalizată a actului de proprietate.
+(3) În cazul executărilor silite, în lipsa actelor originale, cererea de recepție și înscriere depusă în condițiile Codului de procedură civilă poate fi însoțită de copia legalizată a actului de proprietate.
 
-(3) Cererile de înscriere se vor înregistra de îndată în registrul de intrare, cu menționarea datei și a numărului care rezultă din ordinea cronologică a depunerii lor.
+(4) Cererile de înscriere se vor înregistra de îndată în registrul de intrare, cu menționarea datei și a numărului care rezultă din ordinea cronologică a depunerii lor.
 
-(4) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se va transmite la biroul teritorial în circumscripția căruia este situat imobilul.
+(5) Înscrierile în cartea funciară se efectuează la cererea părților interesate, cu excepția cazurilor în care legea prevede înscrierea din oficiu; cererea de înscriere se va transmite la biroul teritorial în circumscripția căruia este situat imobilul.
 
-(5) Intabularea sau înscrierea provizorie poate fi cerută de orice persoană care, potrivit înscrisului original, hotărârii judecătorești sau hotărârii autorității administrative, urmează să strămute, să constituie, să modifice, să dobândească sau să stingă un drept tabular.
+(6) Intabularea sau înscrierea provizorie poate fi cerută de orice persoană care, potrivit înscrisului original, hotărârii judecătorești sau hotărârii autorității administrative, urmează să strămute, să constituie, să modifice, să dobândească sau să stingă un drept tabular.
 
-(6) Înscrierea unui drept sau radierea unei sarcini poate fi cerută:
+(7) Înscrierea unui drept sau radierea unei sarcini poate fi cerută:
 
 a) de mandatarul general al celui îndrituit;
 
 b) de oricare dintre titularii aceluiași drept.
 
-(7) Creditorul a cărui creanță certă și exigibilă este dovedită printr-un înscris sau printr-o hotărâre judecătorească, ori în cazurile anume prevăzute de lege printr-o decizie a autorității administrative, va putea cere instanței, în numele și în folosul debitorului său, înscrierea unui drept tabular sau radierea unei sarcini.
+(8) Creditorul a cărui creanță certă și exigibilă este dovedită printr-un înscris sau printr-o hotărâre judecătorească, ori în cazurile anume prevăzute de lege printr-o decizie a autorității administrative, va putea cere instanței, în numele și în folosul debitorului său, înscrierea unui drept tabular sau radierea unei sarcini.
 
-(8) Debitorul care a plătit valabil creanța ipotecară a unui cesionar neînscris în cartea funciară poate cere radierea ipotecii, dacă înfățișează înscrisul original al cesiunii și chitanța doveditoare a plății.
+(9) Debitorul care a plătit valabil creanța ipotecară a unui cesionar neînscris în cartea funciară poate cere radierea ipotecii, dacă înfățișează înscrisul original al cesiunii și chitanța doveditoare a plății.

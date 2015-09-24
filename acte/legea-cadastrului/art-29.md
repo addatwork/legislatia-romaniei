@@ -18,7 +18,7 @@ d) este însoțit de o traducere legalizată, dacă actul nu este întocmit în 
 
 e) este însoțit, după caz, de o copie a extrasului de carte funciară pentru autentificare, a extrasului de carte funciară pentru informare sau a certificatului de sarcini ce a stat la baza întocmirii actului, cu excepția cazului în care se face mențiune despre acestea în cuprinsul actului;
 
-f) este însoțit de dovada achitării tarifului de publicitate imobiliară, cu excepția scutirilor stabilite prin lege sau a situației în care dovada încasării tarifului se face conform procedurilor stabilite prin protocoale încheiate potrivit art. 9 alin. (4) și (5);
+f) este însoțit de dovada achitării tarifului de publicitate imobiliară, cu excepția scutirilor stabilite prin lege sau a situației în care dovada încasării tarifului se face conform procedurilor stabilite prin protocoale încheiate potrivit art. 9 alin. (13) și (16);
 
 g) îndeplinirea altor prevederi legale stabilite prin legi speciale, a căror verificare se află în competența registratorului.
 

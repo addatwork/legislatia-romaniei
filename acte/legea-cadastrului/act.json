@@ -1,15 +1,11 @@
 {
   "cod": "legea-cadastrului",
   "titlu": "Legea cadastrului (Legea nr. 7/1996)",
-  "in_vigoare_din": "2015-06-28",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 83 din 7 februarie 2013",
-  "act_modificator": {
-    "titlu": "Legea nr. 150/2015",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 459 din 25 iunie 2015",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169161"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/169190",
+  "in_vigoare_din": "2015-09-24",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 720 din 24 septembrie 2015",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171559",
   "articole": 52,
   "cuprins": [
     {
