@@ -15,5 +15,3 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 (3^1) Ministerul Finanțelor Publice, pe baza prognozelor de toamnă ale Comisiei Naționale de Prognoză, definitivează proiectele de buget ale ordonatorilor principali de credite și al bugetului propriu și proiectele legilor bugetare anuale, pe care le depune la Guvern, până la data de 1 noiembrie a fiecărui an.
 
 (4) După însușirea de către Guvern a proiectelor legilor bugetare și de buget, prevăzute la alin. (3^1), acesta le supune spre adoptare Parlamentului, cel mai târziu până la data de 15 noiembrie a fiecărui an.
-
-Transmiterea proiectului de buget la Guvern și Parlament în anii în care se organizează alegeri generale parlamentare în ultimele 3 luni ale anului

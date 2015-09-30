@@ -1,10 +1,10 @@
 ---
 articol: 24
-titlu: ""
+titlu: "Controlul financiar preventiv propriu"
 cale: ["Capitolul II", "Secțiunea a 2-a"]
 ---
 
-# Articolul 24
+# Articolul 24 - Controlul financiar preventiv propriu
 
 (1) Angajarea, lichidarea și ordonanțarea cheltuielilor din fonduri publice se aprobă de ordonatorul de credite, iar plata acestora se efectuează de către conducătorul compartimentului financiar-contabil/persoana responsabilă cu efectuarea plății.
 

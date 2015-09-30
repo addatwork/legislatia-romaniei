@@ -14,9 +14,9 @@ b) dispune măsurile necesare pentru aplicarea politicii fiscal-bugetare;
 
 b^1) elaborează previziuni bugetare bazate pe previziunile macroeconomice elaborate și comunicate de către Comisia Națională de Prognoză;
 
-b^2) participarea la concursul pentru ocuparea postului de conducător al compartimentului financiar-contabil este condiționată de deținerea certificatului de atestare a cunoștințelor dobândite în domeniul Sistemului European de Conturi, precum și de cunoașterea reglementărilor europene în domeniu; modul de dobândire sau retragere a certificatului va fi stabilit prin norme metodologice. Pentru conducătorii compartimentelor financiar-contabile aflați în funcție, cursurile și atestarea se fac gratuit, prin intermediul Școlii de Finanțe Publice și Vamă din cadrul Ministerului Finanțelor Publice, prin organizarea de cursuri în fiecare reședință de județ;
+b^2) participarea la concursul pentru ocuparea postului de conducător al compartimentului financiar-contabil este condiționată de deținerea certificatului de atestare a cunoștințelor dobândite în domeniul Sistemului European de Conturi, precum și de cunoașterea reglementărilor europene în domeniu; modul de dobândire sau retragere a certificatului va fi stabilit prin norme metodologice. Atestarea se face gratuit, prin intermediul Școlii de Finanțe Publice și Vamă din cadrul Ministerului Finanțelor Publice;
 
-b^3) dobândirea și menținerea certificatului de atestare reprezintă condiție specifică obligatorie pentru ocuparea postului de conducător al compartimentului financiar-contabil, ordonatorii de credite având obligația modificării corespunzătoare a fișelor de post respective;
+b^3) dobândirea și menținerea certificatului de atestare reprezintă condiție specifică obligatorie pentru ocuparea postului de conducător al compartimentului financiar-contabil, ordonatorii de credite având obligația modificării corespunzătoare a fișelor de post respective. La ocuparea postului de conducător al compartimentului financiar-contabil ordonatorii de credite au obligația de a verifica întrunirea condițiilor prevăzute de prezenta lege;
 
 c) emite norme metodologice privind elaborarea bugetelor și forma de prezentare a acestora;
 
