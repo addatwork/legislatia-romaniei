@@ -12,6 +12,4 @@ cale: ["Titlul III", "Capitolul II"]
 
 (3) Contravențiilor prevăzute în prezenta lege le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
 
-(4) Degradarea sau distrugerea bornelor, reperelor, mărcilor de nivelment și a semnalelor din rețeaua geodezică națională, amplasate în subsol, pe sol ori pe construcții, sau împiedicarea unor măsuri de conservare a acestor bunuri constituie infracțiune de distrugere și se pedepsește potrivit prevederilor din Codul penal.
-
-(5) De asemenea, constituie infracțiune de tulburare de posesie și se pedepsește, potrivit prevederilor din Codul penal, modificarea cu intenție a materializărilor limitelor de proprietate, înființarea sau mutarea semnelor de hotar și a reperelor de marcare a limitelor de zonă a căii ferate, drumurilor, canalelor, aeroporturilor, porturilor, căilor navigabile, delimitărilor de hotare cadastrale, silvice, geologice și miniere, fără aprobarea prevăzută de lege.
+(4) Modificarea materializărilor limitelor de proprietate, înființarea sau mutarea semnelor de hotar și a reperelor de marcare a limitelor de zonă a căii ferate, drumurilor, canalelor, aeroporturilor, porturilor, căilor navigabile, delimitărilor de hotare cadastrale, silvice, geologice și miniere, fără drept, constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă, dacă fapta nu constituie o infracțiune mai gravă.
