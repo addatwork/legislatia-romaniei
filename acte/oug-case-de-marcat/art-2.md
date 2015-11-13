@@ -28,7 +28,7 @@ i) serviciile de instalații, reparații și întreținere a bunurilor, efectuat
 
 j) vânzarea pachetelor de servicii turistice sau de componente ale acestora de către agențiile de turism, definite potrivit legii;
 
-k) încasarea la domiciliul clientului a contravalorii energiei electrice și termice, a gazelor naturale, a apei, a serviciilor de telefonie, inclusiv de telefonie mobilă, de poștă și curier, de salubritate, de televiziune, inclusiv prin cablu, de Internet;
+k) încasarea contravalorii energiei electrice și termice, a gazelor naturale, a apei și canalizării, a serviciilor de telefonie, inclusiv de telefonie mobilă, de poștă și curier, de salubritate, de televiziune, inclusiv prin cablu, de internet;
 
 l) efectuarea lucrărilor de construcții, reparații, amenajări și întreținere de locuințe;
 
