@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 31
 
-(1) Ordinul de protecție se comunică de îndată structurilor Poliției Române în a căror rază teritorială se află locuința victimei și a agresorului.
+(1) O copie după dispozitivul hotărârii prin care s-a dispus cererea de emitere a ordinului de protecție se comunică, în maximum 5 ore de la momentul pronunțării hotărârii, structurilor Poliției Române în a căror rază teritorială se află locuința victimei și/sau a agresorului.
 
 (2) Ordinul de protecție prin care se dispune oricare dintre măsurile prevăzute la art. 23 alin. (1) se pune în executare de îndată, de către sau, după caz, sub supravegherea poliției.
 
