@@ -58,6 +58,6 @@ c) data emiterii cărții de identitate provizorii;
 
 d) data expirării cărții de identitate provizorii.
 
-(4) În plus față de datele menționate la alin. (1), pentru fiecare alegător cu domiciliul în România care și-a stabilit reședința în străinătate se poate înscrie adresa de reședință din străinătate.
+(4) În plus față de datele menționate la alin. (1), pentru fiecare alegător cu domiciliul în România care și-a stabilit reședința în străinătate se pot înscrie adresa de reședință din străinătate, opțiunea pentru votul prin corespondență și codul poștal al adresei de reședință din străinătate.
 
-(5) În plus față de datele menționate la alin. (1), pentru fiecare alegător cu domiciliul în străinătate care și-a stabilit reședința în altă țară se poate înscrie adresa de reședință din străinătate.
+(5) În plus față de datele menționate la alin. (1), pentru fiecare alegător cu domiciliul în străinătate care și-a stabilit reședința în altă țară se pot înscrie adresa de reședință din străinătate, opțiunea pentru votul prin corespondență și codul poștal al adresei de domiciliu sau al adresei de reședință din străinătate.

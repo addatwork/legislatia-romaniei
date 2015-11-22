@@ -24,7 +24,7 @@ e) persoana care s-a prezentat la vot și-a mai exercitat dreptul de vot la acel
 
 (4) În baza rezultatelor generate de Sistemul informatic de monitorizare a prezenței la vot și de prevenire a votului ilegal, a comunicărilor efectuate prin intermediul acestuia și a verificării actului de identitate, președintele biroului electoral al secției de votare:
 
-a) oprește de la votare persoana care nu a împlinit vârsta de 18 ani până în ziua votării și persoana care și-a pierdut drepturile electorale;
+a) oprește de la votare persoana care nu a împlinit vârsta de 18 ani până în ziua votării, persoana care și-a pierdut drepturile electorale și persoana care a optat să voteze prin corespondență;
 
 b) îndrumă alegătorul să voteze la secția de votare la care este arondat, în cazul în care este arondat la altă secție de votare;
 

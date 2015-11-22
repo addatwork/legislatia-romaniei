@@ -1,11 +1,15 @@
 {
   "cod": "legea-alegerilor-parlamentare",
   "titlu": "Legea alegerilor parlamentare (Legea nr. 208/2015)",
-  "in_vigoare_din": "2015-07-27",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2015-11-22",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 553 din 24 iulie 2015",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/170037",
+  "act_modificator": {
+    "titlu": "Legea nr. 288/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 866 din 19 noiembrie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/173139"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/173238",
   "articole": 123,
   "anexe": 2,
   "cuprins": [

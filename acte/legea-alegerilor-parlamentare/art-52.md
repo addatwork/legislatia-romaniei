@@ -8,6 +8,10 @@ cale: ["Titlul I", "Capitolul V"]
 
 (1) Listele de candidați și candidaturile independente pentru Senat și Camera Deputaților se depun la birourile electorale de circumscripție, până cel mai târziu cu 45 de zile înaintea datei alegerilor.
 
+(1^1) Listele de candidați și candidaturile independente pentru Senat și Camera Deputaților în circumscripția electorală pentru cetățenii români cu domiciliul sau reședința în afara țării se depun la biroul electoral pentru cetățenii români cu domiciliul sau reședința în afara țării, până cel mai târziu cu 60 de zile înaintea datei alegerilor.
+
+(1^2) Listele de candidați propuse de către organizațiile cetățenilor aparținând minorităților naționale pentru toate circumscripțiile electorale, conform art. 54 alin. (4), se depun la Biroul Electoral Central, până cel mai târziu cu 60 de zile înaintea datei alegerilor.
+
 (2) Listele de candidați pentru alegerea senatorilor și deputaților trebuie întocmite astfel încât să asigure reprezentarea ambelor sexe, cu excepția listelor care conțin un singur candidat.
 
 (3) Numărul de candidați de pe fiecare listă poate fi mai mare decât numărul mandatelor rezultate din norma de reprezentare cu doi până la un sfert din aceste mandate; fracțiunile se întregesc la cifra 1, indiferent de mărimea acestora.

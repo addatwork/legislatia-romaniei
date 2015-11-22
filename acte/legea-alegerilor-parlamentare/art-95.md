@@ -32,6 +32,16 @@ j) mandatele ce nu au putut fi atribuite la nivelul circumscripției electorale,
 
 k) expunerea, pe scurt, a întâmpinărilor, contestațiilor și hotărârilor luate de biroul electoral de circumscripție.
 
+(2^1) Procesele-verbale întocmite de biroul electoral de circumscripție pentru cetățenii români cu domiciliul sau reședința în afara țării cuprind, pe lângă elementele prevăzute la alin. (2), următoarele date:
+
+a) numărul total al alegătorilor, potrivit listelor electorale pentru votul prin corespondență;
+
+b) numărul total al alegătorilor care au votat prin corespondență, înscriși în listele electorale pentru votul prin corespondență;
+
+c) numărul plicurilor exterioare expediate;
+
+d) numărul plicurilor exterioare sau interioare anulate.
+
 (3) Procesul-verbal, împreună cu întâmpinările, contestațiile și procesele-verbale primite de la birourile electorale ale secțiilor de votare și de la oficiile electorale, după caz, formând un dosar, încheiat, sigilat, ștampilat și semnat de membrii biroului electoral, se înaintează, sub paza personalului structurilor Ministerului Afacerilor Interne, la Biroul Electoral Central, în termen de cel mult 48 de ore de la primirea comunicării Biroului Electoral Central referitoare la desfășurarea, pe circumscripții electorale, a mandatelor repartizate centralizat la nivel național.
 
 (4) Buletinele de vot întrebuințate trebuie păstrate în deplină siguranță, ambalate, sigilate și etichetate, pe fiecare secție de votare, la birourile electorale de circumscripție și la sediile misiunilor diplomatice, respectiv ale oficiilor consulare, până la data publicării rezultatelor alegerilor în Monitorul Oficial al României, Partea I.

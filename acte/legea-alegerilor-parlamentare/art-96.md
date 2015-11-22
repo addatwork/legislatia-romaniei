@@ -8,17 +8,21 @@ cale: ["Titlul I", "Capitolul X"]
 
 (1) Biroul Electoral Central rezolvă întâmpinările și contestațiile depuse, după care încheie câte un proces-verbal separat pentru Senat și pentru Camera Deputaților, cuprinzând, pe întreaga țară:
 
-a) numărul total al alegătorilor înscriși în listele electorale permanente și în listele electorale suplimentare, din care:
+a) numărul total al alegătorilor înscriși în listele electorale, din care:
 
 - numărul total al alegătorilor înscriși în listele electorale permanente;
 
 - numărul total al alegătorilor înscriși în listele electorale suplimentare;
 
-b) numărul total al alegătorilor înscriși în listele electorale, care s-au prezentat la urne, din care:
+- numărul total al alegătorilor înscriși în listele electorale pentru votul prin corespondență;
+
+b) numărul total al alegătorilor care au votat, înscriși în listele electorale, din care:
 
 - numărul total al alegătorilor înscriși în listele electorale permanente;
 
 - numărul total al alegătorilor înscriși în listele electorale suplimentare;
+
+- numărul total al alegătorilor înscriși în listele electorale pentru votul prin corespondență;
 
 c) numărul total al voturilor valabil exprimate;
 
@@ -26,9 +30,9 @@ d) numărul voturilor nule;
 
 e) numărul voturilor valabil exprimate, obținute de fiecare listă de candidați sau de fiecare candidat independent;
 
-f) numărul buletinelor de vot primite de secțiile de votare;
+f) numărul buletinelor de vot primite de secțiile de votare și numărul plicurilor exterioare expediate către alegători;
 
-g) numărul buletinelor de vot neîntrebuințate și anulate;
+g) numărul buletinelor de vot neîntrebuințate și anulate, precum și numărul plicurilor exterioare sau interioare anulate;
 
 h) constatarea cu privire la modul de aplicare de către birourile electorale de circumscripție a prevederilor art. 94;
 

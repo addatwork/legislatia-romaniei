@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul V"]
 
 # Articolul 60
 
-(1) După expirarea termenului de depunere a candidaturilor, la care se adaugă termenele prevăzute la art. 59 alin. (1), (2), (7) și (8), birourile electorale de circumscripție și Biroul Electoral Central încheie câte un proces-verbal prin care constată rămânerea definitivă a candidaturilor.
+(1) La data expirării termenelor de depunere a candidaturilor, la care se adaugă termenele prevăzute la art. 59 alin. (1), (2), (7) și (8), după caz, birourile electorale de circumscripție și Biroul Electoral Central încheie câte un proces-verbal prin care constată rămânerea definitivă a candidaturilor.
 
 (2) Biroul Electoral Central comunică tuturor birourilor electorale de circumscripție candidaturile la nivel național ale organizațiilor cetățenilor aparținând minorităților naționale, în cel mult 24 de ore de la data constatării rămânerii definitive a acestora.
 
