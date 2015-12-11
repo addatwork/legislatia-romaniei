@@ -10,4 +10,8 @@ cale: ["Capitolul I"]
 
 (2) Ministerul Finanțelor Publice poate aproba excepții de la regula inventarierii anuale pentru unele bunuri cu caracter special aflate în administrarea instituțiilor publice, la propunerea ordonatorilor principali de credite.
 
+(2^1) În cazul în care în perioada inventarierii efectuate la finele anului intervin situații speciale constând în schimbări ale sediilor și/sau ale spațiilor de depozitare ale bunurilor aflate în patrimoniul, inclusiv în administrarea instituțiilor publice, ordonatorii de credite pot aproba ca, pentru bunurile existente în sediile și/sau în spațiile de depozitare respective, să se cuprindă în registrul-inventar valoarea stocurilor faptice inventariate și înscrise în listele de inventariere ale anului anterior, actualizate cu intrările și ieșirile de bunuri până la finele perioadei de raportare.
+
+(2^2) Prevederile alin. (2^1) nu se aplică în cazul reorganizărilor instituțiilor publice, potrivit legii. Ordonatorii de credite vor cuprinde în raportul de analiză pe bază de bilanț ce însoțește situațiile financiare anuale informații cu privire la motivele care au generat efectuarea inventarierii în condițiile alin. (2^1).
+
 (3) Rezultatul inventarierii se înregistrează în contabilitate potrivit reglementărilor contabile aplicabile.

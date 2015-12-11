@@ -10,7 +10,7 @@ cale: ["Capitolul V"]
 
 a) încheierea execuției bugetului de stat se efectuează de către unitățile teritoriale ale Trezoreriei Statului;
 
-b) încheierea execuției bugetului asigurărilor sociale de stat se efectuează de către unitățile Ministerului Muncii, Familiei și Protecției Sociale;
+b) încheierea execuției bugetului asigurărilor sociale de stat se efectuează de către unitățile Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice;
 
 c) încheierea execuției bugetelor locale se efectuează de ordonatorii principali de credite ai bugetelor locale.
 
