@@ -22,7 +22,7 @@ d) alte sume încasate în condițiile legii și se utilizează pentru finanțar
 
 (4) Veniturile prevăzute la alin. (3) sunt venituri proprii ale Agenției Naționale și pot fi încasate și prin intermediul unităților subordonate. Agenția Națională repartizează unităților subordonate subvenții și sume aferente veniturilor proprii.
 
-(5) Bugetul Agenției Naționale se aprobă distinct prin legea anuală a bugetului de stat, ca anexă la bugetul Ministerului Dezvoltării Regionale și Administrației Publice.
+(5) Abrogat.
 
 (6) Tarifele și încasările prevăzute la alin. (3) nu sunt purtătoare de TVA, în conformitate cu prevederile art. 127 alin. (4)-(6) din Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare. Aceste prevederi se aplică și tuturor tarifelor, taxelor, precum și onorariilor notariale percepute exclusiv în cadrul lucrărilor sistematice de cadastru efectuate în vederea înscrierii în cartea funciară.
 
