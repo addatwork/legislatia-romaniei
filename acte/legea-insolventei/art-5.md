@@ -6,7 +6,9 @@ cale: ["Titlul preliminar", "Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 5
 
-În înțelesul prezentei legi, termenii și expresiile au următoarele semnificații: 1. acord de compensare bilaterală (netting) reprezintă:
+(1) În înțelesul prezentei legi, termenii și expresiile au următoarele semnificații:
+
+1. acord de compensare bilaterală (netting) reprezintă:
 
 a) orice acord master de netting - orice înțelegere sau clauză în cadrul unui contract financiar calificat dintre două părți, prin care se prevede un netting al unor plăți ori o îndeplinire a unor obligații sau o realizare a unor drepturi prezente ori viitoare rezultând din sau având legătură cu unul ori mai multe contracte financiare calificate;
 
@@ -22,7 +24,7 @@ b) efectuarea operațiunilor de încasări și plăți aferente acestora;
 
 c) asigurarea finanțării capitalului de lucru în limite curente;
 
-3. administrator interimar este persoana fizică sau juridică desemnată de Banca Națională a României, iar, în cazul cooperativelor de credit, și comitetul de administrare specială desemnat de casa centrală a cooperativelor de credit, abilitată să ia măsuri de conservare, în scopul prevenirii diminuării activului și a creșterii pasivului instituției de credit, de la momentul depunerii unei cereri de deschidere a procedurii falimentului și până la data numirii lichidatorului judiciar, în procedura falimentului instituțiilor de credit;
+3. Abrogat.
 
 4. administrator special este persoana fizică sau juridică desemnată de adunarea generală a acționarilor/asociaților/membrilor debitorului, împuternicită să le reprezinte interesele în procedură și, atunci când debitorului i se permite să își administreze activitatea, să efectueze, în numele și pe contul acestuia, actele de administrare necesare;
 
@@ -60,7 +62,9 @@ c) orice contract buy-sellback și sell-buyback; precum și
 
 d) orice contract având ca obiect operațiuni de împrumut de valori mobiliare, realizate pe piețele reglementate, piețele asimilate sau piețele la buna înțelegere, astfel cum sunt acestea reglementate;
 
-12. contract de compensare bilaterală reprezintă oricare dintre următoarele: A. orice contract sau clauză cuprinsă într-un contract încheiat între instituția de credit debitoare și orice altă entitate, inclusiv persoane fizice, având ca obiect operațiuni cu instrumente financiare derivate realizate pe piețele reglementate, piețele asimilate ori pe piețele la buna înțelegere, prin care se stipulează compensarea unor obligații de plată sau obligații de a face, prezente ori viitoare, decurgând din sau având legătură cu unul ori mai multe astfel de contracte, inclusiv orice garanție accesorie ori având legătură cu acestea; sau
+12. contract de compensare bilaterală reprezintă oricare dintre următoarele:
+
+A. orice contract sau clauză cuprinsă într-un contract încheiat între instituția de credit debitoare și orice altă entitate, inclusiv persoane fizice, având ca obiect operațiuni cu instrumente financiare derivate realizate pe piețele reglementate, piețele asimilate ori pe piețele la buna înțelegere, prin care se stipulează compensarea unor obligații de plată sau obligații de a face, prezente ori viitoare, decurgând din sau având legătură cu unul ori mai multe astfel de contracte, inclusiv orice garanție accesorie ori având legătură cu acestea; sau
 
 B. orice contract sau clauză, de natura celor prevăzute la lit. A, prin care se stipulează compensarea unor obligații de plată sau obligații de a face, prezente ori viitoare, decurgând din unul sau mai multe contracte de compensare bilaterală, inclusiv orice garanție accesorie ori având legătură cu acestea, în temeiul cărora compensarea bilaterală contractuală se poate realiza prin una sau mai multe dintre următoarele modalități:
 
@@ -283,3 +287,5 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 71. testul creditorului privat reprezintă analiza comparativă a gradului de îndestulare a creanței bugetare prin raportare la un creditor privat diligent, în cadrul unei proceduri de prevenire a insolvenței sau reorganizare, comparativ cu o procedură de faliment. Analiza are la bază un raport de evaluare întocmit de către un evaluator autorizat membru ANEVAR, desemnat de creditorul bugetar și se raportează inclusiv la durata unei proceduri de faliment comparativ cu programul de plăți propus. Nu constituie ajutor de stat situația în care testul creditorului privat atestă faptul că distribuțiile pe care le-ar primi creditorul bugetar în cazul unei proceduri de prevenire a insolvenței sau reorganizare sunt superioare celor pe care le-ar primi într-o procedură de faliment;
 
 72. valoarea-prag reprezintă cuantumul minim al creanței, pentru a putea fi introdusă cererea de deschidere a procedurii de insolvență. Valoarea-prag este de 40.000 lei atât pentru creditori, cât și pentru debitor, inclusiv pentru cererile formulate de lichidatorul numit în procedura de lichidare prevăzută de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, pentru creanțe de altă natură decât cele salariale, iar pentru salariați este de 6 salarii medii brute pe economie/salariat.
+
+(2) În scopul aplicării prevederilor art. 196^1, art. 196^3 și ale art. 204-214, 216-230 și 232-241, termenii și sintagmele grup, entitate din grup, firmă de investiții, rezoluție, autoritate de rezoluție, instituție supusă rezoluției, condiții de declanșare a procedurii de rezoluție, acțiune de rezoluție, instrumente de rezoluție, competențe de rezoluție, instrument public de stabilizare financiară, instrumente de capital, destinatar, administrator special au înțelesul prevăzut de legislația privind redresarea și rezoluția instituțiilor de credit și a firmelor de investiții.

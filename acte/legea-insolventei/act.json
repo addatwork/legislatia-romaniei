@@ -1,12 +1,16 @@
 {
   "cod": "legea-insolventei",
   "titlu": "Legea insolvenței (Legea nr. 85/2014)",
-  "in_vigoare_din": "2014-06-28",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2015-12-14",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 466 din 25 iunie 2014",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/159286",
-  "articole": 344,
+  "act_modificator": {
+    "titlu": "Legea nr. 312/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 920 din 11 decembrie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/173857"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/173886",
+  "articole": 352,
   "cuprins": [
     {
       "nivel": 0,
