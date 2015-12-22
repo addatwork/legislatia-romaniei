@@ -25,3 +25,9 @@ g) pe durata exercitării unei funcții eligibile într-un organism sindical, cu
 h) pe durata efectuării concediului de odihnă.
 
 (2) Prevederile alin. (1) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare, a falimentului sau a dizolvării angajatorului, în condițiile legii.
+
+h) pe durata efectuării concediului de odihnă.
+
+(2) Prevederile alin. (1) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare, a falimentului sau a dizolvării angajatorului, în condițiile legii.
+
+> Alin. (1) lit. g) este suspendat din 22 decembrie 2015: declarat neconstituțional prin Decizia Curții Constituționale nr. 814/2015 (Monitorul Oficial nr. 950 din 22 decembrie 2015).
