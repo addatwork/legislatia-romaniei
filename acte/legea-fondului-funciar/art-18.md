@@ -10,4 +10,4 @@ cale: ["Capitolul II"]
 
 (2) Toate terenurile cooperativei agricole de producție care nu sunt atribuite conform art. 14-17, precum și terenurile extravilane proprietatea statului aflate în folosința cooperativei, rămân, de asemenea, la dispoziția comisiei, urmând a fi atribuite altor persoane îndreptățite, potrivit prevederilor prezentei legi.
 
-(3) Terenurile neatribuite, rămase la dispoziția comisiei, sau din domeniul privat al statului, din aceeași localitate sau din alte localități, se pot restitui, la cerere, în condițiile legii, foștilor proprietari sau moștenitorilor acestora care au fost înscriși în anexele privind despăgubirile la regulamentele de aplicare a legilor fondurilor funciar.
+(3) Abrogat.
