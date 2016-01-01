@@ -1,0 +1,9 @@
+---
+articol: 99
+titlu: "Definirea veniturilor din pensii"
+cale: ["Titlul IV", "Capitolul VI"]
+---
+
+# Articolul 99 - Definirea veniturilor din pensii
+
+Veniturile din pensii reprezintă sume primite ca pensii de la fondurile înființate din contribuțiile sociale obligatorii făcute către un sistem de asigurări sociale, inclusiv cele din fonduri de pensii facultative și cele finanțate de la bugetul de stat, diferențe de venituri din pensii, precum și sume reprezentând actualizarea acestora cu indicele de inflație.

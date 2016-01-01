@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: "Aria de cuprindere a impozitului"
+cale: ["Titlul III"]
+---
+
+# Articolul 49 - Aria de cuprindere a impozitului
+
+Impozitul stabilit prin prezentul titlu, denumit impozit pe veniturile microîntreprinderilor, se aplică asupra bazei impozabile determinate potrivit art. 53.

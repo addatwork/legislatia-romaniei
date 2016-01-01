@@ -1,0 +1,11 @@
+---
+articol: 10
+titlu: "Venituri în natură"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 10 - Venituri în natură
+
+(1) În înțelesul prezentului cod, veniturile impozabile cuprind veniturile în numerar și/sau în natură.
+
+(2) În cazul venitului în natură, valoarea acestuia se stabilește pe baza cantității și a prețului de piață pentru bunurile sau serviciile respective.

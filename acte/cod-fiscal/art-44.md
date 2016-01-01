@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: "Pierderi fiscale din perioadele de scutire"
+cale: ["Titlul II", "Capitolul VI"]
+---
+
+# Articolul 44 - Pierderi fiscale din perioadele de scutire
+
+Orice pierdere fiscală netă care apare în perioada în care contribuabilul a fost scutit de impozitul pe profit poate fi recuperată din profiturile impozabile viitoare, potrivit art. 31. Pierderea fiscală netă este diferența dintre pierderile fiscale totale pe perioada de scutire și profitul impozabil total în aceeași perioadă.

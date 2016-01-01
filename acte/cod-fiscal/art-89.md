@@ -1,0 +1,11 @@
+---
+articol: 89
+titlu: "Impozitarea venitului net din cedarea folosinței bunurilor"
+cale: ["Titlul IV", "Capitolul IV"]
+---
+
+# Articolul 89 - Impozitarea venitului net din cedarea folosinței bunurilor
+
+(1) Venitul net din cedarea folosinței bunurilor se impune potrivit prevederilor cap. XI - Venitul net anual impozabil.
+
+(2) Pentru veniturile din cedarea folosinței bunurilor prevăzute la art. 83 alin. (3) și (4) nu sunt aplicabile reglementările cap. XI - Venitul net anual impozabil.

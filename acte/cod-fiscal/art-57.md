@@ -1,0 +1,11 @@
+---
+articol: 57
+titlu: "Prevederi fiscale referitoare la amortizare și impozitul pe dividende"
+cale: ["Titlul III"]
+---
+
+# Articolul 57 - Prevederi fiscale referitoare la amortizare și impozitul pe dividende
+
+(1) Microîntreprinderile sunt obligate să țină evidența amortizării fiscale, potrivit art. 28 al titlului II.
+
+(2) Pentru declararea, reținerea și plata impozitului pe dividendele plătite către o persoană juridică română, microîntreprinderile sunt obligate să aplice prevederile art. 43 al titlului II.

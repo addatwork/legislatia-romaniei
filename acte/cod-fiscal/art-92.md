@@ -1,0 +1,9 @@
+---
+articol: 92
+titlu: "Definirea veniturilor din România din transferul titlurilor de valoare"
+cale: ["Titlul IV", "Capitolul V"]
+---
+
+# Articolul 92 - Definirea veniturilor din România din transferul titlurilor de valoare
+
+În cazul titlurilor de valoare, veniturile din transferul titlurilor de valoare, astfel cum sunt definite la art. 7 pct. 41, emise de rezidenți români, sunt considerate ca fiind obținute din România, indiferent dacă sunt primite în România sau în străinătate.
