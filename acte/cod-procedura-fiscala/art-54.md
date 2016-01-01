@@ -1,0 +1,9 @@
+---
+articol: 54
+titlu: "Prevederi aplicabile actelor de executare și altor acte emise de organele fiscale"
+cale: ["Titlul III", "Capitolul IV"]
+---
+
+# Articolul 54 - Prevederi aplicabile actelor de executare și altor acte emise de organele fiscale
+
+Dispozițiile art. 46 alin. (6), art. 47, 48 și 53 se aplică în mod corespunzător și actelor de executare și altor acte emise de organele fiscale, cu excepția cazului în care prin lege se prevede altfel.

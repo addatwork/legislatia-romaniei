@@ -1,0 +1,11 @@
+---
+articol: 66
+titlu: "Dreptul rudelor de a refuza furnizarea de informații, efectuarea de expertize și prezentarea unor înscrisuri"
+cale: ["Titlul III", "Capitolul V", "Secțiunea a 4-a"]
+---
+
+# Articolul 66 - Dreptul rudelor de a refuza furnizarea de informații, efectuarea de expertize și prezentarea unor înscrisuri
+
+(1) Soțul/soția și rudele ori afinii contribuabilului/plătitorului până la gradul al treilea inclusiv pot refuza furnizarea de informații, efectuarea de expertize, precum și prezentarea unor înscrisuri.
+
+(2) Persoanele prevăzute la alin. (1) trebuie înștiințate asupra acestui drept.

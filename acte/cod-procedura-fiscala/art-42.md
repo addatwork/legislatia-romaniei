@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: "Conflictul de competență în cazul organelor fiscale centrale"
+cale: ["Titlul III", "Capitolul III"]
+---
+
+# Articolul 42 - Conflictul de competență în cazul organelor fiscale centrale
+
+În cazul în care există conflict de competență între două sau mai multe organe fiscale centrale, conflictul se soluționează de către organul ierarhic superior comun. În cazul în care în conflictul de competență este implicată o structură de la nivelul central al A.N.A.F., conflictul se soluționează de președintele A.N.A.F..

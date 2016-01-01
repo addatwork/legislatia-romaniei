@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: "Competența generală a organului fiscal local"
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 37 - Competența generală a organului fiscal local
+
+Administrarea creanțelor fiscale datorate bugetului local, inclusiv a impozitului pe profit care se face venit la bugetul local, potrivit Codului fiscal, se realizează prin organul fiscal local, cu excepția cazului când prin lege se prevede altfel.

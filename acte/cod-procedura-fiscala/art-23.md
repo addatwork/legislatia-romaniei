@@ -1,0 +1,17 @@
+---
+articol: 23
+titlu: "Preluarea obligației fiscale"
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 23 - Preluarea obligației fiscale
+
+(1) În cazul în care obligația fiscală nu a fost îndeplinită de debitor, debitori devin, în condițiile legii, următoarele persoane:
+
+a) moștenitorul care a acceptat succesiunea debitorului, în condițiile dreptului comun;
+
+b) cel care preia, în tot sau în parte, drepturile și obligațiile debitorului supus divizării, fuziunii ori transformării, după caz;
+
+c) alte persoane, în condițiile legii.
+
+(2) Debitorii care preiau obligația fiscală potrivit alin. (1) lit. a) și b) se substituie vechiului debitor, în condițiile legilor care reglementează încetarea existenței persoanelor în cauză.

@@ -1,0 +1,9 @@
+---
+articol: 75
+titlu: "Calcularea termenelor"
+cale: ["Titlul III", "Capitolul VI"]
+---
+
+# Articolul 75 - Calcularea termenelor
+
+Termenele de orice fel privind exercitarea drepturilor și îndeplinirea obligațiilor prevăzute de Codul fiscal, de prezentul cod, precum și de alte dispoziții legale aplicabile în materie, dacă legislația fiscală nu dispune altfel, se calculează potrivit dispozițiilor Codului de procedură civilă, republicat.

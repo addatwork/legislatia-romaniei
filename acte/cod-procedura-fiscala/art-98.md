@@ -1,0 +1,17 @@
+---
+articol: 98
+titlu: "Acte administrative fiscale asimilate deciziilor de impunere"
+cale: ["Titlul V", "Capitolul II"]
+---
+
+# Articolul 98 - Acte administrative fiscale asimilate deciziilor de impunere
+
+Sunt asimilate deciziilor de impunere și următoarele acte administrative fiscale:
+
+a) deciziile privind soluționarea cererilor de rambursare de taxă pe valoarea adăugată și deciziile privind soluționarea cererilor de restituiri de creanțe fiscale;
+
+b) deciziile referitoare la bazele de impozitare;
+
+c) deciziile referitoare la obligațiile fiscale accesorii;
+
+d) deciziile privind nemodificarea bazei de impozitare.

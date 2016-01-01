@@ -1,0 +1,9 @@
+---
+articol: 76
+titlu: "Prelungirea termenelor"
+cale: ["Titlul III", "Capitolul VI"]
+---
+
+# Articolul 76 - Prelungirea termenelor
+
+Termenele stabilite în baza legii de un organ fiscal pot fi prelungite de acesta în situații temeinic justificate, la cerere sau din oficiu.

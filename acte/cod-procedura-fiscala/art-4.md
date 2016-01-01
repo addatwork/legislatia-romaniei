@@ -1,0 +1,11 @@
+---
+articol: 4
+titlu: "Principiul legalității"
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 4 - Principiul legalității
+
+(1) Creanțele fiscale și obligațiile corespunzătoare ale contribuabilului/plătitorului sunt cele prevăzute de lege.
+
+(2) Procedura de administrare a creanțelor fiscale se desfășoară în conformitate cu dispozițiile legii. Organul fiscal are obligația de a asigura respectarea dispozițiilor legale privind realizarea drepturilor și obligațiilor contribuabilului/plătitorului sau ale altor persoane implicate în procedură.
