@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 27
 
-(1) Cererile se judecă de urgență, în camera de consiliu, participarea procurorului fiind obligatorie.
+(1) Cererile pentru emiterea ordinului de protecție se judecă de urgență și, în orice situație, soluționarea acestora nu poate depăși un termen de 72 de ore de la depunerea cererii. Cererile se judecă în camera de consiliu, participarea procurorului fiind obligatorie
 
 (2) Citarea părților se face potrivit regulilor privind citarea în cauze urgente.
 
