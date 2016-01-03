@@ -1,26 +1,14 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2016-01-01",
-  "forma": "la intrarea în vigoare",
+  "in_vigoare_din": "2016-01-03",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": [
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 41/2015",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 733 din 30 septembrie 2015",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171663"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 57/2015",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 923 din 11 decembrie 2015",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/173855"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 50/2015",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 817 din 3 noiembrie 2015",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/172600"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Legea nr. 358/2015",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 988 din 31 decembrie 2015",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/174519"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
   "articole": 503,
   "anexe": 6,

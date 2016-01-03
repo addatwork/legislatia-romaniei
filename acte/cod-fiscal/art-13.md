@@ -34,6 +34,8 @@ f) Fondul de compensare a investitorilor, înființat potrivit legii;
 
 g) Fondul de garantare a pensiilor private, înființat potrivit legii;
 
+g^1) Fondul de garantare a asiguraților, constituit potrivit legii;
+
 h) persoana juridică română care plătește impozit pe veniturile microîntreprinderilor, în conformitate cu prevederile titlului III;
 
 i) fundația constituită ca urmare a unui legat;
