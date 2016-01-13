@@ -1,0 +1,51 @@
+---
+articol: Punctul 170 din titlul VIII
+titlu: ""
+cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Punctul 170 din titlul VIII
+
+(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
+
+(2) Pentru obținerea autorizației prevăzute la alin. (1), operatorul economic depune o cerere, potrivit modelului din anexa nr. 45, care face parte integrantă din prezentele norme metodologice, însoțită de documentele prevăzute în aceasta.
+
+(3) Autoritatea vamală teritorială poate să solicite operatorului economic solicitant al autorizației orice informație și documente pe care le consideră necesare, după caz, cu privire la:
+
+a) identitatea operatorului economic;
+
+b) amplasarea locurilor unde se recepționează produsele accizabile;
+
+c) tipurile de produse accizabile ce urmează a fi recepționate în fiecare locație;
+
+d) capacitatea operatorului economic de a asigura garanția financiară.
+
+(4) Orice astfel de operator are obligația de a depune o garanție corespunzătoare unei cote de 3% din suma totală a accizelor aferente produselor achiziționate în anul anterior. În cazul unui nou operator, garanția va reprezenta 3% din accizele estimate, aferente produselor ce urmează a se achiziționa pe parcursul unui an. Garanția poate fi sub formă de depozit în numerar și/sau de garanții personale, modul de constituire fiind cel prevăzut la pct. 8.
+
+(5) Autorizația de operator economic pentru achiziții intracomunitare are valabilitate 3 ani, cu începere de la data de 1 a lunii următoare celei în care operatorul economic face dovada constituirii garanției în cuantumul și în forma aprobate de autoritatea vamală teritorială.
+
+(6) În situația în care intervin modificări față de datele inițiale menționate în autorizație, operatorul economic are obligația de a solicita autorității vamale teritoriale emitente a autorizației modificarea acesteia, după cum urmează:
+
+a) pentru fiecare nouă locație în care urmează a se realiza recepția de produse supuse accizelor, cu cel puțin 15 zile înainte de recepția produselor;
+
+b) dacă se modifică datele de identificare ale operatorului economic, în termen de 30 de zile de la data înregistrării modificării;
+
+c) dacă modificările intervenite se referă la tipul produselor supuse accizelor, cu cel puțin 60 de zile înainte de recepția produselor.
+
+(7) Operatorul economic nu poate realiza recepția de produse supuse accizelor într-o locație dacă nu face dovada înregistrării acesteia la autoritatea vamală teritorială.
+
+(8) Produsele supuse accizelor primite de către operatorul economic sunt însoțite de documentul comercial care atestă achiziția intracomunitară.
+
+(9) Autorizația poate fi revocată de autoritatea emitentă a acesteia în situația în care operatorul economic săvârșește o infracțiune la reglementările fiscale.
+
+(10) Decizia de revocare se comunică operatorului economic și produce efecte de la data la care a fost adusă la cunoștința operatorului economic.
+
+(11) În cazuri excepționale când interesele legitime ale operatorului economic impun aceasta, autoritatea vamală emitentă a autorizației poate decala termenul de intrare în vigoare a deciziei de revocare la o dată ulterioară.
+
+(12) Operatorul economic nemulțumit poate contesta decizia de revocare a autorizației, potrivit legislației în vigoare.
+
+(13) Contestarea deciziei de revocare a autorizației de operator economic pentru achiziții intracomunitare nu suspendă efectele juridice ale acestei decizii pe perioada soluționării contestației în procedură administrativă.
+
+(14) În cazul în care operatorul economic dorește să renunțe la autorizație, acesta are obligația să anunțe în scris acest fapt autorității vamale emitente cu cel puțin 60 de zile înainte de data de la care renunțarea la autorizație produce efecte.
+
+(15) Nu intră sub incidența prevederilor alin. (1) antrepozitarii autorizați, destinatarii înregistrați și importatorii autorizați pentru produsele prevăzute la pct. 165 alin. (2).

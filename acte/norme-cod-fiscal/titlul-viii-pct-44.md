@@ -1,0 +1,37 @@
+---
+articol: Punctul 44 din titlul VIII
+titlu: ""
+cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 10-a"]
+---
+
+# Punctul 44 din titlul VIII
+
+(1) În aplicarea prevederilor art. 373 alin. (1) din Codul fiscal, în situația în care autorizația se emite de către comisie, cu excepția situației prevăzute la pct. 42 alin. (3), în termen de 30 de zile de la depunerea de către solicitant a documentației complete, potrivit pct. 42 alin. (2) și, după caz, pct. 43 alin. (6), autoritatea vamală teritorială transmite cererea, însoțită de documentația completă și de un referat care cuprinde propunerea de aprobare a cererii, la autoritatea fiscală centrală - direcția de specialitate care asigură secretariatul comisiei. Din cuprinsul referatului trebuie să rezulte cu claritate faptul că solicitantul îndeplinește condițiile de autorizare.
+
+(2) După analizarea documentelor depuse de solicitant și a referatului întocmit de autoritatea vamală teritorială, dacă sunt îndeplinite condițiile prevăzute la art. 372 din Codul fiscal și la pct. 43, comisia aprobă cererea de autorizare ca destinatar înregistrat. În acest caz autorizația de destinatar înregistrat are termen de valabilitate nelimitat.
+
+(3) După analizarea documentelor depuse de solicitant potrivit pct. 42 alin. (3), dacă sunt îndeplinite condițiile prevăzute la art. 372 din Codul fiscal și la pct. 43, comisia aprobă cererea de autorizare ca destinatar înregistrat a operatorului care deține autorizație de utilizator final. În acest caz autorizația de destinatar înregistrat este valabilă atât timp cât este valabilă autorizația de utilizator final. Autoritatea vamală teritorială care a emis autorizația de utilizator final are obligația de a comunica la autoritatea fiscală centrală - direcția de specialitate care asigură secretariatul comisiei data de la care valabilitatea autorizației de utilizator final încetează, în vederea operării în sistemul informatic.
+
+(4) În situațiile prevăzute la pct. 43 alin. (2) și (3), autorizația de destinatar înregistrat conține, în aplicația informatică, opțiunea de livrare directă.
+
+(5) În situația prevăzută la pct. 41 alin. (2), după analizarea documentelor depuse de solicitant, dacă sunt îndeplinite condițiile prevăzute la art. 372 din Codul fiscal și la pct. 43, autoritatea vamală teritorială aprobă cererea de autorizare ca destinatar înregistrat care primește doar ocazional produse accizabile, iar perioada de valabilitate a autorizației este cea prevăzută la art. 373 alin. (5) din Codul fiscal.
+
+(6) În situațiile prevăzute la alin. (2) și (3), comisia comunică în scris autorizația de destinatar înregistrat la autoritatea vamală teritorială, care la rândul său o comunică solicitantului. În situația prevăzută la alin. (5), autoritatea vamală teritorială comunică în scris solicitantului decizia de autorizare ca destinatar înregistrat ocazional.
+
+(7) În aplicarea art. 373 alin. (7) din Codul fiscal, autorizația de destinatar înregistrat se modifică din oficiu de către autoritatea competentă emitentă, în cazul în care se constată că în cuprinsul acesteia există erori materiale. În acest caz termenul de începere a valabilității autorizației de destinatar înregistrat modificate rămâne cel de începere a valabilității autorizației emise inițial.
+
+(8) În aplicarea art. 373 alin. (8) din Codul fiscal, în situația în care intervin modificări față de datele înscrise în autorizație, destinatarul înregistrat solicită modificarea autorizației prin depunerea la autoritatea vamală teritorială a unei cereri, cu respectarea următoarelor condiții:
+
+a) pentru fiecare nouă locație proprie în care urmează a se realiza primirea produselor accizabile, cererea trebuie însoțită de dovada dreptului de deținere sub orice formă legală a spațiului și de certificatul constatator care dovedește înscrierea la oficiul registrului comerțului ca punct de lucru;
+
+b) în cazul modificării datelor de identificare ale destinatarului înregistrat, în termen de 30 de zile de la data înregistrării modificării, acesta trebuie să depună pe lângă cerere și actul adițional/hotărârea asociaților, certificatul de înscriere de mențiuni la oficiul registrului comerțului și, după caz, cazierele judiciare ale administratorilor și certificatul de înregistrare la oficiul registrului comerțului;
+
+c) dacă modificările care intervin se referă la tipul și cantitatea produselor accizabile, cererea trebuie depusă cu cel puțin 60 de zile înainte de recepția produselor, fiind însoțită de lista produselor accizabile, indicându-se codul NC, codul de încadrare în nomenclatorul codurilor de produse accizabile, precum și cantitatea medie lunară estimată a fi recepționată pe parcursul unui an.
+
+(9) Autoritatea vamală teritorială efectuează verificări și, cu excepția situației prevăzute la pct. 42 alin. (4), transmite documentația autorității fiscale centrale - direcția de specialitate care asigură secretariatul comisiei, împreună cu un referat care cuprinde fie propunerea de aprobare, fie propunerea de respingere a cererii de completare a autorizației de destinatar înregistrat.
+
+(10) Competența de modificare a autorizației revine comisiei sau autorității vamale teritoriale, în situația prevăzută la pct. 42 alin. (4). Autorizația de destinatar înregistrat modificată ca urmare a prevederilor alin. (8) este valabilă de la data emiterii acesteia.
+
+(11) Produsele accizabile primite în regim suspensiv de accize de către destinatarul înregistrat sunt însoțite de exemplarul pe suport hârtie al documentului administrativ electronic, conform pct. 126 alin. (7).
+
+(12) În cazul pierderii autorizației de destinatar înregistrat, titularul autorizației anunță pierderea în Monitorul Oficial al României, Partea a III-a. În baza documentului care atestă că anunțul referitor la pierdere a fost înaintat spre publicare în Monitorul Oficial al României, Partea a III-a, autoritatea emitentă a autorizației eliberează, la cerere, un duplicat al acesteia.

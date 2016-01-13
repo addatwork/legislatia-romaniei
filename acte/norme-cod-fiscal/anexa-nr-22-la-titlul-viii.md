@@ -1,0 +1,35 @@
+---
+articol: Anexa nr. 22 la titlul VIII
+titlu: ""
+cale: ["Titlul VIII"]
+---
+
+# Anexa nr. 22 la titlul VIII
+
+DECLARAȚIE PE PROPRIA RĂSPUNDERE privind utilizarea produselor energetice prevăzute la art. 394 alin. (1) din Codul fiscal în unul dintre scopurile exceptate de la regimul de accizare prevăzute la art. 394 alin. (1) pct. 2 lit. a), b) și e) din Codul fiscal
+
+Denumire operator economic .........
+
+Sediul: ................
+
+Localitatea ..........................., str. ........................ nr. ...., bl. ...., sc. ...., et. ...., ap. ...., județul/sectorul ................, codul poștal .........., telefon/fax ........................
+
+Numărul de înmatriculare în registrul comerțului/anul ....................
+
+Codul de identificare fiscală ............................................
+
+Obiect principal de activitate........ cod CAEN ....
+
+Subsemnatul, ......................., legitimat prin CI/BI seria ...... nr. .............., eliberat de ......... la data de ............., cod numeric personal nr. .........................., cunoscând dispozițiile art. 326 din Codul penal cu privire la falsul în declarații, declar pe propria răspundere, în calitate de reprezentant al ........., că voi utiliza produsele energetice achiziționate în regim de exceptare de la regimul de accizare, potrivit art. 394 din Codul fiscal și pct. 59 de la Normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal.
+
+Anexez la prezenta următoarele documente:
+
+a) copia documentului de identitate;
+
+b) dovada calității de reprezentant al .....;
+
+Numele și prenumele .....................
+
+Semnătura ...............................
+
+Data ...............

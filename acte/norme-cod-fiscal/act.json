@@ -1,0 +1,1448 @@
+{
+  "cod": "norme-cod-fiscal",
+  "titlu": "Normele metodologice ale Codului fiscal (HG nr. 1/2016)",
+  "in_vigoare_din": "2016-01-13",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 22 din 13 ianuarie 2016",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/174823",
+  "articole": 615,
+  "anexe": 50,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Activitatea independentă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Persoane afiliate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Definiția sediului permanent"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Reguli de aplicare generală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli pentru reîncadrarea tranzacțiilor/activităților"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reguli pentru aplicarea principiului valorii de piață"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Prevederi privind respectarea regulilor de ajutor de stat"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Impozitul pe profit"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabili"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reguli speciale de impozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Regimul special pentru contribuabilii care desfășoară activități de natura barurilor de noapte, cluburilor de noapte, discotecilor, cazinourilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Calculul rezultatului fiscal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reguli fiscale pentru contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Scutirea de impozit a profitului reinvestit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Venituri neimpozabile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Cheltuieli"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Provizioane/Ajustări pentru depreciere și rezerve"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Cheltuieli cu dobânzile și diferențele de curs valutar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Amortizarea fiscală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Contracte de leasing"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Pierderi fiscale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Regimul fiscal care se aplică fuziunilor, divizărilor totale, divizărilor parțiale, transferurilor de active și achizițiilor de titluri de participare între persoane juridice române"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 12-a",
+      "denumire": "Regimul fiscal comun care se aplică fuziunilor, divizărilor totale, divizărilor parțiale, transferurilor de active și schimburilor de acțiuni între societăți din România și societăți din alte state membre ale Uniunii Europene"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 13-a",
+      "denumire": "Asocieri cu personalitate juridică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Aspecte fiscale internaționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Rezultatul fiscal al unui sediu permanent"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Veniturile unei persoane juridice străine obținute din transferul proprietăților imobiliare situate în România sau al oricăror drepturi legate de aceste proprietăți, veniturile din exploatarea resurselor naturale situate în România și veniturile din vânzarea-cesionarea titlurilor de participare deținute la o persoană juridică română"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Evitarea dublei impuneri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Pierderi fiscale externe"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Plata impozitului și depunerea declarațiilor fiscale. Declararea și plata impozitului pe profit"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Impozitul pe dividende Declararea, reținerea și plata impozitului pe dividende"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Impozitul pe veniturile microîntreprinderilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definiția microîntreprinderii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reguli de aplicare a sistemului de impunere pe veniturile microîntreprinderii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Anul fiscal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Cotele de impozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Baza impozabilă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Impozitul pe venit"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Venituri neimpozabile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Cotele de impozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Perioada impozabilă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Venituri din activități independente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definirea veniturilor din activități independente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea venitului net anual pe baza normelor de venit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Stabilirea venitului net anual din drepturile de proprietate intelectuală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Opțiunea de a stabili venitul net anual utilizându-se datele din contabilitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Reținerea la sursă a impozitului reprezentând plăți anticipate pentru veniturile din drepturile de proprietate intelectuală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Venituri din salarii și asimilate salariilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definirea veniturilor din salarii și asimilate salariilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Deducere personală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Determinarea impozitului pe veniturile din salarii și asimilate salariilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Acordarea dreptului contribuabilului de a dispune asupra destinației unei sume din impozit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Termenul de plată a impozitului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Obligații declarative ale plătitorilor de venituri din salarii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Plata impozitului pentru anumite venituri salariale și asimilate salariilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Venituri din cedarea folosinței bunurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definirea veniturilor impozabile din cedarea folosinței bunurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Stabilirea venitului net anual din cedarea folosinței bunurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Reguli aplicabile contribuțiilor sociale aferente veniturilor realizate din cedarea folosinței bunurilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Venituri din investiții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definirea veniturilor din investiții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului financiar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea venitului din operațiuni cu instrumentele financiare derivate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Reținerea impozitului din veniturile din investiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Venituri din pensii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reținerea impozitului din venitul din pensii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Acordarea dreptului contribuabilului de a dispune asupra destinației unei sume din impozit"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Venituri din activități agricole, silvicultură și piscicultură"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definirea veniturilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Venituri neimpozabile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea venitului anual din activități agricole pe bază de norme de venit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Calculul și plata impozitului aferent veniturilor din activități agricole"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Venituri din premii și din jocuri de noroc"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Venituri din transferul proprietăților imobiliare din patrimoniul personal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definirea venitului din transferul proprietăților imobiliare din patrimoniul personal"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Venituri din alte surse"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Venitul net anual impozabil"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Stabilirea venitului net anual impozabil"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Declarații privind venitul estimat/norma de venit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea plăților anticipate de impozit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Declarația privind venitul realizat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Stabilirea și plata impozitului anual datorat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Proprietatea comună și asociațiile fără personalitate juridică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Reguli privind asocierile fără personalitate juridică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XII",
+      "denumire": "Aspecte fiscale internaționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Venituri ale persoanelor fizice nerezidente din activități independente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Venituri ale persoanelor fizice nerezidente din activități dependente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Alte venituri ale persoanelor fizice nerezidente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Venituri obținute din străinătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Evitarea dublei impuneri prin metoda creditului fiscal sau metoda scutirii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Contribuții sociale obligatorii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Contribuțiile de asigurări sociale datorate bugetului asigurărilor sociale de stat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabilii/Plătitorii de venit la sistemul public de pensii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Baza de calcul al contribuției de asigurări sociale datorate bugetului asigurărilor sociale de stat în cazul persoanelor care realizează venituri din salarii sau asimilate salariilor, precum și în cazul persoanelor pentru care plata unor prestații sociale se achită de instituții publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea, plata și declararea contribuțiilor de asigurări sociale în cazul persoanelor fizice și juridice care au calitatea de angajatori sau sunt asimilate acestora, instituțiilor prevăzute la art. 136 lit. d)-f) din Codul fiscal, precum și în cazul persoanelor fizice care realizează în România venituri din salarii sau asimilate salariilor de la angajatori din alte state"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Baza de calcul al contribuției de asigurări sociale datorate de persoanele fizice care realizează venituri din activități independente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Plăți anticipate cu titlu de contribuții de asigurări sociale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Contribuțiile de asigurări sociale de sănătate datorate bugetului Fondului național unic de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabilii/Plătitorii de venit la sistemul de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate în cazul persoanelor care realizează venituri din salarii sau asimilate salariilor, precum și în cazul persoanelor aflate sub protecția sau în custodia statului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea și declararea contribuțiilor de asigurări sociale de sănătate în cazul veniturilor obținute de persoanele fizice aflate sub protecția sau în custodia statului și în cazul veniturilor din pensii, inclusiv a celor provenite din alte state"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din activități independente"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Plăți anticipate cu titlu de contribuții de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate pentru veniturile din activități independente, din activități agricole, silvicultură, piscicultură, din asocieri fără personalitate juridică, precum și din cedarea folosinței bunurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din investiții și din alte surse"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Stabilirea contribuției anuale de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate în cazul persoanelor care nu realizează venituri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Contribuțiile asigurărilor pentru șomaj datorate bugetului asigurărilor pentru șomaj"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabilii/plătitorii de venit la sistemul de asigurări pentru șomaj"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții și bazele de calcul"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Contribuția pentru concedii și indemnizații de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabilii/plătitorii de venit la sistemul de asigurări sociale de sănătate, în cazul veniturilor supuse contribuției pentru concedii și indemnizații de asigurări sociale de sănătate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții și bazele de calcul"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Contribuția de asigurare pentru accidente de muncă și boli profesionale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabilii/plătitorii de venit la sistemul de asigurări sociale de stat, în cazul veniturilor supuse contribuției de asigurare pentru accidente de muncă și boli profesionale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții și bazele de calcul"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Contribuția la Fondul de garantare pentru plata creanțelor salariale, datorată de persoanele fizice și juridice care au calitatea de angajator potrivit art. 4 din Legea nr. 200/2006 privind constituirea și utilizarea Fondului de garantare pentru plata creanțelor salariale, cu modificările ulterioare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Veniturile pentru care se datorează contribuția, cota de contribuție și baza de calcul"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Impozitul pe veniturile obținute din România de nerezidenți și impozitul pe reprezentanțele firmelor străine înființate în România"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Impozitul pe veniturile obținute din România de nerezidenți"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Venituri impozabile obținute din România"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reținerea impozitului din veniturile impozabile obținute din România"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Tratamentul fiscal al veniturilor din dobânzi obținute din România de persoane juridice rezidente într-un stat membru al Uniunii Europene sau al Spațiului Economic European"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Tratamentul fiscal al categoriilor de venituri din activități independente impozabile în România obținute de persoane fizice rezidente într-un stat membru al Uniunii Europene sau al Spațiului Economic European"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Reținerea impozitului din veniturile obținute din România de persoane rezidente într-un stat membru al Uniunii Europene sau într-un stat cu care România are încheiată o convenție de evitare a dublei impuneri din activități desfășurate de artiști și sportivi"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Scutiri de la impozitul prevăzut în prezentul capitol"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Coroborarea prevederilor Codului fiscal cu cele ale convențiilor de evitare a dublei impuneri și a legislației Uniunii Europene"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Declarații anuale privind reținerea la sursă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Certificatele de atestare a impozitului plătit de nerezidenți"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Impozitul pe reprezentanțe"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuabili"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Stabilirea impozitului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Plata impozitului și depunerea declarației fiscale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VII",
+      "denumire": "Taxa pe valoarea adăugată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Semnificația unor termeni și expresii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Aplicare teritorială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Operațiuni impozabile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Persoane impozabile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Operațiuni cuprinse în sfera de aplicare a taxei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Livrarea de bunuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Prestarea de servicii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Schimbul de bunuri sau servicii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Achizițiile intracomunitare de bunuri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Locul operațiunilor cuprinse în sfera de aplicare a taxei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Locul livrării de bunuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Locul achiziției intracomunitare de bunuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Locul prestării de servicii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Faptul generator și exigibilitatea taxei pe valoarea adăugată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Faptul generator și exigibilitatea - definiții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Faptul generator pentru livrări de bunuri și prestări de servicii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Exigibilitatea pentru livrări de bunuri și prestări de servicii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Exigibilitatea pentru livrări și achiziții intracomunitare de bunuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Faptul generator și exigibilitatea pentru importul de bunuri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Baza de impozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Baza de impozitare pentru livrări de bunuri și prestări de servicii efectuate în interiorul țării"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Ajustarea bazei de impozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Baza de impozitare pentru achizițiile intracomunitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Baza de impozitare pentru import"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Cursul de schimb valutar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Cotele de taxă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Operațiuni scutite de taxă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Scutiri pentru anumite activități de interes general și scutiri pentru alte activități"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Scutiri pentru importuri de bunuri și pentru achiziții intracomunitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Scutiri cu drept de deducere"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Regimul deducerilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Sfera de aplicare a dreptului de deducere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Limitări speciale ale dreptului de deducere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Condiții de exercitare a dreptului de deducere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Deducerea taxei pentru persoana impozabilă cu regim mixt și persoana parțial impozabilă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dreptul de deducere exercitat prin decontul de taxă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Rambursările de taxă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Ajustarea taxei deductibile în cazul achizițiilor de servicii și bunuri, altele decât bunurile de capital"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Ajustarea taxei deductibile în cazul bunurilor de capital"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Dispoziții tranzitorii privind ajustarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Persoanele obligate la plata taxei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Persoana obligată la plata taxei pentru operațiunile taxabile din România"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Persoana obligată la plata taxei pentru importul de bunuri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XII",
+      "denumire": "Regimuri speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Regimul special de scutire pentru întreprinderile mici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Regimul special pentru agențiile de turism"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Regimuri speciale pentru bunurile second-hand, opere de artă, obiecte de colecție și antichități"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Regimul special pentru aurul de investiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIII",
+      "denumire": "Obligații"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Înregistrarea persoanelor impozabile în scopuri de TVA"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Înregistrarea în scopuri de TVA a altor persoane care efectuează achiziții intracomunitare sau pentru servicii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Prevederi generale referitoare la înregistrare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Facturarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Evidența operațiunilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Perioada fiscală"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Decontul special de taxă și alte declarații"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Declarația recapitulativă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Plata taxei la buget"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Registrul operatorilor intracomunitari"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIV",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Corectarea facturilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Măsuri de simplificare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XV",
+      "denumire": "Dispoziții tranzitorii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VIII",
+      "denumire": "Accize și alte taxe speciale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Regimul accizelor armonizate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Nivelul și calculul accizelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Obligațiile plătitorilor de accize"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Alcool și băuturi alcoolice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Tutun prelucrat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Produse energetice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Energie electrică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Autorizarea operatorilor economici care desfășoară activități cu produse accizabile în regim suspensiv de accize"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Regimul de antrepozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Destinatarul înregistrat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Expeditorul înregistrat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 12-a",
+      "denumire": "Importatorul autorizat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 13-a",
+      "denumire": "Excepții de la regimul de accizare pentru produse energetice și energie electrică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 14-a",
+      "denumire": "Scutiri de la plata accizelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 15-a",
+      "denumire": "Restituiri de accize"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 16-a",
+      "denumire": "Deplasarea și primirea produselor accizabile aflate în regim suspensiv de accize"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 17-a",
+      "denumire": "Deplasarea intracomunitară și impozitarea produselor accizabile după eliberarea pentru consum"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 18-a",
+      "denumire": "Deplasarea produselor accizabile în regim de exceptare sau de scutire directă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 19-a",
+      "denumire": "Marcarea produselor alcoolice și a tutunului prelucrat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 20-a",
+      "denumire": "Marcarea și colorarea păcurii și a produselor asimilate acesteia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 21-a",
+      "denumire": "Marcarea și colorarea motorinei"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 22-a",
+      "denumire": "Alte obligații pentru operatorii economici cu produse accizabile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Regimul accizelor nearmonizate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Nivelul și calculul accizelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Plătitori de accize"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Contravenții și sancțiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contravenții și sancțiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Constatarea contravențiilor și aplicarea sancțiunilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dispoziții aplicabile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții tranzitorii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IX",
+      "denumire": "Impozite și taxe locale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Impozitul pe clădiri și taxa pe clădiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Facilități și scutiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Calculul impozitului pe clădirile rezidențiale aflate în proprietatea persoanelor fizice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Calculul impozitului pe clădirile nerezidențiale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Calculul impozitului pe clădirile cu destinație mixtă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Declararea, dobândirea, înstrăinarea și modificarea clădirilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Plata impozitului/taxei pe clădiri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Impozitul pe teren și taxa pe teren"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Calculul impozitului/taxei pe teren"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Declararea și datorarea impozitului și a taxei pe teren"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Plata impozitului și a taxei pe teren"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Impozitul pe mijloacele de transport"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Calculul impozitului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Declararea și datorarea impozitului pe mijloacele de transport"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Plata impozitului pe mijloacele de transport"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Taxa pentru eliberarea certificatelor, avizelor și a autorizațiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Taxa pentru eliberarea certificatelor de urbanism, a autorizațiilor de construire și a altor avize și autorizații"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Taxa pentru eliberarea autorizațiilor pentru desfășurarea unor activități"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Taxa pentru folosirea mijloacelor de reclamă și publicitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Taxa pentru serviciile de reclamă și publicitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Taxa pentru afișaj în scop de reclamă și publicitate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Impozitul pe spectacole"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Reguli generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Calculul impozitului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Taxe speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Taxe speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Scutiri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Alte taxe locale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Alte dispoziții comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Majorarea impozitelor și taxelor locale de consiliile locale sau consiliile județene"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Dispoziții finale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Implicații bugetare ale impozitelor și taxelor locale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dispoziții tranzitorii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul X",
+      "denumire": "Impozitul pe construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definiția construcțiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Cota de impozitare și baza impozabilă"
+    }
+  ]
+}

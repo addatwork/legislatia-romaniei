@@ -1,0 +1,33 @@
+---
+articol: Anexa nr. 2 la titlul VII
+titlu: ""
+cale: ["Titlul VII"]
+---
+
+# Anexa nr. 2 la titlul VII
+
+NOTIFICARE privind anularea opțiunii de taxare a operațiunilor prevăzute la art. 292 alin. (2) lit. e) din Codul fiscal
+
+1. Denumirea solicitantului .........................
+
+2. Codul de înregistrare în scopuri de TVA, atribuit conform art. 316 din Codul fiscal .............
+
+3. Adresa ........................
+
+4. Data de la care se anulează opțiunea de taxare ........................
+
+5. Bunurile imobile pentru care se anulează opțiunea de taxare (adresa completă, dacă opțiunea s-a referit la bunul imobil integral, sau, dacă s-a referit la o parte din bunul imobil, se va înscrie suprafața din bunul imobil. În cazul operațiunilor de leasing cu bunuri imobile se va menționa dacă opțiunea s-a referit la bunul imobil integral sau, dacă s-a referit la o parte din bunul imobil, pe lângă suprafață trebuie să se identifice cu exactitate partea din bunul imobil care face obiectul contractului) ............
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+Confirm că datele declarate sunt complete și corecte.
+
+Numele și prenumele ....................., funcția ....................
+
+Semnătura
+
+..............

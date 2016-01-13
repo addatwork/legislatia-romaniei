@@ -1,0 +1,25 @@
+---
+articol: Punctul 28 din titlul VII
+titlu: ""
+cale: ["Titlul VII", "Capitolul VI", "Secțiunea a 4-a"]
+---
+
+# Punctul 28 din titlul VII
+
+(1) Faptul generator în cazul unei livrări intracomunitare de bunuri și faptul generator în cazul unei achiziții intracomunitare de bunuri intervin în același moment, respectiv în momentul livrării de bunuri.
+
+(2) Dacă furnizorul optează pentru emiterea facturii anterior faptului generator de taxă pentru livrarea intracomunitară de bunuri efectuată în condițiile art. 294 alin. (2) din Codul fiscal, inclusiv în cazul încasării de avansuri, exigibilitatea taxei aferente achiziției intracomunitare la beneficiar intervine la data emiterii facturii, conform art. 284 alin. (2) din Codul fiscal.
+
+(3) Dacă beneficiarul nu a primit o factură de la furnizor până în a 15-a zi a lunii următoare celei în care a avut loc faptul generator, are obligația să emită autofactura prevăzută la art. 320 alin. (1) din Codul fiscal. Pentru determinarea taxei se utilizează cursul de schimb prevăzut la art. 290 din Codul fiscal, respectiv cel din data emiterii autofacturii. În situația în care, ulterior emiterii autofacturii, beneficiarul primește factura de la furnizor, care este emisă la o dată anterioară datei autofacturii, acesta are obligația de a ajusta baza de impozitare în funcție de cursul de schimb în vigoare la data emiterii facturii de către furnizor.
+
+Exemplul nr. 1: Factura pentru livrarea intracomunitară este emisă în luna următoare celei în care se efectuează livrarea.
+
+Alt stat: Livrare intracomunitară scutită de TVA; Data livrării: 25.01.2016; Data facturii: 12.02.2016; Faptul generator: 25.01.2016; Exigibilitatea: 12.02.2016; Livrarea este inclusă în declarația recapitulativă și în decontul de TVA aferente lunii februarie 2016.
+
+România: Achiziție intracomunitară supusă TVA și taxabilă; Faptul generator: 25.01.2016; Exigibilitatea: 12.02.2016; Achiziția intracomunitară se evidențiază în declarația recapitulativă și în decontul de TVA aferente lunii februarie 2016.
+
+Exemplul nr. 2: Factura pentru livrarea intracomunitară este emisă în aceeași lună în care se efectuează livrarea intracomunitară.
+
+Alt stat: Livrare intracomunitară scutită de TVA; Data livrării: 25.01.2016; Data facturii: 29.01.2016; Faptul generator: 25.01.2016; Exigibilitatea: 29.01.2016; Livrarea este inclusă în declarația recapitulativă aferentă lunii ianuarie și se evidențiază în decontul de TVA din luna ianuarie 2016.
+
+România: Achiziție intracomunitară supusă TVA și taxabilă; Faptul generator: 25.01.2016; Exigibilitatea: 29.01.2016; Achiziția intracomunitară este inclusă în declarația recapitulativă aferentă lunii ianuarie și se evidențiază în decontul de TVA din luna ianuarie 2016.
