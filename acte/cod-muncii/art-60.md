@@ -20,14 +20,10 @@ e) pe durata concediului pentru creșterea copilului în vârstă de până la 2
 
 f) pe durata concediului pentru îngrijirea copilului bolnav în vârstă de până la 7 ani sau, în cazul copilului cu handicap, pentru afecțiuni intercurente, până la împlinirea vârstei de 18 ani;
 
-g) pe durata exercitării unei funcții eligibile într-un organism sindical, cu excepția situației în care concedierea este dispusă pentru o abatere disciplinară gravă sau pentru abateri disciplinare repetate, săvârșite de către acel salariat;
+g) încetat efecte juridice;
 
 h) pe durata efectuării concediului de odihnă.
 
 (2) Prevederile alin. (1) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare, a falimentului sau a dizolvării angajatorului, în condițiile legii.
 
-h) pe durata efectuării concediului de odihnă.
-
-(2) Prevederile alin. (1) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare, a falimentului sau a dizolvării angajatorului, în condițiile legii.
-
-> Alin. (1) lit. g) este suspendat din 22 decembrie 2015: declarat neconstituțional prin Decizia Curții Constituționale nr. 814/2015 (Monitorul Oficial nr. 950 din 22 decembrie 2015).
+> Alin. (1) lit. g) nu mai produce efecte din 6 februarie 2016: declarat neconstituțional prin Decizia Curții Constituționale nr. 814/2015 (Monitorul Oficial nr. 950 din 22 decembrie 2015).
