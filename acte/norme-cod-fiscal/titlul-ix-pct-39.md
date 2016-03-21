@@ -10,4 +10,4 @@ cale: ["Titlul IX", "Capitolul II", "Secțiunea a 4-a"]
 
 (2) În vederea stabilirii impozitului pe clădiri, rapoartele de evaluare se depun în copie, la organul fiscal local, ca anexă la declarația contribuabilului, până la primul termen de plată din anul de referință.
 
-(3) Rapoartele de evaluare trebuie să conțină dovada că rezultatele evaluării au fost înregistrate în baza de date cuprinzând valorile impozabile ale clădirilor, gestionată de Asociația Națională a Evaluatorilor Autorizați din România (ANEVAR).
+(3) Începând cu luna iunie a anului 2016, organele fiscale locale comunică Ministerului Finanțelor Publice, până la data de 15 a fiecărei luni, informațiile din rapoartele de evaluare depuse de contribuabili, în vederea introducerii acestora într-un registru electronic. Registrul electronic se publică pe pagina de internet a Ministerului Finanțelor Publice și poate fi consultat de orice persoană. Instrucțiunile de completare, organizare și exploatare a registrului electronic se aprobă prin ordin comun al ministrului finanțelor publice și al ministrului dezvoltării regionale și administrației publice.

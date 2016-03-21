@@ -14,13 +14,15 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 (4) În vederea restituirii accizelor, beneficiarii scutirii indirecte transmit trimestrial autorității fiscale teritoriale, până la data de 25 inclusiv a lunii imediat următoare trimestrului, documentele justificative cu privire la utilizarea combustibilului pentru motor potrivit scopului prevăzut la art. 399 alin. (1) lit. f) și g) din Codul fiscal, după cum urmează:
 
-a) memoriul în care sunt descrise operațiunile pentru care a fost consumat combustibilul pentru motor și în care se menționează: perioada de desfășurare a operațiunii, numărul orelor de funcționare a motoarelor și a instalațiilor, precum și consumul normat de combustibil pentru motor al respectivelor motoare și instalații, înscris în specificațiile tehnice ale acestora;
+a) memoriul în care sunt descrise operațiunile pentru care a fost utilizat combustibilul pentru motor și în care se menționează: perioada de desfășurare a operațiunii, numărul orelor de funcționare a motoarelor și a instalațiilor, precum și consumul normat de combustibil pentru motor al respectivelor motoare și instalații, înscris în specificațiile tehnice ale acestora;
 
 b) copii ale documentelor care atestă efectuarea operațiunilor de dragare, certificate de autoritatea competentă;
 
 c) copia facturii de achiziție a combustibilului pentru motor, în care acciza să fie evidențiată distinct;
 
 d) dovada plății accizelor către furnizor sau la bugetul de stat, după caz, constând în documentul de plată confirmat de banca la care utilizatorul are contul deschis.
+
+Nedepunerea în termen a documentelor prevăzute la lit. a)-d) nu conduce la pierderea dreptului de restituire, cu condiția ca acestea să fie depuse în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
 
 (5) Autoritatea fiscală teritorială analizează documentația depusă de operatorul economic și, în termen de 30 de zile de la depunerea cererii, decide asupra dreptului de restituire a accizelor prin întocmirea unui proces-verbal în care se înscriu în mod distinct motivele de fapt și temeiul de drept pentru accizele propuse spre respingere, precum și cuantumul accizelor aprobate a fi restituite și prin emiterea unei decizii de admitere, în totalitate sau în parte, ori de respingere a cererii de restituire.
 

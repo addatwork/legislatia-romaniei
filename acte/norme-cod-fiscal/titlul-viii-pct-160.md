@@ -8,7 +8,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 22-a"]
 
 (1) În sensul art. 435 alin. (2) din Codul fiscal, noțiunea de "alcool etilic" nu cuprinde distilatele.
 
-(2) În aplicarea prevederilor art. 435 alin. (3) din Codul fiscal, operatorii economici care intenționează să distribuie și să comercializeze angro băuturi alcoolice, tutun prelucrat și produse energetice prevăzute la art. 355 alin. (3) lit. a)-e) din Codul fiscal, sunt obligați să se înregistreze la autoritatea vamală teritorială potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(2) Benzina, motorina, petrolul lampant, gazul petrolier lichefiat prevăzute la art. 435 alin. (3) și (4) din Codul fiscal reprezintă produsele energetice prevăzute la art. 355 alin. (3) lit. a)-e) din Codul fiscal. Biocombustibilii prevăzuți la art. 435 alin. (3) și (4) din Codul fiscal reprezintă produsele energetice utilizate drept combustibili pentru motor care sunt obținute în totalitate din biomasă, denumiți biocarburanți.
 
 (3) Intră sub incidența prevederilor art. 435 alin. (6) din Codul fiscal toate băuturile alcoolice, respectiv: bere, vinuri, băuturi fermentate - altele decât bere și vinuri, produse intermediare, băuturi alcoolice din grupa alcoolului etilic.
 

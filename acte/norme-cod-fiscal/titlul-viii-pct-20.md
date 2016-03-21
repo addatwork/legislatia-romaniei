@@ -18,4 +18,4 @@ d) capacitatea antrepozitarului autorizat propus de a asigura garanția.
 
 (2) Certificatul de atestare fiscală se obține de către direcția de specialitate care asigură secretariatul comisiei teritoriale, direct de la organul fiscal competent din cadrul Agenției Naționale de Administrare Fiscală, potrivit procedurii stabilite prin ordin al ministrului finanțelor publice.
 
-(3) Datele cu privire la cazierul fiscal se obțin de către direcția de specialitate care asigură secretariatul comisiei teritoriale, prin accesul direct la baza de date privind cazierul fiscal național, gestionat de Ministerul Finanțelor Publice prin intermediul Agenției Naționale de Administrare Fiscală, conform ordinului ministrului finanțelor publice.
+(3) Datele cu privire la cazierul fiscal se obțin de către direcția de specialitate care asigură secretariatul comisiei teritoriale, prin accesul direct la baza de date privind cazierul fiscal național, gestionat de Agenția Națională de Administrare Fiscală.

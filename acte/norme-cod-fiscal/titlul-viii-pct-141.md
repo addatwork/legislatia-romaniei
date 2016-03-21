@@ -8,7 +8,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 17-a"]
 
 (1) În aplicarea art. 419 alin. (5) din Codul fiscal, prin neregulă se înțelege pierderile sau distrugerile care intervin în cursul unei deplasări intracomunitare a produselor cu accize plătite, diferite de cele prevăzute la art. 418 alin. (1) din Codul fiscal, care au drept consecință încheierea cu lipsuri sau neîncheierea deplasării produselor accizabile cu accize plătite.
 
-(2) În aplicarea art. 412 din Codul fiscal, în cazul pierderilor intervenite pe parcursul transportului intracomunitar al produselor accizabile, la sosirea produselor în România, pe baza documentelor justificative prezentate de primitor, autoritatea vamală teritorială stabilește natura pierderilor și regimul de admitere al acestora.
+(2) În cazul pierderilor intervenite pe parcursul transportului intracomunitar al produselor accizabile, la sosirea produselor în România, pe baza documentelor justificative prezentate de primitor, autoritatea vamală teritorială stabilește natura pierderilor și regimul de admitere al acestora.
 
 (3) Pentru pierderile neadmise de autoritatea vamală teritorială ca neimpozabile în România potrivit art. 418 alin. (1) din Codul fiscal se datorează accize, calculate pe baza nivelurilor accizelor în vigoare la momentul constatării de către primitorul produselor accizabile.
 

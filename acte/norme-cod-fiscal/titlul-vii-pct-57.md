@@ -6,7 +6,7 @@ cale: ["Titlul VII", "Capitolul IX", "Secțiunea 1"]
 
 # Punctul 57 din titlul VII
 
-(1) În sensul art. 292 alin. (3) din Codul fiscal și fără să contravină prevederilor art. 332 din Codul fiscal, orice persoană impozabilă stabilită în România poate opta pentru taxarea oricăreia dintre operațiunile scutite de taxă prevăzute la art. 292 alin. (2) lit. e) din Codul fiscal, în ceea ce privește un bun imobil sau o parte a acestuia.
+(1) În sensul art. 292 alin. (3) din Codul fiscal și fără să contravină prevederilor art. 332 din Codul fiscal, orice persoană impozabilă poate opta pentru taxarea oricăreia dintre operațiunile scutite de taxă prevăzute la art. 292 alin. (2) lit. e) din Codul fiscal, în ceea ce privește un bun imobil sau o parte a acestuia.
 
 (2) În aplicarea alin. (1), un bun imobil reprezintă o construcție care are înțelesul prevăzut la art. 292 alin. (2) lit. f) pct. 2 din Codul fiscal și orice teren.
 

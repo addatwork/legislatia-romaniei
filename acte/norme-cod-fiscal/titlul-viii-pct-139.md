@@ -40,7 +40,7 @@ b) contractul de reprezentare încheiat cu vânzătorul.
 
 (15) În aplicarea art. 417 alin. (4) din Codul fiscal, vânzătorul sau reprezentantul fiscal înregistrează lunar în evidențele proprii toate operațiunile efectuate cu produse accizabile.
 
-(16) Vânzătorii sau reprezentanții fiscali, după caz, depun on-line la autoritatea vamală teritorială în raza căreia își au sediul social o situație centralizatoare până la data de 15 inclusiv a lunii următoare celei la care se referă situația. Instrucțiunile pentru utilizarea aplicației informatice sunt publicate pe pagina de web a autorității vamale centrale.
+(16) Vânzătorii sau reprezentanții fiscali, după caz, depun în format letric, la autoritatea vamală teritorială în raza căreia își au sediul social, o situație centralizatoare, până la data de 15 inclusiv a lunii următoare celei la care se referă situația.
 
 (17) Modelul situației centralizatoare prevăzute la alin. (16) este prevăzut în anexa nr. 19.
 
@@ -72,7 +72,7 @@ k) data solicitării restituirii accizelor.
 
 (20) Vânzătorul depune la autoritatea fiscală teritorială în raza căreia își are sediul o cerere de restituire, potrivit modelului prevăzut în anexa nr. 39, care face parte integrantă din prezentele norme metodologice, menționând livrările efectuate în cadrul vânzării la distanță, pentru care s-au plătit accizele pe teritoriul statelor membre de destinație, pe parcursul unui trimestru.
 
-(21) Cererea se depune până la data de 25 inclusiv a lunii următoare încheierii trimestrului în care au fost plătite accizele în statele membre de destinație și cuprinde informații referitoare la cantitățile de produse accizabile și numerele de ordine corespunzătoare livrărilor pentru care se solicită restituirea, precum și suma totală de restituit.
+(21) Cererea se depune până la data de 25 inclusiv a lunii următoare încheierii trimestrului în care au fost plătite accizele în statele membre de destinație și cuprinde informații referitoare la cantitățile de produse accizabile și numerele de ordine corespunzătoare livrărilor pentru care se solicită restituirea, precum și suma totală de restituit. Nedepunerea în termen a cererii nu conduce la pierderea dreptului de restituire, cu condiția ca aceasta să fie depusă în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
 
 (22) Momentul plății accizelor în statul membru de destinație reprezintă momentul de la care persoanele menționate la alin. (16) beneficiază de dreptul de restituire a accizelor.
 

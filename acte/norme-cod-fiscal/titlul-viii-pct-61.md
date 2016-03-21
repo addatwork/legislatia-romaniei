@@ -10,7 +10,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 13-a"]
 
 (2) În situația prevăzută la alin. (1), destinatarul înregistrat are dreptul să livreze produsele energetice în exceptare de la regimul de accizare numai dacă deține autorizație de utilizator final exclusiv pentru livrările către operatorii economici autorizați în calitate de utilizatori finali potrivit pct. 60 alin. (1). Calitatea de utilizator final exclusiv pentru livrările către alți utilizatori finali permite destinatarului înregistrat să efectueze livrări în exceptare de la regimul de accizare către alți utilizatori finali, dar nu îi dă dreptul de a le utiliza el însuși în exceptare de la regimul de accizare.
 
-(3) În situația prevăzută la alin. (2), produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal transportate în vrac conform pct. 15 alin. (1), se livrează către un singur utilizator final direct, utilizând opțiunea de livrare directă prevăzută la art. 401 alin. (3) din Codul fiscal.
+(3) În situația prevăzută la alin. (2), produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal transportate în vrac conform pct. 14 alin. (1) se livrează către un singur utilizator final direct, utilizând opțiunea de livrare directă prevăzută la art. 401 alin. (3) din Codul fiscal.
 
 (4) Atunci când produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal utilizate de operatorul economic care deține autorizație de utilizator final provin din achiziții intracomunitare proprii, acesta trebuie să dețină și calitatea de destinatar înregistrat.
 
@@ -53,3 +53,5 @@ c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitate
 (15) În situația prevăzută la alin. (4) garanția prevăzută la alin. (10) acoperă și garanția aferentă calității de destinatar înregistrat.
 
 (16) Termenul de valabilitate a autorizației de utilizator final este de un an de la data emiterii. Cantitatea de produse energetice înscrisă în autorizația de utilizator final poate fi suplimentată în situații bine justificate, în cadrul aceleiași perioade de valabilitate a autorizației.
+
+(17) În cazul produselor energetice de la art. 355 alin. (2) din Codul fiscal, care nu se regăsesc la art. 355 alin. (3) din Codul fiscal și sunt utilizate în alte scopuri decât în calitate de combustibil pentru motor sau combustibil pentru încălzire, dar pentru care operatorul economic nu deține autorizația de utilizator final prevăzută la pct. 60, se datorează accize la nivelul prevăzut pentru motorină. În acest caz, înainte de fiecare livrare a produselor energetice, cumpărătorul are obligația să transmită furnizorului de produse energetice din România o declarație pe propria răspundere, potrivit modelului prevăzut în anexa nr. 22^1 care face parte integrantă din prezentele norme metodologice.

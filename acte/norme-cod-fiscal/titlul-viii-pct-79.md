@@ -24,6 +24,12 @@ b) fie prin adăugarea în cantitatea de alcool ce urmează a fi denaturată a u
 
 (7) Responsabilitatea respectării procedurii de denaturare și a omogenizării substanțelor prevăzute la pct. 78 alin. (2) și (3) în masa de produs finit realizat în antrepozitul fiscal, revine antrepozitarului autorizat. În cazul achizițiilor intracomunitare și al importurilor de alcool denaturat, responsabilitatea privind omogenizarea substanțelor prevăzute la pct. 78 alin. (2) și (3) în masa de alcool denaturat revine persoanei care efectuează achiziția intracomunitară sau importul, respectiv, antrepozitarul autorizat, destinatarul înregistrat sau importatorul autorizat, după caz.
 
-(8) Este interzisă livrarea în vrac a alcoolului etilic denaturat de la un antrepozit fiscal de producție alcool etilic - materie primă - către operatorii economici care nu dețin autorizație de utilizatori finali. Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul produsului în stare vărsată, potrivit pct. 12 alin. (1).
+(8) Antrepozitele fiscale de producție alcool etilic - materie primă pot elibera pentru consum alcool etilic denaturat în vrac numai către operatorii economici care îl utilizează într-un scop scutit potrivit art. 397 din Codul fiscal, respectiv:
+
+a) în baza autorizației de utilizator final, în cazul operatorilor economici care achiziționează produsul în regim de scutire directă, sau
+
+b) în baza declarației pe propria răspundere întocmită potrivit modelului prevăzut în anexa nr. 22 care face parte integrantă din prezentele norme metodologice, în cazul operatorilor economici care achiziționează produsul în regim de scutire indirectă de la plata accizelor potrivit pct. 90 alin. (1).
+
+Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul produsului în stare vărsată, potrivit pct. 12 alin. (1).
 
 (9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul de însoțire prevăzut la art. 416 din Codul fiscal.

@@ -20,6 +20,8 @@ a) cererea de restituire, potrivit modelului prevăzut în anexa nr. 27 care fac
 
 b) un centralizator în care vor fi enumerate bonurile fiscale și cantitățile de carburanți achiziționate în luna pentru care se face solicitarea, la care atașează bonurile fiscale certificate în mod corespunzător de vânzător.
 
+Nedepunerea în termen a documentelor prevăzute la lit. a) și b) nu conduce la pierderea dreptului de restituire, cu condiția ca acestea să fie depuse în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
+
 (6) După verificarea concordanței dintre informațiile din cererea de restituire și datele cuprinse în bonurile fiscale, compartimentul de specialitate din cadrul autorității fiscale teritoriale care deservește beneficiarul determină suma de restituit reprezentând accize.
 
 (7) Restituirea accizelor se efectuează în termen de 45 de zile de la data depunerii documentației complete.

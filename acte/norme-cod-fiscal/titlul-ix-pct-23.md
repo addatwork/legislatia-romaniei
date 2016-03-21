@@ -14,4 +14,6 @@ cale: ["Titlul IX", "Capitolul II", "Secțiunea a 2-a"]
 
 (4) Prevederile art. 456 alin. (1) lit. m) din Codul fiscal se aplică pentru toate clădirile Academiei Române și ale fundațiilor proprii înființate de Academia Română, în calitate de fondator unic, inclusiv în cazul în care acestea sunt folosite de alte entități, cu excepția cazurilor când sunt utilizate activități economice.
 
+(4^1) În aplicarea prevederilor art. 456 alin. (1) lit. p), r), s), t) din Codul fiscal, în cazul clădirilor aflate în coproprietate, scutirea de impozit pe clădiri se acordă corespunzător cotei-părți din dreptul de proprietate asupra clădirii.
+
 (5) În înțelesul art. 456 alin. (1) lit. v) din Codul fiscal, termenul "arhivă" se referă la arhiva notarială, în conformitate cu prevederile Legii notarilor publici și a activității notariale nr. 36/1995, republicată.

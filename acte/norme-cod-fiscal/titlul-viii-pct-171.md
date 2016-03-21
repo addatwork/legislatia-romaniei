@@ -6,11 +6,15 @@ cale: ["Titlul VIII", "Capitolul III", "Secțiunea 1"]
 
 # Punctul 171 din titlul VIII
 
-(1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 20.000 lei următoarele fapte:
+(1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 5.000 lei următoarele fapte:
 
-a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-6), pct. 12 alin. (14), pct. 15 alin. (4) și (5), pct. 16 alin. (3) și (4), pct. 17 alin. (2), pct. 81 alin. (2), pct. 164 alin. (3);
+a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (14), pct. 81 alin. (2), pct. 164 alin. (3);
 
-b) nedepunerea la autoritatea vamală teritorială a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2), pct. 46 alin. (2), pct. 53 alin. (3), pct. 63, pct. 85 alin. (1), pct. 92 alin. (14), (16) și (18), pct. 93 alin. (9) și (11), pct. 97 alin. (1), pct. 102, pct. 110 alin. (1), pct. 139 alin. (17) ori depunerea acestora cu date incomplete.
+b) nerespectarea de către gospodăriile individuale a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
+
+c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
+
+d) nedepunerea la autoritatea vamală teritorială ori depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 63, pct. 85, pct. 92 alin. (14), (16) și (18), pct. 93 alin. (9) și (11), pct. 97 alin. (1), pct. 102, pct. 110 alin. (1), pct. 139 alin. (16);
 
 (2) Următoarele fapte constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni:
 
@@ -36,4 +40,4 @@ a) confiscarea produselor, iar în situația când acestea au fost vândute, con
 
 b) suspendarea activității de producție a produselor accizabile prin sigilarea instalației, pentru situațiile prevăzute la lit. e) și f).
 
-(4) La propunerea organului de control, pentru situațiile prevăzute la alin. (1) lit. b), c), e) și f), autorizațiile de antrepozit fiscal, destinatar înregistrat, expeditor înregistrat sau importator autorizat, după caz, pot fi suspendate de către autoritatea care le-a emis.
+(4) La propunerea organului de control, pentru situațiile prevăzute la alin. (2) lit. b), d), e) și f), autorizațiile de antrepozit fiscal, destinatar înregistrat, expeditor înregistrat sau importator autorizat, după caz, pot fi suspendate de către autoritatea care le-a emis.

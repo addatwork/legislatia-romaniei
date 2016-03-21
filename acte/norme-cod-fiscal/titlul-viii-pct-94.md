@@ -6,19 +6,27 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 # Punctul 94 din titlul VIII
 
-(1) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal se acordă direct, în baza autorizației de utilizator final, dacă:
+(1) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal se acordă direct dacă:
 
-a) energia electrică provine de la operatori economici autorizați de Autoritatea Națională de Reglementare în Domeniul Energiei;
+a) energia electrică provine de la operatori economici autorizați de Autoritatea Națională de Reglementare în Domeniul Energiei (ANRE);
 
-b) produsele energetice, altele decât cărbunele și cocsul prevăzut la art. 355 alin. (3) lit. h) din Codul fiscal, ori gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal, sunt aprovizionate direct de la un antrepozit fiscal, de la un destinatar înregistrat, de la un importator sau provin din achiziții intracomunitare proprii ori din operațiuni proprii de import;
+b) produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal sunt aprovizionate direct de la un antrepozit fiscal, de la un destinatar înregistrat, de la un importator, sau provin din achiziții intracomunitare proprii ori din operațiuni proprii de import;
 
-c) cărbunele și cocsul prevăzut la art. 355 alin. (3) lit. h) din Codul fiscal provin de la operatorii economici prevăzuți la pct. 16 alin. (1);
+c) cărbunele și cocsul de la art. 355 alin. (3) lit. h) din Codul fiscal provin de la operatorii economici prevăzuți la pct. 16 alin. (1);
 
 d) gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal provine de la un distribuitor autorizat sau redistribuitor autorizat, în sensul prevăzut la pct. 15 alin. (1).
 
 (2) În vederea aplicării scutirii directe conform pct. 95, beneficiarii scutirilor de la plata accizelor prevăzute la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal solicită autorității vamale teritoriale în raza căreia își au sediul eliberarea de autorizații de utilizator final.
 
-(3) Energia electrică prevăzută la art. 358 din Codul fiscal și gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal nu intră sub incidența prevederilor alin. (2). În acest caz beneficiarii scutirilor de la plata accizelor prevăzute la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal notifică autoritatea vamală teritorială.
+(3) Nu intră sub incidența prevederilor alin. (2):
+
+a) energia electrică prevăzută la art. 358 din Codul fiscal;
+
+b) gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal, și
+
+c) produsele energetice prevăzute la art. 355 alin. (1) altele decât cele de la art. 355 alin. (2) din Codul fiscal, cu excepția cărbunelui și cocsului de la art. 355 alin. (3) lit. h) din Codul fiscal.
+
+În acest caz beneficiarii scutirilor de la plata accizelor prevăzute la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal notifică autoritatea vamală teritorială. Modelul notificării este cel prevăzut în anexa nr. 23 care face parte integrantă din prezentele norme metodologice.
 
 (4) Beneficiază de scutirea directă de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal și operatorii economici care utilizează produse energetice provenite din achiziții intracomunitare proprii sau din operațiuni proprii de import. Scutirea directă de acordă direct în baza autorizației de utilizator final.
 

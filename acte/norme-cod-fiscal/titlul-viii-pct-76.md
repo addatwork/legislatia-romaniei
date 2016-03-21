@@ -30,6 +30,8 @@ c) dovada plății accizelor în vamă;
 
 d) copia certificatului de scutire, aferent fiecărei operațiuni.
 
+Nedepunerea în termen a documentelor prevăzute la lit. a)-d) nu conduce la pierderea dreptului de restituire, cu condiția ca acestea să fie depuse în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
+
 (9) Modelul cererii de restituire a accizei este prevăzut în anexa nr. 27.
 
 (10) Autoritatea fiscală teritorială analizează documentația depusă de importator și va decide asupra dreptului de restituire a accizelor prin întocmirea unui proces-verbal în care se înscriu cuantumul sumelor reprezentând accize aprobate la restituire, pentru care se emite și o decizie de admitere, sau după caz, motivele de fapt și de drept, în cazul respingerii totale sau parțiale a cererii de restituire.

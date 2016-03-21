@@ -40,4 +40,4 @@ b) la nivelul prevăzut pentru motorină, în cazul în care pentru respectivul 
 
 (7) În toate situațiile în care distrugerea sau pierderea produselor accizabile nu se admite ca neimpozabilă, accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală teritorială și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală teritorială stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
 
-(8) În toate situațiile în care se constată faptic diferențe în plus față de stocurile scriptice de produse accizabile înscrise în contabilitatea antrepozitului fiscal, respectivele plusuri se înregistrează în contabilitate.
+(8) Abrogat.

@@ -6,7 +6,7 @@ cale: ["Titlul VII", "Capitolul VI", "Secțiunea a 4-a"]
 
 # Punctul 28 din titlul VII
 
-(1) Faptul generator în cazul unei livrări intracomunitare de bunuri și faptul generator în cazul unei achiziții intracomunitare de bunuri intervin în același moment, respectiv în momentul livrării de bunuri.
+(1) Faptul generator în cazul unei livrări intracomunitare de bunuri și faptul generator în cazul unei achiziții intracomunitare de bunuri intervin în același moment, respectiv în momentul livrării de bunuri. În situația medicamentelor care fac obiectul contractelor cost-volum-rezultat, transportate din alt stat membru în România, persoana impozabilă care primește medicamentele nu realizează o achiziție intracomunitară de bunuri taxabilă în România, beneficiarul realizând o achiziție intracomunitară taxabilă numai la data transferului dreptului de proprietate asupra medicamentelor conform prevederilor pct. 24 alin. (2). Prin excepție, beneficiarul achiziției intracomunitare poate opta pentru aplicarea prevederilor art. 282 din Codul fiscal în ce privește faptul generator și exigibilitatea taxei pentru achiziția intracomunitară a medicamentelor în România, chiar dacă pentru livrările ulterioare în România aplică prevederile pct. 24 alin. (2).
 
 (2) Dacă furnizorul optează pentru emiterea facturii anterior faptului generator de taxă pentru livrarea intracomunitară de bunuri efectuată în condițiile art. 294 alin. (2) din Codul fiscal, inclusiv în cazul încasării de avansuri, exigibilitatea taxei aferente achiziției intracomunitare la beneficiar intervine la data emiterii facturii, conform art. 284 alin. (2) din Codul fiscal.
 

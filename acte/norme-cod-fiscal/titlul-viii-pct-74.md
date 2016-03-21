@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 # Punctul 74 din titlul VIII
 
-(1) Scutirile de la plata accizelor prevăzute la art. 395 alin. (1) din Codul fiscal se acordă direct pe baza certificatului de scutire prevăzut la alin. (9) dacă beneficiarul achiziționează produsele accizabile de la un antrepozit fiscal sau de la un expeditor înregistrat, denumiți în continuare furnizori, cu excepția situațiilor prevăzute la pct. 75-77.
+(1) Scutirile de la plata accizelor prevăzute la art. 395 alin. (1) din Codul fiscal se acordă direct pe baza certificatului de scutire al cărui model este prevăzut în anexa nr. 28, care face parte integrantă din prezentele norme metodologice, dacă beneficiarul achiziționează produsele accizabile de la un antrepozit fiscal sau de la un expeditor înregistrat, denumiți în continuare furnizori, cu excepția situațiilor prevăzute la pct. 75-77.
 
 (2) Beneficiază de scutire și contractanții forțelor armate aparținând oricărui stat parte la Tratatul Atlanticului de Nord, așa cum sunt definiți în Acordul dintre părțile la tratatul Atlanticului de Nord cu privire la statutul forțelor lor, încheiat la Londra la 19 iunie 1951, precum și Ministerul Apărării Naționale când achiziționează produse accizabile pentru/sau în numele forțelor NATO.
 
@@ -26,7 +26,7 @@ b) exemplarul al doilea însoțește transportul de la furnizor la beneficiar ș
 
 (8) După stabilirea cantităților de produse accizabile, Ministerul Afacerilor Externe sau Ministerul Apărării Naționale, după caz, va transmite autorității vamale teritoriale care deservește beneficiarul o situație centralizatoare cuprinzând cantitățile stabilite pentru fiecare beneficiar. Autoritatea vamală teritorială certifică, pe baza situației centralizatoare, certificatele de scutire pentru fiecare solicitant.
 
-(9) Modelul certificatului de scutire se utilizează și în cazul achizițiilor de produse accizabile în regim de scutire de pe teritoriul României.
+(9) Modelul certificatului de scutire prevăzut în anexa nr. 28 care face parte integrantă din prezentele norme metodologice se utilizează și în cazul achizițiilor de produse accizabile în regim de scutire de la plata accizelor de pe teritoriul României.
 
 (10) În cazul situațiilor în care operațiunile sunt scutite de TVA și se utilizează certificatul de scutire de TVA, acesta asigură și aplicarea scutirii de la plata accizelor.
 

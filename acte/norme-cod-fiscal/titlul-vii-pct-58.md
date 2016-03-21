@@ -6,7 +6,7 @@ cale: ["Titlul VII", "Capitolul IX", "Secțiunea 1"]
 
 # Punctul 58 din titlul VII
 
-(1) În sensul art. 292 alin. (3) din Codul fiscal, orice persoană impozabilă stabilită în România poate opta pentru taxarea operațiunilor scutite prevăzute la art. 292 alin. (2) lit. f) din Codul fiscal în ceea ce privește un bun imobil sau o parte a acestuia.
+(1) În sensul art. 292 alin. (3) din Codul fiscal, orice persoană impozabilă poate opta pentru taxarea operațiunilor scutite prevăzute la art. 292 alin. (2) lit. f) din Codul fiscal în ceea ce privește un bun imobil sau o parte a acestuia.
 
 (2) Opțiunea de taxare prevăzută la alin. (1) nu se va aplica la transferul titlului de proprietate asupra bunurilor imobile de către persoanele care au aplicat regimul de scutire prevăzut la art. 292 alin. (2) lit. e) din Codul fiscal pentru leasingul cu bunuri imobile.
 

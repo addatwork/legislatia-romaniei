@@ -26,7 +26,7 @@ a) pentru fiecare nouă locație proprie în care urmează a se realiza primirea
 
 b) în cazul modificării datelor de identificare ale destinatarului înregistrat, în termen de 30 de zile de la data înregistrării modificării, acesta trebuie să depună pe lângă cerere și actul adițional/hotărârea asociaților, certificatul de înscriere de mențiuni la oficiul registrului comerțului și, după caz, cazierele judiciare ale administratorilor și certificatul de înregistrare la oficiul registrului comerțului;
 
-c) dacă modificările care intervin se referă la tipul și cantitatea produselor accizabile, cererea trebuie depusă cu cel puțin 60 de zile înainte de recepția produselor, fiind însoțită de lista produselor accizabile, indicându-se codul NC, codul de încadrare în nomenclatorul codurilor de produse accizabile, precum și cantitatea medie lunară estimată a fi recepționată pe parcursul unui an.
+c) dacă modificările care intervin se referă la tipul produselor accizabile, cererea se depune cu cel puțin 60 de zile calendaristice înainte de recepția produselor și este însoțită de lista produselor accizabile, indicându-se codul NC, codul de încadrare în nomenclatorul codurilor de produse accizabile, precum și cantitatea de produse accizabile primite în regim suspensiv de accize, estimată la nivelul unui an.
 
 (9) Autoritatea vamală teritorială efectuează verificări și, cu excepția situației prevăzute la pct. 42 alin. (4), transmite documentația autorității fiscale centrale - direcția de specialitate care asigură secretariatul comisiei, împreună cu un referat care cuprinde fie propunerea de aprobare, fie propunerea de respingere a cererii de completare a autorizației de destinatar înregistrat.
 

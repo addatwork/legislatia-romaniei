@@ -8,9 +8,25 @@ cale: ["Titlul IV", "Capitolul III", "Secțiunea 1"]
 
 (1) În sensul art. 76 alin (1) și (2) din Codul fiscal, veniturile brute din salarii sau considerate asimilate salariilor cuprind totalitatea sumelor încasate ca urmare a unei relații contractuale de muncă, raport de serviciu, act de detașare precum și orice sume de natură salarială primite în baza unor statute speciale prevăzute de lege, indiferent de perioada la care se referă, și care sunt realizate din:
 
-a) sume primite pentru munca prestată ca urmare a contractului individual de muncă, a contractului colectiv de muncă, precum și pe baza actului de numire:
+a) sume primite pentru munca prestată ca urmare a contractului individual de muncă, a contractului colectiv de muncă, precum și pe baza actului de numire: (i) salariile de bază;
 
-(i) salariile de bază; (ii) sporurile și adaosurile de orice fel; (iii) indemnizații pentru trecerea temporară în altă muncă, pentru reducerea timpului de muncă, pentru carantină, precum și alte indemnizații de orice fel, altele decât cele menționate la pct. 3 alin. (1), având aceeași natură; (iv) recompensele și premiile de orice fel; (v) sumele reprezentând premiul anual și stimulentele acordate, potrivit legii, personalului din instituțiile publice, cele reprezentând stimulentele acordate salariaților agenților economici; (vi) sumele primite pentru concediul de odihnă, cu excepția sumelor primite de salariat cu titlu de despăgubiri reprezentând contravaloarea cheltuielilor salariatului și familiei sale necesare în vederea revenirii la locul de muncă, precum și eventualele prejudicii suferite de acesta ca urmare a întreruperii concediului de odihnă; (vii) sumele primite în caz de incapacitate temporară de muncă; (viii) valoarea nominală a tichetelor de masă, tichetelor de creșă, voucherelor de vacanță, acordate potrivit legii; (ix) orice alte câștiguri în bani și în natură, primite de la angajatori de către angajați, ca plată a muncii lor; b) indemnizațiile, precum și orice alte drepturi acordate persoanelor din cadrul organelor autorității publice, alese sau numite în funcție, potrivit legii, precum și altora asimilate cu funcțiile de demnitate publică, determinate potrivit sistemului de stabilire a indemnizațiilor pentru persoane care ocupă funcții de demnitate publică;
+(ii) sporurile și adaosurile de orice fel;
+
+(iii) indemnizații pentru trecerea temporară în altă muncă, pentru reducerea timpului de muncă, pentru carantină, precum și alte indemnizații de orice fel, altele decât cele menționate la pct. 3 alin. (1), având aceeași natură;
+
+(iv) recompensele și premiile de orice fel;
+
+(v) sumele reprezentând premiul anual și stimulentele acordate, potrivit legii, personalului din instituțiile publice, cele reprezentând stimulentele acordate salariaților agenților economici;
+
+(vi) sumele primite pentru concediul de odihnă, cu excepția sumelor primite de salariat cu titlu de despăgubiri reprezentând contravaloarea cheltuielilor salariatului și familiei sale necesare în vederea revenirii la locul de muncă, precum și eventualele prejudicii suferite de acesta ca urmare a întreruperii concediului de odihnă;
+
+(vii) sumele primite în caz de incapacitate temporară de muncă;
+
+(viii) valoarea nominală a tichetelor de masă, tichetelor de creșă, voucherelor de vacanță, acordate potrivit legii;
+
+(ix) orice alte câștiguri în bani și în natură, primite de la angajatori de către angajați, ca plată a muncii lor;
+
+b) indemnizațiile, precum și orice alte drepturi acordate persoanelor din cadrul organelor autorității publice, alese sau numite în funcție, potrivit legii, precum și altora asimilate cu funcțiile de demnitate publică, determinate potrivit sistemului de stabilire a indemnizațiilor pentru persoane care ocupă funcții de demnitate publică;
 
 c) drepturile personalului militar în activitate, polițiștilor și funcționarilor publici cu statut special din sistemul administrației penitenciare reprezentând solda lunară/salariul lunar acordat potrivit legii;
 
@@ -40,9 +56,7 @@ o) ajutorul acordat la trecerea în rezervă sau direct în retragere, respectiv
 
 p) indemnizația lunară acordată, potrivit reglementărilor în vigoare, soților sau soțiilor cadrelor militare mutate într-o altă garnizoană, care au fost încadrate în muncă și au întrerupt activitatea datorită mutării împreună cu soții sau soțiile, până la o nouă angajare sau până la prestarea unei activități autorizate aducătoare de venituri, dar nu mai mult de 9 luni de la data mutării cadrului militar;
 
-q) orice alte sume sau avantaje în bani ori în natură.
-
-În categoria persoanelor juridice fără scop patrimonial prevăzute la art. 76 alin. (2) lit. b) se cuprind, cu titlu de exemplu, entități, persoane juridice, care potrivit legilor proprii de organizare și funcționare desfășoară activități nonprofit, cum ar fi: asociații, fundații, partide politice, organizații patronale, organizații sindicale, case de ajutor reciproc, culte religioase.
+q) orice alte sume sau avantaje în bani ori în natură. În categoria persoanelor juridice fără scop patrimonial prevăzute la art. 76 alin. (2) lit. b) se cuprind, cu titlu de exemplu, entități, persoane juridice, care potrivit legilor proprii de organizare și funcționare desfășoară activități nonprofit, cum ar fi: asociații, fundații, partide politice, organizații patronale, organizații sindicale, case de ajutor reciproc, culte religioase.
 
 (2) Avantajele în bani și în natură prevăzute la art. 76 alin. (3) din Codul fiscal sunt considerate a fi orice foloase primite de angajat de la terți sau ca urmare a prevederilor contractului individual de muncă ori a unei relații contractuale între părți, după caz.
 
@@ -62,9 +76,7 @@ f) contravaloarea folosinței unei locuințe în scop personal și a cheltuielil
 
 g) cazarea și masa acordate în unități proprii de tip hotelier;
 
-h) contravaloarea primelor de asigurare suportate de persoana juridică sau de o altă entitate (angajator), pentru angajații proprii, precum și pentru alți beneficiari, cu excepția primelor de asigurare obligatorii potrivit legislației în materie și cele care se încadrează în condițiile prevăzute la art. 76 alin. (4) lit. t) din Codul fiscal.
-
-Tratamentul fiscal al avantajului reprezentând contravaloarea primelor de asigurare este următorul:
+h) contravaloarea primelor de asigurare suportate de persoana juridică sau de o altă entitate (angajator), pentru angajații proprii, precum și pentru alți beneficiari, cu excepția primelor de asigurare obligatorii potrivit legislației în materie și cele care se încadrează în condițiile prevăzute la art. 76 alin. (4) lit. t) din Codul fiscal. Tratamentul fiscal al avantajului reprezentând contravaloarea primelor de asigurare este următorul:
 
 a) pentru beneficiarii care obțin venituri salariale și asimilate salariilor de la suportatorul primelor de asigurare acestea sunt impuse prin cumularea cu veniturile de această natură ale lunii în care sunt plătite primele de asigurare;
 
@@ -86,7 +98,7 @@ c) evaluarea folosinței cu titlu gratuit a altor bunuri decât vehiculul și lo
 
 (6) Evaluarea utilizării în scop personal a bunurilor din patrimoniul afacerii cu folosință mixtă se face astfel:
 
-a) pentru vehicule evaluarea se face conform alin. (5) lit. a), iar avantajul se determină proporțional cu numărul de kilometri parcurși în interes personal din totalul kilometrilor;
+a) pentru vehicule evaluarea se face conform alin. (5) lit. a), iar avantajul se determină proporțional cu numărul de kilometri parcurși în interes personal din totalul kilometrilor. Fac excepție de la evaluare avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cotă de 50% conform prevederilor art. 25 alin. (3) lit. l) din Codul fiscal și pentru care sunt aplicabile prevederile art. 68 alin. (7) lit. k) din Codul fiscal, acestea fiind venituri neimpozabile la nivelul persoanei fizice beneficiare;
 
 b) pentru alte bunuri evaluarea se face conform prevederilor alin. (5) și avantajul se determină proporțional cu numărul de metri pătrați folosiți pentru interes personal sau cu numărul de ore de utilizare în scop personal.
 
@@ -138,9 +150,9 @@ b) contravaloarea echipamentului individual de protecție cu care este dotat fie
 
 c) contravaloarea echipamentului individual de lucru care cuprinde mijloacele primite de un angajat în vederea utilizării lor în timpul procesului muncii pentru a-i proteja îmbrăcămintea și încălțămintea;
 
-d) contravaloarea alimentației de protecție primite în mod gratuit de persoanele fizice care lucrează în locuri de muncă cu condiții grele și vătămătoare;
+d) contravaloarea alimentației de protecție primite în mod gratuit de persoanele fizice care lucrează în condiții de muncă ce impun acest lucru, conform reglementărilor privind securitatea și sănătatea în muncă;
 
-e) contravaloarea materialelor igienico-sanitare primite în mod gratuit de persoanele fizice care își desfășoară activitatea în locuri de muncă al căror specific impune o igienă personală deosebită;
+e) contravaloarea materialelor igienico-sanitare primite în mod gratuit de persoanele fizice, conform reglementărilor privind securitatea și sănătatea în muncă;
 
 f) contravaloarea medicamentelor primite de cadrele militare în activitate, funcționarii publici cu statut special din sistemul administrației penitenciare în activitate, sportivi, personalul navigant și alte categorii de personal, potrivit legii;
 
@@ -166,17 +178,15 @@ c) indemnizațiile de instalare și mutare primite de beneficiarii de astfel de 
 
 (20) Veniturile din salarii obținute de contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal pentru activitatea desfășurată într-un stat cu care România are încheiată convenție de evitare a dublei impuneri și care sunt plătite de către sau în numele unui angajator care este rezident în România sau are sediul permanent în România sunt impozabile în România dacă persoana fizică este prezentă în acel stat pentru o perioadă care nu depășește perioada prevăzută în convenția de evitare a dublei impuneri încheiată de România cu statul în care se desfășoară activitatea și veniturile din salarii nu sunt suportate de un sediu permanent al angajatorului care este rezident în România.
 
-(21) În situația în care contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal care au desfășurat activitatea dependentă în alt stat pentru o perioadă mai mică decât perioada prevăzută în convenția de evitare a dublei impuneri încheiată de România cu statul în care se desfășoară activitatea își prelungesc ulterior perioada de ședere în statul respectiv peste perioada prevăzută de convenție, dreptul de impunere asupra veniturilor din salarii revine statului străin.
-
-După expirarea perioadei prevăzute în convenție, angajatorul care este rezident în România sau are sediul permanent în România nu mai calculează, nu mai reține și nu mai virează impozitul pe venitul din salarii. Contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal datorează în statul străin impozit din prima zi pentru veniturile realizate ca urmare a desfășurării activității în acel stat.
+(21) În situația în care contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal care au desfășurat activitatea dependentă în alt stat pentru o perioadă mai mică decât perioada prevăzută în convenția de evitare a dublei impuneri încheiată de România cu statul în care se desfășoară activitatea își prelungesc ulterior perioada de ședere în statul respectiv peste perioada prevăzută de convenție, dreptul de impunere asupra veniturilor din salarii revine statului străin. După expirarea perioadei prevăzute în convenție, angajatorul care este rezident în România sau are sediul permanent în România nu mai calculează, nu mai reține și nu mai virează impozitul pe venitul din salarii. Contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal datorează în statul străin impozit din prima zi pentru veniturile realizate ca urmare a desfășurării activității în acel stat.
 
 (22) Pentru veniturile din salarii obținute de contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal pentru activitatea desfășurată într-un stat cu care România are încheiată convenție de evitare a dublei impuneri și care sunt plătite de către sau în numele unui angajator care este rezident în România sau are sediul permanent în România, dreptul de impunere revine statului străin dacă persoana fizică este prezentă în acel stat pentru o perioadă care depășește perioada prevăzută în convenția de evitare a dublei impuneri încheiată de România cu statul în care se desfășoară activitatea. În această situație, angajatorul care este rezident în România sau are sediul permanent în România și care efectuează plata veniturilor din salarii către contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal nu are obligația calculării, reținerii și virării impozitului pe venitul din salarii, întrucât dreptul de impunere revine statului străin în care persoana fizică își desfășoară activitatea.
 
 (23) În situația în care contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal urmează să desfășoare activitatea dependentă în alt stat într-o perioadă mai mare decât perioada prevăzută în convenția de evitare a dublei impuneri încheiată de România cu statul în care se desfășoară activitatea, dar detașarea acestora încetează înainte de perioada prevăzută în convenție, dreptul de impunere a veniturilor din salarii revine statului român, astfel:
 
-a) în situația în care persoana fizică își continuă relația contractuală generatoare de venituri din salarii cu angajatorul, veniturile aferente perioadelor anterioare pentru care nu s-a calculat, nu s-a reținut și nu s-a virat impozitul pe salarii se impun separat față de drepturile lunii curente, prin aplicarea cotei de impozit asupra bazei de calcul determinate separat pentru fiecare lună. Impozitul astfel calculat se reține de către angajator din veniturile din salarii începând cu luna încetării detașării și până la lichidarea impozitului. Impozitul se recuperează într-o perioadă cel mult egală cu perioada în care persoana fizică a fost detașată în străinătate.
+a) în situația în care persoana fizică își continuă relația contractuală generatoare de venituri din salarii cu angajatorul, veniturile aferente perioadelor anterioare pentru care nu s-a calculat, nu s-a reținut și nu s-a virat impozitul pe salarii se impun separat față de drepturile lunii curente, prin aplicarea cotei de impozit asupra bazei de calcul determinate separat pentru fiecare lună. Impozitul astfel calculat se reține de către angajator din veniturile din salarii începând cu luna încetării detașării și până la lichidarea impozitului. Impozitul se recuperează într-o perioadă cel mult egală cu perioada în care persoana fizică a fost detașată în străinătate. Angajatorul, la solicitarea autorității fiscale, prezintă documente care atestă încetarea detașării, respectiv documentul/documente care atestă data sosirii în România a persoanei detașate;
 
-Angajatorul, la solicitarea autorității fiscale, prezintă documente care atestă încetarea detașării, respectiv documentul/documente care atestă data sosirii în România a persoanei detașate; b) în situația în care persoana fizică nu mai are relații contractuale generatoare de venituri din salarii cu angajatorul și acesta din urmă nu poate efectua reținerea diferențelor de impozit, regularizarea impozitului datorat de persoana fizică se realizează de către organul fiscal competent pe baza declarației privind veniturile realizate din străinătate.
+b) în situația în care persoana fizică nu mai are relații contractuale generatoare de venituri din salarii cu angajatorul și acesta din urmă nu poate efectua reținerea diferențelor de impozit, regularizarea impozitului datorat de persoana fizică se realizează de către organul fiscal competent pe baza declarației privind veniturile realizate din străinătate.
 
 (24) Pentru veniturile din salarii obținute de contribuabilii prevăzuți la art. 59 alin. (1) lit. a) și alin. (2) din Codul fiscal pentru activitatea desfășurată într-un stat cu care România are încheiată convenție de evitare a dublei impuneri și care sunt plătite de către sau în numele unui angajator care este rezident în România prin sediul său permanent stabilit în statul în care persoana fizică își desfășoară activitatea și salariul este suportat de către acest sediu permanent, dreptul de impunere revine statului străin indiferent de perioada de desfășurare a activității în străinătate.
 

@@ -6,17 +6,27 @@ cale: ["Titlul IX", "Capitolul XI", "Secțiunea a 2-a"]
 
 # Punctul 171 din titlul IX
 
-(1) În aplicarea art. 495 din Codul fiscal, pentru stabilirea impozitelor și taxelor locale pentru anul fiscal 2016 se stabilesc următoarele:
+(1) În aplicarea art. 495 din Codul fiscal, pentru stabilirea impozitelor și taxelor locale pentru anul fiscal 2016, se stabilesc următoarele reguli:
 
-a) persoanele fizice care au în proprietate clădiri nerezidențiale sau clădiri cu destinație mixtă au obligația să depună declarații până la 31 martie. Depun declarații, în cazul clădirilor cu destinație mixtă, persoanele fizice care au înregistrat un sediu social, persoanele fizice care desfășoară activități independente și care au declarat sediul la adresa de domiciliu, inclusiv cele care nu își deduc cheltuielile cu utilitățile înregistrate în desfășurarea activității economice;
+a) persoanele fizice care au în proprietate clădiri nerezidențiale sau clădiri cu destinație mixtă au obligația să depună declarații până la 31 martie 2016. Depun declarații și persoanele fizice care au în proprietate clădiri cu destinație mixtă la adresa cărora nu se desfășoară nicio activitate economică;
 
-b) declarațiile vor fi însoțite, după caz, de:
+b) declarațiile depuse de persoanele menționate la lit. a) vor fi însoțite de unul dintre următoarele documente: (i) raportul de evaluare întocmit de un evaluator autorizat, în conformitate cu standardele de evaluare a bunurilor aflate în vigoare la data evaluării, care reflectă valoarea clădirii ulterioară datei de 1 ianuarie 2011;
 
-(i) raportul de evaluare întocmit de un evaluator autorizat, în conformitate cu standardele de evaluare a bunurilor aflate în vigoare la data evaluării, care reflectă valoarea clădirii la data de 31 decembrie a anului anterior anului de referință; (ii) procesul-verbal de recepție finală, din care reiese valoarea clădirii, în cazul unei clădiri finalizate în ultimii 5 ani; (iii) actul de dobândire a dreptului de proprietate asupra unei clădiri, în ultimii 5 ani, din care reiese valoarea clădirii; în cazul în care valoarea clădirii nu se evidențiază distinct, impozitul pe clădiri se va stabili la valoarea totală din actul respectiv; c) persoanele juridice care au în proprietate clădiri nerezidențiale pot depune până la primul termen de plată rapoarte de evaluare întocmite de un evaluator autorizat, în conformitate cu standardele de evaluare a bunurilor aflate în vigoare la data evaluării;
+(ii) procesul-verbal de recepție finală, din care reiese valoarea clădirii, în cazul unei clădiri finalizate în ultimii 5 ani;
 
-d) persoanele fizice care dețin în proprietate clădiri cu destinație nerezidențială și care nu depun niciunul dintre documentele menționate la lit. a), cota care se aplică impozitului pe clădiri este cea prevăzută la art. 458 alin. (4) din Codul fiscal;
+(iii) actul de dobândire a dreptului de proprietate asupra unei clădiri, în ultimii 5 ani, din care reiese valoarea clădirii; în cazul în care valoarea clădirii nu se evidențiază distinct, impozitul pe clădiri se va stabili la valoarea totală din actul respectiv;
 
-e) persoanele juridice care dețin în proprietate clădiri au obligația de a depune până la 31 martie declarațiile fiscale în care se menționează destinația clădirii.
+c) nu se depun documentele prevăzute la lit. b) în cazul clădirilor cu destinație mixtă: (i) dacă la adresa clădirii nu se desfășoară nicio activitate economică;
+
+(ii) dacă la adresa clădirii se desfășoară activitate economică, suprafețele folosite în scop rezidențial și cele folosite în scop nerezidențial nu pot fi evidențiate distinct și cheltuielile cu utilitățile nu sunt înregistrate în sarcina persoanei care desfășoară activitatea economică;
+
+d) persoanele juridice care dețin în proprietate clădiri au obligația să depună declarații, până la 31 martie 2016, în care se menționează destinația clădirii, la care pot anexa unul din următoarele documente: (i) raportul de evaluare întocmit de un evaluator autorizat, în conformitate cu standardele de evaluare a bunurilor aflate în vigoare la data evaluării, care reflectă valoarea clădirii la data de 31 decembrie 2015;
+
+(ii) procesul-verbal de recepție finală, din care reiese valoarea clădirii, în cazul unei clădiri finalizate în ultimii 3 ani;
+
+(iii) actul de dobândire a dreptului de proprietate asupra unei clădiri, în ultimii 3 ani, din care reiese valoarea clădirii; în cazul în care valoarea clădirii nu se evidențiază distinct, impozitul pe clădiri se va stabili la valoarea totală din actul respectiv;
+
+e) în cazul în care persoanele juridice nu depun declarația menționată la lit. d), se aplică prevederile art. 493 din Codul fiscal, iar clădirile vor fi considerate că au destinație nerezidențială, valoarea impozabilă a acestora fiind ultima valoare impozabilă înregistrată în evidențele organului fiscal.
 
 (2) Formularele tipizate pentru activitatea de administrare a impozitelor și taxelor locale, aflate în stocul autorităților administrației publice locale până la data de 31 decembrie 2015, se vor utiliza până la epuizarea acestora.
 

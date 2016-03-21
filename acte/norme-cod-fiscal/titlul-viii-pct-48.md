@@ -16,4 +16,4 @@ a) declarația pe propria răspundere cu privire la birourile vamale de intrare 
 
 b) lista produselor accizabile ce urmează a fi importate, codul NC, codul din Nomenclatorul codurilor de produse accizabile și cantitatea estimată a fi expediată pe parcursul unui an;
 
-c) declarație privind forma de constituire a garanției pentru plata accizelor.
+c) Abrogat.

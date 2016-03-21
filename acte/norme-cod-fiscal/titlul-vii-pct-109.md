@@ -24,9 +24,31 @@ c) deșeurile de echipamente electrice și electronice prevăzute de Ordonanța 
 
 (6) În sensul art. 331 alin. (2) lit. a) pct. 4 din Codul fiscal, taxarea inversă se aplică doar pentru lingourile obținute exclusiv din bunurile prevăzute la art. 331 alin. (2) lit. a) pct. 1 și 2 din Codul fiscal, la care nu au fost adăugate alte elemente decât cele de aliere.
 
-(7) Codurile NC aferente cerealelor, plantelor tehnice, semințelor oleaginoase și sfeclei de zahăr, prevăzute la art. 331 alin. (2) lit. c), sunt următoarele:
+(7) Codurile NC aferente cerealelor, plantelor tehnice, semințelor oleaginoase și sfeclei de zahăr, prevăzute la art. 331 alin. (2) lit. c), sunt următoarele: COD NC PRODUS
 
-COD NC PRODUS 1001 Grâu și meslin 1002 Secară 1003 Orz 1004 Ovăz 1005 Porumb 10086000 Triticale 1201 Boabe de soia, chiar sfărâmate 120400 Semințe de in, chiar sfărâmate 1205 Semințe de rapiță sau de rapiță sălbatică, chiar sfărâmate 120600 Semințe de floarea-soarelui, chiar sfărâmate 121291 Sfeclă de zahăr (8) În sensul art. 331 alin. (2) lit. d) din Codul fiscal, prin alte unități care pot fi utilizate de operatori în conformitate cu Directiva 2003/87/CE se înțelege unitățile prevăzute la art. 3 lit. (m) și (n) din Directiva 2003/87/CE, cu modificările ulterioare.
+1001 Grâu și meslin
+
+1002 Secară
+
+1003 Orz
+
+1004 Ovăz
+
+1005 Porumb
+
+10086000 Triticale
+
+1201 Boabe de soia, chiar sfărâmate
+
+120400 Semințe de in, chiar sfărâmate
+
+1205 Semințe de rapiță sau de rapiță sălbatică, chiar sfărâmate
+
+120600 Semințe de floarea-soarelui, chiar sfărâmate
+
+121291 Sfeclă de zahăr
+
+(8) În sensul art. 331 alin. (2) lit. d) din Codul fiscal, prin alte unități care pot fi utilizate de operatori în conformitate cu Directiva 2003/87/CE se înțelege unitățile prevăzute la art. 3 lit. (m) și (n) din Directiva 2003/87/CE, cu modificările ulterioare.
 
 (9) În aplicarea prevederilor art. 331 alin. (2) lit. i) din Codul fiscal, telefoanele mobile, și anume dispozitivele fabricate sau adaptate pentru utilizarea în conexiune cu o rețea autorizată și care funcționează pe anumite frecvențe, fie că au sau nu vreo altă utilizare, sunt cele încadrate la codul NC 8517 12 00, dar și alte dispozitive multifuncționale care în funcție de caracteristicile tehnice se clasifică la alte coduri NC care le conferă caracterul esențial, dar cu care pot fi prestate servicii de telecomunicații sub forma transmiterii vocii printr-o rețea de telefonie mobilă. În categoria telefoanelor mobile se includ, de exemplu, telefoane mobile care sunt utilizate în orice rețea de telefonie mobilă fără fir, celulară sau prin satelit, dispozitivele de achiziție de date mobile cu capacitatea de a fi utilizate în orice rețea de telefonie mobilă fără fir.
 
@@ -34,30 +56,56 @@ COD NC PRODUS 1001 Grâu și meslin 1002 Secară 1003 Orz 1004 Ovăz 1005 Porumb
 
 (11) Taxarea inversă se aplică potrivit art. 331 alin. (2) lit. i) din Codul fiscal și pentru telefoanele mobile livrate cu accesorii, cum ar fi încărcătorul, bateria sau kitul hands-free, ca un singur pachet, la un preț total, dar nu se aplică pentru accesoriile telefoanelor mobile care sunt livrate separat de acestea.
 
-(12) Circuitele integrate prevăzute la art. 331 alin. (2) lit. j) din Codul fiscal reprezintă, în principiu, un ansamblu de elemente active și pasive, cum ar fi tranzistoare, diode, rezistoare, condensatoare, interconectate electric pe suprafața materialului semiconductor.
+(12) În sensul art. 331 alin. (2) lit. j) din Codul fiscal, prin dispozitive cu circuite integrate se înțelege bunurile care se încadrează la codul NC 8542.
 
-(13) În categoria dispozitivelor cu circuite integrate prevăzute la art. 331 alin. (2) lit. j) din Codul fiscal se includ, în special, circuitele electronice integrate monolitice și hibride, precum: unități centrale de procesare, microprocesoare, microcontrolere.
+(13) Abrogat.
 
-(14) În categoria dispozitivelor cu circuite integrate prevăzute la art. 331 alin. (2) lit. j) din Codul fiscal nu se includ bunurile în care sunt încorporate sau instalate circuite integrate, precum servere pentru computer, laptopuri, unități pentru desktop, tablete, carduri de memorie cu circuite integrate și altele asemenea, neavând relevanță dacă livrarea bunurilor respective are loc înainte de integrarea lor în produse destinate utilizatorului final, precum și dispozitive precum antene, filtre electronice, inductanțe, respectiv componente electrice cu valoare de inductanță fixă sau reglabilă, condensatori, senzori.
+(14) Abrogat.
 
-(15) Pentru furnizarea de dispozitive cu circuite integrate se aplică taxarea inversă conform art. 331 alin. (2) lit. j) din Codul fiscal dacă la data livrării acestea nu sunt încă integrate în produse destinate utilizatorului final și sunt vândute separat, nu ca și părți ale unor bunuri care le încorporează.
+(15) Pentru furnizarea de dispozitive cu circuite integrate se aplică taxarea inversă conform art. 331 alin. (2) lit. j) din Codul fiscal dacă la data livrării acestea nu sunt încă integrate în produse destinate utilizatorului final și sunt vândute separat, nu ca și părți ale unor bunuri care le încorporează. Exemplu: O societate A cu sediul în București, producătoare de dispozitive cu circuite integrate, vinde microprocesoare în valoare de 55.000 lei unei societăți B, cu sediul în Brașov. Bunurile se transportă din București la sediul lui B din Brașov și sunt vândute fără a fi încorporate de A în produsele lui B. O parte din microprocesoarele achiziționate de la A sunt încorporate de B în computere, iar o altă parte a acestora sunt revândute de B către utilizatori finali. B revinde o parte din microprocesoarele neîncorporate în calculatoare către societatea C, la un preț total de 35.000 lei și le transportă la sediul beneficiarului din Sibiu. De asemenea, B livrează computerele în care a încorporat microprocesoarele achiziționate de la A către societatea D la un preț total de 48.000 lei și le expediază la sediul acesteia din Craiova. Toate societățile sunt înregistrate în scopuri de TVA conform art. 316 din Codul fiscal. Pentru livrarea microprocesoarelor de la A la B se aplică taxarea inversă, obligația plății TVA revenind societății B, nefiind relevantă destinația ulterioară a procesoarelor. Pentru livrarea ulterioară a microprocesoarelor de la B la C, la prețul de 35.000 lei, se aplică de asemenea taxarea inversă, nefiind nici în acest caz relevantă utilizarea viitoare a procesoarelor de către C. Pentru livrarea de la B la D a calculatoarelor cu microprocesoare încorporate se aplică regimul normal de taxare, persoana obligată la plata taxei fiind B, întrucât livrarea are ca obiect calculatoare și nu microprocesoare.
 
-Exemplu: O societate A cu sediul în București, producătoare de circuite integrate, vinde microprocesoare în valoare de 55.000 lei unei societăți B, cu sediul în Brașov. Bunurile se transportă din București la sediul lui B din Brașov și sunt vândute fără a fi încorporate de A în produsele lui B. O parte din procesoarele achiziționate de la A sunt încorporate de B în computere, iar o altă parte a acestora sunt revândute de B către utilizatori finali. B revinde o parte din procesoarele neîncorporate în calculatoare către societatea C, la un preț total de 35.000 lei, și le transportă la sediul beneficiarului din Sibiu. De asemenea, B livrează computerele în care a încorporat procesoarele achiziționate de la A, către societatea D, la un preț total de 48.000 lei și le expediază la sediul acesteia din Craiova. Toate societățile sunt înregistrate în scopuri de TVA conform art. 316 din Codul fiscal. Pentru livrarea procesoarelor de la A la B se aplică taxarea inversă, obligația plății TVA revenind societății A, nefiind relevantă destinația ulterioară a procesoarelor. Pentru livrarea ulterioară a procesoarelor de la B la C, la prețul de 35.000 lei, se aplică de asemenea taxarea inversă, nefiind nici în acest caz relevantă utilizarea viitoare a procesoarelor de către C. Pentru livrarea de la B la D a calculatoarelor cu procesoare încorporate, se aplică regimul normal de taxare, persoana obligată la plata taxei fiind B, întrucât livrarea are ca obiect calculatoare, și nu procesoare. (16) În aplicarea prevederilor art. 331 alin. (2) lit. j) din Codul fiscal:
+(16) În aplicarea prevederilor art. 331 alin. (2) lit. j) din Codul fiscal:
 
 a) Consolele de jocuri sunt cele cuprinse la codul NC 95045000. Acestea reprezintă, în principiu, computere sau dispozitive similare computerelor care au ca destinație principală utilizarea acestora pentru jocurile video, dar care pot oferi, în plus, și alte funcții precum DVD-uri video, CD-uri audio, discuri Blu-ray.
 
 b) Tabletele PC și laptopurile sunt cele cuprinse la codul NC 8471 30 00. Tabletele PC sunt, în principiu, computere portabile, plate, acoperite în întregime de un ecran tactil, iar laptopurile sunt dispozitive portabile de procesare automată a datelor, formate cel puțin dintr-o unitate centrală de procesare și un monitor.
 
-(17) Pentru soluționarea situațiilor tranzitorii care pot apărea ca urmare a eliminării sau a includerii unor operațiuni din/în categoria celor pentru care se aplică taxarea inversă în cadrul art. 331 din Codul fiscal, se aplică prevederile art. 280 alin. (7) din Codul fiscal, respectiv se aplică regimul în vigoare la data exigibilității de taxă. În situația în care faptul generator de taxă, conform art. 281 alin. (6) din Codul fiscal, intervine până la data de 1 ianuarie 2016 inclusiv, nu se aplică taxare inversă dacă factura este emisă după data de 1 ianuarie 2016 sau dacă prețul se plătește în rate și după această dată. Pentru facturile emise până la data de 31 decembrie 2015, pentru care faptul generator intervine după data de 1 ianuarie 2016, taxarea inversă se aplică numai pentru diferența pentru care taxa este exigibilă după 1 ianuarie 2016.
-
-Exemplul nr. 1: O persoană impozabilă înregistrată în scopuri de TVA a emis facturi parțiale și/sau de avansuri în valoare de 100.000 lei plus TVA 24.000 lei, în cursul anului 2015, pentru livrarea de telefoane mobile către un beneficiar înregistrat în scopuri de TVA. Faptul generator de taxă, respectiv livrarea telefoanelor mobile, are loc după data de 1 ianuarie 2016, iar valoarea totală a livrării este de 500.000 lei (exclusiv TVA). Regularizarea facturilor parțiale și/sau de avansuri emise în anul 2015, care se efectuează în perioada fiscală în care are loc livrarea, se realizează astfel în factura emisă de furnizor:
+(17) Pentru soluționarea situațiilor tranzitorii care pot apărea ca urmare a eliminării sau a includerii unor operațiuni din/în categoria celor pentru care se aplică taxarea inversă în cadrul art. 331 din Codul fiscal, se aplică prevederile art. 280 alin. (7) din Codul fiscal, respectiv se aplică regimul în vigoare la data exigibilității de taxă. În situația în care faptul generator de taxă, conform art. 281 alin. (6) din Codul fiscal, intervine până la data de 1 ianuarie 2016 inclusiv, nu se aplică taxare inversă dacă factura este emisă după data de 1 ianuarie 2016 sau dacă prețul se plătește în rate și după această dată. Pentru facturile emise până la data de 31 decembrie 2015, pentru care faptul generator intervine după data de 1 ianuarie 2016, taxarea inversă se aplică numai pentru diferența pentru care taxa este exigibilă după 1 ianuarie 2016. Exemplul nr. 1: O persoană impozabilă înregistrată în scopuri de TVA a emis facturi parțiale și/sau de avansuri în valoare de 100.000 lei plus TVA 24.000 lei, în cursul anului 2015, pentru livrarea de telefoane mobile către un beneficiar înregistrat în scopuri de TVA. Faptul generator de taxă, respectiv livrarea telefoanelor mobile, are loc după data de 1 ianuarie 2016, iar valoarea totală a livrării este de 500.000 lei (exclusiv TVA). Regularizarea facturilor parțiale și/sau de avansuri emise în anul 2015, care se efectuează în perioada fiscală în care are loc livrarea, se realizează astfel în factura emisă de furnizor:
 
 - 100.000 -24.000 lei (TVA) +100.000 +20.000 lei (TVA, datorită modificării de cotă) +400.000 -"taxare inversă" Beneficiarul va calcula taxa datorată: 400.000 lei x 20% = 80.000 lei pe care o va înscrie în jurnalul pentru cumpărări și în decontul de taxă ca taxă colectată și taxă deductibilă. Exemplul nr. 2: în exemplul nr. 1, în ipoteza în care s-ar fi facturat întreaga valoare a livrării în cursul anului 2015, respectiv 500.000 lei plus 120.000 lei TVA, iar livrarea are loc după 1 ianuarie 2016, nu se mai aplică taxare inversă, deoarece se aplică regimul în vigoare la data exigibilității taxei, dar se aplică cota în vigoare la data livrării. Astfel, dacă livrarea are loc în luna februarie 2016, se va emite factura de regularizare pentru aplicarea cotei de TVA de 20%:
 
 - -500.000 -120.000 (TVA) - +500.000 +100.000 (TVA) Exemplul nr. 3: În cursul anului 2015 o persoana impozabilă contractează construirea și achiziționarea unei clădiri cu o societate imobiliară care deține și titlul de proprietate asupra respectivei clădiri care urmează să fie construită. Valoarea clădirii stabilită prin contract este de 10 milioane lei. Furnizorul a emis facturi parțiale în sumă de 8 milioane lei în anul 2015 și TVA aferentă 1.920.000 lei. Faptul generator de taxă conform art. 281 alin. (6) din Codul fiscal intervine în martie 2016. La emiterea facturii pentru întreaga valoare a clădirii se vor regulariza facturile parțiale emise în anul 2015, astfel:
 
-- storno facturi parțiale nr. ..../2015 - 8 milioane lei, cu semnul minus -1.920.000 lei (TVA); - valoarea clădirii: 10 milioane lei, din care:
+– storno facturi parțiale nr. ..../2015 - 8 milioane lei, cu semnul minus -1.920.000 lei (TVA);
 
-- regularizare facturi parțiale 2015: 8 milioane lei (cu semnul plus) +1.620.000 (TVA recalculată la cota de 20% de la data faptului generator); - diferența 2016: 2 milioane - taxare inversă. Exemplul nr. 4: O mică întreprindere încasează în anul 2015 suma de 50.000 lei pentru livrarea unui teren construibil, aplicând regimul special de scutire prevăzut de art. 310 din Codul fiscal. Începând cu data de 1 decembrie 2015, mica întreprindere devine persoană impozabilă înregistrată în scopuri de TVA conform art. 316 din Codul fiscal. Livrarea terenului are loc în luna februarie 2016. Valoarea totală a terenului construibil este de 150.0000 lei. Persoana impozabilă în cauză are obligația să efectueze următoarele regularizări la data livrării terenului:
+– valoarea clădirii: 10 milioane lei, din care:
 
-- storno factură parțială nr. ..../2015 - 50.000 lei, cu semnul minus - scutit TVA; - regularizarea facturii parțiale din 2015 în februarie 2016: 50.000 lei (cu semnul plus) + 10.000 (TVA calculată la cota de 20% de la data faptului generator, dar fără aplicarea taxării inverse - art. 280 alin. (7) din Codul fiscal); - diferența exigibilă 2016: 100.000 lei - taxare inversă. Exemplul nr. 5: Persoana impozabilă A vinde persoanei impozabile B o clădire în luna decembrie a anului 2015, când are loc și faptul generator de taxă conform art. 281 alin. (6) din Codul fiscal. Valoarea clădirii este de 20 milioane lei și TVA de 4.800.000 lei aferentă vor fi plătite de cumpărător în rate lunare egale timp de 8 ani. Ambele persoane sunt înregistrate normal în scopuri de TVA conform art. 316 din Codul fiscal. Factura se emite pe data de 10 ianuarie 2016, dar nu se aplică regimul de taxare inversă. De asemenea, cota aplicabilă este de 24%, de la data faptului generator de taxă. Chiar dacă factura ar fi fost emisă cu întârziere în altă lună din anul 2016, tratamentul fiscal ar fi același. (18) În cazul contractelor de vânzare de clădiri/părți de clădire, terenuri, cu plata în rate, încheiate valabil anterior datei de 31 decembrie 2006 inclusiv, pentru care, în regim tranzitoriu conform art. 332 alin. (15) din Codul fiscal, exigibilitatea taxei pe valoarea adăugată intervine la fiecare din datele specificate în contract pentru plata ratelor, pentru taxa aferentă ratelor a căror scadență intervine după data de 1 ianuarie 2016, se aplică taxare inversă de către beneficiar cu cota în vigoare la data faptului generator.
+– regularizare facturi parțiale 2015: 8 milioane lei (cu semnul plus) +1.620.000 (TVA recalculată la cota de 20% de la data faptului generator);
+
+– diferența 2016: 2 milioane - taxare inversă.
+
+Exemplul nr. 4: O mică întreprindere încasează în anul 2015 suma de 50.000 lei pentru livrarea unui teren construibil, aplicând regimul special de scutire prevăzut de art. 310 din Codul fiscal. Începând cu data de 1 decembrie 2015, mica întreprindere devine persoană impozabilă înregistrată în scopuri de TVA conform art. 316 din Codul fiscal. Livrarea terenului are loc în luna februarie 2016. Valoarea totală a terenului construibil este de 150.0000 lei. Persoana impozabilă în cauză are obligația să efectueze următoarele regularizări la data livrării terenului:
+
+– storno factură parțială nr. ..../2015 - 50.000 lei, cu semnul minus - scutit TVA;
+
+– regularizarea facturii parțiale din 2015 în februarie 2016: 50.000 lei (cu semnul plus) + 10.000 (TVA calculată la cota de 20% de la data faptului generator, dar fără aplicarea taxării inverse - art. 280 alin. (7) din Codul fiscal);
+
+– diferența exigibilă 2016: 100.000 lei - taxare inversă.
+
+Exemplul nr. 5: Persoana impozabilă A vinde persoanei impozabile B o clădire în luna decembrie a anului 2015, când are loc și faptul generator de taxă conform art. 281 alin. (6) din Codul fiscal. Valoarea clădirii este de 20 milioane lei și TVA de 4.800.000 lei aferentă vor fi plătite de cumpărător în rate lunare egale timp de 8 ani. Ambele persoane sunt înregistrate normal în scopuri de TVA conform art. 316 din Codul fiscal. Factura se emite pe data de 10 ianuarie 2016, dar nu se aplică regimul de taxare inversă. De asemenea, cota aplicabilă este de 24%, de la data faptului generator de taxă. Chiar dacă factura ar fi fost emisă cu întârziere în altă lună din anul 2016, tratamentul fiscal ar fi același.
+
+(18) În cazul contractelor de vânzare de clădiri/părți de clădire, terenuri, cu plata în rate, încheiate valabil anterior datei de 31 decembrie 2006 inclusiv, pentru care, în regim tranzitoriu conform art. 332 alin. (15) din Codul fiscal, exigibilitatea taxei pe valoarea adăugată intervine la fiecare din datele specificate în contract pentru plata ratelor, pentru taxa aferentă ratelor a căror scadență intervine după data de 1 ianuarie 2016, se aplică taxare inversă de către beneficiar cu cota în vigoare la data faptului generator.
+
+(19) În sensul art. 331 alin. (7) din Codul fiscal, în situația în care pe aceeași factură sunt înscrise atât bunuri prevăzute la art. 331 alin. (2) lit. i)-k) din Codul fiscal, cât și alte bunuri, taxarea inversă se aplică numai dacă valoarea bunurilor prevăzute la art. 331 alin. (2) lit. i)-k) din Codul fiscal, exclusiv TVA, este mai mare sau egală cu 22.500 lei. Exemplu: Societatea A, persoană impozabilă înregistrată în scopuri de TVA conform art. 316 din Codul fiscal, livrează în cursul lunii februarie 2016 telefoane mobile, console de jocuri, dispozitive cu circuite integrate, imprimante și camere video către societatea B, persoană impozabilă înregistrată în scopuri de TVA conform art. 316 din Codul fiscal. Societatea A emite o factură centralizatoare către B, conform prevederilor art. 319 alin. (17) din Codul fiscal, pentru toate livrările efectuate în cursul lunii februarie 2016. Valoarea livrărilor efectuate în luna februarie 2016 se prezintă astfel:
+
+– telefoane mobile - 7.900 lei
+
+– console de jocuri - 9.000 lei
+
+– dispozitive cu circuite integrate - 5.800 lei
+
+– imprimante - 5.000 lei
+
+– camere video - 8.200 lei.
+
+Având în vedere că valoarea telefoanelor mobile, consolelor de jocuri și dispozitivelor cu circuite integrate înscrise în factură este de 22.700 lei (7.900 lei + 9.000 lei + 5.800 lei), deci mai mult de 22.500 lei, pentru livrarea acestor bunuri se aplică taxarea inversă. Pentru imprimantele și camerele video înscrise în factură se aplică regimul normal de taxare.

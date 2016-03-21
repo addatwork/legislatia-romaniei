@@ -38,12 +38,12 @@ c) fundamentarea cantităților de biocombustibil, respectiv biocarburant ce urm
 
 (13) Autoritățile vamale teritoriale țin evidența operatorilor economici care au transmis notificări, prin înscrierea acestora în registre speciale, și asigură publicarea pe pagina web a autorității vamale a listei cuprinzând acești operatori economici, listă care se actualizează lunar până la data de 15 a fiecărei luni.
 
-(14) Prevederile alin. (6) nu se aplică în cazul achiziției biocombustibililor și biocarburanților de către operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal.
+(14) Prevederile alin. (6) nu se aplică operatorilor economici autorizați potrivit art. 435 alin. (4) din Codul fiscal care achiziționează biocarburanți.
 
-(15) Operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal achiziționează biocombustibilii și biocarburanții în scutire directă de la plata accizelor în baza declarației pe propria răspundere referitoare la obligațiile de a asigura:
+(15) Operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal achiziționează biocarburanții în scutire directă de la plata accizelor în baza declarației pe propria răspundere referitoare la obligațiile de a asigura:
 
-a) comercializarea biocombustibililor și biocarburanților în stare pură; și
+a) comercializarea biocarburanților în stare pură, și
 
-b) afișarea de avertismente în atenția clienților referitoare la obligația acestora de a utiliza biocombustibilii și biocarburanții achiziționați în stare pură, fără a fi amestecați cu combustibili pentru încălzire sau carburanți tradiționali.
+b) afișarea de avertismente în atenția clienților referitoare la obligația acestora de a utiliza biocarburanții achiziționați în stare pură, fără a fi amestecați cu carburanți tradiționali.
 
-(16) Operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal care comercializează biocombustibil și biocarburanți trebuie să se asigure că sunt respectate condițiile prevăzute la art. 394 alin. (3) lit. c) din Codul fiscal. În acest sens, aceștia au obligația de a afișa avertismente în atenția clienților.
+(16) Operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal care comercializează biocarburanți trebuie să se asigure că sunt respectate condițiile prevăzute la art. 394 alin. (3) lit. c) din Codul fiscal. În acest sens, aceștia au obligația de a afișa avertismente în atenția clienților.
