@@ -6,9 +6,9 @@ cale: ["Capitolul VI"]
 
 # Articolul 74 - Criza financiară
 
-(1) Criza financiară este starea patrimoniului unității administrativ-teritoriale, caracterizată prin existența unor dificultăți financiare, prin lipsa acută de disponibilități bănești, ce conduce la neachitarea obligațiilor de plată, lichide și exigibile pe o anumită perioadă de timp. Criza financiară este prezumată în următoarele situații:
+(1) Criza financiară este starea patrimoniului unității administrativ-teritoriale caracterizată prin existența unor dificultăți financiare, prin lipsa acută de disponibilități bănești, ce conduce la neachitarea obligațiilor de plată, lichide și exigibile, pe o anumită perioadă de timp. Criza financiară este prezumată în una dintre următoarele situații:
 
-a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 90 de zile, și care depășesc 15% din bugetul general al unității administrativ-teritoriale respective, cu excepția celor aflate în litigiu comercial;
+a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 90 de zile și care depășesc 15% din cheltuielile prevăzute în bugetul general al unității administrativ-teritoriale respective, cu excepția celor aflate în litigiu comercial;
 
 b) neachitarea drepturilor salariale prevăzute în bugetul local de venituri și cheltuieli sau în bugetele instituțiilor sau serviciilor publice de interes local sau județean, după caz, pe o perioadă mai mare de 90 de zile de la data scadenței;
 

@@ -6,9 +6,9 @@ cale: ["Capitolul VI"]
 
 # Articolul 75 - Insolvența
 
-(1) Insolvența este starea patrimoniului unității administrativ-teritoriale caracterizată prin existența unor dificultăți financiare, prin lipsa acută de disponibilități bănești, ce conduce la neachitarea obligațiilor de plată, lichide și exigibile, pe o anumită perioadă de timp. Insolvența este prezumată în următoarele situații:
+(1) Insolvența este starea patrimoniului unității administrativ-teritoriale caracterizată prin existența unor dificultăți financiare, prin lipsa acută de disponibilități bănești, ce conduce la neachitarea obligațiilor de plată, lichide și exigibile, pe o anumită perioadă de timp. Insolvența este prezumată în una dintre următoarele situații:
 
-a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 120 de zile și care depășesc 50% din bugetul general al unităților administrativ-teritoriale, fără a se lua în calcul cele aflate în litigiu comercial;
+a) neachitarea obligațiilor de plată, lichide și exigibile, mai vechi de 120 de zile și care depășesc 50% din cheltuielile prevăzute în bugetul general al unităților administrativ-teritoriale, fără a se lua în calcul cele aflate în litigiu comercial;
 
 b) neachitarea drepturilor salariale izvorâte din raporturile de muncă și prevăzute în bugetul de venituri și cheltuieli, pe o perioadă mai mare de 120 de zile de la data scadenței.
 
