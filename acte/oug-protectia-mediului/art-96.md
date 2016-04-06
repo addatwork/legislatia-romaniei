@@ -54,7 +54,7 @@ cale: ["Capitolul XV"]
 
 23. obligația de a se legitima la solicitarea expresă a personalului de inspecție și control prevăzut în prezenta ordonanță de urgență;
 
-24. abrogat.
+24. abrogat;
 
 25. obligația de a permite accesul în aria protejată a administratorilor sau custozilor precum și a împuterniciților acestora pe terenurile deținute cu orice titlu.
 

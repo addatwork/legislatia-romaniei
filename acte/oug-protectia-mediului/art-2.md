@@ -128,7 +128,7 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 40. instalație - orice unitate tehnică staționară sau mobilă precum și orice altă activitate direct legată, sub aspect tehnic, cu activitățile unităților staționare/mobile aflate pe același amplasament, care poate produce emisii și efecte asupra mediului;
 
-41. abrogat
+41. abrogat;
 
 42. mediu geologic - ansamblul structurilor geologice de la suprafața pământului în adâncime: sol, ape subterane, formațiuni geologice;
 
@@ -140,7 +140,7 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 46. organism modificat genetic - orice organism, cu excepția ființelor umane, în care materialul genetic a fost modificat printr-o modalitate ce nu se produce natural prin împerechere și/sau recombinare naturală;
 
-46^1. autorizație privind emisiile de gaze cu efect de seră - actul administrativ emis de autoritatea publică centrală pentru protecția mediului, prin care se stabilesc obligațiile privind monitorizarea și raportarea emisiilor de gaze cu efect de seră; de asemenea, se stabilește obligația de a returna anual în conturile din Registrul unic al emisiilor de gaze cu efect de seră un număr de certificate de emisii de gaze cu efect de seră egal cu cantitatea de emisii de gaze cu efect de seră, monitorizate și verificate pentru anul anterior;
+46^1. autorizație privind emisiile de gaze cu efect de seră - actul administrativ emis de Agenția Națională pentru Protecția Mediului, prin care se stabilesc obligațiile privind monitorizarea și raportarea emisiilor de gaze cu efect de seră; de asemenea, se stabilește obligația de a returna anual în conturile din Registrul unic al emisiilor de gaze cu efect de seră un număr de certificate de emisii de gaze cu efect de seră egal cu cantitatea de emisii de gaze cu efect de seră, monitorizate și verificate pentru anul anterior;
 
 47. plafon național de emisie - cantitatea maximă dintr-o substanță care poate fi emisă la nivel național, în decursul unui an calendaristic;
 
@@ -172,13 +172,13 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 61. sistem de management de mediu - componentă a sistemului de management general, care include structura organizatorică, activitățile de planificare, responsabilitățile, practicile, procedurile, procesele și resursele pentru elaborarea, aplicarea, realizarea, analizarea și menținerea politicii de mediu;
 
-62. abrogat.
+62. abrogat;
 
-63. abrogat.
+63. abrogat;
 
-64. abrogat.
+64. abrogat;
 
-65. abrogat.
+65. abrogat;
 
 66. substanță - element chimic și compuși ai acestuia, în înțelesul reglementărilor legale în vigoare, cu excepția substanțelor radioactive și a organismelor modificate genetic;
 
@@ -194,6 +194,6 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 
 72. utilizare în condiții de izolare - orice operațiune prin care microorganismele sunt modificate genetic, cultivate, multiplicate, stocate, folosite, transportate, distruse și/sau anihilate în condiții controlate, în spații/medii închise. Pentru toate aceste operațiuni se iau măsuri specifice de izolare, pentru a se evita/limita contactul lor cu oamenii și cu mediul;
 
-73. abrogat.
+73. abrogat;
 
 74. zonă umedă - întindere de bălți, mlaștini, turbării, de ape naturale sau artificiale, permanente sau temporare, unde apa este stătătoare sau curgătoare, dulce, salmastră sau sărată, inclusiv întinderea de apă marină a cărei adâncime la reflux nu depășește 6 m.

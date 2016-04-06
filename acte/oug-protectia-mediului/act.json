@@ -1,11 +1,15 @@
 {
   "cod": "oug-protectia-mediului",
   "titlu": "Protecția mediului (OUG nr. 195/2005)",
-  "in_vigoare_din": "2015-02-01",
+  "in_vigoare_din": "2016-04-06",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.196 din 30 decembrie 2005",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/149964",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 9/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 258 din 6 aprilie 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/177266"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/177309",
   "articole": 105,
   "cuprins": [
     {

@@ -6,7 +6,7 @@ cale: ["Capitolul X"]
 
 # Articolul 59
 
-Autoritatea publică centrală pentru protecția mediului are următoarele atribuții și responsabilități:
+(1) Autoritatea publică centrală pentru protecția mediului are următoarele atribuții și responsabilități:
 
 a) elaborează politica națională și coordonează acțiunile la nivel național și local privind protecția atmosferei, schimbările climatice, precum și protecția populației față de nivelurile de expunere la zgomotul ambiental ce pot avea efecte negative asupra sănătății umane, în conformitate cu politicile europene și internaționale specifice;
 
@@ -20,9 +20,9 @@ e) elaborează, promovează și actualizează Strategia națională privind schi
 
 f) asiguri integrarea politicilor de reducere a emisiilor de gaze cu efect de seră și adaptarea la efectele schimbărilor climatice în strategiile sectoriale;
 
-g) administrează Registrul național al emisiilor de gaze cu efect de seră;
+g) administrează conturile naționale din Registrul Uniunii Europene al emisiilor de gaze cu efect de seră;
 
-h) coordonează Sistemul național de estimare a emisiilor de gaze cu efect de seră;
+h) administrează sistemul național pentru estimarea nivelului emisiilor antropice de gaze cu efect de seră rezultate din surse sau din reținerea prin sechestrare a dioxidului de carbon, reglementate prin Protocolul de la Kyoto;
 
 i) coordonează implementarea mecanismelor flexibile prevăzute de Protocolul de la Kyoto la Convenția-cadru a Națiunilor Unite asupra schimbărilor climatice;
 
@@ -31,3 +31,5 @@ j) aprobă și promovează Planul Național de Acțiune pentru reducerea nivelur
 k) organizează activitatea de monitoring privind calitatea aerului la nivelul întregii țări;
 
 l) stabilește, după caz, prin actele de reglementare, valori limită de emisie mai restrictive și măsurile necesare în vederea respectării plafoanelor naționale de emisii, respectiv a încărcărilor și nivelelor critice.
+
+(2) Atribuțiile și responsabilitățile autorității publice centrale pentru protecția mediului prevăzute la alin. (1) lit. g) și h) se realizează prin Agenția Națională pentru Protecția Mediului.
