@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 20
 
-(1) În vederea asigurării menținerii relațiilor personale ale copilului cu părinții săi sau cu alte persoane alături de care s-a bucurat de viața de familie, precum și pentru asigurarea înapoierii copilului la locuința sa la terminarea perioadei de vizită, instanța poate dispune, la cererea părintelui interesat sau a altei persoane îndreptățite, una sau mai multe măsuri cu caracter asiguratoriu sau a unor garanții.
+(1) În vederea asigurării menținerii relațiilor personale ale copilului cu părinții săi sau cu alte persoane alături de care s-a bucurat de viața de familie, precum și pentru asigurarea înapoierii copilului la locuința sa la terminarea perioadei de găzduire, precum și pentru a preveni împiedicarea preluării copilului, la finalul găzduirii la domiciliul părintelui care nu locuiește cu copilul, instanța poate dispune, la cererea părintelui interesat sau a altei persoane îndreptățite, una sau mai multe măsuri cu caracter asiguratoriu sau a unor garanții. Dispozițiile tezei I se aplică în mod corespunzător și în situația prevăzută la art. 18 alin. (1) lit. g).
 
 (2) Măsurile prevăzute la alin. (1) pot include:
 
