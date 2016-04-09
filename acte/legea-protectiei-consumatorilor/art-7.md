@@ -10,6 +10,8 @@ Operatorii economici sunt obligați:
 
 a) producătorii:
 
+- abrogată;
+
 - să pună pe piață numai produse sigure și, dacă actele normative în vigoare prevăd, acestea să fie testate și/sau certificate;
 
 - să pună pe piață numai produse care respectă condițiile prescrise sau declarate;
@@ -41,3 +43,5 @@ c) prestatorii de servicii:
 - să respecte condițiile prescrise sau declarate, precum și clauzele prevăzute în contracte;
 
 - să asigure, la prestarea serviciilor nealimentare, condiții igienice, condițiile stabilite de producător, de actele normative în vigoare, precum și cele specifice desfășurării activității;
+
+- abrogată;
