@@ -16,4 +16,4 @@ cale: ["Capitolul III"]
 
 (5) În lipsa cererii creditorului, după împlinirea termenului prevăzut la alin. (4), compartimentul executări civile al instanței de executare va solicita autorității publice relații referitoare la executarea obligației cuprinse în titlul executoriu și, în cazul în care obligația nu a fost integral executată, instanța de executare va fixa suma definitivă ce se va datora statului prin hotărâre dată cu citarea părților.
 
-> Cuvântul „definitivă” din alin. (3) este suspendat din 26 februarie 2016: declarat neconstituțional prin Decizia Curții Constituționale nr. 898/2015 (Monitorul Oficial nr. 148 din 26 februarie 2016).
+> Cuvântul „definitivă” din alin. (3) nu mai produce efecte din 11 aprilie 2016: declarat neconstituțional prin Decizia Curții Constituționale nr. 898/2015 (Monitorul Oficial nr. 148 din 26 februarie 2016).
