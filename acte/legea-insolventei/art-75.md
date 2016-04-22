@@ -12,7 +12,9 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 
 a) căile de atac promovate de debitor împotriva acțiunilor unui/unor creditor/creditori începute înaintea deschiderii procedurii și nici acțiunile civile din procesele penale îndreptate împotriva debitorului;
 
-b) acțiunile judiciare îndreptate împotriva codebitorilor și/sau terților garanți.
+b) acțiunile judiciare îndreptate împotriva codebitorilor și/sau terților garanți;
+
+c) procedurile extrajudiciare aflate pe rolul comisiilor sportive din cadrul federațiilor sportive care funcționează potrivit Legii educației fizice și sportului nr. 69/2000, cu modificările și completările ulterioare, având ca obiect denunțarea unilaterală a contractelor individuale de muncă sau convențiilor civile ale sportivilor și sancțiuni sportive aplicabile în această situație sau orice alte litigii având ca obiect dreptul sportivului de a participa la competiție.
 
 (3) Nu sunt supuse suspendării prevăzute la alin. (1) acțiunile judiciare pentru determinarea existenței și/sau cuantumului unor creanțe asupra debitorului, născute după data deschiderii procedurii. Pentru astfel de acțiuni se va putea formula, pe parcursul perioadei de observație și de reorganizare, cerere de plată ce va fi analizată de către administratorul judiciar cu respectarea prevederilor art. 106 alin. (1), care se aplică în mod corespunzător, fără ca aceste creanțe să fie înscrise în tabelul de creanțe. Împotriva măsurii dispuse de către administratorul judiciar se va putea formula contestație cu respectarea art. 59 alin. (5), (6) și (7).
 
