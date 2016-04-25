@@ -1,11 +1,15 @@
 {
   "cod": "legea-alegerilor-locale",
   "titlu": "Legea alegerilor locale (Legea nr. 115/2015)",
-  "in_vigoare_din": "2015-05-23",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2016-04-25",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 349 din 20 mai 2015",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/168136",
+  "act_modificator": {
+    "titlu": "Rectificarea din Monitorul Oficial nr. 316/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 316 din 25 aprilie 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/177872"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/177937",
   "articole": 140,
   "cuprins": [
     {
