@@ -14,7 +14,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 5-a"]
 
 a) în cazul infracțiunilor pentru care competența de judecată în primă instanță aparține Înaltei Curți de Casație și Justiție sau curții de apel;
 
-b) în cazul infracțiunilor prevăzute la art. 188-191, art. 257, art. 276, art. 277, art. 279, art. 280-283 și art. 289-294 din Codul penal;
+b) în cazul infracțiunilor prevăzute la art. 188-191, art. 257, 277, art. 279-283 și art. 289-294 din Codul penal;
 
 c) în cazul infracțiunilor săvârșite cu intenție depășită, care au avut ca urmare moartea unei persoane;
 

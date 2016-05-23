@@ -8,7 +8,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea 1"]
 
 (1) Tribunalul judecă în primă instanță:
 
-a) infracțiunile prevăzute de Codul penal la art. 188-191, art. 209-211, art. 254, 263, 282, art. 289-294, art. 303, 304, 306, 307, 309, 345, 346, 354 și art. 360-367;
+a) infracțiunile prevăzute de Codul penal la art. 188-191, art. 209-211, art. 254, 256^1, 263, 282, art. 289-294, art. 303, 304, 306, 307, 309, 345, 346, 354 și art. 360-367;
 
 b) infracțiunile săvârșite cu intenție depășită care au avut ca urmare moartea unei persoane;
 

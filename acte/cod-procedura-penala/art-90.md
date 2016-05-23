@@ -12,4 +12,4 @@ a) când suspectul sau inculpatul este minor, internat într-un centru de deten�
 
 b) în cazul în care organul judiciar apreciază că suspectul ori inculpatul nu și-ar putea face singur apărarea;
 
-c) în cursul judecății în cauzele în care legea prevede pentru infracțiunea săvârșită pedeapsa detențiunii pe viață sau pedeapsa închisorii mai mare de 5 ani.
+c) în cursul procedurii în cameră preliminară și în cursul judecății în cauzele în care legea prevede pentru infracțiunea săvârșită pedeapsa detențiunii pe viață sau pedeapsa închisorii mai mare de 5 ani.

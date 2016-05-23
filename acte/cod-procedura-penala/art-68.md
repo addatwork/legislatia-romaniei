@@ -20,8 +20,10 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
 
 (7) Încheierea prin care se soluționează abținerea ori recuzarea nu este supusă niciunei căi de atac.
 
-(8) Când pentru soluționarea abținerii sau a recuzării nu poate fi desemnat un judecător din cadrul aceleiași instanțe, cererea se soluționează de un judecător de la instanța ierarhic superioară.
+(8) Când pentru soluționarea abținerii sau a recuzării nu poate fi desemnat un judecător din cadrul aceleiași instanțe sau, în cazul instanțelor organizate pe secții, din cadrul aceleiași secții și nici din cadrul unei secții cu aceeași specializare, cererea se soluționează de un judecător de la instanța ierarhic superioară.
 
-(9) În cazul în care se admite abținerea sau recuzarea și nu se poate desemna un judecător de la instanța competentă pentru soluționarea cauzei, judecătorul de la instanța ierarhic superioară desemnează o altă instanță egală în grad cu instanța în fața căreia s-a formulat declarația de abținere sau cererea de recuzare, din circumscripția aceleiași curți de apel sau din circumscripția unei curți de apel învecinate.
+(9) La instanțele care nu sunt organizate pe secții, în cazul în care se admite abținerea sau recuzarea și nu se poate desemna un judecător de la instanța competentă pentru soluționarea cauzei, judecătorul de la instanța ierarhic superioară desemnează o altă instanță egală în grad cu instanța în fața căreia s-a formulat declarația de abținere sau cererea de recuzare, din circumscripția aceleiași curți de apel sau din circumscripția unei curți de apel învecinate.
 
-(10) Dispozițiile alin. (8) și (9) se aplică în mod corespunzător și în cazul soluționării abținerii sau recuzării judecătorului care face parte din completul de judecată.
+(9^1) În cazul în care se admite abținerea sau recuzarea, dacă instanța competentă pentru soluționarea cauzei este organizată pe secții și nu se poate desemna un judecător de la secția corespunzătoare a acestei instanțe, soluționarea cauzei se realizează de o altă secție a aceleiași instanțe, care are aceeași specializare. Dacă nu există o secție cu aceeași specializare, judecătorul de la instanța ierarhic superioară desemnează o altă instanță egală în grad cu instanța în fața căreia s-a formulat declarația de abținere sau cererea de recuzare, din circumscripția aceleiași curți de apel sau din circumscripția unei curți de apel învecinate.
+
+(10) Dispozițiile alin. (8)-(9^1) se aplică în mod corespunzător și în cazul soluționării abținerii sau recuzării judecătorului care face parte din completul de judecată.

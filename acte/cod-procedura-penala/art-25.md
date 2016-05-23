@@ -14,6 +14,6 @@ cale: ["Partea generală", "Titlul II", "Capitolul II"]
 
 (4) Abrogat.
 
-(5) În caz de achitare a inculpatului sau de încetare a procesului penal, în baza art. 16 alin. (1) lit. b) teza întâi, lit. e), f), g), i) și j), precum și în cazul prevăzut de art. 486 alin. (2), instanța lasă nesoluționată acțiunea civilă.
+(5) În caz de achitare a inculpatului sau de încetare a procesului penal, în baza art. 16 alin. (1) lit. b) teza întâi, lit. e), f), i) și j), în caz de încetare a procesului penal ca urmare a retragerii plângerii prealabile, precum și în cazul prevăzut de art. 486 alin. (2), instanța lasă nesoluționată acțiunea civilă.
 
 (6) Instanța lasă nesoluționată acțiunea civilă și în cazul în care moștenitorii sau, după caz, succesorii în drepturi ori lichidatorii părții civile nu își exprimă opțiunea de a continua exercitarea acțiunii civile sau, după caz, partea civilă nu indică moștenitorii, succesorii în drepturi ori lichidatorii părții responsabile civilmente în termenul prevăzut la art. 24 alin. (1) și (2).

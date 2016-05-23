@@ -6,7 +6,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
 
 # Articolul 72 - Cererea de strămutare și efectele acesteia
 
-(1) Strămutarea poate fi cerută de părți sau de procuror. În cursul procedurii de cameră preliminară nu se poate face cerere de strămutare.
+(1) Strămutarea poate fi cerută de părți, de persoana vătămată sau de procuror.
 
 (2) Cererea se depune la instanța de unde se solicită strămutarea și trebuie să cuprindă indicarea temeiului de strămutare, precum și motivarea în fapt și în drept.
 

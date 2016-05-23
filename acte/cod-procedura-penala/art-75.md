@@ -10,6 +10,6 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
 
 (2) Prevederile art. 71-74 se aplică în mod corespunzător și în procedura de cameră preliminară.
 
-(3) În cazul în care se dispune strămutarea în cursul procedurii de cameră preliminară, judecarea cauzei se efectuează de instanța la care s-a strămutat cauza.
+(3) Când strămutarea se dispune în cursul procedurii de cameră preliminară, judecarea cauzei se efectuează de către instanța la care s-a strămutat cauza, iar procurorul căruia i-a fost restituit dosarul, dacă dispune din nou trimiterea în judecată, va sesiza tot instanța la care s-a strămutat cauza, cu excepția situației în care aceasta nu mai este competentă.
 
 (4) În cazul în care se dispune strămutarea judecării căii de atac a apelului, rejudecarea cauzei, în caz de desființare a sentinței cu trimitere spre rejudecare, se va efectua de către instanța corespunzătoare în grad celei care a soluționat fondul din circumscripția celei la care s-a strămutat cauza, indicată prin decizia de desființare.

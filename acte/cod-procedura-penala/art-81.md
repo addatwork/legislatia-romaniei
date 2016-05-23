@@ -22,7 +22,9 @@ f) dreptul de a fi ascultată;
 
 g) dreptul de a adresa întrebări inculpatului, martorilor și experților;
 
-g^1) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunica în limba română;
+g^1) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunica în limba română. În cazurile urgente se pot folosi mijloace tehnice de comunicare, dacă se apreciază că acest lucru este necesar și că nu împiedică exercitarea drepturilor persoanei vătămate;
+
+g^2) dreptul de a i se comunica traducerea într-o limbă pe care o înțelege a oricărei soluții de netrimitere în judecată, atunci când nu înțelege limba română;
 
 h) dreptul de a fi asistată de avocat sau reprezentată;
 

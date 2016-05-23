@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-penala",
   "titlu": "Codul de procedură penală (Legea nr. 135/2010)",
-  "in_vigoare_din": "2016-05-15",
+  "in_vigoare_din": "2016-05-23",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 486 din 15 iulie 2010",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 23/2016",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 240 din 31 martie 2016",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/177074"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 18/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 389 din 23 mai 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178639"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178684",
-  "articole": 624,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178686",
+  "articole": 629,
   "cuprins": [
     {
       "nivel": 0,
@@ -605,7 +605,7 @@
     {
       "nivel": 3,
       "eticheta": "Secțiunea 1",
-      "denumire": "Condamnarea în cazul anulării sau revocării renunțării la amânarea pedepsei sau a amânării aplicării pedepsei"
+      "denumire": "Condamnarea în cazul anulării sau revocării renunțării la aplicarea pedepsei sau a amânării aplicării pedepsei"
     },
     {
       "nivel": 3,
