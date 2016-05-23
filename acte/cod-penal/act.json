@@ -1,16 +1,16 @@
 {
   "cod": "cod-penal",
   "titlu": "Codul penal (Legea nr. 286/2009)",
-  "in_vigoare_din": "2015-12-28",
+  "in_vigoare_din": "2016-05-23",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 24 iulie 2009",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 603/2015",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 845 din 13 noiembrie 2015",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/172966"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 18/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 389 din 23 mai 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178639"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178657",
-  "articole": 447,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178658",
+  "articole": 449,
   "cuprins": [
     {
       "nivel": 0,
@@ -326,6 +326,11 @@
       "nivel": 2,
       "eticheta": "Capitolul V",
       "denumire": "Distrugerea și tulburarea de posesie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Infracțiuni care au produs consecințe deosebit de grave"
     },
     {
       "nivel": 1,
