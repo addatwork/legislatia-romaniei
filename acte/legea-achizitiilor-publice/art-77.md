@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1", "§3"]
+---
+
+# Articolul 77
+
+Licitația restrânsă se inițiază prin transmiterea spre publicare a unui anunț de participare, în conformitate cu prevederile art. 144 alin. (2) și (3), prin care autoritatea contractantă solicită operatorilor economici depunerea de solicitări de participare în vederea furnizării informațiilor și documentelor pentru calificare și selecție stabilite de autoritatea contractantă.

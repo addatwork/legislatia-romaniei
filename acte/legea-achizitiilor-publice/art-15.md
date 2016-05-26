@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 4-a", "§3"]
+---
+
+# Articolul 15
+
+În cazul parteneriatului pentru inovare, valoarea estimată a achiziției se consideră a fi valoarea maximă estimată, fără TVA, a activităților de cercetare și dezvoltare care urmează să se realizeze pe durata tuturor etapelor parteneriatului avut în vedere, precum și a produselor, serviciilor sau lucrărilor care urmează să fie realizate și achiziționate la sfârșitul parteneriatului respectiv.

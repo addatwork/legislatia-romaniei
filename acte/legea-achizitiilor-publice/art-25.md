@@ -1,0 +1,13 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 4-a", "§3"]
+---
+
+# Articolul 25
+
+În cazul contractelor de achiziție publică de servicii care nu prevăd un preț total, valoarea estimată a achiziției se calculează în funcție de durata contractului, astfel:
+
+a) în cazul contractelor de achiziție publică încheiate pe durată determinată mai mică sau egală cu 48 de luni, valoarea estimată este valoarea totală a contractului pentru întreaga durată a acestuia;
+
+b) în cazul contractelor de achiziție publică încheiate pe durată nedeterminată sau pe durată determinată mai mare de 48 de luni, valoarea estimată se calculează prin înmulțirea cu 48 a valorii lunare a contractului.

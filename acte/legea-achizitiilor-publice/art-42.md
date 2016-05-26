@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 8-a", "§1"]
+---
+
+# Articolul 42
+
+Toate procedurile de atribuire organizate de o unitate de achiziții centralizate se realizează prin mijloace electronice de comunicare, în conformitate cu prevederile art. 64-66 și ale normelor metodologice de aplicare a prezentei legi.

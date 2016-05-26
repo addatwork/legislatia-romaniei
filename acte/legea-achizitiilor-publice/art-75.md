@@ -1,0 +1,9 @@
+---
+articol: 75
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1", "§2"]
+---
+
+# Articolul 75
+
+Ofertantul depune oferta elaborată în conformitate cu informațiile și cerințele prevăzute în documentele achiziției, însoțită de documentele sau de documentul unic de achiziție european, în conformitate cu dispozițiile art. 193-197, după caz, care demonstrează îndeplinirea criteriilor de calificare stabilite de autoritatea contractantă.

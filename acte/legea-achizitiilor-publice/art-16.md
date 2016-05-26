@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 4-a", "§3"]
+---
+
+# Articolul 16
+
+În cazul contractelor de achiziție publică de lucrări valoarea estimată a achiziției se calculează luând în considerare atât costul lucrărilor, cât și valoarea totală estimată a produselor și serviciilor puse la dispoziția contractantului de către autoritatea contractantă, necesare pentru executarea lucrărilor.

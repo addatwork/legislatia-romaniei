@@ -1,0 +1,9 @@
+---
+articol: 86
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1", "§5"]
+---
+
+# Articolul 86
+
+În cadrul procedurii de dialog competitiv orice operator economic are dreptul de a depune o solicitare de participare în urma publicării unui anunț de participare, urmând ca numai candidații care îndeplinesc criteriile de calificare și selecție stabilite de autoritatea contractantă să aibă dreptul de a participa la etapa de dialog, iar candidații rămași la sfârșitul etapei de dialog au dreptul de a depune oferte finale.

@@ -1,0 +1,373 @@
+{
+  "cod": "legea-achizitiilor-publice",
+  "titlu": "Legea achizițiilor publice (Legea nr. 98/2016)",
+  "in_vigoare_din": "2016-05-26",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 390 din 23 mai 2016",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178667",
+  "articole": 240,
+  "anexe": 2,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Obiect, scop și principii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Autorități contractante"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Domeniu de aplicare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Praguri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Revizuirea pragurilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Modul de calcul al valorii estimate a achiziției"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Exceptări"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Contracte din sectoarele de apă, energie, transporturi și servicii poștale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Exceptări specifice în domeniul comunicațiilor electronice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Contracte de achiziție publică/acorduri-cadru atribuite și concursuri de soluții organizate conform unor norme internaționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Exceptări specifice pentru contractele de servicii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§5",
+      "denumire": "Contracte de servicii atribuite pe baza unui drept exclusiv"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§6",
+      "denumire": "Contracte de achiziții publice/acorduri-cadru încheiate între entități din sectorul public"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§7",
+      "denumire": "Alte excepții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Achiziții mixte"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Situații speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Servicii de cercetare și dezvoltare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Apărare și securitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Achiziții mixte care implică aspecte de apărare sau securitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Contracte de achiziție publică/acorduri-cadru și concursuri de soluții care implică aspecte de apărare ori securitate, atribuite sau organizate conform unor norme internaționale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Activități de achiziție centralizate și achiziții comune ocazionale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Activități de achiziție centralizată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Achiziții comune ocazionale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Achiziții care implică autorități contractante din alte state membre"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Reguli generale de participare și desfășurare a procedurilor de atribuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Operatori economici"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Contracte rezervate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Confidențialitate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Reguli de evitare a conflictului de interese"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Reguli aplicabile comunicărilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Modalități de atribuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Procedurile de atribuire"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Aplicarea procedurilor de atribuire"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Licitația deschisă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Licitația restrânsă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Negocierea competitivă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§5",
+      "denumire": "Dialogul competitiv"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§6",
+      "denumire": "Parteneriatul pentru inovare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§7",
+      "denumire": "Negocierea fără publicare prealabilă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§8",
+      "denumire": "Concursul de soluții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§9",
+      "denumire": "Servicii sociale și alte servicii specifice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§10",
+      "denumire": "Procedura simplificată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Instrumente și tehnici specifice de atribuire a contractelor de achiziție publică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Acordul-cadru"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Sistemul dinamic de achiziții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Licitația electronică"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Organizarea și desfășurarea procedurii de atribuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Consultarea pieței"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Împărțirea pe loturi"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Reguli de publicitate și transparență"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Elaborarea documentației de atribuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Oferte alternative"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Criterii de calificare și selecție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§1",
+      "denumire": "Aplicarea criteriilor de calificare și selecție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§2",
+      "denumire": "Motive de excludere a candidatului/ofertantului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§3",
+      "denumire": "Criterii privind capacitatea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Criterii de atribuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Documentul unic de achiziție european. E-Certis"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Liste oficiale ale operatorilor economici agreați și certificarea de către organisme de drept public sau privat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Cataloage electronice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Atribuirea contractelor de achiziție publică și încheierea acordurilor-cadru"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 12-a",
+      "denumire": "Finalizarea procedurii de atribuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 13-a",
+      "denumire": "Informarea candidaților/ofertanților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 14-a",
+      "denumire": "Dosarul achiziției și raportul procedurii de atribuire"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Executarea contractului de achiziție publică/ acordului-cadru"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Subcontractarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modificarea contractului de achiziție publică/acordului-cadru"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Cazuri specifice de încetare a contractului de achiziție publică"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Contravenții și sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

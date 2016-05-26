@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 9-a"]
+---
+
+# Articolul 45
+
+(1) Fără a aduce atingere dispozițiilor art. 31, autoritățile contractante naționale pot acționa în comun cu autorități contractante din alte state membre pentru atribuirea contractelor de achiziție publică în conformitate cu dispozițiile art. 46-48.
+
+(2) Autoritățile contractante naționale nu vor folosi mijloacele și instrumentele reglementate de dispozițiile art. 46-48 în scopul evitării aplicării normelor imperative naționale de drept public care, în conformitate cu dreptul Uniunii Europene, se aplică statutului sau activităților acestora.

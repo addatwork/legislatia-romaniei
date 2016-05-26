@@ -1,0 +1,11 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 4-a", "§3"]
+---
+
+# Articolul 9
+
+(1) Autoritatea contractantă calculează valoarea estimată a unei achiziții având în vedere valoarea totală de plată, fără TVA, estimată de autoritatea contractantă, luând în considerare orice eventuale forme de opțiuni și prelungiri ale contractului menționate în mod explicit în documentele achiziției.
+
+(2) În cazul în care autoritatea contractantă prevede, în conformitate cu dispozițiile prezentei legi, acordarea unor premii/prime pentru ofertanți sau candidați, determinarea valorii estimate a achiziției trebuie să includă și valoarea premiilor/primelor respective.

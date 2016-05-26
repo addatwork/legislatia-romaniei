@@ -1,0 +1,13 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 4-a", "§3"]
+---
+
+# Articolul 19
+
+Prin excepție de la prevederile art. 17 și 18, procedurile de atribuire reglementate de prezenta lege nu se aplică la atribuirea contractelor pentru loturi individuale în cazul în care sunt îndeplinite în mod cumulativ următoarele condiții:
+
+a) valoarea estimată, fără TVA, a lotului respectiv este mai mică de 355.632 lei, în cazul achiziției de produse sau servicii, sau mai mică de 4.445.400 lei, în cazul achiziției de lucrări;
+
+b) valoarea cumulată a loturilor pentru care este îndeplinită condiția prevăzută la lit. a) și care sunt sau au fost atribuite în temeiul prezentului articol fără aplicarea procedurilor de atribuire reglementate de prezenta lege nu depășește 20% din valoarea globală a tuturor loturilor în care a fost împărțită construcția avută în vedere, achiziția de produse similare ori serviciile avute în vedere.

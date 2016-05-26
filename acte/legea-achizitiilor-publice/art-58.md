@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 58
+
+Pe parcursul aplicării procedurii de atribuire, autoritatea contractantă are obligația de a lua toate măsurile necesare pentru a preveni, identifica și remedia situațiile de conflict de interese, în scopul evitării denaturării concurenței și al asigurării tratamentului egal pentru toți operatorii economici.
