@@ -1,13 +1,13 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2016-03-25",
+  "in_vigoare_din": "2016-06-02",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 8/2016",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 225 din 25 martie 2016",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/176893"
+    "titlu": "Legea nr. 112/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 408 din 30 mai 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178839"
   },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
   "articole": 504,
@@ -256,7 +256,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 10-a",
-      "denumire": "Înregistrarea în evidența fiscală, declararea, stabilirea și plata contribuției de asigurări sociale de sănătate în cazul în care persoanele fizice nu realizează venituri de natura celor menționate la art. 155 și nu se încadrează în categoriile de persoane exceptate de la plata contribuției de asigurări sociale de sănătate prevăzute la art. 154 sau în categoriile de persoane prevăzute la art. 153 alin. (1) lit. g)-o), pentru care plata contribuției se suportă din alte surse"
+      "denumire": "Declararea, stabilirea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor fizice care nu realizează venituri de natura celor menționate la art. 155 sau care realizează venituri lunare exclusiv din investiții și/sau din alte surse sub nivelul valorii salariului de bază minim brut pe țară și nu se încadrează în categoriile de persoane exceptate de la plata contribuției de asigurări sociale de sănătate prevăzute la art. 154 sau în categoriile de persoane prevăzute la art. 153 alin. (1) lit. g)-o), pentru care plata contribuției se suportă din alte surse"
     },
     {
       "nivel": 1,
