@@ -28,6 +28,8 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (10) Sumele reprezentând plăți în avans, efectuate potrivit alin. (8) și (9) și nejustificate prin bunuri livrate, lucrări executate și servicii prestate până la sfârșitul anului, în condițiile prevederilor contractuale, vor fi recuperate de către instituția publică ce a acordat avansurile și se vor restitui bugetului din care au fost avansate. În cazul nelivrării bunurilor, neefectuării lucrărilor și serviciilor angajate pentru care s-au plătit avansuri, recuperarea sumelor de către instituția publică se face cu perceperea de dobânzi și penalități de întârziere sau majorări de întârziere, după caz, aplicabile pentru veniturile bugetare, calculate pentru perioada de când s-au acordat și până s-au recuperat.
 
+(10^1) Sumele reprezentând plăți în avans pentru implementarea proiectelor și acțiunilor finanțate din fonduri europene 2014-2020 pot fi justificate prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit pentru plata finală conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din contracte/decizii/ordine de finanțare și, după caz, memorandumuri/acorduri de împrumut. Dispozițiile alin. (10) se aplică în mod corespunzător.
+
 (11) Prin excepție de la prevederile alin. (10):
 
 a) partea aferentă cheltuielilor eligibile din sumele reprezentând plăți în avans pentru implementarea asistenței financiare nerambursabile postaderare, altele decât cele prevăzute la lit. b), poate fi justificată prin bunuri livrate, lucrări executate și servicii prestate până la termenul stabilit conform contractelor încheiate, cu respectarea eventualelor prevederi specifice din memorandumuri/acorduri/contracte/decizii/ordine de finanțare;

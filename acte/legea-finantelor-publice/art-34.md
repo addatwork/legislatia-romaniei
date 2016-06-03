@@ -12,8 +12,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (3) Autoritățile administrației publice locale au aceeași obligație pentru propunerile de transferuri consolidate și de sume defalcate din unele venituri ale bugetului de stat.
 
-(4) În situația în care ordonatorii principali de credite nu își aliniază propunerea de buget la strategia fiscal-bugetară și metodologia pentru elaborarea proiectului anual de buget, Ministerul Finanțelor Publice va proceda în conformitate cu dispozițiile art. 21 alin. (3) din Legea nr. 69/2010
-
-.
+(4) În situația în care ordonatorii principali de credite nu își aliniază propunerea de buget la strategia fiscal-bugetară și metodologia pentru elaborarea proiectului anual de buget, Ministerul Finanțelor Publice va proceda în conformitate cu dispozițiile art. 21 alin. (3) din Legea nr. 69/2010.
 
 (5) Proiectele de buget și anexele la acesta, refăcute, se depun la Ministerul Finanțelor Publice, până la data de 15 septembrie a fiecărui an.
