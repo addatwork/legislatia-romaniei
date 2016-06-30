@@ -18,11 +18,11 @@ b) recoltare a produselor care pot constitui un risc pentru sănătatea publică
 
 c) a constata și a sancționa contravențiile prevăzute de legislația din domeniul sănătății publice.
 
-(4) În situații de risc pentru sănătatea publică, personalul împuternicit poate interzice punerea în consum, poate decide retragerea produselor, suspendarea temporară sau definitivă a activităților, retragerea sau anularea autorizației sanitare de funcționare, a avizului sanitar, a notificărilor pentru activități și produse și poate dispune orice alte măsuri pe care situația le impune.
+(4) În situații de risc pentru sănătatea publică, personalul împuternicit poate dispune măsura interzicerii punerii în consum a produselor, retragerii produselor, suspendarea activităților, închiderea unităților, retragerea, anularea autorizației sanitare de funcționare, a avizului sanitar, a notificărilor pentru activități și produse și orice alte măsuri pe care situația le impune, conform legii.
 
 (5) În situații de risc epidemiologic, personalul împuternicit poate dispune măsuri speciale pentru bolnavii, suspecții și contacții de boli transmisibile sau purtătorii de germeni patogeni, precum și alte măsuri de limitare a circulației persoanelor.
 
-(6) Concluziile activităților de control, abaterile de la normele legale, recomandările și termenele de remediere a deficiențelor, precum și alte măsuri legale aplicate se consemnează în procese-verbale de constatare a condițiilor igienico-sanitare, rapoarte de control și procese-verbale de constatare a contravențiilor, dacă este cazul.
+(6) Concluziile activităților de control, abaterile de la normele legale, recomandările și termenele de remediere a deficiențelor, precum și alte măsuri legale aplicate se consemnează în procese-verbale, rapoarte și decizii, ale căror modele sunt aprobate prin ordin al ministrului sănătății.
 
 (7) În exercitarea activității, personalul împuternicit asigură păstrarea confidențialității datelor, cu excepția situațiilor care constituie un risc pentru sănătatea publică, caz în care comunicarea se va face prin reprezentantul legal.
 
