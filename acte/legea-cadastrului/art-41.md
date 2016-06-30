@@ -30,7 +30,7 @@ d) ulterior notării posesiei în cartea funciară conform lit. c), posesorul po
 
 (6) La încheierea contractelor de concesiune sau închiriere a imobilelor aflate în proprietatea publică a statului și a unităților administrativ-teritoriale este obligatoriu să se atașeze extrasul de carte funciară pentru informare și extrasul de plan cadastral al imobilului ce face obiectul contractului.
 
-(7) Pentru imobilele proprietatea publică a unităților administrativ-teritoriale, în lipsa actelor de proprietate sau a extraselor de pe inventarul bunurilor respective, se poate dispune înscrierea provizorie în baza hotărârii emise în condițiile legii de consiliile județene, de Consiliul General al Municipiului București sau de consiliile locale.
+(7) În cazul imobilelor proprietate publică și privată a statului sau a unităților administrativ-teritoriale, în lipsa actelor de proprietate sau a extraselor de pe inventarul bunurilor respective, se poate dispune înscrierea provizorie în baza actelor administrative sau normative emise cu privire la imobil.
 
 (8) În cazul proprietății private, în lipsa actelor de proprietate asupra terenurilor, la cererea persoanelor interesate, se va putea nota posesia în baza documentelor prevăzute la art. 13 alin. (8) lit. c)-f) și a unei documentații cadastrale.
 

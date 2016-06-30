@@ -12,13 +12,13 @@ A. partea I, referitoare la descrierea imobilelor, care va cuprinde:
 
 a) numărul de ordine și cel cadastral al imobilului;
 
-b) suprafața imobilului, reieșită din măsurători cadastrale, destinația, categoriile de folosință și, după caz, construcțiile. Scoaterea definitivă și temporară din circuitul agricol a imobilelor situate în intravilanul aprobat potrivit legii se face prin autorizația de construire. Conținutul documentațiilor de scoatere definitivă/temporară din circuitul agricol, precum și schimbarea categoriei de folosință a imobilelor situate în intravilan se stabilesc prin regulament aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I. Scoaterea definitivă/temporară din circuitul agricol și schimbarea categoriei de folosință a imobilelor situate în extravilan se stabilesc prin regulament aprobat prin ordin comun al ministrului agriculturii și dezvoltării rurale și al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I;
+b) suprafața imobilului, reieșită din măsurători cadastrale, destinația, adresa administrativă, categoriile de folosință și, după caz, construcțiile. Scoaterea definitivă și temporară din circuitul agricol a imobilelor situate în intravilanul aprobat potrivit legii se face prin autorizația de construire.
 
 c) planul imobilului cu descrierea imobilului constituie anexa la partea I a cărții funciare, întocmită conform regulamentului aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I;
 
 B. partea a II-a, referitoare la înscrierile privind dreptul de proprietate și alte drepturi reale, care cuprinde:
 
-a) numele proprietarului;
+a) numele sau denumirea proprietarului și ale titularului dreptului real asupra imobilului, după caz;
 
 b) actul sau faptul juridic care constituie titlul dreptului de proprietate, precum și menționarea înscrisului pe care se întemeiază acest drept;
 

@@ -60,11 +60,17 @@ d) listele cuprinzând următoarele date: numele, prenumele, codul numeric perso
 
 e) orice alte informații și evidențe care ar putea fi necesare realizării lucrării sistematice de cadastru în vederea înscrierii în cartea funciară.
 
-(9) Persoana autorizată care efectuează lucrările de înregistrare sistematică și cel puțin un reprezentant al unității administrativ-teritoriale identifică proprietarii, posesorii sau alți deținători. Verificarea și recepția lucrărilor de înregistrare sistematică și a documentelor tehnice prevăzute la alin. (1), inclusiv a documentelor tehnice rectificate ca urmare a admiterii cererilor de rectificare, și recepția lucrărilor de înregistrare se fac de către personalul de specialitate angajat potrivit dispozițiilor art. 9 alin. (28). Verificarea și recepția se vor putea face și în etape, pe sectoare cadastrale, înainte de terminarea lucrărilor cadastrale la nivelul unității administrativ-teritoriale. După verificare și recepție, pentru a fi aduse la cunoștința publică, documentele tehnice prevăzute la alin. (1):
+(9) Persoana autorizată care efectuează lucrările de înregistrare sistematică și cel puțin un reprezentant al unității administrativ-teritoriale identifică proprietarii, posesorii sau alți deținători și întocmește documentele tehnice.
 
-a) sunt transmise de către oficiul teritorial autorității administrației publice locale în vederea afișării publice, în condițiile art. 14 alin. (1), prin publicare pe pagina proprie de internet a acesteia, precum și la sediul consiliului local respectiv. Anunțul privind afișarea publică a documentelor tehnice se publică într-un ziar de largă circulație, precum și într-un ziar local prin grija oficiului teritorial;
+(9^1) Activitatea de verificare și recepție a lucrărilor de înregistrare sistematică și a documentelor tehnice prevăzute la alin. (1) se face de către Comisia de la nivelul oficiului teritorial, formată din personal de specialitate, numită prin decizie a directorului oficiului teritorial. Verificarea și recepția se vor putea face și în etape, pe sectoare cadastrale, înainte de finalizarea lucrărilor de înregistrare sistematică la nivelul unității administrativ-teritoriale.
 
-b) se afișează pe pagina de internet special creată în acest scop de către Agenția Națională.
+(9^2) Activitatea de verificare și recepție prevăzută la alin. (9^1) poate fi externalizată, prin excepție de la dispozițiile art. 6 alin. (2), prin contractarea în acest sens de servicii specializate în condițiile legii.
+
+(9^3) După verificare și recepție, pentru a fi aduse la cunoștința publică, documentele tehnice prevăzute la alin. (1) se integrează în sistem și:
+
+a) sunt transmise de către oficiul teritorial autorității administrației publice locale în vederea afișării publice, în condițiile art. 14 alin. (1), prin publicare pe pagina proprie de internet a acesteia, precum și la sediul consiliului local respectiv. Anunțul privind afișarea publică a documentelor tehnice se publică într-un ziar de largă circulație, într-un ziar local, precum și prin alte mijloace de comunicare;
+
+b) se afișează pe pagina de internet special creată în acest scop de către Agenția Națională, unică la nivel național.
 
 (10) Persoanele interesate au acces deplin pentru a consulta documentele tehnice afișate potrivit alin. (9).
 
