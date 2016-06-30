@@ -18,13 +18,13 @@ b) transcrierea în evidențele autorităților competente, potrivit legii, a tu
 
 (4) În cazul transmiterii dreptului de proprietate asupra unui vehicul, datele noului proprietar se înscriu în evidențele autorităților competente simultan cu menționarea încetării calității de titular al înmatriculării a fostului proprietar. Pentru realizarea acestei operațiuni și emiterea unui nou certificat de înmatriculare, noul proprietar este obligat să solicite autorității competente transcrierea transmiterii dreptului de proprietate, în termen de 30 de zile de la data dobândirii dreptului de proprietate asupra vehiculului.
 
-(5) Solicitanții unei operațiuni de înmatriculare a unui vehicul în evidențele autorităților competente, potrivit legii, trebuie să facă dovada certificării autenticității vehiculului de către Registrul Auto Român, în condițiile stabilite prin ordin comun al ministrului transporturilor și al ministrului afacerilor interne, care se publică în Monitorul Oficial al României, Partea I. Certificarea autenticității vehiculului conține și atestarea faptului că acesta nu figurează în baza de date ca fiind furat.
+(5) Solicitanții unei operațiuni de înscriere a dreptului de proprietate în evidențele autorităților competente pentru un vehicul rutier utilizat dobândit din alt stat trebuie să facă dovada certificării autenticității vehiculului de către Registrul Auto Român. Certificarea autenticității vehiculului atestă faptul că formularul-tip al documentului care confirmă înmatricularea anterioară a vehiculului, eliberat de autoritățile competente din țara de proveniență, este autentic.
 
-(6) Dovada certificării vehiculului nu se impune în cazul vehiculelor noi pentru solicitanții operațiilor de înmatriculare.
+(6) Abrogat.
 
 (7) Cu ocazia realizării oricărei operațiuni privind înmatricularea unui vehicul, verificarea efectuării inspecției tehnice periodice și a asigurării obligatorii de răspundere civilă, respectiv a valabilității acestora, se poate face și pe cale informatică, în condițiile stabilite prin protocol încheiat între autoritatea competentă din subordinea Ministerului Afacerilor Interne cu atribuții de organizare și coordonare a activității de evidență și eliberare a certificatelor de înmatriculare și a plăcuțelor cu numere de înmatriculare și Registrul Auto Român, respectiv Comisia de Supraveghere a Asigurărilor.
 
-(8) Autoritățile competente să realizeze operațiunile de înmatriculare a vehiculelor pot încasa de la solicitanți toate taxele și tarifele stabilite potrivit legii, aferente acestor operațiuni.
+(8) Abrogat.
 
 (9) Societățile abilitate să comercializeze vehicule noi și societățile de leasing din România pot solicita, pe cale informatică, înmatricularea sau autorizarea provizorie pentru circulație a vehiculelor, prin intermediul unei aplicații informatice puse la dispoziție, în condițiile stabilite prin protocol, de către autoritatea competentă din subordinea Ministerului Afacerilor Interne cu atribuții de organizare și coordonare a activității de evidență și eliberare a certificatelor de înmatriculare și a plăcuțelor cu numere de înmatriculare.
 
