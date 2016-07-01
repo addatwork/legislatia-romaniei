@@ -14,7 +14,7 @@ b) beneficiarul nu mai realizează venituri supuse impozitului și nici nu se af
 
 c) a avut loc decesul copilului.
 
-d) beneficiarul se află în situația prevăzută la art. 38 alin. (7).
+d) abrogată.
 
 (2) Dreptul la stimulentul de inserție prevăzut la art. 7 se suspendă începând cu ziua următoare celei în care se constată una dintre situațiile prevăzute la art. 16 alin. (2), cu excepția lit. i).
 

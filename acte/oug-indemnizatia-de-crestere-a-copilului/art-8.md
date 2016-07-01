@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 8
 
-(1) De indemnizația lunară și stimulentul de inserție prevăzute de prezenta ordonanță de urgență beneficiază oricare dintre părinții firești ai copilului, în raport cu opțiunea exprimată conform art. 2 alin. (1), dacă îndeplinește condițiile de acordare prevăzute de prezenta ordonanță de urgență.
+(1) De indemnizația lunară și stimulentul de inserție prevăzute de prezenta ordonanță de urgență beneficiază oricare dintre părinții firești ai copilului, dacă îndeplinește condițiile de acordare prevăzute de prezenta ordonanță de urgență.
 
 (2) Beneficiază de aceleași drepturi și una dintre persoanele care a adoptat copilul, căreia i s-a încredințat copilul în vederea adopției sau care are copilul în plasament ori în plasament în regim de urgență, cu excepția asistentului maternal profesionist care poate beneficia de aceste drepturi numai pentru copiii săi, precum și persoana care a fost numită tutore.
 
@@ -16,4 +16,4 @@ cale: []
 
 a) de drepturile părintelui decedat, în situația în care nu îndeplinește condițiile prevăzute de prezenta ordonanță de urgență;
 
-b) de drepturile prevăzute de prezenta ordonanță de urgență, dacă îndeplinește condițiile de acordare, în funcție de opțiunea nou-exprimată, raportată la vârsta copilului.
+b) de drepturile prevăzute de prezenta ordonanță de urgență, dacă îndeplinește condițiile de acordare.

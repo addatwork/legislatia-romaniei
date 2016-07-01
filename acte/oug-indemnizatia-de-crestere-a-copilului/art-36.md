@@ -18,6 +18,6 @@ d) persoanele realizează alte venituri în afara beneficiilor de asistență so
 
 e) a avut loc decesul copilului;
 
-f) beneficiarul se află în situația prevăzută la art. 38 alin. (9).
+f) abrogată.
 
 (2) Drepturile prevăzute la art. 31 și art. 32 alin. (1) lit. c) și d) și alin. (2) încetează începând cu ziua sau, după caz, cu luna următoare celei în care se înregistrează una dintre situațiile prevăzute la alin. (1).

@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 33
 
-(1) De drepturile prevăzute la art. 31 și 32 nu poate beneficia părintele sau persoana aflată în una dintre situațiile prevăzute la art. 8 alin. (2) care, pentru același copil, are în același timp și calitatea de asistent personal ori care primește indemnizația acordată în condițiile privind protecția și promovarea drepturilor persoanelor cu handicap, republicată, cu modificările și completările ulterioare.
+(1) De drepturile prevăzute la art. 31 și 32 nu poate beneficia părintele sau persoana aflată în una dintre situațiile prevăzute la art. 8 alin. (2) care, pentru același copil, are în același timp și calitatea de asistent personal ori care primește indemnizația acordată în condițiile art. 42 alin. (4) și (5) din Legea nr. 448/2006 privind protecția și promovarea drepturilor persoanelor cu handicap, republicată, cu modificările și completările ulterioare.
 
 (1^1) Fac excepție de la prevederile alin. (1) persoanele singure care au în întreținere un copil cu dizabilitate gravă și care pot beneficia cumulat și de indemnizația acordată în condițiile art. 42 alin. (4) și (5) din Legea nr. 448/2006, republicată, cu modificările și completările ulterioare.
 

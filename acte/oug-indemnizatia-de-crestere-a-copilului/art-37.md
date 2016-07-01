@@ -26,7 +26,7 @@ h) copilul nu mai este încadrat într-un grad de dizabilitate sau, după caz, p
 
 i) timp de 3 luni consecutive se înregistrează mandate poștale returnate;
 
-j) beneficiarul se află în situația prevăzută la art. 38 alin. (6).
+j) abrogată.
 
 (2) Drepturile prevăzute la art. 31 se suspendă începând cu ziua următoare celei în care persoana îndreptățită realizează venituri supuse impozitului.
 

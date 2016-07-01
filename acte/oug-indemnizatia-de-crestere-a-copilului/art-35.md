@@ -6,7 +6,9 @@ cale: []
 
 # Articolul 35
 
-(1) Drepturile prevăzute la art. 31 și art. 32 alin. (1) lit. c) și d) și alin. (2) se acordă după cum urmează: a) pentru situația prevăzută la art. 31 alin. (1) lit. a), începând cu ziua următoare celei în care încetează, conform legii, concediul și indemnizația pentru creșterea copilului acordate anterior, dacă cererea este depusă în termen de 60 de zile de la acea dată;
+(1) Drepturile prevăzute la art. 31 și art. 32 alin. (1) lit. c) și d) și alin. (2) se acordă după cum urmează:
+
+a) pentru situația prevăzută la art. 31 alin. (1) lit. a), începând cu ziua următoare celei în care încetează, conform legii, concediul și indemnizația pentru creșterea copilului acordate anterior, dacă cererea este depusă în termen de 60 de zile de la acea dată;
 
 b) pentru situația prevăzută la art. 31 alin. (1) lit. b) și c), de la data depunerii cererii;
 

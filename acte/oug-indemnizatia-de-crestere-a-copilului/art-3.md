@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 3
 
-(1) Veniturile din salarii, din activități independente și din activități agricole prevăzute la art. 2 alin. (1) sunt cele definite la art. 46, art. 55 alin. (1) și (2) și art. 71 din Legea nr. 571/2003, cu modificările și completările ulterioare, și reprezintă valoarea obținută după aplicarea cotei de impozitare asupra venitului impozabil stabilit conform legii, corespunzător fiecărei categorii de venit.
+(1) În sensul prezentei ordonanțe de urgență, veniturile din salarii și asimilate salariilor, din activități independente și din activități agricole, silvicultură și piscicultură prevăzute la art. 2 alin. (1) sunt cele definite la art. 67, art. 76 alin. (1) și (2) și art. 103 din Legea nr. 227/2015, cu modificările și completările ulterioare, și reprezintă valoarea obținută după aplicarea cotei de impozitare asupra venitului impozabil stabilit conform legii, corespunzător fiecărei categorii de venit.
 
 (2) Veniturile care se iau în considerare pentru stabilirea nivelului indemnizației pentru creșterea copilului reprezintă, după caz:
 

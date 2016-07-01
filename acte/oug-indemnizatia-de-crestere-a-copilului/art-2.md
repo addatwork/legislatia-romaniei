@@ -6,17 +6,13 @@ cale: []
 
 # Articolul 2
 
-(1) Începând cu data de 1 ianuarie 2011, persoanele care, în ultimul an anterior datei nașterii copilului, au realizat timp de 12 luni venituri din salarii, venituri din activități independente, venituri din activități agricole supuse impozitului pe venit potrivit prevederilor Legii nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare, denumite în continuare venituri supuse impozitului, pot beneficia opțional de următoarele drepturi:
+(1) Persoanele care, în ultimii 2 ani anteriori datei nașterii copilului, au realizat timp de cel puțin 12 luni venituri din salarii și asimilate salariilor, venituri din activități independente, venituri din activități agricole, silvicultură și piscicultură, supuse impozitului pe venit potrivit prevederilor Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, denumite în continuare venituri supuse impozitului, beneficiază de concediu pentru creșterea copilului în vârstă de până la 2 ani, respectiv 3 ani, în cazul copilului cu handicap, precum și de o indemnizație lunară.
 
-a) concediu pentru creșterea copilului în vârstă de până la un an, respectiv 3 ani în cazul copilului cu handicap, precum și de o indemnizație lunară;
+(1^1) Abrogat.
 
-b) concediu pentru creșterea copilului în vârstă de până la 2 ani, precum și de o indemnizație lunară.
+(2) Indemnizația lunară prevăzută la alin. (1) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni din ultimii 2 ani anteriori datei nașterii copilului și nu poate fi mai mică de 85% din cuantumul salariului minim brut pe țară garantat în plată.
 
-(1^1) Limitele minimă și maximă ale indemnizației se stabilesc prin raportare la indicatorul social de referință, denumit în continuare ISR
-
-(2) Indemnizația lunară prevăzută la alin. (1) lit. a) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 6,8 ISR.
-
-(3) Indemnizația lunară prevăzută la alin. (1) lit. b) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni și nu poate fi mai mică de 1,2 ISR și nici mai mare de 2,4 ISR.
+(3) Abrogat.
 
 (4) Abrogat.
 
@@ -46,7 +42,7 @@ k) au însoțit soțul/soția trimis/trimisă în misiune permanentă în străi
 
 l) au efectuat sau efectuează serviciul militar pe bază de voluntariat, au fost concentrați, mobilizați sau în prizonierat;
 
-m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației, Cercetării, Tineretului și Sportului, cu excepția situației de întrerupere a cursurilor din motive medicale;
+m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației și Cercetării Științifice, cu excepția situației de întrerupere a cursurilor din motive medicale;
 
 n) au calitatea de doctorand, în condițiile prevăzute de Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare;
 
@@ -68,4 +64,4 @@ v) se află în perioada cuprinsă între absolvirea cursurilor de zi ale învă
 
 (6) În vederea acordării drepturilor prevăzute la alin. (1), persoanele care au realizat activități profesionale în statele membre ale Uniunii Europene sau în alte state care aplică prevederile Regulamentului (CE) nr. 883/2004 al Parlamentului European și al Consiliului din 29 aprilie 2004 privind coordonarea sistemelor de securitate socială și ale Regulamentului (CE) nr. 987/2009 al Parlamentului European și al Consiliului din 16 septembrie 2009 de stabilire a procedurii de punere în aplicare a Regulamentului (CE) nr. 883/2004 privind coordonarea sistemelor de securitate socială, denumit în continuare Regulament, beneficiază de totalizarea perioadelor de activitate realizate în aceste state în condițiile prevăzute de acesta.
 
-(7) Opțiunea beneficiarului prevăzută la alin. (1) se exprimă în scris, pe bază de cerere, și nu poate fi schimbată pe parcursul acordării drepturilor.
+(7) Abrogat.
