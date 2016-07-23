@@ -10,6 +10,8 @@ cale: ["Titlul VII", "Capitolul I"]
 
 (2) În cazul în care organul judiciar a impus obligația prevăzută la art. 215 alin. (2) lit. d) din Legea nr. 135/2010 cu referire la persoana vătămată sau membrii familiei acesteia, comunicarea prevăzută la alin. (1) se face și persoanei vătămate.
 
+(2^1) În cazul în care organul judiciar a impus una dintre obligațiile prevăzute la art. 215 alin. (2) lit. b) sau d) din Legea nr. 135/2010, cu modificările și completările ulterioare, cu referire la persoana vătămată sau membrii familiei acesteia, aceștia vor fi informați cu privire la posibilitatea de solicitare a unui ordin european de protecție în condițiile legii.
+
 (3) După primirea copiei de pe actul prin care s-a dispus controlul judiciar, organul de poliție procedează de îndată la stabilirea programului de supraveghere și cheamă persoana aflată sub control judiciar, pentru a-i aduce la cunoștință acest program.
 
 (4) Revocarea sau modificarea conținutului controlului judiciar se comunică în condițiile alin. (1) și (2).

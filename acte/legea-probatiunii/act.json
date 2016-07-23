@@ -1,11 +1,15 @@
 {
   "cod": "legea-probatiunii",
   "titlu": "Executarea pedepselor neprivative de libertate (Legea nr. 253/2013)",
-  "in_vigoare_din": "2014-02-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2016-07-23",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 513 din 14 august 2013",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/150678",
+  "act_modificator": {
+    "titlu": "Legea nr. 151/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 545 din 20 iulie 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/180244"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/180273",
   "articole": 92,
   "cuprins": [
     {
