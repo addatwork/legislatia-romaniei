@@ -1,15 +1,15 @@
 {
   "cod": "cod-penal",
   "titlu": "Codul penal (Legea nr. 286/2009)",
-  "in_vigoare_din": "2016-07-08",
+  "in_vigoare_din": "2016-07-23",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 24 iulie 2009",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 405/2016",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 517 din 8 iulie 2016",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/179919"
+    "titlu": "Legea nr. 151/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 545 din 20 iulie 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/180244"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/180004",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/180249",
   "articole": 449,
   "cuprins": [
     {
