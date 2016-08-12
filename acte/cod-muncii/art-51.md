@@ -20,4 +20,6 @@ e) exercitarea unor funcții elective în cadrul organismelor profesionale const
 
 f) participarea la grevă.
 
+g) concediu de acomodare.
+
 (2) Contractul individual de muncă poate fi suspendat în situația absențelor nemotivate ale salariatului, în condițiile stabilite prin contractul colectiv de muncă aplicabil, contractul individual de muncă, precum și prin regulamentul intern.
