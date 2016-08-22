@@ -8,7 +8,7 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (1) Contractul individual de muncă poate fi suspendat din inițiativa angajatorului în următoarele situații:
 
-a) pe durata cercetării disciplinare prealabile, în condițiile legii;
+a) încetat efectele juridice;
 
 b) în cazul în care angajatorul a formulat plângere penală împotriva salariatului sau acesta a fost trimis în judecată pentru fapte penale incompatibile cu funcția deținută, până la rămânerea definitivă a hotărârii judecătorești;
 
@@ -26,4 +26,4 @@ e) pe durata suspendării de către autoritățile competente a avizelor, autori
 
 > Alin. (1) lit. b) teza întâi nu mai produce efecte din 2 august 2015: declarat neconstituțional prin Decizia Curții Constituționale nr. 279/2015 (Monitorul Oficial nr. 431 din 17 iunie 2015).
 
-> Alin. (1) lit. a) este suspendat din 7 iulie 2016: declarat neconstituțional prin Decizia Curții Constituționale nr. 261/2016 (Monitorul Oficial nr. 511 din 7 iulie 2016).
+> Alin. (1) lit. a) nu mai produce efecte din 22 august 2016: declarat neconstituțional prin Decizia Curții Constituționale nr. 261/2016 (Monitorul Oficial nr. 511 din 7 iulie 2016).
