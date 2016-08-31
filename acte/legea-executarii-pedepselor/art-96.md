@@ -18,6 +18,6 @@ d) în cazul participării la cursurile de școlarizare pentru formele de învă
 
 e) în cazul participării la cursurile de calificare ori recalificare profesională, se consideră 20 de zile executate pentru absolvirea unui curs de calificare ori recalificare profesională;
 
-f) în cazul elaborării de lucrări științifice publicate sau invenții și inovații brevetate, se consideră 30 de zile executate, pentru fiecare lucrare științifică sau invenție și inovație brevetate.
+f) în cazul elaborării de lucrări științifice publicate sau invenții brevetate, se consideră 20 de zile executate, indiferent de numărul lucrărilor științifice sau al invențiilor realizate, pentru întreaga durată a executării pedepsei, inclusiv în cazul pedepselor contopite.
 
 (2) Reducerea fracțiunii de pedeapsă care este considerată ca executată pe baza muncii prestate sau a instruirii școlare și formării profesionale nu poate fi revocată.
