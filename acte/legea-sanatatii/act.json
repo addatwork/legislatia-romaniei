@@ -1,16 +1,16 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2016-06-30",
+  "in_vigoare_din": "2016-09-02",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 652 din 28 august 2015",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 36/2016",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 489 din 30 iunie 2016",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/179603"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 45/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 684 din 2 septembrie 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/181416"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/179641",
-  "articole": 942,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/181479",
+  "articole": 990,
   "cuprins": [
     {
       "nivel": 0,
@@ -533,6 +533,11 @@
       "denumire": "Dispoziții comune cu privire la dreptul de stabilire și libera prestare de servicii medicale"
     },
     {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Mecanismul de alertă"
+    },
+    {
       "nivel": 1,
       "eticheta": "Capitolul III",
       "denumire": "Organizarea și funcționarea CMR"
@@ -628,6 +633,11 @@
       "denumire": "Dispoziții comune cu privire la dreptul de stabilire și libera prestare de servicii medico-dentare"
     },
     {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Mecanismul de alertă"
+    },
+    {
       "nivel": 1,
       "eticheta": "Capitolul III",
       "denumire": "Organizarea și funcționarea CMDR"
@@ -716,6 +726,16 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Dispoziții privind facilitarea exercitării dreptului de stabilire"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dispoziții cu privire la libera prestare a serviciilor farmaceutice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Mecanismul de alertă"
     },
     {
       "nivel": 1,
