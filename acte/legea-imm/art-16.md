@@ -10,7 +10,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 (1^1) În cazul în care se subcontractează de către întreprinderile mici și mijlocii părți din contractele de achiziție publică, în contractele respective vor fi incluse prevederi privind termenele și modalitatea de plată a subcontractanților, autoritățile contractante verificând îndeplinirea acestor obligații și aplicând sancțiuni contractuale, dacă este cazul.
 
-(2) Întreprinderile mici și mijlocii beneficiază de reduceri cu 50% pentru criteriile legate de cifra de afaceri, de garanția pentru participare și de garanția de bună execuție, cerute în achizițiile publice de produse, lucrări și servicii.
+(2) Abrogat.
 
 (3) Întreprinderile mici și mijlocii pot beneficia de asistență tehnică pentru facilitarea accesului la servicii de formare de specialitate în domeniul achizițiilor publice.
 
