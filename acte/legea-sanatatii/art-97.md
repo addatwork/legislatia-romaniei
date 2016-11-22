@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
 
 # Articolul 97
 
-(1) Asistența medicală publică de urgență în faza prespitalicească este asigurată de serviciile de ambulanță județene și de cel al municipiului București, precum și de echipajele integrate ale Serviciilor mobile de urgență, reanimare și descarcerare, aflate în structura inspectoratelor pentru situații de urgență, a autorităților publice locale și a spitalelor județene și regionale.
+(1) Asistența medicală publică de urgență în faza prespitalicească este asigurată de serviciile de ambulanță județene și Serviciul de Ambulanță București-Ilfov, precum și de echipajele integrate ale Serviciilor mobile de urgență, reanimare și descarcerare, aflate în structura inspectoratelor pentru situații de urgență, a autorităților publice locale și a spitalelor județene și regionale.
 
 (2) Serviciile de ambulanță județene pot fi organizate și pot acționa în structuri zonale sau interjudețene în baza unor criterii operative.
 
