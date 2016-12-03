@@ -10,16 +10,18 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 a) furnizarea de informații privind piața muncii și evoluția ocupațiilor;
 
-b) evaluarea și autoevaluarea personalității în vederea orientării profesionale;
+b) profilarea și încadrarea în nivelul de ocupabilitate: ușor ocupabil, mediu ocupabil, greu ocupabil și foarte greu ocupabil;
 
 c) dezvoltarea abilității și încrederii în sine a persoanelor în căutarea unui loc de muncă, în vederea luării de către acestea a deciziei privind propria carieră;
 
-d) instruirea în metode și tehnici de căutare a unui loc de muncă.
+d) instruirea în metode și tehnici de căutare a unui loc de muncă;
 
-(2) Informarea și consilierea profesională se realizează de centre specializate, organizate în cadrul agențiilor pentru ocuparea forței de muncă, precum și de alte centre și furnizori de servicii din sectorul public sau privat, acreditați, care încheie cu agențiile pentru ocuparea forței de muncă contracte, în condițiile legii.
+e) îndrumarea pe parcursul procesului de integrare socioprofesională la noul loc de muncă.
 
-(3) Informarea privind piața muncii, stabilirea traseului profesional, evaluarea și autoevaluarea se realizează prin autoinformare, prin acordarea de servicii de consiliere individuală sau de grup oferite, la cerere, persoanelor în căutarea unui loc de muncă sau în cadrul job-cluburilor organizate de agențiile pentru ocuparea forței de muncă.
+(2) Serviciile prevăzute la alin. (1) se realizează în cadrul agențiilor pentru ocuparea forței de muncă, iar serviciile prevăzute la alin. (1) lit. a), c)-e) se pot realiza și de furnizori de servicii din sectorul public sau privat acreditați.
 
-(4) Consilierea profesională și instruirea în metode și tehnici de căutare a unui loc de muncă și de prezentare la interviuri în vederea ocupării se realizează de către consilieri de orientare a carierei, în cadrul centrelor de informare și consiliere privind cariera sau, la cerere, în cadrul altor forme organizate de instruire.
+(3) Persoanele cărora le-a fost stabilit nivelul de ocupabilitate greu și foarte greu ca urmare a profilării pot beneficia de serviciile prevăzute la alin. (1) lit. e) după încadrarea în muncă pe o perioadă de maximum 3 luni, cu acordul angajatorului.
+
+(4) Procedura de profilare a persoanelor în căutarea unui loc de muncă înregistrate la agențiile pentru ocuparea forței de muncă se aprobă prin ordin al președintelui Agenției Naționale pentru Ocuparea Forței de Muncă.
 
 2. Medierea muncii

@@ -6,4 +6,6 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 81
 
-Măsurile de stimulare prevăzute la art. 80 nu se acordă pe perioadele în care raporturile de muncă sau de serviciu sunt suspendate.
+(1) Măsurile de stimulare prevăzute la art. 80 nu se acordă pe perioadele în care raporturile de muncă sau de serviciu sunt suspendate.
+
+(2) Măsura de stimulare prevăzută la art. 80 se acordă proporțional cu timpul efectiv lucrat de absolvent, precum și pentru perioadele în care persoana se află în concediu de odihnă.
