@@ -28,19 +28,19 @@ g) durata deținerii spațiului cu destinația de sediu social este expirată.
 
 (4) Declararea ca inactiv a contribuabilului/plătitorului, precum și reactivarea acestuia se efectuează de către organul fiscal central, prin decizie, emisă conform competențelor și procedurii stabilite prin ordin al președintelui A.N.A.F., care se comunică contribuabilului/plătitorului.
 
-(5) Contribuabilul/Plătitorul declarat inactiv se reactivează dacă sunt îndeplinite, cumulativ, următoarele condiții:
+(5) Contribuabilul/Plătitorul declarat inactiv conform alin. (1) lit. a), d)-g) se reactivează dacă sunt îndeplinite, cumulativ, următoarele condiții:
 
 a) își îndeplinește toate obligațiile declarative prevăzute de lege;
 
-b) nu înregistrează obligații fiscale restante;
+b) nu înregistrează obligații fiscale restante.
 
-c) organul fiscal central constată că funcționează la domiciliul fiscal declarat.
+(5^1) Contribuabilul/Plătitorul declarat inactiv conform alin. (1) lit. b) și c) se reactivează dacă sunt îndeplinite, cumulativ, condițiile prevăzute la alin. (5) și dacă organul fiscal central care a propus reactivarea constată că acesta funcționează la domiciliul fiscal declarat.
 
-(6) În cazul contribuabilului/plătitorului prevăzut la alin. (1) lit. d)-g), în vederea reactivării, pe lângă condițiile prevăzute la alin. (5), trebuie să nu se mai afle în situația pentru care a fost declarat inactiv, conform mențiunilor înscrise în registrele în care a fost înregistrat.
+(6) În cazul contribuabilului/plătitorului prevăzut la alin. (1) lit. d)-g), în vederea reactivării, pe lângă condițiile prevăzute la alin. (5), trebuie să nu se mai afle în situația pentru care a fost declarat inactiv, conform mențiunilor înscrise în registrele în care a fost înregistrat, precum în nicio altă situație din cele prevăzute la alin. (1) lit. d)-g).
 
 (7) Condiția prevăzută la alin. (5) lit. a) se consideră îndeplinită și în cazul în care obligațiile fiscale au fost stabilite, prin decizie, de către organul fiscal central.
 
-(8) Prin excepție de la prevederile alin. (5), contribuabilul/plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare se reactivează de organul fiscal central, la cererea acestora, după îndeplinirea obligațiilor declarative.
+(8) Prin excepție de la prevederile alin. (5), (5^1) și (6), contribuabilul/plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare se reactivează de organul fiscal central, la cererea acestora, după îndeplinirea obligațiilor declarative.
 
 (9) Ori de câte ori se constată că un contribuabil/plătitor a fost declarat inactiv din eroare, organul fiscal central emitent anulează decizia de declarare a contribuabilului/plătitorului ca inactiv, cu efect pentru viitor și pentru trecut.
 
