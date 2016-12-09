@@ -30,7 +30,7 @@ d) alte sume încasate în condițiile legii și se utilizează pentru finanțar
 
 (8) Procedura de eliberare și termenul de plată a certificatelor prevăzute la alin. (7) se stabilesc prin protocol încheiat între Agenția Națională și Uniunea Națională a Notarilor Publici din România. Protocolul se aprobă prin ordin cu caracter normativ al directorului general al Agenției Naționale și hotărâre a Consiliului Uniunii Naționale a Notarilor Publici din România și se publică în Monitorul Oficial al României, Partea I.
 
-(8^1) Cuantumul onorariului notarial achitat de Agenția Națională pentru eliberarea de către notarii publici a certificatelor de moștenitor, a certificatelor de moștenitor suplimentar, a certificatelor de legatar și a certificatelor de vacanță succesorală, întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, se stabilește, în condițiile legii, prin ordin comun al ministrului justiției și al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
+(8^1) Cuantumul onorariului notarial achitat de Agenția Națională pentru eliberarea de către notarii publici a certificatelor de moștenitor, a certificatelor de moștenitor suplimentar, a certificatelor de legatar și a certificatelor de vacanță succesorală, întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, se stabilește, la propunerea Consiliului Uniunii Naționale a Notarilor Publici din România, prin ordin comun al ministrului justiției și al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
 
 (9) Plata certificatelor de moștenitor se face de către Agenția Națională conform procedurii prevăzute la alin. (8), cu excepția certificatelor de moștenitor eliberate ulterior împlinirii unui termen de 2 ani de la data finalizării înregistrării sistematice.
 
@@ -98,7 +98,7 @@ b) Agenția Națională poate angaja personal cu contract de muncă pe perioadă
 
 c) prin fișa postului se stabilesc atribuțiile corespunzătoare nivelului de pregătire profesională a întregului personal angajat în cadrul Agenției Naționale și al unităților subordonate, în vederea îndeplinirii activităților specifice instituției, inclusiv activitățile de recepție și cele corespunzătoare Programului național de cadastru și carte funciară, indiferent de modul de finanțare;
 
-d) personalul angajat pentru implementarea Programului național în condițiile prevăzute la lit. b) beneficiază de toate drepturile de natură salarială stabilite în condițiile legii, în mod similar celor dobândite anterior de personalul angajat pe perioadă nedeterminată, cu încadrarea în prevederile bugetare aprobate cu această destinație.
+d) întreg personalul Agenției Naționale și instituțiilor subordonate, inclusiv personalul nou angajat în condițiile lit. b), beneficiază de toate drepturile, inclusiv drepturile de natură salarială dobândite anterior de personalul angajat pe perioadă nedeterminată.
 
 (29) În cadrul Programului național de cadastru și carte funciară se cofinanțează și lucrările de înregistrare sistematică demarate de unitățile administrativ-teritoriale.
 
@@ -116,7 +116,7 @@ d) personalul angajat pentru implementarea Programului național în condițiile
 
 (34^2) Prin excepție de la prevederile alin. (34^1), în unitățile administrativ-teritoriale în care nu sunt terenuri în extravilan, unitățile administrativ-teritoriale beneficiare prevăzute la alin. (34^1) pot demara lucrările de înregistrare sistematică la nivelul sectoarelor cadastrale din intravilan.
 
-(34^3) Finanțarea lucrărilor de înregistrare sistematică prevăzute la alin. (34^1) și (34^2) se efectuează prin alocarea fiecărei unități administrativ-teritoriale de sume de la bugetul Agenției Naționale, prin bugetele oficiilor teritoriale, în limita bugetului aprobat și a acordului Consiliului de administrație, pe bază de contract de finanțare anual, care va conține inclusiv clauze referitoare la procedura de monitorizare a lucrărilor de către Agenția Națională, prin oficiile teritoriale.
+(34^3) Finanțarea lucrărilor de înregistrare sistematică prevăzute la alin. (34^1) și (34^2) se efectuează prin alocarea fiecărei unități administrativ-teritoriale de sume de la bugetul Agenției Naționale, prin bugetele oficiilor teritoriale, în limita bugetului aprobat și a acordului Consiliului de administrație, pe bază de contract de finanțare multianual, care va conține inclusiv clauze referitoare la procedura de monitorizare a lucrărilor de către Agenția Națională, prin oficiile teritoriale.
 
 (34^4) Alocarea sumelor aprobate cu destinația prevăzută la alin. (34^1) și (34^2) unităților administrativ-teritoriale beneficiare se realizează ca urmare a aprobării de către Consiliul de administrație, de la o poziție distinctă de transferuri, din bugetul Agenției Naționale, prin bugetele oficiilor teritoriale, și constituie surse de finanțare complementare pentru bugetele acestora. Sumele primite de unitățile administrativ-teritoriale se evidențiază la o poziție distinctă de venituri în bugetele acestora.
 
@@ -132,7 +132,7 @@ d) personalul angajat pentru implementarea Programului național în condițiile
 
 (34^10) Efectuarea lucrărilor de înregistrare sistematică derulate în condițiile alin. (34^1) și (34^2) se face cu respectarea dispozițiilor alin. (7)-(9), precum și a dispozițiilor art. 11 alin. (2)-art. 17.
 
-(34^11) Unitățile administrativ-teritoriale beneficiare ale finanțării complementare prevăzute la alin. (34^1) și (34^2) au obligația de a respecta legislația în materia achizițiilor publice în vigoare, în ceea privește organizarea și derularea procedurilor de atribuire a contractelor de servicii, respectarea obligațiilor din contractele de finanțare, precum și a modului de utilizare a sumelor alocate din bugetul Agenției Naționale prin program, potrivit destinației pentru care au fost alocate.
+(34^11) Prevederile Legii nr. 98/2016 privind achizițiile publice, cu completările ulterioare, nu se aplică pentru atribuirea contractelor de achiziție publică/acordurilor-cadru de servicii care au ca obiect contractarea serviciilor de înregistrare sistematică, de către unitățile administrativ-teritoriale sau de către Agenția Națională, în aplicarea alin. (23).
 
 (34^12) Unitățile administrativ-teritoriale beneficiare au obligația să transmită Agenției Naționale toate documentele necesare monitorizării și finanțării prin program a obiectivului prevăzut la alin. (34^1) și (34^2) și sunt responsabile pentru realitatea, exactitatea și legalitatea datelor prezentate.
 
