@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 # Articolul 22 - Scutirea de impozit a profitului reinvestit
 
-(1) Profitul investit în echipamente tehnologice, calculatoare electronice și echipamente periferice, mașini și aparate de casă, de control și de facturare, precum și în programe informatice, produse și/sau achiziționate, inclusiv în baza contractelor de leasing financiar, și puse în funcțiune, folosite în scopul desfășurării activității economice, este scutit de impozit. Activele corporale pentru care se aplică scutirea de impozit sunt cele prevăzute în subgrupa 2.1, respectiv în clasa 2.2.9 din Catalogul privind clasificarea și duratele normale de funcționare a mijloacelor fixe.
+(1) Profitul investit în echipamente tehnologice, calculatoare electronice și echipamente periferice, mașini și aparate de casă, de control și de facturare, în programe informatice, precum și pentru dreptul de utilizare a programelor informatice, produse și/sau achiziționate, inclusiv în baza contractelor de leasing financiar, și puse în funcțiune, folosite în scopul desfășurării activității economice, este scutit de impozit. Activele corporale pentru care se aplică scutirea de impozit sunt cele prevăzute în subgrupa 2.1, respectiv în clasa 2.2.9 din Catalogul privind clasificarea și duratele normale de funcționare a mijloacelor fixe, aprobat prin hotărâre a Guvernului.
 
 (2) Profitul investit potrivit alin. (1) reprezintă soldul contului de profit și pierdere, respectiv profitul contabil brut cumulat de la începutul anului, obținut până în trimestrul sau în anul punerii în funcțiune a activelor prevăzute la alin. (1). Scutirea de impozit pe profit aferentă investițiilor realizate se acordă în limita impozitului pe profit datorat pentru perioada respectivă.
 
@@ -32,4 +32,4 @@ c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile �
 
 (10) Contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) aplică prevederile prezentului articol în mod corespunzător pentru anul fiscal modificat.
 
-(11) Prevederile prezentului articol se aplică pentru profitul reinvestit în activele prevăzute la alin. (1) produse și/sau achiziționate și puse în funcțiune până la data de 31 decembrie 2016 inclusiv.
+(11) Abrogat.
