@@ -32,4 +32,4 @@ g) promovează drepturile persoanelor cu handicap în toate activitățile pe ca
 
 (5) Certificatele emise potrivit prevederilor alin. (4) pot fi contestate de titularii acestora, în termen de 30 de zile calendaristice de la comunicare, la Comisia superioară de evaluare a persoanelor adulte cu handicap, denumită în continuare Comisia superioară.
 
-(6) Activitatea comisiilor de evaluare este coordonată metodologic de Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.
+(6) Activitatea comisiilor de evaluare este coordonată metodologic de Ministerul Muncii și Justiției Sociale.

@@ -24,7 +24,7 @@ d) un psiholog;
 
 e) un asistent social.
 
-(5) Componența nominală a comisiei de evaluare se aprobă prin hotărâre de consiliul județean, după caz, local al sectorului municipiului București, cu avizul Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.
+(5) Componența nominală a comisiei de evaluare se aprobă prin hotărâre de consiliul județean, după caz, local al sectorului municipiului București, cu avizul Ministerului Muncii și Justiției Sociale.
 
 (6) Președintele comisiei de evaluare, fără a fi funcționar public, face parte din structura de personal a direcției generale de asistență socială și protecția copilului județene, respectiv a sectorului municipiului București.
 
@@ -34,4 +34,4 @@ e) un asistent social.
 
 (9) Activitatea de secretariat a comisiilor de evaluare este asigurată de personal care face parte din structura direcției generale de asistență socială și protecția copilului din subordinea consiliilor județene, respectiv ale sectoarelor municipiului București.
 
-(10) Criteriile medicopsihosociale pe baza cărora se stabilește încadrarea în grad și tip de handicap sunt aprobate prin ordin comun al ministrului muncii, familiei, protecției sociale și persoanelor vârstnice și al ministrului sănătății.
+(10) Criteriile medicopsihosociale pe baza cărora se stabilește încadrarea în grad și tip de handicap sunt aprobate prin ordin comun al ministrului muncii și justiției sociale și al ministrului sănătății.

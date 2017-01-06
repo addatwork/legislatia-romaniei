@@ -14,7 +14,7 @@ b) președintele Consiliului Național al Dizabilității din România;
 
 c) un reprezentant al Autorității Naționale pentru Protecția Drepturilor Copilului;
 
-d) un reprezentant al Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice;
+d) un reprezentant al Ministerului Muncii și Justiției Sociale;
 
 e) un reprezentant al Ministerului Sănătății;
 
