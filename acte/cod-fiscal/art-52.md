@@ -6,7 +6,7 @@ cale: ["Titlul III"]
 
 # Articolul 52 - Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderii în cursul anului
 
-(1) Dacă în cursul unui an fiscal o microîntreprindere realizează venituri mai mari de 100.000 euro sau ponderea veniturilor realizate din consultanță și management în veniturile totale este de peste 20% inclusiv, aceasta datorează impozit pe profit, începând cu trimestrul în care s-a depășit oricare dintre aceste limite.
+(1) Dacă în cursul unui an fiscal o microîntreprindere realizează venituri mai mari de 500.000 euro sau ponderea veniturilor realizate din consultanță și management în veniturile totale este de peste 20% inclusiv, aceasta datorează impozit pe profit, începând cu trimestrul în care s-a depășit oricare dintre aceste limite.
 
 (2) Limitele fiscale prevăzute la alin. (1) se verifică pe baza veniturilor înregistrate cumulat de la începutul anului fiscal. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar precedent.
 

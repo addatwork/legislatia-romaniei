@@ -18,7 +18,7 @@ a) la locul unde se află funcția de bază, prin aplicarea cotei de 16% asupra 
 
 (iii) contribuțiile la fondurile de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
 
-(iv) primele de asigurare voluntară de sănătate conform Legii nr. 95/2006, republicată, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+(iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, definite conform Legii nr. 95/2006, republicată, cu modificările și completările ulterioare, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
 
 b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 16% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
 

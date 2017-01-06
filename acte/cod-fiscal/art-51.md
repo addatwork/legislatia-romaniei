@@ -8,9 +8,9 @@ cale: ["Titlul III"]
 
 (1) Cotele de impozitare pe veniturile microîntreprinderilor sunt:
 
-a) 1% pentru microîntreprinderile care au peste 2 salariați, inclusiv;
+a) 1% pentru microîntreprinderile care au unul sau mai mulți salariați;
 
-b) 2% pentru microîntreprinderile care au un salariat;
+b) Abrogată.
 
 c) 3%, pentru microîntreprinderile care nu au salariați.
 

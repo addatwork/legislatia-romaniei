@@ -12,7 +12,7 @@ a) a realizat venituri, altele decât cele obținute din desfășurarea activit�
 
 b) a realizat venituri, altele decât cele din consultanță și management, în proporție de peste 80% din veniturile totale;
 
-c) a realizat venituri care nu au depășit echivalentul în lei a 100.000 euro. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
+c) a realizat venituri care nu au depășit echivalentul în lei a 500.000 euro. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
 
 d) capitalul social al acesteia este deținut de persoane, altele decât statul și unitățile administrativ-teritoriale;
 
