@@ -6,4 +6,4 @@ cale: ["Capitolul IV"]
 
 # Articolul 38
 
-Persoanele prevăzute la art. 4 sunt plătitoare de impozit pe venit în condițiile prevăzute de Legea nr. 571/2003, cu modificările și completările ulterioare.
+Persoanele prevăzute la art. 4 sunt plătitoare de impozit pe venit în condițiile prevăzute de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.

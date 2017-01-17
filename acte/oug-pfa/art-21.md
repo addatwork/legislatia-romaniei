@@ -8,9 +8,9 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (1) PFA își încetează activitatea și este radiată din registrul comerțului în următoarele cazuri:
 
-a) prin deces;
+a) prin decesul titularului PFA;
 
-b) prin voința acesteia;
+b) prin voința titularului PFA;
 
 c) în condițiile art. 25 din Legea nr. 26/1990, republicată, cu modificările și completările ulterioare.
 
