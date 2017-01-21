@@ -12,7 +12,9 @@ a) longitudinale, care pot fi:
 
 1. de separare a sensurilor de circulație;
 
-2. de separare a benzilor pe același sens; b) de delimitare a părții carosabile;
+2. de separare a benzilor pe același sens;
+
+b) de delimitare a părții carosabile;
 
 c) transversale, care pot fi:
 
@@ -22,7 +24,9 @@ c) transversale, care pot fi:
 
 3. de traversare pentru pietoni;
 
-4. de traversare pentru bicicliști; d) diverse, care pot fi:
+4. de traversare pentru bicicliști;
+
+d) diverse, care pot fi:
 
 1. de ghidare;
 
@@ -34,7 +38,9 @@ c) transversale, care pot fi:
 
 5. pentru locuri de parcare;
 
-6. săgeți sau inscripții; e) laterale aplicate pe:
+6. săgeți sau inscripții;
+
+e) laterale aplicate pe:
 
 1. lucrări de arta (poduri, pasaje denivelate, ziduri de sprijin);
 

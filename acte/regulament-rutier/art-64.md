@@ -16,7 +16,9 @@ b) de reglementare, care pot fi:
 
 2. de interzicere sau restricție;
 
-3. de obligare; c) de orientare și informare, care pot fi:
+3. de obligare;
+
+c) de orientare și informare, care pot fi:
 
 1. de orientare;
 
@@ -26,7 +28,9 @@ b) de reglementare, care pot fi:
 
 4. panouri adiționale;
 
-5. indicatoare kilometrice și hectometrice; d) mijloace de semnalizare a lucrărilor, care cuprind:
+5. indicatoare kilometrice și hectometrice;
+
+d) mijloace de semnalizare a lucrărilor, care cuprind:
 
 1. indicatoare rutiere temporare;
 

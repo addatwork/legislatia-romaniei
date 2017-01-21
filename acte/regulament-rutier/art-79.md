@@ -18,7 +18,9 @@ a) marcajul cu linie discontinuă simplă:
 
 4. pentru a separa, pe autostrăzi, benzile de accelerare sau de decelerare de benzile curente de circulație;
 
-5. pentru marcaje de ghidare în intersecții; b) marcajul cu linie discontinuă dublă, pentru delimitarea benzilor reversibile. Pe asemenea benzi marcajul este însoțit de dispozitive luminoase speciale prevăzute la art. 56.
+5. pentru marcaje de ghidare în intersecții;
+
+b) marcajul cu linie discontinuă dublă, pentru delimitarea benzilor reversibile. Pe asemenea benzi marcajul este însoțit de dispozitive luminoase speciale prevăzute la art. 56.
 
 (2) Linia continuă se folosește în următoarele situații:
 

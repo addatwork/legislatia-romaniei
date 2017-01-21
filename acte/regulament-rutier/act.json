@@ -1,16 +1,16 @@
 {
   "cod": "regulament-rutier",
   "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
-  "in_vigoare_din": "2015-02-14",
+  "in_vigoare_din": "2017-01-21",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 11/2015",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 35 din 15 ianuarie 2015",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/164672"
+    "titlu": "Hotărârea Guvernului nr. 965/2016",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.035 din 22 decembrie 2016",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/184971"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/164784",
-  "articole": 225,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/184740",
+  "articole": 229,
   "anexe": 6,
   "cuprins": [
     {
@@ -272,6 +272,11 @@
       "nivel": 2,
       "eticheta": "§3",
       "denumire": "Anularea permisului de conducere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "§4",
+      "denumire": "Ridicarea vehiculelor"
     },
     {
       "nivel": 1,
