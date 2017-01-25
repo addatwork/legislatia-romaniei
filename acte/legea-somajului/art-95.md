@@ -18,8 +18,6 @@ cale: ["Capitolul V", "Secțiunea a 4-a"]
 
 (1^5) În cazul în care suma cuvenită, prevăzută la alin. (1^4), este mai mare, diferența se recuperează prin intermediul agenției pentru ocuparea forței de muncă județene, respectiv a municipiului București, din bugetul asigurărilor pentru șomaj, în condițiile stabilite prin normele metodologice de aplicare a prezentei legi.
 
-(2) Măsurile de sprijin de natura ajutorului de stat, în sensul art. 87 alin. (1) din Tratatul de instituire a Comunității Europene, prevăzute în prezenta lege, se vor acorda în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 117/2006 privind procedurile naționale în domeniul ajutorului de stat, aprobată cu modificări și completări prin Legea nr. 137/2007
-
-.
+(2) Măsurile de sprijin de natura ajutorului de stat, în sensul art. 87 alin. (1) din Tratatul de instituire a Comunității Europene, prevăzute în prezenta lege, se vor acorda în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 117/2006 privind procedurile naționale în domeniul ajutorului de stat, aprobată cu modificări și completări prin Legea nr. 137/2007.
 
 (3) Acordarea facilităților de natura ajutorului de minimis, prevăzute de prezenta lege, se face în baza schemelor de ajutor de minimis, elaborate cu respectarea reglementărilor în domeniu, aprobate prin ordin al președintelui Agenției Naționale pentru Ocuparea Forței de Muncă.
