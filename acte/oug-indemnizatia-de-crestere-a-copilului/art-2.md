@@ -42,7 +42,7 @@ k) au însoțit soțul/soția trimis/trimisă în misiune permanentă în străi
 
 l) au efectuat sau efectuează serviciul militar pe bază de voluntariat, au fost concentrați, mobilizați sau în prizonierat;
 
-m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației și Cercetării Științifice, cu excepția situației de întrerupere a cursurilor din motive medicale;
+m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației Naționale și Cercetării Științifice, cu excepția situației de întrerupere a cursurilor din motive medicale;
 
 n) au calitatea de doctorand, în condițiile prevăzute de Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare;
 
