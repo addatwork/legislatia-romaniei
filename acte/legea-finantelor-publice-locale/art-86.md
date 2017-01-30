@@ -14,4 +14,4 @@ b) art. 33 alin. (4) lit. f) și g) intră în vigoare la data de 1 ianuarie 200
 
 c) art. 26 alin. (7), art. 33 alin. (8) și art. 41, care intra în vigoare la data de 1 ianuarie 2008, în vederea fundamentării proiecției bugetare pentru anul 2009.
 
-(2) Pe data intrării în vigoare a prezentei legi se abrogă Ordonanța de urgență a Guvernului nr. 45/2003 privind finanțele publice locale, publicată în Monitorul Oficial al României, Partea I, nr. 431 din 19 iunie 2003, aprobată cu modificări și completări prin Legea nr. 108/2004, cu modificările și completările ulterioare, precum și orice alte dispoziții contrare.
+(2) Pe data intrării în vigoare a prezentei legi se abrogă Ordonanța de urgență a Guvernului nr. 45/2003 privind finanțele publice locale, publicată în Monitorul Oficial al României, Partea I, nr. 431 din 19 iunie 2003, aprobată cu modificări și completări prin Legea nr. 108/2004,cu modificările și completările ulterioare, precum și orice alte dispoziții contrare.

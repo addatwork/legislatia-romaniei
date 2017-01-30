@@ -20,6 +20,8 @@ c) pentru acoperirea definitivă a eventualelor deficite ale secțiunilor de fun
 
 (1^3) Avansul acordat promotorilor de proiecte finanțate din fonduri externe nerambursabile care au calitatea de ordonatori de credite ai bugetului local, rămas neutilizat la finele exercițiului bugetar, se reflectă în excedentul bugetului local și se utilizează în anul următor cu aceeași destinație, în cadrul secțiunii de dezvoltare.
 
+(1^4) Acoperirea definitivă la sfârșitul anului, a eventualelor deficite ale secțiunilor de funcționare și dezvoltare, după caz, se poate face în baza dispoziției ordonatorului principal de credite, sau persoanei căreia i s-au delegat aceste atribuții, atunci când deficitul rezultat la sfârșitul exercițiului bugetar, este mai mic sau egal cu sumele aprobate în baza hotărârilor autorităților deliberative pentru destinațiile prevăzute la alin. (1) lit. a) și b).
+
 (2) Abrogat.
 
 (3) Abrogat.
