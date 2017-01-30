@@ -54,6 +54,8 @@ q) indemnizațiile lunare plătite conform legii de angajatori pe perioada de ne
 
 r) remunerația brută primită pentru activitatea prestată de zilieri, potrivit legii;
 
+r^1) veniturile obținute de către persoanele fizice care desfășoară activități în cadrul misiunilor diplomatice, oficiilor consulare și institutelor culturale românești din străinătate, în conformitate cu prevederile pct. 5 alin. (1) din cap. IV lit. B al anexei nr. V la Legea-cadru nr. 284/2010 privind salarizarea unitară a personalului plătit din fonduri publice, cu modificările și completările ulterioare;
+
 s) orice alte sume sau avantaje în bani ori în natură.
 
 (3) Avantajele, în bani sau în natură, cu excepția celor prevăzute la alin. (4), primite în legătură cu o activitate menționată la alin. (1) și (2) includ, însă nu sunt limitate la:
