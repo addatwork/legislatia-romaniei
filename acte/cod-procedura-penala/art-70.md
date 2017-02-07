@@ -17,3 +17,5 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
 (5) Procurorul recuzat poate participa la soluționarea cererii privitoare la măsura preventivă și poate efectua acte sau dispune orice măsuri care justifică urgența.
 
 (6) În caz de admitere a abținerii sau a recuzării, se va stabili în ce măsură actele îndeplinite ori măsurile dispuse se mențin.
+
+> Art. 70 este suspendat din 7 februarie 2017, în măsura în care asupra cererii de recuzare a procurorului formulate în faza de judecată, în camera preliminară sau în fața judecătorului de drepturi și libertăți se pronunță procurorul ierarhic superior: declarat neconstituțional prin Decizia Curții Constituționale nr. 625/2016 (Monitorul Oficial nr. 107 din 7 februarie 2017).
