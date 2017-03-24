@@ -1,15 +1,15 @@
 {
   "cod": "cod-procedura-civila",
   "titlu": "Codul de procedură civilă (Legea nr. 134/2010)",
-  "in_vigoare_din": "2016-05-09",
+  "in_vigoare_din": "2017-03-24",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 247 din 10 aprilie 2015",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 169/2016",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 353 din 9 mai 2016",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178270"
+    "titlu": "Legea nr. 17/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 196 din 21 martie 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/187623"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/178304",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/187260",
   "articole": 1134,
   "cuprins": [
     {
@@ -825,7 +825,7 @@
     {
       "nivel": 3,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Executarea hotărârilor judecătorești referitoare la minori"
+      "denumire": "Executarea hotărârilor judecătorești și a altor titluri executorii referitoare la minori"
     },
     {
       "nivel": 0,
