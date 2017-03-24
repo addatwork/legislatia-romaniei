@@ -18,4 +18,4 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 6-a"]
 
 (6) În caz de admitere a abținerii sau a recuzării, se va stabili în ce măsură actele îndeplinite ori măsurile dispuse se mențin.
 
-> Art. 70 este suspendat din 7 februarie 2017, în măsura în care asupra cererii de recuzare a procurorului formulate în faza de judecată, în camera preliminară sau în fața judecătorului de drepturi și libertăți se pronunță procurorul ierarhic superior: declarat neconstituțional prin Decizia Curții Constituționale nr. 625/2016 (Monitorul Oficial nr. 107 din 7 februarie 2017).
+> Art. 70 nu mai produce efecte din 24 martie 2017, în măsura în care asupra cererii de recuzare a procurorului formulate în faza de judecată, în camera preliminară sau în fața judecătorului de drepturi și libertăți se pronunță procurorul ierarhic superior: declarat neconstituțional prin Decizia Curții Constituționale nr. 625/2016 (Monitorul Oficial nr. 107 din 7 februarie 2017).
