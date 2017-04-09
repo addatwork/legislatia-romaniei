@@ -1,22 +1,15 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2017-04-07",
+  "in_vigoare_din": "2017-04-09",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 652 din 28 august 2015",
-  "act_modificator": [
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 45/2016",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 684 din 2 septembrie 2016",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/181416"
-    },
-    {
-      "titlu": "Legea nr. 45/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 229 din 4 aprilie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/187930"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/187410",
+  "act_modificator": {
+    "titlu": "Legea nr. 48/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 239 din 6 aprilie 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188004"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/187439",
   "articole": 990,
   "cuprins": [
     {

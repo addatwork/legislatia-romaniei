@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul I", "Secțiunea a 2-a"]
 
 # Articolul 93
 
-(1) Acordarea primului ajutor de bază, fără echipamente specifice, se efectuează de orice persoană instruită în acest sens sau de persoane fără instruire prealabilă acționând la indicațiile personalului specializat din cadrul dispeceratelor medicale de urgență sau al serviciilor de urgență prespitalicească de tip SMURD și serviciului de ambulanță județean și Serviciului de Ambulanță București-Ilfov, având ca scop prevenirea complicațiilor și salvarea vieții până la sosirea unui echipaj de intervenție.
+(1) Acordarea primului ajutor de bază, fără echipamente specifice, se efectuează de orice persoană instruită în acest sens sau de persoane fără instruire prealabilă acționând la indicațiile personalului specializat din cadrul dispeceratelor medicale de urgență sau al serviciilor de urgență prespitalicească de tip SMURD și serviciului de ambulanță județean sau al municipiului București, având ca scop prevenirea complicațiilor și salvarea vieții până la sosirea unui echipaj de intervenție.
 
 (2) Fiecare cetățean are obligația să anunțe direct sau să se asigure că un caz de urgență a fost anunțat deja, la numărul 112, înainte sau concomitent cu acordarea primului ajutor, fiind obligat să respecte indicațiile specializate oferite de personalul dispeceratului de urgență.
 
