@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul X"]
 
 # Punctul 34 din titlul IV
 
-(1) În aplicarea art. 114 alin. (1) din Codul fiscal, în această categorie se includ, de exemplu, următoarele venituri realizate de persoanele fizice:
+(1) În aplicarea art. 114 din Codul fiscal, în această categorie se includ, pe lângă veniturile enumerate la art. 114 alin. (2) din Codul fiscal, de exemplu, și următoarele venituri realizate de persoanele fizice:
 
 a) remunerațiile pentru munca prestată în interesul unităților aparținând Administrației Naționale a Penitenciarelor, precum și în atelierele locurilor de deținere, acordate, potrivit legii, condamnaților care execută pedepse privative de libertate;
 

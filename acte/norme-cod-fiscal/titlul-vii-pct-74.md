@@ -6,13 +6,17 @@ cale: ["Titlul VII", "Capitolul X", "Secțiunea a 6-a"]
 
 # Punctul 74 din titlul VII
 
-(1) În baza art. 302 alin. (1) lit. b) din Codul fiscal persoana impozabilă neînregistrată și care nu este obligată să se înregistreze în scopuri de TVA în România, nestabilită pe teritoriul Uniunii Europene, poate solicita rambursarea taxei aferente importurilor și achizițiilor de bunuri mobile corporale și de servicii, efectuate în România. Taxa pe valoarea adăugată se rambursează de către România, dacă persoana impozabilă respectivă îndeplinește următoarele condiții:
+(1) În baza art. 302 alin. (1) lit. b) din Codul fiscal, persoana impozabilă neînregistrată și care nu este obligată să se înregistreze în scopuri de TVA în România conform art. 316 din Codul fiscal, nestabilită pe teritoriul Uniunii Europene, poate solicita rambursarea taxei aferente importurilor și achizițiilor de bunuri mobile corporale și de servicii efectuate în România. Taxa pe valoarea adăugată se rambursează de către România, dacă persoana impozabilă respectivă îndeplinește următoarele condiții:
 
 a) pe parcursul perioadei de rambursare nu a avut în România sediul activității sale economice sau un sediu fix de la care să fi efectuat operațiuni economice sau, în lipsa unor astfel de sedii fixe, domiciliul sau reședința sa obișnuită;
 
 b) pe parcursul perioadei de rambursare nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României, cu excepția următoarelor operațiuni:
 
-1. prestarea de servicii de transport și de servicii auxiliare acestora, scutite în temeiul art. 294 alin. (1) lit. c)-n), art. 295 alin. (1) lit. c) și art. 296 din Codul fiscal; 2. livrarea de bunuri și prestarea de servicii către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal.
+1. prestarea de servicii de transport și de servicii auxiliare acestora, scutite în temeiul art. 294 alin. (1) lit. c)-n), art. 295 alin. (1) lit. c) și art. 296 din Codul fiscal;
+
+2. livrarea de bunuri și prestarea de servicii către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal;
+
+3. prestarea de servicii electronice, de telecomunicații, de radiodifuziune sau de televiziune către persoane neimpozabile stabilite în România, supuse regimului special prevăzut la art. 314 din Codul fiscal.
 
 (2) Nu se va acorda rambursarea pentru:
 
@@ -32,7 +36,7 @@ b) operațiuni efectuate către o persoană care are obligația de a plăti TVA 
 
 (4) Perioada pentru care se rambursează taxa pe valoarea adăugată este de maximum un an calendaristic și de minimum 3 luni calendaristice. Cererile de rambursare pot însă viza o perioadă mai mică de 3 luni, în cazul în care aceasta reprezintă perioada rămasă până la sfârșitul anului calendaristic.
 
-(5) Pentru a îndeplini condițiile pentru rambursare, orice persoană impozabilă prevăzută la alin. (3) trebuie să desemneze un reprezentant în România în scopul rambursării.
+(5) Pentru a îndeplini condițiile pentru rambursare, orice persoană impozabilă prevăzută la alin. (1) trebuie să desemneze un reprezentant în România în scopul rambursării. Prin excepție persoanele prevăzute la art. 314 alin. (11) din Codul fiscal nu au obligația de a desemna un reprezentant în România în scopul rambursării, toate obligațiile reprezentantului, prevăzute de prezentul punct, revenind acestor persoane.
 
 (6) Reprezentantul prevăzut la alin. (5) acționează în numele și în contul persoanei impozabile pe care o reprezintă și este ținut răspunzător individual și în solidar alături de persoana impozabilă prevăzută la alin. (3) pentru obligațiile și drepturile persoanei impozabile cu privire la cererea de rambursare.
 

@@ -18,4 +18,30 @@ a) bunurile, mărfurile și serviciile acordate acționarilor sau asociaților, 
 
 b) cheltuielile cu chiria și întreținerea spațiilor puse la dispoziție acestora.
 
+(4^1) Exemplu privind aplicarea prevederilor art. 25 alin. (4) lit. e) din Codul fiscal: La sfârșitul anului 2017, societatea A prezintă următoarea situație financiară:
+
+- venituri din vânzarea mărfurilor = 3.000.000
+
+- venituri din prestări servicii = 2.000.000
+
+- venituri din dividende primite de la o persoană juridică română = 1.000.000
+
+- venituri din anularea provizioanelor pentru care nu s-a acordat deducere = 300.000
+
+Total venituri 6.300.000
+
+- cheltuieli privind mărfurile = 1.500.000
+
+- cheltuieli cu salariile personalului de conducere = 500.000
+
+Total cheltuieli = 2.000.000
+
+Societatea A nu are organizată o evidență contabilă distinctă care să asigure informația necesară identificării cheltuielilor pentru administrarea titlurilor de participare deținute la o altă persoană juridică română. Prin urmare, potrivit prevederilor art. 25 alin. (4) lit. e) din Codul fiscal, societatea A trebuie să aloce o parte din cheltuielile de conducere ca fiind aferente veniturilor din dividende, prin utilizarea unei metode raționale de alocare a acestora sau proporțional cu ponderea veniturilor neimpozabile respective în totalul veniturilor înregistrate de contribuabil. Pentru veniturile din anularea provizioanelor pentru care nu s-a acordat deducere nu se alocă cheltuieli de conducere. Pentru determinarea părții din cheltuielile de conducere ca fiind aferente veniturilor din dividende, în acest exemplu, se folosește regula de alocare «ponderea veniturilor neimpozabile în totalul veniturilor înregistrate de contribuabil». Astfel, pentru determinarea părții din cheltuielile cu salariile personalului de conducere ca fiind aferente veniturilor din dividende se parcurg următoarele etape:
+
+– determinarea ponderii veniturilor din dividende primite de la o persoană juridică română în total venituri: 1.000.000: 6.300.000 = 15,87%
+
+– determinarea părții din cheltuielile cu salariile personalului de conducere ca fiind aferente veniturilor din dividende: 500.000 * 15,87% = 79.350 lei
+
+Prin urmare, din totalul cheltuielilor cu salariile personalului de conducere de 500.000 lei, 79.350 lei reprezintă cheltuieli nedeductibile la calculul rezultatului fiscal.
+
 (5) Dificultățile financiare majore care afectează întregul patrimoniu al debitorului, în sensul prevederilor art. 25 alin. (4) lit. h) pct. 5 din Codul fiscal, sunt cele care rezultă din situații excepționale determinate de calamități naturale, epidemii, epizootii, accidente industriale sau nucleare, incendii, fenomene sociale sau economice, conjuncturi externe și în caz de război.

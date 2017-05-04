@@ -8,6 +8,8 @@ cale: ["Titlul VII", "Capitolul V", "Secțiunea a 3-a"]
 
 (1) Prin excepție de la regulile generale prevăzute la art. 278 alin. (2) și (3) din Codul fiscal, indiferent de statutul beneficiarului, respectiv persoană impozabilă sau persoană neimpozabilă, locul prestării serviciilor prevăzute la art. 278 alin. (4) din Codul fiscal se stabilește în funcție de regulile prevăzute la alin. (4) al art. 278 din Codul fiscal. Aceste servicii nu se declară în declarația recapitulativă menționată la art. 325 din Codul fiscal, indiferent de statutul beneficiarului, și nici nu se aplică prevederile referitoare la înregistrarea în scopuri de taxă, care sunt specifice prestărilor și achizițiilor intracomunitare de servicii.
 
+(1^1) În aplicarea art. 278 alin. (4) lit. a) din Codul fiscal, sunt considerate bunuri imobile bunurile prevăzute la art. 13b din Regulamentul de punere în aplicare (UE) nr. 282/2011 al Consiliului din 15 martie 2011 de stabilire a măsurilor de punere în aplicare a Directivei 2006/112/CE privind sistemul comun al taxei pe valoarea adăugată, cu modificările și completările ulterioare.
+
 (2) Serviciile legate de bunuri imobile prevăzute la art. 278 alin. (4) lit. a) din Codul fiscal includ numai acele servicii care au o legătură suficient de directă cu bunul imobil în cauză. Serviciile sunt considerate ca având o legătură suficient de directă cu bunul imobil în următoarele cazuri:
 
 a) sunt derivate dintr-un bun imobil, iar respectivul bun imobil este un element constitutiv al serviciului și este central și esențial pentru serviciile prestate;

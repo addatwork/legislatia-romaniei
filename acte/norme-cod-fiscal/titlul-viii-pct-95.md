@@ -14,7 +14,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 a) au fost prezentate documentele prevăzute în cerere;
 
-b) administratorul solicitantului nu are înscrise fapte de natura celor prevăzute la alin. 364 alin. (1) lit. d) din Codul fiscal în cazierul judiciar;
+b) administratorul solicitantului nu are înscrise fapte de natura celor prevăzute la art. 364 alin. (1) lit. d) din Codul fiscal în cazierul judiciar;
 
 c) solicitantul deține utilajele, terenurile și clădirile sub orice formă legală. Face excepție de la această condiție operatorul economic beneficiar al prestării de servicii;
 

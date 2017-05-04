@@ -1,17 +1,17 @@
 {
   "cod": "norme-cod-fiscal",
   "titlu": "Normele metodologice ale Codului fiscal (HG nr. 1/2016)",
-  "in_vigoare_din": "2017-01-01",
+  "in_vigoare_din": "2017-05-04",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 22 din 13 ianuarie 2016",
   "act_modificator": {
-    "titlu": "Ordonanța Guvernului nr. 23/2016",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 658 din 29 august 2016",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/181244"
+    "titlu": "Hotărârea Guvernului nr. 284/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 319 din 4 mai 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188759"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/181265",
-  "articole": 618,
-  "anexe": 51,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188766",
+  "articole": 625,
+  "anexe": 50,
   "cuprins": [
     {
       "nivel": 0,
@@ -52,6 +52,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Reguli pentru aplicarea principiului valorii de piață"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 2^1",
+      "denumire": "Reguli speciale pentru aplicarea TVA"
     },
     {
       "nivel": 2,
@@ -212,6 +217,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
       "denumire": "Cotele de impozitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 4^1",
+      "denumire": "Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderilor în cursul anului"
     },
     {
       "nivel": 2,
@@ -580,6 +590,11 @@
     },
     {
       "nivel": 2,
+      "eticheta": "Secțiunea 6^1",
+      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din investiții și din alte surse"
+    },
+    {
+      "nivel": 2,
       "eticheta": "Secțiunea a 7-a",
       "denumire": "Stabilirea contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din investiții și din alte surse"
     },
@@ -587,11 +602,6 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 8-a",
       "denumire": "Stabilirea contribuției anuale de asigurări sociale de sănătate"
-    },
-    {
-      "nivel": 2,
-      "eticheta": "Secțiunea a 9-a",
-      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate în cazul persoanelor care nu realizează venituri"
     },
     {
       "nivel": 1,
@@ -974,6 +984,11 @@
       "denumire": "Regimul special pentru aurul de investiții"
     },
     {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Regimul special pentru agricultori"
+    },
+    {
       "nivel": 1,
       "eticheta": "Capitolul XIII",
       "denumire": "Obligații"
@@ -1022,11 +1037,6 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 9-a",
       "denumire": "Plata taxei la buget"
-    },
-    {
-      "nivel": 2,
-      "eticheta": "Secțiunea a 10-a",
-      "denumire": "Registrul operatorilor intracomunitari"
     },
     {
       "nivel": 1,

@@ -22,7 +22,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 13-a"]
 
 a) au fost prezentate documentele prevăzute în cerere;
 
-b) administratorul solicitantului nu are înscrise fapte de natura celor prevăzute la alin. 364 alin. (1) lit. d) în cazierul judiciar;
+b) administratorul solicitantului nu are înscrise fapte de natura celor prevăzute la art. 364 alin. (1) lit. d) în cazierul judiciar;
 
 c) solicitantul deține, sub orice formă legală, utilajele, terenurile și clădirile;
 
