@@ -26,7 +26,7 @@ d) ulterior notării posesiei în cartea funciară conform lit. c), posesorul po
 
 (4) Directorul general al Agenției Naționale va putea emite instrucțiuni în vederea stabilirii procedurii administrative de înscriere în cartea funciară a suprafeței măsurate.
 
-(5) În cazul imobilelor proprietatea publică a statului și a unităților administrativ-teritoriale, intabularea se realizează la cererea conducătorului instituției publice centrale sau locale, după caz, în baza actelor de proprietate, iar în lipsa acestora, a extraselor de pe inventarul centralizat al bunurilor respective atestat de Guvern în condițiile legii, certificate pentru conformitate.
+(5) În cazul imobilelor proprietate publică a statului și a unităților administrativ-teritoriale, intabularea se realizează în baza actelor de proprietate, iar în lipsa acestora, a copiei extrasului de pe inventarul centralizat al bunurilor respective atestat de Guvern în condițiile legii, însoțite de un înscris, emis de către conducătorul instituției publice centrale sau locale care solicită înscrierea, în calitate de titular al dreptului real corespunzător proprietății publice, care confirmă identitatea dintre imobilul din documentația cadastrală și cel evidențiat în inventarul centralizat.
 
 (6) La încheierea contractelor de concesiune sau închiriere a imobilelor aflate în proprietatea publică a statului și a unităților administrativ-teritoriale este obligatoriu să se atașeze extrasul de carte funciară pentru informare și extrasul de plan cadastral al imobilului ce face obiectul contractului.
 

@@ -36,6 +36,8 @@ h) obligații de a nu face; interdicțiile de înstrăinare, grevare, închirier
 
 i) clauza de inalienabilitate a imobilului, potrivit art. 628 alin. (2) din Codul civil și clauza de insesizabilitate, potrivit art. 2.329 alin. (3) din Codul civil;
 
+i^1) comodatul constituit cu privire la imobil;
+
 j) orice modificări, îndreptări sau însemnări ce s-ar face în titlu, în partea I sau a II-a a cărții funciare, cu privire la înscrierile făcute;
 
 C. partea a III-a, referitoare la înscrierile privind dezmembrămintele dreptului de proprietate, drepturile reale de garanție și sarcini, care va cuprinde:
