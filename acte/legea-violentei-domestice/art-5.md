@@ -17,3 +17,5 @@ c) persoanele care au stabilit relații asemănătoare acelora dintre soți sau 
 d) tutorele sau altă persoană care exercită în fapt ori în drept drepturile față de persoana copilului;
 
 e) reprezentantul legal sau altă persoană care îngrijește persoana cu boală psihică, dizabilitate intelectuală ori handicap fizic, cu excepția celor care îndeplinesc aceste atribuții în exercitarea sarcinilor profesionale.
+
+> Sintagma „în cazul în care conviețuiesc” din lit. c) este suspendat din 22 iunie 2017: declarat neconstituțional prin Decizia Curții Constituționale nr. 264/2017 (Monitorul Oficial nr. 468 din 22 iunie 2017).
