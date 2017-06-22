@@ -13,3 +13,5 @@ cale: ["Partea generală", "Titlul II", "Capitolul II"]
 (3) Partea responsabilă civilmente poate interveni în procesul penal până la terminarea cercetării judecătorești la prima instanță de judecată, luând procedura din stadiul în care se află în momentul intervenției.
 
 (4) Partea responsabilă civilmente are, în ceea ce privește acțiunea civilă, toate drepturile pe care legea le prevede pentru inculpat.
+
+> Sintagma „în termenul prevăzut la art. 20 alin. (1)” de la alin. (1) este suspendat din 22 iunie 2017: declarat neconstituțional prin Decizia Curții Constituționale nr. 257/2017 (Monitorul Oficial nr. 472 din 22 iunie 2017).
