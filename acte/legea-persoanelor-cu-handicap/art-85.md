@@ -24,7 +24,7 @@ d) un psiholog;
 
 e) un asistent social.
 
-(5) Componența nominală a comisiei de evaluare se aprobă prin hotărâre de consiliul județean, după caz, local al sectorului municipiului București, cu avizul Ministerului Muncii și Justiției Sociale.
+(5) Componența nominală a comisiilor de evaluare se aprobă prin hotărâre de către consiliile județene sau, după caz, locale ale sectoarelor municipiului București, cu avizul Autorității Naționale pentru Persoanele cu Dizabilități.
 
 (6) Președintele comisiei de evaluare, fără a fi funcționar public, face parte din structura de personal a direcției generale de asistență socială și protecția copilului județene, respectiv a sectorului municipiului București.
 

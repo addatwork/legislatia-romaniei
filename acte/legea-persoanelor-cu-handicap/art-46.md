@@ -14,4 +14,4 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 (4) Sumele necesare acoperirii cheltuielilor prevăzute la alin. (1), suportate de furnizorii de servicii sociale privați acreditați, se restituie acestora la cerere, de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, pe baza documentelor justificative, în termen de 15 zile de la data depunerii cererii.
 
-(5) Modalitatea de decontare a cheltuielilor prevăzute la alin. (1) se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
+(5) Modalitatea de decontare a cheltuielilor prevăzute la alin. (1) se aprobă prin ordin al ministrului muncii și justiției sociale, la propunerea Autorității Naționale pentru Persoanele cu Dizabilități.

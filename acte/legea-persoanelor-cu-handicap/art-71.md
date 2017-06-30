@@ -12,6 +12,6 @@ a) accesibilizarea paginilor de internet proprii, în vederea îmbunătățirii 
 
 b) utilizarea pictogramelor în toate serviciile publice;
 
-c) adaptarea telefoanelor cu telefax și teletext pentru persoanele cu handicap auditiv.
+c) adaptarea telefoanelor pentru persoanele cu handicap auditiv;
 
 (2) În achiziția de echipamente și softuri, instituțiile publice vor avea în vedere respectarea criteriului de accesibilitate.

@@ -6,6 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 40
 
-(1) Autoritățile administrației publice locale au obligația să prevadă și să garanteze în bugetul local sumele necesare din care se suportă salarizarea, precum și celelalte drepturi cuvenite asistentului personal, potrivit legii.
+(1) Autoritățile administrației publice locale au obligația să prevadă în bugetul local sumele necesare din care se suportă salarizarea, precum și celelalte drepturi cuvenite asistentului personal, potrivit legii. Sumele se asigură integral de la bugetul de stat, din sume defalcate din taxa pe valoarea adăugată, în baza numărului de beneficiari comunicat de unitățile administrativ-teritoriale.
 
 (2) Serviciul public de asistență socială dispune efectuarea de controale periodice asupra activității asistenților personali și prezintă semestrial un raport consiliului local.

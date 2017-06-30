@@ -38,4 +38,4 @@ c) sesizează organele competente cu privire la încălcarea drepturilor persoan
 
 (6) Secretariatul Consiliului se asigură de Autoritatea Națională pentru Persoanele cu Handicap.
 
-(7) Modul de organizare și funcționare a Consiliului se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
+(7) Modul de organizare și funcționare a Consiliului se aprobă prin ordin al ministrului muncii și justiției sociale, la propunerea Autorității Naționale pentru Persoanele cu Dizabilități.

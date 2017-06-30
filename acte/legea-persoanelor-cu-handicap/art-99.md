@@ -8,4 +8,4 @@ cale: ["Capitolul VIII"]
 
 (1) Autoritatea Națională pentru Persoanele cu Handicap finanțează proiecte proprii, proiecte ale organizațiilor neguvernamentale cu activitate în domeniul protecției persoanelor cu handicap, precum și proiecte ale unităților protejate autorizate.
 
-(2) Metodologia de selectare și finanțare a proiectelor se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
+(2) Metodologia de selectare și finanțare a proiectelor se aprobă prin ordin al ministrului muncii și justiției sociale.

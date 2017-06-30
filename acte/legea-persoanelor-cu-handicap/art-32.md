@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 # Articolul 32
 
-(1) Persoanele cu handicap beneficiază de servicii sociale acordate:
+(1) Persoanele adulte cu handicap beneficiază de servicii sociale acordate:
 
 a) la domiciliu;
 

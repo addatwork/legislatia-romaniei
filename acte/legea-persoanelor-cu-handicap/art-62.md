@@ -12,4 +12,4 @@ cale: ["Capitolul IV"]
 
 (3) Costurile lucrărilor necesare pentru realizarea adaptărilor prevăzute la alin. (1) și (2) se suportă din bugetele autorităților administrației publice centrale sau locale și din sursele proprii ale persoanelor juridice cu capital privat, după caz.
 
-(4) Autoritățile administrației publice locale au obligația să includă reprezentanți ai Autorității Naționale pentru Persoanele cu Handicap sau ai organizațiilor neguvernamentale ale persoanelor cu handicap în comisiile de recepție a lucrărilor de construcție ori de adaptare a obiectivelor prevăzute la alin. (1) și (2).
+(4) Autoritățile administrației publice locale au obligația să includă reprezentanți ai organizațiilor neguvernamentale ale persoanelor cu handicap în comisiile de recepție a lucrărilor de construcție ori de adaptare a obiectivelor prevăzute la alin. (1) și (2).

@@ -18,4 +18,4 @@ d) să desfășoare, în colaborare sau în parteneriat cu persoanele juridice, 
 
 e) să desfășoare activități de informare a tânărului cu handicap în ceea ce privește oportunitățile de educație, angajare, acces la viața familială și viața socială, la diferite mijloace de petrecere a timpului liber;
 
-f) să evalueze, la cerere, elevii din unitățile de învățământ speciale.
+f) să evalueze, la cerere, elevii cu handicap și cu cerințe educaționale speciale.

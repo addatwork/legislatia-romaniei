@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 6-a"]
 
 # Articolul 59
 
-(1) Persoanele cu handicap au următoarele obligații:
+(1) Persoanele adulte cu handicap au următoarele obligații:
 
 a) să se prezinte din oficiu pentru evaluare/reevaluare la structurile competente în domeniu;
 

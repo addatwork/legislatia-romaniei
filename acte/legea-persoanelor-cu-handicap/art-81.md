@@ -14,4 +14,4 @@ a) cu personalitate juridică;
 
 b) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri din cadrul operatorilor economici, instituțiilor publice ori din cadrul organizațiilor neguvernamentale, precum și cele organizate de persoana cu handicap autorizată, în condițiile legii, să desfășoare activități economice independente.
 
-(3) Procedura de autorizare a unităților protejate se stabilește prin ordin al președintelui Autorității Naționale pentru Persoanele cu Handicap.
+(3) Procedura de autorizare a unităților protejate se stabilește prin ordin al ministrului muncii și justiției sociale.

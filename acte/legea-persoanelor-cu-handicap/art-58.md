@@ -10,7 +10,7 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 (2) Copiii cu handicap de tip HIV/SIDA beneficiază de o alocație lunară de hrană, calculată pe baza alocației zilnice de hrană stabilite pentru consumurile colective din unitățile sanitare publice.
 
-(3) Adultul cu handicap vizual grav primește pentru plata însoțitorului o indemnizație echivalentă cu salariul net al asistentului social debutant cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi.
+(3) Adultul cu handicap vizual grav primește pentru plata însoțitorului o indemnizație echivalentă cu salariul net al asistentului personal gradația 0, stabilit potrivit prevederilor Legii-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice.
 
 (4) Adultul cu handicap beneficiază, în condițiile prezentei legi, de următoarele prestații sociale:
 
@@ -32,13 +32,13 @@ b) buget personal complementar lunar, indiferent de venituri:
 
 (6) Nu pot beneficia de prevederile alin. (4):
 
-a) adulții cu handicap îngrijiți și protejați în centre rezidențiale publice, cu excepția centrului de tip respiro;
+a) adulții cu handicap îngrijiți și protejați în centre rezidențiale publice, cu excepția centrului de tip respiro, ori în alte tipuri de instituții rezidențiale publice cu caracter social sau medico-social, în care se asigură întreținere completă din partea autorității administrației publice pe o perioadă mai mare de o lună;
 
 b) persoanele cu handicap care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției;
 
 c) adulții cu handicap grav sau accentuat care realizează venituri, aflați în îngrijirea și protecția asistentului personal profesionist.
 
-(7) Nu pot beneficia de prevederile alin. (4) lit. a) adulții cu handicap grav sau accentuat care nu realizează venituri, aflați în îngrijirea și protecția asistentului personal profesionist.
+(7) Abrogat.
 
 (8) Abrogat.
 
@@ -52,4 +52,4 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (13) Cuantumul drepturilor se actualizează anual cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
 
-(14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii și Justiției Sociale prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.
+(14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii și Justiției Sociale prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.

@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 (1) Pe perioada îngrijirii și protecției adulților cu handicap grav sau accentuat, asistentul personal profesionist beneficiază de următoarele drepturi:
 
-a) salariul de bază stabilit potrivit dispozițiilor legale privind salarizarea asistentului social cu studii medii din unitățile de asistență socială din sectorul bugetar, altele decât cele cu paturi, precum și spor de vechime și alte sporuri aferente acordate în condițiile legii;
+a) salariul de bază stabilit potrivit dispozițiilor Legii-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice;
 
 b) un spor de 15% calculat la salariul de bază, pentru suprasolicitare neuropsihică și condiții de muncă deosebite în care își desfășoară activitatea;
 

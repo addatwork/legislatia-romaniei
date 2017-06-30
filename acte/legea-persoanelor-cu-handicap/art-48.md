@@ -8,4 +8,4 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 (1) Condițiile de obținere a atestatului, procedurile de atestare și statutul asistentului personal profesionist se reglementează prin hotărâre a Guvernului, la propunerea Autorității Naționale pentru Persoanele cu Handicap.
 
-(2) Standardele minime obligatorii pentru asigurarea îngrijirii și protecției adulților cu handicap grav sau accentuat la asistentul personal profesionist se elaborează de Autoritatea Națională pentru Persoanele cu Handicap și se aprobă prin ordin al președintelui acesteia.
+(2) Standardele minime obligatorii pentru asigurarea îngrijirii și protecției adulților cu handicap grav sau accentuat la asistentul personal profesionist se elaborează de Autoritatea Națională pentru Persoanele cu Dizabilități și se aprobă prin ordin al ministrului muncii și justiției sociale.

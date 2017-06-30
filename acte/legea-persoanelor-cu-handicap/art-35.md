@@ -6,4 +6,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 35
 
-Persoana cu handicap grav are dreptul, în baza evaluării sociopsihomedicale, la un asistent personal.
+(1) Persoana adultă cu handicap grav are dreptul la un asistent personal, în baza evaluării sociopsihomedicale.
+
+(2) Copilul cu handicap grav are dreptul la un asistent personal.
