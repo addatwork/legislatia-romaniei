@@ -1,0 +1,11 @@
+---
+articol: 20
+titlu: "Sporul pentru munca de noapte"
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 20 - Sporul pentru munca de noapte
+
+(1) Personalul care, potrivit programului normal de lucru, își desfășoară activitatea între orele 22,00 și 6,00 beneficiază, pentru orele lucrate în acest interval, de un spor pentru munca prestată în timpul nopții de 25% din salariul de bază, solda de funcție/salariul de funcție, indemnizația de încadrare, dacă timpul astfel lucrat reprezintă cel puțin 3 ore de noapte din timpul normal de lucru.
+
+(2) Sporul de noapte nu se ia în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzute la art. 25.

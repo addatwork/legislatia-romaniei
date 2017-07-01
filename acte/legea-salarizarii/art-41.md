@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: "Echivalarea unor studii"
+cale: ["Capitolul IV"]
+---
+
+# Articolul 41 - Echivalarea unor studii
+
+Salarizarea absolvenților ciclului I și/sau II (Bologna) se face la nivelul absolvenților cu studii superioare de lungă durată (S), potrivit art. 18 alin. (1) și (3) din Legea nr. 288/2004 privind organizarea studiilor universitare, cu modificările și completările ulterioare.

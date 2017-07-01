@@ -1,0 +1,68 @@
+{
+  "cod": "legea-salarizarii",
+  "titlu": "Legea salarizării bugetarilor (Legea-cadru nr. 153/2017)",
+  "in_vigoare_din": "2017-07-01",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 492 din 28 iunie 2017",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/190446",
+  "articole": 45,
+  "anexe": 9,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Principiile sistemului de salarizare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Definiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Criterii de performanță"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Salarizarea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Sistemul de stabilire a salariilor de bază, soldelor de funcție/salariilor de funcție, indemnizațiilor de încadrare și indemnizațiilor lunare în sectorul bugetar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Alte drepturi salariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Sporuri"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Alte dispoziții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

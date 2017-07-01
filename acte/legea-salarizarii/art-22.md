@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: "Sporul pentru persoanele cu handicap"
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 22 - Sporul pentru persoanele cu handicap
+
+Pentru activitatea desfășurată de persoanele cu handicap grav sau accentuat, în cadrul programului normal de lucru se acordă un spor de 15% din salariul de bază/solda de funcție/salariul de funcție/indemnizația de încadrare. Categoriile de persoane cu handicap care vor beneficia de acest spor se stabilesc prin hotărâre a Guvernului.

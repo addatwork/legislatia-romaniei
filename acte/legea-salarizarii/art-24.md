@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: "Sporuri și drepturi salariale specifice"
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 24 - Sporuri și drepturi salariale specifice
+
+Limita maximă a sporurilor, compensațiilor, indemnizațiilor, adaosurilor, majorărilor, primelor, premiilor și a altor elemente ale venitului salarial specific fiecărui domeniu de activitate este prevăzută în prezenta lege și în anexele nr. I - VIII.
