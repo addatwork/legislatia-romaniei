@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul IX"]
 
 # Articolul 98 - Tipurile recompenselor
 
-(1) Persoanelor condamnate care au o bună conduită și au dovedit stăruință în muncă sau în cadrul activităților educative, moral-religioase, culturale, terapeutice, de consiliere psihologică și asistență socială, al instruirii școlare și al formării profesionale li se pot acorda următoarele recompense:
+(1) Persoanelor condamnate care au o bună conduită și care au întreprins eforturile necesare în cadrul muncii prestate sau în cadrul activităților educative, moral-religioase, culturale, terapeutice, de consiliere psihologică și asistență socială, al instruirii școlare și al formării profesionale li se acordă, prin procedura stabilită prin decizia directorului general al Administrației Naționale a Penitenciarelor, următoarele recompense:
 
 a) ridicarea unei sancțiuni disciplinare aplicate anterior;
 

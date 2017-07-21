@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul V"]
 
 # Articolul 65 - Dreptul la convorbiri telefonice
 
-(1) Persoanele condamnate au dreptul să efectueze convorbiri telefonice de la telefoanele publice instalate în penitenciare. Convorbirile telefonice au caracter confidențial și se efectuează sub supraveghere vizuală.
+(1) Persoanele condamnate au dreptul să efectueze convorbiri telefonice de la telefoanele publice instalate în penitenciare. Convorbirile telefonice au caracter confidențial.
 
 (2) Pentru asigurarea exercitării dreptului la convorbiri telefonice, directorul penitenciarului are obligația de a lua măsurile necesare pentru instalarea de telefoane publice în interiorul penitenciarului.
 

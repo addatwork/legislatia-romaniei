@@ -8,11 +8,11 @@ cale: ["Titlul III", "Capitolul VIII"]
 
 (1) Pedeapsa care este considerată ca executată pe baza muncii prestate sau a instruirii școlare și formării profesionale, în vederea acordării liberării condiționate, se calculează după cum urmează:
 
-a) în cazul în care se prestează o muncă remunerată, se consideră 5 zile executate pentru 4 zile de muncă;
+a) în cazul în care se prestează o muncă remunerată, se consideră 4 zile executate pentru 3 zile de muncă;
 
-b) în cazul în care se prestează o muncă neremunerată, se consideră 4 zile executate pentru 3 zile de muncă;
+b) în cazul în care se prestează o muncă neremunerată, se consideră 3 zile executate pentru două zile de muncă;
 
-c) în cazul în care munca este prestată pe timpul nopții, se consideră 3 zile executate pentru două nopți de muncă;
+c) în cazul în care munca este prestată pe timpul nopții, se consideră două zile executate pentru o noapte de muncă;
 
 d) în cazul participării la cursurile de școlarizare pentru formele de învățământ general obligatoriu, se consideră 30 de zile executate pentru absolvirea unui an școlar;
 

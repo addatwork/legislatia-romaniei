@@ -15,3 +15,5 @@ b) 60% din venit revine administrației penitenciarului, constituind venituri pr
 (2) Administrația penitenciarului are obligația de a aduce la cunoștința persoanei condamnate posibilitatea încheierii unui contract de asigurare privind contribuția la bugetul asigurărilor sociale de stat pentru veniturile realizate din munca prestată, pe perioada executării pedepsei privative de libertate. Plata contribuției la bugetul asigurărilor sociale de stat se poate face din cota de 90% prevăzută la alin. (1) lit. a), repartizată pe numele persoanei condamnate.
 
 (3) În cazul în care persoana condamnată a fost obligată la plata de despăgubiri civile, care nu au fost achitate până la data primirii în penitenciar, o cotă de 50% din procentul prevăzut la alin. (1) lit. a) se utilizează pentru repararea prejudiciului cauzat părții civile.
+
+(4) Dacă persoana condamnată renunță la procentul de 40% în favoarea penitenciarului, munca se consideră a fi neremunerată și zilele executate pentru zilele de muncă prestate se calculează potrivit art. 96 alin. (1) lit. b).

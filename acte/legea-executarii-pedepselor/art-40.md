@@ -18,7 +18,7 @@ cale: ["Titlul III", "Capitolul III"]
 
 a) a avut o bună conduită, stabilită prin raportare la recompensele acordate și sancțiunile aplicate și nu a recurs la acțiuni care indică o constantă negativă a comportamentului;
 
-b) a stăruit în muncă sau s-a implicat activ în activitățile stabilite în Planul individualizat de evaluare și intervenție educativă și terapeutică.
+b) a întreprins eforturile necesare în cadrul muncii prestate sau s-a implicat activ în activitățile stabilite în Planul individualizat de evaluare și intervenție educativă și terapeutică.
 
 (6) Schimbarea regimului de executare a pedepselor privative de libertate într-unul mai sever se poate dispune, în orice moment al executării pedepsei, dacă persoana condamnată a comis o infracțiune sau a fost sancționată disciplinar pentru o abatere disciplinară foarte gravă sau pentru mai multe abateri disciplinare grave.
 
