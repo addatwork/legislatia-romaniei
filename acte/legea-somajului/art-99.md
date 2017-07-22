@@ -6,7 +6,7 @@ cale: ["Capitolul VI", "Secțiunea 1"]
 
 # Articolul 99
 
-Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice are în domeniul ocupării forței de muncă următoarele atribuții:
+Ministerul Muncii și Justiției Sociale are în domeniul ocupării forței de muncă următoarele atribuții:
 
 a) urmărește tendințele de pe piața muncii și elaborează strategii, prognoze și programe naționale privind ocuparea forței de muncă, formarea profesională a șomerilor și egalitatea de șanse pe piața muncii;
 

@@ -23,5 +23,3 @@ e) îndrumarea pe parcursul procesului de integrare socioprofesională la noul l
 (3) Persoanele cărora le-a fost stabilit nivelul de ocupabilitate greu și foarte greu ca urmare a profilării pot beneficia de serviciile prevăzute la alin. (1) lit. e) după încadrarea în muncă pe o perioadă de maximum 3 luni, cu acordul angajatorului.
 
 (4) Procedura de profilare a persoanelor în căutarea unui loc de muncă înregistrate la agențiile pentru ocuparea forței de muncă se aprobă prin ordin al președintelui Agenției Naționale pentru Ocuparea Forței de Muncă.
-
-2. Medierea muncii

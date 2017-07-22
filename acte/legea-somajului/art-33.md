@@ -42,7 +42,7 @@ n) alte cheltuieli prevăzute de legislația în vigoare.
 
 o) finanțarea serviciilor de evaluare și certificare a competențelor profesionale obținute pe alte căi decât cele formale pentru persoanele înregistrate la agențiile pentru ocuparea forței de muncă, care beneficiază în mod gratuit de aceste servicii, precum și a activității de elaborare, actualizare și aprobare a instrumentelor specifice necesare organizării de către Agenția Națională pentru Ocuparea Forței de Muncă, potrivit legii, a evaluării și certificării competențelor dobândite pe alte căi decât cea formală.
 
-(2) Nivelul cheltuielilor bugetului asigurărilor pentru șomaj se fundamentează de Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, la propunerea Agenției Naționale pentru Ocuparea Forței de Muncă, în funcție de indicatorii sociali stabiliți pe baza analizelor, studiilor și prognozelor privind evoluțiile de pe piața muncii.
+(2) Nivelul cheltuielilor bugetului asigurărilor pentru șomaj se fundamentează de Ministerul Muncii și Justiției Sociale, la propunerea Agenției Naționale pentru Ocuparea Forței de Muncă, în funcție de indicatorii sociali stabiliți pe baza analizelor, studiilor și prognozelor privind evoluțiile de pe piața muncii.
 
 (3) Cheltuielile cu transmiterea către beneficiari a drepturilor prevăzute la art. 43, ce se suportă din bugetul asigurărilor pentru șomaj, se stabilesc astfel:
 

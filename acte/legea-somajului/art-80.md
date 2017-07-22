@@ -14,7 +14,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 a) angajatorii care au obligația, potrivit legii, de a încadra în muncă absolvenți ai instituțiilor de învățământ;
 
-b) angajatorii care în ultimii 2 ani au fost în raporturi de muncă cu absolvenții instituțiilor de învățământ;
+b) angajatorii care în ultimii 2 ani au fost în raporturi de muncă cu absolvenții instituțiilor de învățământ, cu excepția situației în care pentru persoanele respective au beneficiat de stimulent financiar în condițiile Legii nr. 72/2007 privind stimularea încadrării în muncă a elevilor și studenților, cu modificările ulterioare;
 
 c) angajatorii la care calitatea de administrator/asociat este deținută de una sau mai multe persoane fizice sau juridice care au calitatea de administrator/asociat la alți angajatori care au beneficiat de cel puțin una dintre facilitățile prevăzute la alin. (1) și (2), precum și la art. 85, pentru persoanele în situația cărora raporturile de muncă cu angajatorul care a beneficiat de facilități au încetat prin demisie, conform prevederilor legale, în ultimii 2 ani;
 

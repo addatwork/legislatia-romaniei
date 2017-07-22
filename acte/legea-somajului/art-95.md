@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 4-a"]
 
 # Articolul 95
 
-(1) Procedurile privind accesul la măsurile pentru stimularea ocupării forței de muncă, modalitățile de finanțare și instrucțiunile de implementare a acestora vor fi elaborate de Agenția Națională pentru Ocuparea Forței de Muncă, vor fi avizate de Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice și vor fi aprobate prin hotărâre a Guvernului.
+(1) Procedurile privind accesul la măsurile pentru stimularea ocupării forței de muncă, modalitățile de finanțare și instrucțiunile de implementare a acestora vor fi elaborate de Agenția Națională pentru Ocuparea Forței de Muncă, vor fi avizate de Ministerul Muncii și Justiției Sociale și vor fi aprobate prin hotărâre a Guvernului.
 
 (1^1) Măsurile de stimulare a ocupării forței de muncă finanțate din bugetul asigurărilor pentru șomaj, pentru a căror acordare se prevede, potrivit dispozițiilor legale, încheierea de contracte sau convenții cu agențiile pentru ocuparea forței de muncă, se acordă în limita sumelor aprobate în bugetul asigurărilor pentru șomaj cu această destinație, cu respectarea prevederilor Legii nr. 500/2002 privind finanțele publice, cu modificările și completările ulterioare.
 

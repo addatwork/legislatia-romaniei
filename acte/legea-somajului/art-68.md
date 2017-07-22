@@ -8,4 +8,4 @@ cale: ["Capitolul V", "Secțiunea a 2-a"]
 
 (1) Cursurile de calificare, recalificare, perfecționare și specializare se organizează pentru ocupații, meserii și profesii definite și cuprinse în Clasificarea ocupațiilor din România.
 
-(2) Agenția Națională pentru Ocuparea Forței de Muncă, precum și furnizorii de servicii de formare profesională autorizați pot organiza cursuri de calificare, recalificare, perfecționare și specializare și pentru ocupații sau meserii neincluse încă în Clasificarea ocupațiilor din România, numai după ce au obținut avizul Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.
+(2) Agenția Națională pentru Ocuparea Forței de Muncă, precum și furnizorii de servicii de formare profesională autorizați pot organiza cursuri de calificare, recalificare, perfecționare și specializare și pentru ocupații sau meserii neincluse încă în Clasificarea ocupațiilor din România, numai după ce au obținut avizul Ministerului Muncii și Justiției Sociale.

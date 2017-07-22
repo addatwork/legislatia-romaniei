@@ -12,6 +12,6 @@ a) calculează indicatorii statistici prevăzuți la art. 6 alin. (1) lit. a)-c)
 
 b) furnizează Agenției Naționale pentru Ocuparea Forței de Muncă datele privind forța de muncă, rezultate din cercetările statistice proprii;
 
-c) elaborează în colaborare cu Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice sistemul de indicatori statistici ai pieței muncii și metodologia de calcul a acestora;
+c) elaborează în colaborare cu Ministerul Muncii și Justiției Sociale sistemul de indicatori statistici ai pieței muncii și metodologia de calcul a acestora;
 
-d) avizează cercetările statistice speciale realizate de Agenția Națională pentru Ocuparea Forței de Muncă sau de Ministerul Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.
+d) avizează cercetările statistice speciale realizate de Agenția Națională pentru Ocuparea Forței de Muncă sau de Ministerul Muncii și Justiției Sociale.

@@ -13,5 +13,3 @@ a) subvenționarea locurilor de muncă;
 b) acordarea de credite în condiții avantajoase în vederea creării de noi locuri de muncă;
 
 c) acordarea unor facilități.
-
-1. Subvenționarea locurilor de muncă
