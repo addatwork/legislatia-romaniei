@@ -120,7 +120,7 @@ s) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 ș) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 
-t) primele de asigurare voluntară de sănătate conform Legii nr. 95/2006, republicată, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
+t) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, conform Legii nr. 95/2006, republicată, cu modificările și completările ulterioare, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
 
 ț) avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cota de 50% conform prevederilor art. 25 alin. (3) lit. l) și art. 68 alin. (7) lit. k).
 

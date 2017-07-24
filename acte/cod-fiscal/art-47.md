@@ -6,7 +6,7 @@ cale: ["Titlul III"]
 
 # Articolul 47 - Definiția microîntreprinderii
 
-În sensul prezentului titlu, o microîntreprindere este o persoană juridică română care îndeplinește cumulativ următoarele condiții, la data de 31 decembrie a anului fiscal precedent:
+(1) În sensul prezentului titlu, o microîntreprindere este o persoană juridică română care îndeplinește cumulativ următoarele condiții, la data de 31 decembrie a anului fiscal precedent:
 
 a) a realizat venituri, altele decât cele obținute din desfășurarea activităților, prevăzute la art. 48 alin. (6);
 
@@ -17,3 +17,5 @@ c) a realizat venituri care nu au depășit echivalentul în lei a 500.000 euro.
 d) capitalul social al acesteia este deținut de persoane, altele decât statul și unitățile administrativ-teritoriale;
 
 e) nu se află în dizolvare, urmată de lichidare, înregistrată în registrul comerțului sau la instanțele judecătorești, potrivit legii.
+
+(2) Prevederile alin. (1) se aplică și persoanelor juridice române care intră sub incidența Legii nr. 170/2016 privind impozitul specific unor activități. Prevederile prezentului titlu prevalează față de prevederile Legii nr. 170/2016.

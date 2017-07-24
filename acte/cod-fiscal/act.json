@@ -1,16 +1,16 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2017-06-17",
+  "in_vigoare_din": "2017-07-24",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
   "act_modificator": {
-    "titlu": "Legea nr. 136/2017",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 440 din 14 iunie 2017",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/190080"
+    "titlu": "Legea nr. 177/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 584 din 21 iulie 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/191496"
   },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
-  "articole": 508,
+  "articole": 510,
   "anexe": 6,
   "cuprins": [
     {
@@ -532,6 +532,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 12-a",
       "denumire": "Importatorul autorizat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 12^1-a",
+      "denumire": "Monitorizare și control"
     },
     {
       "nivel": 2,
