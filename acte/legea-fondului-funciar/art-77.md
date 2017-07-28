@@ -6,11 +6,11 @@ cale: ["Capitolul VI"]
 
 # Articolul 77
 
-Schimbarea categoriei de folosință a terenurilor arabile ale persoanelor juridice, în alte categorii de folosință agricolă, se poate face cu avizul organelor agricole de specialitate județene, numai în următoarele cazuri:
+Schimbarea categoriei de folosință a terenurilor arabile, situate în extravilan, în alte categorii de folosință agricolă se poate face, în condițiile prevăzute la art. 78 alin. (1), în următoarele cazuri:
 
 a) terenurile arabile situate în zonele de deal, ce constituie enclave din masivele de vii și livezi, din podgoriile și bazinele pomicole consacrate, stabilite de organele de specialitate ale Ministerului Agriculturii și Dezvoltării Rurale, pot fi transformate în plantații viticole și pomicole;
 
-b) terenurile arabile din zonele de șes, necesare completării masivelor viticole destinate pentru struguri de masa și stafide și bazinele pomicole destinate culturii piersicului și caisului, stabilite de organele de specialitate ale Ministerului Agriculturii și Alimentației, pot fi transformate în plantații viticole și pomicole;
+b) terenurile arabile din zonele de șes, necesare completării masivelor viticole destinate pentru struguri de masă și stafide, și bazinele pomicole, stabilite de organele de specialitate ale Ministerului Agriculturii și Dezvoltării Rurale, pot fi transformate în plantații viticole și pomicole;
 
 c) terenurile arabile cu soluri nisipoase pot fi amenajate și transformate în plantații viticole și pomicole;
 

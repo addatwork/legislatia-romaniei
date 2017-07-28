@@ -8,7 +8,15 @@ cale: ["Capitolul I"]
 
 În funcție de destinație, terenurile sunt:
 
-a) terenuri cu destinație agricolă, și anume: terenurile agricole productive - arabile, viile, livezile, pepinierele viticole, pomicole, plantațiile de hamei și duzi, pășunile, fânețele, serele, solariile, răsadnițele și altele asemenea -, cele cu vegetație forestieră, dacă nu fac parte din amenajamentele silvice, pășunile împădurite, cele ocupate cu construcții și instalații agrozootehnice, amenajările piscicole și de îmbunătățiri funciare, drumurile tehnologice și de exploatare agricolă, platformele și spațiile de depozitare care servesc nevoilor producției agricole și terenurile neproductive care pot fi amenajate și folosite pentru producția agricolă;
+a) terenuri cu destinație agricolă, și anume:
+
+- terenurile agricole productive - arabile, viile, livezile, pepinierele viticole, pomicole, plantațiile de hamei și duzi, pajiștile permanente, serele, solarele, răsadnițele și altele asemenea;
+
+- cele cu vegetație forestieră, dacă nu fac parte din amenajamentele silvice, pășunile împădurite;
+
+- cele ocupate cu construcții și instalații agrozootehnice, amenajările piscicole și de îmbunătățiri funciare, drumurile tehnologice și de exploatare agricolă, platformele și spațiile de depozitare care servesc nevoilor producției agricole;
+
+- terenurile neproductive care pot fi amenajate în cadrul perimetrelor de ameliorare și folosite pentru producția agricolă;
 
 b) terenuri cu destinație forestieră, și anume: terenurile împădurite sau cele care servesc nevoilor de cultura, producție ori administrare silvică, terenurile destinate împăduririlor și cele neproductive - stâncării, abrupturi, bolovănișuri, râpe, ravene, torenți -, dacă sunt cuprinse în amenajamentele silvice;
 

@@ -6,10 +6,10 @@ cale: ["Capitolul VII"]
 
 # Articolul 94
 
-Folosirea definitivă sau temporară a terenurilor agricole în alte scopuri decât producția agricolă se aproba după cum urmează:
+Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan pentru amplasarea construcțiilor prevăzute la art. 92 alin. (2) și (3) și/sau a culturilor energetice nonagricole prevăzute la alin. (4) se aprobă după cum urmează:
 
-a) de organele agricole județene, prin oficiul de cadastru agricol și organizarea teritoriului agricol județean sau al municipiului București, pentru terenurile agricole de până la 1 ha. Aprobarea pentru orice extindere a acestei suprafețe de teren se da de către Ministerul Agriculturii și Dezvoltării Rurale;
+a) prin decizie a directorului direcției pentru agricultură județene, pentru terenurile agricole de până la 1 ha, inclusiv;
 
-b) de Ministerul Agriculturii și Dezvoltării Rurale, pentru terenurile agricole în suprafață de până la 100 ha;
+b) prin decizie a directorului direcției pentru agricultură județene, pentru terenurile agricole în suprafață de până la 100 ha, inclusiv, cu avizul structurii de specialitate din cadrul Ministerului Agriculturii și Dezvoltării Rurale;
 
-c) de Guvern, pentru terenurile agricole a căror suprafață depășește 100 ha.
+c) prin hotărâre a Guvernului, pentru terenurile agricole a căror suprafață depășește 100 ha, inițiată de Ministerul Agriculturii și Dezvoltării Rurale.

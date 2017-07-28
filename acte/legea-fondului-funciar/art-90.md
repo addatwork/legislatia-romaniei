@@ -6,4 +6,4 @@ cale: ["Capitolul VII"]
 
 # Articolul 90
 
-Folosirea temporară sau definitivă a unor terenuri agricole și silvice în alte scopuri decât producția agricolă și silvică se face numai în condițiile prevăzute de prezenta lege.
+Folosirea temporară sau definitivă a terenurilor agricole în alte scopuri decât pentru obținerea producției agricole se face numai în condițiile prevăzute de prezenta lege.
