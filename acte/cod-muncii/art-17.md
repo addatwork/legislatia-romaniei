@@ -42,7 +42,7 @@ n) durata perioadei de probă.
 
 (4) Elementele din informarea prevăzută la alin. (3) trebuie să se regăsească și în conținutul contractului individual de muncă.
 
-(5) Orice modificare a unuia dintre elementele prevăzute la alin. (3) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, într-un termen de 20 de zile lucrătoare de la data apariției modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege.
+(5) Orice modificare a unuia dintre elementele prevăzute la alin. (3) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, anterior producerii modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege sau în contractul colectiv de muncă aplicabil.
 
 (6) La negocierea, încheierea sau modificarea contractului individual de muncă, oricare dintre părți poate fi asistată de terți, conform propriei opțiuni, cu respectarea prevederilor alin. (7).
 
