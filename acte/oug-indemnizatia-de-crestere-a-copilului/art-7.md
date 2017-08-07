@@ -8,7 +8,7 @@ cale: []
 
 (1) Persoanele care, în perioada în care sunt îndreptățite să beneficieze de concediul pentru creșterea copilului, prevăzut la art. 2 alin. (1), obțin venituri supuse impozitului potrivit art. 3 au dreptul la un stimulent de inserție în cuantum lunar de 50% din cuantumul minim al indemnizației stabilit la art. 2 alin. (2).
 
-(2) Pentru persoanele care obțin venituri supuse impozitului potrivit art. 3, cu cel puțin 60 de zile înainte de împlinirea de către copil a vârstei de 2 ani, respectiv 3 ani, în cazul copilului cu handicap, acordarea stimulentului de inserție se prelungește astfel:
+(2) Pentru persoanele care obțin venituri supuse impozitului potrivit art. 3, cu cel puțin 60 de zile înainte de împlinirea de către copil a vârstei de 2 ani, respectiv 3 ani, în cazul copilului cu handicap, stimulentul de inserție se acordă astfel:
 
 a) până la împlinirea de către copil a vârstei de 3 ani;
 

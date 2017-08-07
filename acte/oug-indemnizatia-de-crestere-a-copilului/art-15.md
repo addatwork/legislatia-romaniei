@@ -16,6 +16,8 @@ c) începând cu data adopției, a instituirii tutelei, plasamentului sau încre
 
 d) de la data depunerii cererii, pentru toate celelalte situații, inclusiv pentru cazul în care cererea a fost depusă peste termenele prevăzute la lit. a)-c).
 
+(1^1) Prevederile alin. (1) lit. d) se aplică și în situația în care se solicită stimulentul de inserție prevăzut la art. 7 alin. (2).
+
 (2) Abrogat.
 
 (3) Pentru fracțiunile de lună, cuantumul drepturilor prevăzute de prezenta ordonanță de urgență se stabilește proporțional, în funcție de numărul zilelor calendaristice din luna respectivă pentru care acestea se cuvin și se acordă.

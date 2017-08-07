@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 23
 
-(1) Fondurile necesare plății drepturilor prevăzute de prezenta ordonanță de urgență, cheltuielile administrative, precum și cele de transmitere a drepturilor se asigură din bugetul de stat, prin bugetul Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice.
+(1) Fondurile necesare plății drepturilor prevăzute de prezenta ordonanță de urgență, cheltuielile administrative, precum și cele de transmitere a drepturilor se asigură din bugetul de stat, prin bugetul Ministerului Muncii și Justiției Sociale.
 
 (2) Calculul și plata drepturilor prevăzute de prezenta ordonanță de urgență, inclusiv a contribuției individuale de asigurări sociale de sănătate, se fac de către Agenția Națională pentru Prestații Sociale, prin agențiile teritoriale.
 
@@ -18,4 +18,4 @@ cale: []
 
 (6) Comisionul bancar prevăzut la alin. (5) nu poate fi mai mare de 0,1% din drepturile achitate și va fi stabilit, prin negociere, la nivel teritorial între agențiile teritoriale și unitățile bancare.
 
-(7) Fondurile pentru achitarea sumelor necesare pentru transmiterea drepturilor prevăzute de prezenta ordonanță de urgență se suportă din bugetul Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, din aceleași fonduri din care se suportă plata drepturilor.
+(7) Fondurile pentru achitarea sumelor necesare pentru transmiterea drepturilor prevăzute de prezenta ordonanță de urgență se suportă din bugetul Ministerului Muncii și Justiției Sociale, din aceleași fonduri din care se suportă plata drepturilor.

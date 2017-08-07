@@ -14,9 +14,9 @@ cale: []
 
 (4) Constatarea contravențiilor și aplicarea sancțiunilor prevăzute la alin. (1)-(3) se fac de către inspectorii sociali.
 
-(5) Constatarea contravențiilor se poate efectua și de către celelalte organe de control ale Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, în cadrul controalelor de fond sau tematice proprii dispuse de ministrul muncii, familiei, protecției sociale și persoanelor vârstnice, conform atribuțiilor prevăzute la art. 3 alin. (1) lit. e) din Hotărârea Guvernului nr. 344/2014 privind organizarea și funcționarea Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice, precum și pentru modificarea unor acte normative, cu modificările și completările ulterioare.
+(5) Constatarea contravențiilor se poate efectua și de către celelalte organe de control ale Ministerului Muncii și Justiției Sociale, în cadrul controalelor de fond sau tematice proprii dispuse de ministrul muncii și justiției sociale, conform atribuțiilor prevăzute la art. 3 alin. (1) lit. e) din Hotărârea Guvernului nr. 344/2014 privind organizarea și funcționarea Ministerului Muncii și Justiției Sociale, precum și pentru modificarea unor acte normative, cu modificările și completările ulterioare.
 
-(6) În situația prevăzută la alin. (5), organul de control al Ministerului Muncii, Familiei, Protecției Sociale și Persoanelor Vârstnice are obligația de a transmite de îndată procesul-verbal de constatare organului de control competent potrivit alin. (4) în vederea aplicării sancțiunilor prevăzute de lege.
+(6) În situația prevăzută la alin. (5), organul de control al Ministerului Muncii și Justiției Sociale are obligația de a transmite de îndată procesul-verbal de constatare organului de control competent potrivit alin. (4) în vederea aplicării sancțiunilor prevăzute de lege.
 
 (7) Contravenientul poate achita, pe loc sau în termen de cel mult 48 de ore de la data încheierii procesului-verbal de contravenție ori, după caz, de la data comunicării acestuia, jumătate din minimul amenzii prevăzute la alin. (1)-(3), agentul constatator făcând mențiune despre această posibilitate în procesul-verbal.
 

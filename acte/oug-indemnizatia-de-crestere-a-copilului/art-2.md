@@ -10,7 +10,7 @@ cale: []
 
 (1^1) Abrogat.
 
-(2) Indemnizația lunară prevăzută la alin. (1) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni din ultimii 2 ani anteriori datei nașterii copilului și nu poate fi mai mică de 85% din cuantumul salariului minim brut pe țară garantat în plată.
+(2) Indemnizația lunară prevăzută la alin. (1) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni din ultimii 2 ani anteriori datei nașterii copilului și nu poate fi mai mică de 85% din cuantumul salariului minim brut pe țară garantat în plată și nici mai mare de 8.500 lei.
 
 (3) Abrogat.
 
@@ -42,7 +42,7 @@ k) au însoțit soțul/soția trimis/trimisă în misiune permanentă în străi
 
 l) au efectuat sau efectuează serviciul militar pe bază de voluntariat, au fost concentrați, mobilizați sau în prizonierat;
 
-m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației Naționale și Cercetării Științifice, cu excepția situației de întrerupere a cursurilor din motive medicale;
+m) frecventează, fără întrerupere, cursurile de zi ale învățământului preuniversitar, inclusiv în cadrul programului "A doua șansă", sau, după caz, universitar la nivelul studiilor universitare de licență ori de master, precum și ale învățământului postuniversitar la nivel de masterat, organizate potrivit legii, în țară sau în străinătate, într-un domeniu recunoscut de Ministerul Educației Naționale, cu excepția situației de întrerupere a cursurilor din motive medicale;
 
 n) au calitatea de doctorand, în condițiile prevăzute de Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare;
 
