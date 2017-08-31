@@ -10,4 +10,4 @@ cale: ["Partea generală", "Titlul II", "Capitolul V"]
 
 (2) Infracțiunea este complexă când în conținutul său intră, ca element constitutiv sau ca element circumstanțial agravant, o acțiune sau o inacțiune care constituie prin ea însăși o faptă prevăzută de legea penală.
 
-> Sintagma „și împotriva aceluiași subiect pasiv” de la alin. (1) este suspendat din 17 iulie 2017: declarat neconstituțional prin Decizia Curții Constituționale nr. 368/2017 (Monitorul Oficial nr. 566 din 17 iulie 2017).
+> Sintagma „și împotriva aceluiași subiect pasiv” de la alin. (1) nu mai produce efecte din 31 august 2017: declarat neconstituțional prin Decizia Curții Constituționale nr. 368/2017 (Monitorul Oficial nr. 566 din 17 iulie 2017).
