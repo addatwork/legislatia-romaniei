@@ -12,6 +12,6 @@ cale: ["Capitolul V"]
 
 a) cu personalitate juridică;
 
-b) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri din cadrul operatorilor economici, instituțiilor publice ori din cadrul organizațiilor neguvernamentale, precum și cele organizate de persoana cu handicap autorizată, în condițiile legii, să desfășoare activități economice independente.
+b) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri în cadrul instituțiilor publice.
 
 (3) Procedura de autorizare a unităților protejate se stabilește prin ordin al ministrului muncii și justiției sociale.
