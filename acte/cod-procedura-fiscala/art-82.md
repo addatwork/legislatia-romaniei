@@ -18,7 +18,7 @@ d) pentru persoanele fizice, altele decât cele prevăzute la lit. c), codul num
 
 e) pentru persoanele fizice care nu dețin cod numeric personal, numărul de identificare fiscală atribuit de organul fiscal.
 
-(2) În scopul administrării impozitului pe venit, în cazul persoanelor fizice care sunt contribuabili potrivit dispozițiilor din Codul fiscal privind impozitul pe venit, codul de identificare fiscală este codul numeric personal.
+(2) În scopul administrării impozitului pe venit și contribuțiilor sociale, în cazul persoanelor fizice care sunt contribuabili potrivit Codului fiscal, codul de identificare fiscală este codul numeric personal.
 
 (3) Prin excepție de la dispozițiile art. 18 alin. (1), pentru persoanele fizice prevăzute la alin. (1) lit. e), precum și pentru persoanele juridice nerezidente, care realizează numai venituri supuse regulilor de impunere la sursă, iar impozitul reținut este final, atribuirea codului de identificare fiscală se poate face de organul fiscal, la solicitarea plătitorului de venit.
 
@@ -30,7 +30,13 @@ e) pentru persoanele fizice care nu dețin cod numeric personal, numărul de ide
 
 a) data înființării potrivit legii, în cazul persoanelor juridice, asocierilor și al altor entități fără personalitate juridică;
 
-b) data eliberării actului legal de funcționare, data începerii activității, data obținerii primului venit sau dobândirii calității de angajator, după caz, în cazul persoanelor fizice.
+b) data stabilirii în România, în cazul persoanelor juridice străine care au locul exercitării conducerii efective în România;
+
+c) data începerii activității pentru persoanele fizice care desfășoară activități economice în mod independent sau exercită profesii libere, cu excepția celor care se înregistrează, potrivit legii speciale, la registrul comerțului;
+
+d) data obținerii primului venit sau dobândirii calității de angajator, după caz, în cazul persoanelor fizice, altele decât cele de la lit. c);
+
+e) data obținerii primului venit, în cazul persoanelor fizice și juridice nerezidente care nu au un sediu permanent sau o reprezentanță în România.
 
 (7) În scopul administrării creanțelor fiscale, organul fiscal central poate să înregistreze, din oficiu sau la cererea altei autorități care administrează creanțe fiscale, un subiect de drept fiscal care nu și-a îndeplinit obligația de înregistrare fiscală, potrivit legii. Procedura de înregistrare din oficiu sau la cererea altei autorități care administrează creanțe fiscale se aprobă prin ordin al președintelui A.N.A.F.
 

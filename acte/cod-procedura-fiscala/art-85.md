@@ -6,7 +6,11 @@ cale: ["Titlul IV"]
 
 # Articolul 85 - Declararea filialelor și sediilor secundare
 
-(1) Contribuabilul/Plătitorul are obligația de a declara organului fiscal central, în termen de 30 de zile, înființarea de sedii secundare.
+(1) Contribuabilul/Plătitorul are obligația de a declara organului fiscal central, înființarea de sedii secundare, în termen de 30 de zile de la:
+
+a) data înregistrării/menționării acestora la registrul comerțului sau în alte registre în care a fost înregistrată entitatea care le-a înființat;
+
+b) data actului de înființare, în alte cazuri decât cele prevăzute la lit. a).
 
 (2) Contribuabilul/Plătitorul cu domiciliul fiscal în România are obligația de a declara, în termen de 30 de zile, înființarea de filiale și sedii secundare în străinătate.
 
@@ -17,3 +21,5 @@ cale: ["Titlul IV"]
 (5) Contribuabilul/Plătitorul care înregistrează sediile secundare ca plătitoare de salarii și de venituri asimilate salariilor potrivit Legii nr. 273/2006 privind finanțele publice locale, cu modificările și completările ulterioare, nu are obligația declarării acestor sedii potrivit prezentului articol. Dispozițiile art. 32 alin. (7) din Legea nr. 273/2006, cu modificările și completările ulterioare, rămân aplicabile.
 
 (6) Declarația este însoțită de o copie de pe certificatul de înregistrare fiscală a contribuabilului/plătitorului de care aparține sediul secundar sau filiala, precum și de copii ale documentelor doveditoare ale informațiilor înscrise în aceasta.
+
+(7) Prevederile alin. (6) nu sunt aplicabile în cazul în care organul fiscal deține documente doveditoare ale informațiilor înscrise în declarație de la contribuabil sau alte autorități ori instituții publice.

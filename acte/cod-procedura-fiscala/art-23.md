@@ -15,3 +15,5 @@ b) cel care preia, în tot sau în parte, drepturile și obligațiile debitorulu
 c) alte persoane, în condițiile legii.
 
 (2) Debitorii care preiau obligația fiscală potrivit alin. (1) lit. a) și b) se substituie vechiului debitor, în condițiile legilor care reglementează încetarea existenței persoanelor în cauză.
+
+(3) Persoana fizică care desfășoară o profesie liberă răspunde pentru obligațiile fiscale datorate ca urmare a exercitării profesiei cu bunurile din patrimoniul de afectațiune. Dacă acestea nu sunt suficiente pentru recuperarea creanțelor fiscale, pot fi urmărite și celelalte bunuri ale debitorului. Dispozițiile art. 31, 32 și ale art. 2.324 alin. (3) din Codul civil sunt aplicabile.

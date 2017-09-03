@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 4-a"]
 
 # Articolul 67 - Dreptul altor persoane de a refuza furnizarea de informații
 
-(1) Pot refuza să furnizeze informații cu privire la datele de care au luat cunoștință în exercitarea activității lor preoții, avocații, notarii publici, consultanții fiscali, executorii judecătorești, auditorii, experții contabili, medicii și psihoterapeuții. Aceste persoane nu pot refuza furnizarea informațiilor cu privire la îndeplinirea obligațiilor prevăzute de legislația fiscală în sarcina lor.
+(1) Pot refuza să furnizeze informații cu privire la datele de care au luat cunoștință în exercitarea activității lor preoții, avocații, consultanții fiscali, auditorii, experții contabili, medicii și psihoterapeuții. Aceste persoane nu pot refuza furnizarea informațiilor cu privire la îndeplinirea obligațiilor prevăzute de legislația fiscală în sarcina lor, atât în calitate de contribuabili/plătitori, cât și în calitate de persoane care exercită profesia respectivă.
 
 (2) Sunt asimilate persoanelor prevăzute la alin. (1) asistenții acestora, precum și persoanele care participă la activitatea profesională a acestora.
 

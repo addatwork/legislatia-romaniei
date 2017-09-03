@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-fiscala",
   "titlu": "Codul de procedură fiscală (Legea nr. 207/2015)",
-  "in_vigoare_din": "2017-06-23",
+  "in_vigoare_din": "2017-09-03",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 547 din 23 iulie 2015",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 42/2017",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 438 din 13 iunie 2017",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/190063"
+    "titlu": "Ordonanța Guvernului nr. 30/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 708 din 31 august 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/192772"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/189759",
-  "articole": 358,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/192623",
+  "articole": 367,
   "anexe": 3,
   "cuprins": [
     {
@@ -300,6 +300,11 @@
     },
     {
       "nivel": 1,
+      "eticheta": "Capitolul XII^1",
+      "denumire": "Dispoziții aplicabile cazurilor speciale de executare silită"
+    },
+    {
+      "nivel": 1,
       "eticheta": "Capitolul XIII",
       "denumire": "Dispoziții speciale privind colectarea"
     },
@@ -452,6 +457,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
       "denumire": "Dispoziții finale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Asistență reciprocă în materie de recuperare a creanțelor în baza regulamentelor europene și a convențiilor internaționale la care România este parte"
     },
     {
       "nivel": 0,

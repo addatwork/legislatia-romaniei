@@ -18,7 +18,7 @@ b) autorităților fiscale ale altor țări, în condiții de reciprocitate, în
 
 c) autorităților judiciare competente, potrivit legii;
 
-d) oricărui solicitant, cu acordul scris al contribuabilului/plătitorului despre care au fost solicitate informații;
+d) oricărui solicitant, cu acordul scris al contribuabilului/ plătitorului despre care au fost solicitate informații. Prin acord scris se înțelege ca acordul să fie emis fie pe suport hârtie, fie în formă electronică, exprimat în condițiile legii;
 
 e) în alte cazuri prevăzute expres de lege.
 

@@ -14,6 +14,8 @@ b) terții popriți, în situațiile prevăzute la art. 236 alin. (9), (11), (13
 
 c) reprezentantul legal al contribuabilului care, cu rea-credință, declară băncii, potrivit art. 236 alin. (14) lit. a), că nu deține alte disponibilități bănești.
 
+d) emitentul scrisorii de garanție/poliței de asigurare de garanție ori instituția care a confirmat scrisoarea de garanție/polița de asigurare de garanție potrivit art. 211 lit. b), în cazul în care nu a virat, potrivit legii, sumele de bani în conturile de venituri bugetare la solicitarea organului fiscal. Dispozițiile art. 2.321 alin. (3) din Codul civil rămân aplicabile.
+
 (2) Pentru obligațiile de plată restante ale debitorului declarat insolvabil în condițiile prezentului cod, răspund solidar cu acesta următoarele persoane:
 
 a) persoanele fizice sau juridice care, anterior datei declarării insolvabilității, cu rea-credință, au dobândit în orice mod active de la debitorii care și-au provocat astfel insolvabilitatea;
@@ -25,6 +27,8 @@ c) administratorii care, în perioada exercitării mandatului, cu rea-credință
 d) administratorii sau orice alte persoane care, cu rea-credință, au determinat nedeclararea și/sau neachitarea la scadență a obligațiilor fiscale;
 
 e) administratorii sau orice alte persoane care, cu rea-credință, au determinat restituirea sau rambursarea unor sume de bani de la bugetul general consolidat fără ca acestea să fie cuvenite debitorului.
+
+(2^1) Pentru obligațiile fiscale restante ale debitorului pentru care s-a solicitat deschiderea procedurii insolvenței răspund solidar cu acesta persoanele care au determinat cu rea-credință acumularea și sustragerea de la plata acestor obligații.
 
 (3) Persoana juridică răspunde solidar cu debitorul declarat insolvabil în condițiile prezentului cod sau declarat insolvent dacă, direct ori indirect, controlează, este controlată sau se află sub control comun cu debitorul și dacă este îndeplinită cel puțin una dintre următoarele condiții:
 
