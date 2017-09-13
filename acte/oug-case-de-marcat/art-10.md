@@ -64,7 +64,7 @@ y) nerespectarea de către distribuitorii autorizați, a obligației de a pune l
 
 z) nerespectarea de către distribuitorii autorizați, precum și de către unitățile din rețeaua acestora acreditate pentru a efectua service a prevederilor art. 5 alin. (8);
 
-aa) comercializarea de către distribuitorii autorizați sau de către unitățile din rețeaua acestora acreditate pentru comercializarea aparatelor de marcat electronice fiscale definite la art. 3 alin. (1), începând cu data de 1 octombrie 2017;
+aa) comercializarea de către distribuitorii autorizați sau de către unitățile din rețeaua acestora acreditate pentru comercializarea aparatelor de marcat electronice fiscale definite la art. 3 alin. (1), începând cu data de 1 august 2018;
 
 bb) nereintroducerea datelor înscrise pe rola jurnal privind tranzacțiile efectuate de la ultima închidere zilnică până în momentul ștergerii memoriei operative pentru aparatele de marcat electronice fiscale definite la art. 3 alin. (1);
 
@@ -72,11 +72,7 @@ cc) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscal
 
 dd) continuarea livrării de bunuri sau prestării de servicii după suspendarea activității operatorului economic în punctul de lucru;
 
-ee) încălcarea de către operatorii economici a dispozițiilor prevăzute la art. 1 alin. (9);
-
 ff) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscale a dispozițiilor prevăzute la art. 3^1 alin. (4);
-
-gg) deținerea la unitatea de vânzare a bunurilor sau de prestare a serviciilor a unor sume care nu pot fi justificate prin datele înscrise în documentele emise cu aparate de marcat electronice fiscale, în registrul special și/sau în chitanțe.
 
 hh) abrogată;
 

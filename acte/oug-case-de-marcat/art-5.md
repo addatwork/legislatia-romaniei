@@ -32,4 +32,4 @@ cale: []
 
 (13) Pentru eliberarea avizului prevăzut la alin. (9) se stabilesc tarife care se plătesc anticipat, se constituie ca venituri proprii ale instituției publice/instituției de drept public prevăzute la alin. (10) și se actualizează anual, în funcție de rata inflației, prin ordin al ministrului pentru societatea informațională.
 
-(14) Avizele privind distribuția aparatelor de marcat electronice fiscale acordate distribuitorilor autorizați își mențin valabilitatea până la data expirării, dar nu mai târziu de data de 1 octombrie 2017.
+(14) Avizele privind distribuția aparatelor de marcat electronice fiscale acordate distribuitorilor autorizați își mențin valabilitatea până la data expirării, dar nu mai târziu de data de 31 iulie 2018.

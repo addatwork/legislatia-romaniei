@@ -14,4 +14,4 @@ cale: []
 
 (4) În vederea realizării supravegherii și monitorizării aparatelor de marcat electronice fiscale, operatorii economici prevăzuți la art. 1 alin. (1) au obligația de a asigura conectarea la distanță a aparatelor de marcat electronice fiscale, în vederea transmiterii de date fiscale către Agenția Națională de Administrare Fiscală.
 
-(5) Procedura de conectare a aparatelor de marcat electronice fiscale la sistemul informatic național de supraveghere și monitorizare a datelor fiscale se aprobă prin ordin al președintelui Agenției Naționale de Administrare Fiscală, până la data de 1 noiembrie 2018.
+(5) Procedura de conectare a aparatelor de marcat electronice fiscale, precum și data începând cu care acestea se conectează la sistemul informatic național de supraveghere și monitorizare a datelor fiscale se aprobă prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
