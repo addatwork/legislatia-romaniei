@@ -66,15 +66,21 @@ a) cheltuielile proprii ale contribuabilului cu impozitul pe profit datorat, inc
 
 b) dobânzile/majorările de întârziere, amenzile, confiscările și penalitățile, datorate către autoritățile române/străine, potrivit prevederilor legale, cu excepția celor aferente contractelor încheiate cu aceste autorități;
 
-c) cheltuielile privind bunurile de natura stocurilor sau a mijloacelor fixe amortizabile constatate lipsă din gestiune ori degradate, neimputabile, precum și taxa pe valoarea adăugată aferentă, dacă aceasta este datorată potrivit prevederilor titlului VII. Aceste cheltuieli sunt deductibile pentru cazul în care stocurile/mijloacele fixe amortizabile se înscriu în oricare dintre următoarele situații/condiții:
+c) cheltuielile privind bunurile de natura stocurilor sau a mijloacelor fixe amortizabile constatate lipsă din gestiune ori degradate, neimputabile, precum și taxa pe valoarea adăugată aferentă, dacă aceasta este datorată potrivit prevederilor titlului VII. Aceste cheltuieli sunt deductibile în următoarele situații/condiții:
 
-1. au fost distruse ca urmare a unor calamități naturale sau a altor cauze de forță majoră, în condițiile stabilite prin norme;
+1. bunurile/mijloacele fixe amortizabile distruse ca urmare a unor calamități naturale sau a altor cauze de forță majoră, în condițiile stabilite prin norme;
 
-2. au fost încheiate contracte de asigurare;
+2. bunurile/mijloacele fixe amortizabile pentru care au fost încheiate contracte de asigurare;
 
-3. au fost degradate calitativ și se face dovada distrugerii;
+3. bunurile/mijloacele fixe amortizabile degradate calitativ, dacă se face dovada distrugerii;
 
-4. au termen de valabilitate/expirare depășit, potrivit legii;
+4. alimentele destinate consumului uman, cu data-limită de consum aproape de expirare, altele decât cele aflate în situațiile/condițiile prevăzute la pct. 1 și 2, dacă transferul acestora este efectuat potrivit prevederilor legale privind diminuarea risipei alimentare;
+
+5. subprodusele de origine animală, nedestinate consumului uman, altele decât cele aflate în situațiile/condițiile prevăzute la pct. 1-3, dacă eliminarea acestora este efectuată potrivit prevederilor legale privind diminuarea risipei alimentare;
+
+6. produsele agroalimentare, devenite improprii consumului uman sau animal, dacă direcționarea/dirijarea vizează transformarea acestora în compost/biogaz sau neutralizarea acestora, potrivit prevederilor legale privind diminuarea risipei alimentare;
+
+7. alte bunuri decât cele aflate în situațiile/condițiile prevăzute la pct. 1-6, dacă termenul de valabilitate/expirare este depășit, potrivit legii;
 
 d) cheltuielile făcute în favoarea acționarilor sau asociaților, altele decât cele generate de plăți pentru bunurile livrate sau serviciile prestate contribuabilului, la prețul de piață pentru aceste bunuri sau servicii;
 

@@ -16,7 +16,7 @@ c) veniturile din producția de imobilizări corporale și necorporale;
 
 d) veniturile din subvenții;
 
-e) veniturile din provizioane, ajustări pentru depreciere sau pentru pierdere de valoare, care au fost cheltuieli nedeductibile la calculul profitului impozabil;
+e) veniturile din provizioane, ajustări pentru depreciere sau pentru pierdere de valoare, care au fost cheltuieli nedeductibile la calculul profitului impozabil sau au fost constituite în perioada în care persoana juridică română era supusă impozitului pe veniturile microîntreprinderilor;
 
 f) veniturile rezultate din restituirea sau anularea unor dobânzi și/sau penalități de întârziere, care au fost cheltuieli nedeductibile la calculul profitului impozabil;
 
