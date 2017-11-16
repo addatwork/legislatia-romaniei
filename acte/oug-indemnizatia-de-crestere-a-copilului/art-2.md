@@ -10,7 +10,9 @@ cale: []
 
 (1^1) Abrogat.
 
-(2) Indemnizația lunară prevăzută la alin. (1) se stabilește în cuantum de 85% din media veniturilor nete realizate în ultimele 12 luni din ultimii 2 ani anteriori datei nașterii copilului și nu poate fi mai mică de 85% din cuantumul salariului minim brut pe țară garantat în plată și nici mai mare de 8.500 lei.
+(2) Cuantumul indemnizației lunare prevăzute la alin. (1) este de 85% din media veniturilor nete realizate în ultimele 12 luni din ultimii 2 ani anteriori datei nașterii copilului. Cuantumul minim al indemnizației lunare nu poate fi mai mic decât suma rezultată din aplicarea unui coeficient de multiplicare de 2,5 la valoarea indicatorului social de referință, iar cuantumul maxim al acesteia nu poate depăși valoarea de 8.500 lei.
+
+(2^1) Valoarea indicatorului social de referință este cea prevăzută la art. 33^1 din Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare.
 
 (3) Abrogat.
 
