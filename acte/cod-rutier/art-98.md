@@ -10,6 +10,8 @@ cale: ["Capitolul VII"]
 
 (2) Un punct-amendă reprezintă valoric 10% din salariul minim brut pe economie, stabilit prin hotărâre a Guvernului.
 
+(2^1) Prin excepție de la prevederile alin. (2), în perioada 1 ianuarie-31 decembrie 2018 un punct-amendă este 145 lei.
+
 (3) Contravențiilor prevăzute în prezenta ordonanță de urgență li se stabilesc clase de sancțiuni cărora le corespunde un număr de puncte-amendă, în funcție de gravitatea faptelor și de pericolul social pe care acestea îl prezintă.
 
 (4) Clasele de sancțiuni sunt următoarele:
