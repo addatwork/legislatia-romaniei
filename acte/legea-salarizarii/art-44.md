@@ -66,7 +66,7 @@ cale: ["Capitolul IV"]
 
 29. cap. I, cuprinzând art. 1-5, art. 9 și 10 din Ordonanța de urgență a Guvernului nr. 84/2012 privind stabilirea salariilor personalului din sectorul bugetar în anul 2013, prorogarea unor termene din acte normative, precum și unele măsuri fiscal-bugetare, publicată în Monitorul Oficial al României, Partea I, nr. 845 din 13 decembrie 2012, aprobată prin Legea nr. 36/2014;
 
-30. Legea nr. 285/2010 privind salarizarea în anul 2011 a personalului plătit din fonduri publice, publicată în Monitorul Oficial al României, Partea I, nr. 878 din 28 decembrie 2010, cu modificările și completările ulterioare, cu excepția art. 14;
+30. Legea nr. 285/2010 privind salarizarea în anul 2011 a personalului plătit din fonduri publice, publicată în Monitorul Oficial al României, Partea I, nr. 878 din 28 decembrie 2010, cu modificările și completările ulterioare;
 
 31. Ordonanța de urgență a Guvernului nr. 19/2012 privind aprobarea unor măsuri pentru recuperarea reducerilor salariale, publicată în Monitorul Oficial al României, Partea I, nr. 340 din 18 mai 2012, aprobată prin Legea nr. 182/2012, cu modificările ulterioare;
 

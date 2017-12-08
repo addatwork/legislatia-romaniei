@@ -27,3 +27,5 @@ e) gradația 5 - peste 20 de ani - și se determină prin majorarea salariului d
 (5) Gradația obținută se acordă cu începere de la data de întâi a lunii următoare celei în care s-au împlinit condițiile de acordare.
 
 (6) Pentru personalul nou-încadrat, salariul de bază se determină prin aplicarea succesivă a majorărilor prevăzute la alin. (4), corespunzător gradației deținute.
+
+(7) Pentru acordarea gradației corespunzătoare tranșei de vechime în muncă, angajatorul va lua în considerare integral și perioadele lucrate anterior în alte domenii de activitate decât cele bugetare.

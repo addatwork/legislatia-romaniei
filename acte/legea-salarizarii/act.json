@@ -1,11 +1,15 @@
 {
   "cod": "legea-salarizarii",
   "titlu": "Legea salarizării bugetarilor (Legea-cadru nr. 153/2017)",
-  "in_vigoare_din": "2017-07-01",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2017-12-08",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 492 din 28 iunie 2017",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/190446",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 91/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 978 din 8 decembrie 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/195564"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/195281",
   "articole": 45,
   "anexe": 9,
   "cuprins": [

@@ -86,8 +86,8 @@ Capitolul II - Salarii de bază pentru personalul auxiliar de specialitate din c
 | 2 | Grefier-șef serviciu, director adjunct departament informatic, grefier-arhivar șef | S |  | 9476 | 3,79 |
 | 3 | Șef serviciu departament informatic | S |  | 8774 | 3,51 |
 | 4 | Informatician șef | S |  | 8247 | 3,30 |
-| 5 | Prim-grefier, grefier-șef secție, grefier-șef, grefier-arhivar șef | M |  | 7546 | 3,02 |
-| 6 | Grefier-șef serviciu, grefier-șef cabinet | M |  | 7019 | 2,81 |
+| 5 | Prim-grefier, grefier șef secție, grefier-șef, grefier arhivar șef, grefier șef cabinet | M |  | 7546 | 3,02 |
+| 6 | Grefier șef serviciu | M |  | 7019 | 2,81 |
 | 7 | Grefier, grefier-statistician, grefier - documentarist, grefier- arhivar, grefier-registrator, specialist IT gradul I | S | Peste 20 ani | 5417 | 2,17 |
 |  |  | S | 15-20 ani | 5315 | 2,13 |
 |  |  | S | 10-15 ani | 5212 | 2,08 |
@@ -97,8 +97,8 @@ Capitolul II - Salarii de bază pentru personalul auxiliar de specialitate din c
 |  |  | S | 15-20 ani | 5212 | 2,08 |
 |  |  | S | 10-15 ani | 5110 | 2,04 |
 |  |  | S | 5-10 ani | 5008 | 2,00 |
-|  |  | S | Baza 1-5 ani | 4905 | 1,96 |
-| 9 | Grefier, grefier-statistician, grefier-documentarist, grefier - arhivar, grefier - registrator, specialist IT debutant | S | Baza 0-1 ani | 3950 | 1,58 |
+|  |  | S | Baza 6 luni - 5 ani | 4905 | 1,96 |
+| 9 | Grefier, grefier-statistician, grefier-documentarist, grefier - arhivar, grefier - registrator, specialist IT debutant | S | Baza 0-6 luni | 3950 | 1,58 |
 | 10 | Grefier, grefier-statistician, grefier-documentarist, grefier - arhivar, grefier - registrator treapta I | M | Peste 20 ani | 5212 | 2,08 |
 |  |  | M | 15-20 ani | 5110 | 2,04 |
 |  |  | M | 10-15 ani | 5008 | 2,00 |
@@ -108,14 +108,14 @@ Capitolul II - Salarii de bază pentru personalul auxiliar de specialitate din c
 |  |  | M | 15-20 ani | 5008 | 2,00 |
 |  |  | M | 10-15 ani | 4905 | 1,96 |
 |  |  | M | 5-10 ani | 4819 | 1,93 |
-|  |  | M | Baza 1-5 ani | 4561 | 1,82 |
-| 12 | Grefier, grefier-statistician, grefier - documentarist, grefier - arhivar, grefier - registrator debutant | M | Baza 0-1 ani | 3750 | 1,50 |
-| 13 | Tehnician criminalist din cadrul parchetelor | M | Peste 20 ani | 4561 | 1,82 |
-|  |  | M | 15-20 ani | 4388 | 1,76 |
-|  |  | M | 10-15 ani | 4216 | 1,69 |
-|  |  | M | 5-10 ani | 4130 | 1,65 |
-|  |  | M | Baza 1-5 ani | 3750 | 1,50 |
-| 14 | Tehnician criminalist debutant | M | Baza 0-1 ani | 3610 | 1,44 |
+|  |  | M | Baza 6 luni-5 ani | 4561 | 1,82 |
+| 12 | Grefier, grefier statistician, grefier documentarist, grefier arhivar, grefier registrator, debutant | M | Baza 0-6 luni | 3750 | 1,50 |
+| 13 | Tehnician criminalist din cadrul parchetelor | M | Peste 20 ani | 5212 | 2,08 |
+|  |  | M | 15-20 ani | 5110 | 2,04 |
+|  |  | M | 10-15 ani | 5008 | 2,00 |
+|  |  | M | 5-10 ani | 4905 | 1,96 |
+|  |  | M | Baza 1-5 ani | 4819 | 1,93 |
+| 14 | Tehnician criminalist debutant | M | Baza 0-1 ani | 3750 | 1,50 |
 
 NOTĂ:
 
@@ -130,7 +130,7 @@ Capitolul III - Salarii de bază pentru personalul conex din cadrul instanțelor
 | Nr. crt. | Funcția | Nivelul studiilor | Vechimea în funcție | Salariul de bază - lei Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Agent procedural, șofer | M | Peste 20 ani | 3850 | 1,54 |
-|  |  | M | 15-20 ani | 3810 | 1,52 |
+|  |  | M | 15-20 ani | 3825 | 1,53 |
 |  |  | M | 10-15 ani | 3790 | 1,52 |
 |  |  | M | 5-10 ani | 3770 | 1,51 |
 |  |  | M | Baza 0-5 ani | 3750 | 1,50 |

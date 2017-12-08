@@ -378,7 +378,9 @@ Personalul didactic beneficiază de dreptul la concediul de odihnă, potrivit Le
 
 Articolul 12
 
-Personalul didactic de predare, inclusiv cadrele didactice metodiste din unitățile de învățământ preuniversitar, poate fi salarizat și prin plata cu ora sau prin cumul, potrivit prevederilor Legii nr. 1/2011, cu modificările și completările ulterioare. Calculul pentru plata cu ora sau prin cumul se face la norma didactică prevăzută de Legea nr. 1/2011, cu modificările și completările ulterioare.
+(1) Personalul didactic de predare, de conducere, îndrumare și control, inclusiv cadrele didactice metodiste din unitățile de învățământ preuniversitar, poate fi salarizat și prin plata cu ora sau prin cumul, potrivit prevederilor Legii nr. 1/2011, cu modificările și completările ulterioare. Calculul pentru plata cu ora sau prin cumul se face la norma didactică prevăzută de Legea nr. 1/2011, cu modificările și completările ulterioare.
+
+(2) Modalitatea de aplicare a prevederilor alin. (1) se stabilește prin ordin al ministrului educației naționale.
 
 Articolul 13
 

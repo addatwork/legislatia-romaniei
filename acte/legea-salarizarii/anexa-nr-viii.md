@@ -579,7 +579,7 @@ NOTĂ:
 
 2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
 
-3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale, Administrației Publice și Fondurilor Europene, Ministerului Sănătății, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 2, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale, Administrației Publice și Fondurilor Europene, Ministerului Sănătății, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
@@ -978,7 +978,7 @@ a) Funcții de conducere
 | 3 | Director | S | 5791 | 7282 | 2,32 | 2,91 |
 | 4 | Director adjunct, contabil șef, inginer șef, redactor șef, inspector șef | S | 5528 | 6844 | 2,21 | 2,74 |
 | 5 | Șef serviciu, șef secție, șef filială șef corp control comercial I, redactor șef adjunct, președinte federație, șef centru | S | 5212 | 5791 | 2,08 | 2,32 |
-| 6 | Șef birou, șef atelier, șef stație, șef sector, șef oficiu, șef laborator șef fermă, șef bază experimentală, șef corp control comercial II, secretar general federație | S | 5110 | 5315 | 2,04 | 2,13 |
+| 6 | Șef birou, șef atelier, șef stație, șef sector, șef oficiu, șef laborator, șef fermă, șef bază experimentală, șef corp control comercial II, secretar general federație | S | 5110 | 5730 | 2,04 | 2,29 |
 | 7 | Președinte club | S | 4905 | 5417 | 1,96 | 2,17 |
 | 8 | Vicepreședinte club, șef complex sportiv, șef bază sportivă/secție sportivă | S | 4475 | 4905 | 1,79 | 1,96 |
 
@@ -1126,7 +1126,7 @@ b) Funcții de execuție pe trepte profesionale
 |  | Maistru II | M; G | 3900 | 1,56 |
 | 11 | Șofer I | M; G | 3850 | 1,54 |
 |  | Șoferii | M; G | 3750 | 1,50 |
-| 12 | Muncitor calificat, I/Bucătar calificat | M; G | 3850 | 1,54 |
+| 12 | Muncitor calificat, I | M; G | 3850 | 1,54 |
 |  | Muncitor calificat, II | M; G | 3750 | 1,50 |
 |  | Muncitor calificat, III | M; G | 3610 | 1,44 |
 |  | Muncitor calificat, IV | M; G | 3550 | 1,42 |
@@ -1521,7 +1521,7 @@ Articolul 1
 
 (1) Salarizarea personalului de specialitate din cadrul Curții de Conturi încadrat în funcții specifice activității de control/audit se stabilește având în vedere rolul și importanța Curții de Conturi a României, autoritate independentă cu atribuții de control și audit asupra tuturor autorităților publice centrale și locale.
 
-(2) Salariile de bază pentru funcțiile de specialitate, specifice activității de control audit: auditor public extern, consilier juridic asimilat auditorului public extern, specialist informatică asimilat auditorului public extern, consilier al președintelui și vicepreședinților Curții de Conturi și Autorității de Audit, prevăzute în prezenta anexă la cap. II, lit. A, pct. II, pct. 1 lit. b).
+(2) Salariile de bază pentru funcțiile de specialitate, specifice activității de control audit: auditor public extern, consilier juridic asimilat auditorului public extern, specialist informatică asimilat auditorului public extern, consilier al președintelui și vicepreședinților Curții de Conturi și Autorității de Audit, respectiv al consilierilor de conturi sunt prevăzute în prezenta anexă la cap. II, lit. A, pct. II, pct. 1 lit. b)
 
 Articolul 2
 

@@ -136,23 +136,23 @@ a.1. Unități clinice
 | 32 | Asistent medical, asistent medical specialist, tehnician superior de imagistică, radiologie, radioterapie și radiodiagnostic, cosmetician medical specialist, asistent medical specializat, tehnician de laborator clinic, tehnician de farmacie, asistent de fiziokinetoterapie, asistent medical de urgențe medico- chirurgicale, asistent medico- social, tehnician dentar specializat, asistent de profilaxie stomatologică, asistent igienist pentru cabinet stomatologic, asistent pentru stomatologie, asistent medical generalist, tehnician de radiologie și imagistică, tehnician de audiologie și protezare auditivă, tehnician de protezare oculară, asistent medical de geriatrie, gerontologie și asistență socială pentru vârstnici, asistent medical de igienă și sănătate publică, fiziokinetoterapeut, cosmetician medical, asistent medical nutriționist și dietetician, tehnician dentar specialist, asistent dentar; principal | SSD | 4087 | 1,63 |
 | 33 | Asistent medical, asistent medical specialist, tehnician superior de imagistică, radiologie, radioterapie și radiodiagnostic, cosmetician medical specialist, asistent medical specializat, tehnician de laborator clinic, tehnician de farmacie, asistent de fiziokinetoterapie, asistent medical de urgențe medico- chirurgicale, asistent medico- social, tehnician dentar specializat, asistent de profilaxie stomatologică, asistent igienist pentru cabinet stomatologic, asistent pentru stomatologie, asistent medical generalist, tehnician de radiologie și imagistică, tehnician de audiologie și protezare auditivă, tehnician de protezare oculară, asistent medical de geriatrie, gerontologie și asistență socială pentru vârstnici, asistent medical de igienă și sănătate publică, fiziokinetoterapeut, cosmetician medical, asistent medical nutriționist și dietetician, tehnician dentar specialist, asistent dentar | SSD | 3900 | 1,56 |
 | 34 | Asistent medical, asistent medical specialist, tehnician superior de imagistică, radiologie, radioterapie și radiodiagnostic, cosmetician medical specialist, asistent medical specializat, tehnician de laborator clinic, tehnician de farmacie, asistent de fiziokinetoterapie, asistent medical de urgențe medico- chirurgicale, asistent medico- social, tehnician dentar specializat, asistent de profilaxie stomatologică, asistent igienist pentru cabinet stomatologic, asistent pentru stomatologie, asistent medical generalist, tehnician de radiologie și imagistică, tehnician de audiologie și protezare auditivă, tehnician de protezare oculară, asistent medical de geriatrie, gerontologie și asistență socială pentru vârstnici, asistent medical de igienă și sănătate publică, fiziokinetoterapeut, cosmetician medical, asistent medical nutriționist și dietetician, tehnician dentar specialist, asistent dentar; debutant | SSD | 3850 | 1,54 |
-| 35 | Asistent medical, principal *2) | PL | 3900 | 1,56 |
-| 36 | Asistent medical *2) | PL | 3750 | 1,50 |
-| 37 | Asistent medical, debutant *2) | PL | 3700 | 1,48 |
+| 35 | Asistent medical, principal *2) | PL | 3910 | 1,57 |
+| 36 | Asistent medical *2) | PL | 3860 | 1,54 |
+| 37 | Asistent medical, debutant *2) | PL | 3750 | 1,50 |
 | 38 | Asistent medical, principal *2) | M | 3850 | 1,54 |
-| 39 | Asistent medical *2) | M | 3700 | 1,48 |
+| 39 | Asistent medical *2) | M | 3750 | 1,50 |
 | 40 | Asistent medical, debutant *2) | M | 3610 | 1,44 |
 | 41 | Tehnician dentar, principal *3) | M | 3850 | 1,54 |
-| 42 | Tehnician dentar *3) | M | 3700 | 1,48 |
+| 42 | Tehnician dentar *3) | M | 3750 | 1,50 |
 | 43 | Tehnician dentar, debutant *3) | M | 3610 | 1,44 |
 | 44 | Soră medicală, principal *4) | M | 3750 | 1,50 |
-| 45 | Soră medicală *4) | M | 3650 | 1,46 |
+| 45 | Soră medicală *4) | M | 3700 | 1,48 |
 | 46 | Soră medicală, debutant *4) | M | 3610 | 1,44 |
 | 47 | Autopsier, principal | M | 3750 | 1,50 |
-| 48 | Autopsier | M | 3650 | 1,46 |
+| 48 | Autopsier | M | 3700 | 1,48 |
 | 49 | Autopsier, debutant | M | 3610 | 1,44 |
 | 50 | Statistician medical, registrator medical; principal | M | 3750 | 1,50 |
-| 51 | Statistician medical, registrator medical | M | 3650 | 1,46 |
+| 51 | Statistician medical, registrator medical | M | 3700 | 1,48 |
 | 52 | Statistician medical, registrator medical; debutant | M | 3610 | 1,44 |
 
 a.2. Anatomia patologică și medicina legală
@@ -205,7 +205,7 @@ a.3. Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU,
 | 7 | Medic rezident anul II | S | 6100 | 2,44 |
 | 8 | Medic rezident anul I | S | 5700 | 2,28 |
 | 9 | Medic | S | 6509 | 2,60 |
-| 10 | Medic dentist | S | 6082 | 2,43 |
+| 10 | Medic dentist | S | 6509 | 2,60 |
 | 11 | Farmacist primar *1) | S | 5898 | 2,36 |
 | 12 | Farmacist specialist | S | 5671 | 2,27 |
 | 13 | Farmacist rezident anul III | S | 4682 | 1,87 |
@@ -380,7 +380,7 @@ c.2. Anatomia patologică și medicina legală
 |  |  |  | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | 1. | Brancardier, băieș, nămolar, spălătoreasă, îngrijitoare |  | 3835 | 1,53 |
 
-c.3. Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU, CPU
+c.3. Servicii de ambulanță, compartimente de primire urgențe UPU-SMURD, UPU, CPU, secții/compartimente cu paturi de ATI/TI, unitate de transport neonatală
 
 | Nr. crt. | Funcția | Nivelul studiilor | Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU, CPU |  |
 | --- | --- | --- | --- | --- |
@@ -550,9 +550,11 @@ Articolul 5
 
 (1) În situația în care medicul de gardă la domiciliu este solicitat pentru a acorda asistență medicală de urgență la nivelul unității sanitare publice și nu poate fi contactat sau nu răspunde solicitării, acesta va fi sancționat prin diminuarea salariului de bază individual cu un procent între 5-10% pe o perioadă de 3 luni, în condițiile legii.
 
-(2) Gărzile efectuate de medici în cadrul normei legale de muncă și al programului normal de lucru de la funcția de bază în limita a 48 de ore pe săptămână, care reprezintă durata maximă legală a timpului de muncă, inclusiv orele suplimentare, reprezintă gărzi obligatorii.
+(2) Gărzile efectuate de medici în afara programului normal de lucru de la funcția de bază până la limita a 48 de ore pe săptămână reprezintă gărzi obligatorii și se salarizează potrivit art. 3.
 
 (3) Pentru gărzile efectuate peste durata prevăzută la alin. (2) în vederea asigurării continuității asistenței medicale medicii vor încheia cu unitatea sanitară publică un contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă și vor beneficia numai de drepturile aferente activității prestate în linia de gardă.
+
+(4) Contravaloarea gărzilor efectuate în afara normei legale de muncă și a programului normal de lucru de la funcția de bază, cu excepția sporului prevăzut la art. 3 alin. (2) și (3), face parte din suma salariilor de bază.
 
 Articolul 6
 

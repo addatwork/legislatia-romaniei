@@ -50,7 +50,7 @@ Coeficienții corespunzători indemnizațiilor persoanelor din cadrul organelor 
 | 12. | Avocatul poporului | 10,50 |
 | 13. | Adjunct al Avocatului poporului | 8,00 |
 |  | Curtea de Conturi*) |  |
-| 14. | Președinte | 11,00 |
+| 14. | Președinte | 11,50 |
 | 15. | Vicepreședinte | 10,70 |
 | 16. | Președinte Autoritatea de audit | 10,70 |
 | 17. | Vicepreședinte Autoritatea de audit | 10,50 |
@@ -89,6 +89,8 @@ Coeficienții corespunzători indemnizațiilor persoanelor din cadrul organelor 
 |  | Instituția Prefectului |  |
 | 41. | Prefect | 9,00 |
 | 42. | Subprefect | 7,50 |
+
+* Prin excepție de la prevederile art. 7 lit. d), membrii Curții de Conturi beneficiază de o indemnizație de ședință în cuantum aprobat de Plenul Curții de Conturi.
 
 C. FUNCȚII DE DEMNITATE PUBLICĂ ALESE DIN CADRUL ORGANELOR AUTORITĂȚII PUBLICE LOCALE
 
