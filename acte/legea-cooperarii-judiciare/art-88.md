@@ -28,6 +28,8 @@ d) atunci când arestarea și predarea se solicită:
 
 a) în faza de urmărire penală, de către judecătorul de drepturi și libertăți desemnat de președintele instanței căreia i-ar reveni competența să judece cauza în fond, din oficiu sau la sesizarea procurorului care efectuează sau supraveghează urmărirea penală a persoanei solicitate;
 
+a^1) judecătorul de cameră preliminară, în procedura de cameră preliminară;
+
 b) în faza de judecată, de către judecătorul desemnat de președintele primei instanțe, din oficiu sau la sesizarea procurorului ori a organului la care se află spre executare mandatul de arestare preventivă sau hotărârea prin care s-a luat măsura privativă de libertate;
 
 c) în faza de executare, de către judecătorul desemnat de președintele instanței de executare, din oficiu sau la sesizarea procurorului ori a organului la care se află spre executare mandatul de executare a pedepsei detențiunii pe viață sau a închisorii sau hotărârea prin care s-a luat măsura privativă de libertate.
@@ -42,6 +44,6 @@ b) constată, prin încheiere motivată, că nu sunt îndeplinite condițiile pr
 
 (6) Instanța emitentă poate solicita, din oficiu sau la cererea procurorului competent, indisponibilizarea și remiterea bunurilor ce pot servi ca mijloace materiale de probă în procesul penal sau care au fost dobândite de persoana solicitată prin săvârșirea infracțiunii. Instanța emitentă va face mențiune în acest sens la lit. g) din formularul prevăzut în anexa nr. 1.
 
-(7) Pentru evidența activității instanței, se întocmește și se păstrează Registrul de evidență a mandatelor europene de arestare. În acest registru se fac următoarele mențiuni: numărul curent; numele, prenumele și cetățenia persoanei solicitate; numărul și data adresei parchetului ori a instanței pe rolul căreia se află cauza penală; numărul dosarului instanței de executare; data emiterii mandatului european de arestare; data transmiterii mandatului european de arestare; informații asupra executării mandatului european de arestare; motivele neexecutării mandatului european de arestare; data predării persoanei solicitate; data retragerii mandatului european de arestare. Registrul nu este destinat publicității.
+(7) Pentru evidența activității instanței se întocmește și se păstrează Registrul de evidență a mandatelor europene de arestare. În registru se fac următoarele mențiuni: numărul curent; numele, prenumele și cetățenia persoanei solicitate; faza procesuală în care a fost emis mandatul european de arestare, infracțiunea, pedeapsa aplicată sau aplicabilă, numărul și data adresei parchetului ori a instanței pe rolul căreia se află cauza penală; numărul dosarului instanței de executare; data emiterii mandatului european de arestare; data transmiterii mandatului european de arestare; informații asupra executării mandatului european de arestare; motivele neexecutării mandatului european de arestare; data predării persoanei solicitate; data retragerii mandatului european de arestare. Registrul nu este destinat publicității.
 
 (8) Procedura prevăzută în prezentul articol are caracter confidențial până la arestarea persoanei solicitate în statul membru de executare.

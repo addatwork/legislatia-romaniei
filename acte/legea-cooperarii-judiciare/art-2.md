@@ -38,9 +38,9 @@ n) persoană condamnată în străinătate - cetățeanul român, precum și cet
 
 o) drept de ședere permanentă
 
-(i) drept de rezidență permanentă în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 1022005 privind libera circulație pe teritoriul României a cetățenilor statelor membre ale Uniunii Europene, Spațiului Economic European și a cetățenilor Confederației Elvețiene, republicată, cu modificările și completările ulterioare; sau
+(i) drept de rezidență permanentă în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 102/2005 privind libera circulație pe teritoriul României a cetățenilor statelor membre ale Uniunii Europene, Spațiului Economic European și a cetățenilor Confederației Elvețiene, republicată, cu modificările și completările ulterioare; sau
 
-(îi) drept de ședere pe termen lung în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 1942002 privind regimul străinilor în România, republicată, cu modificările și completările ulterioare;
+(ii) drept de ședere pe termen lung în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 194/2002 privind regimul străinilor în România, republicată, cu modificările și completările ulterioare;
 
 p) statul pe teritoriul căruia trăiește persoana - statul cu care aceasta are legături strânse în baza reședinței obișnuite și a altor elemente de tipul relațiilor familiale, sociale, profesionale și culturale;
 

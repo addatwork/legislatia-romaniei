@@ -10,7 +10,7 @@ cale: ["Titlul III", "Capitolul II"]
 
 a) stabilește cu autoritățile străine competente termenul de preluare a persoanei predate și asigură aducerea în țară, sub escortă, a acesteia. În caz de transfer temporar sau predare temporară, data preluării este stabilită cu avizul instanței emitente, în funcție de acordul încheiat de instanța emitentă cu autoritatea străină de executare;
 
-b) informează, cu privire la data preluării și locul unde a fost depusă persoana predată, instanța emitentă, direcția de specialitate din cadrul Ministerului Justiției, precum și instanța de executare sau instanța pe rolul căreia se află cauza, dacă acestea din urmă sunt altele decât instanța emitentă ori procurorul care efectuează sau supraveghează urmărirea penală.
+b) informează, cu privire la data preluării și locul unde a fost depusă persoana predată, instanța emitentă, direcția de specialitate din cadrul Ministerului Justiției, precum și instanța de executare sau instanța pe rolul căreia se află cauza, dacă acestea din urmă sunt altele decât instanța emitentă și parchetul din care face parte procurorul care efectuează sau supraveghează urmărirea penală.
 
 (2) Atunci când, pentru aducerea în țară a persoanei predate, este utilizată calea aeriană cu escală sau calea terestră cu tranzitarea unui stat terț, direcția de specialitate din Ministerul Justiției, la solicitarea autorității prevăzute la alin. (1), întocmește cererea de tranzit și asigură, dacă este cazul, traducerea mandatului european de arestare, precum și a informațiilor suplimentare.
 
