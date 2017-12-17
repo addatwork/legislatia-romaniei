@@ -23,3 +23,7 @@ e) îndrumarea pe parcursul procesului de integrare socioprofesională la noul l
 (3) Persoanele cărora le-a fost stabilit nivelul de ocupabilitate greu și foarte greu ca urmare a profilării pot beneficia de serviciile prevăzute la alin. (1) lit. e) după încadrarea în muncă pe o perioadă de maximum 3 luni, cu acordul angajatorului.
 
 (4) Procedura de profilare a persoanelor în căutarea unui loc de muncă înregistrate la agențiile pentru ocuparea forței de muncă se aprobă prin ordin al președintelui Agenției Naționale pentru Ocuparea Forței de Muncă.
+
+(5) Agențiile pentru ocuparea forței de muncă încheie, în scris, cu fiecare șomer de lungă durată înregistrat, care nu poate beneficia de Garanția pentru Tineret, un acord de integrare în muncă, într-un termen ce nu va depăși 18 luni de la data înregistrării ca șomer.
+
+(6) Procedura privind punerea în aplicare a prevederilor alin. (5), precum și modelul acordului de integrare în muncă se aprobă prin ordin al președintelui Agenției Naționale pentru Ocuparea Forței de Muncă.

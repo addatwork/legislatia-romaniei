@@ -18,4 +18,4 @@ c) art. 97 lit. b) și e), art. 98 alin. (1) lit. f) și g) și art. 101 alin. (
 
 (3) În situația nerespectării prevederilor alin. (1) și alin. (2), recuperarea sumelor prevăzute la art. 73^1, 74 și 75 se va face pe baza angajamentelor beneficiarilor, care constituie titluri executorii.
 
-(4) Prin excepție de la prevederile alin. (1), angajații nu au obligația de a restitui sumele prevăzute la art. 73^1 alin. (1), art. 74 și art. 75, în situația prevăzută la art. 73^1 alin. (6), respectiv art. 75^1 alin. (5).
+(4) Prin excepție de la prevederile alin. (1), angajații nu au obligația de a restitui sumele prevăzute la art. 73^1 alin. (1), art. 74 și art. 75, în situația prevăzută la art. 73^1 alin. (4), respectiv art. 75^1 alin. (5).
