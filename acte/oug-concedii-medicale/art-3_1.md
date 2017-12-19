@@ -12,4 +12,4 @@ a) să îndeplinească stagiul minim de cotizare prevăzut de prezenta ordonanț
 
 b) să prezinte adeverința de la plătitorul de indemnizații din care să reiasă numărul de zile de concediu de incapacitate temporară de muncă avute în ultimele 12 luni, cu excepția urgențelor medico-chirurgicale sau a bolilor infectocontagioase din grupa A;
 
-c) să fie prezente la domiciliu sau la adresa indicată, după caz, în intervalul de timp și în condițiile stabilite prin normele de aplicare a prezentei ordonanțe de urgență, în vederea exercitării verificării de către reprezentanții plătitorilor de indemnizații de asigurări sociale de sănătate.
+c) abrogată;

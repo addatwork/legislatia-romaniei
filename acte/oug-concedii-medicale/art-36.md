@@ -12,8 +12,8 @@ cale: ["Capitolul VII"]
 
 (3) Plata indemnizațiilor se face lunar de către:
 
-a) angajator, cel mai târziu odată cu lichidarea drepturilor salariale pe luna respectivă, pentru asigurații prevăzuți la art. 1 alin. (1) lit. A și B;
+a) angajator, cel mai târziu odată cu lichidarea drepturilor salariale pe luna respectivă, pentru asigurații prevăzuți la art. 1 alin. (1) lit. A;
 
 b) instituția care administrează bugetul asigurărilor pentru șomaj, până la data de 10 a lunii următoare celei pentru care s-a acordat concediul medical;
 
-c) casa de asigurări de sănătate, până la data de 10 a lunii următoare celei pentru care s-a acordat concediul medical, pentru asigurații prevăzuți la art. 1 alin. (2) și pentru persoanele prevăzute la art. 23 alin. (2) și la art. 32.
+c) casa de asigurări de sănătate, până la data de 10 a lunii următoare celei pentru care s-a acordat concediul medical, pentru asigurații prevăzuți la art. 1 alin. (1) lit. B și alin. (2), precum și pentru persoanele prevăzute la art. 23 alin. (2) și la art. 32.

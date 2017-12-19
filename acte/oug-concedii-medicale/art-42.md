@@ -15,3 +15,7 @@ cale: ["Capitolul VII"]
 (4) Sumele plătite necuvenit prin intermediul caselor de asigurări de sănătate se recuperează de la beneficiari în baza deciziei casei respective, care constituie titlu executoriu.
 
 (5) Sumele nerecuperate din cauza decesului beneficiarilor nu se mai urmăresc.
+
+(6) Debitele privind contribuția datorată de persoanele prevăzute la art. 1 alin. (2) se recuperează de casele de asigurări de sănătate și constituie venituri la bugetul Fondului național de asigurări sociale de sănătate.
+
+(7) La recuperarea debitelor în conformitate cu dispozițiile alin. (3) și (6) se aplică prevederile Codului de procedură fiscală.

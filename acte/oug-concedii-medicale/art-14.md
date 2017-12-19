@@ -12,4 +12,4 @@ cale: ["Capitolul II"]
 
 (3) Medicul expert al asigurărilor sociale decide, după caz, prelungirea concediului medical pentru continuarea programului recuperator, reducerea programului de lucru, reluarea activității în raport de pregătirea profesională și de aptitudini ori pensionarea de invaliditate.
 
-(4) Prelungirea concediului medical peste 183 de zile se face pentru cel mult 90 de zile, conform procedurilor stabilite de Casa Națională de Pensii și Alte Drepturi de Asigurări Sociale, denumită în continuare CNPAS, împreună cu CNAS, în raport cu evoluția cazului și cu rezultatele acțiunilor de recuperare.
+(4) Prelungirea concediului medical peste 183 de zile se face pentru cel mult 90 de zile, conform procedurilor stabilite de Casa Națională de Pensii Publice, denumită în continuare CNPP, împreună cu CNAS, în raport cu evoluția cazului și cu rezultatele acțiunilor de recuperare.

@@ -6,6 +6,6 @@ cale: ["Capitolul VII"]
 
 # Articolul 40
 
-(1) Indemnizațiile pot fi solicitate pe baza actelor justificative, în termen de 90 de zile de la data de la care persoanele prevăzute la art. 1 alin. (2), art. 32 alin. (1), precum și plătitorii prevăzuți la art. 36 alin. (3) lit. a) și b) erau în drept să le solicite.
+(1) Indemnizațiile pot fi solicitate pe baza actelor justificative, în termen de 90 de zile de la data de la care persoanele prevăzute la art. 1 alin. (1) și (2), art. 32 alin. (1), precum și plătitorii prevăzuți la art. 36 alin. (3) lit. a) și b) erau în drept să le solicite.
 
 (2) Cuantumul indemnizațiilor solicitate potrivit alin. (1) se achită la nivelul cuvenit în perioada prevăzută în certificatul medical.
