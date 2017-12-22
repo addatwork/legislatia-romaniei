@@ -24,7 +24,7 @@ b) lucrări de construcție pentru spitale, facilități destinate activitățil
 
 a) contractul este finanțat/subvenționat în mod direct, în proporție de mai mult de 50% din valoarea acestuia, de către o autoritate contractantă;
 
-b) valoarea estimată, fără TVA, a contractului este egală sau mai mare decât pragul prevăzut la art. 7 alin. (1) lit. b);
+b) valoarea estimată, fără TVA, a contractului este egală sau mai mare decât pragul prevăzut la art. 7 alin. (1) lit. b^1);
 
 c) contractul este în legătură cu un contract de lucrări care face obiectul alin. (1).
 

@@ -6,11 +6,13 @@ cale: ["Capitolul I", "Secțiunea a 4-a", "§1"]
 
 # Articolul 7
 
-(1) Procedurile de atribuire reglementate de prezenta lege se aplică în cazul atribuirii contractelor de achiziție publică/acordurilor-cadru a căror valoare estimată, fără TVA, este egală sau mai mare decât următoarele praguri valorice:
+(1) Procedurile de atribuire reglementate de prezenta lege, pentru care este obligatorie publicarea unui anunț de participare și/sau de atribuire în Jurnalul Oficial al Uniunii Europene, se aplică în cazul atribuirii contractelor de achiziție publică/acordurilor-cadru a căror valoare estimată, fără TVA, este egală sau mai mare decât următoarele praguri valorice:
 
 a) 23.227.215 lei, pentru contractele de achiziție publică/acordurile-cadru de lucrări;
 
 b) 600.129 lei, pentru contractele de achiziție publică/acordurile-cadru de produse și de servicii;
+
+b^1) 929.089 lei, pentru contractele de achiziții publice/acordurile-cadru de produse și de servicii atribuite de autoritățile contractante locale, așa cum sunt acestea definite la art. 23 din Legea administrației publice locale nr. 215/2001, republicată, cu modificările și completările ulterioare, precum și de cele aflate în subordinea acestora;
 
 c) 3.334.050 lei, pentru contractele de achiziție publică/acordurile-cadru de servicii care au ca obiect servicii sociale și alte servicii specifice, prevăzute în anexa nr. 2.
 

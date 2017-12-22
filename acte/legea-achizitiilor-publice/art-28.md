@@ -6,9 +6,13 @@ cale: ["Capitolul I", "Secțiunea a 5-a", "§3"]
 
 # Articolul 28
 
-(1) Prezenta lege nu se aplică contractelor de achiziție publică/acordurilor-cadru și concursurilor de soluții pe care autoritatea contractantă este obligată să le atribuie sau să le organizeze conform unor proceduri de atribuire diferite de cele prevăzute în prezenta lege, stabilite printr-un instrument juridic care creează obligații de drept internațional public, încheiat în conformitate cu Tratatele, între România și una ori mai multe țări terțe sau subdiviziuni ale acestora, organizații internaționale, care vizează lucrări, produse ori servicii destinate implementării sau exploatării în comun a unui proiect de către semnatari.
+(1) Prezenta lege nu se aplică contractelor de achiziție publică/acordurilor-cadru și concursurilor de soluții pe care autoritatea contractantă este obligată să le atribuie sau să le organizeze conform unor proceduri de atribuire diferite de cele prevăzute în prezenta lege:
 
-(2) Autoritățile contractante au obligația de a informa ANAP cu privire la acordurile prevăzute la alin. (1) existente în domeniul lor de activitate, încheiate în conformitate cu Tratatele.
+a) instituite printr-un instrument juridic care creează obligații juridice internaționale, precum un acord internațional, încheiat în conformitate cu Tratatele, între România și una sau mai multe țări terțe sau subdiviziuni ale acestora, care vizează lucrări, produse sau servicii destinate implementării sau exploatării în comun a unui proiect de către semnatari sau ca urmare a aplicării unei proceduri specifice prevăzute de legislația europeană, în contextul programelor și proiectelor de cooperare teritorială;
+
+b) stabilite de către o organizație internațională.
+
+(2) Autoritățile contractante au obligația de a informa ANAP cu privire la acordurile prevăzute la alin. (1) lit. a) existente în domeniul lor de activitate, încheiate în conformitate cu Tratatele.
 
 (3) ANAP are obligația de a comunica Comisiei Europene informațiile primite potrivit alin. (2).
 

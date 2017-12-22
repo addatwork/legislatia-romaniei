@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea 1", "§1"]
 
 # Articolul 68
 
-Procedurile de atribuire reglementate de prezenta lege, aplicabile pentru atribuirea contractelor de achiziție publică/acordurilor-cadru sau organizarea concursurilor de soluții cu o valoare estimată egală sau mai mare decât pragurile prevăzute la art. 7 alin. (5), sunt următoarele:
+(1) Procedurile de atribuire reglementate de prezenta lege, aplicabile pentru atribuirea contractelor de achiziție publică/acordurilor-cadru sau organizarea concursurilor de soluții cu o valoare estimată egală sau mai mare decât valorile prevăzute la art. 7 alin. (5), sunt următoarele:
 
 a) licitația deschisă;
 
@@ -25,3 +25,9 @@ g) concursul de soluții;
 h) procedura de atribuire aplicabilă în cazul serviciilor sociale și al altor servicii specifice;
 
 i) procedura simplificată.
+
+(2) Procedura de atribuire aplicată în cazul serviciilor sociale și al altor servicii specifice menționată la alin. (1) lit. h) este:
+
+a) una din procedurile prevăzute la alin. (1) lit. a)-g) în cazul în care valoarea estimată este egală sau mai mare decât pragul prevăzut la art. 7 alin. (1) lit. c);
+
+b) procedura proprie, în cazul în care valoarea estimată este mai mică decât pragul prevăzut la art. 7 alin. (1) lit. c).
