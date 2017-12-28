@@ -1,11 +1,15 @@
 {
   "cod": "legea-coruptiei",
   "titlu": "Legea privind faptele de corupție (Legea nr. 78/2000)",
-  "in_vigoare_din": "2017-11-13",
+  "in_vigoare_din": "2017-12-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 219 din 18 mai 2000",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/194345",
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 458/2017",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 890 din 13 noiembrie 2017",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/194644"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/216325",
   "articole": 44,
   "cuprins": [
     {
