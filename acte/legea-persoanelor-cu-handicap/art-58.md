@@ -16,19 +16,25 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 a) indemnizație lunară, indiferent de venituri:
 
-1. 234 lei, pentru adultul cu handicap grav;
+(i) 65% din indicatorul social de referință, prevăzut de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, pentru adultul cu handicap grav;
 
-2. 193 lei, pentru adultul cu handicap accentuat;
+(ii) 50% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, pentru adultul cu handicap accentuat;
 
 b) buget personal complementar lunar, indiferent de venituri:
 
-1. 106 lei, pentru adultul cu handicap grav;
+(i) 25% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, pentru adultul cu handicap grav;
 
-2. 79 lei, pentru adultul cu handicap accentuat;
+(ii) 20% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, pentru adultul cu handicap accentuat;
 
-3. 39 lei, pentru adultul cu handicap mediu.
+(iii) 10% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, pentru adultul cu handicap mediu.
 
-(5) Beneficiază de prestația socială prevăzută la alin. (4) lit. b) și familia sau reprezentantul legal al copilului cu handicap grav, accentuat ori mediu pe perioada în care îl are în îngrijire, supraveghere și întreținere.
+(5) Părintele, tutorele sau persoana care se ocupă de creșterea și îngrijirea copilului cu handicap în baza unei măsuri de protecție specială, stabilită în condițiile legii, beneficiază de prestații sociale, pe perioada în care îl are în îngrijire, supraveghere și întreținere, astfel:
+
+a) 50% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap grav;
+
+b) 30% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap accentuat;
+
+c) 10% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap mediu.
 
 (6) Nu pot beneficia de prevederile alin. (4):
 
@@ -50,6 +56,6 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (12) Bugetul personal complementar prevăzut la alin. (4) lit. b) nu este luat în calcul la stabilirea altor drepturi și obligații.
 
-(13) Cuantumul drepturilor se actualizează anual cu indicele creșterii prețurilor de consum, prin hotărâre a Guvernului.
+(13) În situația în care din calculul prestațiilor prevăzute la alin. (4) și (5) rezultă fracțiuni în bani, acestea se rotunjesc la un leu în favoarea beneficiarilor.
 
 (14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii și Justiției Sociale prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.
