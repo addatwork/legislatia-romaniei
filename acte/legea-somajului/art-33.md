@@ -12,7 +12,7 @@ a) plata indemnizațiilor de șomaj, precum și a prestațiilor de șomaj aferen
 
 a^1) prestațiile de șomaj plătite de instituțiile competente în materie de șomaj din statele membre ale Uniunii Europene în primele 3 luni sau, după caz, 5 luni de indemnizare și a căror rambursare este solicitată Agenției Naționale pentru Ocuparea Forței de Muncă, în calitatea sa de organism de legătură pentru plata prestațiilor de șomaj, stabilite în temeiul dispozițiilor instrumentelor juridice europene de către instituțiile competente, în condițiile dispozițiilor referitoare la prestația de șomaj prevăzute de reglementările Uniunii Europene privind coordonarea sistemelor de securitate socială;
 
-b) plata contribuțiilor pentru asigurări sociale de stat și a contribuțiilor pentru asigurări sociale de sănătate pentru beneficiarii indemnizațiilor de șomaj, stabilite potrivit legii;
+b) plata contribuțiilor pentru asigurări sociale de stat pentru beneficiarii indemnizațiilor de șomaj, stabilite potrivit legii.
 
 c) plățile compensatorii acordate potrivit legii;
 

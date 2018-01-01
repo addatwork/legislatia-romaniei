@@ -12,9 +12,11 @@ a) le-au încetat raporturile de muncă din motive neimputabile lor;
 
 b) le-au încetat raporturile de serviciu din motive neimputabile lor;
 
-c) le-a încetat mandatul pentru care au fost numiți sau aleși, dacă anterior nu au fost încadrați în muncă sau dacă reluarea activității nu mai este posibilă din cauza încetării definitive a activității angajatorului;
+c) le-a încetat mandatul pentru care au fost numiți sau aleși, dacă anterior nu au fost încadrați în muncă sau dacă reluarea activității nu mai este posibilă din cauza încetării definitive a activității angajatorului, în situația persoanelor prevăzute la art. 19 lit. c);
 
 d) abrogată;
+
+d^1) le-a încetat mandatul pentru care au fost aleși, în situația persoanelor prevăzute la art. 19 lit. d);
 
 e) le-a încetat raportul de muncă în calitate de membru cooperator, din motive neimputabile lor;
 
@@ -28,7 +30,11 @@ i) abrogată;
 
 j) reintegrarea în muncă, dispusă prin hotărâre judecătorească definitiva, nu mai este posibilă la unitățile la care au fost încadrate în muncă anterior, din cauza încetării definitive a activității, sau la unitățile care au preluat patrimoniul acestora;
 
-k) le-a încetat activitatea desfășurată exclusiv în baza unui raport juridic, altul decât cel de natura celor prevăzute la lit. a)-e), g) și h), în considerarea căruia s-a datorat, potrivit legii, contribuția individuală de asigurări pentru șomaj.
+k) le-a încetat contractul de mandat sau contractul de management, în situația persoanelor prevăzute la art. 19 lit. f) și g);
+
+l) le-a încetat activitatea desfășurată în baza raportului juridic, în considerarea căruia au realizat venituri de natura celor prevăzute la art. 19 lit. h), din motive neimputabile lor;
+
+m) le-a încetat activitatea desfășurată în baza raportului juridic, în considerarea căruia au realizat venituri de natura celor prevăzute la art. 19 lit. i), din motive neimputabile lor.
 
 (2) Sunt asimilate șomerilor persoanele aflate în situațiile prevăzute la art. 16 lit. b), dacă îndeplinesc următoarele condiții:
 

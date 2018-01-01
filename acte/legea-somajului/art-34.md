@@ -30,7 +30,7 @@ d) perioada cuprinsă între data încetării raporturilor de muncă sau de serv
 
 (1^3) Pentru persoanele încadrate cu contract de muncă temporară, stagiul de cotizare prevăzut la alin. (1) lit. a) se stabilește în funcție de durata fiecărei misiuni, respectiv de timpul cât persoanele se află la dispoziția agentului de muncă temporară, între misiuni.
 
-(2) Constituie stagiu de cotizare și perioadele pentru care angajatorul este scutit, în condițiile legii, de plata contribuției datorate la bugetul asigurărilor pentru șomaj.
+(2) Abrogat.
 
 (3) Șomerii prevăzuți la art. 17 alin. (2) beneficiază de indemnizații de șomaj dacă îndeplinesc cumulativ următoarele condiții:
 

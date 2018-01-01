@@ -10,7 +10,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 a) la data încadrării în muncă, conform legii, pe perioadă nedeterminată sau pe perioadă determinată mai mare de 12 luni;
 
-b) la data când realizează, din activități autorizate potrivit legii, venituri lunare mai mari decât valoarea indicatorului social de referință, în vigoare;
+b) la data de întâi a lunii următoare lunii în care a realizat, din activități autorizate potrivit legii, venituri lunare mai mari decât valoarea indicatorului social de referință în vigoare;
 
 c) la 90 de zile de la data emiterii autorizației de funcționare pentru a desfășura activități independente sau a certificatului de înmatriculare, conform legii, dacă realizează venituri lunare mai mari decât valoarea indicatorului social de referință, în vigoare;
 
@@ -20,7 +20,7 @@ e) la data refuzului nejustificat de a participa la servicii pentru stimularea o
 
 f) dacă perioada de pensionare pentru invaliditate depășește 12 luni;
 
-g) la data îndeplinirii condițiilor de pensionare pentru limita de vârstă, de la data solicitării pensiei anticipate sau la data când pensia de invaliditate devine nerevizuibilă;
+g) la data îndeplinirii condițiilor de pensionare pentru limită de vârstă, de la data solicitării pensiei anticipate ori a pensiei anticipate parțiale sau la data când pensia de invaliditate devine nerevizuibilă;
 
 h) la data plecării din țară a beneficiarului pentru o perioadă mai mare de 3 luni;
 

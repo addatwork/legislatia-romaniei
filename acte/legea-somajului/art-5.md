@@ -44,9 +44,9 @@ f) este victimă a traficului de persoane.
 
 IV^4. tânăr NEET - persoana cu vârsta cuprinsă între 16 ani și până la împlinirea vârstei de 25 de ani, care nu are loc de muncă, nu urmează o formă de învățământ și nu participă la activități de formare profesională;
 
-V. stagiu de cotizare - perioada de timp pentru care s-a datorat contribuția de asigurări pentru șomaj atât de către asigurat, cât și de angajator sau, după caz, numai de către asigurat, precum și perioada pentru care persoanele asigurate în sistemul asigurărilor pentru șomaj prin încheierea unui contract de asigurare pentru șomaj au datorat și au plătit contribuția de asigurări pentru șomaj;
+V. stagiu de cotizare - perioada de timp pentru care persoana a fost asigurată obligatoriu în sistemul asigurărilor pentru șomaj, precum și perioada de timp pentru care persoana a fost asigurată facultativ prin încheierea unui contract de asigurare pentru șomaj și prin plata în temeiul acestui contract de asigurare a contribuției la bugetul asigurărilor pentru șomaj;
 
-VI. asigurat - persoana fizică ce realizează venituri, potrivit legii, și pentru care angajatorul este obligat să rețină și să plătească contribuția individuală de asigurări pentru șomaj, precum și persoana care se asigură prin încheierea unui contract de asigurare pentru șomaj;
+VI. asigurat - persoana fizică ce realizează venituri, potrivit legii, și care este asigurată obligatoriu în sistemul asigurărilor pentru șomaj, precum și persoana care se asigură facultativ prin încheierea unui contract de asigurare pentru șomaj și prin plata în temeiul acestui contract de asigurare a contribuției la bugetul asigurărilor pentru șomaj;
 
 VII. indemnizație de șomaj - o compensație parțială a veniturilor asiguratului ca urmare a pierderii locului de muncă sau a veniturilor absolvenților instituțiilor de învățământ care nu s-au putut încadra în muncă;
 

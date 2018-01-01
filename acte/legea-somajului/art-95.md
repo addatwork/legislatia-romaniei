@@ -14,9 +14,9 @@ cale: ["Capitolul V", "Secțiunea a 4-a"]
 
 (1^3) Angajatorii care încadrează în muncă persoane care îndeplinesc condițiile prevăzute de lege pentru acordarea a două sau mai multor măsuri de stimulare a ocupării forței de muncă a căror finanțare se asigură din bugetul asigurărilor pentru șomaj, conform prevederilor legale, pot beneficia, pentru persoanele respective, opțional, numai de una din măsurile de stimulare a ocupării forței de muncă prevăzute de lege.
 
-(1^4) Sumele cuvenite pentru măsurile de stimulare a ocupării forței de muncă finanțate din bugetul asigurărilor pentru șomaj, pentru a căror acordare se prevede, potrivit dispozițiilor legale, încheierea de convenții cu agențiile pentru ocuparea forței de muncă teritoriale, se deduc de către angajator din contribuția pe care acesta este obligat, conform legii, să o vireze în contul bugetului asigurărilor pentru șomaj.
+(1^4) Sumele cuvenite pentru măsurile de stimulare a ocupării forței de muncă finanțate din bugetul asigurărilor pentru șomaj, pentru a căror acordare se prevede, potrivit dispozițiilor legale, încheierea de convenții cu agențiile pentru ocuparea forței de muncă teritoriale, nu se deduc de către angajator din contribuția asiguratorie pentru muncă prevăzută de Legea nr. 227/2015, cu modificările și completările ulterioare, și se acordă de către agențiile pentru ocuparea forței de muncă teritoriale, în condițiile stabilite prin normele metodologice de aplicare a prezentei legi.
 
-(1^5) În cazul în care suma cuvenită, prevăzută la alin. (1^4), este mai mare, diferența se recuperează prin intermediul agenției pentru ocuparea forței de muncă județene, respectiv a municipiului București, din bugetul asigurărilor pentru șomaj, în condițiile stabilite prin normele metodologice de aplicare a prezentei legi.
+(1^5) Abrogat.
 
 (2) Măsurile de sprijin de natura ajutorului de stat, în sensul art. 87 alin. (1) din Tratatul de instituire a Comunității Europene, prevăzute în prezenta lege, se vor acorda în conformitate cu dispozițiile Ordonanței de urgență a Guvernului nr. 117/2006 privind procedurile naționale în domeniul ajutorului de stat, aprobată cu modificări și completări prin Legea nr. 137/2007.
 

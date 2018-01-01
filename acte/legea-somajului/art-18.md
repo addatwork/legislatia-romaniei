@@ -12,8 +12,8 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 a) cetățenii români care sunt încadrați în muncă sau realizează venituri în România, în condițiile legii, cu excepția persoanelor care au calitatea de pensionari;
 
-b) cetățeni români care lucrează în străinătate, în condițiile legii;
+b) cetățeni români care lucrează în străinătate, în condițiile legii, cu excepția persoanelor care au calitatea de pensionari;
 
-c) cetățeni străini sau apatrizi care, pe perioada în care au domiciliul sau reședința în România, sunt încadrați în muncă sau realizează venituri, în condițiile legii.
+c) cetățeni străini sau apatrizi care, pe perioada în care au domiciliul sau reședința în România, sunt încadrați în muncă sau realizează venituri, în condițiile legii, cu excepția persoanelor care au calitatea de pensionari.
 
-(3) Asigurații au obligația să plătească contribuțiile de asigurări pentru șomaj și au dreptul să beneficieze de indemnizație de șomaj, conform prezentei legi.
+(3) Asigurații au dreptul să beneficieze de indemnizație de șomaj, conform prezentei legi.

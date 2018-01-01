@@ -20,9 +20,11 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 a) angajatorii care în ultimii 2 ani au fost în raporturi de muncă sau de serviciu cu persoanele angajate din categoriile prevăzute la alin. (1), (2) și (5);
 
-b) angajatorii la care calitatea de administrator/asociat este deținută de una sau mai multe persoane fizice sau juridice care au calitatea de administrator/asociat la alți angajatori care au beneficiat de cel puțin una dintre facilitățile prevăzute la art. 80 și la alin. (1), (2) și (5) pentru persoanele în situația cărora raporturile de muncă cu angajatorul care a beneficiat de facilități au încetat prin demisie, conform prevederilor legale, în ultimii 2 ani;
+b) angajatorii la care calitatea de administrator/asociat este deținută de una sau mai multe persoane fizice sau juridice care au calitatea de administrator/asociat la alți angajatori care au beneficiat de cel puțin una dintre facilitățile prevăzute la art. 80 și la alin. (1), (2) și (5) pentru persoanele în situația cărora raporturile de muncă cu angajatorul care a beneficiat de facilități au încetat prin demisie sau ca urmare a acordului părților, conform prevederilor legale, în ultimii 2 ani;
 
 c) angajatorii care la data solicitării acordării facilității se află în situația de insolvență, în procedură de executare silită, reorganizare judiciară, faliment, dizolvare, lichidare ori administrare specială, care au activitățile suspendate sau restricții asupra acestora.
+
+d) angajatorii la care calitatea de administrator/asociat este deținută de una sau mai multe persoane fizice care sunt rude sau afini până la gradul IV inclusiv cu persoanele care au calitatea de administrator/asociat la alți angajatori care au beneficiat de cel puțin una dintre facilitățile prevăzute la art. 80 și la alin. (1), (2) și (5) pentru persoanele în situația cărora raporturile de muncă cu angajatorul care a beneficiat de facilități au încetat prin demisie sau ca urmare a acordului părților, conform prevederilor legale, în ultimii 2 ani.
 
 (7) Facilitățile prevăzute la alin. (1), (2) și (5) se acordă proporțional cu timpul efectiv lucrat de persoanele angajate din categoriile prevăzute la aceste alineate, precum și pentru perioadele în care persoana se află în concediu de odihnă.
 
