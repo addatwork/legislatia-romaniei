@@ -16,10 +16,12 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (5) Organul fiscal competent stabilește impozitul anual datorat pe baza declarației privind venitul estimat/norma de venit și emite decizia de impunere la termenul și potrivit procedurii stabilite prin ordin al președintelui A.N.A.F.
 
-(6) Impozitul anual datorat se calculează prin aplicarea cotei de 16% asupra normei anuale de venit, impozitul fiind final.
+(6) Impozitul anual datorat se calculează prin aplicarea cotei de 10% asupra normei anuale de venit, impozitul fiind final.
 
 (7) Impozitul anual datorat se plătește integral la bugetul de stat.
 
 (8) Plata impozitului se efectuează în cursul anului către bugetul de stat, în contul impozitului anual datorat, în două rate egale, astfel: 50% din impozit până la data de 25 iulie inclusiv și 50% din impozit până la data de 25 noiembrie inclusiv. Pentru declarațiile privind venitul estimat/norma de venit depuse în luna noiembrie sau decembrie, impozitul anual datorat se stabilește prin decizie de impunere anuală, pe baza declarației privind venitul estimat/norma de venit, și se plătește în termen de cel mult 60 de zile de la data comunicării deciziei de impunere.
+
+(8^1) În cazul încetării sau suspendării temporare a activității în cursul anului, contribuabilul va notifica evenimentul organului fiscal competent în termen de 30 de zile de la data producerii acestuia, în vederea recalculării plăților stabilite în contul impozitului anual datorat.
 
 (9) Contribuabilii care obțin venituri determinate pe baza normei anuale de venit nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.

@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul I"]
 
 # Articolul 64 - Cotele de impozitare
 
-(1) Cota de impozit este de 16% și se aplică asupra venitului impozabil corespunzător fiecărei surse din fiecare categorie pentru determinarea impozitului pe veniturile din:
+(1) Cota de impozit este de 10% și se aplică asupra venitului impozabil corespunzător fiecărei surse din fiecare categorie pentru determinarea impozitului pe veniturile din:
 
 a) activități independente;
 

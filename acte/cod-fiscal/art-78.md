@@ -10,7 +10,7 @@ cale: ["Titlul IV", "Capitolul III"]
 
 (2) Impozitul lunar prevăzut la alin. (1) se determină astfel:
 
-a) la locul unde se află funcția de bază, prin aplicarea cotei de 16% asupra bazei de calcul determinată ca diferență între venitul net din salarii calculat prin deducerea din venitul brut a contribuțiilor sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorată potrivit legii, și următoarele:
+a) la locul unde se află funcția de bază, prin aplicarea cotei de 10% asupra bazei de calcul determinată ca diferență între venitul net din salarii calculat prin deducerea din venitul brut a contribuțiilor sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorată potrivit legii, și următoarele:
 
 (i) deducerea personală acordată pentru luna respectivă;
 
@@ -20,7 +20,7 @@ a) la locul unde se află funcția de bază, prin aplicarea cotei de 16% asupra 
 
 (iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, definite conform Legii nr. 95/2006, republicată, cu modificările și completările ulterioare, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro. Contractul de asigurare, respectiv abonamentul vizează servicii medicale furnizate angajatului și/sau oricărei persoane aflate în întreținerea sa, așa cum este definită la art. 77 alin. (3);
 
-b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 16% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
+b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 10% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
 
 (3) În cazul veniturilor din salarii și/sau al diferențelor de venituri din salarii stabilite pentru perioade anterioare, conform legii, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare privind veniturile realizate în afara funcției de bază la data plății, și se plătește până la data de 25 a lunii următoare celei în care s-au plătit.
 

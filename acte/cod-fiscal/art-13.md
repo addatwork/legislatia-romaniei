@@ -41,3 +41,5 @@ h) persoana juridică română care plătește impozit pe veniturile microîntre
 i) fundația constituită ca urmare a unui legat;
 
 j) entitatea transparentă fiscal cu personalitate juridică.
+
+k) asociațiile de proprietari constituite ca persoane juridice și asociațiile de locatari recunoscute ca asociații de proprietari, cu excepția celor care obțin venituri din exploatarea proprietății comune, potrivit legii.

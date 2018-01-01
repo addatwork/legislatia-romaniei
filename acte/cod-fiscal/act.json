@@ -1,16 +1,43 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2017-10-01",
+  "in_vigoare_din": "2018-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": {
-    "titlu": "Legea nr. 177/2017",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 584 din 21 iulie 2017",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/191496"
-  },
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 61/2017",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 266 din 14 aprilie 2017",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188351"
+    },
+    {
+      "titlu": "Legea nr. 177/2017",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 584 din 21 iulie 2017",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/191496"
+    },
+    {
+      "titlu": "Ordonanța Guvernului nr. 25/2017",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 706 din 31 august 2017",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/192767"
+    },
+    {
+      "titlu": "Legea nr. 196/2017",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 778 din 2 octombrie 2017",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/193638"
+    },
+    {
+      "titlu": "Legea nr. 209/2017",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 875 din 7 noiembrie 2017",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/194534"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 79/2017",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 885 din 10 noiembrie 2017",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/194621"
+    }
+  ],
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
-  "articole": 510,
+  "articole": 526,
   "anexe": 6,
   "cuprins": [
     {
@@ -57,6 +84,11 @@
       "nivel": 1,
       "eticheta": "Capitolul III",
       "denumire": "Aspecte fiscale internaționale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III^1",
+      "denumire": "Norme împotriva practicilor de evitare a obligațiilor fiscale care au incidență directă asupra funcționării pieței interne"
     },
     {
       "nivel": 1,
@@ -196,17 +228,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Baza de calcul al contribuției de asigurări sociale datorate de persoanele fizice care realizează venituri din activități independente"
+      "denumire": "Contribuția de asigurări sociale datorată de persoanele fizice care realizează venituri din activități independente"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
-      "denumire": "Stabilirea, plata și declararea contribuției de asigurări sociale pentru veniturile din activități independente"
+      "denumire": "Stabilirea și plata contribuției de asigurări sociale în cazul persoanelor care realizează venituri din activități independente"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Contribuțiile de asigurări sociale de sănătate datorate bugetului Fondului național unic de asigurări sociale de sănătate"
+      "denumire": "Contribuția de asigurări sociale de sănătate datorată Fondului național unic de asigurări sociale de sănătate"
     },
     {
       "nivel": 2,
@@ -216,7 +248,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții"
+      "denumire": "Veniturile pentru care se datorează contribuția și cota de contribuție"
     },
     {
       "nivel": 2,
@@ -226,17 +258,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Stabilirea, plata și declararea contribuțiilor de asigurări sociale de sănătate în cazul veniturilor din salarii și asimilate salariilor, veniturilor din pensii, în cazul veniturilor obținute de persoanele fizice aflate sub protecția sau în custodia statului, precum și în cazul persoanelor fizice care realizează în România venituri din salarii sau asimilate salariilor de la angajatori din alte state"
+      "denumire": "Stabilirea, plata și declararea contribuției de asigurări sociale de sănătate în cazul veniturilor din salarii și asimilate salariilor"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din activități independente, din activități agricole, silvicultură, piscicultură, din asocieri fără personalitate juridică, precum și din cedarea folosinței bunurilor"
+      "denumire": "Contribuția de asigurări sociale de sănătate în cazul persoanelor fizice care nu se încadrează în categoriile de persoane exceptate de la plata contribuției de asigurări sociale de sănătate potrivit art. 154"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
-      "denumire": "Stabilirea, plata și declararea contribuției de asigurări sociale de sănătate pentru veniturile din activități independente, din activități agricole, silvicultură, piscicultură, din asocieri fără personalitate juridică, precum și din cedarea folosinței bunurilor"
+      "denumire": "Stabilirea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor fizice prevăzute la art. 155 alin. (2)"
     },
     {
       "nivel": 2,
@@ -256,7 +288,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 10-a",
-      "denumire": "Declararea, stabilirea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor fizice care nu realizează venituri de natura celor menționate la art. 155 sau care realizează venituri lunare exclusiv din investiții și/sau din alte surse sub nivelul valorii salariului de bază minim brut pe țară și nu se încadrează în categoriile de persoane exceptate de la plata contribuției de asigurări sociale de sănătate prevăzute la art. 154 sau în categoriile de persoane prevăzute la art. 153 alin. (1) lit. g)-o), pentru care plata contribuției se suportă din alte surse"
+      "denumire": "Declararea, stabilirea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor fizice care nu realizează venituri și nu se încadrează în categoriile de persoane exceptate de la plata contribuției de asigurări sociale de sănătate"
     },
     {
       "nivel": 1,
@@ -352,6 +384,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Înregistrarea în evidența fiscală, baza de calcul, declararea, stabilirea și plata contribuțiilor sociale obligatorii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Contribuția asiguratorie pentru muncă"
     },
     {
       "nivel": 0,

@@ -34,7 +34,7 @@ f) cheltuielile reprezentând cantitățile de energie electrică consumate la n
 
 g) cheltuielile cu provizioane/ajustări pentru depreciere și rezerve, în limita prevăzută la art. 26;
 
-h) cheltuielile cu dobânda și diferențele de curs valutar, în limita prevăzută la art. 27;
+h) cheltuielile cu dobânzile și alte costuri echivalente dobânzii din punct de vedere economic, potrivit art. 40^2;
 
 i) amortizarea, în limita prevăzută la art. 28;
 
@@ -59,6 +59,8 @@ Cheltuielile care intră sub incidența acestor prevederi nu includ cheltuielile
 În cazul cheltuielilor aferente vehiculelor rutiere motorizate reprezentând diferențe de curs valutar înregistrate ca urmare a derulării unui contract de leasing, limita de 50% se aplică asupra diferenței nefavorabile dintre veniturile din diferențe de curs valutar/veniturile financiare aferente creanțelor și datoriilor cu decontare în funcție de cursul unei valute, rezultate din evaluarea sau decontarea acestora și cheltuielile din diferențe de curs valutar/cheltuielile financiare aferente;
 
 m) cheltuielile de funcționare, întreținere și reparații, aferente autoturismelor folosite de persoanele cu funcții de conducere și de administrare ale persoanei juridice, deductibile limitat potrivit lit. l) la un singur autoturism aferent fiecărei persoane cu astfel de atribuții.
+
+n) cheltuielile reprezentând valoarea creanțelor înstrăinate, potrivit legii, în limita unui plafon de 30% din valoarea creanțelor înstrăinate.
 
 (4) Următoarele cheltuieli nu sunt deductibile:
 
@@ -124,7 +126,7 @@ n) cheltuielile reprezentând deprecierea/amortizarea mijloacelor fixe, înregis
 
 o) cheltuielile din evaluarea activelor biologice în cazul în care, ca urmare a efectuării unei evaluări utilizând modelul bazat pe valoarea justă de către contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară, se înregistrează o descreștere a valorii acestora;
 
-p) cheltuielile cu dobânzile, stabilite în conformitate cu reglementările contabile conforme cu Standardele internaționale de raportare financiară, în cazul în care mijloacele fixe/imobilizările necorporale/stocurile sunt achiziționate în baza unor contracte cu plată amânată;
+p) cheltuielile cu dobânzile, stabilite în conformitate cu reglementările contabile conforme cu Standardele internaționale de raportare financiară, în cazul în care mijloacele fixe/imobilizările necorporale/stocurile sunt achiziționate în baza unor contracte cu plată amânată, pentru contribuabilii care nu aplică prevederile art. 40^2 ;
 
 q) cheltuielile cu beneficiile acordate salariaților în instrumente de capitaluri cu decontare în acțiuni. Acestea reprezintă elemente similare cheltuielilor la momentul acordării efective a beneficiilor, dacă acestea sunt impozitate conform titlului IV;
 

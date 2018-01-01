@@ -8,7 +8,7 @@ cale: ["Titlul IV", "Capitolul II"]
 
 (1) Contribuabilii care realizează venituri din drepturi de proprietate intelectuală în condițiile menționate la art. 72 pot opta pentru stabilirea impozitului pe venit ca impozit final. Opțiunea de impunere a venitului brut se exercită în scris în momentul încheierii fiecărui raport juridic/contract și este aplicabilă veniturilor realizate ca urmare a activității desfășurate pe baza acestuia.
 
-(2) Impozitul pe venit se calculează prin reținere la sursă la momentul plății veniturilor de către plătitorii veniturilor, persoane juridice sau alte entități care au obligația de a conduce evidență contabilă, prin aplicarea cotei de 16% asupra venitului brut din care se deduce cota forfetară de cheltuieli, după caz, și contribuțiile sociale obligatorii reținute la sursă potrivit prevederilor titlului V - Contribuții sociale obligatorii.
+(2) Impozitul pe venit se calculează prin reținere la sursă la momentul plății veniturilor de către plătitorii veniturilor, persoane juridice sau alte entități care au obligația de a conduce evidență contabilă, prin aplicarea cotei de 10% asupra venitului brut diminuat cu cheltuielile determinate prin aplicarea cotei forfetare de 40% asupra venitului brut.
 
 (3) Impozitul calculat și reținut reprezintă impozit final.
 

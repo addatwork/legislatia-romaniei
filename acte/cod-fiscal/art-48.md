@@ -12,23 +12,15 @@ cale: ["Titlul III"]
 
 (3) O persoană juridică română care este nou-înființată este obligată să plătească impozit pe veniturile microîntreprinderilor începând cu primul an fiscal, dacă condiția prevăzută la art. 47 alin. (1) lit. d) este îndeplinită la data înregistrării în registrul comerțului.
 
-(4) Prin excepție de la prevederile alin. (3), persoana juridică română nou-înființată care, începând cu data înregistrării în registrul comerțului, intenționează să desfășoare activitățile prevăzute la alin. (6), nu intră sub incidența prezentului titlu.
+(4) Abrogat.
 
-(5) Prin excepție de la prevederile alin. (3), persoana juridică română nou-înființată care, la data înregistrării în registrul comerțului, are subscris un capital social de cel puțin 45.000 lei poate opta să aplice prevederile titlului II. Opțiunea este definitivă, cu condiția menținerii valorii capitalului social de la data înregistrării, pentru întreaga perioadă de existență a persoanei juridice respective. În cazul în care această condiție nu este respectată, persoana juridică aplică prevederile prezentului titlu, începând cu anul fiscal următor celui în care capitalul social este redus sub valoarea de 45.000 lei, dacă sunt îndeplinite condițiile prevăzute la art. 47.
+(5) Abrogat.
 
-(5^1) Pentru persoanele juridice române care au aplicat prevederile alin. (5), în forma în vigoare până la data de 31 decembrie 2016, condiția referitoare la menținerea unui capital social de cel puțin echivalentul în lei al sumei de 25.000 euro se consideră îndeplinită și în situația în care capitalul social scade până la nivelul sumei de 45.000 lei.
+(5^1) Abrogat.
 
-(5^2) Prin excepție de la prevederile art. 47, microîntreprinderile existente care au subscris un capital social de cel puțin 45.000 lei pot opta să aplice prevederile titlului II începând cu 1 ianuarie 2017 sau cu trimestrul în care această condiție este îndeplinită. Opțiunea este definitivă, cu condiția menținerii valorii capitalului social pentru întreaga perioadă de existență a persoanei juridice respective. În cazul în care această condiție nu este respectată, persoana juridică aplică prevederile prezentului titlu începând cu anul fiscal următor celui în care capitalul social este redus sub valoarea de 45.000 lei, dacă sunt îndeplinite condițiile prevăzute la art. 47. Ieșirea din sistemul de impunere pe veniturile microîntreprinderilor ca urmare a opțiunii se comunică organelor fiscale competente, potrivit prevederilor Codului de procedură fiscală. Calculul și plata impozitului pe profit de către microîntreprinderile care optează să aplice prevederile titlului II se efectuează luând în considerare veniturile și cheltuielile realizate începând cu trimestrul respectiv.
+(5^2) Abrogat.
 
-(6) Nu intră sub incidența prevederilor prezentului titlu persoanele juridice române care:
-
-a) desfășoară activități în domeniul bancar;
-
-b) desfășoară activități în domeniile asigurărilor și reasigurărilor, al pieței de capital, cu excepția persoanelor juridice care desfășoară activități de intermediere în aceste domenii;
-
-c) desfășoară activități în domeniul jocurilor de noroc;
-
-d) desfășoară activități de explorare, dezvoltare, exploatare a zăcămintelor petroliere și gazelor naturale.
+(6) Abrogat.
 
 (7) Pentru anul 2017, persoanele juridice române plătitoare de impozit pe profit care la data de 31 decembrie 2016 îndeplinesc condițiile prevăzute la art. 47 sunt obligate la plata impozitului reglementat de prezentul titlu începând cu 1 februarie 2017, urmând a comunica organelor fiscale teritoriale modificarea sistemului de impunere, potrivit prevederilor Legii nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, până la data de 25 februarie 2017 inclusiv. Prin excepție de la prevederile art. 41 și 42, până la acest termen se va depune și declarația privind impozitul pe profit datorat pentru profitul impozabil obținut în perioada 1-31 ianuarie 2017. Rezultatul fiscal se ajustează corespunzător acestei perioade fiscale.
 

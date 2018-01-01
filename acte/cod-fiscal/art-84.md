@@ -20,7 +20,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (7) Venitul net din arendă se stabilește la fiecare plată prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei de 40% asupra venitului brut.
 
-(8) Impozitul pe veniturile din arendă se calculează prin reținere la sursă de către plătitorii de venit la momentul plății venitului, prin aplicarea cotei de 16% asupra venitului net, impozitul fiind final.
+(8) Impozitul pe veniturile din arendă se calculează prin reținere la sursă de către plătitorii de venit la momentul plății venitului, prin aplicarea cotei de 10% asupra venitului net, impozitul fiind final.
 
 (9) Impozitul astfel calculat și reținut pentru veniturile din arendă se plătește la bugetul de stat până la data de 25 inclusiv a lunii următoare celei în care a fost reținut.
 

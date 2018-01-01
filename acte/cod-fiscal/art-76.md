@@ -54,7 +54,7 @@ q) indemnizațiile lunare plătite conform legii de angajatori pe perioada de ne
 
 r) remunerația brută primită pentru activitatea prestată de zilieri, potrivit legii;
 
-r^1) veniturile obținute de către persoanele fizice care desfășoară activități în cadrul misiunilor diplomatice, oficiilor consulare și institutelor culturale românești din străinătate, în conformitate cu prevederile pct. 5 alin. (1) din cap. IV lit. B al anexei nr. V la Legea-cadru nr. 284/2010 privind salarizarea unitară a personalului plătit din fonduri publice, cu modificările și completările ulterioare;
+r^1) veniturile obținute de către persoanele fizice care desfășoară activități în cadrul misiunilor diplomatice, oficiilor consulare și institutelor culturale românești din străinătate, în conformitate cu prevederile art. 5 alin. (1) din cap. IV secțiunea a 3-a al anexei nr. IV la Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice.
 
 s) orice alte sume sau avantaje în bani ori în natură.
 
@@ -108,7 +108,7 @@ m) sumele primite, potrivit dispozițiilor legale, pentru acoperirea cheltuielil
 
 n) indemnizațiile de instalare ce se acordă o singură dată, la încadrarea într-o unitate situată într-o altă localitate decât cea de domiciliu, în primul an de activitate după absolvirea studiilor, în limita unui salariu de bază la angajare, precum și indemnizațiile de instalare și mutare acordate personalului din instituțiile publice, potrivit legii;
 
-o) sumele sau avantajele primite de persoane fizice din activități dependente desfășurate într-un stat străin, indiferent de tratamentul fiscal din statul respectiv, inclusiv din activități dependente desfășurate la bordul navelor în apele internaționale. Fac excepție veniturile salariale plătite de către sau în numele unui angajator care este rezident în România ori are sediul permanent în România, care sunt impozabile în România numai în situația în care România are drept de impunere;
+o) sumele sau avantajele primite de persoane fizice din activități dependente desfășurate într-un stat străin, indiferent de tratamentul fiscal din statul respectiv, inclusiv din activități dependente desfășurate la bordul navelor și aeronavelor operate în trafic internațional. Fac excepție veniturile salariale plătite de către sau în numele unui angajator care este rezident în România ori are sediul permanent în România, care sunt impozabile în România numai în situația în care România are drept de impunere;
 
 p) cheltuielile efectuate de angajatori/plătitori pentru pregătirea profesională și perfecționarea angajaților, administratorilor stabiliți potrivit actului constitutiv, contractului de administrare/mandat și directorilor care își desfășoară activitatea în baza contractului de mandat potrivit legii, astfel cum este prevăzut în raporturile juridice respective, pregătire legată de activitatea desfășurată de persoanele respective pentru angajator/plătitor;
 

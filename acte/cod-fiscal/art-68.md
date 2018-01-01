@@ -58,7 +58,7 @@ g) să fie efectuate pentru salariați pe perioada delegării/detașării în al
 
 h) să fie efectuate pe perioada deplasării contribuabilului care își desfășoară activitatea individual și/sau într-o formă de asociere, în țară și în străinătate, în scopul desfășurării activității, reprezentând cheltuieli de cazare și transport, altele decât cele prevăzute la alin. (7) lit. k);
 
-i) să reprezinte contribuții profesionale obligatorii datorate, potrivit legii, organizațiilor profesionale din care fac parte contribuabilii;
+i) să reprezinte contribuții de asigurări sociale plătite la sistemele proprii de asigurări sociale și/sau contribuții profesionale obligatorii plătite, potrivit legii, organizațiilor profesionale din care fac parte contribuabilii;
 
 j) să fie efectuate în scopul desfășurării activității și reglementate prin acte normative în vigoare;
 
@@ -88,9 +88,9 @@ i) cheltuielile efectuate pentru activitatea independentă, cât și în scopul 
 
 j) cheltuielile de funcționare, întreținere și reparații, aferente autoturismelor folosite de contribuabil sau membru asociat sunt deductibile limitat potrivit alin. (7) lit. k) la cel mult un singur autoturism aferent fiecărei persoane;
 
-k) cheltuielile reprezentând contribuții obligatorii datorate pentru salariați, inclusiv cele pentru asigurarea de accidente de muncă și boli profesionale, potrivit legii;
+k) cheltuielile reprezentând contribuții sociale obligatorii datorate în calitate de angajatori, potrivit titlului V;
 
-l) cheltuielile reprezentând contribuții sociale obligatorii, potrivit legii, datorate de către contribuabil în limitele stabilite potrivit prevederilor titlului V - Contribuții sociale obligatorii, indiferent dacă activitatea se desfășoară individual și/sau într-o formă de asociere. Deducerea cheltuielilor respective se efectuează de organul fiscal competent la recalcularea venitului net anual/pierderii nete anuale, potrivit prevederilor art. 75;
+l) cheltuielile reprezentând contribuția de asigurări sociale datorată de contribuabil potrivit prevederilor titlului V - Contribuții sociale obligatorii, indiferent dacă activitatea se desfășoară individual și/sau într-o formă de asociere. Deducerea cheltuielilor respective se efectuează de organul fiscal competent la recalcularea venitului net anual/pierderii nete anuale, potrivit prevederilor art. 75;
 
 m) cheltuieli pentru asigurarea securității și sănătății în muncă, potrivit legii;
 

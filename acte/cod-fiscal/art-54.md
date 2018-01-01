@@ -6,4 +6,4 @@ cale: ["Titlul III"]
 
 # Articolul 54 - Reguli de determinare a condițiilor de aplicare a sistemului de impunere pe veniturile microîntreprinderii
 
-Pentru încadrarea în condițiile privind nivelul veniturilor prevăzute la art. 47 alin. (1) lit. b) și c) și art. 52, se vor lua în calcul aceleași venituri care constituie baza impozabilă prevăzută la art. 53.
+Pentru încadrarea în condițiile privind nivelul veniturilor prevăzute la art. 47 alin. (1) lit. c) și art. 52 se vor lua în calcul aceleași venituri care constituie baza impozabilă prevăzută la art. 53.
