@@ -14,13 +14,13 @@ a) care fac obiectul unor proiecte publice și private și pot genera efecte pol
 
 b) care prin natura lor nu se pot amplasa în intravilan, respectiv: cariere, balastiere, gropi de împrumut, gropi de gunoi, refugii montane, refugii în caz de urgență cu infrastructura necesară;
 
-c) care servesc activităților agricole, respectiv: depozite de îngrășăminte minerale sau naturale, construcții de compostare, silozuri pentru furaje, magazii, șoproane, silozuri pentru depozitarea și conservarea semințelor de consum, inclusiv spațiile administrative aferente acestora, platformele și spațiile de depozitare a produselor agricole primare, sere, solare, răsadnițe și ciupercării, adăposturi de animale;
+c) care servesc activităților agricole și/sau serviciilor conexe, precum: depozite de îngrășăminte minerale ori naturale, construcții de compostare, silozuri pentru furaje, magazii, șoproane, silozuri pentru depozitarea și conservarea semințelor de consum, inclusiv spațiile administrative aferente acestora, platformele și spațiile de depozitare a produselor agricole primare, sere, solare, răsadnițe și ciupercării, adăposturi de animale;
 
 d) de interes național, județean sau local, declarate de utilitate publică, în condițiile legislației în vigoare;
 
 e) anexe gospodărești ale exploatațiilor agricole definite la pct. 4 din anexa nr. 2 la Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții, republicată, cu modificările și completările ulterioare;
 
-f) specifice acvaculturii, cu infrastructura și utilitățile necesare;
+f) specifice acvaculturii, cu infrastructura și utilitățile necesare, inclusiv amenajări piscicole/amenajări prin extragere de agregate minerale pe terenuri agricole situate în extravilan;
 
 g) cu destinație militară, căile ferate, șoselele de importanță deosebită, liniile electrice de înaltă tensiune, forarea și echiparea sondelor, lucrările aferente exploatării țițeiului și gazului, conductele magistrale de transport gaze sau petrol, lucrările de gospodărire a apelor, canalizare și realizarea de surse de apă, puțuri, aducții de apă pentru exploatația agricolă, precum și obiective meteorologice;
 
@@ -34,7 +34,11 @@ i) infrastructuri de comunicații radio-TV sau telefonie, drumuri publice și pr
 
 (5) Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan, precum și a terenurilor silvice se face cu plata tarifelor prevăzute în anexele nr. 1 și 2 la prezenta lege de către beneficiari. Din aceste tarife se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Dezvoltării Rurale, respectiv a Ministerului Apelor și Pădurilor.
 
-(6) Pentru terenurile scoase definitiv sau temporar din circuitul agricol și silvic, în vederea amplasării construcțiilor care servesc activităților agricole, anexele gospodărești ale exploatațiilor agricole, lucrările de îmbunătățiri funciare și regularizarea cursurilor de apă, canalizare, realizarea surselor de apă potabilă, puțuri, aducții de apă pentru exploatația agricolă, obiective meteorologice, obiective de investiții de interes național, județean sau local, declarate de utilitate publică, în condițiile legislației în vigoare, nu se datorează tarifele prevăzute în anexele nr. 1 și 2.
+(6) Prin excepție de la alin. (5) nu se datorează tarifele prevăzute în anexele nr. 1 și 2 pentru:
+
+a) amplasarea construcțiilor care servesc activităților agricole, anexele gospodărești ale exploatațiilor agricole, lucrările de îmbunătățiri funciare și regularizarea cursurilor de apă, canalizare, realizarea surselor de apă potabilă, puțuri, aducții de apă pentru exploatația agricolă, obiective meteorologice, obiective de investiții de interes național, județean sau local, declarate de utilitate publică, în condițiile legislației în vigoare;
+
+b) în cazul perimetrelor agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
 
 (7) De asemenea, se exceptează de la plata tarifelor prevăzute în anexele nr. 1 și 2 perimetrele agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
 
@@ -42,8 +46,8 @@ i) infrastructuri de comunicații radio-TV sau telefonie, drumuri publice și pr
 
 (9) În situația în care se realiză amenajări piscicole/amenajări piscicole prin extragere de agregate minerale pe terenuri agricole situate în extravilan, se aplică procedura cu privire la scoaterea din circuitul agricol a terenurilor, cu plata tarifului la Fondul de ameliorare a fondului funciar.
 
-(10) În situația în care se amplasează culturi energetice nonagricole pe terenuri arabile situate în extravilan se aplică procedura cu privire la scoaterea din circuitul agricol a terenurilor, cu plata tarifului la Fondul de ameliorare a fondului funciar.
+(10) Abrogat.
 
-(11) Introducerea terenurilor agricole din extravilanul în intravilanul unităților administrativ-teritoriale se face cu plata tarifului prevăzut în anexa nr. 1. Se exceptează de la plata tarifului introducerea terenurilor agricole din extravilanul în intravilanul unităților administrativ-teritoriale prin PUG/PUZ al căror beneficiari sunt autoritățile și instituțiile administrației publice.
+(11) Abrogat.
 
-(12) Excepțiile prevăzute la alin. (6) și (7) se aplică și în cazul terenurilor pentru care se solicită introducerea în intravilanul unităților administrativ-teritoriale.
+(12) Abrogat.

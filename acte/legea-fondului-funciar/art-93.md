@@ -8,7 +8,7 @@ cale: ["Capitolul VII"]
 
 (1) Scoaterea temporară din circuitul agricol a terenurilor agricole situate în extravilanul unităților administrativ-teritoriale, în vederea amplasării construcțiilor prevăzute la art. 92 alin. (2) și (3), se aprobă pentru o perioadă de 2 ani, cu obligația ca beneficiarul aprobării să achite jumătate din tariful prevăzut în anexa nr. 1.
 
-(2) Perioada aprobată la alin. (1) pentru scoaterea temporară din circuitul agricol se poate prelungi cu încă 2 ani din motive temeinic justificate de către beneficiari, cu achitarea tarifului prevăzut la anexa nr. 1. La expirarea perioadei de scoatere temporară din circuitul agricol, beneficiarii pot solicita aprobarea scoaterii definitive din circuitul agricol, cu obligativitatea achitării a jumătate din tariful prevăzut în anexa nr. 1.
+(2) Perioada aprobată la alin. (1) pentru scoaterea temporară din circuitul agricol se poate prelungi cu încă 2 ani din motive temeinic justificate de către beneficiari, cu plata tarifului prevăzut la alin. (1).
 
 (3) Beneficiarii aprobării au obligația de a reda terenurile în circuitul agricol, la clasa de calitate și categoria de folosință avute anterior aprobării, în termen de un an de la expirarea perioadei de scoatere temporară din circuitul agricol.
 

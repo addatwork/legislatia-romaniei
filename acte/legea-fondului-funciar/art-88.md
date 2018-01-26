@@ -6,7 +6,7 @@ cale: ["Capitolul VI"]
 
 # Articolul 88
 
-(1) Fondurile necesare pentru cercetarea, proiectarea și executarea lucrărilor prevăzute în proiectele de amenajare, ameliorare și punere în valoare a terenurilor degradate și poluate, cuprinse în perimetru, se asigura, în funcție de specificul lucrărilor, de Ministerul Agriculturii și Dezvoltării Rurale împreună cu Ministerul Mediului și Pădurilor și cu alte ministere interesate, din Fondul de ameliorare a fondului funciar și prin alocațiile bugetare.
+(1) Fondurile necesare pentru cercetarea, proiectarea și executarea lucrărilor prevăzute în proiectele de amenajare, ameliorare și punere în valoare a terenurilor degradate și poluate, cuprinse în perimetru, se asigura, în funcție de specificul lucrărilor, de Ministerul Agriculturii și Dezvoltării Rurale împreună cu Ministerul Mediului și cu alte ministere interesate, din Fondul de ameliorare a fondului funciar și prin alocațiile bugetare.
 
 (2) Fondurile necesare pot fi sporite prin participarea comunelor, orașelor, municipiilor și a județelor, prin contribuția în muncă sau în bani a tuturor celor interesați la aceste lucrări, deținătorii terenurilor, locuitorii care trag foloase directe sau indirecte de pe urma acestor ameliorări și instituțiile, societățile comerciale sau regiile autonome ale căror lucrări de artă, drumuri, poduri, cai ferate, construcții și altele asemenea beneficiază de avantajele lucrărilor de amenajare și ameliorare a terenurilor.
 
