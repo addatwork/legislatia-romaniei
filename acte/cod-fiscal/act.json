@@ -1,41 +1,14 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2018-01-01",
+  "in_vigoare_din": "2018-02-08",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 61/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 266 din 14 aprilie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188351"
-    },
-    {
-      "titlu": "Legea nr. 177/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 584 din 21 iulie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/191496"
-    },
-    {
-      "titlu": "Ordonanța Guvernului nr. 25/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 706 din 31 august 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/192767"
-    },
-    {
-      "titlu": "Legea nr. 196/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 778 din 2 octombrie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/193638"
-    },
-    {
-      "titlu": "Legea nr. 209/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 875 din 7 noiembrie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/194534"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 79/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 885 din 10 noiembrie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/194621"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 3/2018",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 125 din 8 februarie 2018",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/197564"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
   "articole": 526,
   "anexe": 6,
