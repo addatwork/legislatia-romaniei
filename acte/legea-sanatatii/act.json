@@ -1,28 +1,16 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2018-01-01",
+  "in_vigoare_din": "2018-03-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 652 din 28 august 2015",
-  "act_modificator": [
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 45/2016",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 684 din 2 septembrie 2016",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/181416"
-    },
-    {
-      "titlu": "Legea nr. 110/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 389 din 24 mai 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/189486"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 88/2017",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 974 din 7 decembrie 2017",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/195528"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188917",
-  "articole": 990,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 8/2018",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 190 din 1 martie 2018",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/198225"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/197759",
+  "articole": 1019,
   "cuprins": [
     {
       "nivel": 0,
@@ -47,7 +35,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul IV",
-      "denumire": "Controlul în sănătatea publică"
+      "denumire": "Inspecția sanitară de stat"
     },
     {
       "nivel": 1,

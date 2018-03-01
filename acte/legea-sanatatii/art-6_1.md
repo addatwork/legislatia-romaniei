@@ -1,0 +1,9 @@
+---
+articol: 6^1
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 6^1
+
+În vederea monitorizării principalelor domenii de intervenție ale asistenței de sănătate publică pot fi elaborate registre naționale. Tipul fiecărui registru național și condițiile de organizare și funcționare ale acestora se stabilesc prin hotărâre a Guvernului.

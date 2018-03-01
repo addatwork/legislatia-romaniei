@@ -18,6 +18,8 @@ b) recoltare a produselor care pot constitui un risc pentru sănătatea publică
 
 c) a constata și a sancționa contravențiile prevăzute de legislația din domeniul sănătății publice.
 
+d) aplicare de sigilii sau semne distinctive cu valoare de sigiliu.
+
 (4) În situații de risc pentru sănătatea publică, personalul împuternicit poate dispune măsura interzicerii punerii în consum a produselor, retragerii produselor, suspendarea activităților, închiderea unităților, retragerea, anularea autorizației sanitare de funcționare, a avizului sanitar, a notificărilor pentru activități și produse și orice alte măsuri pe care situația le impune, conform legii.
 
 (5) În situații de risc epidemiologic, personalul împuternicit poate dispune măsuri speciale pentru bolnavii, suspecții și contacții de boli transmisibile sau purtătorii de germeni patogeni, precum și alte măsuri de limitare a circulației persoanelor.

@@ -16,6 +16,6 @@ c) fundamentează necesarul de resurse financiare pentru implementarea programel
 
 d) propune spre aprobare ministrului sănătății norme tehnice de realizare a programelor naționale de sănătate publică, elaborate în colaborare cu direcțiile de specialitate din Ministerul Sănătății;
 
-e) realizează coordonarea, monitorizarea, evaluarea și controlul implementării programelor naționale de sănătate publică direct sau prin unitățile regionale/naționale de asistență tehnică și management al programelor naționale de sănătate, în colaborare cu direcțiile de specialitate din Ministerul Sănătății;
+e) realizează coordonarea, monitorizarea și evaluarea implementării programelor naționale de sănătate publică direct sau prin unitățile regionale/naționale de asistență tehnică și management al programelor naționale de sănătate, în colaborare cu direcțiile de specialitate din cadrul Ministerului Sănătății;
 
 f) propune ministrului sănătății măsuri pentru îmbunătățirea derulării programelor naționale de sănătate.
