@@ -16,6 +16,8 @@ a) numărul total al alegătorilor înscriși în listele electorale, din care:
 
 - numărul total al alegătorilor înscriși în listele electorale pentru votul prin corespondență;
 
+- numărul total al alegătorilor înscriși în extrasele de pe listele electorale permanente și suplimentare;
+
 b) numărul total al alegătorilor care au votat, înscriși în listele electorale, din care:
 
 - numărul total al alegătorilor înscriși în listele electorale permanente;
@@ -23,6 +25,8 @@ b) numărul total al alegătorilor care au votat, înscriși în listele elector
 - numărul total al alegătorilor înscriși în listele electorale suplimentare;
 
 - numărul total al alegătorilor înscriși în listele electorale pentru votul prin corespondență;
+
+- numărul total al alegătorilor înscriși în extrasele de pe listele electorale permanente și suplimentare;
 
 c) numărul total al voturilor valabil exprimate;
 

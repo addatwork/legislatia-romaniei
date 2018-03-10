@@ -10,9 +10,9 @@ cale: ["Titlul I", "Capitolul X"]
 
 (2) Procesul-verbal cuprinde:
 
-a) numărul total al alegătorilor prevăzuți în listele electorale din circumscripția electorală, cu respectarea formulei: pct. a = pct. a1 + pct. a2 a1) numărul total al alegătorilor potrivit listelor electorale permanente, cu respectarea formulei: pct. a1 ≥ pct. b1; a2) numărul total al alegătorilor potrivit listelor electorale suplimentare, cu respectarea formulei: pct. a2 ≥ pct. b2;
+a) numărul total al alegătorilor prevăzuți în listele electorale din circumscripția electorală, cu respectarea formulei: pct. a = pct. a1 + pct. a2 + pct. a3; a1) numărul total al alegătorilor potrivit listelor electorale permanente, cu respectarea formulei: pct. a1 ≥ pct. b1; a2) numărul total al alegătorilor potrivit listelor electorale suplimentare, cu respectarea formulei: pct. a2 ≥ pct. b2; a3) numărul total al alegătorilor potrivit extrasului de pe listele electorale permanente și suplimentare, cu respectarea formulei: pct. a3 ≥ pct. b3;
 
-b) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale din circumscripția electorală, cu respectarea formulei: pct. b = pct. b1 + pct. b2 b1) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale permanente; b2) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale suplimentare;
+b) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale din circumscripția electorală, cu respectarea formulei: pct. b = pct. b1 + pct. b2 b1) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale permanente; b2) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale suplimentare; b3) numărul total al alegătorilor care au votat prin intermediul urnei speciale;
 
 c) numărul buletinelor de vot primite, cu respectarea formulei: pct. c ≥ pct. d + pct. e + pct. f + pct. g;
 
