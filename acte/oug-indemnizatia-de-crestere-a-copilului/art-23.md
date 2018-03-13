@@ -8,7 +8,7 @@ cale: []
 
 (1) Fondurile necesare plății drepturilor prevăzute de prezenta ordonanță de urgență, cheltuielile administrative, precum și cele de transmitere a drepturilor se asigură din bugetul de stat, prin bugetul Ministerului Muncii și Justiției Sociale.
 
-(2) Calculul și plata drepturilor prevăzute de prezenta ordonanță de urgență, inclusiv a contribuției individuale de asigurări sociale de sănătate, se fac de către Agenția Națională pentru Prestații Sociale, prin agențiile teritoriale.
+(2) Calculul și plata drepturilor prevăzute de prezenta ordonanță de urgență se fac de către Agenția Națională pentru Plăți și Inspecție Socială, prin agențiile teritoriale.
 
 (3) Drepturile prevăzute de prezenta ordonanță de urgență se achită lunar beneficiarului, reprezentantului legal ori mandatarului acestora, împuternicit prin procură, pe bază de mandat poștal sau, după caz, în cont curent personal ori cont de card.
 
