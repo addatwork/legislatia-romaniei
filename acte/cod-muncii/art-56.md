@@ -30,4 +30,4 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 
 (2) Pentru situațiile prevăzute la alin. (1) lit. c)-j), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
 
-> Alin. (1) lit. c) teza a doua, prima ipoteză este suspendat din 5 februarie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 759/2017 (Monitorul Oficial nr. 108 din 5 februarie 2018).
+> Alin. (1) lit. c) teza a doua, prima ipoteză nu mai produce efecte din 22 martie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 759/2017 (Monitorul Oficial nr. 108 din 5 februarie 2018).
