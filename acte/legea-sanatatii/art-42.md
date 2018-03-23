@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul VII"]
 
 (2) Ajutorul umanitar poate consta în:
 
-a) medicamente, seruri, vaccinuri, dezinfectante, insecticide, dispozitive medicale și alte materiale specifice din rezerva de stat;
+a) medicamente, seruri, vaccinuri, dezinfectante, insecticide, dispozitive medicale, tehnologii și dispozitive asistive și alte materiale specifice din rezerva de stat;
 
 b) asistență medicală specifică;
 

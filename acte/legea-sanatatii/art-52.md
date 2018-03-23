@@ -16,7 +16,7 @@ b) furnizori publici de servicii medicale;
 
 c) furnizori privați de servicii medicale pentru serviciile medicale care excedează capacității furnizorilor publici de servicii medicale;
 
-d) furnizori privați de medicamente și dispozitive medicale.
+d) furnizori privați de medicamente și dispozitive medicale, tehnologii și dispozitive asistive.
 
 (3) Unitățile de specialitate prevăzute la alin. (2) pot angaja personal pentru implementarea programelor naționale de sănătate ca acțiuni multianuale pe toată perioada de implementare a acestora, cu respectarea prevederilor legale în domeniu.
 

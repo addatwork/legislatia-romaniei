@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul VI"]
 
 # Articolul 36
 
-Asistența farmaceutică se asigură în cadrul sistemului de sănătate publică, potrivit legii, prin prepararea și eliberarea medicamentelor și a altor produse stabilite prin ordin al ministrului sănătății, cum ar fi: cosmetice, dispozitive medicale, suplimente alimentare și alte asemenea produse.
+Asistența farmaceutică se asigură în cadrul sistemului de sănătate publică, potrivit legii, prin prepararea și eliberarea medicamentelor și a altor produse stabilite prin ordin al ministrului sănătății, cum ar fi: cosmetice, dispozitive medicale, tehnologii și dispozitive asistive, suplimente alimentare și alte asemenea produse.

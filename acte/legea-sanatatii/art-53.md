@@ -12,4 +12,4 @@ a) prin instituții publice și furnizori de servicii medicale din subordinea Mi
 
 b) prin furnizori de servicii medicale din rețeaua autorităților administrației publice locale și a ministerelor și instituțiilor cu rețea sanitară proprie, instituții publice, precum și furnizori privați de servicii medicale, cu respectarea art. 52 alin. (2) lit. c), în baza contractelor încheiate cu direcțiile de sănătate publică sau, după caz, cu instituții publice din subordinea Ministerului Sănătății.
 
-(2) Implementarea programelor naționale de sănătate curative se realizează din sumele alocate din bugetul Fondului național unic de asigurări sociale de sănătate prin furnizorii de servicii medicale, medicamente și dispozitive medicale evaluați, în baza contractelor încheiate cu casele de asigurări de sănătate.
+(2) Implementarea programelor naționale de sănătate curative se realizează din sumele alocate din bugetul Fondului național unic de asigurări sociale de sănătate prin furnizorii de servicii medicale, medicamente și dispozitive medicale, tehnologii și dispozitive asistive evaluați, în baza contractelor încheiate cu casele de asigurări de sănătate.
