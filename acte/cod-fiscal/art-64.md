@@ -10,6 +10,8 @@ cale: ["Titlul IV", "Capitolul I"]
 
 a) activități independente;
 
+a^1) drepturi de proprietate intelectuală;
+
 b) salarii și asimilate salariilor;
 
 c) cedarea folosinței bunurilor;

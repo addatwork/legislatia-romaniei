@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul II"]
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
 
-(1) Venitul net anual din activități independente se determină în sistem real, pe baza datelor din contabilitate, ca diferență între venitul brut și cheltuielile deductibile efectuate în scopul realizării de venituri, cu excepția situațiilor în care sunt aplicabile prevederile art. 69 și 70.
+(1) Venitul net anual din activități independente se determină în sistem real, pe baza datelor din contabilitate, ca diferență între venitul brut și cheltuielile deductibile efectuate în scopul realizării de venituri, cu excepția situațiilor în care sunt aplicabile prevederile art. 69.
 
 (2) Venitul brut cuprinde:
 
@@ -90,7 +90,7 @@ j) cheltuielile de funcționare, întreținere și reparații, aferente autoturi
 
 k) cheltuielile reprezentând contribuții sociale obligatorii datorate în calitate de angajatori, potrivit titlului V;
 
-l) cheltuielile reprezentând contribuția de asigurări sociale datorată de contribuabil potrivit prevederilor titlului V - Contribuții sociale obligatorii, indiferent dacă activitatea se desfășoară individual și/sau într-o formă de asociere. Deducerea cheltuielilor respective se efectuează de organul fiscal competent la recalcularea venitului net anual/pierderii nete anuale, potrivit prevederilor art. 75;
+l) abrogată;
 
 m) cheltuieli pentru asigurarea securității și sănătății în muncă, potrivit legii;
 

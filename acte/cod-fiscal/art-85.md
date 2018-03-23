@@ -12,16 +12,16 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (3) Direcțiile generale regionale ale finanțelor publice au obligația publicării anuale a normelor anuale de venit, în cursul trimestrului IV al anului anterior celui în care urmează a se aplica.
 
-(4) Contribuabilii prevăzuți la alin. (1) au obligația să depună la organul fiscal competent, pentru fiecare an fiscal, până la data de 31 ianuarie inclusiv, declarația privind venitul estimat/norma de venit pentru anul în curs. În cazul în care contribuabilii încep să realizeze în cursul anului, după data de 31 ianuarie inclusiv, venituri definite potrivit art. 83 alin. (3), în termen de 30 de zile de la data producerii evenimentului aceștia au obligația completării și depunerii declarației privind venitul estimat/norma de venit pentru anul fiscal în curs.
+(4) Contribuabilii prevăzuți la alin. (1) au obligația să depună la organul fiscal competent, pentru fiecare an fiscal, până la data de 15 martie inclusiv a anului de realizare a veniturilor, a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice. În cazul în care contribuabilii încep să realizeze în cursul anului venituri definite potrivit art. 83 alin. (3), au obligația completării și depunerii declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - cap. II, în termen de 30 de zile de la data producerii evenimentului, pentru anul fiscal în curs.
 
-(5) Organul fiscal competent stabilește impozitul anual datorat pe baza declarației privind venitul estimat/norma de venit și emite decizia de impunere la termenul și potrivit procedurii stabilite prin ordin al președintelui A.N.A.F.
+(5) Abrogat.
 
-(6) Impozitul anual datorat se calculează prin aplicarea cotei de 10% asupra normei anuale de venit, impozitul fiind final.
+(6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit, impozitul fiind final.
 
 (7) Impozitul anual datorat se plătește integral la bugetul de stat.
 
-(8) Plata impozitului se efectuează în cursul anului către bugetul de stat, în contul impozitului anual datorat, în două rate egale, astfel: 50% din impozit până la data de 25 iulie inclusiv și 50% din impozit până la data de 25 noiembrie inclusiv. Pentru declarațiile privind venitul estimat/norma de venit depuse în luna noiembrie sau decembrie, impozitul anual datorat se stabilește prin decizie de impunere anuală, pe baza declarației privind venitul estimat/norma de venit, și se plătește în termen de cel mult 60 de zile de la data comunicării deciziei de impunere.
+(8) Plata impozitului se efectuează la bugetul de stat până la data de 15 martie inclusiv a anului fiscal următor celui de realizare a venitului.
 
-(8^1) În cazul încetării sau suspendării temporare a activității în cursul anului, contribuabilul va notifica evenimentul organului fiscal competent în termen de 30 de zile de la data producerii acestuia, în vederea recalculării plăților stabilite în contul impozitului anual datorat.
+(8^1) În cazul încetării sau suspendării temporare a activității în cursul anului, contribuabilul va notifica evenimentul organului fiscal competent în termen de 30 de zile de la data producerii acestuia, prin depunerea declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice și își va recalcula impozitul anual datorat.
 
 (9) Contribuabilii care obțin venituri determinate pe baza normei anuale de venit nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.

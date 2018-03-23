@@ -10,6 +10,8 @@ Categoriile de venituri supuse impozitului pe venit, potrivit prevederilor preze
 
 a) venituri din activități independente, definite conform art. 67;
 
+a^1) venituri din drepturi de proprietate intelectuală, definite potrivit art. 70;
+
 b) venituri din salarii și asimilate salariilor, definite conform art. 76;
 
 c) venituri din cedarea folosinței bunurilor, definite conform art. 83;

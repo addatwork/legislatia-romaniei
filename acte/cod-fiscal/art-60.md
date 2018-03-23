@@ -12,6 +12,8 @@ Sunt scutiți de la plata impozitului pe venit următorii contribuabili:
 
 a) activități independente, realizate în mod individual și/sau într-o formă de asociere;
 
+a^1) venituri din drepturi de proprietate intelectuală;
+
 b) salarii și asimilate salariilor, prevăzute la art. 76 alin. (1)-(3);
 
 c) pensii;
