@@ -60,7 +60,7 @@ Cheltuielile care intră sub incidența acestor prevederi nu includ cheltuielile
 
 m) cheltuielile de funcționare, întreținere și reparații, aferente autoturismelor folosite de persoanele cu funcții de conducere și de administrare ale persoanei juridice, deductibile limitat potrivit lit. l) la un singur autoturism aferent fiecărei persoane cu astfel de atribuții.
 
-n) cheltuielile reprezentând valoarea creanțelor înstrăinate, potrivit legii, în limita unui plafon de 30% din valoarea creanțelor înstrăinate.
+n) abrogată;
 
 (4) Următoarele cheltuieli nu sunt deductibile:
 
@@ -151,3 +151,5 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 (8) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate de operatorii economici cu înscrierea în cărțile funciare sau cărțile de publicitate imobiliară, după caz, a dreptului de proprietate a statului sau a unităților administrativ-teritoriale asupra bunurilor publice primite în administrare/concesiune, după caz, cheltuieli efectuate la solicitarea conducătorului instituției titulare a dreptului de proprietate.
 
 (9) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, potrivit reglementărilor legale din domeniul educației naționale.
+
+(10) În cazul creanțelor cesionate, pierderea netă reprezentând diferența dintre prețul de cesiune și valoarea creanței cesionate este deductibilă în limita unui plafon de 30% din valoarea acestei pierderi. În cazul în care cesionarul cedează creanța, pierderea netă se determină ca diferență între prețul de cesiune și costul de achiziție al creanței. În cazul instituțiilor de credit, în situația în care creanțele cesionate sunt acoperite parțial sau integral cu ajustări pentru pierderi așteptate, precum și în situația în care creanțele sunt scoase din evidență în conturi în afara bilanțului și apoi sunt cesionate, 70% din diferența dintre valoarea creanței înstrăinate și prețul de cesiune reprezintă elemente similare veniturilor.

@@ -72,7 +72,7 @@ e) abonamentele și costul convorbirilor telefonice, inclusiv cartelele telefoni
 
 f) permise de călătorie pe orice mijloace de transport, folosite în scopul personal;
 
-g) primele de asigurare plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății primei respective, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4) lit. t);
+g) primele de asigurare, precum și cu serviciile medicale furnizate sub formă de abonament plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății acestora, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4) lit. t);
 
 h) tichete cadou acordate potrivit legii, cu excepția destinațiilor și limitelor prevăzute la alin. (4) lit. a), tichete de masă, vouchere de vacanță și tichete de creșă, acordate potrivit legii.
 
@@ -120,7 +120,7 @@ s) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 ș) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 
-t) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, conform Legii nr. 95/2006, republicată, cu modificările și completările ulterioare, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+t) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
 
 ț) avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cota de 50% conform prevederilor art. 25 alin. (3) lit. l) și art. 68 alin. (7) lit. k).
 

@@ -82,7 +82,7 @@ f) cheltuielile reprezentând voucherele de vacanță acordate de angajatori, po
 
 g) contribuțiile la fonduri de pensii facultative potrivit Legii nr. 204/2006 privind pensiile facultative, cu modificările și completările ulterioare, și cele reprezentând contribuții la schemele de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, efectuate către entități autorizate, stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană;
 
-h) primele de asigurare voluntară de sănătate, conform Legii nr. 95/2006 privind reforma în domeniul sănătății, republicată, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană;
+h) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană;
 
 i) cheltuielile efectuate pentru activitatea independentă, cât și în scopul personal al contribuabilului sau asociaților sunt deductibile numai pentru partea de cheltuială care este aferentă activității independente;
 
@@ -112,7 +112,7 @@ b) cheltuielile corespunzătoare veniturilor neimpozabile ale căror surse se af
 
 c) impozitul pe venit datorat potrivit prezentului titlu, inclusiv impozitul pe venitul realizat în străinătate;
 
-d) cheltuielile cu primele de asigurare, altele decât cele prevăzute la alin. (4) lit. f), alin. (5) lit. h) și cele efectuate pentru persoanele care obțin venituri din salarii și asimilate salariilor, definite potrivit prevederilor cap. III - Venitul din salarii și asimilate salariilor;
+d) cheltuielile cu primele de asigurare, precum și cu serviciile medicale furnizate sub formă de abonament, altele decât cele prevăzute la alin. (4) lit. f), alin. (5) lit. h) și cele efectuate pentru persoanele care obțin venituri din salarii și asimilate salariilor, definite potrivit prevederilor cap. III - Venitul din salarii și asimilate salariilor;
 
 e) donații de orice fel;
 
