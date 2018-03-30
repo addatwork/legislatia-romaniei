@@ -18,4 +18,4 @@ cale: ["Titlul III", "Capitolul I"]
 
 (5) În scopul administrării de către organul fiscal central a obligațiilor fiscale datorate de un grup fiscal constituit potrivit prevederilor Codului fiscal, prin ordin al președintelui A.N.A.F. se poate stabili competența de administrare în sarcina altor organe fiscale decât cele prevăzute la alin. (1). Organul fiscal central desemnat este competent să administreze obligațiile fiscale datorate de toți membrii grupului.
 
-> Aplicarea alin. (3^1) este amânată până la 1 aprilie 2018: Legea nr. 30/2018 (Monitorul Oficial nr. 49 din 18 ianuarie 2018).
+> Aplicarea alin. (3^1) este amânată până la 1 august 2018: Ordonanța de urgență a Guvernului nr. 25/2018 (Monitorul Oficial nr. 291 din 30 martie 2018).
