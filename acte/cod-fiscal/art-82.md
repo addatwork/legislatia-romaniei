@@ -16,4 +16,10 @@ cale: ["Titlul IV", "Capitolul III"]
 
 (5) Persoana fizică, juridică sau orice altă entitate la care contribuabilul își desfășoară activitatea, potrivit alin. (1), este obligată să ofere informații organului fiscal competent referitoare la data începerii desfășurării activității de către contribuabil și, respectiv, a încetării acesteia, în termen de 30 de zile de la data producerii evenimentului, cu excepția situației în care îndeplinește obligația privind calculul, reținerea și plata impozitului pe veniturile din salarii, potrivit alin. (4).
 
-(6) Contribuabilii pot dispune asupra destinației unei sume reprezentând până la 2% din impozitul anual, pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii, unităților de cult, precum și pentru acordarea de burse private, conform legii.
+(6) Contribuabilii pot dispune asupra destinației unei sume reprezentând 2% sau 3,5% din impozitul anual, după cum urmează:
+
+a) în cotă de 2% pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, conform legii; sau
+
+b) în cotă de 3,5% pentru susținerea entităților nonprofit și a unităților de cult, care sunt furnizori de servicii sociale acreditați cu cel puțin un serviciu social licențiat, în condițiile legii.
+
+(7) Procedura de aplicare a prevederilor alin. (6) se stabilește prin ordin al președintelui A.N.A.F.

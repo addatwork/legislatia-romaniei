@@ -32,7 +32,7 @@ Condiția privitoare la salariat se consideră îndeplinită dacă angajarea se 
 
 (3) În cazul în care persoana juridică română nou-înființată nu mai are niciun salariat în primele 24 de luni, aceasta aplică prevederile alin. (1) începând cu trimestrul în care s-a efectuat modificarea. Pentru persoana juridică cu un singur salariat, al cărui raport de muncă încetează, condiția prevăzută la alin. (2) se consideră îndeplinită dacă în cursul trimestrului respectiv este angajat un nou salariat.
 
-(4) În sensul prezentului articol, prin salariat se înțelege persoana angajată cu contract individual de muncă cu normă întreagă, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare. Condiția se consideră îndeplinită și în cazul microîntreprinderilor care:
+(4) În sensul prezentului titlu, prin salariat se înțelege persoana angajată cu contract individual de muncă cu normă întreagă, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare. Condiția se consideră îndeplinită și în cazul microîntreprinderilor care:
 
 a) au persoane angajate cu contract individual de muncă cu timp parțial dacă fracțiunile de normă prevăzute în acestea, însumate, reprezintă echivalentul unei norme întregi;
 
