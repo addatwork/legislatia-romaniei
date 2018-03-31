@@ -36,10 +36,10 @@ NOTĂ:
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei - Anul 2022 Grad I | Salariul de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1. | Inspector școlar general*) | S | 7100 | 8072 | 2,84 | 3,23 |
-| 2. | Inspector școlar general adjunct*) | S | 7050 | 7721 | 2,82 | 3,09 |
+| 1. | Inspector școlar general*) | S | 8375 | 9283 | 3,35 | 3,71 |
+| 2. | Inspector școlar general adjunct*) | S | 7871 | 8678 | 3,15 | 3,47 |
 | 3. | Director casa corpului didactic*) | S | 7050 | 7721 | 2,82 | 3,09 |
-| 4. | Inspector școlar de specialitate, inspector școlar*) | S | 7000 | 7382 | 2,80 | 2,95 |
+| 4. | Inspector școlar de specialitate, inspector școlar*) | S | 7250 | 7871 | 2,90 | 3,15 |
 | 5. | Director unitate de învățământ*) **) | S | 7000 | 7382 | 2,80 | 2,95 |
 | 6. | Director adjunct unitate de învățământ*) **) | S | 6975 | 7100 | 2,79 | 2,84 |
 
@@ -364,7 +364,7 @@ Personalul didactic care îndeplinește funcția de diriginte, învățătorii, 
 
 Articolul 9
 
-(1) Pentru personalul din instituțiile de învățământ superior, consiliile de administrație pot stabili salarii diferențiate, cu o creștere de până la 30% a salariului de bază deținut, în funcție de specificul activității desfășurate și de calitatea acesteia. Sumele pentru aceste salarii se vor plăti exclusiv din venituri proprii.
+(1) Pentru personalul didactic și nedidactic din instituțiile de învățământ superior, consiliile de administrație pot stabili salarii diferențiate, cu o creștere de până la 30% a salariului de bază deținut, în funcție de specificul activității desfășurate și de calitatea acesteia. Sumele pentru aceste salarii se vor plăti exclusiv din venituri proprii.
 
 (2) De prevederile alin. (1) beneficiază și personalul din învățământul preuniversitar care participă direct la realizarea activităților finanțate din venituri proprii.
 

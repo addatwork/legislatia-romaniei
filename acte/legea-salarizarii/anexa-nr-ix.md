@@ -90,7 +90,7 @@ Coeficienții corespunzători indemnizațiilor persoanelor din cadrul organelor 
 | 41. | Prefect | 9,00 |
 | 42. | Subprefect | 7,50 |
 
-* Prin excepție de la prevederile art. 7 lit. d), membrii Curții de Conturi beneficiază de o indemnizație de ședință în cuantum aprobat de Plenul Curții de Conturi.
+Notă *) Prin excepție de la prevederile art. 7 lit. d), membrii Curții de Conturi beneficiază de o indemnizație de ședință în cuantum aprobat de Plenul Curții de Conturi.
 
 C. FUNCȚII DE DEMNITATE PUBLICĂ ALESE DIN CADRUL ORGANELOR AUTORITĂȚII PUBLICE LOCALE
 

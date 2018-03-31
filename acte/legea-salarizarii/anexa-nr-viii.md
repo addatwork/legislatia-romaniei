@@ -40,9 +40,11 @@ b) Funcții corespunzătoare categoriei înalților funcționari publici din apa
 
 NOTĂ:
 
-1. Salariul de bază de la poziția 3 se aplică și funcției de reprezentant permanent al Camerei Deputaților/Senatului pe lângă Parlamentul European.
+1. Salariul de bază de la nr. crt. 1 se aplică și funcției de secretar general al Curții Constituționale.
 
-2. Salariile de bază cuprind sporul de vechime în muncă la nivel maxim.
+2. Salariul de bază de la nr. crt. 3 se aplică și funcției de reprezentant permanent al Camerei Deputaților/Senatului pe lângă Parlamentul European.
+
+3. Salariile de bază cuprind sporul de vechime în muncă la nivel maxim.
 
 c) Funcții publice de conducere
 
@@ -117,41 +119,55 @@ e) Funcții publice specifice de execuție
 |  | grad profesional asistent | S | 4561 | 1,82 |
 |  | grad profesional debutant | S | 3950 | 1,58 |
 
+NOTĂ:
+
+1. Nivelul de salarizare al funcțiilor de la nr. crt. 1-7 se utilizează și pentru funcțiile de specialitate din cadrul Secretariatului General al Guvernului și Administrației Prezidențiale.
+
+2. Echivalarea salarială a funcțiilor potrivit pct. 1, din cadrul Secretariatului General al Guvernului și Administrației Prezidențiale, se face prin act administrativ al ordonatorului principal de credite.
+
 f) Funcții publice specifice de manager public
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- |
-| 1 | Manager public, grad profesional superior | S | 6844 | 2,74 |
-|  | grad profesional principal | S | 6229 | 2.49 |
-|  | grad profesional asistent | S | 5966 | 2,39 |
+| 1 | Manager public, grad profesional superior | S | 8750 | 3,50 |
+|  | grad profesional principal | S | 8000 | 3,20 |
+|  | grad profesional asistent | S | 7500 | 3,00 |
 
-*) Funcții publice de stat, stabilite și avizate potrivit legii în cadrul aparatului Administrației Prezidențiale, al Parlamentului, al Guvernului, al ministerelor, al Academiei Române, al Înaltei Curți de Casație și Justiție, al Consiliului Concurenței, al Curții de Conturi, al Consiliului Național pentru Studierea Arhivelor Securității, al Consiliului Național al Audiovizualului, al Consiliului Legislativ, al Casei Naționale de Pensii Publice, al Casei Naționale de Asigurări de Sănătate, al Agenției Naționale pentru Ocuparea Forței de Muncă, al Inspecției Muncii, al Agenției Naționale pentru Plăți și Inspecție Socială, al Autorității Naționale Sanitare Veterinare și pentru Siguranța Alimentelor și structurilor subordonate, al Autorității Naționale pentru Protecția Consumatorului și structurilor subordonate, al Autorității pentru Reformă Feroviară, al Agenției Naționale de Administrare Fiscală și unităților subordonate, al celorlalte organe de specialitate ale administrației publice centrale, organismele intermediare pentru programele operaționale, precum și pentru funcțiile publice corespunzătoare categoriei înalților funcționari publici din cadrul instituției prefectului.
+Nota *) Funcții publice de stat, stabilite și avizate potrivit legii în cadrul aparatului Administrației Prezidențiale, al Parlamentului, al Guvernului, al ministerelor, al Academiei Române, al Avocatului Poporului, al Înaltei Curți de Casație și Justiție, al Consiliului Concurenței, al Curții de Conturi, al Consiliului Național pentru Studierea Arhivelor Securității, al Consiliului Național al Audiovizualului, al Consiliului Legislativ, al Casei Naționale de Pensii Publice, al Casei Naționale de Asigurări de Sănătate, al Agenției Naționale pentru Ocuparea Forței de Muncă, al Inspecției Muncii, al Agenției Naționale pentru Plăți și Inspecție Socială, al Autorității Naționale Sanitare Veterinare și pentru Siguranța Alimentelor și structurilor subordonate, al Autorității Naționale pentru Protecția Consumatorului și structurilor subordonate, al Autorității pentru Reformă Feroviară, al Agenției Naționale pentru Reformă Fiscală și unităților subordonate, al celorlalte organe de specialitate ale administrației publice centrale, organismele intermediare pentru programe operaționale, precum și pentru funcțiile publice corespunzătoare înalților funcționari publici din cadrul instituției prefectului.
 
 NOTĂ:
 
-1. Pentru funcția de consilier juridic din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
+1. Pentru personalul de specialitate din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
 
 2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
 
-3. Funcționarii publici din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale, Administrației Publice și Fondurilor Europene, Ministerului Sănătății, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, funcționarii publici din cadrul aparatului Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și funcționarii publici parlamentari din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 2, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+3. Funcționarii publici din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale și Administrației Publice, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerului Educației Naționale, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, funcționarii publici din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului, Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și funcționarii publici parlamentari din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 1 și 2, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
+4^
+
+1. Salariile de bază prevăzute la lit. c) și d) se aplică și personalului din cadrul Gărzilor Forestiere.
+
+4^2. Prevederile pct. 3 și 4 se aplică în mod corespunzător și funcționarilor publici din cadrul Autorității Naționale pentru Restituirea Proprietăților.
+
 5. Salariile de bază prevăzute la lit. d)-f) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
+
+6. Salariile de bază prevăzute la lit. c), majorate conform pct. 3, se aplică și funcțiilor de conducere din cadrul Secretariatului general al Curții Constituționale.
 
 II. Salarii pentru personalul din unitățile teritoriale
 
 a) Funcții publice de conducere
 
-| Nr. crt. | Funcția | Nivelul studiilor | Funcții publice de teritoriale **) |  |  |  |
+| Nr. crt. | Funcția | Nivelul studiilor | Funcții publice teritoriale**) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | Salariile de bază - lei - Anul 2022 Grad I | Salariile de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
-| 1 | Director general, comisar general prim adjunct | S | 7282 | 8072 | 2,91 | 3,23 |
-| 2 | Director general adjunct, inspector de stat șef adjunct, inspector general de stat adjunct, comisar general adjunct | S | 6844 | 7546 | 2,74 | 3,02 |
-| 3 | Director, șef compartiment, inspector șef, comisar șef divizie, comisar sef secție, director executiv | S | 6844 | 7546 | 2,74 | 3,02 |
-| 4 | Director adjunct, contabil șef, inginer șef, inspector șef adjunct, șef sector, comisar șef adjunct, comisar șef secție divizie, director executiv adjunct, comisar șef secție adjunct | S | 6580 | 7282 | 2,63 | 2,91 |
-| 5 | Șef serviciu, arhitect șef la nivel oraș, comisar șef divizie secție | S | 6229 | 6844 | 2,49 | 2,74 |
-| 6 | Șef birou, șef oficiu | S | 5966 | 6580 | 2,39 | 2,63 |
+|  |  |  | Salariul de bază - lei Anul 2022 Grad I | Salariul de bază - lei Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
+| 1. | Director general, comisar general prim-adjunct | S | 8375 | 9283 | 3,35 | 3,71 |
+| 2. | Director general adjunct, inspector de stat șef adjunct, inspector general de stat adjunct, comisar general adjunct | S | 7871 | 8678 | 3,15 | 3,47 |
+| 3. | Director, șef compartiment, inspector-șef, comisar șef divizie, comisar șef secție, director executiv | S | 7871 | 8678 | 3,15 | 3,47 |
+| 4. | Director adjunct, contabil-șef, inginer-șef, inspector-șef adjunct, șef sector, comisar-șef adjunct, comisar-șef secție divizie, director executiv adjunct, comisar șef secție adjunct | S | 7568 | 8375 | 3,03 | 3,35 |
+| 5. | Șef serviciu, comisar șef divizie secție | S | 7164 | 7871 | 2,87 | 3,15 |
+| 6. | Șef birou, șef oficiu | S | 6861 | 7568 | 2,74 | 3,03 |
 
 NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
@@ -204,7 +220,7 @@ NOTĂ:
 
 1. În compartimentul Inspecție și Pază Ecologică al Administrației Rezervației Biosferei Delta Dunării va fi utilizată funcția de inspector ecolog în locul funcției de consilier, pentru cei cu studii superioare, respectiv funcția de agent ecolog în locul funcției de referent, pentru cei cu studii medii, fiind salarizați în mod corespunzător la nivelul funcției înlocuite.
 
-2. Funcționarii publici din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului și Ministerului Muncii și Justiției Sociale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+2. Funcționarii publici din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Ministerului Sănătății, Ministerului Educației Naționale și Ministerului Muncii și Justiției Sociale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 3. Majorarea prevăzută la pct. 2, precum și majorările prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
@@ -253,7 +269,9 @@ b) Funcții publice generale de execuție
 
 ***) Funcții publice locale, stabilite și avizate potrivit legii în cadrul aparatului de specialitate al primarilor municipiilor, orașelor și comunelor și al instituțiilor înființate în subordinea, coordonarea sau sub autoritatea consiliilor locale.
 
-NOTĂ: Salariul de bază individual al administratorului public se stabilește de către primar, președintele consiliului județean sau primarul general al municipiului București, în condițiile legii, în funcție de tipul unității administrativ-teritoriale și de atribuțiile stabilite în fișa postului, între limite, astfel: limita minimă este nivelul salariului de bază al secretarului unității administrativ-teritoriale, iar limita maximă este indemnizația viceprimarului, a vicepreședintelui consiliului județean sau a viceprimarului municipiului București, după caz.
+NOTĂ:
+
+Salariul de bază individual al administratorului public se stabilește de către primar, președintele consiliului județean sau primarul general al municipiului București, în condițiile legii, în funcție de tipul unității administrativ-teritoriale și de atribuțiile stabilite în fișa postului, între limite, astfel: limita minimă este nivelul salariului de bază al secretarului unității administrativ-teritoriale, iar limita maximă este indemnizația viceprimarului, a vicepreședintelui consiliului județean sau a viceprimarului municipiului București, după caz, care cuprinde și majorarea prevăzută la art. 16 alin. (2).
 
 B. Reglementări specifice funcționarilor publici
 
@@ -312,7 +330,7 @@ a) Funcții de conducere
 |  |  |  | Salariile de bază - lei - Anul 2022 Grad I | Salariile de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
 | 1 | Secretar general | S | 11406 | 12884 | 4,56 | 5,15 |
 | 2 | Secretar general adjunct | S | 10880 | 11406 | 4,35 | 4.56 |
-| 3 | Șef departament | S | 9476 | 11055 | 3,37 | 3.86 |
+| 3 | Șef departament | S | 9476 | 11055 | 3,79 | 4,42 |
 | 4 | Director general, inspector de stat șef, inspector general | S | 9476 | 11055 | 3,79 | 4,42 |
 | 5 | Director general adjunct, inspector de stat șef adjunct, inspector general adjunct | S | 8774 | 10529 | 3,51 | 4,21 |
 | 6 | Director, inspector șef, șef sector, șef compartiment | S | 8774 | 10529 | 3,51 | 4,21 |
@@ -496,9 +514,9 @@ b) Funcții de execuție pe grade și trepte profesionale
 
 NOTĂ:
 
-1. Salariile de bază prevăzute la lit. b) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege. beneficiază, pentru complexitatea muncii.
+1. Salariile de bază prevăzute la lit. b) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
-2. Personalul prevăzut la lit. a și b) beneficiază de o majorare a salariului de bază de 15%.
+2. Personalul prevăzut la lit. a) și b) beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 3. Majorarea prevăzută la pct. 2, precum și majorările prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
@@ -559,6 +577,10 @@ NOTĂ:
 
 1. Funcțiile din cabinetul demnitarului se utilizează și pentru cancelaria prefectului.
 
+1^1. Nivelul de salarizare al funcțiilor de la nr. crt. 2-8 se utilizează și pentru funcțiile de specialitate din cadrul Secretariatului General al Guvernului și Administrației Prezidențiale.
+
+1^2. Echivalarea salarială a funcțiilor potrivit pct. 1, din cadrul Secretariatului General al Guvernului și Administrației Prezidențiale, se face prin act administrativ al ordonatorului principal de credite.
+
 2. Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
 2.9. Nomenclatorul și ierarhia funcțiilor din cabinetele parlamentare utilizate în circumscripțiile electorale^1)
@@ -575,13 +597,15 @@ NOTĂ:
 
 NOTĂ:
 
-1. Pentru funcția de consilier juridic din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
+1. Pentru personalul de specialitate din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
 
 2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
 
-3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale, Administrației Publice și Fondurilor Europene, Ministerului Sănătății, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale și Administrației Publice, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerul Educației Naționale, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului, Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celui prevăzut la pct. 1 și 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
+
+5. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Autorității Naționale pentru Restituirea Proprietăților.
 
 II. Salarizarea personalului din autorități publice și agenții
 
@@ -619,6 +643,8 @@ NOTĂ:
 
 3. Reglementările specifice personalului de specialitate din cadrul Curții de Conturi se regăsesc la lit. J din prezenta anexă.
 
+3^1. Personalul de specialitate din cadrul Curții de Conturi beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+
 4. Salariile de bază prevăzute la lit. b) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
 2. Salariile de bază ale personalului din cadrul Consiliului Concurenței
@@ -638,7 +664,7 @@ b) Funcții de execuție
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariile de bază - lei - Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- |
-| 1 | Inspector de concurență superior | S | 7528 | 3,01 |
+| 1 | Inspector de concurență superior | S | 7900 | 3,16 |
 | 2 | Inspector de concurență principal | S | 7328 | 2,93 |
 | 3 | Inspector de concurență asistent | S | 6852 | 2,74 |
 | 4 | Inspector de concurență debutant | S | 5008 | 2,00 |
@@ -652,6 +678,8 @@ NOTĂ:
 3. Personalul Consiliului Concurenței care, prin natura muncii desfășurate, are acces la documente și informații care, potrivit legii, sunt clasificate beneficiază de un spor de până la 15% din salariul de bază acordat pentru gestionarea datelor și informațiilor clasificate. Locurile de muncă, categoriile de personal și mărimea concretă a sporului se stabilesc prin ordin al președintelui Consiliului Concurenței, în funcție de certificatul/avizul de securitate deținut, obținut potrivit legii.
 
 4. Pentru condiții de muncă vătămătoare, personalului Consiliului Concurenței i se acordă un spor de până la 15% din salariul de bază, corespunzător cu timpul efectiv lucrat în aceste condiții. Locurile de muncă, categoriile de personal și condițiile de acordare a sporului se aprobă de ordonatorul principal de credite, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
+
+5. Personalul Consiliului Concurenței beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 10%.
 
 3. Salarizarea personalului Oficiului Național de Prevenire și Combatere a Spălării Banilor
 
@@ -687,6 +715,8 @@ NOTĂ:
 
 4. Persoanele care, potrivit legii, gestionează informații clasificate beneficiază de un spor de până la 15% din salariul de bază acordat pentru gestionarea datelor și informațiilor clasificate. Locurile de muncă, categoriile de personal și mărimea concretă a sporului vor fi stabilite de plenul Oficiului în funcție de certificatul/avizul de securitate deținut, obținut potrivit legii.
 
+5. Personalul Oficiului Național de Prevenire și Combatere a Spălării Banilor beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 10%.
+
 4. Salarii de bază pentru funcții publice specifice din cadrul Agenției Naționale pentru Integritate
 
 a) Salarii de bază pentru funcțiile publice de conducere specifice
@@ -716,7 +746,11 @@ b) Salarii de bază pentru funcții publice de execuție specifice
 |  | Inspector de integritate, grad profesional asistent | S | 6229 | 2,49 |
 |  | Inspector de integritate, grad profesional debutant | S | 3950 | 1,58 |
 
-NOTĂ: Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
+NOTĂ:
+
+1. Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
+
+2. Personalul Agenției Naționale pentru Integritate beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 5. Salarizarea personalului din cadrul Oficiului Registrului Național al Informațiilor Secrete de Stat
 
@@ -828,15 +862,15 @@ III. Salarii pentru personalul din unitățile teritoriale Salarii de bază pent
 
 a) Funcții de conducere
 
-| Nr. crt. | Funcția | Nivelul studiilor | Servicii deconcentrate ale ministerelor și ale altor organe centrale de specialitate, prefecturi, consilii județene, municipii*) |  |  |  |
+| Nr. crt. | Funcția | Nivelul studiilor | Servicii deconcentrate ale ministerelor și ale altor organe centrale de specialitate, prefecturi*) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | Salariile de bază - lei - Anul 2022 Grad I | Salariile de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
-| 1 | Director general | S | 6580 | 8247 | 2,63 | 3,30 |
-| 2 | Director general adjunct | S | 5966 | 7546 | 2,39 | 3,02 |
-| 3 | Director, inspector șef, șef sector, șef compartiment | S | 5966 | 7546 | 2,39 | 3,02 |
-| 4 | Director adjunct, inspector șef adjunct, contabil șef inginer șef | S | 5791 | 7019 | 2,32 | 2,81 |
-| 5 | Șef serviciu, șef secție | S | 5528 | 6580 | 2,21 | 2,63 |
-| 6 | Șef birou, șef atelier, șef laborator, șef oficiu | S | 5417 | 5791 | 2,17 | 2,32 |
+|  |  |  | Salariul de bază - lei Anul 2022 Grad I | Salariul de bază - lei Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
+| 1. | Director general | S | 8375 | 9283 | 3,35 | 3,71 |
+| 2. | Director general adjunct | S | 7871 | 8678 | 3,15 | 3,47 |
+| 3. | Director, inspector-șef, șef sector, șef compartiment | S | 7871 | 8678 | 3,15 | 3,47 |
+| 4. | Director adjunct, inspector-șef adjunct, contabil-șef, inginer-șef | S | 7568 | 8072 | 3,02 | 3,23 |
+| 5. | Șef serviciu, șef secție | S | 6861 | 7568 | 2,74 | 3,03 |
+| 6. | Șef birou, șef atelier, șef laborator, șef oficiu | S | 6300 | 6660 | 2,52 | 2,66 |
 
 NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
@@ -871,7 +905,7 @@ NOTĂ:
 
 1. Salariile de bază prevăzute la lit. b) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
-2. Personalul contractual de specialitate din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului și Ministerului Muncii și Justiției Sociale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+2. Personalul contractual din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Ministerului Muncii și Justiției Sociale, Ministerului Sănătății și Ministerului Educației Naționale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 IV. Nomenclatorul și ierarhia funcțiilor din administrația publică locală Salarii de bază pentru funcții de specialitate
 
@@ -977,7 +1011,7 @@ a) Funcții de conducere
 | 2 | Director general adjunct | S | 5791 | 7282 | 2,32 | 2,91 |
 | 3 | Director | S | 5791 | 7282 | 2,32 | 2,91 |
 | 4 | Director adjunct, contabil șef, inginer șef, redactor șef, inspector șef | S | 5528 | 6844 | 2,21 | 2,74 |
-| 5 | Șef serviciu, șef secție, șef filială șef corp control comercial I, redactor șef adjunct, președinte federație, șef centru | S | 5212 | 5791 | 2,08 | 2,32 |
+| 5 | Șef serviciu, șef secție, șef filială, șef corp control comercial I, redactor-șef adjunct, președinte federație, șef centru | S | 5212 | 6550 | 2,08 | 2,62 |
 | 6 | Șef birou, șef atelier, șef stație, șef sector, șef oficiu, șef laborator, șef fermă, șef bază experimentală, șef corp control comercial II, secretar general federație | S | 5110 | 5730 | 2,04 | 2,29 |
 | 7 | Președinte club | S | 4905 | 5417 | 1,96 | 2,17 |
 | 8 | Vicepreședinte club, șef complex sportiv, șef bază sportivă/secție sportivă | S | 4475 | 4905 | 1,79 | 1,96 |

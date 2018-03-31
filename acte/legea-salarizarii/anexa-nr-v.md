@@ -88,17 +88,17 @@ Capitolul II - Salarii de bază pentru personalul auxiliar de specialitate din c
 | 4 | Informatician șef | S |  | 8247 | 3,30 |
 | 5 | Prim-grefier, grefier șef secție, grefier-șef, grefier arhivar șef, grefier șef cabinet | M |  | 7546 | 3,02 |
 | 6 | Grefier șef serviciu | M |  | 7019 | 2,81 |
-| 7 | Grefier, grefier-statistician, grefier - documentarist, grefier- arhivar, grefier-registrator, specialist IT gradul I | S | Peste 20 ani | 5417 | 2,17 |
+| 7 | Grefier, grefier statistician, grefier documentarist, grefier arhivar, grefier registrator, specialist IT, specialist criminalist gradul I | S | Peste 20 ani | 5417 | 2,17 |
 |  |  | S | 15-20 ani | 5315 | 2,13 |
 |  |  | S | 10-15 ani | 5212 | 2,08 |
 |  |  | S | 5-10 ani | 5110 | 2,04 |
-|  |  | S | Baza 1-5 ani | 5008 | 2,00 |
-| 8 | Grefier, grefier-statistician, grefier-documentarist, grefier- arhivar, grefier-registrator, specialist IT gradul II | S | Peste 20 ani | 5315 | 2,13 |
+|  |  | S | Baza 6 luni-5 ani | 5008 | 2,00 |
+| 8 | Grefier, grefier statistician, grefier documentarist, grefier arhivar, grefier registrator, specialist IT, specialist criminalist gradul II | S | Peste 20 ani | 5315 | 2,13 |
 |  |  | S | 15-20 ani | 5212 | 2,08 |
 |  |  | S | 10-15 ani | 5110 | 2,04 |
 |  |  | S | 5-10 ani | 5008 | 2,00 |
 |  |  | S | Baza 6 luni - 5 ani | 4905 | 1,96 |
-| 9 | Grefier, grefier-statistician, grefier-documentarist, grefier - arhivar, grefier - registrator, specialist IT debutant | S | Baza 0-6 luni | 3950 | 1,58 |
+| 9 | Grefier, grefier statistician, grefier documentarist, grefier arhivar, grefier registrator, specialist IT, specialist criminalist debutant | S | Baza 0-6 luni | 3950 | 1,58 |
 | 10 | Grefier, grefier-statistician, grefier-documentarist, grefier - arhivar, grefier - registrator treapta I | M | Peste 20 ani | 5212 | 2,08 |
 |  |  | M | 15-20 ani | 5110 | 2,04 |
 |  |  | M | 10-15 ani | 5008 | 2,00 |
@@ -184,26 +184,26 @@ Capitolul V - Salarii de bază pentru personalul de specialitate criminalistică
 | 1 | Director Institutul Național de Expertize Criminalistice | S |  | 12459 | 4,98 |
 | 2 | Director adjunct Institutul Național de Expertize Criminalistice | S |  | 11933 | 4,77 |
 | 3 | Șef laborator interjudețean expertize criminalistice, șef sector | S |  | 11055 | 4,42 |
-| 4 | Expert criminalist, gradul I (10 ani vechime în specialitate) | S | Peste 20 ani | 7282 | 2,91 |
-|  |  | S | 15-20 ani | 6844 | 2,74 |
-|  |  | S | 10-15 ani | 6229 | 2,49 |
-|  |  | S | 5-10 ani | 5966 | 2,39 |
-|  |  | S | Baza 1-5 ani | 5791 | 2,32 |
-| 5 | Expert criminalist, gradul II (7 ani vechime în specialitate) | S | Peste 20 ani | 6844 | 2,74 |
-|  |  | S | 15-20 ani | 6229 | 2,49 |
-|  |  | S | 10-15 ani | 5966 | 2,39 |
-|  |  | S | 5-10 ani | 5791 | 2,32 |
-|  |  | S | Baza 1-5 ani | 5528 | 2,21 |
-| 6 | Expert criminalist, gradul III (4 ani vechime în specialitate) | S | Peste 20 ani | 6229 | 2,49 |
-|  |  | S | 15-20 ani | 5966 | 2,39 |
-|  |  | S | 10-15 ani | 5791 | 2,32 |
-|  |  | S | 5-10 ani | 5528 | 2,21 |
-|  |  | S | Baza 1-5 ani | 5008 | 2,00 |
-| 7 | Expert criminalist, gradul IV (1 an vechime în specialitate) | S | Peste 20 ani | 5791 | 2,32 |
-|  |  | S | 15-20 ani | 5528 | 2,21 |
-|  |  | S | 10-15 ani | 5417 | 2,17 |
-|  |  | S | 5-10 ani | 4905 | 1,96 |
-|  |  | S | Baza 1-5 ani | 4647 | 1,86 |
+| 4 | Expert criminalist, gradul I (10 ani vechime în specialitate) | S | Peste 20 ani | 8700 | 3,48 |
+|  |  | S | 15-20 ani | 8176 | 3,27 |
+|  |  | S | 10-15 ani | 7443 | 2,98 |
+|  |  | S | 5-10 ani | 7129 | 2,85 |
+|  |  | S | Baza 1-5 ani | 6920 | 2,77 |
+| 5 | Expert criminalist, gradul II (7 ani vechime în specialitate) | S | Peste 20 ani | 7761 | 3,10 |
+|  |  | S | 15-20 ani | 7065 | 2,83 |
+|  |  | S | 10-15 ani | 6767 | 2,71 |
+|  |  | S | 5-10 ani | 6568 | 2,63 |
+|  |  | S | Baza 1-5 ani | 6270 | 2,51 |
+| 6 | Expert criminalist, gradul III (4 ani vechime în specialitate) | S | Peste 20 ani | 7000 | 2,80 |
+|  |  | S | 15-20 ani | 6705 | 2,68 |
+|  |  | S | 10-15 ani | 6508 | 2,60 |
+|  |  | S | 5-10 ani | 6213 | 2,49 |
+|  |  | S | Baza 1-5 ani | 5629 | 2,25 |
+| 7 | Expert criminalist, gradul IV (1 an vechime în specialitate) | S | Peste 20 ani | 5975 | 2,39 |
+|  |  | S | 15-20 ani | 5704 | 2,28 |
+|  |  | S | 10-15 ani | 5590 | 2,24 |
+|  |  | S | 5-10 ani | 5063 | 2,03 |
+|  |  | S | Baza 1-5 ani | 4797 | 1,92 |
 | 8 | Asistent criminalist | S | Baza 0-1 ani | 3950 | 1,58 |
 | 9 | Tehnician criminalist | M | Peste 20 ani | 4561 | 1,82 |
 |  |  | M | 15-20 ani | 4388 | 1,76 |
@@ -614,6 +614,8 @@ Articolul 25
 (1) Președintele Curții Constituționale este egal în grad cu președintele Înaltei Curți de Casație și Justiție, iar judecătorii Curții Constituționale, cu vicepreședintele Înaltei Curți de Casație și Justiție, beneficiind de indemnizație egală cu a acestora la nivel maxim, necondiționată de vechimea în funcția de judecător sau procuror, precum și de celelalte drepturi.
 
 (2) Personalul Curții Constituționale este salarizat potrivit anexelor la prezenta lege în care se regăsesc aceste categorii de personal, în funcție de încadrare, cu respectarea prevederilor prezentei legi, beneficiind, în mod corespunzător, și de celelalte drepturi prevăzute de legislația în vigoare.
+
+(3) Funcția similară în plată pentru magistrații-asistenți, precum și pentru personalul auxiliar de specialitate din cadrul Curții Constituționale se determină potrivit art. 2 alin. (8) și art. 4 din Legea nr. 124/2000 privind structura personalului Curții Constituționale, prin raportare la funcțiile corespunzătoare de la Înalta Curte de Casație și Justiție sau Curtea Constituțională, după caz.
 
 Secțiunea a 9-a - Dispoziții finale
 

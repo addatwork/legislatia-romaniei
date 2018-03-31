@@ -23,11 +23,19 @@ Capitolul I - Unități sanitare, de asistență socială și de asistență med
 | 4 | Director financiar-contabil/ administrativ | S | 8310 | 8798 | 3,32 | 3,52 | 6762 | 7169 | 2,70 | 2,87 |  |  |  |  |
 | 5 | Director economic | S |  |  |  |  |  |  |  |  | 6762 | 7658 | 2,70 | 3,06 |
 | 6 | Director tehnic | S |  |  |  |  |  |  |  |  | 7169 | 8147 | 2,87 | 3,26 |
-| 7 | Director de îngrijiri | S, SSD | 6517 | 7006 | 2,61 | 2,80 | 5540 | 6110 | 2,22 | 2,44 |  |  |  |  |
+| 7 | Abrogat. |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 8 | Alți directori | S | 7658 | 8147 | 3,06 | 3,26 | 6762 | 7169 | 2,70 | 2,87 |  |  |  |  |
 | 9 | Asistent șef | S, SSD, PL |  |  |  |  |  |  |  |  | 5377 | 5784 | 2,15 | 2,31 |
 
-NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
+NOTĂ:
+
+1. Salariul de bază al managerului de spital cu peste 400 de paturi și al managerului general va fi cel puțin egal cu salariul de bază al directorului medical majorat cu 10%.
+
+2. Salariul de bază al managerului de spital cu până la 400 de paturi va fi cel puțin egal cu salariul de bază al directorului medical majorat cu 5%.
+
+3. Nivelul de salarizare al funcției de manager de spital cu până la 400 de paturi, gradul II, se utilizează și pentru funcția de director general al Institutului Național de Expertiză Medicală și Recuperare a Capacității de Muncă.
+
+4. Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
 1.2. Institutul Național de Hematologie Transfuzională „Prof. Dr. C.T. Nicolau“, Centrul de Transfuzie Sanguină al municipiului București, centre de transfuzie sanguină regionale și centre de transfuzie sanguină județene
 
@@ -41,7 +49,13 @@ NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de
 | 5 | Director resurse umane | S | 7495 | 8310 | 3,00 | 3,32 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 6 | Contabil șef | S |  |  |  |  | 7006 | 7495 | 2,80 | 3,00 | 6354 | 6762 | 2,54 | 2,70 | 5784 | 6354 | 2,31 | 2,54 |
 
-NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
+NOTĂ:
+
+1. Salariul de bază al directorului general din cadrul Institutului Național de Hematologie Transfuzională «Prof. Dr. C.T. Nicolau» nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 10%.
+
+2. Salariile de bază ale persoanelor care ocupă funcția de director în cadrul centrelor de transfuzie regionale și județene, respectiv al Centrului de Transfuzie Sanguină al Municipiului București, nu pot fi mai mici decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 5%.
+
+3. Salariile de bază prevăzute la gradul I și II cuprind sporul de vechime în muncă la nivel maxim.
 
 1.3. Alte funcții de conducere
 
@@ -77,10 +91,12 @@ NOTĂ:
 | --- | --- | --- |
 | 1 | Director program de rezidențiat medicină de urgență | 7,5 |
 | 2 | Director medical | 7,5 |
+| 2^1 | Director de îngrijiri | 7,5 |
 | 3 | Medic șef ambulatoriu de specialitate și altele similare | 5 |
-| 4 | Medic (farmacist, biolog, biochimist, chimist, psiholog) șef secție, șef laborator și altele similare | 5 |
+| 4 | Medic șef secție, șef laborator, coordonator și altele similare | 5 |
+| 4^1 | Farmacist (biolog, biochimist, chimist, psiholog) șef secție, șef laborator și altele similare | 7,5 |
 | 5 | Responsabil de formare în rezidențiat medicină de urgență | 7,5 |
-| 6 | Farmacist șef serviciu, șef secție, farmacist șef punct de lucru (oficină) | 7,5 |
+| 6 | Farmacist șef serviciu, farmacist șef punct de lucru (oficină) | 7,5 |
 | 7 | Asistent medical (tehnician sanitar, soră medicală, oficiant medical, moașă, laborant și altele similare) șef/asistent coordonator | 10 |
 | 8 | Chimist, biolog, farmacist, biochimist, asistent medical, cu gestiune | 5 |
 | 9 | Spălătoreasă cu gestiune | 2,5 |
@@ -369,7 +385,7 @@ c.1. Unități clinice
 | 1 | Infirmieră, agent DDD | M; G | 3550 | 1,42 |
 | 2 | Infirmieră, agent DDD; debutant | M; G | 3450 | 1,38 |
 | 3 | Brancardier, băieș, nămolar, spălătoreasă, îngrijitoare |  | 2950 | 1,18 |
-| 4 | Bucătar |  | 2950 | 1,18 |
+| 4 | Abrogat. |  |  |  |
 | 5 | Șofer autosanitară II *7) | M | 3850 | 1,54 |
 | 6 | Șofer autosanitară III *7) | M; G | 3750 | 1,50 |
 
@@ -382,7 +398,7 @@ c.2. Anatomia patologică și medicina legală
 
 c.3. Servicii de ambulanță, compartimente de primire urgențe UPU-SMURD, UPU, CPU, secții/compartimente cu paturi de ATI/TI, unitate de transport neonatală
 
-| Nr. crt. | Funcția | Nivelul studiilor | Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU, CPU |  |
+| Nr. crt. | Funcția | Nivelul studiilor | Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU, CPU, secții/compartimente cu paturi de ATI/TI, unitate de transport neonatală |  |
 | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | 1 | Infirmieră, agent DDD | M; G | 3610 | 1,44 |
@@ -400,13 +416,13 @@ c.4. Unități sanitare, cu excepția celor cuprinse în unități clinice, și 
 | 1 | Infirmieră, agent DDD | M; G | 3550 | 1,42 |
 | 2 | Infirmieră, agent DDD; debutant | M; G | 3450 | 1,38 |
 | 3 | Brancardier, băieș, nămolar, spălătoreasă, îngrijitoare |  | 2950 | 1,18 |
-| 4 | Bucătar |  | 2950 | 1,18 |
+| 4 | Abrogat. |  |  |  |
 | 5 | Șofer autosanitară II *7) | M | 3850 | 1,54 |
 | 6 | Șofer autosanitară III *7) | M; G | 3750 | 1,50 |
 
-*1) Se poate utiliza numai în unități sanitare umane.
+Nota *1) Se poate utiliza numai în unități sanitare umane.
 
-*2) Se aplică și funcțiilor de asistent farmacie, asistent social și educator-puericultor, instructor de energo-terapie, tehnician dentar și tehnician sanitar din profilurile: utilaje medicale, optician, protezare ortopedică și protezare auditivă care au studii de acest nivel.
+*2) Se aplică și funcțiilor de asistent farmacie, asistent social și educator-puericultor, instructor de ergoterapie, tehnician dentar și tehnician sanitar din profilurile: utilaje medicale, optician, protezare ortopedică și protezare auditivă care au studii de acest nivel.
 
 *3) Se aplică și funcțiilor de tehnician sanitar din profilurile: utilaje medicale, optician, protezare ortopedică și protezare auditivă.
 
@@ -422,7 +438,7 @@ NOTĂ:
 
 1. Nivelul de salarizare prevăzut pentru unități clinice se aplică și personalului de specialitate din direcțiile de sănătate publică.
 
-2. Nivelul de salarizare prevăzut pentru unități clinice se poate aplica și personalului de cercetare cu studii superioare din unitățile clinice, din institutele și centrele medicale, care este confirmat în gradele profesionale de la lit. a.1. nr. crt. 1-13,16 și 17,19-21 și lit. b.l. nr. crt. 1, 2, 5,11.
+2. Nivelul de salarizare prevăzut pentru unități clinice se poate aplica și personalului de cercetare cu studii superioare din unitățile clinice, din institutele și centrele medicale, care este confirmat în gradele profesionale de la lit. a.1 nr. crt. 1-13, 16 și 17, 19-21 și lit. b.1 nr. crt. 1, 2, 5, 11.
 
 3. Nivelul de studii (M) cu diplomă de bacalaureat sau certificat de absolvire pentru funcțiile de ambulanțier și șofer autosanitară I și II se utilizează numai pentru încadrarea și promovarea acestor funcții la serviciile de ambulanță și se aplică ulterior intrării în vigoare a prezentei legi.
 
@@ -430,24 +446,26 @@ NOTĂ:
 
 5. Salarizarea prevăzută pentru funcția de infirmier se utilizează și pentru muncitorii care asigură supravegherea bolnavilor psihici periculoși din unitățile, secțiile sau compartimentele de psihiatrie.
 
+5^1. Persoanele care ocupă funcția de psiholog în unitățile sanitare, unitățile de asistență medico-socială și unitățile de asistență socială și care dețin specializarea psihologie clinică beneficiază de majorarea salariului de bază cu 10%.
+
 6. Salariile de bază prevăzute la pct. 2 sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
-3. Unități de asistență socială/servicii sociale cu sau fără cazare
+3. Instituții și unități de asistență socială/servicii sociale cu sau fără cazare
 
 3.1. Salarii de bază pentru funcții de conducere
 
-| Nr. crt. | Funcția | Nivelul potrivit studiilor | Salariile de bază -lei- Anul 2022 Grad I | Salariile de bază -lei- Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
+| Nr. crt. | Funcția | Nivelul studiilor | Salariile de bază -lei- Anul 2022 Grad I | Salariile de bază -lei- Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | a) Unități de asistență socială/centre cu personalitate juridică |  |  |  |  |  |
+|  | a) Instituții și unități de asistență socială/centre cu personalitate juridică |  |  |  |  |  |
 | 1 | Director | S | 5791 | 7282 | 2,32 | 2,91 |
-| 2 | Contabil-șef | S | 5417 | 6580 | 2,17 | 2,63 |
+| 2 | Contabil-șef | S | 5417 | 6750 | 2,17 | 2,70 |
 |  | b) Unități de asistență socială/centre fără personalitate juridică |  |  |  |  |  |
-| 3 | Șef centru | S | 5315 | 5966 | 2,13 | 2,39 |
+| 3 | Șef centru | S | 5315 | 6750 | 2,13 | 2,70 |
 | 4 | Coordonator personal de specialitate | S; SSD; PL | 4905 | 5417 | 1,96 | 2,17 |
 
 NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
-3.2. Salarii de bază pentru personalul de specialitate din unitățile de asistență socială/centre cu sau fără personalitate juridică
+3.2. Salarii de bază pentru personalul de specialitate din instituțiile și unitățile de asistență socială/centre cu sau fără personalitate juridică
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- |
@@ -501,7 +519,7 @@ NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de
 
 *1) Se aplică și funcțiilor de asistent de fiziokinetoterapie, asistent medico-social, asistent medical generalist, tehnician de audiologie și protezare auditivă, asistent medical de geriatrie, gerontologie și asistență socială pentru vârstnici, asistent medical de igienă și sănătate publică, fiziokinetoterapeut, nutriționist și dietetician, lucrător social, interpret în limbajul mimico-gestual și al limbajului specific persoanelor cu surdocecitate, mediator social.
 
-3.3. Salarii de bază pentru personalul de îngrijire și asistență pentru unități de asistență socială/centre cu sau fără personalitate juridică
+3.3. Salarii de bază pentru personalul de îngrijire și asistență din instituțiile și unitățile de asistență socială/centre cu sau fără personalitate juridică
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- |
@@ -550,7 +568,7 @@ Articolul 5
 
 (1) În situația în care medicul de gardă la domiciliu este solicitat pentru a acorda asistență medicală de urgență la nivelul unității sanitare publice și nu poate fi contactat sau nu răspunde solicitării, acesta va fi sancționat prin diminuarea salariului de bază individual cu un procent între 5-10% pe o perioadă de 3 luni, în condițiile legii.
 
-(2) Gărzile efectuate de medici în afara programului normal de lucru de la funcția de bază până la limita a 48 de ore pe săptămână reprezintă gărzi obligatorii și se salarizează potrivit art. 3.
+(2) Gărzile efectuate de medici pentru completarea normei legale de muncă și a programului normal de lucru de la funcția de bază, stabilite prin regulamente specifice, reprezintă gărzi obligatorii.
 
 (3) Pentru gărzile efectuate peste durata prevăzută la alin. (2) în vederea asigurării continuității asistenței medicale medicii vor încheia cu unitatea sanitară publică un contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă și vor beneficia numai de drepturile aferente activității prestate în linia de gardă.
 

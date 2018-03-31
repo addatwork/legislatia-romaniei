@@ -20,6 +20,10 @@ e) orice alte drepturi în bani și/sau în natură, dacă este cazul, precum ș
 
 f) orice informații cu privire la posibile limitări ale venitului salarial, precum și baza legală a acestora.
 
+(1^1) Autoritățile și instituțiile publice care au calitatea de angajatori pentru categoriile de personal enumerate la art. 2 alin. (1) și (3) vor transmite Ministerului Muncii și Justiției Sociale datele prevăzute la alin. (1) lit. a)-f) în format electronic, în perioada 1-30 octombrie a fiecărui an.
+
+(1^2) Metodologia de transmitere a datelor potrivit alin. (1^1) se aprobă prin ordin al ministrului muncii și justiției sociale.
+
 (2) Nerespectarea prevederilor alin. (1) atrage răspunderea contravențională a conducătorului autorității sau instituției publice în cauză și se sancționează cu amendă între 5.000 și 10.000 lei.
 
 (3) Inspecția Muncii are competența de a constata și sancționa contravenția prevăzută la alin. (2).

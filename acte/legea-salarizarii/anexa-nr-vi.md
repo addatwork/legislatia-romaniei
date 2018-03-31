@@ -257,11 +257,11 @@ Articolul 14
 
 (1) Pentru munca cu grad ridicat de risc sau, după caz, în condiții de pericol deosebit, desfășurată în exercitarea atribuțiilor funcționale, stabilite potrivit domeniilor de responsabilitate ale unității, personalul militar, polițiștii, funcționarii publici cu statut special din sistemul administrației penitenciare și personalul civil care execută, conduc, coordonează sau contribuie la realizarea misiunilor de operații speciale, misiunilor și/sau activităților deosebite ori de specialitate, misiunilor operative de protecție a demnitarilor, a acțiunilor de gardare, protecție și control antiterorist, supraveghere operativă, a procedurilor speciale și activităților de pază, supraveghere, escortare, reeducare, integrare și asistență medicală și psihologică pentru persoanele arestate preventiv sau condamnate cu pedepse privative de libertate ori care au solicitat sau au dobândit o formă de protecție în România, culegere, prelucrare, centralizare, verificare și valorificare a informațiilor sau datelor/situațiilor/documentelor/ actelor, investigații, acțiuni și intervenție, efectuarea actelor de cercetare penală specială, beneficiază de o compensație de risc/pericol deosebit de până la 30% calculată la solda de funcție/salariul de funcție/salariul de bază.
 
-(2) Compensația prevăzută la alin. (1) se acordă și personalului din structurile din domeniile informații pentru apărare, cercetare sau operații speciale ale Ministerului Apărării Naționale.
+(2) Compensația prevăzută la alin. (1) se acordă și personalului din structurile din domeniile informații pentru apărare, cercetare sau operații speciale ale Ministerului Apărării Naționale, precum și celui din structurile din domeniul informații pentru realizarea securității naționale din Ministerul Afacerilor Interne.
 
-(3) Personalul militar, polițiștii, funcționarii publici cu statut special din sistemul administrației penitenciare și personalul civil care desfășoară activități privind prevenirea și combaterea corupției în rândul personalului propriu beneficiază de o compensație de 30% din solda de funcție/salariul de funcție/salariul de bază.
+(3) Personalul militar, polițiștii, funcționarii publici cu statut special din sistemul administrației penitenciare și personalul civil care desfășoară activități privind prevenirea și combaterea corupției în rândul personalului propriu beneficiază de majorarea soldei de funcție/salariului de funcție/salariului de bază cu 12,5%.
 
-(4) Prevederile alin. (3) nu se aplică personalului militar, polițiștilor, funcționarilor publici cu statut special din sistemul administrației penitenciare și personalului civil care beneficiază de compensația prevăzută la alin. (1).
+(4) Abrogat.
 
 (5) Unitățile, categoriile de personal, condițiile, criteriile și mărimea compensației se stabilesc prin ordin al ordonatorului principal de credite.
 
@@ -357,7 +357,9 @@ Polițiștii și funcționarii publici cu statut special din sistemul administra
 
 Articolul 26
 
-De indemnizația prevăzută la art. 25 beneficiază și membrii grupelor de intervenție, precum și cei care sunt desemnați să-și desfășoare activitatea în cadrul grupelor de intervenție la unitățile unde funcțiile prevăzute în statele de organizare nu sunt încadrate.
+(1) De indemnizația prevăzută la art. 25 beneficiază și membrii grupelor de intervenție, precum și cei care sunt desemnați să își desfășoare activitatea în cadrul grupelor de intervenție la unitățile unde funcțiile prevăzute în statele de organizare nu sunt încadrate.
+
+(2) În cazul misiunilor de asigurare și restabilire a ordinii publice, precum și de combatere a infracționalității în zona de responsabilitate teritorială, membrii grupelor de intervenție, precum și cei care sunt desemnați să își desfășoare activitatea în cadrul grupelor de intervenție la unitățile unde funcțiile prevăzute în statele de organizare nu sunt încadrate beneficiază de o indemnizație de 10% din solda de funcție.
 
 Articolul 27
 
@@ -762,7 +764,7 @@ Secțiunea a 8-a - Salarizarea personalului militar, a polițiștilor și a func
 
 Articolul 65
 
-(1) Personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare, detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională sau în regii autonome ori în companii naționale aflate în subordinea/coordonarea acestora beneficiază de următoarele drepturi salariale:
+(1) Personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare, detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin sau în regii autonome ori în companii naționale aflate în subordinea/coordonarea acestora beneficiază de următoarele drepturi salariale:
 
 a) salariul de bază al funcției îndeplinite, indemnizații, premii, sporuri, precum și alte drepturi de natură salarială care se acordă personalului civil din entitățile unde își desfășoară activitatea, potrivit reglementărilor care se aplică în entitățile respective;
 
@@ -772,9 +774,9 @@ b) solda de grad/salariul gradului profesional deținut.
 
 (3) Drepturile prevăzute la alin. (1) lit. b) se plătesc de către instituțiile publice de apărare, ordine publică și securitate națională de unde personalul a fost detașat.
 
-(4) În situația în care drepturile salariale lunare prevăzute la alin. (1) sunt mai mici decât cele ce li s-ar cuveni ca militari, polițiști sau funcționari publici cu statut special din sistemul administrației penitenciare încadrați în instituțiile publice de apărare, ordine publică și securitate națională, pe funcții stabilite potrivit alin. (5), cei în cauză pot opta pentru soldele lunare, respectiv salariile lunare, corespunzătoare acestor funcții. În acest caz, diferența până la nivelul soldelor lunare, respectiv salariilor lunare cuvenite în calitate de personal militar, polițist sau funcționar public cu statut special din sistemul administrației penitenciare se acordă de către instituțiile publice de apărare, ordine publică și securitate națională de unde personalul a fost detașat.
+(4) În situația în care drepturile salariale lunare prevăzute la alin. (1) sunt mai mici decât cele ce li s-ar cuveni ca militari, polițiști sau funcționari publici cu statut special din sistemul administrației penitenciare încadrați în instituțiile publice de apărare, ordine publică și securitate națională, din care provin, pe funcții stabilite potrivit alin. (5), cei în cauză pot opta pentru soldele lunare, respectiv salariile lunare, corespunzătoare acestor funcții. În acest caz, diferența până la nivelul soldelor lunare, respectiv salariilor lunare cuvenite în calitate de personal militar, polițist sau funcționar public cu statut special din sistemul administrației penitenciare se acordă de către instituțiile publice de apărare, ordine publică și securitate națională de unde personalul a fost detașat.
 
-(5) Pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională se prevăd funcții în statele de organizare „Anexa M“, în condițiile reglementărilor în vigoare. Pentru alte cazuri în care personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare sunt detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională, asimilarea funcțiilor îndeplinite, precum și a soldelor de funcție/salariilor de funcție se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Justiției Sociale.
+(5) Pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin se prevăd funcții în statele de organizare „Anexa M“, în condițiile reglementărilor în vigoare. Pentru alte cazuri în care personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare sunt detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin, asimilarea funcțiilor îndeplinite, precum și a soldelor de funcție/salariilor de funcție se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Justiției Sociale.
 
 (6) Soldele de funcție/salariile de funcție pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare cărora le încetează detașarea și care sunt puși la dispoziție pentru încadrare ori trecere în rezervă/retragere/încetare a raporturilor de serviciu sunt cele corespunzătoare gradului militar/gradului profesional stabilit conform alin. (5).
 
@@ -786,7 +788,7 @@ Compensația se plătește de către entitățile unde personalul detașat își
 
 Articolul 66
 
-(1) Personalul detașat între instituțiile publice de apărare, ordine publică și securitate națională este salarizat în conformitate cu reglementările aplicabile categoriei de personal din care face parte, potrivit funcției îndeplinite în instituția unde acesta este detașat.
+(1) Personalul detașat între instituțiile publice de apărare, ordine publică și securitate națională, cu excepția celui încadrat pe funcțiile prevăzute în statele de organizare „Anexa M“, este salarizat în conformitate cu reglementările aplicabile categoriei de personal din care face parte, potrivit funcției îndeplinite în instituția unde acesta este detașat.
 
 (2) Drepturile salariale pentru personalul prevăzut la alin. (1) se plătesc de către instituțiile unde acesta este detașat.
 
@@ -1004,4 +1006,4 @@ Articolul 92
 
 Articolul 93
 
-Drepturile specifice prevăzute la art. 32, 33, 34 și art. 45 alin. (2)-(5) din prezenta anexă nu se iau în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzută la art. 25 alin. (2) din prezenta lege.
+Drepturile specifice prevăzute la art. 20, 32, 33, 34 și art. 45 alin. (2)-(5) din prezenta anexă nu se iau în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzute la art. 25 alin. (2) din prezenta lege.

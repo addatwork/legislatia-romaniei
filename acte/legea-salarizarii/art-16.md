@@ -34,6 +34,8 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (10^4) Conducătorul instituției/autorității publice care încadrează personal cu contract individual de muncă pe perioadă determinată, pe posturi în afara organigramei, asigură respectarea condițiilor legale privind numărul maxim de ore lucrate și cumulul de funcții.
 
-(10^5) Condițiile de înființare a posturilor în afara organigramei potrivit alin. (10), procedura de recrutare și selecție a persoanelor care își desfășoară activitatea în cadrul proiectelor finanțate din fonduri europene nerambursabile și criteriile pe baza cărora se stabilește procentul de majorare salarială se realizează pe baza unui regulament-cadru elaborat de Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene care se aprobă prin hotărâre a Guvernului.
+(10^5) Condițiile de înființare a posturilor în afara organigramei potrivit alin. (10) și criteriile pe baza cărora se stabilește procentul de majorare salarială pentru persoanele care își desfășoară activitatea în cadrul proiectelor finanțate din fonduri europene nerambursabile se realizează pe baza unui regulament-cadru elaborat de Ministerul Dezvoltării Regionale și Administrației Publice și Ministerului Fondurilor Europene, care se aprobă prin hotărâre a Guvernului.
+
+(10^6) Pentru personalul încadrat cu contract individual de muncă pe durată determinată potrivit alin. (10), ocuparea posturilor se face în baza unei proceduri interne de recrutare și selecție, aprobată prin decizie a ordonatorului principal de credite, care să respecte cel puțin principiile transparenței, tratamentului egal și nediscriminării și utilizării eficiente a fondurilor publice.
 
 (11) Conducătorul instituției/autorității publice are obligația de a asigura respectarea condițiilor și limitelor stabilite prin prevederile prezentei legi la nivelul tuturor echipelor de proiecte organizate în cadrul instituției/autorității publice pe care o conduce.
