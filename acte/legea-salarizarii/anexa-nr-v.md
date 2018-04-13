@@ -123,7 +123,9 @@ NOTĂ:
 
 2. Salariile de bază prevăzute la pozițiile 1-6 cuprind sporul de vechime în muncă la nivel maxim.
 
-3. PENTRU FUNCȚIILE DE LA POZIȚIILE 7-14 SUNT PREVĂZUTE SALARIILE DE BAZĂ LA GRADAȚIA 0. SALARIILE DE BAZĂ PENTRU GRADAȚIILE 1-5 SE DETERMINĂ PRIN MAJORAREA SALARIILOR DE BAZĂ PENTRU GRADAȚIA 0 POTRIVIT PREVEDERILOR ART. 10 DIN PREZENTA LEGE.
+3. Pentru funcțiile de la pozițiile 7-14 sunt prevăzute salariile de bază la gradația 0.
+
+Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
 Capitolul III - Salarii de bază pentru personalul conex din cadrul instanțelor judecătorești și parchetelor
 

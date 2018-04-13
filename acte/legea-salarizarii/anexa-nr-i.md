@@ -24,6 +24,8 @@ A. Salarii de bază pentru funcțiile din învățământ
 | 6. | Director de departament*) | S | 10423 | 14037 | 4,17 | 5,62 |
 | 7. | Director general adjunct administrativ al universității/Director | S | 8493 | 10880 | 3,40 | 4,35 |
 
+*) Salariile de bază pot cuprinde și salariul de bază aferent unei norme didactice.
+
 NOTĂ: *) Salariile de bază pot cuprinde și salariul de bază aferent unei norme didactice.
 
 NOTĂ:

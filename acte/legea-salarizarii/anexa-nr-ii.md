@@ -420,7 +420,7 @@ c.4. Unități sanitare, cu excepția celor cuprinse în unități clinice, și 
 | 5 | Șofer autosanitară II *7) | M | 3850 | 1,54 |
 | 6 | Șofer autosanitară III *7) | M; G | 3750 | 1,50 |
 
-Nota *1) Se poate utiliza numai în unități sanitare umane.
+*1) Se poate utiliza numai în unități sanitare umane.
 
 *2) Se aplică și funcțiilor de asistent farmacie, asistent social și educator-puericultor, instructor de ergoterapie, tehnician dentar și tehnician sanitar din profilurile: utilaje medicale, optician, protezare ortopedică și protezare auditivă care au studii de acest nivel.
 
