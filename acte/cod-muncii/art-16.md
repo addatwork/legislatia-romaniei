@@ -6,9 +6,9 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 16
 
-(1) Contractul individual de muncă se încheie în baza consimțământului părților, în formă scrisă, în limba română, anterior începerii activității de către salariat. Obligația de încheiere a contractului individual de muncă în formă scrisă revine angajatorului.
+(1) Contractul individual de muncă se încheie în baza consimțământului părților, în formă scrisă, în limba română, cel târziu în ziua anterioară începerii activității de către salariat. Obligația de încheiere a contractului individual de muncă în formă scrisă revine angajatorului.
 
-(2) Anterior începerii activității, contractul individual de muncă se înregistrează în registrul general de evidență a salariaților, care se transmite inspectoratului teritorial de muncă.
+(2) Anterior începerii activității, contractul individual de muncă se înregistrează în registrul general de evidență a salariaților, care se transmite inspectoratului teritorial de muncă cel târziu în ziua anterioară începerii activității.
 
 (3) Angajatorul este obligat ca, anterior începerii activității, să înmâneze salariatului un exemplar din contractul individual de muncă.
 
