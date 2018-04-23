@@ -75,3 +75,5 @@ a) identificarea imobilului în planul cadastral, în scopul de a certifica fapt
 b) actul care atestă dreptul de proprietate;
 
 c) certificatul prin care se atestă că imobilul este înregistrat în evidențele fiscale sau, după caz, în registrul agricol, eliberat de primarul unității administrativ-teritoriale unde este amplasat acest imobil.
+
+(16) Prin excepție de la prevederile alin. (15), în situația în care au fost emise procese-verbale de punere în posesie, conform prevederilor Legii fondului funciar nr. 18/1991, republicată, cu modificările și completările ulterioare, dreptul de proprietate se va înscrie provizoriu în favoarea persoanelor îndreptățite. Înscrierea provizorie se face în baza procesului-verbal de punere în posesie și a hotărârii comisiei județene de fond funciar privind validarea dreptului de proprietate, emise în condițiile legii, iar intabularea dreptului de proprietate urmează a se efectua ulterior în condițiile legii.

@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul I"]
 
 # Articolul 41
 
-(1) Prima înregistrare a imobilelor în sistemul integrat de cadastru și carte funciară se poate realiza și în baza certificatului de moștenitor sau a actului de partaj voluntar încheiat în formă autentică, a partajului judiciar și a documentației cadastrale.
+(1) Prima înregistrare a imobilelor în sistemul integrat de cadastru și carte funciară se poate realiza și în baza certificatului de moștenitor, indiferent de data deschiderii succesiunii, a actului de partaj voluntar încheiat în formă autentică sau a actului de partaj judiciar, indiferent de data acestora, precum și a documentației cadastrale.
 
 (2) Conținutul documentației cadastrale se stabilește prin regulament aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
 
@@ -26,11 +26,15 @@ d) ulterior notării posesiei în cartea funciară conform lit. c), posesorul po
 
 (4) Directorul general al Agenției Naționale va putea emite instrucțiuni în vederea stabilirii procedurii administrative de înscriere în cartea funciară a suprafeței măsurate.
 
-(5) În cazul imobilelor proprietate publică a statului și a unităților administrativ-teritoriale, intabularea se realizează în baza actelor de proprietate, iar în lipsa acestora, a copiei extrasului de pe inventarul centralizat al bunurilor respective atestat de Guvern în condițiile legii, însoțite de un înscris, emis de către conducătorul instituției publice centrale sau locale care solicită înscrierea, în calitate de titular al dreptului real corespunzător proprietății publice, care confirmă identitatea dintre imobilul din documentația cadastrală și cel evidențiat în inventarul centralizat.
+(5) În cazul imobilelor proprietate publică a statului sau a unităților administrativ-teritoriale, intabularea se realizează în baza actelor de proprietate, iar în lipsa acestora, a copiei extrasului de pe inventarul centralizat al bunurilor respective, atestat prin hotărâre a Guvernului, însoțită de un înscris emis de către conducătorul instituției publice centrale sau locale, care are obligația întocmirii și modificării inventarului centralizat, prin care se confirmă identitatea dintre imobilul din documentația cadastrală și cel evidențiat în inventarul centralizat. Pentru imobilele a căror apartenență la domeniul public al statului sau al unităților administrativ-teritoriale este stabilită prin acte normative, intabularea se va efectua în baza hotărârilor Guvernului, hotărârilor consiliului local, județean sau al municipiului București de însușire a inventarelor cu privire la aceste bunuri imobile, însoțite de un înscris emis de către conducătorul instituției publice centrale sau locale, prin care se confirmă identitatea dintre imobilul din documentația cadastrală și cel a cărui intabulare se solicită, cu respectarea prevederilor legale în vigoare.
+
+(5^1) În cazul imobilelor proprietate publică a statului sau a unităților administrativ-teritoriale care nu întrunesc condițiile pentru intabulare prevăzute la alin. (5), se poate dispune înscrierea provizorie a dreptului de proprietate în baza actelor administrative emise cu privire la imobil, în condițiile legii.
+
+(5^2) În cazul imobilelor proprietate privată a statului sau a unităților administrativ-teritoriale, intabularea se realizează în baza actelor de proprietate, iar în lipsa acestora, se poate dispune înscrierea provizorie a dreptului de proprietate în baza actelor administrative emise cu privire la imobil, în condițiile legii.
 
 (6) La încheierea contractelor de concesiune sau închiriere a imobilelor aflate în proprietatea publică a statului și a unităților administrativ-teritoriale este obligatoriu să se atașeze extrasul de carte funciară pentru informare și extrasul de plan cadastral al imobilului ce face obiectul contractului.
 
-(7) În cazul imobilelor proprietate publică și privată a statului sau a unităților administrativ-teritoriale, în lipsa actelor de proprietate sau a extraselor de pe inventarul bunurilor respective, se poate dispune înscrierea provizorie în baza actelor administrative sau normative emise cu privire la imobil.
+(7) Abrogat.
 
 (8) În cazul proprietății private, în lipsa actelor de proprietate asupra terenurilor, la cererea persoanelor interesate, se va putea nota posesia în baza documentelor prevăzute la art. 13 alin. (8) lit. c)-f) și a unei documentații cadastrale.
 

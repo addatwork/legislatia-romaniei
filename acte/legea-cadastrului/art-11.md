@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 11
 
-(1) Unitățile administrativ-teritoriale și/sau, după caz, sectoarele cadastrale în care se vor derula lucrări de înregistrare sistematică se aduc la cunoștința publică, prin ordin al directorului general al Agenției Naționale, publicat în Monitorul Oficial al României, Partea I, în scopul informării autorităților și instituțiilor publice centrale și locale, precum și a persoanelor fizice și juridice care dețin drepturi referitoare la imobile, cu privire la obligația de a furniza date și informații privitoare la imobile, necesare derulării procesului de înregistrare sistematică, precum și la obligația tuturor deținătorilor de imobile de a verifica corectitudinea acestor informații.
+(1) Abrogat.
 
 (2) Specificațiile tehnice de realizare a lucrărilor sistematice de cadastru în vederea înscrierii imobilelor în cartea funciară se aprobă prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I, și cuprinde, în principal, următoarele etape:
 
@@ -40,7 +40,7 @@ n) închiderea lucrărilor sistematice de cadastru în vederea înscrierii în c
 
 o) deschiderea noilor cărți funciare;
 
-p) închiderea vechilor evidențe, prin ordin al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I;
+p) Abrogată.
 
 q) punerea la dispoziția persoanelor interesate conform înscrierilor din cartea funciară a extraselor de carte funciară pentru informare, emise fără a fi semnate de oficiul teritorial, acestea fiind generate automat de sistemul informatic integrat de cadastru și carte funciară, precum și a extrasului din noul plan cadastral, prin intermediul unității administrativ-teritoriale pentru documentele în format analog, sau prin accesarea serviciului destinat acestei operațiuni de pe pagina de internet special creată în acest sens a Agenției Naționale;
 
