@@ -76,6 +76,8 @@ cale: ["Capitolul I"]
 
 29. semiremorcă - remorca a cărei masă totală maximă autorizată este preluată în parte de către un autovehicul sau de către un tractor agricol sau forestier;
 
+29^1. suspendarea înmatriculării - operațiune administrativă care constă în interzicerea temporară a dreptului de a pune în circulație și a utiliza un vehicul pe drumul public;
+
 30. tractor agricol sau forestier - orice vehicul cu motor, care circulă pe roți sau pe șenile, având cel puțin două axe, a cărui principală funcție constă în puterea sa de tracțiune, conceput în special pentru a trage, a împinge, a transporta ori a acționa anumite echipamente, utilaje sau remorci utilizate în exploatarea agricolă ori forestieră și a cărui utilizare pentru transportul pe drum al persoanelor sau al mărfurilor ori pentru tractarea, pe drum, a vehiculelor utilizate pentru transportul persoanelor sau al mărfurilor nu este decât o funcție secundară. Sunt asimilate tractorului agricol sau forestier vehiculele destinate efectuării de servicii ori lucrări, denumite mașini autopropulsate;
 
 31. Abrogat.
