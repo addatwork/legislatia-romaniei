@@ -25,7 +25,7 @@ Capitolul I - Unități sanitare, de asistență socială și de asistență med
 | 6 | Director tehnic | S |  |  |  |  |  |  |  |  | 7169 | 8147 | 2,87 | 3,26 |
 | 7 | Abrogat. |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 8 | Alți directori | S | 7658 | 8147 | 3,06 | 3,26 | 6762 | 7169 | 2,70 | 2,87 |  |  |  |  |
-| 9 | Asistent șef | S, SSD, PL |  |  |  |  |  |  |  |  | 5377 | 5784 | 2,15 | 2,31 |
+| 9 | Abrogat |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 NOTĂ:
 
@@ -91,21 +91,28 @@ NOTĂ:
 | --- | --- | --- |
 | 1 | Director program de rezidențiat medicină de urgență | 7,5 |
 | 2 | Director medical | 7,5 |
-| 2^1 | Director de îngrijiri | 7,5 |
-| 3 | Medic șef ambulatoriu de specialitate și altele similare | 5 |
-| 4 | Medic șef secție, șef laborator, coordonator și altele similare | 5 |
-| 4^1 | Farmacist (biolog, biochimist, chimist, psiholog) șef secție, șef laborator și altele similare | 7,5 |
-| 5 | Responsabil de formare în rezidențiat medicină de urgență | 7,5 |
-| 6 | Farmacist șef serviciu, farmacist șef punct de lucru (oficină) | 7,5 |
-| 7 | Asistent medical (tehnician sanitar, soră medicală, oficiant medical, moașă, laborant și altele similare) șef/asistent coordonator | 10 |
-| 8 | Chimist, biolog, farmacist, biochimist, asistent medical, cu gestiune | 5 |
-| 9 | Spălătoreasă cu gestiune | 2,5 |
-| 10 | Șef echipă | 2,5 |
-| 11 | Personal care desfășoară control în sănătate publică - direcția de sănătate publică | 7,5 |
-| 12 | Medie coordonator substație sector municipiul București/ substație serviciul de ambulanță | 7,5 |
-| 13 | Asistent medical coordonator substație sector municipiul București /substație serviciul de ambulanță | 10 |
-| 14 | Ambulanțier cu atribuții de avizare tehnică substație sector municipiul București/ substație serviciul de ambulanță | 10 |
-| 15 | Asistent medical responsabil pe tură cu stocul 3 de medicamente | 10 |
+| 3 | Director de îngrijiri^1) | 25 |
+| 4 | Asistent șef serviciu de ambulanță^2) | 20 |
+| 5 | Medic șef ambulatoriu de specialitate și altele similare | 5 |
+| 6 | Medic șef secție, șef laborator, coordonator și altele similare | 5 |
+| 7 | Farmacist (biolog, biochimist, chimist, psiholog) șef secție, șef laborator și altele similare | 7,5 |
+| 8 | Responsabil de formare în rezidențiat medicină de urgență | 7,5 |
+| 9 | Farmacist șef serviciu, farmacist șef punct de lucru (oficină) | 7,5 |
+| 10 | Asistent medical (tehnician sanitar, soră medicală, oficiant medical, moașă, laborant și altele similare) șef/asistent coordonator^3) | 15 |
+| 11 | Chimist, biolog, farmacist, biochimist, asistent medical, cu gestiune | 5 |
+| 12 | Spălătoreasă cu gestiune | 2,5 |
+| 13 | Șef echipă | 2,5 |
+| 14 | Personal care desfășoară control în sănătate publică - direcția de sănătate publică | 7,5 |
+| 15 | Medic coordonator substație sector municipiul București/substație serviciul de ambulanță | 7,5 |
+| 16 | Asistent medical coordonator substație sector municipiul București/substație serviciul de ambulanță | 10 |
+| 17 | Ambulanțier cu atribuții de avizare tehnică substație sector municipiul București/substație serviciul de ambulanță | 10 |
+| 18 | Asistent medical responsabil pe tură cu stocul 3 de medicamente | 10 |
+
+^1) Procentul de 25% se aplică asupra salariului de bază aferent funcției de asistent medical șef/asistent coordonator.
+
+^2) Procentul de 20% se aplică asupra salariului de bază aferent funcției de asistent medical principal cu studii superioare care cuprinde sporul de vechime în muncă la nivel maxim.
+
+^3) Procentul de 15% se aplică asupra salariului de bază aferent funcției de asistent medical principal cu studii superioare care cuprinde sporul de vechime în muncă la nivel maxim.
 
 1.5. Membrii comisiilor de avizare medico-legală, ai comisiilor de expertiză și recuperare a capacității de muncă și ai comisiilor medicale, pentru activități prestate în afara obligațiilor funcției de bază, beneficiază, în cursul unei luni, de indemnizații de cel mult 10% din salariul de bază al funcției de execuție îndeplinite, care nu fac parte din salariul de bază.
 

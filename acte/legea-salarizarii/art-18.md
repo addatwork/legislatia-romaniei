@@ -17,3 +17,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 (5) Pentru personalul din sistemul sanitar care a beneficiat în anul 2017 de tichete de masă, indemnizația de hrană se acordă începând cu 1 ianuarie 2018, în cuantumul lunar stabilit la alin. (1).
 
 (6) Indemnizația de hrană acordată potrivit alin. (5) nu va fi inclusă în anul 2018 la stabilirea limitei de sporuri prevăzută la art. 25 alin. (2).
+
+(7) Începând cu luna mai 2018 și până la data de 30 noiembrie 2018, personalul din învățământul superior de stat poate beneficia de indemnizația de hrană, în cuantumul lunar stabilit la alin. (1), care se acordă în exclusivitate din venituri proprii ale universităților de stat.
+
+(8) Indemnizația de hrană acordată potrivit alin. (7) nu va fi inclusă în anul 2018 la stabilirea limitei de sporuri prevăzute la art. 25 alin. (1).

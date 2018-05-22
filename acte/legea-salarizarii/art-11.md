@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 11
 
-(1) Pentru funcționarii publici și personalul contractual din cadrul familiei ocupaționale „Administrație” din aparatul propriu al consiliilor județene, primării și consilii locale și din serviciile publice din subordinea acestora, salariile de bază se stabilesc prin hotărâre a consiliului local, a consiliului județean sau a Consiliului General al Municipiului București, după caz, în urma consultării organizației sindicale reprezentative la nivel de unitate sau, după caz, a reprezentanților salariaților.
+(1) Pentru funcționarii publici și personalul contractual din cadrul familiei ocupaționale „Administrație” din aparatul propriu al consiliilor județene, primării și consilii locale, din instituțiile și serviciile publice de interes local și județean din subordinea acestora, salariile de bază se stabilesc prin hotărâre a consiliului local, a consiliului județean sau a Consiliului General al Municipiului București, după caz, în urma consultării organizației sindicale reprezentative la nivel de unitate sau, după caz, a reprezentanților salariaților.
 
 (2) Nomenclatorul funcțiilor necesare desfășurării activităților specifice fiecărei instituții sau autorități a administrației publice locale, precum și ierarhia funcțiilor sunt prevăzute în anexa nr. VIII cap. I lit. A pct. III și cap. II lit. A pct. IV.
 
