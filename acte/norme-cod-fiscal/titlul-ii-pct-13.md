@@ -24,7 +24,7 @@ g) cheltuielile efectuate cu editarea publicațiilor care sunt înregistrate ca 
 
 h) cheltuielile generate de taxa pe valoarea adăugată ca urmare a aplicării prevederilor titlului VII "Taxa pe valoarea adăugată" din Codul fiscal, în situația în care taxa pe valoarea adăugată este aferentă unor bunuri sau servicii achiziționate în scopul desfășurării activității economice, de exemplu: aplicare pro rată, efectuare de ajustări, taxa pe valoarea adăugată plătită într-un stat membru al UE;
 
-i) cheltuielile reprezentând valoarea creanțelor înstrăinate, potrivit legii;
+i) Abrogat.
 
 j) cheltuielile reprezentând dobânzi penalizatoare, penalități și daune-interese, stabilite în cadrul contractelor încheiate, în derularea activității economice, cu persoane rezidente/ nerezidente, pe măsura înregistrării lor;
 

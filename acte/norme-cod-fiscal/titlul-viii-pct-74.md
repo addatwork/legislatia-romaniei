@@ -8,7 +8,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 (1) Scutirile de la plata accizelor prevăzute la art. 395 alin. (1) din Codul fiscal se acordă direct pe baza certificatului de scutire al cărui model este prevăzut în anexa nr. 28, care face parte integrantă din prezentele norme metodologice, dacă beneficiarul achiziționează produsele accizabile de la un antrepozit fiscal sau de la un expeditor înregistrat, denumiți în continuare furnizori, cu excepția situațiilor prevăzute la pct. 75-77.
 
-(2) Beneficiază de scutire și contractanții forțelor armate aparținând oricărui stat parte la Tratatul Atlanticului de Nord, așa cum sunt definiți în Acordul dintre părțile la tratatul Atlanticului de Nord cu privire la statutul forțelor lor, încheiat la Londra la 19 iunie 1951, precum și Ministerul Apărării Naționale când achiziționează produse accizabile pentru/sau în numele forțelor NATO.
+(2) Beneficiază de scutire și contractanții forțelor armate aparținând oricărui stat parte la Tratatul Atlanticului de Nord, așa cum sunt definiți în Acordul dintre părțile la Tratatul Atlanticului de Nord cu privire la statutul forțelor lor, încheiat la Londra la 19 iunie 1951, precum și Ministerul Apărării Naționale și structurile cu personalitate juridică aflate în subordinea acestuia când achiziționează produse accizabile pentru sau în numele forțelor NATO.
 
 (3) Certificatul de scutire se întocmește de către beneficiarul scutirii și se certifică de autoritatea competentă a statului membru gazdă al acestuia înainte de expedierea produselor accizabile. În cazul României, autoritatea competentă pentru ștampilarea certificatelor de scutire este autoritatea vamală teritorială care deservește beneficiarul.
 
@@ -20,11 +20,11 @@ b) exemplarul al doilea însoțește transportul de la furnizor la beneficiar ș
 
 (5) Pentru aplicarea scutirilor prevăzute la art. 395 alin. (1) lit. a), b) și d) din Codul fiscal, beneficiarul scutirii se adresează Ministerului Afacerilor Externe, în vederea stabilirii cantităților de produse accizabile care pot fi achiziționate în regim de scutire, pe grupele de produse prevăzute la art. 335 din Codul fiscal.
 
-(6) În cazul scutirilor prevăzute la art. 395 alin. (1) lit. c) și, după caz, lit. d) din Codul fiscal, beneficiarul scutirii - persoană juridică se adresează Ministerului Apărării Naționale, în vederea determinării cantităților de produse accizabile care pot fi achiziționate în regim de scutire, pe grupele de produse prevăzute la art. 335 din Codul fiscal.
+(6) În cazul scutirilor prevăzute la art. 395 alin. (1) lit. c) și, după caz, lit. d) din Codul fiscal, beneficiarul scutirii - persoană juridică se adresează Ministerului Apărării Naționale sau structurilor cu personalitate juridică aflate în subordinea acestuia, în vederea determinării cantităților de produse accizabile care pot fi achiziționate în regim de scutire, pe grupele de produse prevăzute la art. 335 din Codul fiscal.
 
 (7) Cantitățile solicitate potrivit prevederilor de la alin. (5) și (6) reprezintă necesarul estimat la nivelul unui an sau, după caz, necesarul aferent perioadei de staționare pe teritoriul României atunci când această perioadă este mai mică de un an.
 
-(8) După stabilirea cantităților de produse accizabile, Ministerul Afacerilor Externe sau Ministerul Apărării Naționale, după caz, va transmite autorității vamale teritoriale care deservește beneficiarul o situație centralizatoare cuprinzând cantitățile stabilite pentru fiecare beneficiar. Autoritatea vamală teritorială certifică, pe baza situației centralizatoare, certificatele de scutire pentru fiecare solicitant.
+(8) După stabilirea cantităților de produse accizabile, Ministerul Afacerilor Externe, Ministerul Apărării Naționale sau structurile cu personalitate juridică aflate în subordinea acestuia, după caz, va/vor transmite autorității vamale teritoriale care deservește beneficiarul o situație centralizatoare cuprinzând cantitățile stabilite pentru fiecare beneficiar. Autoritatea vamală teritorială certifică, pe baza situației centralizatoare, certificatele de scutire pentru fiecare solicitant.
 
 (9) Modelul certificatului de scutire prevăzut în anexa nr. 28 care face parte integrantă din prezentele norme metodologice se utilizează și în cazul achizițiilor de produse accizabile în regim de scutire de la plata accizelor de pe teritoriul României.
 

@@ -1,17 +1,17 @@
 {
   "cod": "norme-cod-fiscal",
   "titlu": "Normele metodologice ale Codului fiscal (HG nr. 1/2016)",
-  "in_vigoare_din": "2017-05-04",
+  "in_vigoare_din": "2018-05-25",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 22 din 13 ianuarie 2016",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 284/2017",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 319 din 4 mai 2017",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188759"
+    "titlu": "Hotărârea Guvernului nr. 354/2018",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 442 din 25 mai 2018",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/201007"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/188766",
-  "articole": 625,
-  "anexe": 50,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/200819",
+  "articole": 636,
+  "anexe": 51,
   "cuprins": [
     {
       "nivel": 0,
@@ -126,7 +126,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 7-a",
-      "denumire": "Cheltuieli cu dobânzile și diferențele de curs valutar"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
@@ -182,6 +182,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
       "denumire": "Pierderi fiscale externe"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III^1",
+      "denumire": "Norme împotriva practicilor de evitare a obligațiilor fiscale care au incidență directă asupra funcționării pieței interne"
     },
     {
       "nivel": 1,
@@ -275,8 +280,18 @@
     },
     {
       "nivel": 2,
+      "eticheta": "Secțiunea a 2^1-a",
+      "denumire": "Stabilirea impozitului pentru veniturile din activități independente realizate în baza contractelor de activitate sportivă, potrivit legii"
+    },
+    {
+      "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
       "denumire": "Stabilirea venitului net anual pe baza normelor de venit"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3^1-a",
+      "denumire": "Opțiunea de a stabili venitul net anual utilizându-se datele din contabilitate"
     },
     {
       "nivel": 2,
@@ -286,12 +301,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Opțiunea de a stabili venitul net anual utilizându-se datele din contabilitate"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
-      "denumire": "Reținerea la sursă a impozitului reprezentând plăți anticipate pentru veniturile din drepturile de proprietate intelectuală"
+      "denumire": "Stabilirea impozitului pentru veniturile din drepturile de proprietate intelectuală pentru care se aplică reținerea la sursă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Opțiunea de a stabili venitul net anual utilizându-se datele din contabilitate"
     },
     {
       "nivel": 1,
@@ -416,7 +436,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Calculul și plata impozitului aferent veniturilor din activități agricole"
+      "denumire": "Calculul, declararea și plata impozitului aferent veniturilor din activități agricole"
     },
     {
       "nivel": 1,
@@ -456,12 +476,17 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Stabilirea plăților anticipate de impozit"
+      "denumire": "Determinarea și plata impozitului pe venitul anual estimat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3^1-a",
+      "denumire": "Bonificații pentru plata cu anticipație a impozitului pe venitul anual estimat"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Declarația privind venitul realizat"
+      "denumire": "Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice"
     },
     {
       "nivel": 2,
@@ -551,12 +576,12 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Plăți anticipate cu titlu de contribuții de asigurări sociale"
+      "denumire": "Stabilirea, declararea și plata contribuției de asigurări sociale datorată de persoanele fizice care realizează venituri din activități independente și drepturi de proprietate intelectuală"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Contribuțiile de asigurări sociale de sănătate datorate bugetului Fondului național unic de asigurări sociale de sănătate"
+      "denumire": "Contribuția de asigurări sociale de sănătate datorată bugetului Fondului național unic de asigurări sociale de sănătate"
     },
     {
       "nivel": 2,
@@ -566,97 +591,102 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate în cazul persoanelor care realizează venituri din salarii sau asimilate salariilor, precum și în cazul persoanelor aflate sub protecția sau în custodia statului"
+      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate în cazul persoanelor care realizează venituri din salarii sau asimilate salariilor"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Stabilirea și declararea contribuțiilor de asigurări sociale de sănătate în cazul veniturilor obținute de persoanele fizice aflate sub protecția sau în custodia statului și în cazul veniturilor din pensii, inclusiv a celor provenite din alte state"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din activități independente"
+      "denumire": "Contribuția de asigurări sociale de sănătate datorată de persoanele fizice care realizează venituri dintre cele prevăzute la art. 155 alin. (1) lit. b)-h) din Codul fiscal"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Plăți anticipate cu titlu de contribuții de asigurări sociale de sănătate"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
-      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate pentru veniturile din activități independente, din activități agricole, silvicultură, piscicultură, din asocieri fără personalitate juridică, precum și din cedarea folosinței bunurilor"
+      "denumire": "Stabilirea și plata contribuției de asigurări sociale de sănătate datorată de persoanele fizice care realizează venituri din activități independente și alte categorii de venituri potrivit art. 155 alin. (1) din Codul fiscal"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 6^1",
-      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din investiții și din alte surse"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 7-a",
-      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din investiții și din alte surse"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 8-a",
-      "denumire": "Stabilirea contribuției anuale de asigurări sociale de sănătate"
+      "denumire": "abrogată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate în cazul persoanelor care nu realizează venituri 20^1."
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul IV",
-      "denumire": "Contribuțiile asigurărilor pentru șomaj datorate bugetului asigurărilor pentru șomaj"
+      "denumire": "abrogat"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Contribuabilii/plătitorii de venit la sistemul de asigurări pentru șomaj"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții și bazele de calcul"
+      "denumire": "abrogată"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul V",
-      "denumire": "Contribuția pentru concedii și indemnizații de asigurări sociale de sănătate"
+      "denumire": "abrogat"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Contribuabilii/plătitorii de venit la sistemul de asigurări sociale de sănătate, în cazul veniturilor supuse contribuției pentru concedii și indemnizații de asigurări sociale de sănătate"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții și bazele de calcul"
+      "denumire": "abrogată"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul VI",
-      "denumire": "Contribuția de asigurare pentru accidente de muncă și boli profesionale"
+      "denumire": "abrogat"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Contribuabilii/plătitorii de venit la sistemul de asigurări sociale de stat, în cazul veniturilor supuse contribuției de asigurare pentru accidente de muncă și boli profesionale"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Veniturile pentru care se datorează contribuția, cotele de contribuții și bazele de calcul"
+      "denumire": "abrogată"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul VII",
-      "denumire": "Contribuția la Fondul de garantare pentru plata creanțelor salariale, datorată de persoanele fizice și juridice care au calitatea de angajator potrivit art. 4 din Legea nr. 200/2006 privind constituirea și utilizarea Fondului de garantare pentru plata creanțelor salariale, cu modificările ulterioare"
+      "denumire": "abrogat"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Veniturile pentru care se datorează contribuția, cota de contribuție și baza de calcul"
+      "denumire": "abrogată"
     },
     {
       "nivel": 0,
@@ -1106,7 +1136,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 8-a",
-      "denumire": "Autorizarea operatorilor economici care desfășoară activități cu produse accizabile în regim suspensiv de accize"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
@@ -1116,7 +1146,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 10-a",
-      "denumire": "Destinatarul înregistrat"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,
@@ -1126,7 +1156,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 12-a",
-      "denumire": "Importatorul autorizat"
+      "denumire": "abrogată"
     },
     {
       "nivel": 2,

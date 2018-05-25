@@ -38,6 +38,14 @@ e) pentru sumele transferate din contul 233 "Imobilizări necorporale în curs d
 
 (ii) sumele de natura cheltuielilor, altele decât cele prevăzute la pct. i), sunt elemente similare cheltuielilor numai dacă acestea sunt deductibile în conformitate cu prevederile art. 25 și 28 din Codul fiscal.
 
+(3^1) În perioada aplicării prevederilor art. 25 alin. (3) lit. n) din Codul fiscal, se au în vedere următoarele:
+
+a) sumele reprezentând reducerea sau anularea de provizioane specifice/ajustări pentru depreciere sau, după caz, valori ale pierderilor așteptate, aferente creanțelor înstrăinate, care au fost deductibile la determinarea rezultatului fiscal, în conformitate cu prevederile Codului fiscal, în cazul în care nu sunt înregistrate pe venituri, potrivit reglementărilor contabile aplicabile, sunt elemente similare veniturilor;
+
+b) sumele reprezentând prețul de cesiune al creanțelor, în cazul în care nu sunt înregistrate pe venituri, potrivit reglementărilor contabile aplicabile, sunt elemente similare veniturilor;
+
+c) sumele reprezentând valoarea creanțelor înstrăinate, în cazul în care nu sunt înregistrate pe cheltuieli, potrivit reglementărilor contabile aplicabile, sunt elemente similare cheltuielilor; în cazul în care cesionarul cedează creanța, valoarea creanței înstrăinate este costul de achiziție al acesteia.
+
 (4) La scoaterea din gestiune a titlurilor de participare se poate utiliza una dintre metodele folosite pentru scoaterea din evidență a stocurilor.
 
 (5) La calculul rezultatului fiscal al contribuabililor care plătesc trimestrial impozit pe profit, limitele cheltuielilor deductibile se aplică trimestrial, astfel încât, la finele anului acestea să se încadreze în prevederile titlului II din Codul fiscal. Pentru contribuabilii care plătesc impozitul pe profit anual, limitele cheltuielilor deductibile prevăzute de titlul II din Codul fiscal se aplică anual. În cazul contribuabililor care intră sub incidența art. 16 alin. (5) din Codul fiscal, pentru determinarea rezultatului fiscal al anului fiscal modificat care cuprinde atât perioade din anul 2015, cât și din anul 2016, se au în vedere următoarele:

@@ -6,11 +6,9 @@ cale: ["Titlul IV", "Capitolul III", "Secțiunea a 3-a"]
 
 # Punctul 14 din titlul IV
 
-(1) Venitul brut lunar din salarii reprezintă totalitatea veniturilor realizate într-o lună conform art. 76 alin. (1)-(3) din Codul fiscal de o persoană fizică, pe fiecare loc de realizare, indiferent de denumirea acestora sau de forma sub care sunt acordate.
+(1) Venitul brut lunar din salarii reprezintă totalitatea veniturilor realizate într-o lună conform art. 76 alin. (1)-(3) din Codul fiscal de o persoană fizică, pe fiecare loc de realizare, indiferent de denumirea acestora sau de forma sub care sunt acordate. Pentru persoanele fizice care desfășoară activități pe teritoriul României sunt considerate venituri din salarii realizate din România sumele primite de la angajatori cu sediul sau cu domiciliul în România, precum și de la angajatori cu sediul sau cu domiciliul în străinătate, indiferent unde este primită suma.
 
-Pentru persoanele fizice care desfășoară activități pe teritoriul României sunt considerate venituri din salarii realizate din România sumele primite de la angajatori cu sediul sau cu domiciliul în România, precum și de la angajatori cu sediul sau cu domiciliul în străinătate, indiferent unde este primită suma.
-
-(2) Contribuabilii care realizează venituri din salarii datorează un impozit lunar final, calculat și reținut de către plătitorul de venituri. Pentru impunerea veniturilor din salarii se utilizează cota de impozit de 16%, luându-se în calcul pentru determinarea bazei de calcul a impozitului la funcția de bază și deducerea personală stabilită potrivit art. 77 din Codul fiscal, după caz.
+(2) Contribuabilii care realizează venituri din salarii datorează un impozit lunar final, calculat și reținut de către plătitorul de venituri. Pentru impunerea veniturilor din salarii se utilizează cota de impozit de 10%, luându-se în calcul pentru determinarea bazei de calcul al impozitului la funcția de bază și deducerea personală stabilită potrivit art. 77 din Codul fiscal, după caz.
 
 (3) Drepturile salariale acordate în natură, precum și avantajele acordate angajaților se evaluează conform pct. 12 alin. (4)-(6) și se impozitează în luna în care au fost primite. Documentele referitoare la calculul contravalorii veniturilor și avantajelor în natură primite de angajat se vor anexa la statul de plată.
 
@@ -22,15 +20,15 @@ a) în situația în care veniturile din salarii sunt plătite în cursul lunii 
 
 b) în celelalte cazuri, cursul de schimb valutar în vigoare în ultima zi a lunii pentru care se face plata acestor drepturi.
 
-(6) Pentru calculul impozitului lunar aferent venitului realizat, cota de impozit de 16% se aplică asupra bazei de calcul determinate astfel:
+(6) Pentru calculul impozitului lunar aferent venitului realizat, cota de impozit de 10% se aplică asupra bazei de calcul determinate astfel:
 
 a) pentru veniturile obținute la locul unde se află funcția de bază, ca diferență între venitul net din salarii, calculat prin deducerea din venitul brut a contribuțiilor sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorată potrivit legii și următoarele: (i) deducerea personală acordată pentru luna respectivă;
 
 (ii) cotizația sindicală plătită în luna respectivă;
 
-(iii) contribuțiile la fondurile de pensii facultative potrivit Legii nr. 204/2006 privind pensiile facultative, cu modificările și completările ulterioare, și cele la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+(iii) contribuțiile la fondurile de pensii facultative potrivit Legii nr. 204/2006 privind pensiile facultative, cu modificările și completările ulterioare, și cele la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajați, care la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
 
-(iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, definite conform Legii nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările ulterioare, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro
+(iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajați, care la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro.
 
 Deducerea contribuțiilor reținute pentru fonduri de pensii facultative calificate astfel în conformitate cu legislația privind pensiile facultative se realizează numai pe baza documentelor privind calificarea fondurilor de pensii facultative respective, emise de Autoritatea de Supraveghere Financiară, la solicitarea angajatorului. Pe parcursul anului plătitorul de venituri din salarii cumulează sumele în euro, prevăzute la art. 78 alin. (2) lit. a) pct. (iii) și (iv) din Codul fiscal, și verifică încadrarea în plafonul deductibil prevăzut de lege. Pentru verificarea încadrării în plafonul anual, cursul de schimb utilizat pentru determinarea echivalentului în euro este cursul leu/euro comunicat de Banca Națională a României, în vigoare în ultima zi a lunii pentru care se plătesc drepturile salariale. În cazul unui angajat care se mută în cursul anului la un alt angajator unde obține venituri din salarii la funcția de bază, verificarea încadrării în plafonul anual a sumelor reprezentând contribuțiile la fondurile de pensii facultative, primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, potrivit legii, pentru care se acordă deducerea, se efectuează în baza documentelor justificative eliberate de către angajatorul anterior prin care se atestă nivelul deducerilor acordate până la momentul mutării.
 
@@ -58,10 +56,14 @@ b) în cazul în care activitatea se desfășoară pentru mai mulți angajatori,
 
 (12) Contribuțiile sociale obligatorii luate în calcul la determinarea impozitului lunar potrivit alin. (6) pentru persoanele fizice care realizează venituri din salarii sunt cele datorate potrivit reglementărilor în domeniu, astfel:
 
-a) contribuția individuală de asigurări sociale;
+a) contribuția de asigurări sociale;
 
-b) contribuția individuală pentru asigurările sociale de sănătate;
+b) contribuția de asigurările sociale de sănătate;
 
-c) contribuția individuală la bugetul asigurărilor pentru șomaj;
+c) alte contribuții individuale obligatorii, datorate potrivit legii.
 
-d) alte contribuții individuale obligatorii stabilite prin lege.
+(13) În situația în care, în cursul aceleiași luni, contribuabilul obține atât venituri din desfășurarea activității de cercetare-dezvoltare și inovare, scutite de la plata impozitului, potrivit prevederilor art. 60 pct. 3 din Codul fiscal, cât și venituri supuse impunerii, pentru determinarea bazei de calcul al impozitului prevăzută la art. 78 alin. (2) lit. a) din Codul fiscal, sunt aplicabile următoarele reguli:
+
+a) acordarea deducerii personale pentru luna respectivă se stabilește în funcție de nivelul venitului brut lunar care include atât veniturile supuse impunerii, cât și veniturile scutite de la plata impozitului;
+
+b) plafoanele prevăzute la art. 78 alin. (2) lit. a) pct. (iii) și (iv) din Codul fiscal sunt deductibile și nu se fracționează în funcție de nivelul veniturilor scutite.

@@ -18,7 +18,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 (6) În situația în care funcționarea instalației pentru îmbutelierea apei și a băuturilor nealcoolice, plate sau carbogazoase, influențează declarația prevăzută la pct. 22 alin. (5), aceasta va fi modificată în mod corespunzător de către antrepozitarul autorizat.
 
-(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat direcției de specialitate care asigură secretariatul comisiei sau autorității teritoriale care asigură secretariatul comisiilor teritoriale.
+(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat către autoritatea fiscală teritorială.
 
 (8) Un loc poate fi autorizat/reautorizat ca antrepozit fiscal de depozitare atunci când volumul mediu trimestrial al intrărilor/ieșirilor de produse accizabile estimate/depozitate la nivelul unui an calendaristic depășește următoarele limite:
 
@@ -44,7 +44,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 
 (9) Nu intră sub incidența prevederilor alin. (8) lit. b) antrepozitarii autorizați care dețin atât antrepozite fiscale pentru producția de vinuri, cât și antrepozite fiscale pentru depozitarea vinurilor.
 
-(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit direcției care asigură secretariatul comisiei o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri după caz.
+(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit către autoritatea fiscală teritorială o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri, după caz.
 
 (11) Locurile destinate producției de vinuri sau de băuturi fermentate, altele decât berea și vinurile, trebuie să fie dotate cu vase litrate.
 

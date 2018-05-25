@@ -14,7 +14,7 @@ a) să asigure organizarea și conducerea evidențelor contabile, în conformita
 
 b) să determine venitul net/pierderea obținut/obținută în cadrul asociației, precum și distribuirea venitului net/pierderii pe asociați potrivit prevederilor art. 125 alin. (5) din Codul fiscal;
 
-c) să depună o declarație privind veniturile și cheltuielile estimate, la termenele stabilite, la organul fiscal la care asociația este înregistrată în evidența fiscală, în conformitate cu prevederile art. 121 din Codul fiscal;
+c) să depună o declarație privind veniturile și cheltuielile estimate, la termenele stabilite, la organul fiscal la care asociația este înregistrată în evidența fiscală, în conformitate cu prevederile art. 120 alin. (3) din Codul fiscal;
 
 d) să înregistreze contractul de asociere, precum și orice modificare a acestuia la organul fiscal la care asociația este înregistrată în evidența fiscală, în termen de 30 de zile de la data încheierii acestuia. Prin sediul asociației se înțelege locul principal de desfășurare a activității asociației;
 
@@ -24,7 +24,7 @@ e) alte obligații ce decurg din aplicarea titlului IV din Codul fiscal.
 
 a) să înregistreze contractul de asociere, precum și orice modificare a acestuia la organul fiscal la care asociația este înregistrată în evidența fiscală, în termen de 30 de zile de la data încheierii acestuia. Prin sediul asociației se înțelege locul principal de desfășurare a activității asociației;
 
-b) să determine venitul impozabil obținut în cadrul asociației, precum și distribuirea acestuia pe asociați potrivit prevederilor art. 107 alin. (2);
+b) să determine venitul impozabil obținut în cadrul asociației, precum și distribuirea acestuia pe asociați potrivit prevederilor art. 107 alin. (5) din Codul fiscal;
 
 c) alte obligații ce decurg din aplicarea titlului IV din Codul fiscal.
 

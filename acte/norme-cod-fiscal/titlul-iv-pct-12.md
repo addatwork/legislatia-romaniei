@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul III", "Secțiunea 1"]
 
 # Punctul 12 din titlul IV
 
-(1) În sensul art. 76 alin (1) și (2) din Codul fiscal, veniturile brute din salarii sau considerate asimilate salariilor cuprind totalitatea sumelor încasate ca urmare a unei relații contractuale de muncă, raport de serviciu, act de detașare precum și orice sume de natură salarială primite în baza unor statute speciale prevăzute de lege, indiferent de perioada la care se referă, și care sunt realizate din:
+(1) În sensul art. 76 alin. (1) și (2) din Codul fiscal, veniturile brute din salarii sau asimilate salariilor cuprind totalitatea sumelor încasate și/sau contravaloarea veniturilor în natură primite ca urmare a unei relații contractuale de muncă, raport de serviciu, act de detașare, precum și orice sume de natură salarială primite în baza unor statute speciale prevăzute de lege, indiferent de perioada la care se referă, și care sunt realizate din:
 
 a) sume primite pentru munca prestată ca urmare a contractului individual de muncă, a contractului colectiv de muncă, precum și pe baza actului de numire: (i) salariile de bază;
 

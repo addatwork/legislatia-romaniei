@@ -6,8 +6,26 @@ cale: ["Titlul IV", "Capitolul XI", "Secțiunea a 5-a"]
 
 # Punctul 39 din titlul IV
 
-(1) Sfera de cuprindere a entităților nonprofit este cea prevăzută pct. 15 dat în aplicarea art. 79 din Codul fiscal.
+(1) În aplicarea prevederilor art. 123 din Codul fiscal, stabilirea impozitului anual datorat se realizează de contribuabili prin aplicarea cotei de impozit de 10% asupra venitului/câștigului net anual impozabil și se realizează prin depunerea declarației prevăzută la pct. 38.
 
-(2) Organul fiscal competent stabilește venitul net anual impozabil/câștigul net anual impozabil și impozitul anual datorat pe baza declarației privind venitul realizat și emite decizia de impunere la termenul și în forma stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(2) Termenul de plată a impozitului este de până la data de 15 martie, inclusiv, a anului următor celui de realizare a veniturilor.
 
-(3) Decizia de impunere anuală se emite de organul fiscal competent, definit potrivit legislației în materie.
+(3) În aplicarea prevederilor art. 123 alin. (3) din Codul fiscal, contribuabilii pot dispune asupra destinației unei sume reprezentând 2% sau 3,5% din impozitul datorat pe venitul net anual impozabil/câștigul net anual impozabil determinat potrivit prevederilor art. 118 și 119 din Codul fiscal, prin depunerea la organul fiscal competent a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoane fizice până la termenul legal de depunere a acesteia, după cum urmează:
+
+a) 2% pentru entitățile nonprofit care se înființează și funcționează în condițiile legii, a unităților de cult; sau
+
+b) 2% pentru acordarea de burse private; sau
+
+c) 3,5% pentru entitățile nonprofit și a unităților de cult, care sunt furnizori de servicii sociale acreditați cu cel puțin un serviciu social licențiat, în condițiile legii.
+
+(4) Contribuabilii prevăzuți la art. 123 alin. (4) din Codul fiscal pot dispune asupra destinației unei sume reprezentând 2% sau 3,5% din impozitul datorat pe venitul anual, prin depunerea la organul fiscal competent a unei cereri până la termenul legal de depunere a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, respectiv până la data de 15 martie, inclusiv, a anului următor celui de realizare a veniturilor.
+
+(5) Opțiunea se exercită pentru susținerea entităților prevăzute la alin. (3) lit. a) și c) sau acordarea de burse private.
+
+(6) Sfera de cuprindere a entităților nonprofit este cea prevăzută la pct. 15.
+
+(7) În situația prevăzută la alin. (3) lit. b), contribuabilii vor prezenta organului fiscal competent, în copie cu mențiunea „conform cu originalul“, contractul privind bursa privată, precum și documentele de plată pentru aceste burse.
+
+(8) Contribuabilii care optează pentru distribuirea cotei de 2% sau de 3,5% din impozitul datorat pentru susținerea entităților prevăzute la alin. (3) nu mai pot exercita aceeași opțiune pentru aceeași sursă de venit.
+
+(9) Dreptul de a dispune asupra destinației unei sume din impozitul pe venit se exercită prin depunerea declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, respectiv până la data de 15 martie, inclusiv, a anului următor celui de realizare a veniturilor.

@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 6-a"]
 
 # Punctul 16 din titlul VIII
 
-(1) În aplicarea art. 357 din Codul fiscal, operatorii economici care extrag cărbune, produc cocs, precum și cei care efectuează achiziții intracomunitare sau importă astfel de produse se înregistrează la autoritatea fiscală centrală, direcția de specialitate care asigură secretariatul comisiei. Înregistrarea se face pe baza unei cereri care se întocmește potrivit modelului prezentat în anexa nr. 5 și este însoțită de documentele menționate în aceasta.
+(1) În aplicarea art. 357 din Codul fiscal, operatorii economici care extrag cărbune, produc cocs, precum și cei care efectuează achiziții intracomunitare sau importă astfel de produse se înregistrează la autoritatea fiscală teritorială. Înregistrarea se face pe baza unei cereri care se întocmește potrivit modelului prezentat în anexa nr. 5 și este însoțită de documentele menționate în aceasta.
 
 (2) Obligația înregistrării prevăzute la alin. (1) intervine numai pentru extracția, producția, achiziția intracomunitară și importul produselor energetice care se regăsesc la art. 355 alin. (3) lit. h) din Codul fiscal.
 

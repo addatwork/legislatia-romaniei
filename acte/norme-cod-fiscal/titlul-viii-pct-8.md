@@ -126,7 +126,7 @@ c) pentru produse energetice - 71.070.206 lei.
 
 (30) În vederea actualizării nivelului garanției, antrepozitarul autorizat/destinatarul înregistrat/expeditorul înregistrat/importatorul autorizat trebuie să depună anual, până la data de 15 ianuarie inclusiv a anului următor, la autoritatea vamală teritorială, o declarație privind informațiile necesare analizei potrivit prevederilor alin. (23)-(29).
 
-(31) Cuantumul garanției stabilite prin actualizare se comunică antrepozitarului autorizat/destinatarului înregistrat/ expeditorului înregistrat/importatorului autorizat prin decizie emisă de autoritatea vamală teritorială, care va face parte integrantă din autorizația de antrepozit fiscal/destinatar înregistrat/expeditor înregistrat/importator autorizat. O copie a deciziei se transmite și comisiei sau comisiei teritoriale, după caz. Termenul de constituire a garanției astfel stabilite va fi de cel mult 30 de zile lucrătoare de la data comunicării deciziei.
+(31) Cuantumul garanției stabilite prin actualizare se comunică antrepozitarului autorizat/destinatarului înregistrat/ expeditorului înregistrat/importatorului autorizat prin decizie emisă de autoritatea vamală teritorială, care va face parte integrantă din autorizația de antrepozit fiscal/destinatar înregistrat/expeditor înregistrat/importator autorizat. O copie a deciziei se transmite și autorității fiscale teritoriale. Termenul de constituire a garanției astfel stabilite va fi de cel mult 30 de zile lucrătoare de la data comunicării deciziei.
 
 (32) Orice reprezentant fiscal are obligația de a constitui garanția echivalentă cu valoarea accizelor aferente fiecărei operațiuni cu produse accizabile. Garanția va fi constituită înainte de livrarea produselor de către vânzătorul din alt stat membru în România.
 
@@ -138,7 +138,7 @@ a) înregistrează întârzieri de la plata accizelor peste termenul prevăzut l
 
 b) înregistrează întârzieri de la plata altor obligații fiscale de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, cu mai mult de 30 de zile față de termenul legal de plată, autoritatea fiscală teritorială dispune executarea garanției și comunică acest fapt autorității vamale teritoriale în termen de cel mult două zile lucrătoare de la data executării garanției.
 
-(35) Garanțiile constituite de antrepozitarii autorizați se depun la autoritatea fiscală teritorială în termen de maximum 30 de zile lucrătoare de la data când devine valabilă autorizația. Diferențele rezultate din actualizarea sau executarea garanției constituite de antrepozitarii autorizați, destinatarii înregistrați, expeditorii înregistrați, importatorii autorizați și reprezentanții fiscali se regularizează prin depunerea la autoritatea fiscală teritorială, în termen de maximum 30 de zile lucrătoare de la data actualizării sau executării garanției, după caz, a unui depozit în numerar sau a unei garanții personale. În termen de 5 zile lucrătoare de la data constituirii/reîntregirii garanției, autoritatea fiscală teritorială transmite la autoritatea vamală teritorială o copie a documentului care atestă constituirea/ reîntregirea garanției. Autoritatea vamală teritorială înștiințează comisia sau comisia teritorială, după caz.
+(35) Garanțiile constituite de antrepozitarii autorizați se depun la autoritatea fiscală teritorială în termen de maximum 30 de zile lucrătoare de la data când devine valabilă autorizația. Diferențele rezultate din actualizarea sau executarea garanției constituite de antrepozitarii autorizați, destinatarii înregistrați, expeditorii înregistrați, importatorii autorizați și reprezentanții fiscali se regularizează prin depunerea la autoritatea fiscală teritorială, în termen de maximum 30 de zile lucrătoare de la data actualizării sau executării garanției, după caz, a unui depozit în numerar sau a unei garanții personale. În termen de 5 zile lucrătoare de la data constituirii/reîntregirii garanției, autoritatea fiscală teritorială transmite la autoritatea vamală teritorială o copie a documentului care atestă constituirea/ reîntregirea garanției.
 
 (36) În toate situațiile, valoarea accizelor care constituie baza de calcul pentru stabilirea/actualizarea garanției se determină prin aplicarea nivelurilor accizelor în vigoare la momentul constituirii garanției, prevăzute în anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Codul fiscal, actualizate potrivit art. 342 din Codul fiscal.
 
@@ -146,13 +146,13 @@ b) înregistrează întârzieri de la plata altor obligații fiscale de natura c
 
 (38) În cazul antrepozitarului autorizat pentru producție de alcool etilic și băuturi alcoolice în sistem integrat, garanția va fi stabilită în funcție de producția realizată cea mai mare, respectiv a alcoolului etilic ca materie primă sau a băuturilor alcoolice.
 
-(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, comisia sau, după caz, comisia teritorială aprobă reducerea garanției, la cerere, după cum urmează:
+(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, autoritatea fiscală teritorială aprobă reducerea garanției, la cerere, după cum urmează:
 
 a) cu 50%, în situația în care în ultimii 2 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită;
 
 b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită.
 
-(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a comisiei sau a comisiei teritoriale, după caz, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
+(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a autorității fiscale teritoriale, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
 
 (41) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne neschimbat în cazul în care antrepozitarul autorizat solicită autorizarea unui nou loc ca antrepozit fiscal sau solicită reautorizarea.
 

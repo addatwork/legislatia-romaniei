@@ -6,14 +6,4 @@ cale: ["Titlul III", "Secțiunea a 2-a"]
 
 # Punctul 2 din titlul III
 
-Persoanele juridice române care nu intră sub incidența sistemului de impunere pe veniturile microîntreprinderilor, potrivit art. 48 alin. (6) din Codul fiscal, sunt următoarele:
-
-a) persoanele juridice care se organizează și funcționează potrivit legilor de organizare și funcționare din domeniul bancar, cum sunt: instituțiile de credit, respectiv băncile, organizațiile cooperatiste de credit, băncile de economisire și creditare în domeniul locativ, băncile de credit ipotecar etc.;
-
-b) persoanele juridice care se organizează și funcționează potrivit legilor de organizare și funcționare din domeniul asigurărilor, respectiv din domeniu pieței de capital, cum sunt: (i) societăți de asigurare, societăți de reasigurare, societăți de asigurare-reasigurare;
-
-(ii) burse de valori sau de mărfuri, societăți de servicii de investiții financiare, societăți de registru, societăți de depozitare;
-
-c) persoanele juridice care desfășoară activități în domeniul jocurilor de noroc;
-
-d) persoanele juridice care desfășoară activități de explorare, dezvoltare, exploatare a zăcămintelor petroliere și gazelor naturale.
+În aplicarea prevederilor art. 48 alin. (3^1) din Codul fiscal, microîntreprinderile care îndeplinesc condițiile impuse de lege pot opta pentru aplicarea prevederilor titlului II din Codul fiscal în cursul oricărui trimestru ulterior datei de 1 aprilie 2018, care reprezintă data intrării în vigoare a acestor prevederi. Calculul și plata impozitului pe profit de către microîntreprinderile care optează să aplice prevederile titlului II se efectuează luând în considerare veniturile și cheltuielile realizate începând cu trimestrul exercitării opțiunii.

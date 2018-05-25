@@ -17,3 +17,11 @@ cale: ["Titlul IX", "Capitolul II", "Secțiunea a 2-a"]
 (4^1) În aplicarea prevederilor art. 456 alin. (1) lit. p), r), s), t) din Codul fiscal, în cazul clădirilor aflate în coproprietate, scutirea de impozit pe clădiri se acordă corespunzător cotei-părți din dreptul de proprietate asupra clădirii.
 
 (5) În înțelesul art. 456 alin. (1) lit. v) din Codul fiscal, termenul "arhivă" se referă la arhiva notarială, în conformitate cu prevederile Legii notarilor publici și a activității notariale nr. 36/1995, republicată.
+
+(6) În aplicarea prevederilor art. 456 alin. (1) lit. x) din Codul fiscal, titularii dreptului de proprietate sau administrare a unei clădiri clasate ca monument istoric, de arhitectură sau arheologic depun la organul fiscal local următoarele documente:
+
+a) autorizația de construire, eliberată cu respectarea prevederilor Legii nr. 422/2001 privind protejarea monumentelor istorice, republicată, cu modificările și completările ulterioare, respectiv pe baza și în conformitate cu avizul Ministerului Culturii și Identității Naționale sau, după caz, al serviciilor publice deconcentrate ale Ministerului Culturii și Identității Naționale și cu celelalte avize, potrivit dispozițiilor legale în vigoare;
+
+b) procesul-verbal de recepție finală privind lucrările efectuate;
+
+c) actul prin care se face regularizarea taxei pentru autorizația de construire.

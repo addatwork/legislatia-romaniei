@@ -12,9 +12,9 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 (3) Cererile de reautorizare nedepuse în termenul prevăzut la alin. (1) și (2) se soluționează potrivit procedurii generale de autorizare.
 
-(4) În termen de 30 de zile de la depunerea cererilor potrivit prevederilor alin. (1) și (2), autoritatea vamală teritorială înaintează documentațiile complete către direcția de specialitate care asigură secretariatul comisiei sau comisiei teritoriale, după caz, însoțite de un referat care să cuprindă fie propunerea de aprobare, fie propunerea de respingere a cererii de autorizare, după caz, precum și aspectele avute în vedere la luarea acestei decizii.
+(4) În termen de 30 de zile de la depunerea cererilor potrivit prevederilor alin. (1) și (2), autoritatea vamală teritorială înaintează documentațiile complete către autoritatea fiscală teritorială, însoțite de un referat care să cuprindă fie propunerea de aprobare, fie propunerea de respingere a cererii de autorizare, după caz, precum și aspectele avute în vedere la luarea acestei decizii.
 
-(5) Direcția de specialitate care asigură secretariatul comisiei sau al comisiei teritoriale, după caz, poate să solicite antrepozitarului autorizat orice informație și documente pe care le consideră necesare cu privire la:
+(5) Autoritatea fiscală teritorială poate solicita antrepozitarului autorizat orice informație și documente pe care le consideră necesare cu privire la:
 
 a) amplasarea și natura antrepozitului fiscal;
 

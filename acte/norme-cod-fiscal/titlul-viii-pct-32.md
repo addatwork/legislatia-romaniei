@@ -6,9 +6,9 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 # Punctul 32 din titlul VIII
 
-(1) În aplicarea prevederilor art. 365 alin. (1) din Codul fiscal, după analizarea referatelor întocmite de autoritățile vamale teritoriale și a documentațiilor depuse de solicitant, comisia sau comisia teritorială, după caz, aprobă sau respinge cererea de autorizare a antrepozitarului autorizat propus.
+(1) Abrogat.
 
-(2) Autorizația pentru un antrepozit fiscal are ca dată de începere a valabilității data de 1 a lunii următoare celei în care a fost aprobată cererea de autorizare de către comisie sau de către comisia teritorială, după caz. Ca urmare a modificării perioadei de valabilitate a autorizațiilor de antrepozit fiscal, de la 3 ani la 5 ani, potrivit art. 365 alin. (2) lit. f) din Codul fiscal, perioada de valabilitate a autorizațiilor de antrepozit fiscal emise până la data de 31 decembrie 2015 și care sunt valide la data de 1 ianuarie 2016 se prelungește de drept până la 5 ani, fără nicio solicitare din partea antrepozitarului autorizat și fără a fi necesară depunerea unei cereri de reautorizare.
+(2) Autorizația pentru un antrepozit fiscal are ca dată de începere a valabilității data de 1 a lunii următoare celei în care a fost aprobată cererea de autorizare.
 
 (3) În cazul antrepozitelor fiscale de producție, în baza documentației depuse de antrepozitarul autorizat, în autorizația aferentă antrepozitului fiscal se înscriu natura activității autorizată a fi desfășurată, precum și materiile prime accizabile care pot fi primite în regim suspensiv de accize și produsele accizabile finite ce se realizează în antrepozitul fiscal.
 

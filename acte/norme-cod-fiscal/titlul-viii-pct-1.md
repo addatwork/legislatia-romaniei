@@ -6,19 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea 1"]
 
 # Punctul 1 din titlul VIII
 
-(1) În înțelesul art. 336 pct. 4 din Codul fiscal, autoritatea competentă poate fi:
-
-a) Comisia pentru autorizarea operatorilor de produse supuse accizelor armonizate, instituită la nivelul Ministerului Finanțelor Publice, prin ordin al ministrului finanțelor publice, denumită în continuare comisie;
-
-b) comisiile constituite la nivelul structurilor subordonate ale Agenției Naționale de Administrare Fiscală, denumite în continuare comisii teritoriale;
-
-c) direcția de specialitate care asigură secretariatul comisiei și direcția cu atribuții în elaborarea legislației privind regimul accizelor din cadrul Ministerului Finanțelor Publice, denumite în continuare autoritate fiscală centrală;
-
-d) structurile de specialitate din cadrul Direcției Generale a Vămilor, denumite în continuare autoritate vamală centrală sau teritorială, după caz;
-
-e) direcțiile generale regionale ale finanțelor publice, Direcția generală de administrare a marilor contribuabili, denumite în continuare autoritate fiscală teritorială;
-
-f) direcțiile regionale vamale sau birourile vamale de interior și/sau birourile vamale de frontieră, denumite în continuare autoritate vamală teritorială.
+(1) Abrogat.
 
 (2) Potrivit art. 336 pct. 5 din Codul fiscal, atunci când intervin modificări în Nomenclatura combinată, se realizează corespondența dintre codurile NC prevăzute în titlul VIII din Codul fiscal și noile coduri din nomenclatura adoptată în temeiul art. 12 din Regulamentul (CEE) nr. 2.658/87 al Consiliului din 23 iulie 1987 privind Nomenclatura tarifară și statistică și Tariful Vamal Comun.
 

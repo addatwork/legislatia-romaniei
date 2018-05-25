@@ -16,7 +16,7 @@ cale: ["Titlul IV", "Capitolul II", "Secțiunea 1"]
 
 a) activități de producție;
 
-b) activități de cumpărare efectuate în scopul revânzării;
+b) activități de comerț, respectiv cumpărare de bunuri în scopul revânzării acestora;
 
 c) organizarea de spectacole culturale, sportive, distractive și altele asemenea;
 
@@ -38,4 +38,4 @@ h) activități de prestări de servicii.
 
 (8) În sensul art. 67 alin. (2) din Codul fiscal, în categoria venituri din profesii liberale sunt cuprinse, cu titlu de exemplu, veniturile obținute de către: medici, avocați, notari publici, executori judecătorești, experți tehnici și contabili, contabili autorizați, auditori financiari, consultanți fiscali, arhitecți, traducători, sportivi, precum și alte persoane fizice cu profesii reglementate în condițiile legii și a îndeplinirii a cel puțin 4 din criteriile prevăzute la art. 7 pct. 3 din Codul fiscal.
 
-(9) Potrivit prevederilor art. 67 din Codul fiscal, veniturile din drepturi de proprietate intelectuală sunt venituri realizate din valorificarea drepturilor industriale, cum ar fi: invenții, know-how, mărci înregistrate, francize și altele asemenea, recunoscute și protejate prin înscrisuri ale instituțiilor specializate, precum și a drepturilor de autor, inclusiv a drepturilor conexe dreptului de autor. Veniturile de această natură se supun regulilor de determinare pentru veniturile din activități independente și în situația în care drepturile respective fac obiectul unor contracte de cesiune, închiriere, colaborare, cercetare, licență, franciză și altele asemenea, precum și cele transmise prin succesiune, indiferent de denumirea sub care se acordă, cum ar fi: remunerație directă, remunerație secundară, onorariu, redevență și altele asemenea. Veniturile rezultate din cesiunile de drepturi de proprietate intelectuală prevăzute în mod expres în contractul încheiat între părți reprezintă venituri din drepturi de proprietate intelectuală. De asemenea, sunt incluse în categoria veniturilor din drepturi de proprietate intelectuală și veniturile din cesiuni pentru care reglementările în materie stabilesc prezumția de cesiune a drepturilor în lipsa unei prevederi contrare în contract.
+(9) Abrogat.

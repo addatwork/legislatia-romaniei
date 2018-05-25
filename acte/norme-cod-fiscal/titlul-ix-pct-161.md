@@ -12,4 +12,4 @@ a) consiliile locale, consiliile județene și Consiliul General al Municipiului
 
 b) în vederea asigurării resurselor financiare pentru promovarea turistică, consiliile locale, județene și Consiliul General al Municipiului București, după caz, pot institui taxe speciale, ca de exemplu: pentru cazarea în structuri de cazare, de agrement sau pentru alte activități turistice, stabilite prin hotărâre a consiliului local, în limitele și în condițiile legii;
 
-c) taxele speciale, instituite potrivit prevederilor art. 484 din Codul fiscal, se fac venit la bugetul local, fiind utilizate în scopurile pentru care au fost înființate. La nivelul municipiului București se fac venit la bugetul local al sectoarelor.
+c) taxele speciale, instituite potrivit prevederilor art. 484 din Codul fiscal, se fac venit la bugetul local, fiind utilizate în scopurile pentru care au fost înființate. La nivelul municipiului București se fac venit la bugetul local al sectoarelor, cu excepția taxei speciale pentru promovarea turistică a localității care la nivelul municipiului București se face venit la bugetul local al municipiului București.

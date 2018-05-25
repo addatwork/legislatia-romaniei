@@ -10,7 +10,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 10-a"]
 
 (2) Cererea se întocmește potrivit modelului din anexa nr. 18, care face parte integrantă din prezentele norme metodologice, și este însoțită de documentele menționate în cuprinsul acesteia.
 
-(3) Prin excepție de la prevederile alin. (1) și (2), autorizarea ca destinatar înregistrat a operatorului economic care deține autorizație de utilizator final se realizează în baza cererii depuse în acest scop la autoritatea fiscală centrală - direcția de specialitate care asigură secretariatul comisiei. Cererea se depune exclusiv pentru tipurile și cantitățile de produse accizabile înscrise în autorizația de utilizator final și este însoțită de următoarele documente:
+(3) Prin excepție de la prevederile alin. (1) și (2), autorizarea ca destinatar înregistrat a operatorului economic care deține autorizație de utilizator final se realizează în baza cererii depuse în acest scop la autoritatea fiscală teritorială. Cererea se depune exclusiv pentru tipurile și cantitățile de produse accizabile înscrise în autorizația de utilizator final și este însoțită de următoarele documente:
 
 a) certificatul de înregistrare la oficiul registrului comerțului;
 

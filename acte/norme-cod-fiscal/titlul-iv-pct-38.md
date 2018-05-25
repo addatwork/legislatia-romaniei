@@ -6,10 +6,8 @@ cale: ["Titlul IV", "Capitolul XI", "Secțiunea a 4-a"]
 
 # Punctul 38 din titlul IV
 
-(1) În sensul prevederilor art. 122 declarațiile privind venitul realizat sunt documentele prin care contribuabilii declară veniturile și cheltuielile deductibile efectuate în scopul realizării veniturilor, pe fiecare categorie de venit și pe fiecare sursă, în vederea stabilirii de către organul fiscal a plăților anticipate.
+(1) În sensul prevederilor art. 122 din Codul fiscal, contribuabilii care realizează venituri din cele prevăzute la art. 61 lit. a), a^1), c), d), f) și i) din Codul fiscal, precum și cele prevăzute la art. 116 alin. (1) din Codul fiscal, pentru care impozitarea nu se efectuează prin reținere la sursă, au obligația depunerii Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice până la termenul legal prevăzut de lege prin care declară veniturile nete anuale impozabile realizate în anul fiscal precedent, precum și impozitul anual calculat și datorat, indiferent dacă veniturile sunt realizate individual sau într-o formă de asociere care nu dă naștere unei persoane juridice.
 
-(2) Declarațiile privind venitul realizat se depun, în intervalul 1 ianuarie-25 mai inclusiv al anului următor celui de realizare a venitului, la organul fiscal competent, definit potrivit legislației în materie.
+(2) Contribuabilii care realizează venituri din străinătate impozabile în România au obligația să le declare în România și depun Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice până la termenul legal de depunere al acesteia, respectiv până la data de 15 martie, inclusiv, a anului următor celui în care s-au realizat veniturile.
 
-(3) Contribuabilii care realizează venituri din străinătate impozabile în România au obligația să declare în România veniturile respective până la data de 25 mai inclusiv a anului următor celui de realizare a venitului.
-
-(4) Contribuabilii care încetează să mai aibă domiciliul fiscal în România vor depune la organul fiscal în a cărui rază teritorială au avut domiciliul fiscal o declarație privind venitul realizat. Declarațiile vor cuprinde veniturile și cheltuielile aferente anului fiscal curent, pentru perioada în care contribuabilii au avut domiciliul în România.
+(3) Contribuabilii care încetează să mai aibă domiciliul fiscal în România vor depune la organul fiscal în a cărui rază teritorială au avut domiciliul fiscal declarația prevăzută la alin. (1) pentru perioada în care contribuabilii au avut domiciliul în România.
