@@ -6,7 +6,7 @@ cale: ["Capitolul I", "Secțiunea a 8-a", "§1"]
 
 # Articolul 43
 
-(1) Autoritatea contractantă nu are obligația de a aplica procedurile de atribuire reglementate de prezenta lege atunci când, în condițiile stabilite prin hotărârea Guvernului prevăzută la art. 40, atribuie unei unități de achiziții centralizate un contract de achiziție publică de servicii având ca obiect furnizarea de activități de achiziție centralizate.
+(1) Autoritatea contractantă nu are obligația de a aplica procedurile de atribuire reglementate de prezenta lege atunci când, în condițiile stabilite prin hotărârea prevăzută la art. 40, atribuie unei unități de achiziții centralizate un contract de achiziție publică de servicii având ca obiect furnizarea de activități de achiziție centralizate.
 
 (2) Contractele de achiziție publică de servicii prevăzute la alin. (1) pot include și furnizarea de activități de achiziție auxiliare.
 
