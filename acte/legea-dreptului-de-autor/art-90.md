@@ -6,4 +6,4 @@ cale: ["Partea a II-a", "Capitolul XI"]
 
 # Articolul 90
 
-Persoana reprezentată într-un portret și persoana destinatară a unei corespondențe pot exercita dreptul prevăzut la art. 10 lit. d), în ceea ce privește utilizarea operei ce conține portretul sau a corespondenței, după caz.
+Utilizarea unei corespondențe adresate unei persoane necesită consimțământul destinatarului, iar după moartea acestuia, timp de 20 de ani, al succesorilor săi, dacă destinatarul nu a dorit altfel. În toate cazurile, sunt deopotrivă aplicabile dispozițiile art. 71 alin. (1) și (2), art. 72, 74 și 79 din Codul civil.

@@ -6,4 +6,4 @@ cale: ["Partea I", "Capitolul IV"]
 
 # Articolul 17
 
-Abrogat.
+Prin închiriere, în sensul prezentei legi, se înțelege punerea la dispoziție spre utilizare, pentru un timp limitat și pentru un avantaj economic sau comercial direct ori indirect, a unei opere.

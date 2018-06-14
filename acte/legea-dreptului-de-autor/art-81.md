@@ -6,4 +6,4 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 # Articolul 81
 
-Dispozițiile cap. VI din prezentul titlu nu se aplică programelor pentru calculator.
+Dispozițiile art. 79 și 80 nu se aplică, dacă se cauzează un prejudiciu titularului dreptului de autor sau utilizării normale a programului pentru calculator.

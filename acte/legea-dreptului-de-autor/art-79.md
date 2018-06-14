@@ -6,10 +6,10 @@ cale: ["Partea a II-a", "Capitolul IX"]
 
 # Articolul 79
 
-Informațiile obținute prin aplicarea art. 78:
+Autorizarea titularului dreptului de autor nu este obligatorie atunci când reproducerea codului sau traducerea formei acestui cod este indispensabilă pentru obținerea informațiilor necesare interoperabilității unui program pentru calculator cu alte programe pentru calculator, dacă sunt îndeplinite următoarele condiții:
 
-a) nu pot fi utilizate în alte scopuri decât la realizarea interoperabilității programului pentru calculator, creat independent;
+a) actele de reproducere și de traducere sunt îndeplinite de o persoană care deține dreptul de utilizare a unei copii a programului sau de o persoană care îndeplinește aceste acțiuni în numele celei dintâi, fiind abilitată în acest scop;
 
-b) nu pot fi comunicate altor persoane, în afara cazului în care comunicarea se dovedește necesară interoperabilității programului pentru calculator, creat independent;
+b) informațiile necesare interoperabilității nu sunt ușor și rapid accesibile persoanelor prevăzute la lit. a);
 
-c) nu pot fi utilizate pentru definitivarea, producerea ori comercializarea unui program pentru calculator, a cărui expresie este fundamental similară, sau pentru orice alt act ce aduce atingere drepturilor titularului dreptului de autor.
+c) actele prevăzute la lit. a) sunt limitate la părțile de program necesare interoperabilității.

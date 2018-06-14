@@ -25,5 +25,3 @@ g) operele de artă grafică sau plastică, cum ar fi: operele de sculptură, pi
 h) operele de arhitectură, inclusiv planșele, machetele și lucrările grafice ce formează proiectele de arhitectură;
 
 i) lucrările plastice, hărțile și desenele din domeniul topografiei, geografiei și științei în general.
-
-j) abrogată;

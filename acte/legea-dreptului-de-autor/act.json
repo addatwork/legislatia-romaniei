@@ -1,16 +1,12 @@
 {
   "cod": "legea-dreptului-de-autor",
   "titlu": "Legea dreptului de autor (Legea nr. 8/1996)",
-  "in_vigoare_din": "2018-03-30",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 60 din 26 martie 1996",
-  "act_modificator": {
-    "titlu": "Legea nr. 74/2018",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 268 din 27 martie 2018",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/199088"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/198938",
-  "articole": 232,
+  "in_vigoare_din": "2018-06-14",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 489 din 14 iunie 2018",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+  "articole": 212,
   "cuprins": [
     {
       "nivel": 0,
@@ -65,7 +61,7 @@
     {
       "nivel": 3,
       "eticheta": "Secțiunea a III-a",
-      "denumire": "Contractul de reprezentare teatrala sau de execuție muzicala"
+      "denumire": "Contractul de reprezentare teatrală sau de execuție muzicală"
     },
     {
       "nivel": 3,
@@ -90,17 +86,17 @@
     {
       "nivel": 2,
       "eticheta": "Capitolul X",
-      "denumire": "Operele de arta plastica, de arhitectura și fotografice"
+      "denumire": "Operele de artă plastică, de arhitectură și fotografice"
     },
     {
       "nivel": 2,
       "eticheta": "Capitolul XI",
-      "denumire": "Protecția portretului, a destinatarului corespondentei și a secretului sursei de informare"
+      "denumire": "Protecția portretului, a destinatarului corespondenței și a secretului sursei de informare"
     },
     {
       "nivel": 1,
       "eticheta": "Titlul II",
-      "denumire": "Drepturile conexe dreptului de autor"
+      "denumire": "Drepturile conexe dreptului de autor și drepturi sui-generis"
     },
     {
       "nivel": 2,
@@ -120,11 +116,16 @@
     {
       "nivel": 2,
       "eticheta": "Capitolul IV",
-      "denumire": "Dispoziții comune autorilor, artiștilor interpreți sau executanți și producătorilor de înregistrări sonore și audiovizuale"
+      "denumire": "Drepturile producătorilor de înregistrări audiovizuale"
     },
     {
       "nivel": 2,
       "eticheta": "Capitolul V",
+      "denumire": "Dispoziții comune autorilor, artiștilor interpreți sau executanți și producătorilor de înregistrări sonore și audiovizuale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
       "denumire": "Organismele de radiodifuziune și de televiziune"
     },
     {
@@ -141,6 +142,11 @@
       "nivel": 3,
       "eticheta": "Secțiunea a III-a",
       "denumire": "Retransmiterea prin cablu"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Drepturile sui-generis ale fabricanților bazelor de date"
     },
     {
       "nivel": 1,
@@ -168,13 +174,28 @@
       "denumire": "Funcționarea organismelor de gestiune colectivă"
     },
     {
+      "nivel": 3,
+      "eticheta": "Secțiunea a IV-a",
+      "denumire": "Acordarea de licențe multiteritoriale pentru drepturile online asupra operelor muzicale de către organismele de gestiune colectivă"
+    },
+    {
       "nivel": 2,
       "eticheta": "Capitolul II",
-      "denumire": "Oficiul Roman pentru Drepturile de Autor"
+      "denumire": "Oficiul Român pentru Drepturile de Autor"
     },
     {
       "nivel": 2,
       "eticheta": "Capitolul III",
+      "denumire": "Măsuri de protecție, proceduri și sancțiuni"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea I",
+      "denumire": "Măsuri tehnice de protecție și informații privind regimul drepturilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a II-a",
       "denumire": "Proceduri și sancțiuni"
     },
     {

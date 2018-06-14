@@ -1,11 +1,13 @@
 ---
 articol: 58
 titlu: ""
-cale: ["Partea I", "Capitolul VII", "Secțiunea a III-a"]
+cale: ["Partea I", "Capitolul VII", "Secțiunea a II-a"]
 ---
 
 # Articolul 58
 
-(1) Prin contractul de reprezentare teatrală ori de execuție muzicală titularul dreptului de autor cedează unei persoane fizice sau juridice dreptul de a reprezenta ori de a executa în public o operă actuală sau viitoare, literară, dramatică, muzicală, dramatico-muzicală, coregrafică ori o pantomimă, în schimbul unei remunerații, iar cesionarul se obligă să o reprezinte ori să o execute în condițiile convenite.
+(1) În cazul distrugerii operei datorită forței majore, autorul este îndreptățit la o remunerație care îi va fi plătită numai dacă opera s-a publicat.
 
-(2) Se pot încheia contracte generale de reprezentare teatrală sau de execuție muzicală și prin intermediul organismelor de gestiune colectivă, în condițiile prevăzute la art. 130 lit. d).
+(2) Dacă o ediție pregătită este distrusă total, datorită forței majore, înainte de a fi pusă în circulație, editorul este îndreptățit să pregătească o ediție nouă, iar autorul va avea drept de remunerație numai pentru una dintre aceste ediții.
+
+(3) Dacă o ediție pregătită este distrusă parțial, datorită forței majore, înainte de a fi pusă în circulație, editorul este îndreptățit să reproducă, fără plata remunerației către autor, numai atâtea copii câte au fost distruse.

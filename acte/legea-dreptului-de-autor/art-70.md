@@ -6,6 +6,4 @@ cale: ["Partea a II-a", "Capitolul VIII"]
 
 # Articolul 70
 
-(1) Prin contractele încheiate între autorii operei audiovizuale și producător, în lipsa unei clauze contrare, se prezumă că aceștia, cu excepția autorilor muzicii special create, îi cedează producătorului drepturile exclusive privind utilizarea operei în ansamblul său, prevăzute la art. 13, precum și dreptul de a autoriza dublarea și subtitrarea, în schimbul unei remunerații echitabile.
-
-(2) În lipsa unei clauze contrare, autorii operei audiovizuale, precum și alți autori ai unor contribuții la aceasta, își păstrează toate drepturile de utilizare separată a propriilor contribuții, precum și dreptul de a autoriza și/sau de a interzice utilizări în afară celei specifice a operei, integral sau parțial, cum ar fi utilizarea unor fragmente din opera cinematografică pentru publicitate, alta decât pentru promovarea operei, în condițiile prezentei legi.
+Drepturile morale asupra operei finite sunt recunoscute numai autorilor stabiliți potrivit art. 67.

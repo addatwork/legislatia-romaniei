@@ -6,4 +6,6 @@ cale: ["Partea I", "Capitolul V"]
 
 # Articolul 29
 
-Abrogat.
+(1) Durata drepturilor patrimoniale asupra operelor aduse la cunoștința publică în mod legal, sub pseudonim sau fără indicarea autorului, este de 70 de ani de la data aducerii la cunoștința publică a acestora.
+
+(2) În cazul în care identitatea autorului este adusă la cunoștința publică înainte de expirarea termenului prevăzut la alin. (1) sau pseudonimul adoptat de autor nu lasă nicio îndoială asupra identității autorului se aplică dispozițiile art. 28 alin. (1).

@@ -6,6 +6,4 @@ cale: ["Partea I", "Capitolul VII", "Secțiunea I"]
 
 # Articolul 41
 
-(1) Contractul de cesiune a drepturilor patrimoniale trebuie să prevadă drepturile patrimoniale transmise și să menționeze, pentru fiecare dintre acestea, modalitățile de utilizare, durata și întinderea cesiunii, precum și remunerația titularului dreptului de autor. Absența oricăreia dintre aceste prevederi dă dreptul părții interesate de a cere rezilierea contractului.
-
-(2) Cesiunea drepturilor patrimoniale privind totalitatea operelor viitoare ale autorului, nominalizate sau nenominalizate, este lovită de nulitate absolută.
+În cazul cesiunii dreptului la reproducere a unei opere se prezumă că dreptul la distribuirea copiilor unei astfel de opere a fost, de asemenea, cesionat, cu excepția dreptului la import, dacă nu se prevede altfel prin contract.
