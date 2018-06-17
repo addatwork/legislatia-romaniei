@@ -17,3 +17,5 @@ cale: ["Titlul II", "Capitolul V", "Secțiunea a 5-a"]
 (5) La solicitarea motivată a oricăreia dintre părți, inspectoratul teritorial de muncă, cu avizul agenției teritoriale de ocupare a forței de muncă, poate dispune reducerea perioadei prevăzute la alin. (1), fără a aduce atingere drepturilor individuale cu privire la perioada de preaviz.
 
 (6) Inspectoratul teritorial de muncă are obligația de a informa în termen de 3 zile lucrătoare angajatorul și sindicatul sau reprezentanții salariaților, după caz, asupra reducerii sau prelungirii perioadei prevăzute la alin. (1), precum și cu privire la motivele care au stat la baza acestei decizii.
+
+(7) În cazul în care concedierea colectivă preconizată vizează membri ai echipajului unei nave maritime, notificarea prevăzută la alin. (1) se comunică și autorității competente a statului sub al cărui pavilion navighează nava, cu respectarea prevederilor alin. (2) și în termenul prevăzut la alin. (1).
