@@ -12,6 +12,10 @@ a) Timbre pentru marcarea țigaretelor și produselor din tutun
 
 - 45 mm - - 22 mm -
 
+- 32 mm - - 12 mm -
+
+- 32 mm - - 16 mm -
+
 b) Banderole pentru marcarea produselor intermediare și alcoolului etilic
 
 – ambalaje individuale cu capacitatea peste sau egală cu 500 ml:
