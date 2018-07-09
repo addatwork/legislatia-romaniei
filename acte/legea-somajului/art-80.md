@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 80
 
-(1) Angajatorii care încadrează în muncă, pe durată nedeterminată, absolvenți ai unor instituții de învățământ primesc lunar, pe o perioadă de 12 luni, pentru fiecare absolvent încadrat, o sumă în cuantum de 900 lei.
+(1) Angajatorii care încadrează în muncă, pe durată nedeterminată, absolvenți ai unor instituții de învățământ primesc lunar, pe o perioadă de 12 luni, pentru fiecare absolvent încadrat, o sumă în cuantum de 2.250 lei.
 
 (2) Angajatorii care încadrează în muncă pe durată nedeterminată absolvenți din rândul persoanelor cu handicap primesc lunar, pentru fiecare absolvent, suma prevăzută la alin. (1) pe o perioadă de 18 luni.
 

@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 85
 
-(1) Angajatorii care încadrează în muncă, pe perioadă nedeterminată, șomeri în vârstă de peste 45 de ani, șomeri care sunt părinți unici susținători ai familiilor monoparentale, șomeri de lungă durată sau tineri NEET primesc lunar, pe o perioadă de 12 luni, pentru fiecare persoană angajată din aceste categorii, o sumă în cuantum de 900 lei, cu obligația menținerii raporturilor de muncă sau de serviciu cel puțin 18 luni.
+(1) Angajatorii care încadrează în muncă, pe perioadă nedeterminată, șomeri în vârstă de peste 45 de ani, șomeri care sunt părinți unici susținători ai familiilor monoparentale, șomeri de lungă durată sau tineri NEET primesc lunar, pe o perioadă de 12 luni, pentru fiecare persoană angajată din aceste categorii, o sumă în cuantum de 2.250 lei, cu obligația menținerii raporturilor de muncă sau de serviciu cel puțin 18 luni.
 
 (2) De facilitățile prevăzute la alin. (1) beneficiază și angajatorii care, în raport cu numărul de angajați, și-au îndeplinit obligația, potrivit legii, de a încadra în muncă persoane cu handicap, precum și angajatorii care nu au această obligație legală, dacă încadrează în muncă pe durată nedeterminată persoane cu handicap și le mențin raporturile de muncă sau de serviciu cel puțin 18 luni.
 
@@ -14,7 +14,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 (4) Angajatorii care încetează raporturile de muncă sau de serviciu ale persoanelor prevăzute la alin. (1) și (2) anterior termenului de 18 luni sunt obligați să restituie, în totalitate, agențiilor pentru ocuparea forței de muncă sumele încasate pentru fiecare persoană pentru care a încetat raportul de muncă sau de serviciu anterior termenului menționat, plus dobânda de referință a Băncii Naționale a României în vigoare la data încetării raporturilor de muncă sau de serviciu, dacă încetarea acestora a avut loc din motivele prevăzute la art. 83 alin. (2).
 
-(5) Angajatorii care încadrează în muncă, potrivit legii, șomeri care, în termen de 5 ani de la data angajării, îndeplinesc, conform legii, condițiile pentru a solicita pensia anticipată parțială sau de acordare a pensiei pentru limită de vârstă, dacă nu îndeplinesc condițiile de a solicita pensia anticipată parțială, beneficiază lunar, pe perioada angajării, până la data îndeplinirii condițiilor respective, de o sumă în cuantum de 900 lei.
+(5) Angajatorii care încadrează în muncă, potrivit legii, șomeri care, în termen de 5 ani de la data angajării, îndeplinesc, conform legii, condițiile pentru a solicita pensia anticipată parțială sau de acordare a pensiei pentru limită de vârstă, dacă nu îndeplinesc condițiile de a solicita pensia anticipată parțială, beneficiază lunar, pe perioada angajării, până la data îndeplinirii condițiilor respective, de o sumă în cuantum de 2.250 lei.
 
 (6) Nu beneficiază de facilitățile prevăzute la alin. (1), (2) și (5):
 
