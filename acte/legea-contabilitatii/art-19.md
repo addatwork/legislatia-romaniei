@@ -10,7 +10,11 @@ cale: ["Capitolul II"]
 
 (2) Rezultatul definitiv al exercițiului financiar se stabilește la închiderea acestuia.
 
-(3) Repartizarea profitului se înregistrează în contabilitate pe destinații, după aprobarea situațiilor financiare anuale.
+(3) Repartizarea profitului se înregistrează în contabilitate pe destinații, după aprobarea situațiilor financiare anuale. Sumele aferente repartizărilor interimare de dividende se înregistrează în contabilitate și se reflectă în situațiile financiare interimare drept creanțe față de acționari, respectiv asociați.
+
+(3^1) Repartizarea trimestrială a profitului către acționari sau asociați se poate efectua opțional, în cursul exercițiului financiar, în limita profitului contabil net realizat trimestrial, plus eventualele profituri reportate și sume retrase din rezerve disponibile în acest scop, din care se scad orice pierderi reportate și sume depuse în rezerve în conformitate cu cerințele legale sau statutare, respectiv pe baza situațiilor financiare interimare aprobate de adunarea generală a acționarilor sau asociaților, după caz.
+
+(3^2) Regularizarea sumelor repartizate în cursul exercițiului financiar potrivit alin. (3^1) trebuie să aibă loc după aprobarea situațiilor financiare anuale, iar dividendele repartizate și plătite în plus în cursul exercițiului financiar se restituie în termen de 60 de zile de la data aprobării situațiilor financiare anuale. Obligația de restituire intervine pentru persoanele care au încasat dividende trimestrial, iar conducerea societății are obligația de a urmări recuperarea acestor sume și de a dispune măsurile ce se impun în acest scop.
 
 (4) Pierderea contabilă reportată se acoperă din profitul exercițiului financiar și cel reportat, din rezerve, prime de capital și capital social, potrivit hotărârii adunării generale a acționarilor sau asociaților.
 
