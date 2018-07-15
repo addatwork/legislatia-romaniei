@@ -11,3 +11,5 @@ cale: ["Capitolul VI"]
 (2) În cazul în care judecătorul ocupa un post de magistrat, rezervarea postului este obligatorie.
 
 (3) În perioada cât este rezervat, postul prevăzut la alin. (1) și (2) poate fi ocupat numai prin contract de muncă pe durată determinată.
+
+(4) După încetarea mandatului ca urmare a expirării termenului pentru care a fost numit, judecătorul Curții Constituționale poate opta pentru intrarea în avocatură sau notariat, fără examen.

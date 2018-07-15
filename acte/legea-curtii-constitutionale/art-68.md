@@ -10,4 +10,4 @@ cale: ["Capitolul VI"]
 
 (2) În cazul în care mandatul a încetat înainte de expirarea duratei pentru care judecătorul a fost numit, iar perioada rămasă depășește 6 luni, președintele va sesiza autoritatea publică prevăzută la alin. (1), în termen de cel mult 3 zile de la data încetării mandatului, în vederea numirii unui nou judecător. Mandatul judecătorului astfel numit încetează la expirarea duratei mandatului pe care l-a avut judecătorul înlocuit.
 
-(3) În cazul în care perioada pentru care a fost numit noul judecător, potrivit alin. (2), este mai mică de 3 ani, acesta va putea fi numit, la reînnoirea Curții Constituționale, pentru un mandat complet de 9 ani.
+(3) Abrogat.
