@@ -8,7 +8,15 @@ cale: ["Capitolul II"]
 
 (1) Avizul de mediu și acordul de mediu își păstrează valabilitatea pe toată perioada punerii în aplicare a planului sau programului, respectiv proiectului.
 
-(2) Autorizația de mediu este valabilă 5 ani, iar autorizația integrată de mediu este valabilă 10 ani.
+(2) Autorizația de mediu și autorizația integrată de mediu își păstrează valabilitatea pe toată perioada în care beneficiarii lor obțin viza anuală.
+
+(2^1) Procedura de aplicare a vizei anuale prevăzute la alin. (2) se stabilește prin ordin al conducătorului autorității publice centrale pentru protecția mediului.
+
+(2^2) Viza anuală se aplică de către Ministerul Mediului și, respectiv, Administrația Rezervației Biosferei „Delta Dunării” pentru autorizațiile de mediu și autorizațiile integrate de mediu care intră în sfera de competență a acestora.
+
+(2^3) Viza anuală pentru autorizațiile de mediu și autorizațiile integrate de mediu care nu intră în sfera de competență a Ministerului Mediului și Administrației Rezervației Biosferei „Delta Dunării” se aplică de către Agenția Națională pentru Protecția Mediului sau se deleagă de către aceasta către autoritățile competente pentru protecția mediului.
+
+(2^4) Autoritățile competente pentru protecția mediului modifică valabilitatea autorizațiilor de mediu și a autorizațiilor integrate de mediu în măsura în care se solicită revizuirea acestora.
 
 (3) Prin excepție de la prevederile alin. (2), autorizațiile de mediu emise cu program pentru conformare sunt valabile pe toată perioada derulării programului, dar nu mai mult de 60 de zile de la data scadentă de realizare a ultimei măsuri din programul respectiv.
 

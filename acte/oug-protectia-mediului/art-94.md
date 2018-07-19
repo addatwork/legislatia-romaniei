@@ -56,7 +56,7 @@ b) să anunțe autoritățile pentru protecția mediului sau, după caz, celelal
 
 a) să solicite și să obțină autorizația din partea autorității publice competente pentru agricultură;
 
-b) abrogată.
+b) abrogată;
 
 (4) Persoanele fizice și juridice au următoarele obligații în vederea respectării regimului ariilor naturale protejate:
 

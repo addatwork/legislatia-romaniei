@@ -24,4 +24,4 @@ g) conservă și protejează spațiile verzi urbane și/sau rurale, astfel înc�
 
 h) supraveghează operatorii economici din subordine pentru prevenirea eliminării accidentale de poluanți sau depozitării necontrolate de deșeuri și dezvoltarea sistemelor de colectare a deșeurilor refolosibile;
 
-i) abrogată.
+i) abrogată;
