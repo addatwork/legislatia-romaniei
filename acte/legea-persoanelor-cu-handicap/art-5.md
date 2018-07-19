@@ -54,6 +54,8 @@ cale: ["Capitolul I"]
 
 23. manager de caz - membrul echipei pluridisciplinare care coordonează, monitorizează și evaluează îndeplinirea planului individual de servicii, precum și măsurile luate în legătură cu adultul cu handicap;
 
+23^1. măsuri de protecție - măsuri stabilite de comisia de evaluare a persoanelor adulte cu handicap, cuprinse în programul individual de reabilitare și integrare socială, de tip: asistent personal, asistent personal profesionist, servicii sociale la domiciliu sau centre de zi sau rezidențiale.
+
 24. plan individual de servicii - documentul care fixează obiective pe termen scurt, mediu și lung, precizând modalitățile de intervenție și sprijin pentru adulții cu handicap, prin care se realizează activitățile și serviciile precizate în programul individual de reabilitare și integrare socială;
 
 25. program individual de reabilitare și integrare socială - documentul elaborat de comisia de evaluare a persoanelor adulte cu handicap, în care sunt precizate activitățile și serviciile de care adultul cu handicap are nevoie în procesul de integrare socială;

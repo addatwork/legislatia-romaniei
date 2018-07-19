@@ -6,12 +6,8 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 46
 
-(1) Pentru fiecare adult cu handicap grav sau accentuat aflat în îngrijirea și protecția asistentului personal profesionist se acordă sumele necesare acoperirii cheltuielilor lunare de hrană, echipament, cazarmament, materiale igienico-sanitare, precum și sumele aferente acoperirii cheltuielilor de locuit.
+Pentru fiecare adult cu handicap aflat în îngrijirea și protecția asistentului personal profesionist se acordă o alocație lunară de îngrijire reprezentând cheltuieli lunare de locuit, hrană și echipament, astfel:
 
-(2) Sumele prevăzute la alin. (1) se suportă din bugetul propriu al județului, respectiv al sectorului municipiului București, pe a cărui rază teritorială își are domiciliul sau reședința asistentul personal profesionist.
+a) 1,2 din indicatorul social de referință, prevăzut de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, pentru persoana adultă cu handicap accentuat;
 
-(3) Cuantumul sumelor acordate în condițiile alin. (1) se stabilește prin hotărâre a consiliului județean, respectiv local al sectorului municipiului București, și nu poate depăși cuantumul cheltuielilor efectuate pentru adulții cu handicap asistați în centrele rezidențiale publice.
-
-(4) Sumele necesare acoperirii cheltuielilor prevăzute la alin. (1), suportate de furnizorii de servicii sociale privați acreditați, se restituie acestora la cerere, de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, pe baza documentelor justificative, în termen de 15 zile de la data depunerii cererii.
-
-(5) Modalitatea de decontare a cheltuielilor prevăzute la alin. (1) se aprobă prin ordin al ministrului muncii și justiției sociale, la propunerea Autorității Naționale pentru Persoanele cu Dizabilități.
+b) 1,5 din indicatorul social de referință, prevăzut de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, pentru persoana adultă cu handicap grav.
