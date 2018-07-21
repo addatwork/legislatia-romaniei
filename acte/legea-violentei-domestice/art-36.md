@@ -6,7 +6,7 @@ cale: ["Capitolul V"]
 
 # Articolul 36
 
-Activitățile în domeniul prevenirii și combaterii violenței în familie se finanțează din următoarele surse:
+Activitățile în domeniul prevenirii și combaterii violenței domestice se finanțează din următoarele surse:
 
 a) bugetul de stat;
 
@@ -14,6 +14,6 @@ b) bugetele fondurilor provenite din credite externe contractate sau garantate d
 
 c) bugetele fondurilor externe nerambursabile;
 
-d) bugetele locale ale județelor, respectiv ale sectoarelor municipiului București, precum și ale municipiilor, orașelor și comunelor;
+d) bugetele locale ale județelor, respectiv ale sectoarelor municipiului București și al Consiliului General al Municipiului București, precum și ale municipiilor, orașelor și comunelor; autoritățile locale au responsabilitatea de a estima dimensiunea locală a situațiilor de violență domestică și a aloca un buget adecvat activităților din domeniu;
 
 e) donații, sponsorizări și alte surse, în condițiile legii.

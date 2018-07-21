@@ -6,18 +6,18 @@ cale: ["Capitolul II"]
 
 # Articolul 14
 
-Persoanele desemnate de autoritățile publice pentru instrumentarea cazurilor de violență în familie vor avea următoarele atribuții principale:
+Persoanele desemnate de autoritățile publice pentru instrumentarea cazurilor de violență domestică vor avea următoarele atribuții principale:
 
-a) monitorizarea cazurilor de violență în familie din sectorul sau unitatea teritorială deservită; culegerea informațiilor asupra acestora; întocmirea unei evidențe separate; asigurarea accesului la informații la cererea organelor judiciare și a părților sau reprezentanților acestora;
+a) monitorizarea cazurilor de violență domestică din sectorul sau unitatea teritorială deservită; culegerea informațiilor asupra acestora; întocmirea unei evidențe separate; asigurarea accesului la informații la cererea organelor judiciare și a părților sau reprezentanților acestora;
 
-b) informarea și sprijinirea lucrătorilor poliției care în cadrul activității lor specifice întâlnesc situații de violență în familie;
+b) informarea și sprijinirea lucrătorilor poliției care în cadrul activității lor specifice întâlnesc situații de violență domestică;
 
 c) identificarea situațiilor de risc pentru părțile implicate în conflict și îndrumarea acestora spre servicii de specialitate;
 
 d) colaborarea cu instituții locale de protecție a copilului și raportarea cazurilor, în conformitate cu legislația în vigoare;
 
-e) îndrumarea părților aflate în conflict în vederea medierii;
+e) abrogată;
 
-f) solicitarea de informații cu privire la rezultatul medierii;
+f) abrogată;
 
 g) instrumentarea cazului împreună cu asistentul social.

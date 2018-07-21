@@ -22,17 +22,27 @@ E-mail:
 
 Persoana desemnată cu formularea cererii:
 
+I^1. Date privind agresorul
+
+Numele și prenumele:
+
+Adresă:
+
+Telefon:
+
+Fax:
+
+E-mail:
+
 II. Asistența juridică
 
 Victima are un avocat?
 
-În caz negativ, dorește să i se acorde asistență juridică prin avocat?
+Doresc/Nu doresc acordarea de asistență juridică prin avocat desemnat din oficiu.
 
 DA/NU
 
-DA/NU
-
-III. Date privind victima violenței în familie
+III. Date privind victima violenței domestice
 
 Numele:
 
@@ -86,7 +96,7 @@ Adresa
 
 Telefon
 
-V. Relația dintre victima violenței în familie și persoana împotriva căreia se solicită emiterea ordinului de protecție (pârât)
+V. Relația dintre victima violenței domestice și persoana împotriva căreia se solicită emiterea ordinului de protecție (pârât)
 
 1. Victima a mai formulat anterior vreo cerere, plângere, reclamație etc. împotriva aceleiași persoane?
 
@@ -123,6 +133,14 @@ VI. Descrierea faptelor pentru care se solicită emiterea ordinului de protecți
 6. Există martori la faptele descrise?
 
 7. Ce alte probe pot susține declarațiile? (de exemplu, linii telefonice tăiate/rupte, telefoane mobile sparte, alte obiecte distruse, mesaje telefonice înregistrate, inclusiv sms, scrisori, fotografii, documente etc.)
+
+8. Ați beneficiat anterior de o hotărâre judecătorească privind emiterea unui ordin de protecție?
+
+DA/NU
+
+NOTĂ: Dacă la pct. 8 răspunsul a fost DA, menționați hotărârile judecătorești privind emiterea ordinului de protecție și precizați, după caz, numărul hotărârilor și durata valabilității ordinului de protecție, după cum urmează: hotărârea judecătorească nr. ........ din data de .............. emisă de către ........................ (instanța care a pronunțat hotărârea judecătorească), cu valabilitate............... (durata de valabilitate a ordinului de protecție).
+
+Ordinul de protecție emis a fost respectat DA/NU.
 
 VII. Asistența medicală a victimei
 

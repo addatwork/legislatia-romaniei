@@ -6,11 +6,11 @@ cale: ["Capitolul III"]
 
 # Articolul 17
 
-(1) Centrele de primire în regim de urgență, denumite în continuare adăposturi, sunt unități de asistență socială, cu sau fără personalitate juridică, de tip rezidențial, care asigură protecție, găzduire, îngrijire și consiliere victimelor violenței în familie.
+(1) Centrele de primire în regim de urgență, denumite în continuare adăposturi, sunt unități de asistență socială, cu sau fără personalitate juridică, de tip rezidențial, care asigură protecție, găzduire, îngrijire și consiliere victimelor violenței domestice.
 
 (2) Adăposturile asigură gratuit, pe o perioadă determinată, asistență familială atât victimei, cât și minorilor aflați în îngrijirea acesteia, protecție împotriva agresorului, asistență medicală și îngrijire, hrană, cazare, consiliere psihologică și consiliere juridică, potrivit instrucțiunilor de organizare și funcționare elaborate de autoritate.
 
-(3) Primirea victimelor în adăpost se face numai în caz de urgență sau cu aprobarea scrisă a directorului direcției generale de asistență socială și protecția copilului, atunci când izolarea victimei de agresor se impune ca măsură de protecție. Persoanelor care au comis actul de agresiune le este interzis accesul în incinta adăpostului unde se găsesc victimele.
+(3) Primirea victimelor în adăpost se face numai în caz de urgență sau, după caz, cu aprobarea conducerii centrului, atunci când izolarea victimei de agresor se impune ca măsură de protecție. Persoanelor care au comis actul de agresiune le este interzis accesul în incinta adăpostului unde se găsesc victimele.
 
 (4) Locația adăposturilor este secretă publicului larg.
 
