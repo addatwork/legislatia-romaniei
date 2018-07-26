@@ -16,7 +16,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 (5) Hotărârea pronunțată de judecătorie poate fi atacată numai cu apel.
 
-(6) Hotărârea judecătorească definitivă se comunică, din oficiu, biroului teritorial de către instanța care s-a pronunțat ultima asupra fondului.
+(6) Hotărârea judecătorească definitivă ce poartă mențiunea „conform cu originalul”, pronunțată în dosarul ce are ca obiect plângerea împotriva încheierii de carte funciară, se comunică de îndată, din oficiu, biroului teritorial de către instanța de fond, în vederea efectuării înscrierilor dispuse de către instanță.
 
 (7) Înscrierea făcută în temeiul acestei hotărâri judecătorești își produce efectele de la înregistrarea cererii de înscriere la biroul teritorial.
 

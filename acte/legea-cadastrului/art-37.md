@@ -20,7 +20,7 @@ c) documentației cadastrale.
 
 (4) Ipoteca se poate înscrie numai asupra unui imobil în întregul său sau asupra cotei-părți aparținând unui coproprietar. Dacă ipoteca s-a constituit asupra unei părți din construcție, ea va fi înscrisă atât asupra acesteia, cât și asupra cotei corespunzătoare din părțile comune indivize.
 
-(5) Ipoteca constituită asupra unui bun viitor se poate intabula în condițiile legii privind creditul ipotecar pentru investițiile imobiliare, dacă în prealabil a fost notată existența autorizației de construire și notarea procesului-verbal de recepție parțială.
+(5) Ipoteca constituită asupra unui bun viitor se poate intabula în condițiile legii privind creditul ipotecar pentru investițiile imobiliare, dacă în prealabil a fost notată existența autorizației de construire.
 
 (6) În toate cazurile când prin lege se acordă un privilegiu imobiliar sau o ipotecă legală pentru garantarea vreunui drept sau creanțe, acestea se vor înscrie din oficiu în cartea funciară, cu excepția situației în care părțile renunță în mod expres la acest beneficiu; înscrierea privilegiului sau a ipotecii legale se face, de regulă, în temeiul înscrisului din care rezultă creanța privilegiată sau care conferă dreptul de a lua o inscripție ipotecară.
 

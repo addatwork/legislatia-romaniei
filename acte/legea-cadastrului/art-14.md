@@ -24,7 +24,9 @@ a) care nu au fost înregistrate anterior;
 
 b) înscrise în evidențele de carte funciară, indiferent dacă situația cadastral-juridică a fost actualizată sau nu.
 
-(7) Modificarea primei înregistrări sistematice poate fi efectuată din oficiu, în baza unui referat, în cazul în care nu afectează drepturile părților.
+(6^1) În situația în care, cu prilejul înregistrării sistematice, sunt identificați mai mulți proprietari asupra aceluiași imobil, care au dobândit dreptul de proprietate în baza unor acte juridice diferite, se deschide o singură carte funciară în care se notează în partea a II-a existența acestei situații juridice, fără a fi intabulat dreptul de proprietate. Ulterior, intabularea dreptului de proprietate se va efectua în baza hotărârii judecătorești definitive, concomitent cu radierea din oficiu a notării.
+
+(7) Înscrierile din cărțile funciare deschise ca urmare a finalizării înregistrării sistematice pot fi modificate din oficiu sau la cerere, fără plata unui tarif, până la data primei înscrieri subsecvente efectuate în condițiile alin. (8).
 
 (8) Efectul constitutiv de drepturi cu privire la un imobil ce a făcut obiectul înregistrării sistematice operează de la data efectuării primei înscrieri subsecvente ce are la bază acte juridice constitutive sau translative de drepturi reale încheiate ulterior deschiderii din oficiu a cărților funciare, pentru întreaga unitate administrativ-teritorială.
 

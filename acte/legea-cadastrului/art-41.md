@@ -6,7 +6,9 @@ cale: ["Titlul III", "Capitolul I"]
 
 # Articolul 41
 
-(1) Prima înregistrare a imobilelor în sistemul integrat de cadastru și carte funciară se poate realiza și în baza certificatului de moștenitor, indiferent de data deschiderii succesiunii, a actului de partaj voluntar încheiat în formă autentică sau a actului de partaj judiciar, indiferent de data acestora, precum și a documentației cadastrale.
+(1) Prima înregistrare a imobilelor în sistemul integrat de cadastru și carte funciară se poate realiza și în baza certificatului de moștenitor, indiferent de data deschiderii procedurii succesorale notariale, a actului de partaj voluntar încheiat în formă autentică sau a actului de partaj judiciar, indiferent de data acestora, precum și a documentației cadastrale.
+
+(1^1) Dacă din actele înfățișate de părți rezultă că imobilul este în coproprietatea a două sau mai multe persoane, fără a se putea îndeplini condițiile prevăzute la art. 29 în vederea înscrierii tuturor coproprietarilor în cartea funciară, aceasta se va deschide pe cote-părți în favoarea titularilor dreptului de proprietate cunoscuți. Cu privire la celelalte cote-părți din dreptul de proprietate se face mențiunea „proprietar neidentificat”. Înscrierea în cartea funciară se poate face ulterior, cu respectarea condițiilor prevăzute de lege.
 
 (2) Conținutul documentației cadastrale se stabilește prin regulament aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale, care se publică în Monitorul Oficial al României, Partea I.
 
@@ -22,7 +24,7 @@ c) dacă suprafața din măsurători este mai mare decât procentul stabilit la 
 
 (ii) imobilul nu face parte din domeniul public sau nu a fost înscris în evidențe ca fiind în domeniul privat al statului sau al unităților administrativ-teritoriale;
 
-d) ulterior notării posesiei în cartea funciară conform lit. c), posesorul poate solicita eliberarea certificatului de înscriere în cartea funciară a posesorului ca proprietar. Procedura de emitere a certificatului se va stabili prin protocol încheiat între Agenția Națională și Uniunea Națională a Notarilor Publici din România, care se publică în Monitorul Oficial al României, Partea I.
+d) Abrogată.
 
 (4) Directorul general al Agenției Naționale va putea emite instrucțiuni în vederea stabilirii procedurii administrative de înscriere în cartea funciară a suprafeței măsurate.
 
@@ -36,6 +38,36 @@ d) ulterior notării posesiei în cartea funciară conform lit. c), posesorul po
 
 (7) Abrogat.
 
-(8) În cazul proprietății private, în lipsa actelor de proprietate asupra terenurilor, la cererea persoanelor interesate, se va putea nota posesia în baza documentelor prevăzute la art. 13 alin. (8) lit. c)-f) și a unei documentații cadastrale.
+(8) În cazul proprietății private, în lipsa actelor de proprietate asupra imobilelor neînscrise în cartea funciară sau înscrise în cartea funciară deschisă în baza Decretului-lege nr. 115/1938, în care nu s-au efectuat înscrieri în ultimii 30 de ani anteriori intrării în vigoare a Legii nr. 287/2009, republicată, cu modificările ulterioare, persoana interesată poate solicita notarea posesiei, în baza următoarelor documente:
 
-(9) Drepturile reale care pot fi dobândite în temeiul uzucapiunii vor rămâne valabil dobândite, dacă titularul dreptului le-a posedat cu bună-credință, potrivit legii, timp de 5 ani de la înscrierea posesiei în cartea funciară.
+a) documentația cadastrală recepționată de oficiul de cadastru și publicitate imobiliară;
+
+b) adeverință eliberată de primăria în a cărei rază teritorială este situat imobilul, din care să rezulte că:
+
+(i) posesorul a plătit taxele și impozitele locale ca un adevărat proprietar;
+
+(ii) imobilul nu face parte din domeniul public sau nu a fost înscris în evidențe ca fiind în domeniul privat al statului sau al unităților administrativ-teritoriale;
+
+c) proces-verbal de vecinătate, cu semnăturile tuturor proprietarilor imobilelor învecinate;
+
+d) declarația pe propria răspundere a posesorului, dată în formă autentică, prin care acesta declară că:
+
+(i) posedă imobilul ca un adevărat proprietar;
+
+(ii) este sau nu căsătorit; în cazul în care este căsătorit, va preciza și regimul matrimonial;
+
+(iii) nu a înstrăinat sau grevat imobilul;
+
+(iv) imobilul nu a fost scos din circuitul juridic;
+
+(v) imobilul nu face obiectul vreunui litigiu;
+
+(vi) imobilul este deținut sau nu pe cote-părți; în cazul în care imobilul este deținut pe cote-părți, toți posesorii vor declara întinderea cotelor;
+
+e) înscrisul doveditor al posesiei, indiferent de forma în care este întocmit, atunci când acesta există;
+
+f) copia de pe actele de identitate și stare civilă;
+
+g) extrasul de carte funciară pentru informare, după caz.
+
+(9) În toate cazurile în care s-a notat posesia în cartea funciară potrivit alin. (8), dreptul de proprietate va putea fi intabulat ulterior, în condițiile art. 13 alin. (7) lit. a) și b).

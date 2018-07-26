@@ -38,7 +38,7 @@ d) alte sume încasate în condițiile legii.
 
 (6) Tarifele și încasările prevăzute la alin. (3) nu sunt purtătoare de TVA, în conformitate cu prevederile art. 127 alin. (4)-(6) din Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare. Aceste prevederi se aplică și tuturor tarifelor, taxelor, precum și onorariilor notariale percepute exclusiv în cadrul lucrărilor sistematice de cadastru efectuate în vederea înscrierii în cartea funciară.
 
-(7) Plata onorariilor și tarifelor în vederea eliberării, de către notarii publici, a certificatului pentru înscrierea în cartea funciară a posesorului ca proprietar și a certificatelor de moștenitor, certificate întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, se face de către Agenția Națională, din veniturile proprii în aplicarea Programului național de cadastru și carte funciară, chiar și ulterior finalizării înregistrării sistematice, sub condiția respectării termenelor maximale prevăzute la alin. (9) și la art. 11 alin. (2) lit. s).
+(7) Plata onorariilor și tarifelor în vederea eliberării de către notarii publici a certificatelor de moștenitor, certificate întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, se face de către Agenția Națională din veniturile proprii, în aplicarea Programului național de cadastru și carte funciară, chiar și ulterior finalizării înregistrării sistematice, sub condiția respectării termenelor maximale prevăzute la alin. (9).
 
 (8) Procedura de eliberare și termenul de plată a certificatelor prevăzute la alin. (7) se stabilesc prin protocol încheiat între Agenția Națională și Uniunea Națională a Notarilor Publici din România. Protocolul se aprobă prin ordin cu caracter normativ al directorului general al Agenției Naționale și hotărâre a Consiliului Uniunii Naționale a Notarilor Publici din România și se publică în Monitorul Oficial al României, Partea I.
 
@@ -48,7 +48,7 @@ d) alte sume încasate în condițiile legii.
 
 (10) În cadrul lucrărilor de înregistrare sistematică nu se datorează impozitul pe venitul din transferul proprietăților imobiliare, prin derogare de la dispozițiile art. 77^1 alin. (1) și (3) din Legea nr. 571/2003, cu modificările și completările ulterioare, și niciun fel de alte taxe sau impozite directe sau indirecte către bugetul de stat sau bugetele locale. Prevederile art. 77^1 alin. (6) din Legea nr. 571/2003, cu modificările și completările ulterioare, nu sunt aplicabile în cadrul procesului de înregistrare sistematică.
 
-(11) Prin derogare de la dispozițiile art. 77^1 alin. (6)-(8) din Legea nr. 571/2003, cu modificările și completările ulterioare, dispozițiile referitoare la calculul, încasarea și virarea impozitului pe venitul din transferul proprietăților imobiliare nu sunt aplicabile actelor notariale prin care operează transferul dreptului de proprietate și al dezmembrămintelor acestuia constatate prin certificat de moștenitor, certificat de moștenitor suplimentar sau certificat de legatar, eliberate la solicitarea oficiului teritorial sau a secretarului unității administrativ-teritoriale, în vederea realizării înregistrării sistematice. Dispozițiile art. 77^1 alin. (6)-(8) din Legea nr. 571/2003, cu modificările și completările ulterioare, nu sunt aplicabile certificatelor de înscriere în cartea funciară a posesorului ca proprietar.
+(11) Prin derogare de la prevederile Codului fiscal, actele notariale prin care operează transferul dreptului de proprietate și al dezmembrămintelor acestuia constatate prin certificat de moștenitor, certificat de moștenitor suplimentar sau certificat de legatar, eliberate la solicitarea oficiului teritorial sau a secretarului unității administrativ-teritoriale în vederea realizării înregistrării sistematice, nu sunt supuse impozitului pe venitul din transferul proprietăților imobiliare.
 
 (12) Pentru înscrierea în cartea funciară a drepturilor reale în condițiile alin. (10) și (11), registratorii de carte funciară nu solicită dovada îndeplinirii obligației de plată a acestui impozit.
 
@@ -84,7 +84,7 @@ d) alte sume încasate în condițiile legii.
 
 (24) Planul cadastral al imobilelor și cărțile funciare deschise potrivit alin. (23) reflectă situația tehnică și juridică actuală a imobilelor.
 
-(25) În aplicarea prevederilor alin. (23) și (24), ca urmare a sesizării camerei notarilor publici, potrivit dispozițiilor art. 11 alin. (2) lit. g) și ale art. 12 alin. (4), notarii publici eliberează certificatele de moștenitor pentru succesiunile nedezbătute, respectiv certificatele de înscriere a posesorului ca proprietar, la cererea persoanelor interesate.
+(25) În aplicarea prevederilor alin. (23) și (24), ca urmare a sesizării camerei notarilor publici, potrivit dispozițiilor art. 11 alin. (2) lit. g) și ale art. 12 alin. (4), notarii publici eliberează certificatele de moștenitor pentru succesiunile nedezbătute.
 
 (26) Programul național de cadastru și carte funciară prevăzut la alin. (23) se aprobă prin hotărâre a Guvernului.
 
