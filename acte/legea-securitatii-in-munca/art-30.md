@@ -14,7 +14,7 @@ b) accidentul suferit de persoanele care îndeplinesc sarcini de stat sau de int
 
 c) accidentul survenit în cadrul activităților cultural-sportive organizate, în timpul și din cauza îndeplinirii acestor activități;
 
-d) accidentul suferit de orice persoană, ca urmare a unei acțiuni întreprinse din proprie inițiativă pentru salvarea de vieți omenești;
+d) accidentul suferit de orice persoană ca urmare a unei acțiuni întreprinse din propria inițiativă pentru salvarea de vieți omenești, precum și accidentul suferit în timpul intervenției de urgență sau al pregătirii în vederea participării la aceasta, pe durata efectuării serviciului de voluntariat organizat conform prevederilor legale.
 
 e) accidentul suferit de orice persoană, ca urmare a unei acțiuni întreprinse din proprie inițiativa pentru prevenirea ori înlăturarea unui pericol care amenința avutul public și privat;
 
