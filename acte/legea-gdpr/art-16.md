@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 16
+
+Prezenta lege intră în vigoare la 5 zile de la data publicării în Monitorul Oficial al României, Partea I.

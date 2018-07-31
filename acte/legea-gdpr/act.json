@@ -1,0 +1,43 @@
+{
+  "cod": "legea-gdpr",
+  "titlu": "Aplicarea GDPR (Legea nr. 190/2018)",
+  "in_vigoare_din": "2018-07-31",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 651 din 26 iulie 2018",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/203151",
+  "articole": 16,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale Obiectul legii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Reguli speciale privind prelucrarea unor categorii de date cu caracter personal Prelucrarea datelor genetice, a datelor biometrice sau a datelor privind sănătatea"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Derogări Prelucrarea datelor cu caracter personal în scopuri jurnalistice sau în scopul exprimării academice, artistice sau literare"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Responsabilul cu protecția datelor Desemnarea și sarcinile responsabilului cu protecția datelor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Organisme de certificare Acreditarea organismelor de certificare"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Măsuri corective și sancțiuni Dispoziții generale privind măsuri corective și sancțiuni"
+    }
+  ]
+}
