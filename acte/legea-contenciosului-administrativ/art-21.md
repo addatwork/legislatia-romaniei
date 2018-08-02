@@ -1,17 +1,13 @@
 ---
 articol: 21
-titlu: "Căile extraordinare de atac"
+titlu: ""
 cale: ["Capitolul II"]
 ---
 
-# Articolul 21 - Căile extraordinare de atac
+# Articolul 21
 
-(1) Abrogat.
+(1) Constituie motiv de revizuire, care se adaugă la cele prevăzute de Codul de procedură civilă, pronunțarea hotărârilor rămase definitive prin încălcarea principiului priorității dreptului Uniunii Europene, reglementat la art. 148 alin. (2) coroborat cu art. 20 alin. (2) din Constituția României, republicată.
 
-(2) Constituie motiv de revizuire, care se adaugă la cele prevăzute de Codul de procedură civilă, pronunțarea hotărârilor rămase definitive și irevocabile prin încălcarea principiului priorității dreptului comunitar, reglementat de art. 148 alin. (2), coroborat cu art. 20 alin. (2) din Constituția României, republicată. Cererea de revizuire se introduce în termen de 15 zile de la comunicare, care se face, prin derogare de la regula consacrată de art. 17 alin. (3), la cererea temeinic motivată a părții interesate, în termen de 15 zile de la pronunțare
+(2) Sunt supuse revizuirii, pentru motivul prevăzut la alin. (1), și hotărârile definitive care nu evocă fondul.
 
-] Cererea de revizuire se soluționează de urgență și cu precădere, într-un termen maxim de 60 de zile de la înregistrare.
-
-> Alin. (2) teza a doua nu mai produce efecte din 13 martie 2011: declarat neconstituțional prin Decizia Curții Constituționale nr. 1.609/2010 (Monitorul Oficial nr. 70 din 27 ianuarie 2011).
-
-> Alin. (2) teza întâi este neconstituțional în măsura în care exclude revizuirea hotărârilor definitive și irevocabile ale instanțelor de recurs care nu evocă fondul cauzei: Decizia Curții Constituționale nr. 1.039/2012 (Monitorul Oficial nr. 61 din 29 ianuarie 2013).
+(3) Cererea de revizuire se introduce în termen de o lună de la data comunicării hotărârii definitive și se soluționează de urgență și cu precădere.

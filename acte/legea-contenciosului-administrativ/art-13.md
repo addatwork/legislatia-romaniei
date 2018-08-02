@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 13 - Citarea părților, relații
 
-(1) La primirea cererii, instanța dispune citarea părților și poate cere autorității al cărei act este atacat să îi comunice de urgență acel act, împreună cu întreaga documentație care a stat la baza emiterii lui, precum și orice alte lucrări necesare pentru soluționarea cauzei.
+(1) La primirea cererii, instanța dispune citarea părților. Autoritatea publică emitentă va comunica împreună cu întâmpinarea actul atacat împreună cu întreaga documentație care a stat la baza emiterii lui, precum și orice alte lucrări necesare pentru soluționarea cauzei. Instanța poate solicita emitentului orice alte lucrări necesare pentru soluționarea cauzei.
 
 (2) În situația în care reclamant este un terț în sensul art. 1 alin. (2) sau când acțiunea este introdusă de Avocatul Poporului ori de Ministerul Public, instanța va cere autorității publice emitente să îi comunice de urgență actul atacat împreună cu documentația care a stat la baza emiterii lui, precum și orice alte lucrări necesare pentru soluționarea cauzei.
 

@@ -12,7 +12,9 @@ a) persoană vătămată - orice persoană titulară a unui drept ori a unui int
 
 b) autoritate publică - orice organ de stat sau al unităților administrativ-teritoriale care acționează, în regim de putere publică, pentru satisfacerea unui interes legitim public; sunt asimilate autorităților publice, în sensul prezentei legi, persoanele juridice de drept privat care, potrivit legii, au obținut statut de utilitate publică sau sunt autorizate să presteze un serviciu public, în regim de putere publică;
 
-c) act administrativ - actul unilateral cu caracter individual sau normativ emis de o autoritate publică, în regim de putere publică, în vederea organizării executării legii sau a executării în concret a legii, care dă naștere, modifică sau stinge raporturi juridice; sunt asimilate actelor administrative, în sensul prezentei legi, și contractele încheiate de autoritățile publice care au ca obiect punerea în valoare a bunurilor proprietate publică, executarea lucrărilor de interes public, prestarea serviciilor publice, achizițiile publice; prin legi speciale pot fi prevăzute și alte categorii de contracte administrative supuse competenței instanțelor de contencios administrativ;
+c) act administrativ - actul unilateral cu caracter individual sau normativ emis de o autoritate publică, în regim de putere publică, în vederea organizării executării legii sau a executării în concret a legii, care dă naștere, modifică sau stinge raporturi juridice;
+
+c^1) sunt asimilate actelor administrative, în sensul prezentei legi, și contractele încheiate de autoritățile publice care au ca obiect punerea în valoare a bunurilor proprietate publică, executarea lucrărilor de interes public, prestarea serviciilor publice, achizițiile publice; prin legi speciale pot fi prevăzute și alte categorii de contracte administrative;
 
 d) act administrativ-jurisdicțional - actul emis de o autoritate administrativă învestită, prin lege organică, cu atribuții de jurisdicție administrativă specială;
 
