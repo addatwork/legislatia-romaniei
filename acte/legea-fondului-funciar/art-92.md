@@ -32,15 +32,17 @@ i) infrastructuri de comunicații radio-TV sau telefonie, drumuri publice și pr
 
 (4) Culturile energetice nonagricole se pot înființa numai pe terenurile arabile, de clasa a IV-a - a V-a de calitate, stabilită de către oficiile de studii pedologice și agrochimice. Distanța minimă la care se amplasează aceste culturi față de celelalte culturi agricole învecinate este egală cu cel puțin înălțimea culturii energetice ajunse la maturitate.
 
+(4^1) În situația în care se realizează lucrări de împădurire, crearea de suprafețe împădurite sau perdele de protecție pe terenuri agricole situate în extravilan, se aplică procedura cu privire la scoaterea din circuitul agricol a terenurilor, fără plata tarifului la Fondul de ameliorare a fondului funciar.
+
 (5) Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan, precum și a terenurilor silvice se face cu plata tarifelor prevăzute în anexele nr. 1 și 2 la prezenta lege de către beneficiari. Din aceste tarife se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Dezvoltării Rurale, respectiv a Ministerului Apelor și Pădurilor.
 
-(6) Prin excepție de la alin. (5) nu se datorează tarifele prevăzute în anexele nr. 1 și 2 pentru:
+(6) Prin excepție de la alin. (5), tariful prevăzut în anexa nr. 1 nu se datorează pentru scoaterea din circuitul agricol a terenurilor situate în extravilan privind:
 
 a) amplasarea construcțiilor care servesc activităților agricole, anexele gospodărești ale exploatațiilor agricole, lucrările de îmbunătățiri funciare și regularizarea cursurilor de apă, canalizare, realizarea surselor de apă potabilă, puțuri, aducții de apă pentru exploatația agricolă, obiective meteorologice, obiective de investiții de interes național, județean sau local, declarate de utilitate publică, în condițiile legislației în vigoare;
 
 b) în cazul perimetrelor agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
 
-(7) De asemenea, se exceptează de la plata tarifelor prevăzute în anexele nr. 1 și 2 perimetrele agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
+(7) Abrogat.
 
 (8) Soldul Fondului de ameliorare a fondului funciar constituit potrivit legii, rămas neutilizat la finele anului, se reportează în anul următor și se utilizează cu aceeași destinație.
 

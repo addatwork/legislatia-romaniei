@@ -10,13 +10,17 @@ cale: ["Capitolul VII"]
 
 (2) Perioada aprobată la alin. (1) pentru scoaterea temporară din circuitul agricol se poate prelungi cu încă 2 ani din motive temeinic justificate de către beneficiari, cu plata tarifului prevăzut la alin. (1).
 
+(2^1) Pentru terenurile scoase temporar din circuitul agricol, beneficiarii pot solicita scoaterea definitivă din circuitul agricol, la expirarea perioadei de scoatere temporară din circuitul agricol, cu obligația achitării a jumătate din tariful prevăzut în anexa nr. 1, în condițiile prevăzute de dispozițiile art. 92 alin. (6).
+
 (3) Beneficiarii aprobării au obligația de a reda terenurile în circuitul agricol, la clasa de calitate și categoria de folosință avute anterior aprobării, în termen de un an de la expirarea perioadei de scoatere temporară din circuitul agricol.
 
 (4) În cazul în care beneficiarul aprobării scoaterii temporare din circuitul agricol nu execută lucrările de calitate și la termenul prevăzut la alin. (3), în baza constatării situației de fapt, direcția pentru agricultură județeană dispune să se execute lucrările de redare, cu cheltuieli din tariful depus.
 
 (5) Redarea sau introducerea în circuitul agricol a terenurilor situate în extravilan, inclusiv a terenurilor situate în extravilan prevăzute la art. 101 alin. (1), se aprobă prin decizie emisă de către direcțiile pentru agricultură județene, în baza studiului pedologic și agrochimic și a procesului-verbal de constatare a situației din teren.
 
-(6) În cazul terenurilor cu destinație specială prevăzute la art. 2 lit. e), redarea sau introducerea în circuitul agricol a acestora se aprobă prin decizie emisă de către direcția de specialitate din cadrul Ministerului Agriculturii și Dezvoltării Rurale, în baza avizului Ministerului Apărării Naționale, a studiului pedologic și agrochimic și a procesului-verbal de constatare a situației din teren.
+(5^1) Introducerea în circuitul agricol a terenurilor cu altă destinație decât agricolă, fără construcții, se aprobă prin decizie emisă de către direcția pentru agricultură județeană, în baza studiului pedologic și agrochimic și a procesului-verbal de constatare a situației din teren.
+
+(6) În cazul terenurilor cu destinație specială prevăzute la art. 2 lit. e), redarea sau introducerea în circuitul agricol a acestora se aprobă prin decizie emisă de către direcția de specialitate din cadrul Ministerului Agriculturii și Dezvoltării Rurale, în baza avizului ministerului de resort, a studiului pedologic și agrochimic și a procesului-verbal de constatare a situației din teren.
 
 (7) Redarea în circuitul agricol a terenurilor cu suprafețele ce depășesc 100 ha se aprobă prin hotărâre a Guvernului, inițiată de Ministerul Agriculturii și Dezvoltării Rurale.
 

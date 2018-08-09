@@ -6,7 +6,7 @@ cale: ["Capitolul VII"]
 
 # Articolul 94
 
-Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan pentru amplasarea construcțiilor prevăzute la art. 92 alin. (2) și (3) se aprobă după cum urmează:
+Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan se aprobă după cum urmează:
 
 a) prin decizie a directorului direcției pentru agricultură județene, pentru terenurile agricole de până la 1 ha, inclusiv;
 
