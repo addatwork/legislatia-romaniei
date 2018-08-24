@@ -20,4 +20,10 @@ b) pentru sumele care se fac venit integral la bugetul de stat, organelor de spe
 
 (3) Executarea se face în condițiile prevăzute de dispozițiile legale privind executarea silită a creanțelor fiscale.
 
+(3^1) În cazul în care contravenientul își schimbă domiciliul fiscal, organul fiscal local de la domiciliul anterior transferă organului fiscal local de la noul domiciliu dosarul fiscal al contravenientului cuprinzând titlurile executorii provenite din sancțiuni contravenționale, neîncasate sau încasate parțial pentru diferență, precum și orice alte acte de executare silită întocmite cu respectarea prevederilor legale.
+
+(3^2) Organul fiscal local de la noul domiciliu continuă procedura de executare silită în baza actelor administrative fiscale emise de organul fiscal local de la domiciliul fiscal anterior al contravenientului.
+
+(3^3) Sumele încasate în cursul procedurii de executare silită prevăzute la alin. (3^2) se fac venit la bugetul local al unității administrativ-teritoriale de la noul domiciliu fiscal al contravenientului.
+
 (4) Împotriva actelor de executare se poate face contestație la executare, în condițiile legii.
