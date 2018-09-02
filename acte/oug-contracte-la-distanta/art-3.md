@@ -24,7 +24,7 @@ e) pentru crearea, dobândirea sau transferul unui bun imobil sau al unor dreptu
 
 f) având ca obiect construirea unor clădiri noi, transformarea substanțială a unor clădiri existente și închirierea de locuințe în scopuri rezidențiale;
 
-g) care intră sub incidența Ordonanței Guvernului nr. 107/1999 privind activitatea de comercializare a pachetelor de servicii turistice, republicată;
+g) având ca obiect pachetele, astfel cum sunt definite la art. 3 pct. 12 din Ordonanța Guvernului nr. 2/2018 privind pachetele de servicii de călătorie și serviciile de călătorie asociate, precum și pentru modificarea unor acte normative, cu excepția art. 6 alin. (7), art. 8 alin. (2) și (6), art. 21 și art. 22 care se aplică în cazul călătorilor astfel cum sunt definiți la art. 3 pct. 2 din Ordonanța Guvernului nr. 2/2018;
 
 h) care intră sub incidența Ordonanței de urgență a Guvernului nr. 14/2011 pentru protecția consumatorilor la încheierea și executarea contractelor privind dobândirea dreptului de folosință pe o perioadă determinată a unuia sau a mai multor spații de cazare, a contractelor pe termen lung privind dobândirea unor beneficii pentru produsele de vacanță, a contractelor de revânzare, precum și a contractelor de schimb;
 
