@@ -16,4 +16,4 @@ b) unități sanitare publice și private cu paturi.
 
 (3) Modalitatea de utilizare și completare a dosarului electronic de sănătate al pacientului va fi stabilită prin norme metodologice de aplicare a prevederilor referitoare la dosarul electronic de sănătate al pacientului, care se aprobă prin hotărâre a Guvernului.
 
-> Alin. (2) și (3) este suspendat din 26 iulie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 498/2018 (Monitorul Oficial nr. 650 din 26 iulie 2018).
+> Alin. (2) și (3) nu mai produce efecte din 9 septembrie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 498/2018 (Monitorul Oficial nr. 650 din 26 iulie 2018).
