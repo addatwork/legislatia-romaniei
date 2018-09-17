@@ -14,7 +14,7 @@ b) actele doveditoare privind calitatea solicitantului și relația acestuia cu 
 
 c) actele doveditoare care să ateste îndeplinirea perioadelor prevăzute de art. 2;
 
-d) dovada eliberată de angajator sau organele competente privind veniturile realizate;
+d) dovada privind veniturile realizate, eliberată de angajator/plătitorul de venit sau de organele fiscale competente, ori declarația fiscală, prevăzută de lege, pentru categoriile de venituri prevăzute la art. 3, pentru care Legea nr. 227/2015, cu modificările și completările ulterioare, nu prevede emiterea unei decizii de impunere din partea organului fiscal central;
 
 e) dovada privind suspendarea activității pentru perioada în care se solicită concediul pentru creșterea copilului;
 
