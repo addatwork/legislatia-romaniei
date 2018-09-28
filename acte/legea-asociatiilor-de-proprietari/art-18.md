@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 18
+
+Dacă numărul proprietarilor dintr-un condominiu scade sub 3 ca urmare a unor acte de înstrăinare, proprietarul sau proprietarii cer judecătoriei în a cărei circumscripție teritorială se află imobilul încetarea personalității juridice.

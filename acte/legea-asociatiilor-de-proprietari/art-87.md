@@ -1,0 +1,11 @@
+---
+articol: 87
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 6-a"]
+---
+
+# Articolul 87
+
+(1) Cheltuielile pe beneficiari reprezintă cheltuielile aferente serviciilor de care beneficiază în mod individual proprietarii, toți sau în parte, gestionate financiar prin intermediul asociației de proprietari.
+
+(2) Cheltuielile pe beneficiari se repartizează conform valorii care revine fiecărui beneficiar în cauză, pe baza facturilor/documentelor justificative.

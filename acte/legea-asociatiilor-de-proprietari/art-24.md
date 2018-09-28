@@ -1,0 +1,11 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 24
+
+(1) Proprietarii condominiilor, persoane fizice sau juridice, destinate în întregime închirierii, în care sunt constituite asociații de chiriași, pot să încredințeze asociațiilor de chiriași administrarea părților comune din condominiu.
+
+(2) Administrarea părților comune conform prevederilor alin. (1) se face numai în baza unui contract de dare în administrare semnat între proprietar și asociația de chiriași, numai cu acordul majorității chiriașilor membri ai asociației de chiriași.

@@ -1,0 +1,9 @@
+---
+articol: 68
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 68
+
+Pentru protejarea intereselor proprietarilor și ale asociației de proprietari împotriva riscurilor aferente activității de administrare într-un condominiu, administratorii, la solicitarea asociațiilor de proprietari, sunt obligați să încheie, pe cheltuială proprie, polițe de asigurare de răspundere civilă profesională.

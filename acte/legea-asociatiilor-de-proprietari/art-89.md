@@ -1,0 +1,9 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 6-a"]
+---
+
+# Articolul 89
+
+Pentru proprietarii care beneficiază de anumite servicii de utilități și determină consumuri suplimentare, în condițiile în care nu există nicio interdicție legală în acest sens, calculul cotei de contribuție aferente cheltuielilor pe beneficiari se face conform baremelor stabilite prin normativele tehnice în vigoare sau, în lipsa acestora, conform deciziei comitetului executiv, în funcție de cantitatea consumată.

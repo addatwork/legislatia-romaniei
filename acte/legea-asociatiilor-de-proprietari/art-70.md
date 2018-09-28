@@ -1,0 +1,11 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea 1"]
+---
+
+# Articolul 70
+
+(1) Toate veniturile obținute din exploatarea proprietății comune, inclusiv veniturile din dobânzi bancare, aparțin asociației de proprietari.
+
+(2) Veniturile prevăzute la alin. (1) alimentează numai fondul de reparații al asociației de proprietari și nu se plătesc proprietarilor. Lista acestor venituri, precum și cheltuielile aferente lor sunt prezentate semestrial, într-un raport afișat la avizierul asociației, și se evidențiază în registrul unic de venituri și cheltuieli al asociației de proprietari.

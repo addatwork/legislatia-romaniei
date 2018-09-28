@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 14
+
+În cazul condominiilor din ansamblurile rezidențiale, proprietarii/dezvoltatorii ansamblurilor rezidențiale, în calitate de vânzători, trebuie să îi informeze la momentul înstrăinării pe cumpărători cu privire la necesitatea constituirii asociațiilor de proprietari, în condițiile prezentei legi.

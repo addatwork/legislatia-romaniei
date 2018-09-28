@@ -1,0 +1,9 @@
+---
+articol: 81
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 2-a"]
+---
+
+# Articolul 81
+
+Orice proprietar are dreptul de a contracta, în nume și pe cheltuiala proprie, lucrări de expertiză tehnică a proprietății sale individuale sau a proprietății comune și/sau expertiză contabilă a cheltuielilor asociației de proprietari, cu o persoană fizică sau juridică autorizată, conform legislației în vigoare.

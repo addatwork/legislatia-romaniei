@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 42
+
+În cazul distrugerii în întregime sau parțială a condominiului, se aplică prevederile art. 657 din Legea nr. 287/2009, republicată, cu modificările ulterioare.
