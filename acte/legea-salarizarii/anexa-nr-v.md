@@ -505,13 +505,13 @@ Articolul 12
 
 (1) Pe perioada mandatului, președintele și vicepreședintele Consiliului Superior al Magistraturii primesc o indemnizație de încadrare egală cu cea a președintelui, respectiv a vicepreședintelui Înaltei Curți de Casație și Justiție.
 
-(2) Membrii aleși ai Consiliului Superior al Magistraturii, care au funcția de judecător sau procuror, cu excepția celor prevăzuți la alin. (1), primesc lunar pentru activitatea desfășurată o indemnizație de încadrare egală cu cea a unui președinte de secție al Înaltei Curți de Casație și Justiție.
+(2) Membrii aleși ai Consiliului Superior al Magistraturii, cu excepția celor prevăzuți la alin. (1), primesc lunar pentru activitatea desfășurată o indemnizație de încadrare egală cu cea a unui președinte de secție al Înaltei Curți de Casație și Justiție.
 
 (3) La indemnizațiile prevăzute la alin. (1) și (2) se includ sporurile prevăzute de prezenta lege.
 
 (4) Membrii Consiliului Superior al Magistraturii prevăzuți la alin. (1) și (2) beneficiază și de o indemnizație de membru egală cu 25% din indemnizația brută lunară maximă a judecătorului de la Înalta Curte de Casație și Justiție.
 
-(5) Membrii de drept ai Consiliului Superior al Magistraturii și reprezentanții societății civile beneficiază de o indemnizație de membru egală cu 50% din indemnizația brută lunară maximă a judecătorului de la Înalta Curte de Casație și Justiție.
+(5) Membrii de drept ai Consiliului Superior al Magistraturii beneficiază de o indemnizație de membru egală cu 50% din indemnizația brută lunară maximă a judecătorului de la Înalta Curte de Casație și Justiție.
 
 (6) În baza de calcul al indemnizației de membru al Consiliului Superior al Magistraturii, prevăzută la alin. (4) și (5), nu se includ sporurile stabilite de prezenta lege.
 
