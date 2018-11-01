@@ -17,5 +17,3 @@ cale: ["Titlul III", "Capitolul I"]
 (4) Organul fiscal central competent notifică contribuabilul ori de câte ori intervin modificări cu privire la calitatea de contribuabil mare sau, după caz, contribuabil mijlociu.
 
 (5) În scopul administrării de către organul fiscal central a obligațiilor fiscale datorate de un grup fiscal constituit potrivit prevederilor Codului fiscal, prin ordin al președintelui A.N.A.F. se poate stabili competența de administrare în sarcina altor organe fiscale decât cele prevăzute la alin. (1). Organul fiscal central desemnat este competent să administreze obligațiile fiscale datorate de toți membrii grupului.
-
-> Aplicarea alin. (3^1) este amânată până la 1 noiembrie 2018: Ordonanța de urgență a Guvernului nr. 71/2018 (Monitorul Oficial nr. 625 din 19 iulie 2018).
