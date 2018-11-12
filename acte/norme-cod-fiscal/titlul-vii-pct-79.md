@@ -169,3 +169,5 @@ d) în situația în care se efectuează ajustarea prevăzută la lit. c) și ul
 – ajustare în favoarea statului: 3.840 lei – 3.360 lei = 480 lei - nu se efectuează, fiind sub nivelul minim de 1.000 lei.
 
 În ultimul an al perioadei de ajustare, respectiv anul 2020, ajustarea se va efectua similar celei de la sfârșitul anului 2019.
+
+(21) Abrogat.

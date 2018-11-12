@@ -48,4 +48,6 @@ Valoarea fiscală a activelor respective se amortizează linear sau degresiv pot
 
 Valoarea fiscală a activelor respective se amortizează linear sau degresiv potrivit art. 28 din Codul fiscal. Pentru aceste active contribuabilul nu poate opta pentru amortizarea accelerată.
 
+(4) Abrogat.
+
 (5) În înțelesul prevederilor art. 22 alin. (7) din Codul fiscal, activele considerate noi sunt cele care nu au fost utilizate anterior datei achiziției.

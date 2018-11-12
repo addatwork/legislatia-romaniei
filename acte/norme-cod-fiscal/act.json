@@ -1,16 +1,16 @@
 {
   "cod": "norme-cod-fiscal",
   "titlu": "Normele metodologice ale Codului fiscal (HG nr. 1/2016)",
-  "in_vigoare_din": "2018-06-22",
+  "in_vigoare_din": "2018-11-12",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 22 din 13 ianuarie 2016",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 435/2018",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 516 din 22 iunie 2018",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/201818"
+    "titlu": "Hotărârea Guvernului nr. 874/2018",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 954 din 12 noiembrie 2018",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/206677"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/200819",
-  "articole": 636,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/206558",
+  "articole": 639,
   "anexe": 51,
   "cuprins": [
     {
@@ -631,7 +631,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 9-a",
-      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate în cazul persoanelor care nu realizează venituri 20^1."
+      "denumire": "Stabilirea contribuției de asigurări sociale de sănătate în cazul persoanelor care nu realizează venituri"
     },
     {
       "nivel": 1,
@@ -1067,6 +1067,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 9-a",
       "denumire": "Plata taxei la buget"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Registrul operatorilor intracomunitari"
     },
     {
       "nivel": 1,
