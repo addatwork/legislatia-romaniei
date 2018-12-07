@@ -103,7 +103,7 @@ Capitolul II - Salarii de bază pentru personalul auxiliar de specialitate din c
 |  |  | M | 15-20 ani | 5110 | 2,04 |
 |  |  | M | 10-15 ani | 5008 | 2,00 |
 |  |  | M | 5-10 ani | 4905 | 1,96 |
-|  |  | M | Baza 1-5 ani | 4819 | 1,93 |
+|  |  | M | Baza 6 luni-5 ani | 4819 | 1,93 |
 | 11 | Grefier, grefier statistician, grefier documentarist, grefier arhivar, grefier registrator, treapta II | M | Peste 20 ani | 5110 | 2,04 |
 |  |  | M | 15-20 ani | 5008 | 2,00 |
 |  |  | M | 10-15 ani | 4905 | 1,96 |

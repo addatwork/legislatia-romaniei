@@ -40,7 +40,7 @@ NOTĂ:
 | --- | --- | --- | --- | --- | --- | --- |
 | 1. | Inspector școlar general*) | S | 8375 | 9283 | 3,35 | 3,71 |
 | 2. | Inspector școlar general adjunct*) | S | 7871 | 8678 | 3,15 | 3,47 |
-| 3. | Director casa corpului didactic*) | S | 7250 | 7871 | 2,90 | 3,15 |
+| 3. | Director casa corpului didactic*) | S | 7871 | 8678 | 3,15 | 3,47 |
 | 4. | Inspector școlar de specialitate, inspector școlar*) | S | 7250 | 7871 | 2,90 | 3,15 |
 | 5. | Director unitate de învățământ*) **) | S | 7000 | 7382 | 2,80 | 2,95 |
 | 6. | Director adjunct unitate de învățământ*) **) | S | 6975 | 7100 | 2,79 | 2,84 |

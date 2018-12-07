@@ -315,9 +315,15 @@ b) alte drepturi care nu sunt de natură salarială, stabilite în condițiile l
 
 (2) Drepturile prevăzute la alin. (1) se acordă în condițiile și limitele prevăzute în actele normative prin care sunt reglementate.
 
-Capitolul II
+Articolul 8
 
-A. Salarizarea personalului contractual din administrația publică centrală de specialitate, servicii deconcentrate ale ministerelor și ale altor organe centrale de specialitate, prefecturi, consilii județene, municipii, administrația publică locală - consilii, primării și servicii publice din subordinea acestora
+(1) Funcționarii publici din administrația publică locală cu locul de muncă în localitățile din Rezervația Biosferei «Delta Dunării» prevăzute în anexa la Hotărârea Guvernului nr. 395/1996 pentru aprobarea Programului special privind unele măsuri și acțiuni pentru sprijinirea dezvoltării economico-sociale a județului Tulcea și a Rezervației Biosferei «Delta Dunării», cu modificările ulterioare, beneficiază de un spor de izolare de până la 20% din salariul de bază.
+
+(2) Mărimea concretă a sporului, precum și condițiile de acordare a acestuia se stabilesc de către ordonatorul principal de credite, cu consultarea sindicatelor sau, după caz, a reprezentanților salariaților. Sporul de izolare nu se ia în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzute la art. 25.
+
+(3) Personalului prevăzut la alin. (1) nu îi sunt aplicabile prevederile altor acte normative privind sporul de izolare.
+
+Capitolul II - A. Salarizarea personalului contractual din administrația publică centrală de specialitate, servicii deconcentrate ale ministerelor și ale altor organe centrale de specialitate, prefecturi, consilii județene, municipii, administrația publică locală - consilii, primării și servicii publice din subordinea acestora
 
 I. Salarii pentru administrația publică centrală
 
@@ -334,7 +340,7 @@ a) Funcții de conducere
 | 4 | Director general, inspector de stat șef, inspector general | S | 9476 | 11055 | 3,79 | 4,42 |
 | 5 | Director general adjunct, inspector de stat șef adjunct, inspector general adjunct | S | 8774 | 10529 | 3,51 | 4,21 |
 | 6 | Director, inspector șef, șef sector, șef compartiment | S | 8774 | 10529 | 3,51 | 4,21 |
-| 7 | Director adjunct, inspector șef adjunct, contabil șef, inginer șef | S | 8949 | 10002 | 3,58 | 4,00 |
+| 7 | Director adjunct, inspector șef adjunct, contabil șef, inginer șef | S | 8700 | 10002 | 3,48 | 4,00 |
 | 8 | Șef serviciu, șef secție, președinte federație | S | 8247 | 9476 | 3,30 | 3,79 |
 | 9 | Șef birou, șef atelier, șef laborator, șef oficiu, secretar general federație | S | 7546 | 8072 | 3,02 | 3,23 |
 
@@ -1546,6 +1552,14 @@ Articolul 4
 (1) Persoanele încadrate în funcții contractuale de debutant vor fi salarizate la acest nivel până la expirarea perioadei de cel puțin 6 luni, dar nu mai mare de 1 an și vor fi promovate, pe bază de examen, în funcția, gradul sau treapta profesională imediat superioară.
 
 (2) Absolvenții învățământului superior de lungă și scurtă durată, care la data trecerii pe funcția corespunzătoare studiilor absolvite erau încadrați pe funcții cu un nivel de studii inferior, specifice domeniului în care au absolvit studiile universitare, se încadrează la gradul profesional care să le asigure cel puțin salariul de bază avut, numai în măsura în care atribuțiile din fișa postului au fost modificate în mod corespunzător, păstrându-și gradația avută la data promovării.
+
+Articolul 5
+
+(1) Personalul contractual din administrația publică locală cu locul de muncă în localitățile din Rezervația Biosferei «Delta Dunării» prevăzute în anexa la Hotărârea Guvernului nr. 395/1996, cu modificările ulterioare, beneficiază de un spor de izolare de până la 20% din salariul de bază.
+
+(2) Mărimea concretă a sporului, precum și condițiile de acordare a acestuia se stabilesc de către ordonatorul principal de credite, cu consultarea sindicatelor sau, după caz, a reprezentanților salariaților. Sporul de izolare nu se ia în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzute la art. 25.
+
+(3) Personalului prevăzut la alin. (1) nu îi sunt aplicabile prevederile altor acte normative privind sporul de izolare.
 
 J. Reglementări specifice personalului de specialitate din cadrul Curții de Conturi
 

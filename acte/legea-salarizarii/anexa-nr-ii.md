@@ -168,7 +168,7 @@ a.1. Unități clinice
 | 41 | Tehnician dentar, principal *3) | M | 3850 | 1,54 |
 | 42 | Tehnician dentar *3) | M | 3750 | 1,50 |
 | 43 | Tehnician dentar, debutant *3) | M | 3610 | 1,44 |
-| 44 | Soră medicală, principal *4) | M | 3750 | 1,50 |
+| 44 | Soră medicală, principal *4) | M | 3800 | 1,52 |
 | 45 | Soră medicală *4) | M | 3700 | 1,48 |
 | 46 | Soră medicală, debutant *4) | M | 3610 | 1,44 |
 | 47 | Autopsier, principal | M | 3750 | 1,50 |
