@@ -12,6 +12,6 @@ Curțile de apel judecă:
 
 2. ca instanțe de apel, apelurile declarate împotriva hotărârilor pronunțate de tribunale în primă instanță;
 
-3. ca instanțe de recurs, în cazurile anume prevăzute de lege;
+3. ca instanțe de recurs, recursurile declarate împotriva hotărârilor pronunțate de tribunale în apel sau împotriva hotărârilor pronunțate în primă instanță de tribunale, care, potrivit legii, nu sunt supuse apelului, precum și în orice alte cazuri expres prevăzute de lege;
 
 4. orice alte cereri date prin lege în competența lor.

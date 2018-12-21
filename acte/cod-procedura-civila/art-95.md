@@ -12,6 +12,6 @@ Tribunalele judecă:
 
 2. ca instanțe de apel, apelurile declarate împotriva hotărârilor pronunțate de judecătorii în primă instanță;
 
-3. ca instanțe de recurs, în cazurile anume prevăzute de lege;
+3. ca instanțe de recurs, recursurile declarate împotriva hotărârilor pronunțate de judecătorii, care, potrivit legii, nu sunt supuse apelului și în orice alte cazuri expres prevăzute de lege;
 
 4. orice alte cereri date prin lege în competența lor.

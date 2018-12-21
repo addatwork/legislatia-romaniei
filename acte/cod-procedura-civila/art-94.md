@@ -12,7 +12,7 @@ Judecătoriile judecă:
 
 a) cererile date de Codul civil în competența instanței de tutelă și de familie, în afară de cazurile în care prin lege se prevede în mod expres altfel;
 
-b) cererile referitoare la înregistrările în registrele de stare civilă, potrivit legii;
+b) cererile referitoare la înregistrările în registrele de stare civilă, date de lege în competența instanțelor judecătorești;
 
 c) cererile având ca obiect administrarea clădirilor cu mai multe etaje, apartamente sau spații aflate în proprietatea exclusivă a unor persoane diferite, precum și cele privind raporturile juridice stabilite de asociațiile de proprietari cu alte persoane fizice sau persoane juridice, după caz;
 
@@ -29,6 +29,12 @@ h) cererile privind obligațiile de a face sau de a nu face neevaluabile în ban
 i) cererile de declarare judecătorească a morții unei persoane;
 
 j) cererile de împărțeală judiciară, indiferent de valoare;
+
+j^1) cererile în materie de moștenire, indiferent de valoare;
+
+j^2) cererile privind uzucapiunea, indiferent de valoare;
+
+j^3) cererile în materia fondului funciar, cu excepția celor date prin lege specială în competența altor instanțe;
 
 k) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei inclusiv, indiferent de calitatea părților, profesioniști sau neprofesioniști;
 
