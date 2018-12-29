@@ -46,6 +46,14 @@ j) prin excepție de la lit. a), cuantumul sporului prevăzut la art. 22 alin. (
 
 (4) În perioada 2019-2022 se va acorda anual o creștere a salariilor de bază, soldelor de funcție/salariilor de funcție, indemnizațiilor de încadrare, fiecare creștere reprezentând 1/4 din diferența dintre salariul de bază, solda de funcție/salariul de funcție, indemnizația de încadrare prevăzute de lege pentru anul 2022 și cel/cea din luna decembrie 2018. Creșterea respectivă și data de aplicare se stabilesc prin legea anuală a bugetului de stat cu respectarea prevederilor art. 6 lit. h).
 
+(4^1) Prin excepție de la prevederile alin. (4), personalul didactic de predare, personalul didactic auxiliar, personalul didactic de conducere și personalul de îndrumare și control din învățământ beneficiază:
+
+a) începând cu 1 ianuarie 2019 de prima tranșă de 1/4 din diferența dintre salariul de bază prevăzut de lege pentru anul 2022 și cel din luna decembrie 2018;
+
+b) începând cu 1 ianuarie 2020 de a doua tranșă de 1/4 din diferența dintre salariul de bază prevăzut de lege pentru anul 2022 și cel din luna decembrie 2018;
+
+c) începând cu 1 septembrie 2020 de salariile de bază prevăzute de lege pentru anul 2022.
+
 (5) Prin legea privind plafoanele unor indicatori specificați în cadrul fiscal-bugetar se pot stabili anual alte majorări salariale decât cele prevăzute de prezentul articol.
 
 (6) În situația în care, începând cu 1 ianuarie 2018, salariile de bază, soldele de funcție/salariile de funcție, indemnizațiile de încadrare sunt mai mari decât cele stabilite potrivit prezentei legi pentru anul 2022 sau devin ulterior mai mari ca urmare a majorărilor salariale reglementate, se acordă cele stabilite pentru anul 2022.
