@@ -74,7 +74,9 @@ f) permise de călătorie pe orice mijloace de transport, folosite în scopul pe
 
 g) primele de asigurare, precum și cu serviciile medicale furnizate sub formă de abonament plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății acestora, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4) lit. t);
 
-h) tichete cadou acordate potrivit legii, cu excepția destinațiilor și limitelor prevăzute la alin. (4) lit. a), tichete de masă, vouchere de vacanță și tichete de creșă, acordate potrivit legii.
+h) bilete de valoare sub forma tichetelor cadou acordate potrivit legii, cu excepția destinațiilor și limitelor prevăzute la alin. (4) lit. a), tichetelor de masă, voucherelor de vacanță, tichetelor de creșă și tichetelor culturale, acordate potrivit legii.
+
+i) indemnizația de hrană și indemnizația de vacanță acordate potrivit prevederilor Legii-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare.
 
 (4) Următoarele venituri nu sunt impozabile, în înțelesul impozitului pe venit:
 
