@@ -6,9 +6,9 @@ cale: ["Capitolul VII"]
 
 # Articolul 92
 
-(1) Se înființează, pe lângă Autoritatea Națională pentru Persoanele cu Handicap, Consiliul de analiză a problemelor persoanelor cu handicap, denumit în continuare Consiliul, cu rol consultativ, în următoarea componență:
+(1) Se înființează, pe lângă Autoritatea Națională pentru Persoanele cu Dizabilități, Consiliul de analiză a problemelor persoanelor cu handicap, denumit în continuare Consiliul, cu rol consultativ, în următoarea componență:
 
-a) președintele Autorității Naționale pentru Persoanele cu Handicap;
+a) președintele Autorității Naționale pentru Persoanele cu Dizabilități;
 
 b) președintele Consiliului Național al Dizabilității din România;
 
@@ -24,7 +24,7 @@ g) câte un reprezentant al organismelor administrației publice centrale și/sa
 
 (2) Consiliul are următoarele atribuții:
 
-a) emite avize consultative cu privire la proiectele de acte normative care au ca obiect protecția persoanelor cu handicap, inițiate de Autoritatea Națională pentru Persoanele cu Handicap sau de alte autorități competente;
+a) emite avize consultative cu privire la proiectele de acte normative care au ca obiect protecția persoanelor cu handicap, inițiate de Autoritatea Națională pentru Persoanele cu Dizabilități sau de alte autorități competente;
 
 b) analizează problematica protecției persoanelor cu handicap și propune măsuri privind îmbunătățirea condițiilor de viață ale acestora;
 
@@ -32,10 +32,10 @@ c) sesizează organele competente cu privire la încălcarea drepturilor persoan
 
 (3) Consiliul se întrunește în ședințe ordinare trimestriale, precum și în ședințe extraordinare ori de câte ori este necesar.
 
-(4) Convocarea membrilor se realizează de către Autoritatea Națională pentru Persoanele cu Handicap.
+(4) Convocarea membrilor se realizează de către Autoritatea Națională pentru Persoanele cu Dizabilități.
 
-(5) Ședințele se desfășoară la sediul Autorității Naționale pentru Persoanele cu Handicap sau în orice alt loc pe care aceasta îl propune.
+(5) Ședințele se desfășoară la sediul Autorității Naționale pentru Persoanele cu Dizabilități sau în orice alt loc pe care aceasta îl propune.
 
-(6) Secretariatul Consiliului se asigură de Autoritatea Națională pentru Persoanele cu Handicap.
+(6) Secretariatul Consiliului se asigură de Autoritatea Națională pentru Persoanele cu Dizabilități.
 
 (7) Modul de organizare și funcționare a Consiliului se aprobă prin ordin al ministrului muncii și justiției sociale, la propunerea Autorității Naționale pentru Persoanele cu Dizabilități.

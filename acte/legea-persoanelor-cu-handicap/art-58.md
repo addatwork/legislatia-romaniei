@@ -50,9 +50,9 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 
 (9) De dreptul prevăzut la alin. (2) poate beneficia copilul bolnav de SIDA numai pe perioada în care este îngrijit în familie.
 
-(10) Sumele aferente drepturilor prevăzute la alin. (1)-(5) și cheltuielilor de administrare se vor asigura prin bugetele proprii ale județelor/sectoarelor municipiului București din transferuri de la bugetul de stat către bugetele locale, prevăzute cu această destinație în bugetul Ministerului Muncii și Justiției Sociale.
+(10) Sumele aferente drepturilor prevăzute la alin. (1)-(5) și cheltuielilor de administrare se asigură prin bugetul Ministerului Muncii și Justiției Sociale, iar plata acestora se realizează de către Agenția Națională pentru Plăți și Inspecție Socială prin agențiile județene pentru plăți și inspecție socială, respectiv a municipiului București.
 
-(11) Plata drepturilor prevăzute la alin. (1)-(5) se realizează prin direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București.
+(11) Procedura de preluare de către agențiile județene pentru plăți și inspecție socială, respectiv a municipiului București a personalului cu atribuții în efectuarea plăților de la direcțiile generale de asistență socială și protecția copilului județene, respectiv ale sectoarelor municipiului București, procedura de acordare a plăților, precum și situațiile de suspendare, modificare, încetare a dreptului se stabilesc prin hotărâre a Guvernului, la propunerea Ministerului Muncii și Justiției Sociale.
 
 (12) Bugetul personal complementar prevăzut la alin. (4) lit. b) nu este luat în calcul la stabilirea altor drepturi și obligații.
 

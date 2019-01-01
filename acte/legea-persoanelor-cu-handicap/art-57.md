@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 (1) Dreptul la prestațiile sociale se stabilește prin decizie a directorului executiv al direcției generale de asistență socială și protecția copilului. în baza documentului care atestă încadrarea în grad de handicap din evidența direcțiilor generale de asistență socială și protecția copilului.
 
-(2) Plata prestațiilor sociale se face din oficiu, în baza deciziei directorului executiv al direcției generale de asistență socială și protecția copilului.
+(2) Plata prestației sociale se face în baza deciziei de plată emisă de directorul executiv al agenției județene pentru plăți și inspecție socială, respectiv a municipiului București, de către personalul cu atribuții în acest sens, preluat de la direcțiile generale de asistență socială și protecția copilului județene, respectiv ale sectoarelor municipiului București.
 
 (3) În situația în care persoana încadrată în grad de handicap nu dorește să beneficieze de prestații sociale poate depune cerere în acest sens.
 

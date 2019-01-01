@@ -22,4 +22,4 @@ e) donații, sponsorizări și alte surse, în condițiile legii.
 
 (3) Nivelul contribuției lunare de întreținere datorate de adulții cu handicap asistați în centre sau de susținătorii acestora, precum și metodologia de stabilire a acesteia se aprobă prin ordin al ministrului muncii și justiției sociale.
 
-(4) Pentru anumite servicii sociale furnizate persoanelor cu handicap se pot percepe taxe, în condițiile stabilite de furnizorii de servicii sociale publici sau privați acreditați, cu avizul Autorității Naționale pentru Persoanele cu Handicap.
+(4) Pentru anumite servicii sociale furnizate persoanelor cu handicap se pot percepe taxe, în condițiile stabilite de furnizorii de servicii sociale publici sau privați acreditați, cu avizul Autorității Naționale pentru Persoanele cu Dizabilități.

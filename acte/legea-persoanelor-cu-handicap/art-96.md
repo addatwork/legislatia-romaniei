@@ -6,7 +6,7 @@ cale: ["Capitolul VIII"]
 
 # Articolul 96
 
-(1) Autoritatea Națională pentru Persoanele cu Handicap poate finanța sau, după caz, cofinanța programe de interes național care au ca scop integrarea, incluziunea socială și profesională a persoanelor adulte cu handicap, precum și creșterea calității vieții acestora.
+(1) Autoritatea Națională pentru Persoanele cu Dizabilități poate finanța sau, după caz, cofinanța programe de interes național care au ca scop integrarea, incluziunea socială și profesională a persoanelor adulte cu handicap, precum și creșterea calității vieții acestora.
 
 (2) Programele de interes național prevăzute la alin. (1), complementare acțiunilor finanțate la nivel local, pot avea următoarele obiective generale:
 
@@ -20,10 +20,10 @@ d) informarea opiniei publice despre drepturile adulților cu handicap prin camp
 
 e) transcrierea sau traducerea materialelor informative și culturale în sistemele de acces la informație, specifice persoanelor încadrate în anumite categorii de handicap: alfabet Braille, înregistrări audio, scriere vizuală cu litere mărite, limbaj mimico-gestual, pictograme;
 
-f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Handicap;
+f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Dizabilități;
 
 g) dezvoltarea de servicii de asistență vie și alte forme sau servicii de asistență adecvată a handicapului.
 
-(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii și Justiției Sociale, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Handicap.
+(3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii și Justiției Sociale, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Dizabilități.
 
 (4) Metodologia de selectare și finanțare a programelor de interes național se aprobă prin ordin al ministrului muncii și justiției sociale.

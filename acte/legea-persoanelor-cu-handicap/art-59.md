@@ -16,7 +16,7 @@ c) să se prezinte pentru reevaluare, la solicitarea structurilor competente în
 
 d) să depună diligențele necesare pentru a beneficia de drepturile prevăzute de lege;
 
-e) să urmeze activitățile și serviciile prevăzute în planul de recuperare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
+e) să urmeze activitățile și serviciile prevăzute în planul de abilitare-reabilitare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
 
 f) să depună diligențe pentru încadrarea în muncă, în condițiile legii, în raport cu pregătirea, posibilitățile fizice și psihice, pe baza recomandărilor comisiei cu competență în domeniu;
 

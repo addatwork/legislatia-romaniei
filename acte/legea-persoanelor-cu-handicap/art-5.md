@@ -18,7 +18,7 @@ cale: ["Capitolul I"]
 
 5. angajare asistată - opțiunea de angajare care facilitează munca în locuri de muncă obișnuite de pe piața competitivă a muncii și care presupune oferirea de sprijin în căutarea locului de muncă și la locul de muncă, transport, tehnologii ajutătoare, instruire, specializare;
 
-6. asistent personal al persoanei cu handicap grav - persoana care supraveghează, acordă asistență și îngrijire copilului sau adultului cu handicap grav, pe baza planului de recuperare pentru copilul cu handicap, respectiv a planului individual de servicii al persoanei adulte cu handicap;
+6. asistent personal al persoanei cu handicap grav - persoana care supraveghează, acordă asistență și îngrijire copilului sau adultului cu handicap grav, pe baza planului de abilitare-reabilitare pentru copilul cu handicap, respectiv a planului individual de servicii al persoanei adulte cu handicap;
 
 7. asistent personal profesionist - persoana fizică atestată care asigură la domiciliul său îngrijirea și protecția adultului cu handicap grav sau accentuat, aflat în condițiile precizate de lege;
 

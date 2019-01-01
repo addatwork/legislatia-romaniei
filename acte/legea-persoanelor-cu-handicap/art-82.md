@@ -14,7 +14,7 @@ b) scutire de plată a impozitului pe profit, cu condiția ca cel puțin 75% din
 
 c) alte drepturi acordate de autoritățile administrației publice locale finanțate din fondurile proprii.
 
-(2) La începutul fiecărui an, unitățile protejate autorizate au obligația să prezinte raportul de activitate pentru anul precedent Autorității Naționale pentru Persoanele cu Handicap.
+(2) La începutul fiecărui an, unitățile protejate autorizate au obligația să prezinte raportul de activitate pentru anul precedent Autorității Naționale pentru Persoanele cu Dizabilități.
 
 (3) Nerespectarea obligației prevăzute la alin. (2) se sancționează cu suspendarea autorizației de funcționare ca unitate protejată sau, după caz, cu retragerea acesteia și cu obligația rambursării integrale a facilităților de care a beneficiat pe durata funcționării ca unitate protejată autorizată.
 

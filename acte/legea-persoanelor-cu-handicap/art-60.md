@@ -10,7 +10,7 @@ Persoana care are în îngrijire, supraveghere și întreținere un copil sau ad
 
 a) să asigure creșterea și îngrijirea corespunzătoare a persoanei cu handicap;
 
-b) să respecte și/sau să urmeze activitățile și serviciile prevăzute în planul de recuperare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
+b) să respecte și/sau să urmeze activitățile și serviciile prevăzute în planul de abilitare-reabilitare pentru copilul cu handicap, respectiv în planul individual de servicii al adultului cu handicap;
 
 c) să însoțească persoana cu handicap, la termenul necesar sau la solicitare, pentru evaluare și reevaluare, la comisiile cu competență în domeniu;
 

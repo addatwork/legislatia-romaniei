@@ -24,6 +24,6 @@ b) asistenții personali ai persoanelor cu handicap grav.
 
 (6^1) Dreptul prevăzut la alin. (1)-(6) se asigură în baza biletelor de călătorie gratuită care se tipăresc de către direcțiile generale de asistență socială și protecția copilului județene, respectiv ale sectoarelor municipiului București, costul tipăririi fiind suportat din bugetele acestora.
 
-(7) Sumele aferente drepturilor prevăzute la alin. (1)-(6) se asigură din bugetul de stat prin bugetul Autorității Naționale pentru Persoanele cu Handicap.
+(7) Sumele aferente drepturilor prevăzute la alin. (1)-(6) se asigură din bugetul de stat prin bugetul Autorității Naționale pentru Persoanele cu Dizabilități.
 
 (8) Modalitatea de acordare a drepturilor prevăzute la alin. (1)-(6) se stabilește prin hotărâre a Guvernului.

@@ -10,9 +10,9 @@ Asistentul personal are următoarele obligații principale:
 
 a) să participe, o dată la 2 ani, la instruirea organizată de angajator;
 
-b) să semneze un angajament, ca act adițional la contractul individual de muncă, prin care își asumă răspunderea de a realiza integral planul de recuperare pentru copilul cu handicap grav, respectiv planul individual de servicii al persoanei adulte cu handicap grav;
+b) să semneze un angajament, ca act adițional la contractul individual de muncă, prin care își asumă răspunderea de a realiza integral planul de abilitare-reabilitare pentru copilul cu handicap grav, respectiv planul individual de servicii al persoanei adulte cu handicap grav;
 
-c) să presteze pentru persoana cu handicap grav toate activitățile și serviciile prevăzute în contractul individual de muncă, în fișa postului și în planul de recuperare pentru copilul cu handicap grav, respectiv în planul individual de servicii al persoanei adulte cu handicap grav;
+c) să presteze pentru persoana cu handicap grav toate activitățile și serviciile prevăzute în contractul individual de muncă, în fișa postului și în planul de abilitare-reabilitare pentru copilul cu handicap grav, respectiv în planul individual de servicii al persoanei adulte cu handicap grav;
 
 d) să trateze cu respect, bună-credință și înțelegere persoana cu handicap grav și să nu abuzeze fizic, psihic sau moral de starea acesteia;
 
