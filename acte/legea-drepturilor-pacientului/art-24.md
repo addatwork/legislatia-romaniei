@@ -6,4 +6,6 @@ cale: ["Capitolul IV"]
 
 # Articolul 24
 
-Pacientul are acces la datele medicale personale.
+(1) Pacientul are acces la datele medicale personale.
+
+(2) Pacientul are dreptul de a desemna, printr-un acord consemnat în anexa la foaia de observație clinică generală, o persoană care să aibă acces deplin, atât în timpul vieții pacientului, cât și după decesul pacientului, la informațiile cu caracter confidențial din foaia de observație.
