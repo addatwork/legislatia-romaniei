@@ -20,7 +20,7 @@ d) ridicarea vehiculelor staționate neregulamentar.
 
 (3) Perioada în care titularul permisului de conducere nu are dreptul de a conduce un autovehicul, tractor agricol sau forestier ori tramvai se consideră perioadă de suspendare a exercitării dreptului de a conduce.
 
-(4) Retragerea permisului de conducere se dispune de către poliția rutieră dacă titularul acestuia a fost declarat inapt pentru a conduce vehicule pe drumurile publice de către o unitate de asistență medicală autorizată.
+(4) Retragerea permisului de conducere se dispune de către poliția rutieră în cazurile prevăzute la art. 22 alin. (6^3) și (8).
 
 (5) Anularea permisului de conducere se dispune de către poliția rutieră pe a cărei rază de competență s-a produs una dintre faptele prevăzute la art. 114.
 
