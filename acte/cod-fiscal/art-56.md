@@ -18,7 +18,7 @@ cale: ["Titlul III"]
 
 a) până la data de 25 ianuarie inclusiv a anului următor;
 
-b) până la data de 25 inclusiv a lunii următoare ultimului trimestru pentru care datorează impozit pe veniturile microîntreprinderilor, în situațiile prevăzute la art. 48 alin. (3^1) și art. 52;
+b) până la data de 25 inclusiv a lunii următoare primului trimestru pentru care datorează impozit pe profit, în situațiile prevăzute la art. 48 alin. (3^1) și art. 52; microîntreprinderile care exercită opțiunea prevăzută la art. 48 alin. (3^1) sau depășesc limita veniturilor, conform art. 52, în primul trimestru al anului fiscal, nu au obligația depunerii declarației informative privind beneficiarii sponsorizărilor;
 
 c) până la termenele prevăzute la alin. (3) și (4), după caz.
 

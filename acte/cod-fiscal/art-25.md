@@ -20,7 +20,7 @@ b) cheltuielile sociale, în limita unei cote de până la 5%, aplicată asupra 
 
 2. cheltuielile pentru funcționarea corespunzătoare a unor unități aflate în administrarea contribuabililor, precum: creșe, grădinițe, școli, muzee, biblioteci, cantine, baze sportive, cluburi, cămine de nefamiliști și altele asemenea;
 
-3. cheltuielile reprezentând: cadouri în bani sau în natură, inclusiv tichete cadou oferite salariaților și copiilor minori ai acestora, servicii de sănătate acordate în cazul bolilor profesionale și al accidentelor de muncă până la internarea într-o unitate sanitară, tichete de creșă acordate de angajator în conformitate cu legislația în vigoare, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, acordate de angajator pentru salariații proprii și membrii lor de familie, precum și contribuția la fondurile de intervenție ale asociațiilor profesionale ale minerilor;
+3. cheltuielile reprezentând: cadouri în bani sau în natură, inclusiv tichete cadou oferite salariaților și copiilor minori ai acestora, servicii de sănătate acordate în cazul bolilor profesionale și al accidentelor de muncă până la internarea într-o unitate sanitară, tichete culturale și tichete de creșă acordate de angajator în conformitate cu legislația în vigoare, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, acordate de angajator pentru salariații proprii și membrii lor de familie, precum și contribuția la fondurile de intervenție ale asociațiilor profesionale ale minerilor;
 
 4. alte cheltuieli cu caracter social efectuate în baza contractului colectiv de muncă sau a unui regulament intern;
 
@@ -135,6 +135,18 @@ r) cheltuielile cu beneficiile acordate salariaților în instrumente de capital
 s) cheltuielile înregistrate în evidența contabilă, indiferent de natura lor, dovedite ulterior ca fiind legate de fapte de corupție, potrivit legii;
 
 ș) cheltuielile din evaluarea/reevaluarea titlurilor de participare, dacă la data evaluării/reevaluării sunt îndeplinite condițiile prevăzute la art. 23 lit. i);
+
+(4^1) Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale se organizează de A.N.A.F., astfel cum se stabilește prin ordin al președintelui A.N.A.F. Registrul este public și se afișează pe site-ul A.N.A.F. Înscrierea în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale se realizează pe baza solicitării entității, dacă sunt îndeplinite cumulativ, la data depunerii cererii, următoarele condiții:
+
+a) desfășoară activitate în domeniul pentru care a fost constituită, pe baza declarației pe propria răspundere;
+
+b) și-a îndeplinit toate obligațiile fiscale declarative prevăzute de lege;
+
+c) nu are obligații fiscale restante la bugetul general consolidat, mai vechi de 90 de zile;
+
+d) a depus situațiile financiare anuale, prevăzute de lege;
+
+e) nu a fost declarată inactivă, potrivit art. 92 din Codul de procedură fiscală.
 
 (5) Regia Autonomă "Administrația Patrimoniului Protocolului de Stat" deduce la calculul rezultatului fiscal cheltuielile curente și de capital pentru conservarea, protecția, întreținerea, repararea, funcționarea, instruirea personalului specializat, consolidarea, precum și alte cheltuieli aferente bazei materiale de reprezentare și protocol pe care o are în administrare.
 
