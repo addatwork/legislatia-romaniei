@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 # Articolul 58
 
-(1) Copiii cu handicap, inclusiv copiii cu handicap de tip HIV/SIDA, beneficiază de alocație de stat în condițiile și în cuantumul prevăzut de lege, majorat cu 100%.
+(1) Copiii cu handicap, inclusiv copiii cu handicap de tip HIV/SIDA, beneficiază de alocație de stat în condițiile și în cuantumul prevăzut de lege.
 
 (2) Copiii cu handicap de tip HIV/SIDA beneficiază de o alocație lunară de hrană, calculată pe baza alocației zilnice de hrană stabilite pentru consumurile colective din unitățile sanitare publice.
 
