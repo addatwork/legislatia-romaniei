@@ -12,8 +12,6 @@ a) cabinete medicale ambulatorii ale medicilor de familie și de alte specialit�
 
 b) unități sanitare publice și private cu paturi.
 
-(2) Unitățile prevăzute la alin. (1) au obligația asigurării condițiilor de mobilitate a informației medicale în format electronic, prin utilizarea sistemului dosarului electronic de sănătate al pacientului. În situația în care se utilizează un alt sistem informatic, acesta trebuie să fie compatibil cu acest sistem din platforma informatică din asigurările de sănătate, caz în care furnizorii sunt obligați să asigure condițiile de securitate și confidențialitate în procesul de transmitere a datelor.
+(2) Unitățile prevăzute la alin. (1) au obligația asigurării condițiilor de utilizare a informației medicale în format electronic, prin intermediul sistemului dosarului electronic de sănătate al pacientului. În situația în care se utilizează un alt sistem informatic, acesta trebuie să fie compatibil cu acest sistem din Platforma informatică din asigurările de sănătate, caz în care furnizorii sunt obligați să asigure condițiile de securitate și confidențialitate în procesul de transmitere a datelor medicale prevăzute la art. 346^6.
 
-(3) Modalitatea de utilizare și completare a dosarului electronic de sănătate al pacientului va fi stabilită prin norme metodologice de aplicare a prevederilor referitoare la dosarul electronic de sănătate al pacientului, care se aprobă prin hotărâre a Guvernului.
-
-> Alin. (2) și (3) nu mai produce efecte din 9 septembrie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 498/2018 (Monitorul Oficial nr. 650 din 26 iulie 2018).
+(3) Modalitatea de constituire, utilizare și completare a dosarului electronic de sănătate al pacientului, parte componentă a Platformei informatice din asigurările de sănătate, în conformitate cu prevederile art. 280 alin. (2), este stabilită în titlul IX^1 „Dosarul electronic de sănătate al pacientului”.
