@@ -14,4 +14,6 @@ cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 
 (4) Prin derogare de la dispozițiile legilor speciale care reglementează răspunderea disciplinară, sancțiunile disciplinare care pot fi aplicate ca urmare a săvârșirii unor abateri dintre cele cuprinse în prezenta lege nu pot consta în mustrare sau avertisment.
 
+(5) Răspunderea civilă sau administrativă, disciplinară, pentru faptele care determină existența conflictului de interese sau a stării de incompatibilitate ale persoanelor aflate în exercitarea demnităților publice sau funcțiilor publice este înlăturată, nemaiputând fi angajată în condițiile depășirii termenului general de prescripție de 3 ani de la data săvârșirii lor, în conformitate cu art. 2.517 din Legea nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare.
+
 > Alin. (2) teza a doua este constituțional în măsura în care „aceeași funcție” se referă la toate funcțiile eligibile prevăzute la art. 1: Decizia Curții Constituționale nr. 418/2014 (Monitorul Oficial nr. 563 din 30 iulie 2014).
