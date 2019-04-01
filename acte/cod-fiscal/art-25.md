@@ -112,6 +112,8 @@ i) cheltuielile de sponsorizare și/sau mecenat și cheltuielile privind bursele
 
 2. valoarea reprezentând 20% din impozitul pe profit datorat.
 
+În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit alin. (4^1).
+
 Sumele care nu sunt scăzute din impozitul pe profit, potrivit prevederilor prezentei litere, se reportează în următorii 7 ani consecutivi. Recuperarea acestor sume se va efectua în ordinea înregistrării acestora, în aceleași condiții, la fiecare termen de plată a impozitului pe profit.
 
 j) cheltuielile înregistrate în evidența contabilă, care au la bază un document emis de un contribuabil declarat inactiv conform prevederilor Codului de procedură fiscală, cu excepția celor reprezentând achiziții de bunuri efectuate în cadrul procedurii de executare silită și/sau a achizițiilor de bunuri/servicii de la persoane impozabile aflate în procedura falimentului potrivit Legii nr. 85/2014;

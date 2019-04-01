@@ -20,16 +20,12 @@ cale: ["Titlul IV", "Capitolul II^1"]
 
 (7) Contribuabilii nu au obligația de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
 
-(8) Contribuabilii pot dispune asupra destinației unei sume reprezentând 2% sau 3,5% din impozitul stabilit la alin. (4) pentru veniturile din drepturi de proprietate intelectuală, după cum urmează:
+(8) Contribuabilii pot dispune asupra destinației unei sume reprezentând până la 3,5% din impozitul stabilit la alin. (4), pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, potrivit legii, în conformitate cu reglementările art. 123^1.
 
-a) în cotă de 2% pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, conform legii; sau
+(9) Abrogat.
 
-b) în cotă de 3,5% pentru susținerea entităților nonprofit și a unităților de cult, care sunt furnizori de servicii sociale acreditați cu cel puțin un serviciu social licențiat, în condițiile legii.
+(10) Abrogat.
 
-(9) Obligația calculării și plății sumei prevăzute la alin. (8) revine organului fiscal competent, pe baza declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice depuse până la data de 15 martie inclusiv a anului următor celui de realizare a veniturilor.
+(11) Abrogat.
 
-(10) Prin excepție de la alin. (9), contribuabilii pot opta pentru calcularea, reținerea și plata sumei prevăzute la alin. (8) de către plătitorii de astfel de venituri până la termenul de plată a impozitului.
-
-(11) Opțiunea prevăzută la alin. (10) se exercită în scris de către contribuabil și se aplică la momentul plății impozitului de către plătitorii de venituri din drepturi de proprietate intelectuală. Opțiunea rămâne valabilă pe perioada derulării contractului încheiat între părți, începând cu luna exercitării opțiunii, dar nu mai mult de 2 ani fiscali consecutivi.
-
-(12) Procedura de aplicare a prevederilor alin. (8) și (9) se stabilește prin ordin al președintelui A.N.A.F.
+(12) Abrogat.
