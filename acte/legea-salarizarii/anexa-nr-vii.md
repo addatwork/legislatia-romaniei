@@ -94,7 +94,7 @@ Articolul 10
 
 Personalul încadrat în autoritățile și instituțiile publice finanțate integral din venituri proprii beneficiază suplimentar și de sporuri specifice pentru condiții de muncă, după cum urmează:
 
-a) pentru condiții periculoase sau vătămătoare, un spor de până la 10% din salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
+a) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
 
 b) pentru condiții grele de muncă, un spor de până la 15% din salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
 

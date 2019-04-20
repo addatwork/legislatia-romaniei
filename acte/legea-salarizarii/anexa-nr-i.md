@@ -334,7 +334,7 @@ Personalul didactic calificat de predare și conducere care își desfășoară 
 
 Articolul 4
 
-Personalul didactic din învățământul special beneficiază de o majorare cu 15% a salariului de bază.
+Personalul didactic din învățământul special și special integrat, precum și din centrele județene de resurse și de asistență educațională, respectiv Centrul Municipiului București de Resurse și Asistență Educațională și din structurile coordonate, monitorizate și evaluate de către acestea, beneficiază de o majorare cu 15% a salariului de bază.
 
 Articolul 5
 
@@ -402,7 +402,7 @@ Salarizarea cadrelor didactice încadrate ca profesor pentru învățământul p
 
 Articolul 16
 
-Pentru personalul didactic de predare din învățământ se acordă un spor de suprasolicitare neuropsihică, de 10% din salariul de bază, începând cu data de 1 decembrie 2018.
+Pentru personalul didactic de predare din învățământ, precum și pentru personalul didactic de conducere prevăzut la punctul 1, nr. crt. 1, 2, 4-6 și punctul 2 din anexa nr. I, capitolul I, litera A, se acordă un spor de suprasolicitare neuropsihică de 10% din salariul de bază.
 
 Capitolul II - Unități de cercetare științifică, dezvoltare tehnologică și proiectare
 
@@ -480,16 +480,16 @@ B. Indemnizațiile personalului din conducerea cultelor recunoscute și a unită
 | 1 | Patriarhul Bisericii Ortodoxe Române | 1 | Președintele Senatului și Președintele Camerei Deputaților |
 | 2 | Arhiepiscop major, mitropolit Biserica Ortodoxă Română și Biserica Romano-Catolică | 11 | Secretarii și Chestorii Senatului și ai Camerei Deputaților |
 | 3 | Arhiepiscop, șef de cult (mitropolit, episcop, muftiu, șef rabin, președinte uniune, președinte) | 22 | Ministru |
-| 4 | Episcop, episcop-vicar patriarhal | 34 | Vicepreședinții comisiilor permanente ale Senatului și Camerei Deputaților |
+| 4 | Episcop, episcop-vicar patriarhal | 35 | Vicepreședinții comisiilor permanente ale Senatului și Camerei Deputaților |
 | 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 26 | Senatori, deputați |
 
 C. Personalul din conducerea cultelor și a unităților de cult, altul decât cel asimilat funcțiilor de demnitate publică
 
 | Nr. crt. | Funcția clericală sau asimilată | Numărul de posturi | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
-| 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 52 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
+| 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 53 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
 | 2 | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 41 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 732 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 736 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
 | 4 | Stareț, superioară, egumen | 466 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România

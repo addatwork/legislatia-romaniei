@@ -224,6 +224,8 @@ NOTĂ:
 
 1. Pentru pozițiile 4-10, prin „vechime în funcție“, în sensul prezentului capitol, se înțelege vechimea în funcții de specialitate criminalistică și în funcții auxiliare de specialitate criminalistică.
 
+1^1. Pentru complexitatea muncii, pe perioada în care desfășoară activitate de expertiză criminalistică, persoanele care ocupă funcții de conducere beneficiază de majorarea salariului de bază cu 10%, iar persoanele care ocupă funcții de execuție beneficiază de majorarea salariului de bază cu 5%. Majorarea salarială se suportă din venituri proprii.
+
 2. Salariile de bază prevăzute la pozițiile 1-3 cuprind sporul de vechime în muncă la nivel maxim.
 
 3. Pentru funcțiile de la pozițiile 4-12 sunt prevăzute salariile de bază la gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.

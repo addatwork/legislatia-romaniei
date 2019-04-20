@@ -12,6 +12,6 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (3) Majorarea prevăzută la alin. (1) și (2) se acordă în baza criteriilor stabilite prin hotărâre a Guvernului inițiată de către Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene.
 
-(4) Personalul din cadrul aparatului propriu al Ministerului Finanțelor Publice, cu excepția personalului prevăzut la alin. (1), beneficiază de majorarea salariilor de bază cu până la 25%, în baza criteriilor stabilite prin ordin al ministrului finanțelor publice.
+(4) Personalul din cadrul aparatului propriu al Ministerului Finanțelor Publice și Ministerului Muncii și Justiției Sociale, cu excepția personalului prevăzut la alin. (1), beneficiază de majorarea salariilor de bază cu până la 25%, în baza criteriilor stabilite prin ordin al ministrului finanțelor publice și, respectiv, prin ordin al ministrului muncii și justiției sociale.
 
 (5) Majorarea salariului de bază, soldei de funcție/salariului de funcție, indemnizației de încadrare cu până la 35% prevăzută la alin. (1) și (2) se acordă numai în perioada cât persoana își desfășoară activitatea în condițiile prevăzute la alin. (1) și (2).

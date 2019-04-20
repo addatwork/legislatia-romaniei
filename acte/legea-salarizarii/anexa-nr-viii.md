@@ -60,6 +60,8 @@ c) Funcții publice de conducere
 
 NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
+Salariul de bază de la nr. crt. 6 se aplică și funcției de șef birou - personal contractual din cadrul aparatului de lucru al Parlamentului.
+
 d) Funcții publice generale de execuție
 
 | Nr. crt. | Funcția, gradul profesional | Nivelul studiilor | Funcții publice de stat*) |  |
@@ -1159,6 +1161,7 @@ b) Funcții de execuție pe trepte profesionale
 |  | Casier, magaziner, funcționar, arhivar, debutant | M; G | 3550 | 1,42 |
 | 6 | Șef formație pază/pompieri | M; G | 3750 | 1,50 |
 | 7 | Portar, paznic, pompier, guard, bufetier, manipulant bunuri, curier | M; G | 2950 | 1,18 |
+| 7^1. | Bucătar calificat | M;G | 3850 | 1,54 |
 | 8 | Bucătar, lenjereasă | M; G | 2950 | 1,18 |
 | 9 | Îngrijitor | M/G | 2950 | 1,18 |
 |  | Îngrijitor, debutant | M/G | 2535 | 1,01 |
@@ -1176,6 +1179,8 @@ b) Funcții de execuție pe trepte profesionale
 NOTĂ:
 
 1. În unitățile bugetare din subordinea ministerelor și a celorlalte instituții ale administrației publice, încadrarea șoferilor se face ținându-se seama de importanța activității și de autovehiculul pe care îl deservesc.
+
+1^1. Nivelul de salarizare prevăzut la nr. crt. 7^1 se aplică numai personalului care ocupă această funcție și este absolvent al unei școli profesionale de bucătari, al unui liceu de profil sau al unor cursuri de calificare specifice.
 
 2. Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 

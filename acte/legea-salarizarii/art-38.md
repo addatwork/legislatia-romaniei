@@ -54,6 +54,8 @@ b) începând cu 1 ianuarie 2020 de a doua tranșă de 1/4 din diferența dintre
 
 c) începând cu 1 septembrie 2020 de salariile de bază prevăzute de lege pentru anul 2022.
 
+(4^2) Prevederile alin. (4^1) nu se aplică personalului asimilat din punctul de vedere al salarizării cu personalul didactic încadrat în unitățile/instituțiile de învățământ preuniversitar și universitar de stat.
+
 (5) Prin legea privind plafoanele unor indicatori specificați în cadrul fiscal-bugetar se pot stabili anual alte majorări salariale decât cele prevăzute de prezentul articol.
 
 (6) În situația în care, începând cu 1 ianuarie 2018, salariile de bază, soldele de funcție/salariile de funcție, indemnizațiile de încadrare sunt mai mari decât cele stabilite potrivit prezentei legi pentru anul 2022 sau devin ulterior mai mari ca urmare a majorărilor salariale reglementate, se acordă cele stabilite pentru anul 2022.
@@ -61,3 +63,5 @@ c) începând cu 1 septembrie 2020 de salariile de bază prevăzute de lege pent
 (6^1) Începând cu luna mai 2018, în situația în care veniturile salariale nete acordate potrivit prevederilor prezentei legi sunt mai mici decât cele aferente lunii februarie 2018, se acordă o sumă compensatorie cu caracter tranzitoriu care să acopere diferența, în măsura în care persoana își desfășoară activitatea în aceleași condiții. Suma compensatorie este cuprinsă în salariul lunar și nu se ia în calcul la determinarea limitei prevăzute la art. 25. Suma compensatorie se determină lunar pe perioada în care se îndeplinesc condițiile pentru acordarea acesteia.
 
 (7) Salariile de bază, soldele de funcție/salariile de funcție și indemnizațiile de încadrare se rotunjesc din leu în leu în favoarea salariatului.
+
+(8) În situația în care, în urma promovării în funcție, grad sau treaptă profesională ori a avansării în gradație, potrivit legii, rezultă un salariu de bază mai mic decât cel avut la data promovării sau avansării în gradație, se păstrează salariul de bază avut anterior promovării sau avansării în gradație.

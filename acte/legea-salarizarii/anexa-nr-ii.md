@@ -589,6 +589,8 @@ Articolul 6
 
 (3) Cadrele didactice prevăzute la alin. (1) și (2), cu excepția rezidenților, desfășoară activitate integrată prin cumul de funcții în baza unui contract individual de muncă cu 1/2 normă, în limita posturilor normate și vacante.
 
+(3^1) Prin excepție de la prevederile alin. (3), cadrele didactice care ocupă funcțiile de șef secție, șef laborator sau șef serviciu medical desfășoară activitate integrată, prin cumul de funcții, în baza unui contract de administrare cu o durată de 7 ore zilnic și beneficiază de drepturile salariale aferente contractului de administrare.
+
 (4) La încetarea raporturilor de muncă cu unitățile de învățământ, cadrele didactice care au fost integrate o perioadă mai mare de 5 ani își pot continua activitatea, cu normă întreagă, în unitățile sanitare în care au fost integrate, în baza contractului individual de muncă pe perioadă nedeterminată.
 
 Articolul 7
