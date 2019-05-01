@@ -1,13 +1,13 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2019-04-20",
+  "in_vigoare_din": "2019-05-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
   "act_modificator": {
-    "titlu": "Legea nr. 60/2019",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 296 din 17 aprilie 2019",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/212903"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 26/2019",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 309 din 19 aprilie 2019",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/212999"
   },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
   "articole": 536,
@@ -266,7 +266,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 10-a",
-      "denumire": "Declararea, stabilirea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor fizice care estimează venituri anuale cumulate sub plafonul prevăzut la art. 170 alin. (2), precum și în cazul celor care nu realizează venituri"
+      "denumire": "Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care estimează venituri anuale cumulate sub plafonul prevăzut la art. 170 alin. (2) sau care nu realizează venituri, precum și de alte persoane fizice care optează pentru plata contribuției"
     },
     {
       "nivel": 1,
