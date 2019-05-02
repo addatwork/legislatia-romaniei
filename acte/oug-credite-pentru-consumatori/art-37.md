@@ -8,7 +8,9 @@ cale: ["Capitolul IV", "Secțiunea 1"]
 
 În contractele de credit cu dobândă variabilă se vor aplica următoarele reguli:
 
-a) dobânda va fi compusă dintr-un indice de referință EURIBOR/ROBOR/LIBOR la o anumită perioadă sau din rata dobânzii de referință a Băncii Naționale a României, în funcție de valuta creditului, la care creditorul adaugă o anumită marjă fixă pe toată perioada derulării contractului;
+a) pentru creditele acordate în valută, dobânda va fi compusă dintr-un indice de referință EURIBOR/LIBOR la o anumită perioadă, în funcție de valuta creditului, la care creditorul adaugă o anumită marjă fixă pe toată perioada derulării contractului;
+
+a^1) pentru creditele acordate în monedă națională, dobânda va fi compusă dintr-un indice de referință calculat exclusiv pe baza tranzacțiilor interbancare la o anumită perioadă, la care creditorul poate să adauge o anumită marjă fixă pe toată perioada derulării contractului. Indicele de referință pentru credite acordate în lei cu dobândă variabilă se publică în fiecare zi lucrătoare pe website-ul Băncii Naționale a României și reprezintă rata de dobândă calculată ca medie ponderată a ratelor de dobândă cu volumele tranzacțiilor de pe piața interbancară. Indicele de referință se calculează la finalul fiecărui trimestru, ca medie aritmetică a ratelor de dobândă zilnice determinate pentru trimestrul anterior, urmând a se aplica de fiecare instituție de credit pentru trimestrul următor;
 
 b) abrogată;
 
