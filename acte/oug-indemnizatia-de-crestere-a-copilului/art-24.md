@@ -12,6 +12,8 @@ cale: []
 
 (3) În situația în care sumele încasate necuvenit cu titlu de indemnizații pentru creșterea copilului prevăzute la art. 2 alin. (2) au drept cauză culpa persoanei care le-a încasat, materializată prin folosirea de către aceasta, cu intenție, a unor documente despre care cunoștea că au fost eliberate cu nerespectarea legii, declararea de către aceasta a unor date neconforme realității sau nedeclararea unor informații, prevederile alin. (2) nu se aplică.
 
+(3^1) Nu se consideră culpă a persoanei, în sensul prevederilor alin. (3), nedeclararea veniturilor pentru care persoana îndreptățită și-a îndeplinit obligațiile fiscale prevăzute de lege, situație în care se aplică dispozițiile alin. (2).
+
 (4) Pentru drepturile prevăzute de prezenta ordonanță de urgență, sumele încasate necuvenit ca urmare a unei infracțiuni săvârșite de beneficiar se recuperează de la acesta, în condițiile legii.
 
 (5) Decizia prevăzută la alin. (1) constituie titlu de creanță și devine titlu executoriu la data la care creanța fiscală este scadentă prin expirarea termenului de plată prevăzut la alin. (1). Decizia poate fi contestată conform prevederilor Legii contenciosului administrativ nr. 554/2004, cu modificările și completările ulterioare.

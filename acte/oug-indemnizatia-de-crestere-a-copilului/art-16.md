@@ -44,4 +44,4 @@ a) primește diverse sume în baza legii, a contractului colectiv de muncă sau 
 
 b) primește indemnizații în calitate de consilier local sau județean, indiferent de nivelul acestora;
 
-c) realizează, în decursul unui an calendaristic, venituri supuse impozitului, prin desfășurarea efectivă a unei activități în perioada de concediu, al căror nivel nu depășește de trei ori cuantumul minim al indemnizației stabilit la art. 2 alin. (2).
+c) realizează, în decursul unui an calendaristic, venituri supuse impozitului, prin desfășurarea efectivă a unei activități în perioada de concediu, al căror nivel net nu depășește de 5 ori cuantumul minim al indemnizației stabilit la art. 2 alin. (2).
