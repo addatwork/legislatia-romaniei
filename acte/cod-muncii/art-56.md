@@ -12,7 +12,7 @@ a) la data decesului salariatului sau al angajatorului persoană fizică, precum
 
 b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului sau a angajatorului persoană fizică;
 
-c) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare sau, cu caracter excepțional, pentru salariata care optează în scris pentru continuarea executării contractului individual de muncă, în termen de 60 de zile calendaristice anterior împlinirii condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare, la vârsta de 65 de ani; la data comunicării deciziei de pensie în cazul pensiei de invaliditate de gradul III, pensiei anticipate parțiale, pensiei anticipate, pensiei pentru limită de vârstă cu reducerea vârstei standard de pensionare; la data comunicării deciziei medicale asupra capacității de muncă în cazul invalidității de gradul I sau II;
+c) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare sau, cu caracter excepțional, pentru salariata care optează în scris pentru continuarea executării contractului individual de muncă, în termen de 30 de zile calendaristice anterior împlinirii condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare, la vârsta de 65 de ani; la data comunicării deciziei de pensie în cazul pensiei de invaliditate de gradul III, pensiei anticipate parțiale, pensiei anticipate, pensiei pentru limită de vârstă cu reducerea vârstei standard de pensionare; la data comunicării deciziei medicale asupra capacității de muncă în cazul invalidității de gradul I sau II;
 
 d) ca urmare a constatării nulității absolute a contractului individual de muncă, de la data la care nulitatea a fost constatată prin acordul părților sau prin hotărâre judecătorească definitivă;
 
@@ -31,5 +31,7 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 (2) Pentru situațiile prevăzute la alin. (1) lit. c)-j), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
 
 (3) Angajatorul nu poate îngrădi sau limita dreptul salariatei de a continua activitatea în condițiile prevăzute la alin. (1) lit. c) teza întâi.
+
+(4) Pe baza unei cereri formulate cu 30 de zile înainte de data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare și cu aprobarea angajatorului, salariatul poate fi menținut în aceeași funcție maximum 3 ani peste vârsta standard de pensionare, cu posibilitatea prelungirii anuale a contractului individual de muncă.
 
 > Alin. (1) lit. c) teza a doua, prima ipoteză nu mai produce efecte din 22 martie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 759/2017 (Monitorul Oficial nr. 108 din 5 februarie 2018).
