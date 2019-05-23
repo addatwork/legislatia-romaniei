@@ -36,9 +36,11 @@ d) alte sume încasate în condițiile legii.
 
 (5) Abrogat.
 
-(6) Tarifele și încasările prevăzute la alin. (3) nu sunt purtătoare de TVA, în conformitate cu prevederile art. 127 alin. (4)-(6) din Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare. Aceste prevederi se aplică și tuturor tarifelor, taxelor, precum și onorariilor notariale percepute exclusiv în cadrul lucrărilor sistematice de cadastru efectuate în vederea înscrierii în cartea funciară.
+(6) Tarifele și încasările prevăzute la alin. (3) nu sunt purtătoare de TVA, în conformitate cu prevederile Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
 
-(7) Plata onorariilor și tarifelor în vederea eliberării de către notarii publici a certificatelor de moștenitor, certificate întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, se face de către Agenția Națională din veniturile proprii, în aplicarea Programului național de cadastru și carte funciară, chiar și ulterior finalizării înregistrării sistematice, sub condiția respectării termenelor maximale prevăzute la alin. (9).
+(7) Plata onorariilor și tarifelor în vederea eliberării de către notarii publici a certificatelor de moștenitor, certificate întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, se face de către Agenția Națională din veniturile proprii, în aplicarea Programului național de cadastru și carte funciară, chiar și ulterior finalizării înregistrării sistematice, cu condiția respectării termenelor maximale prevăzute la alin. (9), cu respectarea prevederilor Legii nr. 227/2015, cu modificările și completările ulterioare, referitoare la plata TVA.
+
+(7^1) Sumelor achitate de Agenția Națională pentru plata certificatelor de moștenitor prevăzute la alin. (7) li se adaugă taxa pe valoarea adăugată, dispoziție aplicabilă tuturor certificatelor de moștenitor întocmite cu privire la imobile ce au făcut obiectul înregistrării sistematice, indiferent de data eliberării acestora, de către notarii publici care întrunesc condițiile prevăzute de Legea nr. 227/2015, cu modificările și completările ulterioare.
 
 (8) Procedura de eliberare și termenul de plată a certificatelor prevăzute la alin. (7) se stabilesc prin protocol încheiat între Agenția Națională și Uniunea Națională a Notarilor Publici din România. Protocolul se aprobă prin ordin cu caracter normativ al directorului general al Agenției Naționale și hotărâre a Consiliului Uniunii Naționale a Notarilor Publici din România și se publică în Monitorul Oficial al României, Partea I.
 
@@ -46,13 +48,13 @@ d) alte sume încasate în condițiile legii.
 
 (9) Plata certificatelor de moștenitor se face de către Agenția Națională conform procedurii prevăzute la alin. (8), cu excepția certificatelor de moștenitor eliberate ulterior împlinirii unui termen de 2 ani de la data sesizării camerei notarilor publici de către oficiul teritorial, în cazul succesiunilor nedezbătute, în vederea repartizării cauzei succesorale notarului public competent.
 
-(10) În cadrul lucrărilor de înregistrare sistematică nu se datorează impozitul pe venitul din transferul proprietăților imobiliare, prin derogare de la dispozițiile art. 77^1 alin. (1) și (3) din Legea nr. 571/2003, cu modificările și completările ulterioare, și niciun fel de alte taxe sau impozite directe sau indirecte către bugetul de stat sau bugetele locale. Prevederile art. 77^1 alin. (6) din Legea nr. 571/2003, cu modificările și completările ulterioare, nu sunt aplicabile în cadrul procesului de înregistrare sistematică.
+(10) În cadrul lucrărilor de înregistrare sistematică nu se datorează impozitul pe venitul din transferul proprietăților imobiliare, prin derogare de la dispozițiile art. 111 alin. (1) și (3) din Legea nr. 227/2015, cu modificările și completările ulterioare. Prevederile art. 111 alin. (6) din Legea nr. 227/2015, cu modificările și completările ulterioare, nu sunt aplicabile în cadrul procesului de înregistrare sistematică.
 
 (11) Prin derogare de la prevederile Codului fiscal, actele notariale prin care operează transferul dreptului de proprietate și al dezmembrămintelor acestuia constatate prin certificat de moștenitor, certificat de moștenitor suplimentar sau certificat de legatar, eliberate la solicitarea oficiului teritorial sau a secretarului unității administrativ-teritoriale în vederea realizării înregistrării sistematice, nu sunt supuse impozitului pe venitul din transferul proprietăților imobiliare.
 
 (12) Pentru înscrierea în cartea funciară a drepturilor reale în condițiile alin. (10) și (11), registratorii de carte funciară nu solicită dovada îndeplinirii obligației de plată a acestui impozit.
 
-(12^1) Prin procedurile prevăzute la alin. (32) și (34^6) se pot stabili categoriile de imobile exceptate de la decontare, precum și cele pentru care se decontează un cuantum mai mic decât cel prevăzut la alin. (30), (31) și (34^5).
+(12^1) Prin procedurile prevăzute la alin. (32) și (34^6) se pot stabili categoriile de imobile exceptate de la decontare, precum și cele pentru care se decontează un cuantum mai mic decât cel prevăzut la alin. (30) și (34^5).
 
 (13) Tarifele pentru cererile având ca obiect furnizarea serviciilor prestate de Agenția Națională și unitățile sale subordonate pot fi încasate de notarii publici în numele și pe seama Agenției Naționale, pe chitanțiere puse la dispoziție de către Agenția Națională și inscripționate cu datele sale de identificare, pe bonuri fiscale proprii, prin ordine de plată, ca urmare a viramentelor bancare efectuate în contul biroului notarial, prin mijloace electronice de plată sau orice alte modalități prevăzute de lege. Tarifele încasate de notarii publici în contul biroului notarial, în condițiile prezentei legi, prin oricare dintre mijloacele prevăzute anterior sunt virate, până la data de 25 a lunii următoare, în contul Agenției Naționale, deschis la Trezoreria Statului, conform evidențelor ținute de biroul notarial. Metodologia de încasare și virare a tarifelor de publicitate imobiliară se stabilește de Agenția Națională și Uniunea Națională a Notarilor Publici din România prin protocol, care se aprobă în condițiile alin. (8). Evidența tarifelor încasate de notarii publici în condițiile prezentei legi se ține separat de evidența financiar-contabilă a biroului notarial.
 
@@ -114,17 +116,19 @@ c) prin fișa postului se stabilesc atribuțiile corespunzătoare nivelului de p
 
 d) întreg personalul Agenției Naționale și instituțiilor subordonate, inclusiv personalul nou angajat în condițiile lit. b), beneficiază de toate drepturile, inclusiv drepturile de natură salarială dobândite anterior de personalul angajat pe perioadă nedeterminată.
 
-(29) În cadrul Programului național de cadastru și carte funciară se cofinanțează și lucrările de înregistrare sistematică demarate de unitățile administrativ-teritoriale.
+(29) În cadrul Programului național de cadastru și carte funciară se cofinanțează și lucrările de înregistrare sistematică inițiate ca urmare a contractării acestora de către unitățile administrativ-teritoriale, valoarea cofinanțării fiind în cuantumul prevăzut la alin. (34^5).
+
+(29^1) Sectoarele cadastrale recepționate de oficiile teritoriale după data intrării în vigoare a Legii nr. 150/2015 pentru modificarea și completarea Legii cadastrului și a publicității imobiliare nr. 7/1996, publicată în Monitorul Oficial al României, Partea I, nr. 459 din 25 iunie 2015, indiferent de data contractării acestor lucrări de către unitățile administrativ-teritoriale, se cofinanțează potrivit alin. (29) și alin. (30)-(34).
 
 (30) Valoarea cofinanțării este în cuantum fix de 60 lei/carte funciară.
 
-(31) În situația în care lucrările de cadastru sistematic contractate, în condițiile alin. (29), de unitățile administrativ-teritoriale au o valoare inferioară celei stabilite la alin. (30), Agenția Națională va deconta o sumă fixă, care nu poate depăși valoarea contractului.
+(31) Abrogat.
 
-(32) Plata destinată cofinanțării prevăzute la alin. (31) se face de către Agenția Națională, în limita bugetului aprobat, ulterior finalizării înregistrării sistematice la nivelul sectorului cadastral, conform unei proceduri stabilite prin regulament aprobat prin ordin al directorului general al Agenției Naționale.
+(32) Plata destinată cofinanțării se face de către Agenția Națională, în limita bugetului aprobat, ulterior finalizării înregistrării sistematice la nivelul sectorului cadastral, conform unei proceduri stabilite prin regulament aprobat prin ordin al directorului general al Agenției Naționale.
 
 (33) Plata prevăzută la alin. (29)-(32) se aprobă de Consiliul de administrație al Agenției Naționale, la solicitarea expresă a unității administrativ-teritoriale, cu menționarea sumei care se solicită a se deconta.
 
-(34) Fondurile aferente acestor lucrări se virează în contul unităților administrativ-teritoriale ulterior înființării cărților funciare, iar suma ce urmează a fi virată se va calcula raportat la numărul total de cărți funciare, în aplicarea situațiilor particulare prevăzute la alin. (30) și (31).
+(34) Fondurile aferente acestor lucrări se virează în contul unităților administrativ-teritoriale ulterior înființării cărților funciare, iar suma ce urmează a fi virată se va calcula raportat la numărul total de cărți funciare, în aplicarea situațiilor particulare prevăzute la alin. (30).
 
 (34^1) În cadrul Programului național de cadastru și carte funciară se finanțează, în condițiile legii, și lucrările de înregistrare sistematică ce vor fi inițiate de unități administrativ-teritoriale, având ca obiect atât sectoare cadastrale care cuprind imobile din extravilan, cât și sectoare cadastrale care cuprind imobile din extravilan și din intravilan, indiferent de calitatea titularului dreptului, respectiv proprietar, titular al unui drept real asupra imobilului sau posesor.
 

@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 a) cazurilor prevăzute la art. 887 din Codul civil;
 
-b) actelor și faptelor juridice care continuă să fie transcrise ori, după caz, înscrise în vechile registre de transcripțiuni și inscripțiuni imobiliare, potrivit art. 40 alin. (2);
+b) abrogată.
 
 c) actelor de partaj succesoral sau voluntar, cu excepția cazului în care imobilele din masa partajabilă se dezlipesc sau se alipesc;
 

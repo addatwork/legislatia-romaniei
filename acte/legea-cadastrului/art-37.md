@@ -18,6 +18,8 @@ b) procesului-verbal de constatare privind stadiul realizării construcției;
 
 c) documentației cadastrale.
 
+(3^1) Radierea construcțiilor din cartea funciară se efectuează în baza autorizației de desființare și a procesului-verbal de recepție sau, în lipsa acestora, a actului administrativ emis de autoritatea locală competentă prin care se confirmă desființarea construcției, precum și a documentației cadastrale, în cazurile prevăzute prin regulamentul de avizare, recepție și înscriere în evidențele de cadastru și carte funciară.
+
 (4) Ipoteca se poate înscrie numai asupra unui imobil în întregul său sau asupra cotei-părți aparținând unui coproprietar. Dacă ipoteca s-a constituit asupra unei părți din construcție, ea va fi înscrisă atât asupra acesteia, cât și asupra cotei corespunzătoare din părțile comune indivize.
 
 (5) Ipoteca constituită asupra unui bun viitor se poate intabula în condițiile legii privind creditul ipotecar pentru investițiile imobiliare, dacă în prealabil a fost notată existența autorizației de construire.

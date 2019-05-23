@@ -38,7 +38,7 @@ g) a îndeplinit timp de 5 ani funcția de asistent-registrator sau a exercitat 
 
 (9) În cazul în care se află în una dintre situațiile prevăzute la alin. (8), angajatul este obligat să se abțină și să înștiințeze de îndată, în scris, conducerea instituției, pentru repartizarea lucrării unei alte persoane.
 
-(10) Angajaților Agenției Naționale și ai unităților subordonate le este interzis să execute, în calitate de persoane fizice autorizate sau de experți judiciari, lucrări de specialitate de natura celor prevăzute la art. 4 lit. a) și b).
+(10) Angajaților Agenției Naționale și ai instituțiilor subordonate le este interzis să execute, în calitate de persoane fizice autorizate sau de experți judiciari, lucrări de specialitate în domeniul cadastrului, geodeziei, cartografiei și publicității imobiliare, cu excepția personalului desemnat să execute lucrările prevăzute la art. 4 lit. r^1). Personalului prevăzut la art. 4 lit. r^1) îi este interzis să înscrie, să recepționeze sau să avizeze lucrările executate ca urmare a identificării acestora ca fiind necesare și urgente și aprobate ca atare prin ordin al directorului general ori să exercite atribuțiile prevăzute la art. 4 lit. l) cu privire la aceste imobile.
 
 (11) În cadrul Agenției Naționale funcționează Direcția de publicitate imobiliară, care organizează, coordonează și controlează activitatea de publicitate imobiliară din cadrul oficiilor teritoriale, în vederea respectării legilor și reglementărilor în materie.
 

@@ -16,15 +16,19 @@ cale: ["Titlul III", "Capitolul I"]
 
 a) dacă suprafața din măsurători este mai mică, atunci această suprafață se înscrie în cartea funciară în baza documentației cadastrale și a acordului proprietarului privind înregistrarea acestei suprafețe;
 
-b) dacă suprafața din măsurători este mai mare în proporție de până la 10% inclusiv, în cazul terenurilor din intravilan, și de până la 5% în cazul terenurilor din extravilan, atunci suprafața din măsurători se înscrie în cartea funciară în baza documentației cadastrale și a declarației proprietarului;
+b) dacă suprafața din măsurători este mai mare în proporție de până la 15% inclusiv, în cazul terenurilor din intravilan, și de până la 5% în cazul terenurilor din extravilan, atunci suprafața din măsurători se înscrie în cartea funciară în baza documentației cadastrale și a declarației proprietarului;
 
-c) dacă suprafața din măsurători este mai mare decât procentul stabilit la lit. b), la cerere, se va putea nota posesia asupra diferenței de teren, deținută fără act de proprietate, în baza procesului-verbal de vecinătate și a unei adeverințe eliberate de autoritățile administrației publice locale, prin care se atestă faptul că:
+c) dacă suprafața din măsurători este mai mare decât procentul stabilit la lit. b), la cerere, se va putea nota posesia asupra diferenței de teren, deținută fără act de proprietate, în baza următoarelor documente:
 
-(i) posesorul este cunoscut că deține diferența de suprafață de teren sub nume de proprietar;
+(i) procesul-verbal de vecinătate;
 
-(ii) imobilul nu face parte din domeniul public sau nu a fost înscris în evidențe ca fiind în domeniul privat al statului sau al unităților administrativ-teritoriale;
+(ii) istoricul de rol fiscal;
+
+(iii) certificatul de atestare fiscală în care să fie indicată suprafața rezultată din măsurătorile cadastrale.
 
 d) Abrogată.
+
+(3^1) Încheierea de carte funciară emisă potrivit alin. (3) lit. c) se comunică, din oficiu, autorității administrației publice locale în a cărei rază teritorială de activitate este situat imobilul. Împotriva încheierii, autoritatea administrației publice locale poate exercita căile de atac prevăzute de art. 31 alin. (2) și (3).
 
 (4) Directorul general al Agenției Naționale va putea emite instrucțiuni în vederea stabilirii procedurii administrative de înscriere în cartea funciară a suprafeței măsurate.
 
@@ -32,7 +36,7 @@ d) Abrogată.
 
 (5^1) În cazul imobilelor proprietate publică a statului sau a unităților administrativ-teritoriale care nu întrunesc condițiile pentru intabulare prevăzute la alin. (5), se poate dispune înscrierea provizorie a dreptului de proprietate în baza actelor administrative emise cu privire la imobil, în condițiile legii.
 
-(5^2) În cazul imobilelor proprietate privată a statului sau a unităților administrativ-teritoriale, intabularea se realizează în baza actelor de proprietate, iar în lipsa acestora, se poate dispune înscrierea provizorie a dreptului de proprietate în baza actelor administrative emise cu privire la imobil, în condițiile legii.
+(5^2) În cazul imobilelor proprietate privată a statului sau a unităților administrativ-teritoriale, intabularea se realizează în baza actelor de proprietate, iar în lipsa acestora, în temeiul hotărârii Guvernului, a consiliului județean și a consiliului local de atestare a apartenenței la domeniul privat, însoțită de orice alt înscris administrativ emis cu privire la imobil, în condițiile legii, care confirmă identitatea dintre imobilul din documentația cadastrală și cel a cărui intabulare se solicită, faptul că imobilul figurează în inventarul bunurilor imobile proprietate privată, precum și de certificatul de atestare fiscală.
 
 (6) La încheierea contractelor de concesiune sau închiriere a imobilelor aflate în proprietatea publică a statului și a unităților administrativ-teritoriale este obligatoriu să se atașeze extrasul de carte funciară pentru informare și extrasul de plan cadastral al imobilului ce face obiectul contractului.
 
@@ -46,7 +50,7 @@ b) adeverință eliberată de primăria în a cărei rază teritorială este sit
 
 (i) posesorul a plătit taxele și impozitele locale ca un adevărat proprietar;
 
-(ii) imobilul nu face parte din domeniul public sau nu a fost înscris în evidențe ca fiind în domeniul privat al statului sau al unităților administrativ-teritoriale;
+(ii) imobilul nu face parte din domeniul public al statului sau al unităților administrativ-teritoriale;
 
 c) proces-verbal de vecinătate, cu semnăturile tuturor proprietarilor imobilelor învecinate;
 
@@ -70,4 +74,6 @@ f) copia de pe actele de identitate și stare civilă;
 
 g) extrasul de carte funciară pentru informare, după caz.
 
-(9) În toate cazurile în care s-a notat posesia în cartea funciară potrivit alin. (8), dreptul de proprietate va putea fi intabulat ulterior, în condițiile art. 13 alin. (7) lit. a) și b).
+(9) În toate cazurile în care s-a notat posesia în cartea funciară potrivit prezentului articol, dreptul de proprietate va putea fi intabulat ulterior, în condițiile art. 13 alin. (7).
+
+(10) Terenurile aferente casei de locuit și anexelor gospodărești, precum și curtea și grădina din jurul acestora, determinate potrivit art. 8 din Decretul-lege nr. 42/1990 privind unele măsuri pentru stimularea țărănimii, se înscriu în cartea funciară, în lipsa actelor de proprietate, în baza certificatului prin care se atestă că imobilul este înregistrat în registrul agricol, eliberat de unitatea administrativ-teritorială în raza căreia este amplasat imobilul și a documentației cadastrale.

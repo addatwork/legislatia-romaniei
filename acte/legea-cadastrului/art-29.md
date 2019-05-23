@@ -28,6 +28,6 @@ g) îndeplinirea altor prevederi legale stabilite prin legi speciale, a căror v
 
 (4) În cazul în care identificarea cadastrală a imobilului nu este posibilă, pe baza datelor existente, vor fi folosite documentații cadastrale întocmite și recepționate conform prevederilor prezentei legi.
 
-(5) Hotărârea judecătorească definitivă și irevocabilă ce poartă mențiunea "conform cu originalul" se comunică de îndată, din oficiu, biroului teritorial de către instanța care s-a pronunțat ultima asupra fondului, în vederea efectuării înscrierilor dispuse privitoare la drepturile reale tabulare, actele și faptele juridice, precum și la oricare raporturi juridice supuse publicității, referitoare la imobilele înscrise în cartea funciară.
+(5) Abrogat.
 
 > Alin. (1) lit. d) teza a doua este constituțional în măsura în care nu se aplică actelor notariale încheiate în țările care au aderat la Convenția de la Haga privind apostila sau cu care România are convenții de scutire de legalizare: Decizia Curții Constituționale nr. 195/2015 (Monitorul Oficial nr. 396 din 5 iunie 2015).
