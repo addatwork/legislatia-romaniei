@@ -16,7 +16,7 @@ cale: ["Capitolul II"]
 
 (2^2) În cazurile în care s-au emis titluri de proprietate în mod abuziv altor persoane decât foștii proprietari iar aceștia dețineau, la acel moment adeverințe de proprietate și aveau posesia terenului, comisiile de fond funciar vor revoca titlurile emise cu încălcarea legii, dacă acestea nu au intrat în circuitul civil. Dacă respectivele titluri de proprietate au intrat în circuitul civil prin acte de vânzare-cumpărare sau în alt mod, fostul proprietar se va adresa justiției pentru constatarea nulității absolute a titlului respectiv potrivit prevederilor art. III din Legea nr. 169/1997 pentru modificarea și completarea Legii fondului funciar nr. 18/1991.
 
-(2^3) În cazul terenurilor aferente locuinței, care nu au fost cooperativizate, deținătorii sau moștenitorii acestora pot solicita comisiei județene emiterea titlului de proprietate în condițiile prezentei legi, astfel:
+(2^3) În cazul terenurilor aferente casei de locuit și anexelor gospodărești, precum și a curții și grădinii din jurul acestora, care nu au fost cooperativizate, deținătorii sau moștenitorii acestora pot solicita comisiei județene emiterea titlului de proprietate în condițiile prezentei legi, astfel:
 
 a) dacă solicitanții figurează în registrele agricole sau registrele cadastrale și în evidențele fiscale;
 
