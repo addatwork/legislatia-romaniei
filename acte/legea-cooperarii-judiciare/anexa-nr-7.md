@@ -6,11 +6,15 @@ cale: []
 
 # Anexa nr. 7
 
-(Anexa nr. 7 la Legea nr. 302/2004 )
+CERTIFICAT
 
-CERTIFICAT (a) Statul emitent:
+a) Statul emitent:
 
-Statul de executare: (b) Autoritatea care a emis decizia privind măsuri de supraveghere judiciară Denumirea oficială:
+Statul de executare:
+
+b) Autoritatea care a emis decizia privind măsuri de supraveghere judiciară
+
+Denumirea oficială:
 
 Vă rugăm să precizați dacă informațiile suplimentare cu privire la decizia privind măsuri de supraveghere judiciară se vor obține prin intermediul:
 
@@ -42,7 +46,11 @@ Nr. fax (prefixul țării) (prefixul regiunii/localității):
 
 E-mail (dacă există):
 
-Limbile care pot fi utilizate pentru comunicare: ......................................................................... (d) Informații privind persoana fizică cu privire la care fost emisă decizia privind măsuri de supraveghere judiciară
+Limbile care pot fi utilizate pentru comunicare:
+
+............................................................................................................................................
+
+d) Informații privind persoana fizică cu privire la care a fost emisă decizia privind măsuri de supraveghere judiciară
 
 Numele:
 
@@ -76,23 +84,31 @@ Vă rugăm să furnizați următoarele informații, în cazul în care acestea s
 
 - tipul și numărul actului (actelor) de identitate ale persoanei (carte de identitate, pașaport):
 
-- tipul și numărul permisului de ședere al persoanei în statul de executare: (e) Informații privind statul membru căruia îi sunt transmise decizia privind măsurile de supraveghere judiciară împreună cu certificatul Decizia privind măsuri de supraveghere judiciară împreună cu certificatul sunt transmise statului de executare indicat la lit. (a) din următorul motiv:
+- tipul și numărul permisului de ședere al persoanei în statul de executare:
+
+e) Informații privind statul membru căruia îi sunt transmise decizia privind măsurile de supraveghere judiciară împreună cu certificatul
+
+Decizia privind măsuri de supraveghere judiciară împreună cu certificatul sunt transmise statului de executare indicat la lit. (a) din următorul motiv:
 
 [] persoana în cauză își are reședința legală obișnuită în statul de executare și, fiindu-i aduse la cunoștință măsurile care o privesc, consimte să se întoarcă în acel stat
 
-[] persoana în cauză solicită să se transmită decizia privind măsuri de supraveghere judiciară unui alt stat membru decât cel în care își are reședința legală și obișnuită din următorul (următoarele) motiv (motive): (f) Precizări referitoare la decizia privind măsuri de supraveghere judiciară
+[] persoana în cauză solicită să se transmită decizia privind măsuri de supraveghere judiciară unui alt stat membru decât cel în care își are reședința legală și obișnuită din următorul (următoarele) motiv (motive):
+
+f) Precizări referitoare la decizia privind măsuri de supraveghere judiciară
 
 Decizia a fost emisă la (data: ZZ-LL-AAAA):
 
 Decizia a devenit executorie la (data: ZZ-LL-AAAA):
 
-Dacă, la momentul transmiterii certificatului, a fost introdusă o cale de atac împotriva deciziei privind măsuri de supraveghere judiciară, vă rugăm să bifați această casetă ... []
+Dacă, la momentul transmiterii certificatului, a fost introdusă o cale de atac împotriva deciziei privind măsuri de supraveghere judiciară, vă rugăm să bifați această casetă... []
 
 Numărul de referință al deciziei (dacă este disponibil):
 
 Persoana în cauză s-a aflat în arest preventiv în timpul următoarei perioade (după caz):
 
-1. Decizia privește un număr total de: ............. infracțiuni presupuse. Rezumatul faptelor și descrierea circumstanțelor în care infracțiunea (infracțiunile) presupusă (presupuse) a (au) fost săvârșită (săvârșite), inclusiv data și locul comiterii infracțiunii (infracțiunilor) și natura implicării persoanei în cauză:
+1. Decizia privește un număr total de: ............. infracțiuni presupuse.
+
+Rezumatul faptelor și descrierea circumstanțelor în care infracțiunea (infracțiunile) presupusă (presupuse) a (au) fost săvârșită (săvârșite), inclusiv data și locul comiterii infracțiunii (infracțiunilor) și natura implicării persoanei în cauză:
 
 Natura și încadrarea juridică a infracțiunii (infracțiunilor) presupuse și dispozițiile legale aplicabile, în temeiul cărora a fost emisă decizia:
 
@@ -120,7 +136,7 @@ Natura și încadrarea juridică a infracțiunii (infracțiunilor) presupuse și
 
 [] criminalitate informatică;
 
-[] infracțiuni împotriva mediului, inclusiv trafic ilicit de specii animale pe cale de dispariție și trafic de specii și soiuri de plante pe cale de dispariție;
+[] infracțiuni împotriva mediului, inclusiv trafic ilicit de specii de animale pe cale de dispariție și trafic de specii și soiuri de plante pe cale de dispariție;
 
 [] facilitarea intrării și șederii ilegale;
 
@@ -162,17 +178,19 @@ Natura și încadrarea juridică a infracțiunii (infracțiunilor) presupuse și
 
 [] sabotaj.
 
-3. În măsura în care infracțiunea (infracțiunile) presupusă (presupuse) identificată (identificate) la pct. 1 nu este (sunt) enumerată (enumerate) la pct. 2 sau dacă decizia, precum și certificatul sunt transmise unui stat membru care a declarat că va verifica dubla incriminare [art. 14 alin. (4) din decizia-cadru], vă rugăm să descrieți pe larg infracțiunea (infracțiunile) presupusă (presupuse) în cauză: (g) Precizări privind durata și natura măsurii (măsurilor) de supraveghere judiciară:
+3. În măsura în care infracțiunea (infracțiunile) presupusă (presupuse) identificată (identificate) la pct. 1 nu este (sunt) enumerată (enumerate) la pct. 2 sau dacă decizia, precum și certificatul sunt transmise unui stat membru care a declarat că va verifica dubla incriminare [art. 14 alin. (4) din decizia-cadru], vă rugăm să descrieți pe larg infracțiunea (infracțiunile) presupusă (presupuse) în cauză:
 
-1. Durata pe care se aplică decizia privind măsurile de supraveghere judiciară și dacă este posibilă o reînnoire a respectivei decizii (după caz): ......
+g) Precizări privind durata și natura măsurii (măsurilor) de supraveghere judiciară:
 
-2. Durata provizorie pentru care este probabil să fie necesară monitorizarea măsurilor de supraveghere judiciară, luând în calcul toate circumstanțele cazului care sunt cunoscute la momentul transmiterii deciziei privind măsuri de supraveghere judiciară (informații cu titlu indicativ): .............
+1. Durata pe care se aplică decizia privind măsurile de supraveghere judiciară și dacă este posibilă o reînnoire a respectivei decizii (după caz): .......................
+
+2. Durata provizorie pentru care este probabil să fie necesară monitorizarea măsurilor de supraveghere judiciară, luând în calcul toate circumstanțele cazului care sunt cunoscute la momentul transmiterii deciziei privind măsuri de supraveghere judiciară (informații cu titlu indicativ): ......................
 
 3. Natura măsurii (măsurilor) de supraveghere judiciară (este posibilă bifarea mai multor casete):
 
 [] obligația persoanei de a informa autoritatea competentă a statului de executare cu privire la orice schimbare de reședință, în special în scopul primirii citațiilor privind participarea la o audiere sau la un proces în decursul procedurilor penale;
 
-[] obligația de a nu intră în anumite localități, locuri sau zone definite din statul emitent ori de executare;
+[] obligația de a nu intra în anumite localități, locuri sau zone definite din statul emitent sau de executare;
 
 [] obligația de a rămâne într-un anumit loc, după caz, în anumite intervale;
 
@@ -182,9 +200,9 @@ Natura și încadrarea juridică a infracțiunii (infracțiunilor) presupuse și
 
 [] obligația de a evita contactul cu anumite persoane în legătură cu infracțiunea (infracțiunile) presupusă (presupuse) a fi fost săvârșită (săvârșite);
 
-[] alte măsuri pe care statul de executare este pregătit să le supravegheze, în conformitate cu o notificare efectuată în temeiul art. 8 alin. (2) din decizia-cadru: ................
+[] alte măsuri pe care statul de executare este pregătit să le supravegheze, în conformitate cu o notificare efectuată în temeiul art. 8 alin. (2) din decizia-cadru: .........................
 
-În cazul în care ați bifat caseta privind "alte măsuri", vă rugăm să specificați măsura (măsurile) respectivă (respectivă) prin bifarea casetei (casetelor) corespunzătoare:
+În cazul în care ați bifat caseta privind „alte măsuri“, vă rugăm să specificați măsura (măsurile) respectivă (respective) prin bifarea casetei (casetelor) corespunzătoare:
 
 [] obligația de a nu se angaja în anumite activități în legătură cu infracțiunea (infracțiunile) presupusă (presupuse) a fi fost săvârșită (săvârșite), care pot include implicarea într-o anumită profesie sau într-un domeniu de activitate;
 
@@ -196,9 +214,11 @@ Natura și încadrarea juridică a infracțiunii (infracțiunilor) presupuse și
 
 [] obligația de a evita contactul cu anumite obiecte în legătură cu infracțiunea (infracțiunile) presupusă (presupuse) a fi fost săvârșită (săvârșite);
 
-[] alte măsuri (vă rugăm să specificați): ..................
+[] alte măsuri (vă rugăm să specificați): ...........................
 
-4. Vă rugăm să furnizați o descriere detaliată a măsurii (măsurilor) de supraveghere judiciară specificate la pct. 3: (h) Alte circumstanțe relevante pentru cauză, inclusiv motive specifice pentru impunerea măsurii (măsurilor) de supraveghere judiciară (informații opționale):
+4. Vă rugăm să furnizați o descriere detaliată a măsurii (măsurilor) de supraveghere judiciară specificate la pct. 3:
+
+h) Alte circumstanțe relevante pentru cauză, inclusiv motive specifice pentru impunerea măsurii (măsurilor) de supraveghere judiciară (informații opționale):
 
 Textul deciziei este anexat certificatului.
 

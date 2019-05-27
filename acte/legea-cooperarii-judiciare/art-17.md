@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 17 - Remiterea de obiecte și bunuri
 
-(1) În cazul în care cererea are ca obiect sau implică remiterea de obiecte sau de alte bunuri, acestea pot fi predate atunci când nu sunt indispensabile dovedirii unei fapte penale a cărei urmărire și judecată ține de competența autorităților judiciare române.
+(1) În cazul în care cererea are ca obiect sau implică remiterea de obiecte sau de alte bunuri, acestea pot fi predate atunci când nu sunt indispensabile dovedirii unei fapte penale ale cărei urmărire și judecată țin de competența autorităților judiciare române.
 
 (2) Remiterea obiectelor și a altor bunuri poate fi amânată sau efectuată sub condiția restituirii.
 

@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (3) Judecarea contestației se face într-un termen de cel mult 10 zile, de un complet format din 3 judecători.
 
-(4) În scopul soluționării contestației, președintele completului poate desemna pe unul din judecători sau pe un magistrat asistent să facă un raport scris.
+(4) În scopul soluționării contestației, președintele completului poate desemna pe unul din judecători sau pe un magistrat-asistent să facă un raport scris.
 
 (5) Dosarul cauzei se restituie curții de apel, în cel mult 3 zile de la soluționarea contestației.
 

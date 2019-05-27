@@ -6,11 +6,9 @@ cale: []
 
 # Anexa nr. 9
 
-(Anexa nr. 9 la Legea nr. 302/2004 ) -----------------------------------
+CERTIFICAT^1
 
-CERTIFICAT*1)
-
-a) Statul de condamnare:
+a) Statul de condamnare
 
 Statul de executare:
 
@@ -58,7 +56,7 @@ Vă rugăm să precizați dacă informațiile suplimentare cu privire la decizia
 
 [] autorității sus-menționate;
 
-[] autorității centrale; în cazul în care ați bifat această casetă, vă rugăm să specificați denumirea oficială a respectivei autorități centrale, în cazul în care această informație nu este prevăzută deja la lit. b):
+[] autorității centrale; în cazul în care ați bifat această casetă, vă rugăm să specificați denumirea oficială a respectivei autorități centrale în cazul în care această informație nu este prevăzută deja la lit. b):
 
 [] altei autorități competente; în cazul în care ați bifat această casetă, vă rugăm să specificați denumirea oficială a respectivei autorități:
 
@@ -98,7 +96,7 @@ Vă rugăm să indicați autoritatea care trebuie contactată pentru a obține i
 
 [] autoritatea sus-menționată;
 
-[] autoritatea centrală; în cazul în care ați bifat această casetă, vă rugăm să specificați denumirea oficială a respectivei autorități centrale, în cazul în care această informație nu este deja prevăzută la lit. b) sau c):
+[] autoritatea centrală; în cazul în care ați bifat această casetă, vă rugăm să specificați denumirea oficială a respectivei autorități centrale în cazul în care această informație nu este deja prevăzută la lit. b) sau c):
 
 Datele de contact ale autorității sau ale autorității centrale, în cazul în care această informație nu este prevăzută deja la lit. b) sau c) Adresa:
 
@@ -121,8 +119,6 @@ Nr. fax (prefixul țării) (prefixul regiunii/localității):
 E-mail (în cazul în care există):
 
 Limbile care pot fi utilizate pentru comunicare:
-
-*1) Prezentul certificat trebuie completat sau tradus în limba oficială sau în una dintre limbile oficiale ale statului membru de executare sau în orice altă limbă oficială a instituțiilor Uniunii Europene acceptată de respectivul stat.
 
 e) Informații referitoare la persoana fizică cu privire la care a fost pronunțată hotărârea judecătorească și, dacă este cazul, decizia de probațiune
 
@@ -176,9 +172,9 @@ Hotărârea judecătorească și, după caz, decizia de probațiune împreună c
 
 [] alte motive (vă rugăm să le specificați):
 
-g) Precizări privind hotărârea judecătorească și, după caz, decizia de probațiune
+Precizări privind hotărârea judecătorească și, după caz, decizia de probațiune
 
-Hotărârea judecătorească a fost pronunțată la (data: ZZ-LL-AAAA):
+g) Hotărârea judecătorească a fost pronunțată la (data: ZZ-LL-AAAA):
 
 Dacă este cazul, decizia de probațiune a fost emisă la (data: ZZ-LL-AAAA):
 
@@ -194,7 +190,9 @@ Numărul dosarului în care a fost pronunțată hotărârea judecătorească (î
 
 Dacă este cazul, numărul dosarului în care a fost pronunțată decizia de probațiune (în cazul în care este disponibil):
 
-1. Hotărârea judecătorească privește un număr total de: ... infracțiuni.
+1. Hotărârea judecătorească privește un număr total de:
+
+infracțiuni.
 
 Rezumatul faptelor și descrierea circumstanțelor în care a fost comisă (au fost comise) infracțiunea (infracțiunile), inclusiv data și locul comiterii infracțiunii și natura implicării persoanei condamnate:
 
@@ -224,7 +222,7 @@ Natura și caracterizarea juridică a infracțiunii (infracțiunilor) și dispoz
 
 [] criminalitate informatică;
 
-[] infracțiuni de mediu, inclusiv trafic ilicit de specii animale pe cale de dispariție și trafic de specii și soiuri de plante pe cale de dispariție;
+[] infracțiuni de mediu, inclusiv trafic ilicit de specii de animale pe cale de dispariție și trafic de specii și soiuri de plante pe cale de dispariție;
 
 [] facilitarea intrării și a șederii ilegale;
 
@@ -266,9 +264,7 @@ Natura și caracterizarea juridică a infracțiunii (infracțiunilor) și dispoz
 
 [] sabotaj.
 
-3. În măsura în care infracțiunea (infracțiunile) identificată (identificate) la pct. 1 nu este (sunt) enumerată (enumerate) la pct. 2 sau dacă hotărârea și, după caz, decizia de probațiune, precum și certificatul sunt transmise unui stat membru, care a declarat că va verifica dubla încriminare
-
-[art. 10 alin. (4) din decizia-cadru], vă rugăm să descrieți pe larg infracțiunea (infracțiunile) în cauză:
+3. În măsura în care infracțiunea (infracțiunile) identificată (identificate) la pct. 1 nu este (sunt) enumerată (enumerate) la pct. 2 sau dacă hotărârea și, după caz, decizia de probațiune, precum și certificatul sunt transmise unui stat membru, care a declarat că va verifica dubla încriminare [art. 10 alin. (4) din decizia-cadru], vă rugăm să descrieți pe larg infracțiunea (infracțiunile) în cauză:
 
 h) Informații referitoare la procedura de judecată
 
@@ -280,25 +276,17 @@ Specificați dacă persoana a fost prezentă personal la judecarea cauzei:
 
 3. Dacă ați bifat caseta de la pct. 2, vă rugăm confirmați existența unuia dintre următoarele elemente:
 
-[] 3.1a. persoana a fost citată personal la .... (ziua/luna/anul) și, prin urmare, informată cu privire la data și locul stabilite pentru procesul în urma căruia a fost pronunțată hotărârea și a fost informată că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces;
+[] 3.1a. persoana a fost citată personal la (ziua/luna/anul) și, prin urmare, informată cu privire la data și locul stabilite pentru procesul în urma căruia a fost pronunțată hotărârea și a fost informată că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces; sau
 
-sau
+[] 3.1b. persoana nu a fost citată personal, dar a primit efectiv prin alte mijloace o informare oficială cu privire la data și locul stabilite pentru procesul în urma căruia a fost pronunțată hotărârea, în așa fel încât s-a stabilit fără echivoc faptul că a avut cunoștință de proces și a fost informată cu privire la faptul că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces; sau
 
-[] 3.1b. persoana nu a fost citată personal, dar a primit efectiv prin alte mijloace o informare oficială cu privire la data și locul stabilite pentru procesul în urma căruia a fost pronunțată hotărârea, în așa fel încât s-a stabilit fără echivoc faptul că a avut cunoștință de proces și a fost informată cu privire la faptul că poate fi pronunțată o hotărâre în cazul în care nu se prezintă la proces;
+[] 3.2. având cunoștință de proces, a mandatat un avocat care a fost numit fie de către persoana în cauză, fie din oficiu pentru a o apăra la proces și a fost într-adevăr apărată de avocatul respectiv la proces; sau
 
-sau
-
-[] 3.2. având cunoștință de proces, a mandatat un avocat care a fost numit fie de către persoana în cauză, fie din oficiu pentru a o apăra la proces și a fost într-adevăr apărată de avocatul respectiv la proces;
-
-sau
-
-[] 3.3. persoanei i s-a înmânat personal hotărârea la ... (ziua/luna/anul) și a fost informată în mod expres cu privire la dreptul la rejudecarea cauzei sau la o cale de atac, în cadrul căreia are dreptul de a fi prezentă și care permite ca situația de fapt a cauzei, inclusiv dovezile noi, să fie reexaminată și persoana a declarat în mod expres că nu contestă această decizie;
-
-sau
+[] 3.3. persoanei i s-a înmânat personal hotărârea la (ziua/luna/anul) și a fost informată în mod expres cu privire la dreptul la rejudecarea cauzei sau la o cale de atac, în cadrul căreia are dreptul de a fi prezentă și care permite ca situația de fapt a cauzei, inclusiv dovezile noi, să fie reexaminată și persoana a declarat în mod expres că nu contestă această decizie; sau
 
 [] persoana nu a solicitat rejudecarea cauzei sau promovarea unei căi de atac în intervalul de timp corespunzător.
 
-4. Dacă ați bifat caseta de la pct. 3.1b, 3.2 sau 3.3 de mai sus, vă rugăm să furnizați informați cu privire la modul în care a fost îndeplinită condiția relevantă:
+4. Dacă ați bifat caseta de la pct. 3.1b, 3.2 sau 3.3, de mai sus, vă rugăm să furnizați informații cu privire la modul în care a fost îndeplinită condiția relevantă:
 
 i) Precizări privind natura sancțiunii aplicate prin hotărârea judecătorească sau, după caz, prin decizia de probațiune
 
@@ -338,7 +326,7 @@ i) Precizări privind natura sancțiunii aplicate prin hotărârea judecătoreas
 
 - revocarea deciziei privind liberarea condiționată; sau
 
-- încălcarea sancțiunii alternative (în cazul în care hotărârea judecătorească prevede o pedeapsă cu închisoarea sau o altă măsură privativă de libertate care trebuie executată în cazul unei astfel de încălcări):
+- încălcarea sancțiunii alternative (în cazul în care hotărârea judecătorească prevede o pedeapsă cu închisoarea sau o altă măsură privativă de libertate care trebuie executată în cazul de unei astfel de încălcări):
 
 j) Precizări privind durata și natura măsurii (măsurilor) de probațiune sau ale sancțiunii (sancțiunilor) alternative
 
@@ -352,7 +340,7 @@ j) Precizări privind durata și natura măsurii (măsurilor) de probațiune sau
 
 [] obligația persoanei condamnate de a informa o anumită autoritate cu privire la orice schimbare a reședinței sau a locului de muncă;
 
-[] obligația de a nu intră în anumite localități, locuri sau zone definite din statul de condamnare sau de executare;
+[] obligația de a nu intra în anumite localități, locuri sau zone definite din statul de condamnare sau de executare;
 
 [] obligația conținând limitări în ceea ce privește părăsirea teritoriului statului de executare;
 
@@ -395,3 +383,5 @@ Data:
 Numărul dosarului (în cazul în care există):
 
 Ștampilă oficială (după caz):
+
+^1 Prezentul certificat trebuie completat sau tradus în limba oficială sau în una dintre limbile oficiale ale statului membru de executare sau în orice altă limbă oficială a instituțiilor Uniunii Europene acceptată de respectivul stat.

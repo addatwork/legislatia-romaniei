@@ -1,29 +1,23 @@
 ---
 articol: 86
-titlu: "Conținutul și forma mandatului european de arestare"
+titlu: "Autoritățile române competente"
 cale: ["Titlul III", "Capitolul I"]
 ---
 
-# Articolul 86 - Conținutul și forma mandatului european de arestare
+# Articolul 86 - Autoritățile române competente
 
-(1) Mandatul european de arestare va conține următoarele informații:
+(1) În România sunt desemnate ca autorități judiciare emitente instanțele judecătorești.
 
-a) identitatea și cetățenia persoanei solicitate;
+(2) Autoritățile judiciare române de executare sunt curțile de apel.
 
-b) denumirea, adresa, numerele de telefon și fax, precum și adresa de e-mail ale autorității judiciare emitente;
+(3) Autoritățile române competente să primească mandatul european de arestare sunt Ministerul Justiției și parchetele de pe lângă curțile de apel desemnate potrivit alin. (2) în a căror circumscripție a fost localizată persoana solicitată. În cazul în care nu se cunoaște locul unde se află persoana solicitată, mandatul european de arestare se transmite Parchetului de pe lângă Curtea de Apel București.
 
-c) indicarea existenței unei hotărâri judecătorești definitive, a unui mandat de arestare preventivă sau a oricărei alte hotărâri judecătorești executorii având același efect, care se încadrează în dispozițiile art. 88 și 96 din prezenta lege;
+(4) Autoritatea centrală română este Ministerul Justiției. În această calitate, Ministerul Justiției:
 
-d) natura și încadrarea juridică a infracțiunii, ținându-se seama mai ales de prevederile art. 96;
+a) primește mandatul european de arestare emis de o autoritate judiciară dintr-un alt stat membru al Uniunii Europene și îl transmite parchetului de pe lângă curtea de apel în a cărui circumscripție a fost localizată persoana solicitată sau Parchetului de pe lângă Curtea de Apel București, în cazul în care persoana solicitată nu a fost localizată, ori de câte ori autoritatea judiciară emitentă nu reușește să transmită mandatul european de arestare direct autorității judiciare române primitoare;
 
-e) o descriere a circumstanțelor în care a fost comisă infracțiunea, inclusiv momentul, locul, gradul de implicare a persoanei solicitate;
+b) transmite mandatul european de arestare emis de o autoritate judiciară română, dacă aceasta nu îl poate transmite direct autorității judiciare primitoare străine sau când statul membru de executare a desemnat ca autoritate primitoare Ministerul Justiției;
 
-f) pedeapsa pronunțată, dacă hotărârea a rămas definitivă, sau pedeapsa prevăzută de legea statului emitent pentru infracțiunea săvârșită;
+c) ține evidența mandatelor europene de arestare emise sau primite de autoritățile judiciare române, în scopuri statistice;
 
-g) dacă este posibil, alte consecințe ale infracțiunii.
-
-(2) Mandatul european de arestare este întocmit în conformitate cu formularul din anexa nr. 1.
-
-(3) Mandatul european de arestare transmis autorității competente a unui alt stat membru trebuie tradus în limba oficială sau în limbile oficiale ale statului de executare sau în una ori mai multe alte limbi oficiale ale instituțiilor Uniunii Europene, pe care acest stat le acceptă, conform declarației depuse la Secretariatul General al Consiliului Uniunii Europene.
-
-(4) Mandatul european de arestare transmis spre executare autorităților române trebuie tradus în limba română sau în una din limbile engleză și franceză.
+d) îndeplinește orice altă atribuție stabilită prin lege menită a asista și sprijini autoritățile judiciare române în emiterea și executarea mandatelor europene de arestare.

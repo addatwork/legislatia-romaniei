@@ -1,16 +1,12 @@
 {
   "cod": "legea-cooperarii-judiciare",
   "titlu": "Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004)",
-  "in_vigoare_din": "2017-12-17",
-  "forma": "consolidată",
-  "publicare": "Monitorul Oficial al României, Partea I, nr. 377 din 31 mai 2011",
-  "act_modificator": {
-    "titlu": "Legea nr. 236/2017",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 993 din 14 decembrie 2017",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/195658"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/195321",
-  "articole": 356,
+  "in_vigoare_din": "2019-05-27",
+  "forma": "republicată, cu textele renumerotate",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 411 din 27 mai 2019",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/214172",
+  "articole": 355,
   "anexe": 14,
   "cuprins": [
     {
@@ -86,7 +82,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul III",
-      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru nr. 2002/584/JAI a Consiliului Uniunii Europene din 13 iunie 2002 privind mandatul european de arestare și procedurile de predare între statele membre"
+      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru 2002/584/JAI a Consiliului Uniunii Europene din 13 iunie 2002 privind mandatul european de arestare și procedurile de predare între statele membre"
     },
     {
       "nivel": 1,
@@ -121,7 +117,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Preluarea urmăririi sau a procedurii penale"
+      "denumire": "Preluarea sau inițierea procedurilor penale la cererea unui stat străin"
     },
     {
       "nivel": 1,
@@ -131,22 +127,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul V",
-      "denumire": "Recunoașterea și executarea hotărârilor penale și a actelor judiciare"
-    },
-    {
-      "nivel": 1,
-      "eticheta": "Capitolul I",
-      "denumire": "Recunoașterea și executarea hotărârilor penale și a actelor judiciare străine"
-    },
-    {
-      "nivel": 1,
-      "eticheta": "Capitolul II",
-      "denumire": "Executarea hotărârilor penale și a actelor judiciare române în străinătate"
-    },
-    {
-      "nivel": 0,
-      "eticheta": "Titlul VI",
-      "denumire": "Transferarea persoanelor condamnate"
+      "denumire": "Recunoașterea și executarea hotărârilor judecătorești, a ordonanțelor penale și a actelor judiciare în relația cu statele terțe"
     },
     {
       "nivel": 1,
@@ -156,31 +137,131 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Procedura"
+      "denumire": "Recunoașterea și executarea hotărârilor judecătorești străine"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea 1",
-      "denumire": "Statul român ca stat de condamnare"
+      "denumire": "Transferarea persoanelor condamnate, deținute în state terțe, în vederea executării pedepsei sau a măsurii privative de libertate într-un penitenciar sau unitate sanitară din România"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Statul român ca stat de executare"
-    },
-    {
-      "nivel": 2,
-      "eticheta": "Secțiunea a 3-a",
-      "denumire": "Alte dispoziții"
+      "denumire": "Recunoașterea și executarea hotărârilor judecătorești străine, în cazul în care persoana condamnată se află în România"
     },
     {
       "nivel": 1,
       "eticheta": "Capitolul III",
-      "denumire": "Dispoziții finale"
+      "denumire": "Proceduri speciale de recunoaștere și executare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Recunoașterea și executarea hotărârilor judecătorești și a altor acte procedurale emise de autoritățile judiciare române"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Transferarea din România în alte state a persoanelor condamnate, aflate în executarea, în regim de detenție, a unor pedepse sau măsuri privative de libertate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Recunoașterea și executarea, pe teritoriul altor state, a hotărârilor judecătorești și a altor acte procedurale emise de autoritățile judiciare române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru 2008/909/JAI a Consiliului din 27 noiembrie 2008 privind aplicarea principiului recunoașterii reciproce în cazul hotărârilor judecătorești în materie penală care impun pedepse sau măsuri privative de libertate în scopul executării lor în Uniunea Europeană"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Punerea în executare pe teritoriul României a pedepselor sau măsurilor privative de libertate aplicate de instanțele altor state membre ale Uniunii Europene"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Transferarea persoanelor condamnate, deținute în alte state membre ale Uniunii Europene, în vederea executării pedepsei sau a măsurii privative de libertate într-un penitenciar sau unitate sanitară din România"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Recunoașterea și executarea hotărârilor judecătorești pronunțate în alte state membre ale Uniunii Europene, în cazul în care persoana condamnată se află în România"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Recunoașterea și executarea în alte state membre ale Uniunii Europene a hotărârilor judecătorești române prin care au fost aplicate pedepse privative de libertate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Transferarea persoanelor condamnate deținute într-un penitenciar sau unitate medicală din România, în vederea executării pedepsei în alte state membre ale Uniunii Europene"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Punerea în executare a pedepsei detențiunii pe viață sau a închisorii ori a măsurii privative de libertate, atunci când persoana condamnată nu se află pe teritoriul României"
     },
     {
       "nivel": 0,
       "eticheta": "Titlul VII",
+      "denumire": "Recunoașterea și executarea în relația cu statele membre ale Uniunii Europene a hotărârilor judecătorești prin care au fost dispuse sancțiuni sau măsuri penale neprivative de libertate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru 2009/829/JAI a Consiliului din 23 octombrie 2009 privind aplicarea, între statele membre ale Uniunii Europene, a principiului recunoașterii reciproce în materia deciziilor privind măsurile de supraveghere judiciară ca alternativă la arestarea preventivă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Supravegherea de către autoritățile altor state membre ale Uniunii Europene a respectării obligațiilor stabilite de organele judiciare române"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Supravegherea de către autoritățile române a respectării obligațiilor stabilite de alte state membre ale Uniunii Europene"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru 2008/947/JAI a Consiliului din 27 noiembrie 2008 privind aplicarea principiului recunoașterii reciproce în cazul hotărârilor judecătorești și al deciziilor de probațiune în vederea supravegherii măsurilor de probațiune și a sancțiunilor alternative"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Recunoașterea hotărârilor judecătorești și a deciziilor de probațiune care stabilesc măsuri de probațiune sau sancțiuni alternative date de către instanțele sau autoritățile altor state membre ale Uniunii Europene, în scopul executării lor în România"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Recunoașterea hotărârilor judecătorești care stabilesc măsuri de probațiune sau sancțiuni alternative date în România în scopul executării lor în alte state membre ale Uniunii Europene"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VIII",
       "denumire": "Asistența judiciară în materie penală"
     },
     {
@@ -226,7 +307,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru 2005/214/JAI a Consiliului din 24 februarie 2005 privind aplicarea principiului recunoașterii reciproce sancțiunilor pecuniare"
+      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Deciziei-cadru 2005/214/JAI a Consiliului din 24 februarie 2005 privind aplicarea principiului recunoașterii reciproce a sancțiunilor pecuniare"
     },
     {
       "nivel": 3,
@@ -264,8 +345,23 @@
       "denumire": "Procedura de executare de către autoritățile române a ordinelor de confiscare"
     },
     {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Dispoziții privind cooperarea cu statele membre ale Uniunii Europene în aplicarea Directivei 2014/41/UE a Parlamentului European și a Consiliului din 3 aprilie 2014 privind ordinul european de anchetă în materie penală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Dispoziții speciale"
+    },
+    {
       "nivel": 0,
-      "eticheta": "Titlul VIII",
+      "eticheta": "Titlul IX",
       "denumire": "Dispoziții finale"
     }
   ]

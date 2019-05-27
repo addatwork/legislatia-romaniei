@@ -6,7 +6,9 @@ cale: []
 
 # Anexa nr. 14
 
-Categorii de infracțiuni menționate la art. 268^8: – participarea la un grup infracțional organizat;
+Categorii de infracțiuni menționate la articolul 335:
+
+– participarea la un grup infracțional organizat;
 
 – terorismul;
 
@@ -28,7 +30,7 @@ Categorii de infracțiuni menționate la art. 268^8: – participarea la un grup
 
 – criminalitatea informatică;
 
-– infracțiunile împotriva mediului, inclusiv traficul ilicit de specii animale pe cale de dispariție și traficul ilicit de specii și soiuri de plante pe cale de dispariție;
+– infracțiunile împotriva mediului, inclusiv traficul ilicit de specii de animale pe cale de dispariție și traficul ilicit de specii și soiuri de plante pe cale de dispariție;
 
 – facilitarea intrării și a șederii neautorizate;
 
@@ -69,19 +71,3 @@ Categorii de infracțiuni menționate la art. 268^8: – participarea la un grup
 – sechestrarea ilegală de nave sau aeronave;
 
 – sabotajul.
-
-Articolul II
-
-Legea nr. 302/2004 privind cooperarea judiciară internațională în materie penală, republicată în Monitorul Oficial al României, Partea I, nr. 377 din 31 mai 2011, cu modificările și completările ulterioare, precum și cu cele aduse prin prezenta lege, se va republica în Monitorul Oficial al României, Partea I, dându-se textelor o nouă numerotare.
-
-Această lege a fost adoptată de Parlamentul României, cu respectarea prevederilor art. 75 și ale art. 76 alin. (1) din Constituția României, republicată.
-
-p. PREȘEDINTELE CAMEREI DEPUTAȚILOR,
-
-PETRU-GABRIEL VLASE
-
-PREȘEDINTELE SENATULUI
-
-CĂLIN-CONSTANTIN-ANTON POPESCU-TĂRICEANU
-
-București, 5 decembrie 2017. Nr. 236.

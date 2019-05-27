@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 a) să dispună, în cazul concursului de cereri prevăzut la art. 39, conexarea dosarelor, chiar dacă se referă la fapte diferite sau sunt înregistrate la curți de apel diferite, competența teritorială aparținând curții de apel celei dintâi sesizate;
 
-b) să dispună, în cazul necesității de a primi informații suplimentare de la statul solicitant potrivit art. 51, amânarea soluționării cererii de extrădare pentru un termen de 2 luni, cu posibilitatea reiterării cererii, și acordarea unui ultim termen de încă 2 luni;
+b) să dispună, în cazul necesității de a primi informații suplimentare de la statul solicitant potrivit art. 51, amânarea soluționării cererii de extrădare pentru un termen de două luni, cu posibilitatea reiterării cererii, și acordarea unui ultim termen de încă două luni;
 
 c) să constate, prin sentință, dacă sunt sau nu sunt întrunite condițiile extrădării.
 

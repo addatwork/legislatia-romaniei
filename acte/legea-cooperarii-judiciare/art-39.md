@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (2) În situația prevăzută la alin. (1), Ministerul Justiției stabilește, dacă este cazul, cărui stat solicitant îi va fi predată persoana extrădată, potrivit obligațiilor internaționale asumate de România prin tratatele internaționale în materie la care este parte sau care decurg din statutul de membru al Uniunii Europene, ținând seama de hotărârile judecătorești definitive cu privire la fiecare dintre cererile de extrădare, precum și de criteriile prevăzute la alin. (1).
 
-(3) Despre existența concursului de cereri Ministerul Justiției va înștiința de urgență autoritățile competente ale statelor solicitante.
+(3) Despre existența concursului de cereri, Ministerul Justiției va înștiința de urgență autoritățile competente ale statelor solicitante.
