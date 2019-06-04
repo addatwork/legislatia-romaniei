@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
 
 # Articolul 94
 
-(1) După numărarea voturilor, președintele biroului electoral al secției de votare încheie, separat pentru consiliul local, pentru consiliul județean și pentru primar, câte un proces-verbal, în două exemplare.
+(1) După numărarea voturilor, președintele biroului electoral al secției de votare încheie, separat pentru consiliul local, pentru consiliul județean, pentru primar, precum și pentru președintele consiliului județean, câte un proces-verbal, în două exemplare.
 
 (2) În municipiul București, președintele biroului electoral al secției de votare încheie, după același model, și câte un proces-verbal pentru Consiliul General al Municipiului București și câte unul pentru primarul general al municipiului București.
 
@@ -20,11 +20,11 @@ c) numărul total al voturilor valabil exprimate (pct. c ≤ pct. b - pct. d) (p
 
 d) numărul voturilor nule;
 
-e) numărul buletinelor de vot primite (pct. e ≥ pct. c + pct. d + pct. f);
+e) numărul buletinelor de vot primite (pct. e ≥pct. c + pct. d + pct. f);
 
 f) numărul buletinelor de vot neîntrebuințate și anulate;
 
-g) numărul voturilor valabil exprimate, obținute de fiecare listă de candidați sau de fiecare candidat independent pentru funcția de consilier, ori, după caz, numărul voturilor valabil exprimate, obținute de fiecare candidat pentru funcția de primar;
+g) numărul voturilor valabil exprimate, obținute de fiecare listă de candidați sau de fiecare candidat independent pentru funcția de consilier, ori, după caz, numărul voturilor valabil exprimate, obținute de fiecare candidat pentru funcția de primar, respectiv pentru funcția de președinte al consiliului județean;
 
 h) expunerea pe scurt a întâmpinărilor formulate și a modului de soluționare a acestora, precum și a contestațiilor înaintate biroului electoral de circumscripție;
 

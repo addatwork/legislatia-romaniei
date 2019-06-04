@@ -14,7 +14,7 @@ b) primesc de la birourile electorale de circumscripție buletinele de vot pentr
 
 c) conduc operațiunile de votare și iau toate măsurile de ordine în localul secției de votare și în jurul acesteia;
 
-d) numără voturile și consemnează rezultatul votării pentru circumscripțiile electorale pentru care s-a votat la secția respectivă, în mod distinct, pentru consiliul local, pentru primar, respectiv primarul general al municipiului București, pentru consiliul județean, respectiv pentru Consiliul General al Municipiului București;
+d) numără voturile și consemnează rezultatul votării pentru circumscripțiile electorale pentru care s-a votat la secția respectivă, în mod distinct pentru consiliul local, pentru primar, respectiv primarul general al municipiului București, pentru consiliul județean și pentru președintele consiliului județean, respectiv pentru Consiliul General al Municipiului București;
 
 e) rezolvă întâmpinările referitoare la propria lor activitate;
 

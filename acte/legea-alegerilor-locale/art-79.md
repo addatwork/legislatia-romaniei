@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 7-a"]
 
 # Articolul 79
 
-(1) Primarii sunt obligați ca până la începerea campaniei electorale să stabilească, prin dispoziție, locuri speciale pentru afișaj electoral și să asigure amplasarea de panouri electorale în cadrul acestora, ținând seama de numărul partidelor politice, organizațiilor cetățenilor aparținând minorităților naționale, alianțelor politice și alianțelor electorale care declară că depun liste de candidați, candidaturi pentru funcția de primar, precum și de candidații independenți. Aceste locuri trebuie să fie situate în zone frecventate de cetățeni, fără stânjenirea circulației pe drumurile publice și a celorlalte activități din localitățile respective.
+(1) Primarii sunt obligați ca până la începerea campaniei electorale să stabilească, prin dispoziție, locuri speciale pentru afișaj electoral și să asigure amplasarea de panouri electorale în cadrul acestora, ținând seama de numărul partidelor politice, organizațiilor cetățenilor aparținând minorităților naționale, alianțelor politice și alianțelor electorale care declară că depun liste de candidați, candidaturi pentru funcția de primar și de președinte al consiliului județean, precum și de candidații independenți. Aceste locuri trebuie să fie situate în zone frecventate de cetățeni, fără stânjenirea circulației pe drumurile publice și a celorlalte activități din localitățile respective.
 
 (2) Primarii sunt obligați să monteze panouri pentru afișajul electoral în fiecare subdiviziune a unității administrativ-teritoriale.
 

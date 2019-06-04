@@ -14,21 +14,21 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 6-a"]
 
 (4) În patrulaterele fiecărui buletin de vot se imprimă listele de candidați; candidații se identifică pe listă prin nume și prenume și se înscriu în ordinea stabilită de partidul politic, alianța politică sau alianța electorală care a depus lista.
 
-(5) Pentru alegerea primarului se imprimă, în patrulaterul buletinului de vot, în afara elementelor prevăzute la alin. (3), numele și prenumele candidatului.
+(5) În patrulaterele buletinelor de vot pentru alegerea primarilor și a președinților consiliilor județene, pe lângă elementele prevăzute la alin. (3), se imprimă și numele și prenumele candidaților.
 
 (6) Dimensiunile buletinului de vot se stabilesc de către biroul electoral de circumscripție, ținând seama de numărul patrulaterelor, precum și de spațiul necesar pentru imprimarea numelui candidaților și a celorlalte date prevăzute la alin. (3)-(5).
 
 (7) Buletinele de vot se tipăresc pe hârtie asigurată din rezervele de stat, în condițiile stabilite prin hotărâre a Guvernului.
 
-(8) Pentru stabilirea numărului de ordine de pe buletinele de vot care cuprind liste de candidați sau candidați independenți pentru consilieri și pentru primari se procedează astfel:
+(8) Pentru stabilirea numărului de ordine de pe toate buletinele de vot utilizate într-o circumscripție electorală pentru alegerea primarului și a consiliului local, pentru alegerea consiliului județean și a președintelui consiliului județean sau pentru alegerea Consiliului General al Municipiului București și a primarului general, după caz, se procedează astfel:
 
-a) în prima etapă, listele depuse de partidele politice, organizațiile cetățenilor aparținând minorităților naționale care au grup parlamentar propriu în cel puțin una din Camerele Parlamentului, respectiv alianțele politice și alianțele electorale care conțin cel puțin un partid politic ori o organizație a cetățenilor aparținând minorităților naționale parlamentare se înscriu în patrulaterele buletinului de vot în ordinea rezultată din tragerea la sorți efectuată de președintele biroului electoral de circumscripție județeană, respectiv a municipiului București, în prezența majorității membrilor acestuia;
+a) în prima etapă, candidaturile depuse de partidele politice, organizațiile cetățenilor aparținând minorităților naționale care au grup parlamentar propriu în cel puțin una dintre Camerele Parlamentului, respectiv alianțele politice și alianțele electorale care conțin cel puțin un partid politic ori o organizație a cetățenilor aparținând minorităților naționale parlamentare se înscriu în patrulaterele buletinelor de vot în ordinea rezultată din tragerea la sorți efectuată de președintele biroului electoral de circumscripție, în prezența majorității membrilor acestuia;
 
-b) în etapa a doua, listele depuse de partidele politice ori organizațiile cetățenilor aparținând minorităților naționale neparlamentare, alianțele politice și alianțele electorale ale acestora se imprimă în următoarele patrulatere ale buletinului de vot, în ordinea rezultată din tragerea la sorți efectuată de președintele biroului electoral de circumscripție comunală, orășenească, municipală și de sector al municipiului București, respectiv de președintele biroului electoral de circumscripție județeană și a municipiului București.
+b) în etapa a doua, candidaturile depuse de partidele politice ori organizațiile cetățenilor aparținând minorităților naționale neparlamentare, alianțele politice și alianțele electorale ale acestora se imprimă în următoarele patrulatere ale buletinelor de vot, în ordinea rezultată din tragerea la sorți efectuată de președintele biroului electoral de circumscripție.
 
-(9) Ordinea stabilită potrivit alin. (8) lit. a) este valabilă pentru toate circumscripțiile electorale din județ, respectiv din municipiul București, inclusiv pentru circumscripția electorală județeană, respectiv a municipiului București. Ordinea stabilită potrivit alin. (8) lit. a) și b) este valabilă și în cazul buletinului de vot pentru alegerea primarului.
+(9) Ordinea stabilită potrivit alin. (8) este valabilă în cazul tuturor buletinelor de vot utilizate pentru autoritățile administrației publice locale ce urmează a fi alese la nivelul circumscripției electorale respective.
 
-(10) Pentru fiecare candidat independent, inclusiv pentru candidații independenți la funcția de primar, se imprimă un patrulater distinct în partea finală a buletinului de vot, în care aceștia sunt înscriși în ordinea înregistrării candidaturilor.
+(10) Pentru fiecare candidat independent, inclusiv pentru candidații independenți la funcția de primar și cea de președinte al consiliului județean, se imprimă un patrulater distinct în partea finală a buletinului de vot, în care aceștia sunt înscriși în ordinea înregistrării candidaturilor.
 
 (11) Ordinea stabilită potrivit alin. (8)-(10) se comunică prefectului de către președintele biroului electoral de circumscripție județeană, respectiv de către președinții birourilor electorale de circumscripție comunală, orășenească, municipală și de sector al municipiului București, în termen de 24 de ore de la efectuarea tragerii la sorți.
 

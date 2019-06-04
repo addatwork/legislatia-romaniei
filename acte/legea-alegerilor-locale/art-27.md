@@ -14,7 +14,7 @@ b) înregistrează listele de candidați și candidaturile independente pentru c
 
 c) comunică biroului electoral de circumscripție județeană, respectiv a municipiului București denumirea partidelor politice, alianțelor politice, alianțelor electorale și organizațiilor cetățenilor aparținând minorităților naționale, care au depus liste complete de candidați;
 
-d) fac publicațiile și afișările necesare cu privire la listele de candidați și candidaturile independente pentru consilieri și la candidaturile pentru funcția de primar;
+d) fac publicațiile și afișările necesare cu privire la listele de candidați și candidaturile independente pentru consilieri și la candidaturile pentru funcția de primar și președinte al consiliului județean;
 
 e) stabilesc, pe baza numărului de alegători înscriși în Registrul electoral și în listele electorale complementare, comunicat conform dispozițiilor art. 20, numărul de susținători necesar pentru depunerea candidaturilor partidelor politice, alianțelor politice, alianțelor electorale și organizațiilor cetățenilor aparținând minorităților naționale și candidaturilor independente;
 
@@ -24,9 +24,9 @@ g) rezolvă întâmpinările referitoare la propria lor activitate și contesta�
 
 h) biroul electoral de circumscripție comunală, orășenească, municipală, respectiv de sector al municipiului București totalizează voturile exprimate și stabilește rezultatul alegerilor pentru circumscripția electorală în care funcționează; eliberează consilierilor și primarului aleși certificatul doveditor al alegerii;
 
-i) biroul electoral de circumscripție județeană, respectiv biroul electoral de circumscripție a municipiului București totalizează voturile exprimate pentru consiliul județean, respectiv pentru Consiliul General al Municipiului București și pentru primarul general al municipiului București și stabilește rezultatul alegerilor; eliberează consilierilor și primarului general al municipiului București certificatul doveditor al alegerii, după care transmite consiliului județean, respectiv Consiliului General al Municipiului București procesele-verbale și celelalte documente privind rezultatul alegerilor pentru consilieri, prevăzute la art. 103 alin. (5), în vederea validării mandatelor;
+i) biroul electoral de circumscripție județeană, respectiv biroul electoral de circumscripție a municipiului București totalizează voturile exprimate pentru consiliul județean, pentru președintele consiliului județean, respectiv pentru Consiliul General al Municipiului București și pentru primarul general al municipiului București și stabilește rezultatul alegerilor; eliberează consilierilor, respectiv președintelui consiliului județean și primarului general al municipiului București, certificatul doveditor al alegerii, după care transmite consiliului județean, respectiv Consiliului General al Municipiului București procesele-verbale și celelalte documente privind rezultatul alegerilor pentru consilieri, prevăzute la art. 103 alin. (5), în vederea validării mandatelor;
 
-j) organizează, dacă este cazul, desfășurarea celui deal doilea tur de scrutin pentru primari;
+j) organizează, dacă este cazul, desfășurarea celui de-al doilea tur de scrutin pentru primari sau pentru președinții consiliului județean;
 
 k) comunică date cu privire la alegeri și rezultatul acestora, prin biroul electoral de circumscripție județeană, respectiv a municipiului București, Biroului Electoral Central și Guvernului și aduc la cunoștința populației din cuprinsul circumscripției electorale, prin orice mijloc de publicitate, rezultatul alegerilor;
 

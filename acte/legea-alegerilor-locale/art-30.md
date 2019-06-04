@@ -8,7 +8,7 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
 
 (1) Birourile electorale ale secțiilor de votare sunt constituite dintr-un președinte, un locțiitor al acestuia și 5 membri, în cazul secțiilor de votare din comune și orașe, respectiv 9 membri, în cazul secțiilor de votare din municipii și din sectoarele municipiului București.
 
-(2) Desemnarea președinților birurilor electorale ale secțiilor de votare și a locțiitorilor acestora se efectuează potrivit Legii nr. 35/2008, cu modificările și completările ulterioare.
+(2) Desemnarea președinților birourilor electorale ale secțiilor de votare și a locțiitorilor acestora se efectuează potrivit Legii nr. 208/2015, cu modificările și completările ulterioare.
 
 (3) Desemnarea președintelui și a locțiitorului acestuia se face cel mai târziu cu 10 zile înaintea datei alegerilor.
 
@@ -26,4 +26,4 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 4-a"]
 
 (10) Birourile electorale ale secțiilor de votare se constituie la data încheierii procesului-verbal prevăzut la alin. (8).
 
-(11) Dacă partidele politice, alianțele politice, alianțele electorale sau organizațiile cetățenilor aparținând minorităților naționale care au propus candidați la funcția de primar care participă la al doilea tur de scrutin nu au reprezentanți în birourile electorale ale secțiilor de votare sau în biroul electoral al circumscripției respective, birourile se completează cu câte un reprezentant al acestora. Cererile se depun în scris în termen de 48 de ore de la stabilirea rezultatelor primului tur de scrutin. Prevederile alin. (5) se aplică în mod corespunzător.
+(11) Dacă partidele politice, alianțele politice, alianțele electorale sau organizațiile cetățenilor aparținând minorităților naționale care au propus candidați la funcția de primar și/sau președinte al consiliului județean care participă la al doilea tur de scrutin nu au reprezentanți în birourile electorale ale secțiilor de votare sau în biroul electoral al circumscripției respective, birourile se completează cu câte un reprezentant al acestora. Cererile se depun în scris în termen de 48 de ore de la stabilirea rezultatelor primului tur de scrutin. Prevederile alin. (5) se aplică în mod corespunzător.
