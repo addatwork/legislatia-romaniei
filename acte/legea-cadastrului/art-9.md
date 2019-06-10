@@ -120,7 +120,7 @@ d) întreg personalul Agenției Naționale și instituțiilor subordonate, inclu
 
 (29^1) Sectoarele cadastrale recepționate de oficiile teritoriale după data intrării în vigoare a Legii nr. 150/2015 pentru modificarea și completarea Legii cadastrului și a publicității imobiliare nr. 7/1996, publicată în Monitorul Oficial al României, Partea I, nr. 459 din 25 iunie 2015, indiferent de data contractării acestor lucrări de către unitățile administrativ-teritoriale, se cofinanțează potrivit alin. (29) și alin. (30)-(34).
 
-(30) Valoarea cofinanțării este în cuantum fix de 60 lei/carte funciară.
+(30) Taxa pe valoarea adăugată se adaugă, potrivit legii, la sumele prevăzute la alin. (29) și (34^5), ce se decontează de Agenția Națională pentru cofinanțarea sau finanțarea lucrărilor de înregistrare sistematică contractate de unitățile administrativ-teritoriale.
 
 (31) Abrogat.
 
