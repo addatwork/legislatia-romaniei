@@ -36,7 +36,7 @@ Legea nr. 144/2007 privind înființarea, organizarea și funcționarea Agenție
 
 8. La articolul 28 alineatul (1), litera h) se modifică și va avea următorul cuprins:
 
-"h) asigură întocmirea strategiei privind procedurile de evaluare a averii, a conflictelor de interese și a incompatibilităților de către Agenție, ținând seama și de recomandările Consiliului; strategia se întocmește anual și se prezintă pentru aprobare Consiliului;".
+h) "asigură întocmirea strategiei privind procedurile de evaluare a averii, a conflictelor de interese și a incompatibilităților de către Agenție, ținând seama și de recomandările Consiliului; strategia se întocmește anual și se prezintă pentru aprobare Consiliului;".
 
 9. La articolul 28, alineatul (3) se modifică și va avea următorul cuprins:
 

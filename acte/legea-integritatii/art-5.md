@@ -22,7 +22,7 @@ e) membrii Consiliului Superior al Magistraturii, judecătorii, procurorii, asis
 
 f) membrii Consiliului Național de Integritate, precum și președintele și vicepreședintele Agenției - la persoana desemnată de secretarul general al Senatului;
 
-g) consilierii județeni și consilierii locali, primarii, precum și președinții de consiliu județean - la persoana desemnată de secretarii unităților administrativ-teritoriale respective;
+g) consilierii județeni și consilierii locali, primarii, precum și președinții de consiliu județean - la persoana desemnată de secretarii generali ai unităților administrativ-teritoriale respective;
 
 h) prefecții și subprefecții - la persoana desemnată de secretarul cancelariei prefectului;
 

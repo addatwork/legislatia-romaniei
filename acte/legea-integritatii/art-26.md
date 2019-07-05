@@ -22,9 +22,9 @@ f) pentru judecătorii Curții Constituționale - Curții Constituționale, care
 
 g) pentru membrii Curții de Conturi, Avocatul Poporului și adjuncții săi - Parlamentului;
 
-h) pentru aleșii locali, cu excepția primarilor și președinților consiliilor județene - consiliului local sau, după caz, consiliului județean, care va aplica o sancțiune disciplinară, potrivit legii;
+h) pentru aleșii locali - instituției prefectului;
 
-i) pentru primari și președinții consiliilor județene - instituției prefectului;
+i) Abrogată.
 
 j) pentru funcționarii publici - comisiei de disciplină sau consiliului de disciplină, care propune autorității prevăzute de lege aplicarea unei sancțiuni, potrivit legii;
 

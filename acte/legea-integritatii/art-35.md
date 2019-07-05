@@ -30,7 +30,9 @@ Articolul 10^1
 
 Comisia de cercetare va începe acțiunea de control de îndată ce este sesizată de Agenția Națională de Integritate cu raportul de evaluare.
 
-Art. 10^2. - (1) Actele și lucrările comisiei de cercetare nu sunt publice. Persoana în cauză poate lua cunoștință de actele și lucrările dosarului și poate fi asistată de avocat.
+Articolul 10^2
+
+(1) Actele și lucrările comisiei de cercetare nu sunt publice. Persoana în cauză poate lua cunoștință de actele și lucrările dosarului și poate fi asistată de avocat.
 
 (2) Președintele dispune citarea de urgență, în fața comisiei de cercetare, a reprezentantului Agenției Naționale de Integritate, precum și a persoanei a cărei avere este supusă controlului și a soțului sau soției, după caz, pentru a fi ascultați. Comisia de cercetare poate cita orice persoană care ar putea da relații utile pentru lămurirea provenienței bunurilor persoanei controlate și poate solicita autorităților publice sau oricărei alte persoane juridice informații necesare pentru soluționarea cauzei. Cei care, în perioada supusă controlului, au dobândit bunuri de la persoana în cauză vor fi ascultați în mod obligatoriu.
 
