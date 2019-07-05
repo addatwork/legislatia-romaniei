@@ -10,4 +10,4 @@ cale: ["Capitolul I"]
 
 (2) Agenția Națională a Funcționarilor Publici poate ataca în fața instanței de contencios administrativ actele autorităților publice centrale și locale prin care se încalcă legislația privind funcția publică, în condițiile prezentei legi și ale Legii nr. 188/1999 privind Statutul funcționarilor publici, republicată.
 
-(3) Până la soluționarea cauzei, actul atacat potrivit alin. (1) și (2) este suspendat de drept.
+(3) Până la soluționarea cauzei, actul atacat potrivit alin. (1) este suspendat de drept.
