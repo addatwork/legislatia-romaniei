@@ -560,7 +560,7 @@ Articolul 5
 
 (2) Suma prevăzută la alin. (1) se alocă unităților centrale ale cultelor recunoscute de către Secretariatul de Stat pentru Culte, prin bugetul Secretariatului General al Guvernului.
 
-(3) Destinațiile sumei prevăzute la alin. (1) se stabilesc de unitățile centrale ale cultelor recunoscute, împreună cu conducerile unităților de cult din afara granițelor, suma urmând a fi utilizată pentru asigurarea contribuției statului la salariile personalului clerical al respectivelor unități la nivelul salariului de bază minim brut pe țară garantat în plată. Obligația de a justifica modul de utilizare a acestei sume revine unității centrale de cult din România, prin prezentarea la Secretariatul de Stat pentru Culte a documentelor prevăzute de normele legale în vigoare.
+(3) Destinațiile sumei prevăzute la alin. (1) se stabilesc de unitățile centrale ale cultelor recunoscute, împreună cu conducerile unităților de cult din afara granițelor, urmând a fi utilizată pentru completarea salariilor personalului clerical al respectivelor unități, inclusiv pentru plata tuturor contribuțiilor prevăzute de lege. Obligația de a justifica modul de utilizare a acestei sume revine unității centrale de cult din România, prin prezentarea la Secretariatul de Stat pentru Culte a documentelor prevăzute de normele legale în vigoare.
 
 (4) Suma prevăzută la alin. (1) poate fi modificată anual, prin legea bugetului de stat sau prin legile de rectificare a bugetului de stat.
 
