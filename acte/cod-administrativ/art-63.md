@@ -1,0 +1,11 @@
+---
+articol: 63
+titlu: "Organizarea ministerelor"
+cale: ["Partea a II-a", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 63 - Organizarea ministerelor
+
+(1) Ministerele au în structura organizatorică direcții generale, direcții, servicii și birouri, denumite generic compartimente, cu respectarea prevederilor corespunzătoare încadrării cu personal a respectivelor structuri.
+
+(2) Atribuțiile compartimentelor ministerelor se stabilesc prin regulamentul de organizare și funcționare a ministerului, aprobat prin ordin al ministrului.

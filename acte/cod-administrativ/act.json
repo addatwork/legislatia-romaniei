@@ -1,0 +1,723 @@
+{
+  "cod": "cod-administrativ",
+  "titlu": "Codul administrativ (OUG nr. 57/2019)",
+  "in_vigoare_din": "2019-07-05",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/215925",
+  "articole": 638,
+  "anexe": 6,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Partea I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Definiții generale aplicabile administrației publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Principiile generale aplicabile administrației publice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a II-a",
+      "denumire": "Administrația publică centrală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Guvernul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Rolul și funcțiile Guvernului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea Guvernului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Aparatul de lucru al Guvernului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Funcționarea Guvernului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Principalele atribuții ale Guvernului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Rolul și atribuțiile prim-ministrului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Ședințele Guvernului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Actele Guvernului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Exercitarea mandatului de membru al Guvernului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Răspunderea Guvernului"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Administrația publică centrală de specialitate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Conducerea ministerelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Organizarea și funcționarea ministerelor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Alte organe de specialitate ale administrației publice centrale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Autoritățile administrative autonome"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a III-a",
+      "denumire": "Administrația publică locală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Descentralizarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Cadrul instituțional al procesului de descentralizare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Regimul general al autonomiei locale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Unitățile administrativ-teritoriale în România"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Autoritățile administrației publice locale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Competențele autorităților administrației publice locale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Consiliul local"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Constituirea consiliului local"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Organizarea consiliului local"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Mandatul, rolul și atribuțiile consiliului local"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Funcționarea consiliului local"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dizolvarea consiliului local"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Primarul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Rolul și atribuțiile primarului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Suspendarea și încetarea mandatului primarului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Administrația publică a municipiului București"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Consiliul județean"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Constituirea consiliului județean"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Funcționarea consiliului județean"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dizolvarea consiliului județean"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Președintele și vicepreședinții consiliului județean"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Rolul și atribuțiile președintelui consiliului județean"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Alte dispoziții aplicabile președintelui și vicepreședintelui consiliului județean"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Actele autorităților administrației publice locale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Mandatul de ales local"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Suspendarea și încetarea mandatului de ales local"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Drepturile și obligațiile aleșilor locali"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Drepturile aleșilor locali"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Obligațiile aleșilor locali"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Incompatibilitățile aleșilor locali și conflictul de interese"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Răspunderea aleșilor locali"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VII",
+      "denumire": "Alte dispoziții aplicabile administrației publice locale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Secretarul general al unității/subdiviziunii administrativ-teritoriale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Administratorul public"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Inițiativa cetățenească și adunările cetățenești"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a IV-a",
+      "denumire": "Prefectul, instituția prefectului și serviciile publice deconcentrate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Prefectul și subprefectul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Atribuțiile prefectului și subprefectului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Raporturile cu alte autorități și instituții publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Structuri funcționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturi și îndatoriri ale prefecților"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Drepturile prefecților"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Îndatoriri și interdicții ale prefecților"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Actele și răspunderea prefectului"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Serviciile publice deconcentrate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Conducerea serviciilor publice deconcentrate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a V-a",
+      "denumire": "Reguli specifice privind proprietatea publică și privată a statului sau a unităților administrativ-teritoriale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Exercitarea dreptului de proprietate publică a statului sau a unităților administrativ-teritoriale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Trecerea bunurilor în domeniul public"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Modalitățile de exercitare a dreptului de proprietate publică al statului sau al unităților administrativ-teritoriale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Darea în administrare a bunurilor proprietate publică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Concesionarea bunurilor proprietate publică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Închirierea bunurilor proprietate publică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Darea în folosință gratuită a bunurilor proprietate publică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Exercitarea dreptului de proprietate privată a statului sau a unităților administrativ-teritoriale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Trecerea bunurilor în domeniul privat"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Unele reguli privind exercitarea dreptului de proprietate privată a statului sau a unităților administrativ-teritoriale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a VI-a",
+      "denumire": "Statutul funcționarilor publici, prevederi aplicabile personalului contractual din administrația publică și evidența personalului plătit din fonduri publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Statutul funcționarilor publici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Clasificarea funcțiilor publice. Categorii de funcționari publici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Categoria înalților funcționari publici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Managementul funcției publice și al funcționarilor publici și Sistemul electronic național de evidență a ocupării în sectorul public"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Managementul funcțiilor publice și al funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Structura de posturi și structura de funcții publice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dosarul profesional al funcționarilor publici din cadrul autorităților și instituțiilor publice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Evidența personalului plătit din fonduri publice. Sistemul electronic național de evidență a ocupării în sectorul public"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturi și îndatoriri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Drepturile funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Îndatoririle funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Consilierea etică a funcționarilor publici și asigurarea informării și a raportării cu privire la normele de conduită"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Formarea și perfecționarea profesională a funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Regimul incompatibilităților și conflictului de interese în exercitarea funcțiilor publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Cariera funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Recrutarea funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Numirea funcționarilor publici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Promovarea funcționarilor publici și evaluarea performanțelor profesionale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Acorduri colective. Comisii paritare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Sancțiunile disciplinare și răspunderea funcționarilor publici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IX",
+      "denumire": "Modificarea, suspendarea și încetarea raporturilor de serviciu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Modificarea raportului de serviciu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Suspendarea raportului de serviciu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Încetarea raportului de serviciu"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul X",
+      "denumire": "Actele administrative privind nașterea, modificarea, suspendarea, sancționarea și încetarea raporturilor de serviciu și actele administrative de sancționare disciplinară"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Tipuri de acte administrative"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Nulitatea actelor administrative și competența de soluționare a cauzelor care au ca obiect raportul de serviciu al funcționarului public"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Contravenții și sancțiuni"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Personalul contractual din autoritățile și instituțiile publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Prevederi generale aplicabile personalului contractual din autoritățile și instituțiile publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Personalul contractual încadrat la cabinetul demnitarilor și aleșilor locali și la cancelaria prefectului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Drepturi și obligații ale personalului contractual din administrația publică, precum și răspunderea acestuia"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Încadrarea și promovarea personalului contractual"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Managementul personalului contractual din administrația publică și gestiunea raporturilor juridice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a VII-a",
+      "denumire": "Răspunderea administrativă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Răspunderea administrativ-disciplinară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Răspunderea administrativ-contravențională"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Răspunderea administrativ-patrimonială"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a VIII-a",
+      "denumire": "Servicii publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Principiile și clasificarea serviciilor publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Reglementarea și înființarea serviciilor publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Gestiunea serviciilor publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Desființarea serviciilor publice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a IX-a",
+      "denumire": "Dispoziții tranzitorii și finale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea a X-a",
+      "denumire": "Modificări și completări aduse altor acte normative"
+    }
+  ]
+}

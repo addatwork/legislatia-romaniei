@@ -1,0 +1,9 @@
+---
+articol: 88
+titlu: "Bugetul local al unității/subdiviziunii administrativ-teritoriale"
+cale: ["Partea a III-a", "Titlul III"]
+---
+
+# Articolul 88 - Bugetul local al unității/subdiviziunii administrativ-teritoriale
+
+Bugetele locale ale unităților/subdiviziunilor administrativ-teritoriale se elaborează, se aprobă, se execută și se raportează în condițiile legii care reglementează finanțele publice locale.

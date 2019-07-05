@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: "Răspunderea politică"
+cale: ["Partea a II-a", "Titlul I", "Capitolul V"]
+---
+
+# Articolul 49 - Răspunderea politică
+
+Guvernul răspunde politic numai în fața Parlamentului, pentru întreaga sa activitate, ca urmare a votului de încredere acordat de către acesta cu prilejul învestiturii. Fiecare membru al Guvernului răspunde politic solidar cu ceilalți membri pentru activitatea Guvernului și pentru actele acestuia.

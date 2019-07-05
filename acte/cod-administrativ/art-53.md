@@ -1,0 +1,17 @@
+---
+articol: 53
+titlu: "Funcțiile ministerelor"
+cale: ["Partea a II-a", "Titlul II", "Capitolul I"]
+---
+
+# Articolul 53 - Funcțiile ministerelor
+
+(1) Ministerele îndeplinesc următoarele funcții principale:
+
+a) funcția de strategie, prin care se asigură aplicarea politicilor și strategiilor Guvernului în domeniul de competență, precum și a propriilor strategii și politici, coordonate cu politica Guvernului;
+
+b) funcția de reglementare a domeniului de competență, cu respectarea ierarhiei actelor normative;
+
+c) funcția de control și monitorizare a domeniului de competență, exercitată asupra persoanelor fizice sau juridice sau autorităților publice care intră în sfera de reglementare a domeniului de specializare, în limitele competenței legale.
+
+(2) Ministerele pot exercita și funcții specifice domeniului lor de activitate stabilite prin actele normative de organizare și funcționare ale acestora.

@@ -1,0 +1,11 @@
+---
+articol: 64
+titlu: "Organizarea activității ministerelor în străinătate"
+cale: ["Partea a II-a", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 64 - Organizarea activității ministerelor în străinătate
+
+(1) În funcție de natura atribuțiilor, unele ministere pot avea în domeniul lor de activitate compartimente în străinătate, înființate în condițiile legii.
+
+(2) Înființarea, desființarea sau schimbarea rangului misiunilor diplomatice și oficiilor consulare se aprobă de Președintele României, la propunerea Guvernului.

@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: "Principiul adaptabilității"
+cale: ["Partea I", "Titlul III"]
+---
+
+# Articolul 13 - Principiul adaptabilității
+
+Autoritățile și instituțiile administrației publice au obligația de a satisface nevoile societății.

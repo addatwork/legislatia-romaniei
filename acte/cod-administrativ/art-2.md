@@ -1,0 +1,11 @@
+---
+articol: 2
+titlu: "Autoritățile administrației publice centrale"
+cale: ["Partea I", "Titlul I"]
+---
+
+# Articolul 2 - Autoritățile administrației publice centrale
+
+(1) Autoritățile administrației publice centrale sunt: Guvernul, ministerele, alte organe centrale de specialitate subordonate Guvernului sau ministerelor, autoritățile administrative autonome.
+
+(2) Organizarea și funcționarea structurilor de specialitate înființate pentru exercitarea de către Președintele României a prerogativelor care îi sunt stabilite prin Constituția României, republicată, sunt reglementate prin lege specială.

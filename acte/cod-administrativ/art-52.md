@@ -1,0 +1,11 @@
+---
+articol: 52
+titlu: "Rolul și atribuțiile ministerelor"
+cale: ["Partea a II-a", "Titlul II", "Capitolul I"]
+---
+
+# Articolul 52 - Rolul și atribuțiile ministerelor
+
+(1) Ministerele sunt organe de specialitate ale administrației publice centrale care realizează politica guvernamentală în domeniile de interes stabilite de Guvern.
+
+(2) Toate ministerele au atribuții comune și atribuții proprii potrivit competenței, în conformitate cu domeniul lor de activitate.

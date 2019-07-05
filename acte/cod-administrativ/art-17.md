@@ -1,0 +1,15 @@
+---
+articol: 17
+titlu: "Condiții generale pentru ocuparea funcției de membru al Guvernului"
+cale: ["Partea a II-a", "Titlul I", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 17 - Condiții generale pentru ocuparea funcției de membru al Guvernului
+
+Pot fi membri ai Guvernului persoanele care îndeplinesc, cumulativ, următoarele condiții:
+
+a) au cetățenia română și domiciliul în țară;
+
+b) se bucură de exercițiul drepturilor electorale;
+
+c) nu au suferit condamnări penale, cu excepția situației în care a intervenit reabilitarea.

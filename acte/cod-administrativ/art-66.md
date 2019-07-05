@@ -1,0 +1,11 @@
+---
+articol: 66
+titlu: "Personalul ministerului"
+cale: ["Partea a II-a", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 66 - Personalul ministerului
+
+(1) Personalul din cadrul ministerului poate avea calitatea de funcționar public, de funcționar public cu statut special sau poate fi personal contractual, după caz, în condițiile legii.
+
+(2) Prin excepție de la prevederile alin. (1), prin lege sau în actul normativ de organizare și funcționare al ministerului pot fi prevăzute și alte categorii de personal.

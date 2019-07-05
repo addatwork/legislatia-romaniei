@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: "Componența Guvernului"
+cale: ["Partea a II-a", "Titlul I", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 18 - Componența Guvernului
+
+Guvernul este alcătuit din prim-ministru și miniștri. Din Guvern pot face parte: viceprim-miniștri, miniștri de stat, miniștri delegați, miniștri cu însărcinări speciale pe lângă prim-ministru, numiți de Președintele României pe baza votului de încredere acordat de Parlament.

@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: "Demisia din funcția de membru al Guvernului"
+cale: ["Partea a II-a", "Titlul I", "Capitolul IV"]
+---
+
+# Articolul 45 - Demisia din funcția de membru al Guvernului
+
+Demisia din funcția de membru al Guvernului se anunță public, se prezintă în scris prim-ministrului și devine irevocabilă din momentul în care s-a luat act de depunerea ei, dar nu mai târziu de 15 zile de la data depunerii.
