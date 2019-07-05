@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 3-a"]
 
 (2) Listele electorale complementare se întocmesc și se actualizează de primar, împreună cu formațiunile teritoriale ale Inspectoratului General pentru Imigrări.
 
-(3) Listele electorale complementare se întocmesc în două exemplare originale și se semnează de primar, de secretarul unității administrativ-teritoriale și de șeful formațiunii teritoriale a Inspectoratului General pentru Imigrări. Listele electorale complementare se păstrează în registre speciale, cu file detașabile.
+(3) Listele electorale complementare se întocmesc în două exemplare originale și se semnează de primar, de secretarul general al unității administrativ-teritoriale și de șeful formațiunii teritoriale a Inspectoratului General pentru Imigrări. Listele electorale complementare se păstrează în registre speciale, cu file detașabile.
 
 (4) Primarul, împreună cu formațiunile teritoriale ale Inspectoratului General pentru Imigrări, actualizează listele electorale complementare până cel mai târziu cu 45 de zile înaintea zilei votării.
 

@@ -16,7 +16,7 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea a 3-a"]
 
 (5) Primarii, împreună cu formațiunile teritoriale ale Inspectoratului General pentru Imigrări, realizează copii de pe listele electorale complementare. Copiile de pe listele electorale complementare se înaintează de către primar, pe bază de proces-verbal, în două exemplare, birourilor electorale ale secțiilor de votare, cu 3 zile înainte de data alegerilor. Un exemplar este pus la dispoziția alegătorilor pentru consultare, iar celălalt este utilizat în ziua alegerilor. Un exemplar al copiei se păstrează de către primar.
 
-(6) Copiile de pe listele electorale complementare se semnează de primar, de secretarul unității administrativ-teritoriale și de șeful formațiunii teritoriale a Inspectoratului General pentru Imigrări.
+(6) Copiile de pe listele electorale complementare se semnează de primar, de secretarul general al unității administrativ-teritoriale și de șeful formațiunii teritoriale a Inspectoratului General pentru Imigrări.
 
 (7) Copiile de pe listele electorale complementare cuprind numele și prenumele alegătorului, data și locul nașterii, statul membru de origine, adresa la care locuiește în România, numărul circumscripției electorale, numărul secției de votare și o rubrică destinată semnăturii alegătorului.
 
