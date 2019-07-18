@@ -402,7 +402,7 @@ Salarizarea cadrelor didactice încadrate ca profesor pentru învățământul p
 
 Articolul 16
 
-Pentru personalul didactic de predare din învățământ, precum și pentru personalul didactic de conducere prevăzut la punctul 1, nr. crt. 1, 2, 4-6 și punctul 2 din anexa nr. I, capitolul I, litera A, se acordă un spor de suprasolicitare neuropsihică de 10% din salariul de bază.
+Pentru personalul didactic de predare din învățământ, precum și pentru personalul didactic de conducere prevăzut la pct. 1 nr. crt. 1, 2, 4-6 și pentru personalul de conducere, de îndrumare și control prevăzut la pct. 2 din anexa nr. I cap. I lit. A se acordă un spor de suprasolicitare neuropsihică de 10% din salariul de bază.
 
 Capitolul II - Unități de cercetare științifică, dezvoltare tehnologică și proiectare
 
