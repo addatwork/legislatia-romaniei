@@ -8,7 +8,7 @@ cale: []
 
 (1) Operatorii economici care încasează, integral sau parțial, cu numerar sau prin utilizarea cardurilor de credit/debit sau a substitutelor de numerar contravaloarea bunurilor livrate cu amănuntul, precum și a prestărilor de servicii efectuate direct către populație sunt obligați să utilizeze aparate de marcat electronice fiscale.
 
-(2) Operatorii economici prevăzuți la alin. (1), denumiți în continuare utilizatori, au obligația să emită bonuri fiscale cu aparate de marcat electronice fiscale și să le înmâneze clienților. La solicitarea clienților, utilizatorii vor elibera acestora și factura.
+(2) Operatorii economici prevăzuți la alin. (1), denumiți în continuare utilizatori, cu excepția celor care utilizează aparate de marcat electronice fiscale care potrivit prevederilor art. 3 alin. (2^1) nu înglobează constructiv dispozitivul de imprimare, au obligația să emită bonuri fiscale cu aparate de marcat electronice fiscale și să le înmâneze clienților. La solicitarea clienților, utilizatorii vor elibera acestora și factură.
 
 (3) Aparatele de marcat electronice fiscale sunt livrate prin distribuitori autorizați. În sensul prezentei ordonanțe de urgență, prin distribuitor autorizat se înțelege operatorul economic pe numele căruia a fost eliberată autorizația prevăzută la art. 5 alin. (2).
 
@@ -20,7 +20,7 @@ cale: []
 
 (7) O unitate este acreditată dacă se află pe lista unităților propuse pentru acreditare pentru comercializarea și/sau service-ul unui aparat de marcat electronic fiscal, iar această listă a fost acceptată de Comisie și a fost cuprinsă în autorizație potrivit prezentei ordonanțe de urgență.
 
-(8) În cazul defectării aparatelor de marcat electronice fiscale, până la repunerea în funcțiune a acestora, operatorii economici utilizatori sunt obligați să înregistreze într-un registru special, întocmit în acest sens, toate operațiunile efectuate și să emită chitanțe, în condițiile legii, pentru respectivele operațiuni și facturi, la cererea clientului. Obligația privind înregistrarea operațiunilor efectuate într-un registru special nu se aplică operatorilor economici care desfășoară activitatea de transport în regim de taxi.
+(8) În cazul defectării aparatelor de marcat electronice fiscale, până la repunerea în funcțiune a acestora, operatorii economici utilizatori sunt obligați să înregistreze într-un registru special, întocmit în acest sens, toate operațiunile efectuate și să emită chitanțe, în condițiile legii, pentru respectivele operațiuni și facturi, la cererea clientului. Obligația privind înregistrarea operațiunilor efectuate într-un registru special nu se aplică operatorilor economici care desfășoară activitatea de transport în regim de taxi, precum și celor care utilizează pentru înregistrarea veniturilor aparate de marcat electronice care sunt integrate în echipamente nesupravegheate.
 
 (8^1) În cazul prevăzut la alin. (8), operatorii economici utilizatori au obligația să notifice imediat distribuitorul autorizat sau unitatea de service acreditată, astfel încât utilizatorul să poată să facă dovada comunicării notificării la distribuitorul autorizat sau unitatea de service acreditată, în fața organelor de control. La momentul comercializării aparatului de marcat electronic fiscal sau ulterior, părțile contractante stabilesc modul în care operatorul economic notifică distribuitorul autorizat sau unitatea de service acreditată în cazul defectării aparatului de marcat electronic fiscal. Notificarea efectuată în alt mod decât cel stabilit de părțile contractante nu este valabilă.
 
@@ -30,4 +30,4 @@ cale: []
 
 (10^1) În cazul în care operatorii economici prevăzuți la alin. (1) refuză emiterea și înmânarea bonului fiscal clientului, cu excepția situației prevăzute la alin. (8), acesta din urmă are dreptul de a beneficia de bunul achiziționat sau de serviciul prestat fără plata contravalorii acestuia.
 
-(11) Operatorii economici prevăzuți la alin. (1) sunt obligați să afișeze la loc vizibil un anunț detaliat de atenționare a clienților cu privire la obligația respectării dispozițiilor prevăzute la alin. (9), (10) și (10^1). Modelul și conținutul anunțului se aprobă prin ordin al ministrului finanțelor publice.
+(11) Operatorii economici prevăzuți la alin. (1), cu excepția celor care utilizează aparate de marcat electronice fiscale care potrivit prevederilor art. 3 alin. (2^1) nu înglobează constructiv dispozitivul de imprimare, sunt obligați să afișeze la loc vizibil un anunț detaliat de atenționare a clienților cu privire la obligația respectării dispozițiilor prevăzute la alin. (9), (10) și (10^1). Modelul și conținutul anunțului se aprobă prin ordin al ministrului finanțelor publice.

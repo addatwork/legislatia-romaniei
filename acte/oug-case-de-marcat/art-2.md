@@ -12,7 +12,7 @@ a) comerțul ocazional cu produse agricole din producție proprie efectuat de c�
 
 b) vânzarea de ziare și reviste prin distribuitori specializați;
 
-c) transportul public de călători în interiorul unei localități pe bază de bilete sau abonamente tipărite conform legii, precum și cu metroul;
+c) serviciul public de transport persoane cu metroul, precum și serviciul public de transport local de persoane prin curse regulate, autorizat să fie efectuat în interiorul unei localități, pe bază de bilete sau abonamente tipărite, conform legii; serviciul public de transport persoane cu metroul este asimilat cu transportul local;
 
 d) activitățile pentru care încasările se realizează pe bază de bonuri cu valoare fixă tipărite conform legii - bilete de acces la spectacole, muzee, expoziții, târguri și oboare, grădini zoologice și grădini botanice, biblioteci, locuri de parcare pentru autovehicule, bilete de participare la jocuri de noroc și altele similare;
 
@@ -38,6 +38,8 @@ n) activitățile de jocuri de noroc desfășurate cu mijloace tehnice de joc ce
 
 o) serviciile de parcări auto a căror contravaloare se încasează prin automate ce funcționează pe baza acceptatoarelor de bancnote sau monede;
 
-p) livrările de bunuri sau serviciile efectuate prin automatele comerciale ce funcționează pe bază de acceptatoare de bancnote sau monede și conțin un sistem de contorizare electronic și/sau mecanic, ca parte integrată constructivă din automat, care să permită înregistrarea, evidențierea și controlul sumelor încasate, cu excepția livrărilor de produse energetice, astfel cum sunt definite în titlul VII din Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare;
+p) Abrogată.
 
-q) comerțul de tip cash and carry desfășurat de comercianții care vând mărfuri prin sistemul de autoservire către persoane fizice înregistrate în baza de date a vânzătorului, în scopul utilizării acestora ca produse consumabile.
+q) comerțul de tip cash and carry desfășurat de comercianții care vând mărfuri prin sistemul de autoservire către persoane fizice înregistrate în baza de date a vânzătorului, în scopul utilizării acestora ca produse consumabile;
+
+r) transportul rutier internațional contra cost de persoane.

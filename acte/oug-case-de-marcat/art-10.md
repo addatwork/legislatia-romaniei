@@ -36,7 +36,7 @@ m) nerespectarea obligațiilor ce revin distribuitorilor autorizați, precum și
 
 n) nerespectarea de către distribuitorii autorizați care încetează activitatea de comercializare a aparatelor de marcat electronice fiscale, precum și de către cei cărora li s-a retras autorizația de distribuție a aparatelor de marcat electronice fiscale a obligațiilor ce le revin potrivit prezentei ordonanțe de urgență pentru aparatele livrate;
 
-o) nerespectarea obligației de către utilizatorii aparatelor de marcat electronice fiscale de a păstra și arhiva rola jurnal/dispozitivul de memorare a jurnalului electronic, după caz, raportul fiscal de închidere zilnică și registrul special prevăzut la art. 1 alin. (8), cu excepția activității de transport în regim de taxi unde nu se utilizează registrul special;
+o) nerespectarea obligației de către utilizatorii aparatelor de marcat electronice fiscale de a păstra și arhiva rola jurnal/dispozitivul de memorare a jurnalului electronic, după caz, raportul fiscal de închidere zilnică și registrul special prevăzut la art. 1 alin. (8), cu excepția activității de transport în regim de taxi, precum și a vânzărilor realizate cu aparate de marcat electronice fiscale care sunt integrate în echipamente nesupravegheate, unde nu se utilizează registrul special;
 
 p) nerespectarea obligației de a păstra, de a completa și de a actualiza cartea de intervenții prevăzută la art. 5 alin. (3), dosarul de asistență tehnică prevăzut la art. 5 alin. (12);
 

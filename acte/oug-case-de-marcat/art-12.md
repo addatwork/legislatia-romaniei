@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 12
 
-(1) Controlul funcționării și utilizării aparatelor de marcat electronice fiscale, constatarea contravențiilor, precum și aplicarea sancțiunilor se fac de către structurile din cadrul Ministerului Finanțelor Publice, Agenției Naționale de Administrare Fiscală și organele sale subordonate, stabilite prin ordin al ministrului finanțelor publice, respectiv al președintelui Agenției Naționale de Administrare Fiscală, precum și de către structurile competente din cadrul Inspectoratului General al Poliței Române și organele sale subordonate.
+(1) Controlul funcționării și utilizării aparatelor de marcat electronice fiscale, constatarea contravențiilor, precum și aplicarea sancțiunilor se fac de către structurile din cadrul Ministerului Finanțelor Publice, Agenției Naționale de Administrare Fiscală și organele sale subordonate, stabilite prin ordin al ministrului finanțelor publice, respectiv al președintelui Agenției Naționale de Administrare Fiscală, de către structurile competente din cadrul Inspectoratului General al Poliției Române și organele sale subordonate, precum și de către Inspectoratul de Stat pentru Controlul în Transportul Rutier.
 
 (2) Împotriva proceselor-verbale de constatare a contravenției și de aplicare a sancțiunii se poate face plângere în condițiile prevăzute de Ordonanța Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
 

@@ -20,7 +20,7 @@ cale: []
 
 (7) Raportul fiscal de închidere zilnică emis de aparatul de marcat electronic fiscal definit la art. 3 alin. (2) trebuie să conțină pe lângă datele definite la alin. (6) și următoarele date: numărul de bonuri fiscale care au înscris codul de înregistrare în scopuri de TVA al beneficiarului, valoarea totală a acestora, total taxă pe valoarea adăugată aferentă, identificatorul jurnalului electronic, numărul și valoarea reducerilor, anulărilor, sume de serviciu, precum și sumele rezultate pentru fiecare mijloc de plată utilizat. Sumele de serviciu reprezintă sumele de bani utilizate pentru plata restului către client, puse la dispoziția operatorului aparatului de marcat electronic fiscal la începutul fiecărei zile de lucru. Acestea se regăsesc în soldul contului de casă și, de asemenea, în soldul de la sfârșitul zilei de lucru.
 
-(8) Registrul special prevăzut la art. 1 alin. (8) și raportul fiscal de închidere zilnică sunt documente avute în vedere de către organele fiscale cu ocazia verificării veniturilor care stau la baza determinării impozitelor și taxelor datorate bugetului de stat. Registrul special prevăzut la art. 1 alin. (8) se arhivează și se păstrează pe o perioadă de 10 ani, iar raportul fiscal de închidere zilnică, pe o perioadă de 5 ani.
+(8) Registrul special prevăzut la art. 1 alin. (8) și raportul fiscal de închidere zilnică sunt documente avute în vedere de către organele fiscale cu ocazia verificării veniturilor care stau la baza determinării impozitelor și taxelor datorate bugetului de stat. Registrul special prevăzut la art. 1 alin. (8) se arhivează și se păstrează pe o perioadă de 10 ani, iar raportul fiscal de închidere zilnică, pe o perioadă de 5 ani. Obligația privind arhivarea și păstrarea raportului fiscal de închidere zilnică pe o perioadă de 5 ani nu se aplică operatorilor economici care utilizează aparate de marcat electronice fiscale care potrivit dispozițiilor art. 3 alin. (2^1) nu înglobează constructiv dispozitivul de imprimare.
 
 (9) Operatorii economici care utilizează aparate de marcat electronice fiscale definite la art. 3 alin. (1) și (2), la umplerea memoriei fiscale, atunci când aceasta trebuie înlocuită ca urmare a defectării, ori când nu mai poate fi folosită de către utilizatori din diverse motive, precum și în cazul în care aceștia își încetează activitatea, sunt obligați să asigure păstrarea și arhivarea memoriilor fiscale pentru o perioadă de 10 ani.
 
@@ -38,7 +38,9 @@ e) la schimbarea denumirii străzii de la locul de instalare a aparatelor de mar
 
 f) în cazul inactivității temporare a utilizatorilor, anunțată organelor fiscale, potrivit legii;
 
-g) în cazul unor erori constatate după fiscalizare privind înregistrarea datelor din antetul bonului fiscal.
+g) în cazul unor erori constatate după fiscalizare privind înregistrarea datelor din antetul bonului fiscal;
+
+h) la schimbarea adresei de la locul de instalare a aparatelor de marcat care potrivit dispozițiilor art. 3 alin. (2^1) nu înglobează constructiv dispozitivul de imprimare.
 
 (11) La înlocuirea memoriei fiscale obligatoriu se efectuează și schimbarea dispozitivului de memorare a jurnalului electronic.
 
@@ -66,4 +68,4 @@ i) abrogată;
 
 (13) Distribuitorii autorizați sunt obligați ca, în mod direct sau prin unitățile acreditate, să completeze, la cererea utilizatorilor, manualul de utilizare cu informații privind tipul și caracteristicile tehnice ale consumabilelor, dacă manualul de utilizare a aparatului respectiv nu conține astfel de informații.
 
-(14) Furnizorii consumabilelor destinate aparatelor de marcat electronice fiscale, operatori economici producători, importatori sau comercianți, sunt obligați să livreze utilizatorilor numai consumabilele prevăzute în contractele ferme încheiate conform alin. (12) lit. d)."
+(14) Furnizorii consumabilelor destinate aparatelor de marcat electronice fiscale, operatori economici producători, importatori sau comercianți, sunt obligați să livreze utilizatorilor numai consumabilele prevăzute în contractele ferme încheiate conform alin. (12) lit. d).
