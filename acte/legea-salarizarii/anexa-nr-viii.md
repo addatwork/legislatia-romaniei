@@ -695,7 +695,7 @@ a) Funcții de conducere
 
 | Nr. crt. | Funcția | Nivelul studiilor | Vechime în specialitate | Salariile de bază - lei - Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Consilier/Director general | S | 8 ani în funcții economice sau juridice | 12459 | 4,98 |
+| 1 | Director general | S | 8 ani în funcții economice sau juridice | 12459 | 4,98 |
 | 2 | Director | S | 8 ani în funcții economice sau juridice | 11933 | 4,77 |
 | 3 | Șef serviciu | S | 8 ani în funcții economice sau juridice | 10880 | 4,35 |
 | 4 | Șef compartiment | S | 8 ani în funcții economice sau juridice | 9125 | 3,65 |

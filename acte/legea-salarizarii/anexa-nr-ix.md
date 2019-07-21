@@ -83,7 +83,7 @@ Coeficienții corespunzători indemnizațiilor persoanelor din cadrul organelor 
 | 37. | Vicepreședinte | 8,00 |
 |  | Oficiul Național de Prevenire și Combatere a Spălării Banilor |  |
 | 38. | Președinte | 9.00 |
-| 39. | Membru al plenului | 8,00 |
+| 39. | Vicepreședinte | 8,00 |
 |  | Oficiul Registrului Național al Informațiilor Secrete de Stat |  |
 | 40. | Director general | 9.00 |
 |  | Instituția Prefectului |  |
