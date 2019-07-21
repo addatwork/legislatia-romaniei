@@ -18,7 +18,7 @@ d) capitalul social subscris și cel vărsat și, în cazul în care societatea 
 
 e) natura și valoarea bunurilor constituite ca aport în natură, numărul de acțiuni acordate pentru acestea și numele sau, după caz, denumirea persoanei care le-a adus ca aport;
 
-f) numărul și valoarea nominală a acțiunilor, cu specificarea dacă sunt nominative sau la purtător;
+f) numărul și valoarea nominală a acțiunilor;
 
 f^1) dacă sunt mai multe categorii de acțiuni, numărul, valoarea nominală și drepturile conferite fiecărei categorii de acțiuni;
 

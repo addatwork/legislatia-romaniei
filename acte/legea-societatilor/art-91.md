@@ -6,8 +6,6 @@ cale: ["Titlul III", "Capitolul IV", "Secțiunea I"]
 
 # Articolul 91
 
-(1) În societatea pe acțiuni, capitalul social este reprezentat prin acțiuni emise de societate, care, după modul de transmitere, pot fi nominative sau la purtător.
+(1) În societatea pe acțiuni, capitalul social este reprezentat prin acțiuni nominative emise de societate.
 
-(2) Felul acțiunilor va fi determinat prin actul constitutiv; în caz contrar ele vor fi nominative. Acțiunile nominative pot fi emise în formă materială, pe suport hârtie, sau în formă dematerializată, caz în care se înregistrează în registrul acționarilor.
-
-(3) Abrogat.
+(2) Felul acțiunilor va fi determinat prin actul constitutiv. Acțiunile nominative pot fi emise în formă materială, pe suport hârtie, sau în formă dematerializată, caz în care se înregistrează în registrul acționarilor.
