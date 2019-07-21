@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 12
+
+Modul de aplicare a măsurilor de cunoaștere a clientelei se completează în mod corespunzător cu prevederile reglementărilor și instrucțiunilor sectoriale emise de autoritățile competente în aplicarea prevederilor art. 1 alin. (4).

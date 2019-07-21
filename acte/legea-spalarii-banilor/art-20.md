@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 5-a"]
+---
+
+# Articolul 20
+
+Organizarea și funcționarea registrelor prevăzute la art. 19 alin. (5) se reglementează prin acte emise de autoritățile care le gestionează.
