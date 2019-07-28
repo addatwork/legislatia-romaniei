@@ -42,13 +42,13 @@ f) nu s-a retras din corpul experților electorali.
 
 (5) Primarii și prefecții redirecționează cererile depuse conform alin. (4) lit. b) către Autoritatea Electorală Permanentă în 48 de ore de la înregistrare, dar nu mai târziu de 40 de zile înaintea datei alegerilor.
 
-(6) La examenul pentru admiterea în corpul experților electorali pot participa persoanele care nu au mai exercitat funcția de președinte al biroului electoral al secției de votare sau de locțiitor al acestuia, persoanele care au fost excluse din corpul experților electorali sau care s-au retras din acest corp, sub condiția ca excluderea să fi avut loc cu mai mult de 3 ani înaintea datei examenului sau retragerea să fi avut loc cu mai mult de un an înaintea datei examenului.
+(6) La examenul pentru admiterea în corpul experților electorali poate participa orice persoană care îndeplinește condițiile prevăzute la alin. (1) și care nu a fost exclusă din corpul experților electorali, sub condiția ca excluderea să fi avut loc cu mai mult de 6 luni înaintea examenului.
 
 (7) Pot participa la examenul pentru admiterea în corpul experților electorali persoanele prevăzute la alin. (6) care declară în scris că îndeplinesc condițiile prevăzute la alin. (1) lit. a)-g) și care solicită Autorității Electorale Permanente, printr-o cerere scrisă, datată și semnată, conținând numele, prenumele, codul numeric personal, domiciliul, reședința, ocupația, profesia, telefonul și adresa de e-mail, admiterea în corpul experților electorali pe bază de examen.
 
-(8) Metodologia de organizare a examenului de admitere în corpul experților electorali este stabilită prin hotărâre a Autorității Electorale Permanente.
+(8) Metodologia de aplicare a prevederilor prezentului articol este stabilită prin hotărâre a Autorității Electorale Permanente.
 
-(9) Excluderea din corpul experților electorali se realizează de către Autoritatea Electorală Permanentă în cazul săvârșirii de contravenții privind alegerile sau referendumurile, precum și în cazul săvârșirii de erori grave în procesul de consemnare a rezultatelor votării în procesele-verbale.
+(9) Excluderea din corpul experților electorali se realizează de către Autoritatea Electorală Permanentă în cazul săvârșirii de contravenții privind alegerile sau referendumurile.
 
 (10) La solicitarea Autorității Electorale Permanente, autoritățile publice cu atribuții în domeniul electoral au obligația de a pune la dispoziție, gratuit, spații pentru organizarea examenelor pentru admiterea în corpul experților electorali.
 
