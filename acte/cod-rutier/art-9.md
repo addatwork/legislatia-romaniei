@@ -14,6 +14,6 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (4) Pentru a fi menținute în circulație, vehiculele înmatriculate sau înregistrate, cu excepția mașinilor autopropulsate cu o viteză maximă constructivă care nu depășește 25 km/h, a autovehiculelor cu șenile, a tramvaielor și a vehiculelor cu tracțiune animală, se supun inspecției tehnice periodice, conform legislației în vigoare.
 
-(5) Inspecția tehnică periodică se efectuează în stații autorizate, conform legislației în vigoare.
+(5) Inspecția tehnică periodică se efectuează în stații autorizate sau în reprezentanțe R.A.R., conform legislației în vigoare.
 
 (6) Pentru autovehiculele și tractoarele agricole sau forestiere aparținând instituțiilor din sistemul de apărare, ordine publică și siguranță națională, inspecția tehnică periodică se poate efectua și în stații proprii, autorizate potrivit legii.
