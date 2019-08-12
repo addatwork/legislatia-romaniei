@@ -16,7 +16,7 @@ c) evaluează periodic indicatorii stării de sănătate a populației;
 
 d) asigură activitatea de inspecție sanitară de stat;
 
-e) coordonează, implementează și monitorizează proiectele finanțate în cadrul fondurilor comunitare, precum și acorduri bilaterale, Pactul de stabilitate în domeniul sănătății și alte acorduri internaționale în domeniul de competență;
+e) coordonează, implementează și monitorizează proiectele finanțate în cadrul fondurilor comunitare, precum și acorduri bilaterale, Pactul de stabilitate în domeniul sănătății, Fondul Global pentru combaterea SIDA, tuberculozei și malariei și alte acorduri internaționale în domeniul de competență;
 
 f) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății, rețeaua de asistență medicală;
 
@@ -49,3 +49,7 @@ c) implementarea sistemului informatic de telemedicină a apărării se deruleaz
 (2^4) Prin sistemul informatic de telemedicină al apărării prevăzut la alin. (2^1) se înțelege acordarea serviciilor medicale la distanță prin folosirea tehnologiei informației și sistemelor de comunicații moderne între structuri de medicină operațională, structuri medicale din cadrul unităților militare și unităților sanitare din rețeaua sanitară proprie a Ministerului Apărării Naționale.
 
 (3) Membrii comisiilor de specialitate prevăzute la alin. (1) lit. f) beneficiază de o indemnizație lunară de 10% din indemnizația secretarului de stat, care se acordă proporțional cu numărul de participări efective la ședințe. Activitatea în cadrul comisiilor de specialitate este remunerată doar dacă este desfășurată la solicitarea Ministerului Sănătății și doar dacă această activitate se finalizează într-un document care este aprobat de ministrul sănătății. Cheltuielile de transport și cazare ocazionate de participarea în comisiile de specialitate sunt suportate de către Ministerul Sănătății, în condițiile legii. Regulamentul de organizare și funcționare și atribuțiile comisiilor de specialitate, inclusiv modalitatea de acordare a indemnizației membrilor comisiilor de specialitate, se stabilesc prin ordin al ministrului sănătății.
+
+(4) Pentru personalul nominalizat în echipele de proiect din cadrul Ministerului Sănătății sau din instituțiile aflate în subordinea sau coordonarea acestuia, inclusiv pentru personalul încadrat cu contract individual de muncă, pe perioadă determinată, pe posturile în afara organigramei, în scopul implementării proiectelor prevăzute la alin. (1) lit. e), se aplică în mod corespunzător prevederile art. 16 din Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare. Majorarea salarială se acordă exclusiv din fondurile externe nerambursabile aprobate cu această destinație în bugetele proiectelor/granturilor respective.
+
+(5) Prevederile alin. (4) nu sunt aplicabile personalului care beneficiază de prevederile art. 17 din Legea-cadru nr. 153/2017, cu modificările și completările ulterioare, și demnitarilor.

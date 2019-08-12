@@ -14,7 +14,7 @@ b) propune Guvernului spre aprobare programele naționale de sănătate;
 
 c) aprobă normele metodologice de realizare a programelor naționale de sănătate publică;
 
-d) avizează normele metodologice de realizare a programelor naționale curative elaborate de CNAS;
+d) acordă aviz conform normelor metodologice de realizare a programelor naționale curative elaborate de CNAS;
 
 e) organizează la nivel național proceduri de achiziții publice pentru achiziționarea de bunuri și servicii necesare implementării programelor naționale de sănătate, cu respectarea dispozițiilor legale în vigoare privind achizițiile publice;
 
