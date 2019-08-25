@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-fiscala",
   "titlu": "Codul de procedură fiscală (Legea nr. 207/2015)",
-  "in_vigoare_din": "2019-07-21",
+  "in_vigoare_din": "2019-08-25",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 547 din 23 iulie 2015",
   "act_modificator": {
-    "titlu": "Legea nr. 129/2019",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 589 din 18 iulie 2019",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/216157"
+    "titlu": "Ordonanța Guvernului nr. 19/2019",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 694 din 22 august 2019",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/217293"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/215844",
-  "articole": 370,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/217053",
+  "articole": 389,
   "anexe": 3,
   "cuprins": [
     {
@@ -336,7 +336,17 @@
     {
       "nivel": 0,
       "eticheta": "Titlul IX",
-      "denumire": "Procedura amiabilă pentru evitarea/eliminarea dublei impuneri"
+      "denumire": "Soluționarea litigiilor fiscale generate de interpretarea și aplicarea acordurilor și convențiilor care prevăd evitarea/eliminarea dublei impuneri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Procedura amiabilă în baza acordurilor sau convențiilor pentru evitarea/eliminarea dublei impuneri și în baza Convenției 90/436/CEE privind eliminarea dublei impuneri în legătură cu ajustarea profiturilor întreprinderilor asociate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Procedura amiabilă pentru evitarea/eliminarea dublei impuneri în baza Directivei (UE) 2017/1852 a Consiliului privind mecanismele de soluționare a litigiilor fiscale în Uniunea Europeană"
     },
     {
       "nivel": 0,
