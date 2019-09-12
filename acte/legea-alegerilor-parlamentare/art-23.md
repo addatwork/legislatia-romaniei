@@ -14,7 +14,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 (4) În termen de cel mult 5 zile de la data expirării termenului prevăzut la art. 42 alin. (2), Autoritatea Electorală Permanentă comunică Ministerului Afacerilor Externe localitățile din străinătate în care trebuie să fie înființate secții de votare potrivit alin. (3), precum și numărul acestora.
 
-(5) În termen de cel mult 15 zile de la data expirării termenului prevăzut la alin. (4), Ministerul Afacerilor Externe transmite Autorității Electorale Permanente proiectul listei sediilor secțiilor de votare din străinătate prevăzute la alin. (1)-(4).
+(5) Începând cu a cincisprezecea zi din perioada electorală până cel mai târziu cu 20 de zile înaintea datei votării, Ministerul Afacerilor Externe comunică Autorității Electorale Permanente, în mod eșalonat, propunerile misiunilor diplomatice și oficiilor consulare privind sediile secțiilor de votare din străinătate prevăzute la alin. (1)-(4), de îndată ce acestea sunt finalizate.
 
 (6) Lista prevăzută la alin. (5) va fi însoțită de următoarele documente:
 
@@ -28,6 +28,6 @@ d) notă logistică privind fiecare local de vot, conform modelului stabilit de 
 
 e) informațiile furnizate de autoritățile străine competente privind numărul cetățenilor români cu domiciliul, reședința sau alte forme de înregistrare în străinătate, defalcat pe state.
 
-(7) În termen de cel mult 5 zile de la data comunicării prevăzute la alin. (5), Autoritatea Electorală Permanentă stabilește, prin hotărâre, sediile secțiilor de votare din străinătate.
+(7) În termen de cel mult 3 zile de la data fiecărei comunicări prevăzute la alin. (5), Autoritatea Electorală Permanentă aprobă, prin hotărâre, propunerile misiunilor diplomatice și oficiilor consulare privind sediile secțiilor de votare din străinătate. În cel mult 3 zile de la data ultimei comunicări, Autoritatea Electorală Permanentă aduce la cunoștință publică lista finală a sediilor secțiilor de votare din străinătate.
 
 (8) Activitățile de coordonare a pregătirii și organizării procesului de votare în străinătate sunt asigurate de către biroul electoral pentru secțiile de votare din străinătate, cu sprijinul logistic al Ministerului Afacerilor Externe.
