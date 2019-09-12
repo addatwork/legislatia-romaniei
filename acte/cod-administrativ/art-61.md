@@ -6,8 +6,6 @@ cale: ["Partea a II-a", "Titlul II", "Capitolul II"]
 
 # Articolul 61 - Secretarul general al ministerului și secretarii generali adjuncți
 
-Secretarul general al ministerului și secretarii generali adjuncți
-
 (1) Secretarul general al ministerului și secretarii generali adjuncți sunt înalți funcționari publici, numiți prin concurs sau examen, pe criterii de profesionalism. Aceștia asigură stabilitatea funcționării ministerului, continuitatea conducerii și realizarea legăturilor funcționale între structurile ministerului, precum și cu celelalte autorități și organe ale administrației publice.
 
 (2) Principalele atribuții și responsabilități ale secretarului general sunt următoarele:
@@ -17,6 +15,8 @@ a) coordonează buna funcționare a compartimentelor și activităților cu cara
 b) primește și transmite spre avizare ministerelor proiectele de acte normative inițiate de minister și asigură avizarea proiectelor actelor normative primite de la alți inițiatori;
 
 c) urmărește și gestionează procedurile de avizare, aprobare și publicare, după caz, ale actelor normative aprobate de Guvern, care au fost inițiate de minister;
+
+c^1) îndeplinește, prin excepție de la prevederile art. 56 alin. (1) lit. d), calitatea de ordonator principal de credite, pe perioada vacanței funcției de ministru sau în situația în care acesta se află în imposibilitatea absolută a exercitării atribuțiilor;
 
 d) monitorizează elaborarea raportărilor periodice prevăzute de reglementările în vigoare în sarcina ministerului și dispune măsuri pentru realizarea lor conform normelor specifice;
 

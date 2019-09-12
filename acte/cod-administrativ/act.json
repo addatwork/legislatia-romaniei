@@ -1,11 +1,15 @@
 {
   "cod": "cod-administrativ",
   "titlu": "Codul administrativ (OUG nr. 57/2019)",
-  "in_vigoare_din": "2019-07-05",
-  "forma": "la intrarea în vigoare",
+  "in_vigoare_din": "2019-09-12",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/215925",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 63/2019",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 745 din 12 septembrie 2019",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/217918"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/217750",
   "articole": 638,
   "anexe": 6,
   "cuprins": [
