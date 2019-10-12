@@ -16,4 +16,4 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (2) Pe timpul deplasării pe drumurile publice, conducătorii motocicletelor, mopedelor și persoanele transportate pe acestea au obligația să poarte cască de protecție omologată.
 
-(3) Conducătorilor de vehicule le este interzisă folosirea telefoanelor mobile atunci când aceștia se află în timpul mersului, cu excepția celor prevăzute cu dispozitive tip «mâini libere».
+(3) În timpul conducerii pe drumurile publice a unui vehicul aflat în mișcare, conducătorului acestuia îi este interzisă ținerea în mână sau folosirea cu mâinile în orice mod a telefonului mobil sau a oricărui dispozitiv mobil prevăzut cu funcția de înregistrare ori redare text, foto sau video.
