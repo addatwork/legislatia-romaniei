@@ -6,4 +6,4 @@ cale: ["Capitolul II"]
 
 # Articolul 12
 
-Autoritățile prevăzute la art. 8 asigură pregătirea și perfecționarea continuă a persoanelor desemnate cu atribuții în domeniul prevenirii și combaterii violenței în familie.
+Autoritățile prevăzute la art. 8 asigură pregătirea și perfecționarea continuă a persoanelor desemnate cu atribuții în domeniul prevenirii și combaterii violenței domestice.

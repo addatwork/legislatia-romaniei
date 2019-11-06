@@ -6,7 +6,7 @@ cale: ["Capitolul V"]
 
 # Articolul 39
 
-Finanțarea unităților pentru prevenirea și combaterea violenței în familie se asigură din:
+Finanțarea serviciilor sociale pentru prevenirea și combaterea violenței domestice se asigură din:
 
 a) bugetele locale ale autorităților administrației publice locale care au aprobat înființarea acestora, precum și din subvenții acordate în condițiile legii;
 

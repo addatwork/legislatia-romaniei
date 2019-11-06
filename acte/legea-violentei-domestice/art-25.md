@@ -14,6 +14,6 @@ cale: ["Capitolul IV"]
 
 a) procuror;
 
-b) reprezentantul autorității sau structurii competente, la nivelul unității administrativ-teritoriale, cu atribuții în materia protecției victimelor violenței în familie;
+b) reprezentantul autorității sau structurii competente, la nivelul unității administrativ-teritoriale, cu atribuții în materia protecției victimelor violenței domestice;
 
-c) reprezentantul oricăruia dintre furnizorii de servicii sociale în domeniul prevenirii și combaterii violenței în familie, acreditați conform legii, cu acordul victimei.
+c) reprezentantul oricăruia dintre furnizorii de servicii sociale în domeniul prevenirii și combaterii violenței domestice, acreditați conform legii, cu acordul victimei.

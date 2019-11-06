@@ -12,4 +12,4 @@ cale: ["Capitolul III"]
 
 (3) În soluționarea cazurilor de divorț, în care s-a reținut culpa unuia dintre soți cu privire la săvârșirea unor fapte de violență domestică, instanțele judecătorești competente pot dispune, din oficiu sau la cererea expresă formulată de către celălalt soț, în sarcina agresorului, măsura de a participa la programele speciale de consiliere psihologică organizate de către serviciile de specialitate publice sau private.
 
-(4) Ministerul Muncii și Justiției Sociale în colaborare cu Ministerul Sănătății și Colegiul Psihologilor din România, prin consultare cu Ministerul Justiției, elaborează metodologia privind modalitatea de participare la programele speciale de consiliere psihologică organizate de către serviciile de specialitate publice sau private.
+(4) Ministerul Muncii și Protecției Sociale în colaborare cu Ministerul Sănătății și Colegiul Psihologilor din România, prin consultare cu Ministerul Justiției, elaborează metodologia privind modalitatea de participare la programele speciale de consiliere psihologică organizate de către serviciile de specialitate publice sau private.

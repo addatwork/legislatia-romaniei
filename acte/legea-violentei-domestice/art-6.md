@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 6
 
-Victima violenței în familie are dreptul:
+Victima violenței domestice are dreptul:
 
 a) la respectarea personalității, demnității și a vieții sale private;
 
