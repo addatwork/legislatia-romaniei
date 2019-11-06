@@ -6,7 +6,7 @@ cale: ["Capitolul IX"]
 
 # Articolul 39
 
-(1) Oficiul Național de Prevenire și Combatere a Spălării Banilor este unitatea de informații financiare a României, de tip administrativ, cu sediul în municipiul București, organ de specialitate cu personalitate juridică, independent și autonom din punct de vedere operațional și funcțional, în subordinea Guvernului și în coordonarea prim-ministrului.
+(1) Oficiul Național de Prevenire și Combatere a Spălării Banilor este unitatea de informații financiare a României, de tip administrativ, cu sediul în municipiul București, organ de specialitate cu personalitate juridică, independent și autonom din punct de vedere operațional și funcțional, în subordinea Ministerului Finanțelor Publice.
 
 (2) Obiectul de activitate al Oficiului îl constituie primirea, analiza, prelucrarea și diseminarea informațiilor cu caracter financiar, supravegherea și controlul, conform legii, al entităților raportoare în scopul prevenirii și combaterii spălării banilor și a finanțării terorismului.
 
