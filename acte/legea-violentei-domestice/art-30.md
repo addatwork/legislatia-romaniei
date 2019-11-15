@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 30
 
-(1) Hotărârea prin care se dispune ordinul de protecție este supusă numai apelului, în termen de 3 zile de la pronunțare dacă s-a dat cu citarea părților și de la comunicare dacă s-a dat fără citarea lor.
+(1) Hotărârea prin care se soluționează cererea de emitere a ordinului de protecție este supusă numai apelului, în termen de 3 zile de la pronunțare, dacă s-a dat cu citarea părților, și de la comunicare, dacă s-a dat fără citarea lor.
 
 (2) Instanța de apel poate suspenda executarea până la judecarea apelului, dar numai cu plata unei cauțiuni al cărei cuantum se va stabili de către aceasta.
 
