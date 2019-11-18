@@ -8,15 +8,21 @@ cale: ["Capitolul II"]
 
 (1) Avizul de mediu și acordul de mediu își păstrează valabilitatea pe toată perioada punerii în aplicare a planului sau programului, respectiv proiectului.
 
-(2) Autorizația de mediu și autorizația integrată de mediu își păstrează valabilitatea pe toată perioada în care beneficiarii lor obțin viza anuală.
+(2) Abrogat.
 
-(2^1) Procedura de aplicare a vizei anuale prevăzute la alin. (2) se stabilește prin ordin al conducătorului autorității publice centrale pentru protecția mediului.
+(2^1) Autorizația de mediu și autorizația integrată de mediu își păstrează valabilitatea pe toată perioada în care beneficiarii lor obțin viza anuală.
 
-(2^2) Viza anuală se aplică de către Ministerul Mediului și, respectiv, Administrația Rezervației Biosferei „Delta Dunării” pentru autorizațiile de mediu și autorizațiile integrate de mediu care intră în sfera de competență a acestora.
+(2^2) Scopul aplicării vizei anuale este acela de a confirma faptul că titularul desfășoară activitatea în aceleași condiții pentru care a fost emisă autorizația de mediu sau autorizația integrată de mediu și că nu au intervenit modificări care să afecteze condițiile stabilite prin actele de reglementare.
 
-(2^3) Viza anuală pentru autorizațiile de mediu și autorizațiile integrate de mediu care nu intră în sfera de competență a Ministerului Mediului și Administrației Rezervației Biosferei „Delta Dunării” se aplică de către Agenția Națională pentru Protecția Mediului sau se deleagă de către aceasta către autoritățile competente pentru protecția mediului.
+(2^3) Procedura de aplicare a vizei anuale prevăzute la alin. (2^1) se stabilește prin ordin al conducătorului autorității publice centrale pentru protecția mediului.
 
-(2^4) Autoritățile competente pentru protecția mediului modifică valabilitatea autorizațiilor de mediu și a autorizațiilor integrate de mediu în măsura în care se solicită revizuirea acestora.
+(2^4) Viza anuală se aplică de către Ministerul Mediului, Apelor și Pădurilor și, respectiv, Administrația Rezervației Biosferei „Delta Dunării” pentru autorizațiile de mediu și autorizațiile integrate de mediu care intră în sfera de competență a acestora.
+
+(2^5) Viza anuală pentru autorizațiile de mediu și autorizațiile integrate de mediu care nu intră în sfera de competență a Ministerului Mediului, Apelor și Pădurilor și Administrației Rezervației Biosferei „Delta Dunării” se aplică de către Agenția Națională pentru Protecția Mediului sau se deleagă de către aceasta către autoritățile competente pentru protecția mediului.
+
+(2^6) În cazul în care Ministerul Mediului, Apelor și Pădurilor, Administrația Rezervației Biosferei „Delta Dunării” sau Agenția Națională pentru Protecția Mediului constată că nu a fost solicitată sau obținută viza anuală, se aplică dispozițiile art. 17 alin. (3) și (4).
+
+(2^7) Aplicarea vizei anuale se tarifează conform prevederilor legale în vigoare, iar cuantumul acestui tarif se stabilește prin ordin al autorității publice centrale pentru protecția mediului.
 
 (3) Prin excepție de la prevederile alin. (2), autorizațiile de mediu emise cu program pentru conformare sunt valabile pe toată perioada derulării programului, dar nu mai mult de 60 de zile de la data scadentă de realizare a ultimei măsuri din programul respectiv.
 
