@@ -1,10 +1,14 @@
 {
   "cod": "legea-gdpr",
   "titlu": "Aplicarea GDPR (Legea nr. 190/2018)",
-  "in_vigoare_din": "2018-07-31",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2019-12-01",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 651 din 26 iulie 2018",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Legea nr. 233/2019",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 956 din 28 noiembrie 2019",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/220409"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/203151",
   "articole": 16,
   "anexe": 1,
