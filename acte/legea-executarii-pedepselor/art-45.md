@@ -32,4 +32,4 @@ e) netransferarea ar afecta grav urmărirea penală sau judecata.
 
 (8) Este interzisă transferarea în penitenciare, pentru o perioadă mai mare de 10 zile, a persoanelor care execută măsura educativă a internării într-un centru educativ sau într-un centru de detenție. Dispozițiile art. 36 alin. (5) se aplică în mod corespunzător.
 
-(9) Este interzisă transferarea sau mutarea, pentru motive personale, la cererea persoanei condamnate care execută o pedeapsă privativă de libertate, din condiții corespunzătoare, în condiții necorespunzătoare de detenție, în scopul de a beneficia de măsura compensatorie prevăzută la art. 55^1 alin. (1) și (2).
+(9) Abrogat.
