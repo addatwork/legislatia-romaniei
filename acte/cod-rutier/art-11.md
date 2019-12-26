@@ -30,9 +30,11 @@ b) transcrierea în evidențele autorităților competente, potrivit legii, a tu
 
 (4^6) În cazurile prevăzute la alin. (4^3) și (4^5), autoritatea competentă de înmatriculare, respectiv Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor, înregistrează suspendarea înmatriculării în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate. Datele referitoare la suspendare se șterg după 5 ani de la data încetării acesteia.
 
-(4^7) Înregistrarea suspendării înmatriculării potrivit alin. (4^6) în cazul prevăzut la alin. (4^5) se realizează pe baza datelor referitoare la inspecția tehnică periodică a vehiculului existente în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate, respectiv comunicate Direcției Regim Permise de Conducere și Înmatriculare a Vehiculelor de către Registrul Auto Român în condiții stabilite prin protocol.
+(4^7) Înregistrarea suspendării înmatriculării potrivit alin. (4^6) în cazul prevăzut la alin. (4^5) se realizează pe baza datelor referitoare la inspecția tehnică periodică a vehiculului existente în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate, comunicate Direcției Regim Permise de Conducere și Înmatriculare a Vehiculelor de către Registrul Auto Român în condiții stabilite prin protocol.
 
 (4^8) În scopul verificării efectuării inspecției tehnice periodice a vehiculului, respectiv a valabilității acesteia, poliția rutieră are drept de acces pentru consultarea Registrului național de evidență a permiselor de conducere și a vehiculelor înmatriculate în condițiile stabilite prin protocolul încheiat între Inspectoratul General al Poliției Române și Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor.
+
+(4^9) Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor realizează, gestionează și pune la dispoziția publicului o aplicație informatică, în mod gratuit, printr-un serviciu on-line, pe pagina proprie de internet, pentru a se verifica situația înmatriculării unui vehicul, precum și motivul suspendării înmatriculării acestuia.
 
 (5) Solicitanții unei operațiuni de înscriere a dreptului de proprietate în evidențele autorităților competente pentru un vehicul rutier utilizat dobândit din alt stat trebuie să facă dovada certificării autenticității vehiculului de către Registrul Auto Român. Certificarea autenticității vehiculului atestă faptul că formularul-tip al documentului care confirmă înmatricularea anterioară a vehiculului, eliberat de autoritățile competente din țara de proveniență, este autentic.
 
@@ -46,7 +48,7 @@ b) transcrierea în evidențele autorităților competente, potrivit legii, a tu
 
 (10) Proprietarul sau deținătorul mandatat al unui vehicul este obligat să solicite autorității competente înscrierea în certificatul de înmatriculare sau de înregistrare a oricărei modificări a datelor de identificare a vehiculului respectiv sau, după caz, ale proprietarului, în termen de 30 de zile de la data la care a intervenit modificarea.
 
-(11) Cu ocazia realizării operațiunilor prevăzute la alin. (2), autoritățile competente de înmatriculare înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate constituit de Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor următoarele date în format electronic:
+(11) Cu ocazia realizării operațiunilor prevăzute la alin. (2), autoritățile competente de înmatriculare înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate prevăzut la alin. (4) următoarele date în format electronic:
 
 a) datele de identificare a proprietarului și, după caz, a deținătorului mandatat ori a altei persoane, în condițiile art. 15 alin. (1^1);
 
@@ -65,3 +67,5 @@ b) pentru persoanele juridice: denumirea, sediul, codul de identificare fiscală
 (15) Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate se actualizează pe baza datelor furnizate în sistem informatizat de către Registrul Auto Român, referitoare la inspecția tehnică periodică a vehiculelor. Transmiterea datelor se face cu titlu gratuit.
 
 (16) Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor este autorizată să facă schimb de date cu autoritățile competente de înmatriculare din statele membre ale Uniunii Europene, prin obținerea, respectiv furnizarea datelor necesare, în scopul verificării, înaintea înmatriculării unui vehicul, a statutului legal al acestuia în statul în care a fost înmatriculat anterior, în cazul în care există îndoieli asupra situației reale sau juridice a vehiculului. Verificarea împreună cu autoritățile competente de înmatriculare din statele membre ale Uniunii Europene se poate realiza inclusiv prin utilizarea unei platforme informatice în scopul facilitării schimbului de informații.
+
+(17) Prevederile alin. (1)-(16) se aplică în mod similar și în cazul vehiculelor înregistrate care circulă pe drumurile publice, cu excepția vehiculelor cu tracțiune animală, în conformitate cu prevederile normelor de aplicare aprobate prin ordin al ministrului lucrărilor publice, dezvoltării și administrației.

@@ -30,9 +30,9 @@ b) 10 ani pentru permisele de conducere eliberate pentru vehiculele din categori
 
 (6) Nu are dreptul să se prezinte la examen pentru obținerea permisului de conducere persoana care a fost condamnată, prin hotărâre judecătorească rămasă definitivă, pentru o infracțiune la regimul circulației pe drumurile publice sau pentru o infracțiune care a avut ca rezultat uciderea sau vătămarea corporală a unei persoane, săvârșită ca urmare a nerespectării regulilor de circulație, cu excepția cazurilor când a intervenit una dintre situațiile prevăzute la art. 116 alin. (1).
 
-(7) La eliberarea permisului de conducere, serviciile publice comunitare regim permise de conducere și înmatriculare a vehiculelor înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate constituit de Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor următoarele date în format electronic:
+(7) La eliberarea permisului de conducere, serviciile publice comunitare regim permise de conducere și înmatriculare a vehiculelor înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate, prevăzut la art. 11 alin. (4), următoarele date în format electronic:
 
-a) datele de identificare a titularului permisului de conducere românesc, care sunt: numele de familie, prenumele, codul numeric personal sau, dacă este cazul, echivalentul acestuia, potrivit legislației naționale aplicabile, fotografia și semnătura titularului, locul și data nașterii, domiciliul sau reședința, precum și, opțional, un număr de telefon și adresa de poștă electronică ale persoanei;
+a) datele de identificare a titularului permisului de conducere românesc, respectiv: numele de familie, prenumele, codul numeric personal sau, dacă este cazul, echivalentul acestuia, potrivit legislației naționale aplicabile, fotografia și semnătura titularului, locul și data nașterii, domiciliul sau reședința, precum și, opțional, un număr de telefon și adresa de poștă electronică ale persoanei;
 
 b) categoriile de vehicule pentru care posedă drept de conducere;
 
