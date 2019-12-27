@@ -10,9 +10,9 @@ cale: ["Titlul I", "Capitolul I"]
 
 (2) La nivelul fiecărui județ și în municipiul București funcționează oficiile de cadastru și publicitate imobiliară, denumite în continuare oficii teritoriale, ca instituții cu personalitate juridică în subordinea Agenției Naționale, conduse de directori, care au calitatea de ordonatori terțiari de credite.
 
-(2^1) Directorul oficiului teritorial este numit, concediat sau revocat din funcție, în condițiile legii, prin ordin al directorului general al Agenției Naționale, contractul individual de muncă al acestuia fiind încheiat pe perioadă nedeterminată.
+(2^1) Directorul oficiului teritorial este numit, concediat sau revocat din funcție, în condițiile prezentei legi, prin ordin al directorului general al Agenției Naționale, contractul individual de muncă al acestuia fiind încheiat pe perioadă nedeterminată.
 
-(2^2) Concedierea sau revocarea din funcție a directorului oficiului teritorial, dispusă, în condițiile legii, prin ordinul prevăzut la alin. (2^1), reprezintă un caz de încetare de drept a contractului individual de muncă. Fac excepție persoanele încadrate prin concurs pe un post în cadrul oficiului teritorial, anterior preluării la Agenția Națională, care pot opta pentru încadrarea pe o funcție de execuție vacantă în cadrul oficiului teritorial, dacă persoana îndeplinește condițiile prevăzute de lege pentru ocuparea respectivei funcții.
+(2^2) Concedierea sau revocarea din funcție a directorului oficiului teritorial, dispusă, în condițiile prezentei legi, prin ordinul prevăzut la alin. (2^1), reprezintă un caz de încetare de drept a contractului individual de muncă. Fac excepție persoanele încadrate prin concurs pe un post în cadrul oficiului teritorial, anterior preluării la Agenția Națională, care pot opta pentru încadrarea pe o funcție de execuție vacantă în cadrul oficiului teritorial, dacă persoana îndeplinește condițiile prevăzute de lege pentru ocuparea respectivei funcții.
 
 (2^3) În cazul în care în funcția de director al oficiului teritorial este numit un angajat din cadrul instituțiilor subordonate sau al Agenției Naționale, contractul individual de muncă încheiat cu aceste instituții se suspendă pe perioada exercitării funcției de director.
 
