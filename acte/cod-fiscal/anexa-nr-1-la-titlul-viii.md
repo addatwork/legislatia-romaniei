@@ -25,8 +25,8 @@ cale: ["Titlul VIII"]
 | 5 | Alcool etilic, din care: | hl de alcool pur | 3.306,98 | 3.306,98 | 3.306,98 | 3.306,98 | 3.306,98 | 3.306,98 | 3.306,98 |
 | 5 | 5.1. Alcool etilic produs de micile distilerii | hl de alcool pur | 1.653,49 | 1.653,49 | 1.653,49 | 1.653,49 | 1.653,49 | 1.653,49 | 1.653,49 |
 | Tutun prelucrat | | | | | | | | | |
-| 6 | Țigarete | 1.000 țigarete | 439,94 | 439,94 | 448,74 | 483,74* | 500,80 | 529,00 | 539,58 |
-| * Nivel aplicabil începând cu 1 ianuarie 2019. | | | | | | | | | |
+| 6 | Țigarete | 1.000 țigarete | 439,94 | 439,94 | 448,74 | 483,74* | 503,97** 533,97 | 563,97 | 563,97 |
+| *Nivel aplicabil începând cu 1 ianuarie 2019. **Nivel aplicabil începând cu 1 ianuarie 2020. | | | | | | | | | |
 | 7 | Țigări și țigări de foi | 1.000 bucăți | 303,23 | 303,23 | 303,23 | 303,23 | 303,23 | 303,23 | 303,23 |
 | 8 | Tutun de fumat fin tăiat, destinat rulării în țigarete | kg | 383,78 | 383,78 | 398,70 | 416,70 | 435,40 | 457,20 | 480,10 |
 | 9 | Alte tutunuri de fumat | kg | 383,78 | 383,78 | 398,70 | 416,70 | 435,40 | 457,20 | 480,10 |
