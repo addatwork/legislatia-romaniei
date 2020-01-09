@@ -14,6 +14,8 @@ cale: ["Capitolul VII"]
 
 (2^2) Prin excepție de la prevederile alin. (2), în perioada 1 ianuarie-31 decembrie 2019 un punct-amendă este 145 lei.
 
+(2^3) Prin excepție de la prevederile alin. (2), în perioada ianuarie - 31 decembrie 2020 un punct-amendă este 145 lei.
+
 (3) Contravențiilor prevăzute în prezenta ordonanță de urgență li se stabilesc clase de sancțiuni cărora le corespunde un număr de puncte-amendă, în funcție de gravitatea faptelor și de pericolul social pe care acestea îl prezintă.
 
 (4) Clasele de sancțiuni sunt următoarele:
