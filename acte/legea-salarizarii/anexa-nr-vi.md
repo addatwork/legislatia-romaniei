@@ -279,7 +279,7 @@ Personalul militar, polițiștii, funcționarii publici cu statut special din si
 
 Articolul 17
 
-Drepturile de transport ale personalului militar în activitate, ale polițiștilor, ale funcționarilor publici cu statut special din sistemul administrației penitenciare, ale elevilor și studenților din instituțiile de învățământ pentru formarea polițiștilor și cursanților din instituțiile de învățământ pentru formarea funcționarilor publici cu statut special din sistemul administrației penitenciare, precum și ale personalului civil sunt reglementate prin hotărâre a Guvernului.
+Drepturile de transport ale personalului militar în activitate, ale polițiștilor, ale funcționarilor publici cu statut special din sistemul administrației penitenciare, ale elevilor și studenților din instituțiile militare de învățământ și din instituțiile de învățământ pentru formarea polițiștilor, ale cursanților din instituțiile de învățământ pentru formarea funcționarilor publici cu statut special din sistemul administrației penitenciare, precum și ale personalului civil sunt reglementate prin hotărâre a Guvernului.
 
 Articolul 18
 
@@ -778,6 +778,8 @@ b) solda de grad/salariul gradului profesional deținut.
 
 (5) Pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin se prevăd funcții în statele de organizare „Anexa M“, în condițiile reglementărilor în vigoare. Pentru alte cazuri în care personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare sunt detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin, asimilarea funcțiilor îndeplinite, precum și a soldelor de funcție/salariilor de funcție se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Justiției Sociale.
 
+(5^1) Pensia și alte drepturi specifice se stabilesc, potrivit legii, în raport cu solda lunară/salariul lunar, cuvenită/cuvenit în calitate de personal militar, polițist sau funcționar public cu statut special din sistemul administrației penitenciare, corespunzătoare funcțiilor stabilite potrivit alin. (5).
+
 (6) Soldele de funcție/salariile de funcție pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare cărora le încetează detașarea și care sunt puși la dispoziție pentru încadrare ori trecere în rezervă/retragere/încetare a raporturilor de serviciu sunt cele corespunzătoare gradului militar/gradului profesional stabilit conform alin. (5).
 
 (7) Personalul prevăzut la alin. (1) poate beneficia de premiile care se acordă personalului militar în activitate, polițiștilor și funcționarilor publici cu statut special din sistemul administrației penitenciare, calculate, în condițiile reglementate pentru aceștia, care se achită din fondurile instituțiilor din sistemul de apărare, ordine publică și securitate națională de unde personalul a fost detașat.
@@ -804,6 +806,8 @@ Articolul 67
 
 (2) Drepturile prevăzute la alin. (1) se plătesc de către entitățile unde personalul își desfășoară activitatea.
 
+(3) Pensia și alte drepturi specifice se stabilesc, potrivit legii, în raport cu solda lunară/salariul lunar cuvenită/cuvenit în calitate de personal militar, polițist sau polițist de penitenciare, corespunzătoare funcțiilor asimilate, potrivit art. 65 alin. (5).
+
 Articolul 68
 
 Modul de acordare și de finanțare a drepturilor bănești cuvenite personalului militar, polițiștilor și funcționarilor publici cu statut special din sistemul administrației penitenciare care îndeplinesc funcții în societățile comerciale, regiile autonome și companiile naționale aflate în subordinea sau în coordonarea instituțiilor publice de apărare, ordine publică și securitate națională se stabilește, conform legislației în vigoare, prin ordin al ordonatorului principal de credite.
@@ -819,6 +823,8 @@ Articolul 69
 (3) Pentru personalul auxiliar de specialitate și pentru personalul conex militar și civil de la instanțele judecătorești și parchetele militare se aplică, în mod corespunzător, reglementările specifice personalului din sistemul justiției.
 
 (4) Pentru personalul civil al Ministerului Apărării Naționale din cadrul Direcției Naționale Anticorupție se aplică, în mod corespunzător, reglementările specifice personalului din sistemul justiției.
+
+(5) Indemnizațiile de încadrare și celelalte drepturi ale judecătorilor și procurorilor militari, ale personalului auxiliar de specialitate, precum si ale personalului conex și civil de la instanțele judecătorești și parchetele militare se stabilesc, după caz, de directorul Direcției instanțelor militare din cadrul Ministerului Apărării Naționale, respectiv de procurorul general al Parchetului de pe lângă Înalta Curte de Casație și Justiție.
 
 Articolul 70
 

@@ -29,3 +29,5 @@ f) orice informații cu privire la posibile limitări ale venitului salarial, pr
 (3) Inspecția Muncii are competența de a constata și sancționa contravenția prevăzută la alin. (2).
 
 (4) Contravenției prevăzute la alin. (2) i se aplică regimul general stabilit prin Ordonanța Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
+
+(5) Prevederile alin. (1)-(4) nu se aplică instituțiilor de apărare, ordine publică și siguranță națională.

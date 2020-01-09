@@ -350,15 +350,15 @@ Personalul didactic desemnat să conducă și să realizeze practică pedagogic�
 
 Articolul 7
 
-Personalul didactic care asigură predarea simultană la 2-5 clase de elevi/grupe în învățământul preșcolar, primar sau gimnazial, primește o majorare a salariului de bază, după cum urmează:
+Personalul didactic care asigură predarea simultană la 2-5 clase de elevi în învățământul primar sau gimnazial primește o majorare a salariului de bază după cum urmează:
 
-a) pentru 2 clase de elevi/grupe, o creștere cu 7% a salariului de bază deținut;
+a) pentru 2 clase de elevi, o creștere cu 7% a salariului de bază deținut;
 
-b) pentru 3 clase de elevi/grupe, o creștere cu 10% a salariului de bază deținut;
+b) pentru 3 clase de elevi, o creștere cu 10% a salariului de bază deținut;
 
-c) pentru 4 clase de elevi/grupe, o creștere cu 15% a salariului de bază deținut;
+c) pentru 4 clase de elevi, o creștere cu 15% a salariului de bază deținut;
 
-d) pentru 5 clase de elevi/grupe, o creștere cu 20% a salariului de bază deținut.
+d) pentru 5 clase de elevi, o creștere cu 20% a salariului de bază deținut.
 
 Articolul 8
 
@@ -487,20 +487,20 @@ C. Personalul din conducerea cultelor și a unităților de cult, altul decât c
 
 | Nr. crt. | Funcția clericală sau asimilată | Numărul de posturi | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
-| 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 53 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
+| 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 54 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
 | 2 | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 41 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 736 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 740 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
 | 4 | Stareț, superioară, egumen | 466 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România
 
 | Nr. crt. | Funcția clericală | Numărul de posturi pentru care se asigură sprijin lunar la salarizare | Funcția didactica cu care se asimilează |
 | --- | --- | --- | --- |
-|  | Preot, diacon, păstor, vestitor, imam, rabin, cantor *), oficiant de cult | 15272 |  |
-| 1 | Cu studii superioare: | 10991 | Profesor cu studii superioare |
-|  | gradul I | 3040 | gradul didactic I |
-|  | gradul II | 3250 | gradul didactic II |
-|  | definitiv | 2440 | definitiv |
+|  | Preot, diacon, păstor, vestitor, imam, rabin, cantor *), oficiant de cult | 15.287 |  |
+| 1 | Cu studii superioare: | 11.006 | Profesor cu studii superioare |
+|  | gradul I | 3.045 | gradul didactic I |
+|  | gradul II | 3.255 | gradul didactic II |
+|  | definitiv | 2.445 | definitiv |
 |  | debutant | 2261 | debutant |
 | 2 | Cu studii medii: | 4281 | Învățător, educator, maistru- instructor, cu studii medii |
 |  | gradul I | 663 | gradul didactic I |
