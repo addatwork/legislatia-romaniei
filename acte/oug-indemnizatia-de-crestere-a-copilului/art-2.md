@@ -64,6 +64,8 @@ u) au beneficiat de concediu fără plată pentru a participa la cursuri de form
 
 v) se află în perioada cuprinsă între absolvirea cursurilor de zi ale învățământului medical superior, organizat potrivit legii, cu examen de licență organizat în prima sesiune, și începerea primului rezidențiat după absolvire.
 
+x) au fost trimiși în misiune permanentă în străinătate.
+
 (6) În vederea acordării drepturilor prevăzute la alin. (1), persoanele care au realizat activități profesionale în statele membre ale Uniunii Europene sau în alte state care aplică prevederile Regulamentului (CE) nr. 883/2004 al Parlamentului European și al Consiliului din 29 aprilie 2004 privind coordonarea sistemelor de securitate socială și ale Regulamentului (CE) nr. 987/2009 al Parlamentului European și al Consiliului din 16 septembrie 2009 de stabilire a procedurii de punere în aplicare a Regulamentului (CE) nr. 883/2004 privind coordonarea sistemelor de securitate socială, denumit în continuare Regulament, beneficiază de totalizarea perioadelor de activitate realizate în aceste state în condițiile prevăzute de acesta.
 
 (7) Abrogat.
