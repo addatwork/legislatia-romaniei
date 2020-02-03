@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 a) asociații din asocierile fără personalitate juridică, inclusiv membrii întreprinderilor familiale, pentru obligațiile fiscale datorate de acestea, în condițiile prevăzute la art. 20, alături de reprezentanții legali care, cu rea-credință, au determinat nedeclararea și/sau neachitarea obligațiilor fiscale la scadență;
 
-b) terții popriți, în situațiile prevăzute la art. 236 alin. (9), (11), (13), (14) și (18), în limita sumelor sustrase indisponibilizării;
+b) terții popriți, în situațiile prevăzute la art. 236 alin. (9), (11), (13), (14), (18), (20) și (21), în limita sumelor sustrase indisponibilizării;
 
 c) reprezentantul legal al contribuabilului care, cu rea-credință, declară băncii, potrivit art. 236 alin. (14) lit. a), că nu deține alte disponibilități bănești.
 
