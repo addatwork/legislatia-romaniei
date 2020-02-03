@@ -18,6 +18,10 @@ d) persoanele juridice străine care realizează venituri astfel cum sunt prevă
 
 e) persoanele juridice cu sediul social în România, înființate potrivit legislației europene;
 
+f) persoanele juridice străine rezidente într-un stat terț care desfășoară activitate în România prin intermediul unuia sau mai multor elemente tratate drept sedii permanente, în ceea ce privește situațiile ce implică existența unor tratamente neuniforme ale elementelor hibride sau tratamente neuniforme ale rezidenței fiscale, astfel cum acestea sunt reglementate în cadrul cap. III^1;
+
+g) entitatea transparentă fiscal, în ceea ce privește situațiile ce implică existența unor tratamente neuniforme ale elementelor hibride inversate, astfel cum acestea sunt reglementate la art. 40^7.
+
 (2) Nu intră sub incidența prezentului titlu următoarele persoane juridice române:
 
 a) Trezoreria Statului;
@@ -40,6 +44,6 @@ h) persoana juridică română care plătește impozit pe veniturile microîntre
 
 i) fundația constituită ca urmare a unui legat;
 
-j) entitatea transparentă fiscal cu personalitate juridică.
+j) entitatea transparentă fiscal cu personalitate juridică ce nu se află în cazul prevăzut la alin. (1) lit. g);
 
 k) asociațiile de proprietari constituite ca persoane juridice și asociațiile de locatari recunoscute ca asociații de proprietari, cu excepția celor care obțin venituri din exploatarea proprietății comune, potrivit legii.
