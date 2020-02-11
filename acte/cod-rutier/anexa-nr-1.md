@@ -8,7 +8,7 @@ cale: []
 
 Categoriile de vehicule pentru care se eliberează permisul de conducere, prevăzute la art. 20 alin. (2), se definesc astfel:
 
-a) categoria AM: mopede;
+a) categoria AM: mopede a căror viteză maximă prin construcție este mai mare de 25 km/h, dar nu depășește 45 km/h;
 
 b) categoria A1:
 

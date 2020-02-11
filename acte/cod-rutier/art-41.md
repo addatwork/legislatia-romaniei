@@ -10,4 +10,4 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§1"]
 
 (2) Numerotarea benzilor de circulație pe fiecare sens se efectuează în ordine crescătoare de la marginea din partea dreaptă a drumului către axa acestuia. În cazul autostrăzilor, banda de urgență nu intră în numerotarea benzilor de circulație.
 
-(3) Dacă un drum este prevăzut cu o pistă specială destinată circulației bicicletelor, acestea vor fi conduse numai pe pista respectivă.
+(3) Dacă un drum este prevăzut cu o pistă pentru biciclete, bicicletele și trotinetele electrice vor fi conduse numai pe pista respectivă. În lipsa acestei piste, circulația trotinetelor electrice este permisă numai pe sectoarele de drum unde viteza maximă admisă pentru circulația vehiculelor este de 50 km/h.

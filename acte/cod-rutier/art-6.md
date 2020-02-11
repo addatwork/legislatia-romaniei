@@ -28,7 +28,9 @@ cale: ["Capitolul I"]
 
 9. bandă reversibilă - banda de circulație, marcată și semnalizată, situată lângă axa drumului, destinată circulației autovehiculelor într-un sens sau în altul, în funcție de intensitatea traficului;
 
-10. bicicletă - vehiculul prevăzut cu două roți, propulsat exclusiv prin forța musculară, cu ajutorul pedalelor sau manivelelor;
+10. bicicletă - vehiculul prevăzut cu două roți, propulsat prin forța musculară, cu ajutorul pedalelor ori manivelelor. Sunt asimilate bicicletei vehiculele cu pedale cu pedalare asistată echipate cu un motor electric auxiliar cu puterea nominală continuă mai mică sau egală cu 250 W, a cărui asistare este întreruptă atunci când ciclistul încetează să pedaleze sau este redusă progresiv pe măsură ce viteza vehiculului crește, fiind întreruptă complet înainte ca viteza vehiculului să atingă 25 km/h, precum și bicicletele cu motor, astfel cum sunt prevăzute în Regulamentul (UE) nr. 168/2013 al Parlamentului European și al Consiliului din 15 ianuarie 2013 privind omologarea și supravegherea pieței pentru vehiculele cu două sau trei roți și pentru cvadricicluri;
+
+10^1. trotineta electrică - vehiculul cu două sau trei roți și ghidon, utilizat pentru transportul unei singure persoane, care nu este prevăzut cu loc șezând sau care este echipat cu un loc șezând pentru conducător, al cărui punct de ședere de referință se află la o înălțime mai mică sau egală cu 540 mm în cazul celor cu două roți, respectiv la o înălțime mai mică sau egală cu 400 mm în cazul celor cu trei roți, a cărui viteză maximă prin construcție este mai mare de 6 km/h, dar nu depășește 25 km/h și care este echipat cu motor electric; punctul de ședere de referință are înțelesul prevăzut în Regulamentul (UE) nr. 168/2013 al Parlamentului European și al Consiliului din 15 ianuarie 2013;
 
 11. coloană oficială - unul sau mai multe vehicule care circulă pe drumul public și sunt însoțite de unul sau mai multe autovehicule ale poliției rutiere, care au în funcțiune semnale speciale de avertizare sonore și luminoase de culoare roșie;
 
@@ -58,7 +60,7 @@ cale: ["Capitolul I"]
 
 20. mijloc tehnic omologat și verificat metrologic - dispozitivul care stabilește concentrația de alcool în aerul expirat ori destinat măsurării vitezei;
 
-21. moped - autovehicul, cu două sau trei roți, a cărui viteză maximă prin construcție este mai mare de 25 km/h, dar nu depășește 45 km/h și care este echipat cu un motor cu ardere internă, cu aprindere prin scânteie, cu o capacitate cilindrică ce nu depășește 50 cmc sau cu un alt motor cu ardere internă ori, după caz, electric, a cărui putere nominală continuă maximă nu depășește 4 kW, iar masa proprie a vehiculului nu depășește 350 kg, neincluzând masa bateriilor în cazul vehiculului electric. Este asimilat mopedului cvadriciclul ușor, astfel cum este definit la pct. 6 partea A din anexa nr. 1 la secțiunea 4 din Reglementările privind omologarea de tip și eliberarea cărții de identitate a vehiculelor rutiere, precum și omologarea de tip a produselor utilizate la acestea - RNTR 2, aprobate prin Ordinul ministrului lucrărilor publice, transporturilor și locuinței nr. 211/2003, cu modificările și completările ulterioare;
+21. moped - autovehicul care face parte din categoria mopedelor potrivit Regulamentului (UE) nr. 168/2013 al Parlamentului European și al Consiliului din 15 ianuarie 2013. Este asimilat mopedului cvadriciclul ușor, astfel cum este prevăzut în Regulamentul (UE) nr. 168/2013 al Parlamentului European și al Consiliului din 15 ianuarie 2013;
 
 22. motocicletă - autovehiculul cu două roți, cu sau fără ataș, echipat cu un motor care are o capacitate cilindrică mai mare de 50 cmc și/sau a cărui viteză maximă, prin construcție, depășește 45 km/h;
 
@@ -66,7 +68,7 @@ cale: ["Capitolul I"]
 
 24. participant la trafic - persoana fizică ce utilizează, la un moment dat, drumul public;
 
-25. pistă pentru biciclete - subdiviziunea părții carosabile, a trotuarului ori a acostamentului sau pistă separată de drum, special amenajată, semnalizată și marcată corespunzător, destinată numai circulației bicicletelor și mopedelor;
+25. pistă pentru biciclete - subdiviziunea părții carosabile, a trotuarului ori a acostamentului sau pistă separată de drum, special amenajată, semnalizată și marcată corespunzător, destinată numai circulației bicicletelor și trotinetelor electrice;
 
 26. prioritate de trecere - dreptul unui participant la trafic de a trece înaintea celorlalți participanți la trafic cu care se intersectează, în conformitate cu prevederile legale privind circulația pe drumurile publice;
 

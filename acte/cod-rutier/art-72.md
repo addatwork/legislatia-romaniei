@@ -14,7 +14,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 (4) Pietonii surprinși și accidentați ca urmare a traversării prin locuri nepermise, la culoarea roșie a semaforului destinat acestora, sau a nerespectării altor obligații stabilite de normele rutiere poartă întreaga răspundere a accidentării lor, în condițiile în care conducătorul vehiculului respectiv a respectat prevederile legale privind circulația prin acel sector.
 
-(5) Sunt asimilate pietonilor persoanele care conduc un scaun rulant de construcție specială, cele care conduc vehicule destinate exclusiv tragerii sau împingerii cu mâna, precum și cele care se deplasează pe patine sau dispozitive cu role.
+(5) Sunt asimilate pietonilor persoanele care conduc un scaun rulant de construcție specială, cele care conduc vehicule destinate exclusiv tragerii sau împingerii cu mâna, cele care se deplasează pe patine sau dispozitive cu role fără mijloace de autopropulsie, precum și cele care conduc vehicule a căror viteză maximă prin construcție nu depășește 6 km/h și sunt echipate cu un motor electric.
 
 (6) Se exceptează de la respectarea regulilor stabilite pentru pietoni polițistul rutier și persoanele care se află pe platforma drumului public și sunt autorizate, în exercitarea atribuțiilor de serviciu, să îndrume sau să dirijeze circulația rutieră, în condițiile stabilite prin regulament.
 
