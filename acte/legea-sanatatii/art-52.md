@@ -14,9 +14,11 @@ a) instituții publice;
 
 b) furnizori publici de servicii medicale;
 
-c) furnizori privați de servicii medicale pentru serviciile medicale care excedează capacității furnizorilor publici de servicii medicale;
+c) furnizori privați de servicii medicale;
 
 d) furnizori privați de medicamente și dispozitive medicale, tehnologii și dispozitive asistive.
+
+(2^1) Pentru bolnavii incluși în programele naționale de sănătate decontate din bugetul FNUASS, respectiv bugetul Ministerului Sănătății, precum și pentru cei care beneficiază de servicii medicale în baza art. 100 și art. 111, furnizorii publici și privați au obligația de a nu încasa sume suplimentare față de cele decontate potrivit actelor normative în vigoare.
 
 (3) Unitățile de specialitate prevăzute la alin. (2) pot angaja personal pentru implementarea programelor naționale de sănătate ca acțiuni multianuale pe toată perioada de implementare a acestora, cu respectarea prevederilor legale în domeniu.
 
