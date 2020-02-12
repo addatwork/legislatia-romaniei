@@ -11,3 +11,5 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 (2) Dispozițiile alin. (1) nu afectează obligațiile autorității contractante prevăzute la art. 145 și 215 în legătură cu transmiterea spre publicare a anunțului de atribuire și, respectiv, comunicarea rezultatului procedurii de atribuire către candidați/ ofertanți.
 
 (3) Autoritatea contractantă poate impune operatorilor economici anumite cerințe în vederea protejării caracterului confidențial al informațiilor pe care aceasta le pune la dispoziție pe durata întregii proceduri de atribuire.
+
+(4) Informațiile indicate de operatorii economici ca fiind confidențiale, inclusiv secrete tehnice sau comerciale și elementele confidențiale ale ofertelor, trebuie să fie însoțite de dovada care le conferă caracterul de confidențialitate, în caz contrar nefiind aplicabile prevederile alin. (1).
