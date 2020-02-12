@@ -18,7 +18,9 @@ a) indemnizațiile de asigurări sociale de care au beneficiat asigurații, prev
 
 b) salariul de bază minim brut pe țară din perioadele respective, pentru situațiile prevăzute la art. 8 alin. (2) lit. b) și c);
 
-c) indemnizațiile de care au beneficiat asigurații, prevăzute la art. 8 alin. (2) lit. d).
+c) indemnizațiile de care au beneficiat asigurații, prevăzute la art. 8 alin. (2) lit. d);
+
+d) veniturile asigurate în România în luna/lunile anterioare lunii în care s-a eliberat certificatul de concediu medical sau, după caz, venitul lunar din prima lună de activitate/asigurare în România, pentru situațiile în care se utilizează perioadele prevăzute la art. 8 alin. (2) lit. e), astfel: veniturile prevăzute la art. 8 alin. (1) lit. a) sau, după caz, venitul lunar din prima lună de activitate, în cazul persoanelor prevăzute la art. 1 alin. (1) lit. A și B; veniturile prevăzute la art. 8 alin. (1) lit. c) sau, după caz, venitul lunar din prima lună de asigurare înscris în contractul de asigurare, în cazul persoanelor prevăzute la art. 1 alin. (2); veniturile prevăzute la art. 8 alin. (1) lit. d) sau, după caz, venitul lunar din prima lună de asigurare fără plata unei contribuții, în cazul persoanelor prevăzute la art. 1 alin. (1) lit. C.
 
 (5) Prevederile alin. (1)-(3) se aplică și în cazul pensionarilor de invaliditate gradul III, precum și în cazul pensionarilor nevăzători, pe perioada în care se află în situațiile prevăzute la art. 1 alin. (1) lit. A și B și alin. (2).
 

@@ -12,10 +12,8 @@ cale: ["Capitolul II"]
 
 (3) Durata de acordare a concediului și a indemnizației pentru incapacitate temporară de muncă este mai mare în cazul unor boli speciale și se diferențiază după cum urmează:
 
-a) un an, în intervalul ultimilor 2 ani, pentru tuberculoză pulmonară și unele boli cardiovasculare, stabilite de Casa Națională de Asigurări de Sănătate, denumită în continuare CNAS, cu acordul Ministerului Sănătății;
+a) un an, în intervalul ultimilor 2 ani, pentru unele boli cardiovasculare, stabilite de Casa Națională de Asigurări de Sănătate, denumită în continuare CNAS, cu acordul Ministerului Sănătății;
 
-b) un an, cu drept de prelungire până la un an și 6 luni de către medicul expert al asigurărilor sociale, în intervalul ultimilor 2 ani, pentru tuberculoză meningeală, peritoneală și urogenitală, inclusiv a glandelor suprarenale, pentru SIDA și neoplazii, în funcție de stadiul bolii;
+b) un an și 6 luni, în intervalul ultimilor 2 ani, pentru SIDA și neoplazii, în funcție de stadiul bolii;
 
-c) un an și 6 luni, în intervalul ultimilor 2 ani, pentru tuberculoză pulmonară operată și osteoarticulară;
-
-d) 6 luni, cu posibilitatea de prelungire până la maximum un an, în intervalul ultimilor 2 ani, pentru alte forme de tuberculoză extrapulmonară, cu avizul medicului expert al asigurărilor sociale.
+c) pe toată perioada de tratament, până la vindecare, pentru tuberculoză.
