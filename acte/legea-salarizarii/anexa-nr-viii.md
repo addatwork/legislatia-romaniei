@@ -153,6 +153,8 @@ NOTĂ:
 
 4^2. Prevederile pct. 3 și 4 se aplică în mod corespunzător și funcționarilor publici din cadrul Autorității Naționale pentru Restituirea Proprietăților.
 
+4^3. Prevederile pct. 3 și 4 se aplică în mod corespunzător și funcționarilor publici din cadrul Agenției Naționale pentru Achiziții Publice.
+
 5. Salariile de bază prevăzute la lit. d)-f) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
 6. Salariile de bază prevăzute la lit. c), majorate conform pct. 3, se aplică și funcțiilor de conducere din cadrul Secretariatului general al Curții Constituționale.
@@ -614,6 +616,8 @@ NOTĂ:
 4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
 5. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Autorității Naționale pentru Restituirea Proprietăților.
+
+6. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Agenției Naționale pentru Achiziții Publice.
 
 II. Salarizarea personalului din autorități publice și agenții
 
