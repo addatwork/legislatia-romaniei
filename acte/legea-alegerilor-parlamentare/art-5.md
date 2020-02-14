@@ -18,4 +18,4 @@ cale: ["Titlul I", "Capitolul I"]
 
 (6) Numărul de mandate pentru Senat, respectiv pentru Camera Deputaților, pe fiecare circumscripție în parte, sunt prevăzute în anexa nr. 1.
 
-(7) În cazul alegerilor parlamentare anticipate se iau în calcul datele utilizate la ultimele alegeri parlamentare la termen.
+(7) În cazul alegerilor parlamentare anticipate, numărul de mandate pentru Senat, respectiv pentru Camera Deputaților, pentru fiecare circumscripție în parte, este cel prevăzut în anexa nr. 1.

@@ -22,7 +22,7 @@ f) neluarea de către organizatori a măsurilor necesare desfășurării normale
 
 g) distrugerea, deteriorarea, murdărirea, acoperirea prin scriere sau în orice mod a listelor electorale, a platformelor-program afișate sau a oricăror altor afișe ori anunțuri de propagandă electorală tipărite;
 
-h) nerespectarea dispozițiilor art. 49 alin. (4); nerespectarea dispozițiilor art. 79;
+h) nerespectarea dispozițiilor art. 79;
 
 i) acceptarea de către un cetățean a candidaturii în mai multe circumscripții electorale sau atât pentru Senat, cât și pentru Camera Deputaților, cu excepția candidaturilor propuse de organizațiile cetățenilor aparținând minorităților naționale;
 
@@ -46,7 +46,7 @@ r) neaplicarea pe actul de identitate a ștampilei cu mențiunea "VOTAT" sau a t
 
 s) întocmirea proceselor-verbale cu încălcarea dispozițiilor prezentei legi;
 
-t) încălcarea prevederilor art. 16; continuarea propagandei electorale după încheierea acesteia, precum și sfătuirea, în ziua votării, a alegătorilor la sediul secțiilor de votare să voteze sau să nu voteze un anumit partid politic, o anumită alianță politică, alianță electorală, organizație a cetățenilor aparținând unei minorități naționale ori un candidat independent;
+t) Abrogată;
 
 u) purtarea, pe durata votării, de către membrii birourilor electorale ale secțiilor de votare sau de către persoanele acreditate de ecusoane, insigne sau alte însemne de propagandă electorală;
 

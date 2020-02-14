@@ -14,7 +14,7 @@ b) primesc de la primari buletinele de vot, ștampila de control și ștampilele
 
 c) conduc operațiunile de votare, iau toate măsurile de ordine în localul secției de votare și în jurul acestuia;
 
-d) numără voturile și consemnează rezultatele votării;
+d) numără voturile și consemnează rezultatele votării în procesele-verbale prevăzute la art. 93; pot decide renumărarea voturilor, la solicitarea oricărui membru, înainte de consemnarea rezultatului numărătorii în procesul-verbal prevăzut la art. 93;
 
 e) rezolvă întâmpinările referitoare la propria lor activitate;
 
@@ -26,4 +26,4 @@ h) eliberează fiecărui reprezentant al partidelor politice, alianțelor politi
 
 i) eliberează, la cererea atât a observatorilor organizațiilor neguvernamentale, cât și a reprezentanților presei acreditați pe lângă respectivele secții de votare, prin președintele secției de votare, câte o copie a fiecărui proces-verbal care consemnează rezultatul alegerilor în secția respectivă;
 
-j) verifică, prin mijloace electronice, îndeplinirea condițiilor prevăzute de lege pentru exercitarea dreptului de vot, precum și corelațiile din procesele-verbale de consemnare a rezultatelor votării, conform procedurii stabilite prin hotărâre a Biroului Electoral Central.
+j) verifică, prin mijloace electronice, îndeplinirea condițiilor prevăzute de lege pentru exercitarea dreptului de vot, precum și corelațiile dintre datele ce vor fi înscrise în procesele-verbale privind consemnarea rezultatelor votării, conform procedurii stabilite prin hotărâre a Autorității Electorale Permanente;

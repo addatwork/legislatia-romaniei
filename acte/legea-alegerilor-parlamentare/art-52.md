@@ -34,6 +34,8 @@ cale: ["Titlul I", "Capitolul V"]
 
 (12) Declarația de acceptare a candidaturii va cuprinde circumscripția electorală în care candidează, numele, prenumele, codul numeric personal, partidul politic sau alianța care l-a propus, profesia, ocupația și apartenența politică a candidatului, consimțământul expres al acestuia de a candida pentru funcția respectivă, precum și precizarea că întrunește condițiile prevăzute de lege pentru a candida.
 
+(12^1) În cazul alegerilor parlamentare anticipate, prin excepție de la prevederile alin. (1)-(12), listele de candidați și candidaturile independente se depun la birourile electorale de circumscripție sau Biroul Electoral Central, după caz, până cel mai târziu cu 30 de zile înaintea datei alegerilor.
+
 (13) Toți candidații născuți înainte de data de 1 ianuarie 1976 vor da o declarație pe propria răspundere, potrivit legii penale, privind apartenența sau neapartenența la securitate ca poliție politică.
 
 (14) Nu pot candida persoanele care, la data depunerii candidaturii, nu îndeplinesc condițiile prevăzute de lege pentru a fi alese.

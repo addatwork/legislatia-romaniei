@@ -12,7 +12,7 @@ a) urmărește aplicarea unitară a dispozițiilor legale privitoare la alegeri 
 
 b) asigură publicarea în Monitorul Oficial al României, Partea I, a listei cuprinzând denumirea și semnele electorale ale partidelor politice, alianțelor politice, alianțelor electorale și organizațiilor cetățenilor aparținând minorităților naționale legal constituite, care au dreptul să participe la alegeri, și comunică lista tuturor birourilor electorale de circumscripție, imediat după constituirea acestora;
 
-c) rezolvă întâmpinările referitoare la propria sa activitate și contestațiile cu privire la activitatea birourilor electorale de circumscripție; contestațiile se soluționează prin decizii care sunt obligatorii pentru biroul electoral în cauză, precum și pentru autoritățile și instituțiile publice la care se referă, sub sancțiunile prevăzute de prezenta lege;
+c) rezolvă întâmpinările referitoare la propria sa activitate și contestațiile cu privire la operațiunile efectuate și actele adoptate de birourile electorale de circumscripție; contestațiile se soluționează prin decizii care sunt obligatorii pentru biroul electoral în cauză, precum și pentru autoritățile și instituțiile publice la care se referă, sub sancțiunile prevăzute de prezenta lege;
 
 d) preia listele de susținători ai listelor de candidați propuse de partidele politice, organizațiile cetățenilor aparținând minorităților naționale, alianțele politice, alianțele electorale, în cazul în care acestea optează să depună listele de susținători la nivel național și comunică birourilor electorale de circumscripție lista competitorilor electorali cu drept de a depune candidaturi în toate circumscripțiile electorale;
 
@@ -24,9 +24,9 @@ g) stabilește, pe baza proceselor-verbale transmise de birourile electorale de 
 
 h) anulează alegerile dintr-o secție de votare sau circumscripție electorală în cazul în care constată că votarea sau stabilirea rezultatului alegerilor a avut loc prin fraudă electorală;
 
-i) poate dispune renumărarea voturilor într-o secție de votare sau refacerea centralizării voturilor și rezultatului alegerilor dintr-o circumscripție electorală în situația în care constată, pe baza probelor administrate, că au fost comise erori ori au fost înregistrate neconcordanțe între datele înregistrate în procesele-verbale;
+i) dispune renumărarea voturilor într-o secție de votare sau refacerea centralizării voturilor și rezultatului alegerilor dintr-o circumscripție electorală în situația în care există indicii temeinice privind incorectitudinea numărătorii sau constată că au fost comise erori ori au fost înregistrate neconcordanțe între datele înregistrate în procesele-verbale;
 
-j) totalizează rezultatul național, pe baza proceselor-verbale primite de la birourile electorale constituite la niveluri inferioare;
+j) veghează la corectitudinea funcționării Sistemului informatic de centralizare a rezultatelor votării; totalizează rezultatul național, pe baza proceselor-verbale primite de la birourile electorale constituite la niveluri inferioare;
 
 k) transmite Autorității Electorale Permanente, după publicarea rezultatelor alegerilor în Monitorul Oficial al României, Partea I, materialele necesare redactării Cărții albe a alegerilor;
 

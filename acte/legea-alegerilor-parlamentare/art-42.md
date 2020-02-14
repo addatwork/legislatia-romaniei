@@ -14,6 +14,6 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
 
 (4) Modelele cererilor prevăzute la alin. (1) și (2) sunt stabilite prin hotărâre a Autorității Electorale Permanente.
 
-(5) Alegătorii înscriși în Registrul electoral cu domiciliul în țară și cu reședința în străinătate, precum și cei cu domiciliul în străinătate votează numai la secția de votare unde au fost arondați, cu excepțiile prevăzute de prezenta lege.
+(5) În cazul alegerilor parlamentare anticipate, termenul de înregistrare ca alegător în străinătate începe în 48 de ore de la data dizolvării Parlamentului și se termină la data expirării a 15 zile de la data începerii perioadei electorale.
 
-(6) Alegătorii prevăzuți la alin. (5), care și-au schimbat domiciliul sau reședința în străinătate după împlinirea termenului prevăzut la alin. (2), votează numai la secțiile de votare organizate pe lângă misiunile diplomatice, oficiile consulare, secțiile consulare și institutele culturale din străinătate ale României.
+(6) Abrogat.
