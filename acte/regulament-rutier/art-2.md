@@ -24,6 +24,6 @@ cale: ["Capitolul I"]
 
 8. retragerea plăcuțelor cu numărul de înmatriculare sau de înregistrare - măsura tehnico-administrativă dispusă de poliția rutieră constând în demontarea plăcuțelor de pe vehicul și păstrarea lor la sediul poliției rutiere până la încetarea cauzelor care au dus la aplicarea acestei măsuri;
 
-9. șeful serviciului poliției rutiere - ofițerul de poliție rutieră care îndeplinește atribuțiile funcției de șef al serviciului poliției rutiere din structura unui inspectorat județean de poliție sau al Brigăzii de Poliție Rutieră din cadrul Direcției Generale de Poliție a Municipiului București;
+9. șeful serviciului poliției rutiere - ofițerul de poliție rutieră care îndeplinește atribuțiile funcției de șef al serviciului poliției rutiere din structura unui inspectorat județean de poliție, al Brigăzii Rutiere din cadrul Direcției Generale de Poliție a Municipiului București sau al Brigăzii Autostrăzi, respectiv al Serviciului Independent Rutier pentru Misiuni Speciale, ambele din subordinea nemijlocită a Inspectoratului General al Poliției Române.
 
 10. urgență - situația de criza sau de pericol potențial major care necesită deplasarea imediată pentru prevenirea producerii unor evenimente cu consecințe negative, pentru salvarea de vieți omenești sau a integrității unor bunuri ori pentru limitarea afectării mediului înconjurător.
