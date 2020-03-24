@@ -8,11 +8,11 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 (1) Documentațiile tehnico-economice aferente obiectivelor/proiectelor de investiții noi, documentațiile de avizare a lucrărilor de intervenții, respectiv notele de fundamentare privind necesitatea și oportunitatea efectuării cheltuielilor aferente celorlalte categorii de investiții incluse la poziția C „Alte cheltuieli de investiții” care se finanțează, potrivit legii, din fonduri publice, se aprobă de către:
 
-a) Guvern, pentru valori mai mari de 30 milioane lei;
+a) Guvernul, pentru valori mai mari de 40 de milioane lei;
 
-b) ordonatorii principali de credite, pentru valori cuprinse între 5 milioane lei și 30 milioane lei;
+b) ordonatorii principali de credite, pentru valori cuprinse între 7 milioane lei și 40 de milioane lei;
 
-c) ceilalți ordonatori de credite, pentru valori până la 5 milioane lei, cu acordul prealabil al ordonatorului principal de credite cu privire la necesitatea și oportunitatea investiției.
+c) ceilalți ordonatori de credite, pentru valori până la 7 milioane lei, cu avizul prealabil al ordonatorului principal de credite.
 
 (2) Reaprobarea documentației tehnico-economice a unui obiectiv/proiect de investiții, a documentației de avizare a lucrărilor de intervenții, respectiv a notelor de fundamentare privind necesitatea și oportunitatea efectuării cheltuielilor aferente celorlalte categorii de investiții incluse la poziția C „Alte cheltuieli de investiții” se face potrivit prevederilor alin. (1).
 
