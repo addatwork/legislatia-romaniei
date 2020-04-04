@@ -213,3 +213,5 @@ e) pentru mijloacele fixe amortizabile clasificate ca active biologice, valoarea
 46. reținere la sursă numită și reținere prin stopaj la sursă - metodă de colectare a impozitelor și contribuțiilor sociale obligatorii prin care plătitorii de venituri au obligația, potrivit legii, de a le calcula, reține, declara și plăti;
 
 47. impozite și contribuții sociale obligatorii cu reținere la sursă sau reținute prin stopaj la sursă - acele impozite și contribuții sociale reglementate în prezentul cod pentru care plătitorii de venituri au obligația să aplice metoda privind reținerea la sursă sau reținerea prin stopaj la sursă.
+
+48. unitate locală de cult - unitate cu personalitate juridică, parte componentă a structurii organizatorice locale a unui cult religios, potrivit legii și statutelor/codurilor canonice proprii, care obține venituri, în conformitate cu legea de organizare și funcționare, și conduce contabilitatea în partidă simplă, în conformitate cu reglementările contabile aplicabile.

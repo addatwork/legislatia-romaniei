@@ -150,6 +150,8 @@ d) a depus situațiile financiare anuale, prevăzute de lege;
 
 e) nu a fost declarată inactivă, potrivit art. 92 din Codul de procedură fiscală.
 
+Unitățile locale de cult prevăzute la art. 13 alin. (2) lit. l) nu au obligația îndeplinirii condiției prevăzute la lit. b), în ceea ce privește declarația anuală de impozit pe profit.
+
 (5) Regia Autonomă "Administrația Patrimoniului Protocolului de Stat" deduce la calculul rezultatului fiscal cheltuielile curente și de capital pentru conservarea, protecția, întreținerea, repararea, funcționarea, instruirea personalului specializat, consolidarea, precum și alte cheltuieli aferente bazei materiale de reprezentare și protocol pe care o are în administrare.
 
 (6) Compania Națională "Imprimeria Națională" - S. A. deduce la calculul rezultatului fiscal:
