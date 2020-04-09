@@ -10,7 +10,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 (2) Accesul copilului la servicii medicale și de recuperare, precum și la medicația adecvată stării sale în caz de boală este garantat de către stat, costurile aferente fiind suportate din Fondul național unic de asigurări sociale de sănătate și de la bugetul de stat.
 
-(3) Organele de specialitate ale administrației publice centrale, autoritățile administrației publice locale, precum și orice alte instituții publice sau private cu atribuții în domeniul sănătății sunt obligate să adopte, în condițiile legii, toate măsurile necesare pentru:
+(3) Organele de specialitate ale administrației publice centrale, autoritățile administrației publice locale, precum și orice alte instituții publice sau private cu atribuții în domeniul sănătății și în domeniul educației sunt obligate să adopte, în condițiile legii, toate măsurile necesare pentru:
 
 a) reducerea mortalității infantile;
 
@@ -28,7 +28,9 @@ g) verificarea periodică a tratamentului copiilor care au fost plasați pentru 
 
 h) asigurarea confidențialității consultanței medicale acordate la solicitarea copilului;
 
-i) derularea sistematică în unitățile școlare de programe de educație pentru viață, inclusiv educație sexuală pentru copii, în vederea prevenirii contactării bolilor cu transmitere sexuală și a gravidității minorelor.
+i) derularea sistematică în unitățile școlare, cel puțin o dată pe semestru, de programe de educație pentru viață, inclusiv educație sexuală pentru copii, în vederea prevenirii contactării bolilor cu transmitere sexuală și a gravidității minorelor;
+
+j) derularea sistematică în unitățile școlare, cel puțin o dată pe semestru, de programe de educație pentru sănătate, inclusiv pentru dezvoltarea capacităților psihoemoționale, a competențelor sociale și interpersonale.
 
 (4) Părinții sunt obligați să solicite asistență medicală pentru a asigura copilului cea mai bună stare de sănătate pe care o poate atinge și pentru a preveni situațiile care pun în pericol viața, creșterea și dezvoltarea copilului.
 

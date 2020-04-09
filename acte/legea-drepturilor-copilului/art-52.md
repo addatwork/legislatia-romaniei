@@ -18,7 +18,9 @@ d) organizarea de cursuri speciale de pregătire pentru copiii care au abandonat
 
 e) respectarea dreptului copilului la timp de odihnă și timp liber, precum și a dreptului acestuia de a participa liber la viața culturală și artistică;
 
-f) prevenirea abandonului școlar din motive economice, luând măsuri active de acordare a unor servicii sociale în mediul școlar, cum sunt: hrană, rechizite, transport și altele asemenea.
+f) prevenirea abandonului școlar din motive economice, luând măsuri active de acordare a unor servicii sociale în mediul școlar, cum sunt: hrană, rechizite, transport și altele asemenea;
+
+g) facilitarea accesului la programe de educație pentru sănătate al tuturor elevilor înscriși în învățământul preuniversitar.
 
 (2) În cadrul procesului instructiv-educativ, copilul are dreptul de a fi tratat cu respect de către cadrele didactice, personalul didactic auxiliar și cel administrativ și de a fi informat asupra drepturilor sale, precum și asupra modalităților de exercitare a acestora. Pedepsele corporale sau alte tratamente degradante în cadrul procesului instructiv-educativ sunt interzise.
 
