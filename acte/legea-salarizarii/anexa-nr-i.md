@@ -115,7 +115,7 @@ NOTĂ:
 
 NOTĂ:
 
-1. Salariile de bază prevăzute în prezenta anexă la pct. 1, 3 și 4 reprezintă nivelul minim, iar nivelul maxim se stabilește prin majorarea acesteia în funcție de specificul activității desfășurate și de calitatea acesteia. Sumele pentru aceste majorări se vor plăti exclusiv din venituri proprii.
+1. Salariile de bază prevăzute în prezenta anexă la pct. 1, 3 și 4 reprezintă nivelul minim, iar nivelul maxim se stabilește prin majorarea acesteia în funcție de specificul activității desfășurate și de calitatea acesteia. Sumele pentru aceste majorări se vor plăti cu încadrare în bugetul aprobat.
 
 2. Încadrarea între limite se face, anual, pe baza criteriilor aprobate de consiliul de administrație.
 
@@ -481,15 +481,15 @@ B. Indemnizațiile personalului din conducerea cultelor recunoscute și a unită
 | 2 | Arhiepiscop major, mitropolit Biserica Ortodoxă Română și Biserica Romano-Catolică | 11 | Secretarii și Chestorii Senatului și ai Camerei Deputaților |
 | 3 | Arhiepiscop, șef de cult (mitropolit, episcop, muftiu, șef rabin, președinte uniune, președinte) | 22 | Ministru |
 | 4 | Episcop, episcop-vicar patriarhal | 35 | Vicepreședinții comisiilor permanente ale Senatului și Camerei Deputaților |
-| 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 26 | Senatori, deputați |
+| 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 28 | Senatori, deputați |
 
 C. Personalul din conducerea cultelor și a unităților de cult, altul decât cel asimilat funcțiilor de demnitate publică
 
-| Nr. crt. | Funcția clericală sau asimilată | Numărul de posturi | Funcția didactică cu care se asimilează |
+| Nr. crt. | Funcția clericală, funcția de conducere din cadrul cultului sau asimilată | Numărul de posturi | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
 | 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 54 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
 | 2 | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 41 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 740 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 795 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
 | 4 | Stareț, superioară, egumen | 466 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România

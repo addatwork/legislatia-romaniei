@@ -160,9 +160,9 @@ a) Funcții de conducere
 | Nr. crt. | Funcția | Nivelul studiilor | Biblioteci naționale sau de importanță națională, precum și Biblioteca Academiei Române |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază - lei Anul 2022 Grad I | Salariile de bază - lei Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
-| 1 | Manager (director general/director) | S | 8247 | 8774 | 3,30 | 3,51 |
-| 2 | Director general adjunct | S | 6229 | 8247 | 2,49 | 3,30 |
-| 3 | Director | S | 6229 | 7721 | 2,49 | 3,09 |
+| 1 | Manager (director general/director) | S | 10529 | 12459 | 4,21 | 4,98 |
+| 2 | Director general adjunct | S | 9651 | 11933 | 3,86 | 4,77 |
+| 3 | Director | S | 9651 | 11933 | 3,86 | 4,77 |
 | 4 | Director adjunct, contabil-șef, inginer-șef | S | 6150 | 7282 | 2,46 | 2,91 |
 | 5 | Șef secție | S | 6000 | 7100 | 2,40 | 2,84 |
 | 6 | Șef serviciu | S | 6000 | 7100 | 2,40 | 2,84 |
@@ -250,9 +250,9 @@ a) Funcții de conducere
 | Nr. crt. | Funcția | Nivelul studiilor | Muzee de importanță națională |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază - lei Anul 2022 Grad I | Salariile de bază - lei Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
-| 1 | Manager (director general/director) | S | 8247 | 8774 | 3,30 | 3,51 |
-| 2 | Director general adjunct | S | 6229 | 8072 | 2,49 | 3,23 |
-| 3 | Director | S | 6229 | 8072 | 2,49 | 3,23 |
+| 1 | Manager (director general/director) | S | 10529 | 12459 | 4,21 | 4,98 |
+| 2 | Director general adjunct | S | 9651 | 11933 | 3,86 | 4,77 |
+| 3 | Director | S | 9651 | 11933 | 3,86 | 4,77 |
 | 4 | Director adjunct, contabil șef, inginer șef | S | 6150 | 7282 | 2,46 | 2,91 |
 | 5 | Șef secție | S | 6000 | 7200 | 2,40 | 2,88 |
 | 6 | Șef serviciu | S | 6000 | 7200 | 2,40 | 2,88 |
@@ -293,9 +293,9 @@ a) Funcții de conducere
 | Nr. crt. | Funcția | Nivelul studiilor | Alte muzee |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază - lei Anul 2022 Grad I | Salariile de bază - lei Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
-| 1 | Manager (director general/director) | S | 6563 | 8301 | 2,63 | 3,33 |
-| 2 | Director general adjunct | S | 5791 | 7282 | 2,32 | 2,91 |
-| 3 | Director | S | 5791 | 7282 | 2,32 | 2,91 |
+| 1 | Manager (director general/director) | S | 8423 | 9283 | 3,37 | 3,71 |
+| 2 | Director general adjunct | S | 7546 | 8678 | 3,02 | 3,47 |
+| 3 | Director | S | 7546 | 8678 | 3,02 | 3,47 |
 | 4 | Director adjunct, contabil șef, inginer șef | S | 5628 | 7100 | 2,25 | 2,84 |
 | 5 | Șef secție | S | 5500 | 7000 | 2,20 | 2,80 |
 | 6 | Șef serviciu | S | 5500 | 7000 | 2,20 | 2,80 |
