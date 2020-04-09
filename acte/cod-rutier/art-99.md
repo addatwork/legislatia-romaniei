@@ -26,7 +26,7 @@ cale: ["Capitolul VII"]
 
 9. nerespectarea obligației de către persoana transportată pe motocicletă sau pe moped de a purta, în timpul deplasării pe drumurile publice, casca de protecție omologată;
 
-10. nerespectarea obligației conducătorului de vehicul de a lăsa liber traseul tramvaiului la apropierea acestuia, când drumul are o singură bandă;
+10. Nerespectarea obligației conducătorului de vehicul, cu excepția conducătorului de autovehicul destinat transportului public de persoane prin servicii regulate, de a lăsa liber tramvaiul la apropierea acestuia, când drumul are o singură bandă.
 
 11. nerespectarea regulilor de circulație de către conducătorii de animale;
 
