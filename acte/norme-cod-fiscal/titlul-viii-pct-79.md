@@ -12,9 +12,9 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 (3) Pentru obținerea soluțiilor de spălat sau de curățare este permisă numai utilizarea alcoolului tehnic rezultat exclusiv ca produs secundar din procesul de obținere a alcoolului etilic rafinat și care datorită compoziției sale nu poate fi utilizat în industria alimentară, denaturat potrivit pct. 78 alin. (3) lit. b) coroborat cu pct. 78 alin. (7) sau prin utilizarea denaturantului pentru care s-a primit avizul laboratorului vamal, potrivit pct. 78 alin. (8) și (9).
 
-(4) Realizarea în interiorul antrepozitelor fiscale de producție a produselor care nu sunt destinate consumului uman prevăzut la pct. 78 alin. (10) este interzisă.
+(4) Realizarea în interiorul antrepozitelor fiscale de producție a produselor care nu sunt destinate consumului uman prevăzute la pct. 78 alin. (10) este interzisă, cu excepția alcoolului sanitar.
 
-(5) Prin excepție de la prevederile alin. (4), alcoolul sanitar se realizează numai în interiorul antrepozitului fiscal de producție în care a fost produs și a fost denaturant alcoolul etilic - materie primă, respectiv prin utilizarea sistemului integrat, așa cum este acesta definit la pct. 82 alin. (2) teza a doua.
+(5) Abrogat.
 
 (6) Operațiunea de denaturare a alcoolului etilic se poate realiza astfel:
 
@@ -33,5 +33,3 @@ b) în baza declarației pe propria răspundere întocmită potrivit modelului p
 Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul produsului în stare vărsată, potrivit pct. 12 alin. (1).
 
 (9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul de însoțire prevăzut la art. 416 din Codul fiscal.
-
-> La alin. (5), textul „în care a fost produs și a fost denaturat alcoolul etilic - materie primă, respectiv prin utilizarea sistemului integrat, așa cum este acesta definit la pct. 82 alin. (2) teza a doua” a fost anulat: Sentința Curții de Apel Oradea nr. 263/CA/2016 (Monitorul Oficial nr. 616 din 25 iulie 2019).
