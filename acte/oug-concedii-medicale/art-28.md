@@ -6,6 +6,6 @@ cale: ["Capitolul V"]
 
 # Articolul 28
 
-(1) Indemnizațiile prevăzute la art. 26 alin. (1) se acordă pe baza certificatului de concediu medical eliberat de medicul curant și a certificatului pentru persoanele cu handicap, emis în condițiile legii, după caz.
+(1) Indemnizațiile prevăzute la art. 26 alin. (1) se acordă pe baza certificatului de concediu medical eliberat de medicul curant sau, după caz, de casa de asigurări de sănătate prevăzută la art. 27^1 alin. (2) și a certificatului pentru persoanele cu handicap, emis în condițiile legii, după caz.
 
-(2) Indemnizațiile prevăzute la art. 26 alin. (1^1) se acordă pe baza certificatului de concediu medical eliberat de medicul specialist.
+(2) Indemnizațiile prevăzute la art. 26 alin. (1^1) se acordă pe baza certificatului de concediu medical eliberat de medicul specialist sau, după caz, de casa de asigurări de sănătate prevăzută la art. 27^1 alin. (2).
