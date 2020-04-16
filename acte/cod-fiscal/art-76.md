@@ -126,6 +126,8 @@ t) primele de asigurare voluntară de sănătate, precum și serviciile medicale
 
 ț) avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cota de 50% conform prevederilor art. 25 alin. (3) lit. l) și art. 68 alin. (7) lit. k).
 
+u) avantajele în natură acordate persoanelor fizice care realizează venituri din salarii și asimilate salariilor ca urmare a ocupării unor funcții considerate de către angajator/plătitor esențiale pentru desfășurarea activității și care se află în izolare preventivă la locul de muncă sau în zone special dedicate în care nu au acces persoane din exterior, pentru o perioadă stabilită de angajator/plătitor, în cazul instituirii stării de asediu sau de urgență, potrivit legii.
+
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 
 (6) Indemnizațiile și orice alte sume de aceeași natură, impozabile, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
