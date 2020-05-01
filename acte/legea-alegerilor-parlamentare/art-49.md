@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea a 2-a"]
 
 (2) Alegătorii români care au făcut cereri prevăzute la art. 42 alin. (2) sunt înscriși în listele electorale permanente din străinătate.
 
-(3) Listele electorale permanente din străinătate se întocmesc și se tipăresc de către Autoritatea Electorală Permanentă și se transmit biroului electoral de circumscripție pentru secțiile de votare din străinătate, până cel mai târziu cu 10 zile înaintea primei zile a votării.
+(3) Listele electorale permanente din străinătate se întocmesc și se tipăresc de către Autoritatea Electorală Permanentă și se transmit biroului electoral pentru cetățenii români cu domiciliul sau reședința în afara țării, în termen de 5 zile de la data expirării termenului prevăzut la art. 23 alin. (7).
 
 (4) Până cel mai târziu cu 10 zile înaintea datei alegerilor, dar nu mai târziu de 24 de ore de la solicitare, primarii sunt obligați să pună la dispoziția partidelor politice, alianțelor politice, alianțelor electorale și organizațiilor cetățenilor aparținând minorităților naționale care participă la alegeri, la cererea și pe cheltuiala acestora, un extras din Registrul electoral, cuprinzând alegătorii din respectiva unitate administrativ-teritorială, respectiv numele, prenumele, data nașterii și domiciliul, precum și secția de votare la care au fost arondați, pe suport electronic sau hârtie.
 

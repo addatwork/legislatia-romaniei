@@ -12,7 +12,7 @@ cale: ["Titlul I", "Capitolul VI"]
 
 (3) Imprimarea buletinelor de vot se asigură de către prefecți, cu avizul Autorității Electorale Permanente. Imprimarea buletinelor de vot pentru secțiile de votare din străinătate se realizează prin intermediul prefectului municipiului București. Prefecții răspund ca toate buletinele de vot necesare să fie imprimate cu cel puțin 15 zile înainte de data alegerilor. Confecționarea ștampilelor birourilor electorale se realizează prin grija prefecților, iar ștampila Biroului Electoral Central și ștampilele cu mențiunea "VOTAT" se confecționează de către Ministerul Afacerilor Interne. Ștampilele cu mențiunea "VOTAT" se distribuie birourilor electorale prin intermediul prefecților, respectiv al Ministerului Afacerilor Externe pentru secțiile de votare din străinătate. Ștampilele cu mențiunea "VOTAT" se confecționează cu cel puțin 10 zile înainte de data alegerilor.
 
-(3^1) În cazul alegerilor parlamentare anticipate, prefecții asigură imprimarea buletinelor de vot și confecționarea ștampilelor electorale până cel mai târziu cu 10 zile înaintea datei votării.
+(3^1) Abrogat.
 
 (4) În termen de 48 de ore de la data expirării termenului prevăzut la art. 60 alin. (3), prefectul transmite Autorității Electorale Permanente macheta fiecărui tip de buletin de vot, din circumscripția electorală respectivă, în vederea avizării conforme a acestora. Dacă macheta buletinului de vot nu respectă modelul stabilit potrivit legii, Autoritatea Electorală Permanentă va solicita prefectului modificarea acesteia. Avizul de conformitate se emite în cel mult 24 de ore de la data solicitării.
 

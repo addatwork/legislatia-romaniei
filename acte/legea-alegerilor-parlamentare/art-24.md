@@ -20,4 +20,4 @@ d) realizarea listelor electorale permanente;
 
 e) realizarea comunicărilor prevăzute de lege privind actualizarea listelor electorale permanente.
 
-f) organizarea evidenței interdicțiilor privind dreptul de vot și dreptul de a fi ales.
+f) abrogată.

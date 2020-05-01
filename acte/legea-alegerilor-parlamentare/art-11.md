@@ -6,17 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 11
 
-(1) La nivel național se constituie Biroul Electoral Central, format din 21 de membri, după cum urmează:
-
-a) 5 judecători ai Înaltei Curți de Casație și Justiție, din care un președinte și un locțiitor;
-
-b) președintele și vicepreședinții Autorității Electorale Permanente;
-
-c) membrii propuși de partidele politice parlamentare și organizațiile cetățenilor aparținând minorităților naționale cu grup parlamentar propriu în fiecare Cameră a Parlamentului;
-
-d) un membru desemnat în baza propunerii grupului parlamentar al minorităților naționale din Camera Deputaților;
-
-e) membrii propuși de partidele politice neparlamentare care participă la alegeri, precum și de alianțele politice și alianțele electorale, care nu au în componență niciun partid politic parlamentar, care participă la alegeri, în limita numărului maxim de membri.
+(1) La nivel național se constituie un Birou Electoral Central, format din 5 judecători ai Înaltei Curți de Casație și Justiție, președintele și vicepreședinții Autorității Electorale Permanente și din cel mult 12 reprezentanți ai partidelor politice, alianțelor politice, alianțelor electorale, conform legii, precum și un reprezentant desemnat de grupul parlamentar al minorităților naționale din Camera Deputaților.
 
 (2) Desemnarea celor 5 judecători se face de președintele Înaltei Curți de Casație și Justiție, în ședință publică, în cea de a treia zi de la stabilirea datei alegerilor, prin tragere la sorți, dintre judecătorii în exercițiu ai Înaltei Curți de Casație și Justiție. Data, ora și locul ședinței publice de tragere la sorți se anunță în scris partidelor politice parlamentare de către președintele Înaltei Curți de Casație și Justiție, cu o zi înainte de ziua desfășurării, și se aduce la cunoștință publică prin presa scrisă și audiovizuală. La organizarea și desfășurarea tragerii la sorți poate participa câte un reprezentant, desemnat ca atare, al partidelor politice parlamentare. Rezultatul tragerii la sorți se consemnează într-un proces-verbal, semnat de președintele și de prim-magistratul-asistent ai Înaltei Curți de Casație și Justiție. Procesul-verbal constituie actul de învestire.
 
@@ -36,4 +26,4 @@ e) membrii propuși de partidele politice neparlamentare care participă la aleg
 
 (10) Aparatul tehnic auxiliar al Biroului Electoral Central este asigurat de către Autoritatea Electorală Permanentă și Ministerul Afacerilor Interne, iar statisticienii necesari, de către Institutul Național de Statistică.
 
-(11) Aparatul tehnic auxiliar al birourilor electorale asigură relația cu publicul, relația cu mass-media, accesul la informațiile de interes public, înregistrarea și arhivarea documentelor, înregistrarea audio a ședințelor, secretariatul ședințelor, efectuarea operațiunilor materiale privind centralizarea rezultatelor alegerilor, precum și a operațiunilor materiale de predare - primire a materialelor electorale.
+(11) Abrogat.

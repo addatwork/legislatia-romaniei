@@ -6,11 +6,11 @@ cale: ["Titlul I", "Capitolul V"]
 
 # Articolul 54
 
-(1) Partidele politice, alianțele politice, alianțele electorale și organizațiile cetățenilor aparținând minorităților naționale, care depun la Biroul Electoral Central o listă de susținători cuprinzând cel puțin 0,5% din numărul total al alegătorilor înscriși în Registrul electoral la nivel național, pot depune liste de candidați în toate circumscripțiile electorale. În acest caz, prevederile art. 53 alin. (2) privind numărul exemplarelor originale și al copiilor listei susținătorilor se aplică în mod corespunzător.
+(1) Partidele politice, alianțele politice, alianțele electorale și organizațiile cetățenilor aparținând minorităților naționale, care depun la Biroul Electoral Central o listă de susținători cuprinzând cel puțin 1% din numărul total al alegătorilor înscriși în Registrul electoral la nivel național, pot depune liste de candidați în toate circumscripțiile electorale. În acest caz, prevederile art. 53 alin. (2) privind numărul exemplarelor originale și al copiilor listei susținătorilor se aplică în mod corespunzător.
 
-(2) Partidele politice, alianțele politice, alianțele electorale și organizațiile cetățenilor aparținând minorităților naționale, care optează să depună listele de susținători la birourile electorale de circumscripție, pot depune liste de candidați numai dacă acestea sunt susținute de minimum 0,5% din numărul total al alegătorilor înscriși în Registrul electoral cu adresa de domiciliu sau reședința în circumscripția respectivă, fără ca numărul acestora să fie mai mic de 1.000 de alegători.
+(2) Partidele politice, alianțele politice, alianțele electorale și organizațiile cetățenilor aparținând minorităților naționale, care optează să depună listele de susținători la birourile electorale de circumscripție, pot depune liste de candidați numai dacă acestea sunt susținute de minimum 1% din numărul total al alegătorilor înscriși în Registrul electoral cu adresa de domiciliu sau reședință în circumscripția respectivă, fără ca numărul acestora să fie mai mic de 1.000 de alegători.
 
-(3) Candidații independenți trebuie să fie susținuți de minimum 0,5% din numărul total al alegătorilor înscriși în Registrul electoral cu adresa de domiciliu sau reședință în circumscripția respectivă, fără ca numărul acestora să fie mai mic de 500 de alegători.
+(3) Candidații independenți trebuie să fie susținuți de minimum 1% din numărul total al alegătorilor înscriși în Registrul electoral cu adresa de domiciliu sau reședință în circumscripția respectivă, fără ca numărul acestora să fie mai mic de 1.000 de alegători.
 
 (4) Prin excepție de la art. 52 alin. (6), organizațiile cetățenilor aparținând minorităților naționale prevăzute la art. 56 depun la Biroul Electoral Central aceeași listă de candidați, în toate circumscripțiile electorale, cu aplicarea corespunzătoare a art. 53 alin. (1), fără necesitatea altei susțineri decât cea prevăzută la art. 56.
 
@@ -20,4 +20,4 @@ cale: ["Titlul I", "Capitolul V"]
 
 (7) Susținătorii pot fi numai cetățeni cu drept de vot și cu domiciliul sau reședința în circumscripția electorală pentru care se propun candidați. Un alegător poate susține mai multe liste de candidați sau candidați independenți.
 
-(8) Datele personale ale susținătorilor formațiunilor politice prevăzute de prezentul articol pot fi colectate numai de către persoane desemnate, în scris, de către conducerile formațiunilor politice.
+(8) Abrogat.

@@ -8,7 +8,7 @@ cale: ["Titlul I", "Capitolul VI"]
 
 (1) Semnele electorale se stabilesc și se depun la Biroul Electoral Central de către fiecare partid politic, alianță politică, alianță electorală sau organizație a cetățenilor aparținând minorităților naționale care participă la alegeri în condițiile prezentei legi, cu cel puțin 40 de zile înainte de ziua alegerilor.
 
-(1^1) În cazul alegerilor parlamentare anticipate, semnele electorale se stabilesc și se depun la Biroul Electoral Central de către fiecare partid politic, alianță politică, alianță electorală sau organizație a cetățenilor aparținând minorităților naționale care participă la alegeri în condițiile prezentei legi, până cel mai târziu cu 30 de zile înainte de data alegerilor.
+(1^1) Abrogat.
 
 (2) Semnele electorale trebuie să se deosebească clar de cele anterior înregistrate, fiind interzisă utilizarea acelorași simboluri grafice, oricare ar fi figura geometrică în care sunt încadrate. Partidele politice, organizațiile cetățenilor aparținând minorităților naționale și alianțele politice pot întrebuința, ca semn electoral, semnul permanent cu care s-au înregistrat juridic.
 

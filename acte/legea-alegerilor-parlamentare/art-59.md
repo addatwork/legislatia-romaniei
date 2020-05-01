@@ -6,11 +6,11 @@ cale: ["Titlul I", "Capitolul V"]
 
 # Articolul 59
 
-(1) Admiterea candidaturilor de către biroul electoral de circumscripție sau de către Biroul Electoral Central, după caz, se face, în termen de 5 zile de la data depunerii, prin decizie și poate fi contestată de către cetățenii cu drept de vot, partidele politice, alianțele politice, alianțele electorale și organizațiile cetățenilor aparținând minorităților naționale, în termen de cel mult 48 de ore de la data afișării deciziei de admitere.
+(1) Admiterea candidaturilor de către biroul electoral de circumscripție sau de către Biroul Electoral Central, după caz, se face, în termen de 48 de ore de la data depunerii, prin decizie, și poate fi contestată de către cetățenii cu drept de vot, partidele politice, alianțele politice, alianțele electorale și organizațiile cetățenilor aparținând minorităților naționale, în termen de cel mult 48 de ore de la data afișării deciziei de acceptare.
 
-(2) Respingerea candidaturilor de către biroul electoral de circumscripție sau de către Biroul Electoral Central, după caz, se face în termen de 5 zile de la data depunerii, prin decizie, și poate fi contestată de către candidat ori de către competitorii electorali care au propus candidatura respectivă, în termen de 48 de ore de la data afișării deciziei de respingere.
+(2) Respingerea candidaturilor de către biroul electoral de circumscripție sau de către Biroul Electoral Central, după caz, se face în termen de 48 de ore de la data depunerii, prin decizie, și poate fi contestată de către candidat ori de către competitorii electorali care au propus candidatura respectivă, în termen de 48 de ore de la data afișării deciziei de respingere.
 
-(2^1) În cazul alegerilor parlamentare anticipate, candidaturile sunt admise sau respinse, după caz, până cel mai târziu cu 25 de zile înaintea datei alegerilor.
+(2^1) Abrogat.
 
 (3) Biroul Electoral Central și birourile electorale de circumscripție întocmesc procese-verbale din care rezultă data și ora afișării deciziei de admitere sau, după caz, de respingere a candidaturii.
 

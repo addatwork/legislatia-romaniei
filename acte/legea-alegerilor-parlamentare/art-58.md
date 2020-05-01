@@ -6,9 +6,9 @@ cale: ["Titlul I", "Capitolul V"]
 
 # Articolul 58
 
-(1) Biroul electoral de circumscripție examinează respectarea condițiilor legale privind exercitarea dreptului de a fi ales, respectarea condițiilor de fond și de formă ale listei susținătorilor, înregistrând candidaturile care îndeplinesc aceste condiții sau respingând înregistrarea celor care nu îndeplinesc condițiile legale. Biroul electoral de circumscripție poate verifica realitatea mențiunilor înscrise în listele susținătorilor, inclusiv prin sondaj, pe baza datelor înscrise în Registrul electoral, beneficiind și de sprijinul organelor de poliție.
+(1) Biroul electoral de circumscripție examinează respectarea condițiilor legale privind exercitarea dreptului de a fi ales, respectarea condițiilor de fond și de formă ale listei susținătorilor, înregistrând candidaturile care îndeplinesc aceste condiții sau respingând înregistrarea celor care nu îndeplinesc condițiile legale.
 
-(1^1) Autoritatea Electorală Permanentă comunică birourilor electorale de circumscripție și Biroului Electoral Central, la solicitarea acestora, informațiile pe care le deține referitoare la interdicțiile pe care candidații le au privind exercitarea dreptului de a fi ales.
+(1^1) Abrogat.
 
 (2) Exemplarele originale ale propunerilor de candidatură se păstrează la biroul electoral de circumscripție, iar celelalte două, certificate de biroul electoral de circumscripție prin semnătura președintelui acestuia, cu menționarea datei și orei, a numărului de înregistrare și prin aplicarea ștampilei, se restituie depunătorului. Unul dintre exemplarele restituite depunătorului se înregistrează de către acesta, în termen de 48 de ore de la restituire, la tribunalul în a cărui rază teritorială se află circumscripția electorală. Pentru circumscripția electorală pentru românii cu domiciliul sau reședința în afara țării înregistrarea se face la Tribunalul București.
 

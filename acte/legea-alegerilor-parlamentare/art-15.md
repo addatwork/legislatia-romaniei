@@ -6,25 +6,11 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 15
 
-(1) Birourile electorale ale secțiilor de votare sunt alcătuite dintr-un președinte, un locțiitor al acestuia, care sunt, de regulă, magistrați sau juriști, precum și din 8 membri.
+(1) Birourile electorale ale secțiilor de votare sunt alcătuite dintr-un președinte, un locțiitor al acestuia, care sunt, de regulă, magistrați sau juriști, precum și din 7 membri. Birourile electorale ale secțiilor de votare nu pot funcționa cu mai puțin de 5 membri.
 
-(2) Președintele biroului electoral al secției de votare și locțiitorul acestuia sunt desemnați de către Autoritatea Electorală Permanentă, în ședință publică, anunțată cu 48 de ore înainte, prin tragere la sorți computerizată, organizată cu respectarea următoarelor condiții:
+(2) Președintele biroului electoral al secției de votare și locțiitorul acestuia sunt desemnați de către Autoritatea Electorală Permanentă, în ședință publică, anunțată cu 48 de ore înainte, prin tragere la sorți computerizată, organizată la nivel județean sau al municipiului București cu 15 zile înaintea datei alegerilor, pe funcții, dintre persoanele înscrise în corpul experților electorali, cu domiciliul sau reședința în județul respectiv, pe baza criteriului apropierii domiciliului sau reședinței de sediul secției de votare, precum și pe baza criteriului studiilor absolvite. Au prioritate absolvenții de studii universitare de licență în domeniul științelor juridice și apoi absolvenții de studii universitare de licență.
 
-a) tragerea la sorți este organizată la nivelul fiecărui județ și la nivelul municipiului București;
-
-b) tragerea la sorți se face pe funcții;
-
-c) tragerea la sorți se face pe localități, în ordinea alfabetică a acestora;
-
-d) tragerea la sorți se face pe secții de votare, în ordinea numerotării acestora;
-
-e) tragerea la sorți se face pe baza criteriului experienței anterioare ca președinte al biroului electoral al secției de votare sau locțiitor al acestuia;
-
-f) tragerea la sorți se face pe baza criteriului studiilor absolvite, în următoarea ordine: absolvenții de studii universitare de licență în domeniul științelor juridice, apoi absolvenții de studii universitare de licență și apoi absolvenții învățământului general obligatoriu;
-
-g) tragerea la sorți se face pe baza opțiunii privind localitatea înscrisă în cerere, acordându-se prioritate experților electorali care au domiciliul în localitatea respectivă și apoi experților electorali care au reședința în localitatea respectivă.
-
-(3) În cazul vacanței funcției de președinte al biroului electoral al secției de votare, aceasta este preluată, de drept, de către locțiitor. Persoana care va înlocui locțiitorul este desemnată de Autoritatea Electorală Permanentă, cu aplicarea corespunzătoare a alin. (2).
+(3) În cazuri de forță majoră, înlocuirea președinților birourilor electorale ale secțiilor de votare sau a locțiitorilor acestora se realizează de Autoritatea Electorală Permanentă, prin tragere la sorți computerizată, dintre persoanele înscrise în corpul experților electorali, cu domiciliul sau reședința în județul respectiv, cu aplicarea corespunzătoare a alin. (2).
 
 (4) Rezultatul tragerii la sorți se consemnează în procese-verbale semnate de reprezentanții Autorității Electorale Permanente și președinții birourilor electorale de circumscripție, care se aduc la cunoștință publică prin afișare pe site-ul Autorității Electorale Permanente, respectiv la sediile birourilor electorale de circumscripție și pe site-urile acestora, cu aplicarea corespunzătoare a art. 16 alin. (14).
 

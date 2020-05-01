@@ -10,25 +10,27 @@ cale: ["Titlul I", "Capitolul X"]
 
 (2) Procesul-verbal cuprinde:
 
-a) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale existente în secția de votare, cu respectarea formulei: pct. a = pct. a1 + pct. a2 + pct. a3; a1) numărul total al alegătorilor care s-au prezentat la urne, înscriși în lista electorală permanentă; a2) numărul total al alegătorilor care s-au prezentat la urne, înscriși în lista electorală suplimentară; a3) numărul total al alegătorilor care au votat prin intermediul urnei speciale;
+a) numărul total al alegătorilor prevăzut în listele electorale existente în secția de votare, cu respectarea formulei: pct. a = pct. a1 + pct. a2 + pct. a3; a1) numărul total al alegătorilor potrivit listei electorale permanente, cu respectarea formulei: pct. a1 ≥ pct. b1; a2) numărul total al alegătorilor potrivit listei electorale suplimentare, cu respectarea formulei: pct. a2 ≥ pct. b2; a3) numărul total al alegătorilor potrivit extrasului de pe listele electorale permanente și suplimentare, cu respectarea formulei: pct. a3 ≥ pct. b3;
 
-b) numărul buletinelor de vot primite, cu respectarea formulei: pct. b ≥ pct. c + pct. d + pct. e;
+b) numărul total al alegătorilor care s-au prezentat la urne, înscriși în listele electorale existente în secția de votare, cu respectarea formulei: pct. b = pct. b1 + pct. b2 + pct. b3; b1) numărul total al alegătorilor care s-au prezentat la urne, înscriși în lista electorală permanentă; b2) numărul total al alegătorilor care s-au prezentat la urne, înscriși în lista electorală suplimentară; b3) numărul total al alegătorilor care au votat prin intermediul urnei speciale;
 
-c) numărul buletinelor de vot neîntrebuințate și anulate;
+c) numărul buletinelor de vot primite, cu respectarea formulei: pct. c ≥ pct. d + pct. e + pct. f + pct. g;
 
-d) numărul total al voturilor valabil exprimate, cu respectarea formulei: pct. d ≤ [pct. a - (pct. e + pct. f)]; pct. d = suma voturilor valabil exprimate la pct. g;
+d) numărul buletinelor de vot neîntrebuințate și anulate;
 
-e) numărul voturilor nule;
+e) numărul total al voturilor valabil exprimate, cu respectarea formulei: pct. e ≤ [pct. b - (pct. f + pct. g)]; pct. e = suma voturilor valabil exprimate la pct. h;
 
-f) numărul voturilor albe;
+f) numărul voturilor nule;
 
-g) numărul voturilor valabil exprimate obținute de fiecare competitor electoral;
+g) numărul voturilor albe;
 
-h) numărul voturilor contestate;
+h) numărul voturilor valabil exprimate obținute de fiecare competitor electoral;
 
-i) expunerea pe scurt a întâmpinărilor, contestațiilor și a modului de soluționare a lor, precum și a contestațiilor înaintate biroului electoral de circumscripție;
+i) numărul voturilor contestate;
 
-j) starea sigiliilor de pe urne la încheierea votării.
+j) expunerea pe scurt a întâmpinărilor, contestațiilor și a modului de soluționare a lor, precum și a contestațiilor înaintate biroului electoral de circumscripție;
+
+k) starea sigiliilor de pe urne la încheierea votării.
 
 (3) Procesele-verbale se semnează de președinte, de locțiitorul acestuia, precum și de membrii biroului electoral al secției de votare și vor purta ștampila de control a acesteia.
 

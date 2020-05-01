@@ -52,4 +52,4 @@ Denumirea, numerotarea și numărul de mandate aferent circumscripțiilor electo
 | Circumscripția electorală nr. 40 | județul Vâlcea | 2 | 6 |
 | Circumscripția electorală nr. 41 | județul Vrancea | 2 | 5 |
 | Circumscripția electorală nr. 42 | municipiul București | 13 | 29 |
-| Circumscripția electorală nr. 43 | Circumscripția electorală pentru cetățenii români cu domiciliul sau reședința în afara țării | 4 | 8 |
+| Circumscripția electorală nr. 43 | Circumscripția electorală pentru cetățenii români cu domiciliul în afara țării | 2 | 4 |
