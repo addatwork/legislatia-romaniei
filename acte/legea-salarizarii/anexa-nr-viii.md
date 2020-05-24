@@ -143,7 +143,7 @@ NOTĂ:
 
 2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
 
-3. Funcționarii publici din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale și Administrației Publice, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerului Educației Naționale, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, funcționarii publici din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului, Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și funcționarii publici parlamentari din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 1 și 2, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+3. Funcționarii publici din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Protecției Sociale, Ministerului Mediului, Apelor și Pădurilor, Ministerului Lucrărilor Publice, Dezvoltării și Administrației, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerului Educației și Cercetării, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, funcționarii publici din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului și Ministerului Justiției, precum și funcționarii publici parlamentari din serviciile Parlamentului, cu excepția celor prevăzuți la pct. 1 și 2, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
@@ -224,7 +224,7 @@ NOTĂ:
 
 1. În compartimentul Inspecție și Pază Ecologică al Administrației Rezervației Biosferei Delta Dunării va fi utilizată funcția de inspector ecolog în locul funcției de consilier, pentru cei cu studii superioare, respectiv funcția de agent ecolog în locul funcției de referent, pentru cei cu studii medii, fiind salarizați în mod corespunzător la nivelul funcției înlocuite.
 
-2. Funcționarii publici din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Ministerului Sănătății, Ministerului Educației Naționale și Ministerului Muncii și Justiției Sociale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+2. Funcționarii publici din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Apelor și Pădurilor, Ministerului Sănătății, Ministerului Educației și Cercetării și Ministerului Muncii și Protecției Sociale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 3. Majorarea prevăzută la pct. 2, precum și majorările prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
@@ -383,7 +383,7 @@ NOTĂ: Salariile de bază prevăzute la lit. b) sunt pentru gradația 0. Salarii
 
 2. Funcții specifice unor ministere
 
-2.1. Ministerul pentru Mediul de Afaceri, Comerț și Antreprenoriat Salarii de bază pentru personalul care îndeplinește funcții specifice comerțului exterior și cooperării economice
+2.1. Ministerul Economiei, Energiei și Mediului de Afaceri Salarii de bază pentru personalul care îndeplinește funcții specifice comerțului exterior și cooperării economice
 
 a) Funcții de conducere
 
@@ -454,7 +454,7 @@ NOTĂ: Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gra
 
 NOTĂ: Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
-2.4. Ministerul Dezvoltării Regionale, Administrației Publice și Fondurilor Europene Funcții specifice Agenției Naționale de Cadastru și Publicitate Imobiliară
+2.4. Ministerul Lucrărilor Publice, Dezvoltării și Administrației și Fondurilor Europene Funcții specifice Agenției Naționale de Cadastru și Publicitate Imobiliară
 
 a) Funcții de conducere
 
@@ -611,7 +611,7 @@ NOTĂ:
 
 2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
 
-3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Justiției Sociale, Ministerului Mediului, Ministerului Dezvoltării Regionale și Administrației Publice, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerul Educației Naționale, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului, Ministerului Apelor și Pădurilor și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celui prevăzut la pct. 1 și 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Protecției Sociale, Ministerului Mediului, Apelor și Pădurilor, Ministerului Lucrărilor Publice, Dezvoltării și Administrației, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerul Educației și Cercetării, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celui prevăzut la pct. 1 și 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
 
@@ -911,13 +911,13 @@ b) Funcții de execuție pe grade și trepte profesionale
 |  | II | M | 3750 | 1,50 |
 |  | debutant | M | 3610 | 1.44 |
 
-*) Instituția prefectului, serviciile publice deconcentrate ale ministerelor și ale celorlalte organe ale administrației publice centrale din unitățile administrativ-teritoriale, instituțiile cu atribuții în domeniul administrării, gestionării, expertizării și restaurării monumentelor istorice din subordinea Ministerului Culturii și Identității Naționale, structurile teritoriale ale Academiei Române.
+*) Instituția prefectului, serviciile publice deconcentrate ale ministerelor și ale celorlalte organe ale administrației publice centrale din unitățile administrativ-teritoriale, instituțiile cu atribuții în domeniul administrării, gestionării, expertizării și restaurării monumentelor istorice din subordinea Ministerului Culturii, structurile teritoriale ale Academiei Române.
 
 NOTĂ:
 
 1. Salariile de bază prevăzute la lit. b) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
-2. Personalul contractual din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Ministerului Muncii și Justiției Sociale, Ministerului Sănătății și Ministerului Educației Naționale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+2. Personalul contractual din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Apelor și Pădurilor, Ministerului Muncii și Protecției Sociale, Ministerului Sănătății și Ministerului Educației și Cercetării beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 IV. Nomenclatorul și ierarhia funcțiilor din administrația publică locală Salarii de bază pentru funcții de specialitate
 
@@ -1494,7 +1494,7 @@ Salarii de bază pentru funcții de specialitate
 
 NOTĂ:
 
-1. Pentru lucrările agricole, horticole și zootehnice, prezidiul Academiei de Științe Agricole și Silvice „Gheorghe Ionescu-Șișești“ stabilește tarifele de lucru pentru munca organizată în acord, cu avizul Ministerului Muncii și Justiției Sociale.
+1. Pentru lucrările agricole, horticole și zootehnice, prezidiul Academiei de Științe Agricole și Silvice „Gheorghe Ionescu-Șișești“ stabilește tarifele de lucru pentru munca organizată în acord, cu avizul Ministerului Muncii și Protecției Sociale.
 
 2. Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 

@@ -359,7 +359,7 @@ Persoanele numite în funcții de conducere în centrala Ministerului Afacerilor
 
 Articolul 5
 
-Celelalte categorii de personal angajate în Ministerul Afacerilor Externe, Ministerul pentru Românii de Pretutindeni și instituțiile subordonate acestuia, personalul încadrat pe funcții specifice Ministerului Afacerilor Externe, din cadrul Institutului Diplomatic Român, precum și personalul încadrat pe funcții și grade diplomatice din administrația centrală a Ministerului Economiei beneficiază de toate drepturile bănești și obligațiile prevăzute pentru membrii Corpului diplomatic și consular al României.
+Celelalte categorii de personal angajate în Ministerul Afacerilor Externe, Departamentul pentru Românii de Pretutindeni, Departamentul pentru relația cu Republica Moldova și instituțiile subordonate acestora, personalul încadrat pe funcții specifice Ministerului Afacerilor Externe, din cadrul Institutului Diplomatic Român, precum și personalul încadrat pe funcții și grade diplomatice din administrația centrală a Ministerului Economiei, Energiei și Mediului de Afaceri beneficiază de toate drepturile bănești și obligațiile prevăzute pentru membrii Corpului diplomatic și consular al României.
 
 Capitolul VII - INSTITUTUL CULTURAL ROMÂN
 

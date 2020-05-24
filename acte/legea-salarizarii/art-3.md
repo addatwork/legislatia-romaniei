@@ -8,7 +8,7 @@ cale: ["Capitolul I", "Secțiunea 1"]
 
 (1) Gestionarea sistemului de salarizare a personalului din instituțiile și autoritățile publice se asigură de fiecare ordonator de credite.
 
-(2) Gestionarea sistemului de salarizare a personalului din instituțiile de învățământ preuniversitar și universitar de stat se asigură de Ministerul Educației Naționale.
+(2) Gestionarea sistemului de salarizare a personalului din instituțiile de învățământ preuniversitar și universitar de stat se asigură de Ministerul Educației și Cercetării.
 
 (3) Gestionarea sistemului de salarizare a personalului din unitățile sanitare publice, din rețeaua Ministerului Sănătății și a autorităților administrației publice locale se asigură de ordonatorii principali de credite și de Ministerul Sănătății.
 

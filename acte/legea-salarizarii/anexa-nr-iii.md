@@ -417,7 +417,7 @@ b) pentru condiții grele de muncă, un spor de până la 15% din salariul de ba
 
 Articolul 2
 
-Persoanele încadrate în unitățile de cultură, care au rezultate valoroase în activitatea artistică, pot ocupa în condițiile legii, în mod cu totul excepțional, în baza regulamentului elaborat de Ministerul Culturii și Identității Naționale și cu aprobarea nominală a ministrului culturii și identității naționale, funcții de specialitate vacante, fără a avea studiile necesare postului.
+Persoanele încadrate în unitățile de cultură, care au rezultate valoroase în activitatea artistică, pot ocupa în condițiile legii, în mod cu totul excepțional, în baza regulamentului elaborat de Ministerul Culturii și cu aprobarea nominală a ministrului culturii, funcții de specialitate vacante, fără a avea studiile necesare postului.
 
 Articolul 3
 

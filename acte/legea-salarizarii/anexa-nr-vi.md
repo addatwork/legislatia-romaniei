@@ -249,7 +249,7 @@ c) pentru activitățile care solicită o încordare psihică foarte ridicată, 
 
 Articolul 13
 
-(1) Dispozițiile legale prin care sunt stabilite sporuri, indemnizații și alte drepturi de natură salarială pentru personalul din alte domenii de activitate din sectorul bugetar se aplică și personalului militar, polițiștilor, funcționarilor publici cu statut special din sistemul administrației penitenciare și personalului civil care se află în situații similare, indiferent de tipul unității în care își desfășoară activitatea, cu avizul Ministerului Muncii și Justiției Sociale.
+(1) Dispozițiile legale prin care sunt stabilite sporuri, indemnizații și alte drepturi de natură salarială pentru personalul din alte domenii de activitate din sectorul bugetar se aplică și personalului militar, polițiștilor, funcționarilor publici cu statut special din sistemul administrației penitenciare și personalului civil care se află în situații similare, indiferent de tipul unității în care își desfășoară activitatea, cu avizul Ministerului Muncii și Protecției Sociale.
 
 (2) Normele de aplicare se stabilesc prin ordin al ordonatorului principal de credite.
 
@@ -776,7 +776,7 @@ b) solda de grad/salariul gradului profesional deținut.
 
 (4) În situația în care drepturile salariale lunare prevăzute la alin. (1) sunt mai mici decât cele ce li s-ar cuveni ca militari, polițiști sau funcționari publici cu statut special din sistemul administrației penitenciare încadrați în instituțiile publice de apărare, ordine publică și securitate națională, din care provin, pe funcții stabilite potrivit alin. (5), cei în cauză pot opta pentru soldele lunare, respectiv salariile lunare, corespunzătoare acestor funcții. În acest caz, diferența până la nivelul soldelor lunare, respectiv salariilor lunare cuvenite în calitate de personal militar, polițist sau funcționar public cu statut special din sistemul administrației penitenciare se acordă de către instituțiile publice de apărare, ordine publică și securitate națională de unde personalul a fost detașat.
 
-(5) Pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin se prevăd funcții în statele de organizare „Anexa M“, în condițiile reglementărilor în vigoare. Pentru alte cazuri în care personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare sunt detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin, asimilarea funcțiilor îndeplinite, precum și a soldelor de funcție/salariilor de funcție se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Justiției Sociale.
+(5) Pentru personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin se prevăd funcții în statele de organizare „Anexa M“, în condițiile reglementărilor în vigoare. Pentru alte cazuri în care personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare sunt detașați în afara instituțiilor publice de apărare, ordine publică și securitate națională din care provin, asimilarea funcțiilor îndeplinite, precum și a soldelor de funcție/salariilor de funcție se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Protecției Sociale.
 
 (5^1) Pensia și alte drepturi specifice se stabilesc, potrivit legii, în raport cu solda lunară/salariul lunar, cuvenită/cuvenit în calitate de personal militar, polițist sau funcționar public cu statut special din sistemul administrației penitenciare, corespunzătoare funcțiilor stabilite potrivit alin. (5).
 
@@ -914,7 +914,7 @@ j) funcția de agent pază, agent însoțire II-I, cu funcția de muncitor calif
 
 Articolul 78
 
-Alte funcții specifice pentru personalul contractual din instituțiile publice de apărare, ordine publică și securitate națională se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Justiției Sociale.
+Alte funcții specifice pentru personalul contractual din instituțiile publice de apărare, ordine publică și securitate națională se stabilesc prin ordin al ordonatorului principal de credite, cu avizul Ministerului Muncii și Protecției Sociale.
 
 Secțiunea a 11-a - Alte dispoziții
 

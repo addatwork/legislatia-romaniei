@@ -82,7 +82,7 @@ Pentru personalul de execuție, nivelul individual al salariilor de bază se sta
 
 Articolul 8
 
-Echivalarea funcțiilor specifice utilizate în prezentul capitol cu funcțiile prevăzute în anexele la prezenta lege se face de către Ministerul Muncii și Justiției Sociale, la solicitarea ordonatorului principal de credite.
+Echivalarea funcțiilor specifice utilizate în prezentul capitol cu funcțiile prevăzute în anexele la prezenta lege se face de către Ministerul Muncii și Protecției Sociale, la solicitarea ordonatorului principal de credite.
 
 Capitolul II - Sporuri și alte drepturi
 

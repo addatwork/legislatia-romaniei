@@ -326,7 +326,7 @@ Pentru funcțiile didactice auxiliare la care gradul/treapta profesională nu ma
 
 Articolul 2
 
-Ministerul Educației Naționale, cu consultarea instituțiilor, unităților de învățământ și a partenerilor sociali, va stabili gradul funcțiilor de conducere din învățământul preuniversitar și alte instituții/unități din subordinea acestuia, prin ordin al ministrului, emis în termen de 60 de zile de la data intrării în vigoare a prezentei legi, în funcție de următoarele criterii: număr de personal, elevi și categorii de unități.
+Ministerul Educației și Cercetării, cu consultarea instituțiilor, unităților de învățământ și a partenerilor sociali, va stabili gradul funcțiilor de conducere din învățământul preuniversitar și alte instituții/unități din subordinea acestuia, prin ordin al ministrului, emis în termen de 60 de zile de la data intrării în vigoare a prezentei legi, în funcție de următoarele criterii: număr de personal, elevi și categorii de unități.
 
 Articolul 3
 
@@ -340,13 +340,13 @@ Articolul 5
 
 (1) Personalul didactic din învățământ, inclusiv personalul didactic auxiliar din bibliotecile centrale universitare, beneficiază de gradație de merit, acordată prin concurs. Această gradație se acordă pentru 16% din posturile didactice existente la nivelul inspectoratului școlar, bibliotecilor centrale universitare, respectiv al instituției de nivel superior și reprezintă o creștere cu 25% a salariului de bază deținut. Gradația de merit se atribuie pe o perioadă de 5 ani.
 
-(2) Metodologia și criteriile de acordare a gradației de merit se elaborează de către Ministerul Educației Naționale pentru personalul didactic din învățământul preuniversitar, pentru personalul didactic auxiliar din bibliotecile centrale universitare și de senatele universitare pentru instituțiile de învățământ superior.
+(2) Metodologia și criteriile de acordare a gradației de merit se elaborează de către Ministerul Educației și Cercetării pentru personalul didactic din învățământul preuniversitar, pentru personalul didactic auxiliar din bibliotecile centrale universitare și de senatele universitare pentru instituțiile de învățământ superior.
 
 (3) Pentru personalul didactic de predare din învățământul universitar, care nu beneficiază de gradația de merit prevăzută la alin. (1), se acordă, prin concurs, un spor de performanță academică. Acest spor se acordă pentru un număr de până la 15% din posturile didactice de predare existente la nivelul instituției de învățământ superior și reprezintă 10% din salariul de bază deținut. Sporul de performanță academică se atribuie pe o perioadă de un an. Numărul de beneficiari, metodologia și criteriile de acordare a sporului de performanță academică se elaborează de către senatele universitare și se va plăti exclusiv din venituri proprii.
 
 Articolul 6
 
-Personalul didactic desemnat să conducă și să realizeze practică pedagogică pentru pregătirea viitoarelor educatoare și a viitorilor învățători, institutori și profesori beneficiază de un spor de 10-25% din salariul de bază, în raport cu timpul efectiv lucrat și calculat în raport cu numărul elevilor sau al studenților practicanți, potrivit regulamentului de practică pedagogică aprobat de Ministerul Educației Naționale, dacă nu beneficiază de reducerea normei didactice cu 2 ore pe săptămână.
+Personalul didactic desemnat să conducă și să realizeze practică pedagogică pentru pregătirea viitoarelor educatoare și a viitorilor învățători, institutori și profesori beneficiază de un spor de 10-25% din salariul de bază, în raport cu timpul efectiv lucrat și calculat în raport cu numărul elevilor sau al studenților practicanți, potrivit regulamentului de practică pedagogică aprobat de Ministerul Educației și Cercetării, dacă nu beneficiază de reducerea normei didactice cu 2 ore pe săptămână.
 
 Articolul 7
 
@@ -382,7 +382,7 @@ Articolul 12
 
 (1) Personalul didactic de predare, de conducere, îndrumare și control, inclusiv cadrele didactice metodiste din unitățile de învățământ preuniversitar, poate fi salarizat și prin plata cu ora sau prin cumul, potrivit prevederilor Legii nr. 1/2011, cu modificările și completările ulterioare. Calculul pentru plata cu ora sau prin cumul se face la norma didactică prevăzută de Legea nr. 1/2011, cu modificările și completările ulterioare.
 
-(2) Modalitatea de aplicare a prevederilor alin. (1) se stabilește prin ordin al ministrului educației naționale.
+(2) Modalitatea de aplicare a prevederilor alin. (1) se stabilește prin ordin al ministrului educației și cercetării.
 
 Articolul 13
 
@@ -394,7 +394,7 @@ Articolul 13
 
 Articolul 14
 
-Pentru funcțiile didactice auxiliare, care nu se regăsesc în prezenta anexă, se vor utiliza salariile de bază din anexele la prezenta lege, corespunzător fiecărui domeniu de activitate din sistemul bugetar. Ministerul Educației Naționale, în colaborare cu Ministerul Muncii și Justiției Sociale, va emite, în termen de 30 de zile de la publicarea prezentei legi, un nou ordin privind reglementarea funcțiilor cu statut de personal didactic auxiliar, aplicându-li-se în mod corespunzător celelalte prevederi aplicabile personalului didactic.
+Pentru funcțiile didactice auxiliare, care nu se regăsesc în prezenta anexă, se vor utiliza salariile de bază din anexele la prezenta lege, corespunzător fiecărui domeniu de activitate din sistemul bugetar. Ministerul Educației și Cercetării, în colaborare cu Ministerul Muncii și Protecției Sociale, va emite, în termen de 30 de zile de la publicarea prezentei legi, un nou ordin privind reglementarea funcțiilor cu statut de personal didactic auxiliar, aplicându-li-se în mod corespunzător celelalte prevederi aplicabile personalului didactic.
 
 Articolul 15
 
@@ -489,7 +489,7 @@ C. Personalul din conducerea cultelor și a unităților de cult, altul decât c
 | --- | --- | --- | --- |
 | 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 54 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
 | 2 | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 41 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 795 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 3 | Secretar cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 825 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
 | 4 | Stareț, superioară, egumen | 466 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România
