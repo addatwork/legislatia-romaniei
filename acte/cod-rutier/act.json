@@ -1,21 +1,14 @@
 {
   "cod": "cod-rutier",
   "titlu": "Codul rutier (OUG nr. 195/2002)",
-  "in_vigoare_din": "2020-04-09",
+  "in_vigoare_din": "2020-05-27",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 670 din 3 august 2006",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 43/2020",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 287 din 6 aprilie 2020",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/224681"
-    },
-    {
-      "titlu": "Legea nr. 46/2020",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 287 din 6 aprilie 2020",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/224687"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 83/2020",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 448 din 27 mai 2020",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/226136"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/74028",
   "articole": 147,
   "anexe": 1,

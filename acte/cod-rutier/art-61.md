@@ -11,3 +11,5 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§9"]
 (2) Conducătorii autovehiculelor aparținând instituțiilor prevăzute la art. 32 alin. (2) lit. a) și b) pot încălca regimul legal de viteză sau alte reguli de circulație, cu excepția celor care reglementează trecerea la nivel cu calea ferată, atunci când se deplasează în acțiuni de intervenție sau în misiuni care au caracter de urgență.
 
 (3) Când pe drumul public circulația este dirijată de un polițist rutier, conducătorii autovehiculelor prevăzute la alin. (1) trebuie să respecte semnalele, indicațiile și dispozițiile acestuia.
+
+(4) În situația încălcării regimului legal de viteză sau a altor reguli de circulație, în condițiile alin. (2), confirmarea deplasării conducătorului autovehiculului în acțiunea de intervenție sau în misiunea care a avut caracter de urgență se face în scris de către instituțiile prevăzute la art. 32 alin. (2) lit. a) și b), în termen de cel mult 30 de zile, la solicitarea poliției rutiere.
