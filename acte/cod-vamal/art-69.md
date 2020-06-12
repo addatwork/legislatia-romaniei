@@ -6,6 +6,4 @@ cale: ["Titlul III", "Capitolul III"]
 
 # Articolul 69
 
-(1) Mărfurile sunt descărcate sau transbordate de pe mijlocul de transport numai cu permisiunea autorității vamale în locurile desemnate ori aprobate de aceasta.
-
-(2) În cazul unui pericol iminent care impune descărcarea totală sau parțială a mărfurilor, operațiunea se poate face fără acordul autorității vamale, care trebuie să fie informată imediat despre această situație.
+Abrogat.

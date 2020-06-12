@@ -6,8 +6,4 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 67
 
-Dispozițiile art. 66 nu înlătură aplicarea reglementărilor vamale privind:
-
-a) mărfurile transportate de călători;
-
-b) mărfurile plasate sub un regim vamal, fără a fi prezentate la vamă, în cazurile prevăzute de lege.
+Abrogat.

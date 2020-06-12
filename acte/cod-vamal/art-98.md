@@ -6,4 +6,4 @@ cale: ["Titlul IV", "Capitolul V"]
 
 # Articolul 98
 
-Când declarația vamală este întocmită în modalitățile prevăzute la art. 84 lit. b) și c), prevederile art. 85-97 se aplică în mod corespunzător.
+Abrogat.

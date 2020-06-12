@@ -6,6 +6,4 @@ cale: ["Titlul III", "Capitolul V"]
 
 # Articolul 74
 
-(1) Mărfurile pot fi depozitate temporar numai în locurile și în condițiile aprobate de autoritatea vamală.
-
-(2) Autoritatea vamală poate cere persoanei care deține mărfurile să constituie o garanție care să asigure plata drepturilor de import.
+Abrogat.
