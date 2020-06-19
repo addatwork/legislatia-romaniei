@@ -1,0 +1,17 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea 1"]
+---
+
+# Articolul 48
+
+Operațiunile aeriene civile se clasifică astfel:
+
+a) operațiuni de transport aerian comercial;
+
+b) operațiuni de aviație generală;
+
+c) zboruri școală;
+
+d) operațiuni de lucru aerian.

@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 31
+
+Facilitățile și serviciile asigurate pe un aerodrom civil deschis utilizării publice sunt accesibile, fără discriminare, tuturor aeronavelor. Administratorul unui aerodrom civil deschis utilizării publice are obligația să asigure publicarea în Publicația de Informare Aeronautică - AIP România a caracteristicilor tehnice ale aerodromului, împreună cu facilitățile și serviciile asigurate.

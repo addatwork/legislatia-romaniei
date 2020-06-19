@@ -1,0 +1,9 @@
+---
+articol: 94
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea a 7-a"]
+---
+
+# Articolul 94
+
+Acordurile de transfer de responsabilitate încheiate între state parte la Convenția de la Chicago, în baza articolului 83 bis al Convenției, se recunosc de către România.

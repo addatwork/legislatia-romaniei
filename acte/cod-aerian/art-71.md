@@ -1,0 +1,9 @@
+---
+articol: 71
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea 1"]
+---
+
+# Articolul 71
+
+Ministerul Apărării Naționale poate interzice temporar sau poate restricționa efectuarea zborurilor operaționale în spațiul aerian național de către aeronavele de stat despre care sunt deținute informații verificate sau confirmate că operarea ori întreținerea acestora nu corespunde standardelor minime de siguranță stabilite prin reglementări militare specifice.

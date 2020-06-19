@@ -1,0 +1,15 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 37
+
+(1) Personalul aeronautic civil cuprinde:
+
+a) personal aeronautic navigant;
+
+b) personal aeronautic nenavigant.
+
+(2) Drepturile și obligațiile personalului aeronautic civil se stabilesc prin reglementări specifice, în condițiile legii.

@@ -1,0 +1,11 @@
+---
+articol: 56
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 3-a"]
+---
+
+# Articolul 56
+
+(1) Operațiunile de lucru aerian sunt operațiunile aeriene comerciale specializate efectuate pentru construcții, agricultură, protecția mediului, fotografiere, supraveghere, observare și patrulare, publicitate, cercetare științifică, precum și în alte scopuri, de către operatori de aeronave civile care îndeplinesc cerințele prevăzute în reglementări naționale și/sau europene specifice.
+
+(2) Operațiunile de lucru aerian în spațiul aerian național pot fi efectuate și de către operatori de aeronave din alte state numai în condițiile stabilite prin reglementări specifice naționale sau, după caz, europene.

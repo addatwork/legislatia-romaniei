@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 3-a"]
+---
+
+# Articolul 58
+
+Regimul răspunderii operatorilor de aeronave care efectuează operațiuni de aviație generală, operațiuni de lucru aerian sau zboruri școală în spațiul aerian național este reglementat în conformitate cu prevederile dreptului comun, în măsura în care nu s-a stabilit altfel prin reglementări europene sau printr-un tratat internațional la care România este parte.

@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 10
+
+Spațiul aerian național poate fi integrat din punctul de vedere al furnizării serviciilor de navigație aeriană în unul sau mai multe blocuri funcționale de spațiu aerian stabilite prin tratate încheiate de România cu alte state, în baza reglementărilor europene specifice aplicabile.

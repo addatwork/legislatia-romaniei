@@ -1,0 +1,13 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 16
+
+(1) Orice activitate care nu intră în categoria activităților aeronautice civile, având drept efect ajungerea în spațiul aerian a diverselor corpuri materiale care pot constitui un pericol pentru siguranța zborurilor aeronavelor, poate fi efectuată numai în condițiile autorizării.
+
+(2) Activitățile prevăzute la alin. (1) și modul de autorizare a acestora se stabilesc prin reglementări specifice comune ale Ministerului Transporturilor, Infrastructurii și Comunicațiilor și Ministerului Apărării Naționale.
+
+(3) Ministerul Transporturilor, Infrastructurii și Comunicațiilor și Ministerul Apărării Naționale stabilesc prin ordin comun restricții privind utilizarea fasciculelor luminoase care pot afecta siguranța zborului.

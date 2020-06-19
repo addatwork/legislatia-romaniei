@@ -1,0 +1,9 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 2-a"]
+---
+
+# Articolul 51
+
+Transporturile aeriene comerciale efectuate prin curse regulate sunt transporturile aeriene executate după orare publicate și rute prestabilite, destinate să asigure legătura între două sau mai multe aeroporturi și în care capacitatea comercială disponibilă este pusă la dispoziție publicului contra cost.

@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 7
+
+Ministerul Apărării Naționale asigură, prin Autoritatea Aeronautică Militară Națională desemnată în condițiile legii, exercitarea atribuțiilor specifice prevăzute în prezentul cod aerian.

@@ -1,0 +1,11 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 2-a"]
+---
+
+# Articolul 52
+
+(1) Transporturile aeriene comerciale, altele decât cele prevăzute la art. 51, se efectuează prin curse neregulate.
+
+(2) Transporturile aeriene comerciale prin curse neregulate includ și zborurile care nu implică transportul pasagerilor între aerodromuri diferite, efectuate contra cost sau în schimbul altor compensații, cu unul sau mai mulți pasageri la bord.

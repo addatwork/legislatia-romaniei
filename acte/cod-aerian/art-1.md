@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 1
+
+Prevederile prezentului cod aerian se aplică activităților aeronautice civile și militare, precum și persoanelor fizice, juridice sau entităților fără personalitate juridică care desfășoară în spațiul aerian național și pe teritoriul României activități aeronautice sau alte activități care, prin natura lor, pot pune în pericol siguranța și securitatea aviației.

@@ -1,0 +1,9 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea a 5-a"]
+---
+
+# Articolul 89
+
+Orice persoană fizică sau juridică are obligația respectării restricțiilor impuse prin reglementările specifice referitoare la zonele supuse servituților aeronautice sau, după caz, la zonele de interes militar, precum și prin avizele prevăzute la art. 87 și 88.

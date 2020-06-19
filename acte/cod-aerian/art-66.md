@@ -1,0 +1,9 @@
+---
+articol: 66
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 66
+
+Ministerul Transporturilor, Infrastructurii și Comunicațiilor împreună cu autoritatea publică centrală pentru protecția mediului elaborează și actualizează planul național de acțiune pentru reducerea emisiilor de gaze cu efect de seră rezultate ca urmare a activităților specifice aviației civile, care se aprobă prin ordin comun al celor două autorități.

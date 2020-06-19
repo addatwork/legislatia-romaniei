@@ -1,0 +1,9 @@
+---
+articol: 98
+titlu: ""
+cale: ["Capitolul XI"]
+---
+
+# Articolul 98
+
+Administratorii aeroporturilor civile au obligația să asigure condițiile pentru implementarea și asigurarea funcționării sistemului de facilități la aeroporturile pe care le administrează.
