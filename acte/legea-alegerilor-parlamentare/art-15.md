@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 15
 
-(1) Birourile electorale ale secțiilor de votare sunt alcătuite dintr-un președinte, un locțiitor al acestuia, care sunt, de regulă, magistrați sau juriști, precum și din 7 membri. Birourile electorale ale secțiilor de votare nu pot funcționa cu mai puțin de 5 membri.
+(1) Birourile electorale ale secțiilor de votare sunt alcătuite dintr-un președinte, un locțiitor al acestuia, care sunt de regulă magistrați sau juriști, precum și din 7 membri. Birourile electorale ale secțiilor de votare nu pot funcționa cu mai puțin de 5 membri.
 
 (2) Președintele biroului electoral al secției de votare și locțiitorul acestuia sunt desemnați de către Autoritatea Electorală Permanentă, în ședință publică, anunțată cu 48 de ore înainte, prin tragere la sorți computerizată, organizată la nivel județean sau al municipiului București cu 15 zile înaintea datei alegerilor, pe funcții, dintre persoanele înscrise în corpul experților electorali, cu domiciliul sau reședința în județul respectiv, pe baza criteriului apropierii domiciliului sau reședinței de sediul secției de votare, precum și pe baza criteriului studiilor absolvite. Au prioritate absolvenții de studii universitare de licență în domeniul științelor juridice și apoi absolvenții de studii universitare de licență.
 
