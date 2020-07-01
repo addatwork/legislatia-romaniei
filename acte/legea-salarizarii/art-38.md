@@ -56,6 +56,10 @@ c) începând cu 1 septembrie 2020 de salariile de bază prevăzute de lege pent
 
 (4^2) Prevederile alin. (4^1) nu se aplică personalului asimilat din punctul de vedere al salarizării cu personalul didactic încadrat în unitățile/instituțiile de învățământ preuniversitar și universitar de stat.
 
+(4^3) Prin excepție de la prevederile alin. (4), personalul din sistemul sanitar care ocupă funcțiile de farmacist, biolog, biochimist, chimist, fizician și psiholog, potrivit anexei nr. II, beneficiază, începând cu data de 1 iulie 2020, de salariile de bază prevăzute de lege pentru anul 2022.
+
+(4^4) Prin excepție de la prevederile alin. (4), personalul din sistemul sanitar care ocupă funcțiile de fiziokinetoterapeut, kinetoterapeut și profesor CFM, potrivit anexei nr. II, beneficiază, începând cu data de 1 iulie 2020, de salariile de bază prevăzute de lege pentru anul 2022.
+
 (5) Prin legea privind plafoanele unor indicatori specificați în cadrul fiscal-bugetar se pot stabili anual alte majorări salariale decât cele prevăzute de prezentul articol.
 
 (6) În situația în care, începând cu 1 ianuarie 2018, salariile de bază, soldele de funcție/salariile de funcție, indemnizațiile de încadrare sunt mai mari decât cele stabilite potrivit prezentei legi pentru anul 2022 sau devin ulterior mai mari ca urmare a majorărilor salariale reglementate, se acordă cele stabilite pentru anul 2022.

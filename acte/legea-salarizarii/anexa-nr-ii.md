@@ -83,6 +83,12 @@ NOTĂ:
 
 4. Medicii în specialitatea anatomie patologică și medicină legală care ocupă funcții de conducere în comitetul director al unităților sanitare cu paturi beneficiază de majorarea cu 10% a salariului de bază avut.
 
+4^1. Salariul de bază pentru funcția de director general din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 10%.
+
+4^2. Salariul de bază pentru funcția de director general adjunct din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 7,5%.
+
+4^3. Salariul de bază pentru funcția de director centru național/șef centru din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 5%.
+
 5. Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
 1.4. Persoanele care exercită funcțiile nominalizate în următorul tabel, pe perioada cât exercită aceste funcții, beneficiază de majorarea salariului de bază avut, după cum urmează:
@@ -140,16 +146,16 @@ a.1. Unități clinice
 | 13 | Medic dentist rezident anul I | S | 5700 | 2,28 |
 | 14 | Medic | S | 6400 | 2,56 |
 | 15 | Medic dentist | S | 6400 | 2,56 |
-| 16 | Farmacist primar *1) | S | 5528 | 2,21 |
-| 17 | Farmacist specialist | S | 5315 | 2,13 |
-| 18 | Farmacist | S | 4475 | 1,79 |
-| 19 | Farmacist rezident anul III | S | 4388 | 1,76 |
-| 20 | Farmacist rezident anul II | S | 4345 | 1,74 |
-| 21 | Farmacist rezident anul I | S | 4302 | 1,72 |
-| 22 | Fiziokinetoterapeut, bioinginer medical; principal | S | 4819 | 1,93 |
-| 23 | Fiziokinetoterapeut, bioinginer medical; specialist | S | 4302 | 1,72 |
-| 24 | Fiziokinetoterapeut, bioinginer medical | S | 4087 | 1,63 |
-| 25 | Fiziokinetoterapeut, bioinginer medical; debutant | S | 3950 | 1,58 |
+| 16 | Farmacist primar*1) | S | 6855 | 2,74 |
+| 17 | Farmacist specialist | S | 6591 | 2,64 |
+| 18 | Farmacist | S | 5549 | 2,22 |
+| 19 | Farmacist rezident anul III | S | 5441 | 2,18 |
+| 20 | Farmacist rezident anul II | S | 5388 | 2,16 |
+| 21 | Farmacist rezident anul I | S | 5334 | 2,13 |
+| 22 | Fiziokinetoterapeut, bioinginer medical; principal | S | 5976 | 2,39 |
+| 23 | Fiziokinetoterapeut, bioinginer medical; specialist | S | 5248 | 2,10 |
+| 24 | Fiziokinetoterapeut, bioinginer medical | S | 4904 | 1,96 |
+| 25 | Fiziokinetoterapeut, bioinginer medical; debutant | S | 4543 | 1,82 |
 | 26 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokineto- terapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, asistent medical licențiat în nutriție și dietetică, moașă; principal | S | 4345 | 1,74 |
 | 27 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokineto- terapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, asistent medical licențiat în nutriție și dietetică, moașă; | S | 4173 | 1,67 |
 | 28 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokineto- terapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, asistent medical licențiat în nutriție și dietetică, moașă: debutant | S | 3950 | 1,58 |
@@ -189,9 +195,9 @@ a.2. Anatomia patologică și medicina legală
 | 4 | Medic rezident anul III | S | 6700 | 2,68 |
 | 5 | Medic rezident anul II | S | 6100 | 2,44 |
 | 6 | Medic rezident anul I | S | 5700 | 2,28 |
-| 7 | Farmacist primar *1) | S | 7186 | 2,87 |
-| 8 | Farmacist specialist | S | 6909 | 2,76 |
-| 9 | Farmacist | S | 5135 | 2,05 |
+| 7 | Farmacist primar*1) | S | 8911 | 3,56 |
+| 8 | Farmacist specialist | S | 8567 | 3,43 |
+| 9 | Farmacist | S | 6367 | 2,55 |
 | 10 | Asistent medical, tehnician de radiologie; principal | S | 5649 | 2,26 |
 | 11 | Asistent medical, tehnician de radiologie | S | 5425 | 2,17 |
 | 12 | Asistent medical, tehnician de radiologie; debutant | S | 5135 | 2,05 |
@@ -229,16 +235,16 @@ a.3. Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU,
 | 8 | Medic rezident anul I | S | 5700 | 2,28 |
 | 9 | Medic | S | 6509 | 2,60 |
 | 10 | Medic dentist | S | 6509 | 2,60 |
-| 11 | Farmacist primar *1) | S | 5898 | 2,36 |
-| 12 | Farmacist specialist | S | 5671 | 2,27 |
-| 13 | Farmacist rezident anul III | S | 4682 | 1,87 |
-| 14 | Farmacist rezident anul II | S | 4636 | 1,85 |
-| 15 | Farmacist rezident anul I | S | 4591 | 1,84 |
-| 16 | Farmacist | S | 4774 | 1,91 |
-| 17 | Fiziokinetoterapeut, bioinginer medical; principal | S | 5142 | 2,06 |
-| 18 | Fiziokinetoterapeut, bioinginer medical; specialist | S | 4591 | 1,84 |
-| 19 | Fiziokinetoterapeut, bioinginer medical | S | 4361 | 1,74 |
-| 20 | Fiziokinetoterapeut, bioinginer medical; debutant | S | 4215 | 1,69 |
+| 11 | Farmacist primar*1) | S | 7314 | 2,93 |
+| 12 | Farmacist specialist | S | 7032 | 2,81 |
+| 13 | Farmacist rezident anul III | S | 5806 | 2,32 |
+| 14 | Farmacist rezident anul II | S | 5749 | 2,30 |
+| 15 | Farmacist rezident anul I | S | 5693 | 2,28 |
+| 16 | Farmacist | S | 5920 | 2,37 |
+| 17 | Fiziokinetoterapeut, bioinginer medical; principal | S | 6376 | 2,55 |
+| 18 | Fiziokinetoterapeut, bioinginer medical; specialist | S | 5601 | 2,24 |
+| 19 | Fiziokinetoterapeut, bioinginer medical | S | 5233 | 2,09 |
+| 20 | Fiziokinetoterapeut, bioinginer medical; debutant | S | 4847 | 1,94 |
 | 21 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokinetoterapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, moașă; principal | S | 4636 | 1,85 |
 | 22 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokinetoterapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, moașă | S | 4453 | 1,78 |
 | 23 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokinetoterapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, moașă; debutant | S | 4215 | 1,69 |
@@ -275,13 +281,13 @@ a.4. Unități sanitare, cu excepția celor cuprinse în unități clinice, și 
 | 4 | Medic dentist specialist | S | 9702 | 3,88 |
 | 5 | Medic | S | 6272 | 2,51 |
 | 6 | Medic dentist | S | 6272 | 2,51 |
-| 7 | Farmacist primar *1) | S | 5251 | 2,10 |
-| 8 | Farmacist specialist | S | 5049 | 2,02 |
-| 9 | Farmacist | S | 4251 | 1,70 |
-| 10 | Fiziokinetoterapeut, bioinginer medical; principal | S | 4578 | 1,83 |
-| 11 | Fiziokinetoterapeut, bioinginer medical; specialist | S | 4200 | 1,68 |
-| 12 | Fiziokinetoterapeut, bioinginer medical | S | 4087 | 1,63 |
-| 13 | Fiziokinetoterapeut, bioinginer medical; debutant | S | 3950 | 1,58 |
+| 7 | Farmacist primar*1) | S | 6511 | 2,60 |
+| 8 | Farmacist specialist | S | 6261 | 2,50 |
+| 9 | Farmacist | S | 5271 | 2,11 |
+| 10 | Fiziokinetoterapeut, bioinginer medical; principal | S | 5677 | 2,27 |
+| 11 | Fiziokinetoterapeut, bioinginer medical; specialist | S | 5124 | 2,05 |
+| 12 | Fiziokinetoterapeut, bioinginer medical | S | 4904 | 1,96 |
+| 13 | Fiziokinetoterapeut, bioinginer medical; debutant | S | 4543 | 1,82 |
 | 14 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokinetoterapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, asistent medical licențiat în nutriție și dietetică, moașă; principal | S | 4128 | 1,65 |
 | 15 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokinetoterapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, asistent medical licențiat în nutriție și dietetică, moașă | S | 4020 | 1,61 |
 | 16 | Asistent medical, tehnician de radiologie și imagistică licențiat, asistent medical de laborator clinic licențiat, licențiat în balneofiziokinetoterapie și recuperare, tehnician dentar licențiat, asistent medical dentar licențiat, tehnician de farmacie licențiat, tehnician de audiologie și protezare auditivă licențiat, asistent medical de profilaxie dentară licențiat, asistent medical licențiat în nutriție și dietetică, moașă; debutant | S | 3950 | 1,58 |
@@ -317,70 +323,70 @@ b.1. Unități clinice
 | Nr. crt. | Funcția | Nivelul studiilor | Unități clinice |  |
 | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
-| 1 | Biolog, biochimist, chimist, fizician; principal, expert în fizică medicală | S | 4905 | 1,96 |
-| 2 | Biolog, biochimist, chimist, fizician; specialist, fizician medical | S | 4388 | 1,76 |
-| 3 | Biolog, biochimist, chimist, fizician | S | 4087 | 1,63 |
-| 4 | Biolog, biochimist, chimist, fizician; fizician medical, debutant | S | 3950 | 1,58 |
-| 5 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; principal | S | 4733 | 1,89 |
-| 6 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social | S | 4259 | 1,70 |
-| 7 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; debutant | S | 3950 | 1,58 |
+| 1 | Biolog, biochimist, chimist, fizician; principal, expert în fizică medicală | S | 6082 | 2,43 |
+| 2 | Biolog, biochimist, chimist, fizician; specialist, fizician medical | S | 5354 | 2,14 |
+| 3 | Biolog, biochimist, chimist, fizician | S | 4904 | 1,96 |
+| 4 | Biolog, biochimist, chimist, fizician; fizician medical, debutant | S | 4543 | 1,82 |
+| 5 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; principal | S | 5869 | 2,35 |
+| 6 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social | S | 5196 | 2,08 |
+| 7 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; debutant | S | 4543 | 1,82 |
 | 8 | Profesor CFM, biolog, chimist, asistent social; principal *5) | SSD | 4302 | 1,72 |
 | 9 | Profesor CFM, biolog, chimist, asistent social *5) | SSD | 3950 | 1,58 |
 | 10 | Profesor CFM, biolog, chimist, asistent social; debutant *5) | SSD | 3850 | 1,54 |
-| 11 | Psiholog principal | S | 4905 | 1,96 |
-| 12 | Psiholog specialist | S | 4388 | 1,76 |
-| 13 | Psiholog practicant | S | 4130 | 1,65 |
-| 14 | Psiholog stagiar | S | 3950 | 1,58 |
+| 11 | Psiholog principal | S | 6082 | 2,43 |
+| 12 | Psiholog specialist | S | 5354 | 2,14 |
+| 13 | Psiholog practicant | S | 4956 | 1,98 |
+| 14 | Psiholog stagiar | S | 4543 | 1,82 |
 
 b.2. Anatomia patologică și medicina legală
 
 | Nr. crt. | Funcția | Nivelul studiilor | Anatomia patologică și medicina legală |  |
 | --- | --- | --- | --- | --- |
-|  |  |  | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
-| 1 | Biolog, biochimist, chimist, fizician; principal, expert în fizică medicală | S | 6377 | 2,55 |
-| 2 | Biolog, biochimist, chimist, fizician; specialist, fizician medical | S | 5705 | 2,28 |
-| 3 | Biolog, biochimist, chimist, fizician | S | 5313 | 2,13 |
-| 4 | Biolog, biochimist, chimist, fizician; fizician medical, debutant | S | 5135 | 2,05 |
-| 5 | Psiholog principal | S | 6377 | 2,55 |
-| 6 | Psiholog specialist | S | 5705 | 2,28 |
-| 7 | Psiholog practicant | S | 5369 | 2,15 |
-| 8 | Psiholog stagiar | S | 5135 | 2,05 |
+|  |  |  | Salariul de bază - lei Gradația 0 Anul 2022 | Coeficient Anul 2022 |
+| 1 | Biolog, biochimist, chimist; principal Fizician, principal, expert în fizică medicală | S | 7908 | 3,16 |
+| 2 | Biolog, biochimist, chimist; specialist Fizician, specialist, fizician medical | S | 6960 | 2,78 |
+| 3 | Biolog, biochimist, chimist, fizician | S | 6376 | 2,55 |
+| 4 | Biolog, biochimist, chimist, fizician; fizician medical, debutant | S | 5905 | 2,36 |
+| 5 | Psiholog principal | S | 7908 | 3,16 |
+| 6 | Psiholog specialist | S | 6960 | 2,78 |
+| 7 | Psiholog practicant | S | 6443 | 2,58 |
+| 8 | Psiholog stagiar | S | 5905 | 2,36 |
 
 b.3. Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU, CPU, secții/compartimente cu paturi de ATI/TI, unitate de transport neonatală
 
 | Nr. crt. | Funcția | Nivelul studiilor | Servicii de ambulanță, compartimente de primire urgențe: UPU-SMURD, UPU, CPU, secții/compartimente cu paturi de ATI/TI, unitate de transport neonatală |  |
 | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
-| 1 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; principal | S | 5050 | 2,02 |
-| 2 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social | S | 4545 | 1,82 |
-| 3 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; debutant | S | 4215 | 1,69 |
+| 1 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; principal | S | 6262 | 2,50 |
+| 2 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social | S | 5545 | 2,22 |
+| 3 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; debutant | S | 4847 | 1,94 |
 | 4 | Profesor CFM, biolog, chimist, asistent social; principal *5) | SSD | 4591 | 1,84 |
 | 5 | Profesor CFM, biolog, chimist, asistent social *5) | SSD | 4215 | 1,69 |
 | 6 | Profesor CFM, biolog, chimist, asistent social; debutant *5) | SSD | 4108 | 1,64 |
-| 7 | Psiholog principal | S | 5234 | 2,09 |
-| 8 | Psiholog specialist | S | 4682 | 1,87 |
-| 9 | Psiholog practicant | S | 4407 | 1,76 |
-| 10 | Psiholog stagiar | S | 4215 | 1,69 |
+| 7 | Psiholog principal | S | 6490 | 2,60 |
+| 8 | Psiholog specialist | S | 5712 | 2,28 |
+| 9 | Psiholog practicant | S | 5288 | 2,12 |
+| 10 | Psiholog stagiar | S | 4847 | 1,94 |
 
 b.4. Unități sanitare, cu excepția celor cuprinse în unități clinice, și unități de asistență medico-socială
 
 | Nr. crt. | Funcția | Nivelul studiilor | Unități sanitare, cu excepția celor cuprinse în unități clinice, și unități de asistență medico-socială |  |
 | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază -lei- Gradația 0 Anul 2022 | Coeficient Anul 2022 |
-| 1 | Biolog, biochimist, chimist, fizician; principal, expert în fizică medicală | S | 4672 | 1,87 |
-| 2 | Biolog, biochimist, chimist, fizician; specialist, fizician medical | S | 4179 | 1,67 |
-| 3 | Biolog, biochimist, chimist, fizician | S | 4000 | 1,60 |
-| 4 | Biolog, biochimist, chimist, fizician; fizician medical, debutant | S | 3950 | 1,58 |
-| 5 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; principal | S | 4508 | 1,80 |
-| 6 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social | S | 4087 | 1,63 |
-| 7 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; debutant | S | 3950 | 1,58 |
+| 1 | Biolog, biochimist, chimist, fizician; principal, expert în fizică medicală | S | 5793 | 2,32 |
+| 2 | Biolog, biochimist, chimist, fizician; specialist, fizician medical | S | 5098 | 2,04 |
+| 3 | Biolog, biochimist, chimist, fizician | S | 4800 | 1,92 |
+| 4 | Biolog, biochimist, chimist, fizician; fizician medical, debutant | S | 4543 | 1,82 |
+| 5 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; principal | S | 5590 | 2,24 |
+| 6 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social | S | 4986 | 1,99 |
+| 7 | Logoped, sociolog, profesor CFM, kinetoterapeut, asistent social; debutant | S | 4543 | 1,82 |
 | 8 | Profesor CFM, biolog, chimist, asistent social; principal *5) | SSD | 4087 | 1,63 |
 | 9 | Profesor CFM, biolog, chimist, asistent social *5) | SSD | 3900 | 1,56 |
 | 10 | Profesor CFM, biolog, chimist, asistent social; debutant *5) | SSD | 3850 | 1,54 |
-| 11 | Psiholog principal | S | 4672 | 1,87 |
-| 12 | Psiholog specialist | S | 4179 | 1,67 |
-| 13 | Psiholog practicant | S | 4000 | 1,60 |
-| 14 | Psiholog stagiar | S | 3950 | 1,58 |
+| 11 | Psiholog principal | S | 5793 | 2,32 |
+| 12 | Psiholog specialist | S | 5098 | 2,04 |
+| 13 | Psiholog practicant | S | 4800 | 1,92 |
+| 14 | Psiholog stagiar | S | 4543 | 1,82 |
 
 c) Salarii de bază pentru personalul auxiliar sanitar
 

@@ -1,15 +1,22 @@
 {
   "cod": "legea-salarizarii",
   "titlu": "Legea salarizării bugetarilor (Legea-cadru nr. 153/2017)",
-  "in_vigoare_din": "2020-05-24",
+  "in_vigoare_din": "2020-07-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 492 din 28 iunie 2017",
-  "act_modificator": {
-    "titlu": "Legea nr. 64/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 428 din 21 mai 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225988"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/224234",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 64/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 428 din 21 mai 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225988"
+    },
+    {
+      "titlu": "Legea nr. 51/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 340 din 27 aprilie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225050"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225711",
   "articole": 45,
   "anexe": 9,
   "cuprins": [
