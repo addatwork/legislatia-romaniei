@@ -27,3 +27,5 @@ d) furnizori privați de medicamente și dispozitive medicale, tehnologii și di
 (5) Contractele de prestări de servicii/Convențiile civile încheiate în condițiile alin. (4) de către unitățile de specialitate stabilite la alin. (2) prevăd acțiuni multianuale, sunt de natură civilă și se încheie pentru toată perioada de implementare a programelor naționale de sănătate.
 
 (6) Sumele necesare pentru derularea contractelor prevăzute la alin. (3) și (4) sunt cuprinse în fondurile alocate programelor naționale de sănătate.
+
+> Alin. (2^1) este suspendat din 9 iulie 2020, odată cu întreaga Ordonanță de urgență a Guvernului nr. 25/2020: declarat neconstituțional prin Decizia Curții Constituționale nr. 229/2020 (Monitorul Oficial nr. 602 din 9 iulie 2020).
