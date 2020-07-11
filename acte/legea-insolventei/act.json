@@ -1,16 +1,16 @@
 {
   "cod": "legea-insolventei",
   "titlu": "Legea insolvenței (Legea nr. 85/2014)",
-  "in_vigoare_din": "2018-10-02",
+  "in_vigoare_din": "2020-07-11",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 466 din 25 iunie 2014",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 88/2018",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 840 din 2 octombrie 2018",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/205429"
+    "titlu": "Legea nr. 113/2020",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 600 din 8 iulie 2020",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/227684"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/205289",
-  "articole": 354,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/227270",
+  "articole": 356,
   "cuprins": [
     {
       "nivel": 0,
@@ -93,9 +93,49 @@
       "denumire": "Organele care aplică procedura. Participanții la procedură"
     },
     {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Instanțele judecătorești"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Judecătorul-sindic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§3",
+      "denumire": "Adunarea creditorilor. Comitetul creditorilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§4",
+      "denumire": "Administratorul special"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§5",
+      "denumire": "Administratorul judiciar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§6",
+      "denumire": "Lichidatorul judiciar"
+    },
+    {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
       "denumire": "Deschiderea procedurii și efectele acesteia"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Cererile introductive"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Deschiderea procedurii și efectele deschiderii procedurii"
     },
     {
       "nivel": 2,
@@ -108,14 +148,54 @@
       "denumire": "Situația unor acte juridice ale debitorului"
     },
     {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Aspecte generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Anularea actelor frauduloase"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§3",
+      "denumire": "Situația contractelor în derulare"
+    },
+    {
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
       "denumire": "Reorganizarea"
     },
     {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Planul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Perioada de reorganizare"
+    },
+    {
       "nivel": 2,
       "eticheta": "Secțiunea a 7-a",
       "denumire": "Falimentul și lichidarea activelor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Măsuri premergătoare lichidării"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Efectuarea lichidării"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§3",
+      "denumire": "Distribuirea sumelor realizate în urma lichidării"
     },
     {
       "nivel": 2,
@@ -191,6 +271,16 @@
       "nivel": 2,
       "eticheta": "Secțiunea 1",
       "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Falimentul"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Deschiderea procedurii falimentului. Efectele deschiderii procedurii"
     },
     {
       "nivel": 2,

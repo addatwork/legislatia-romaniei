@@ -78,6 +78,8 @@ d) compensarea, până la obținerea unei sume nete, a oricăror valori calculat
 
 e) lichidarea bunurilor și drepturilor din averea instituției de credit debitoare;
 
+12^1. convenție de plată - înțelegerea între debitor și creditor privind stingerea în una sau mai multe tranșe a obligațiilor la alte termene decât cele scadente conform prevederilor contractuale sau legale;
+
 13. coordonarea procedurală reprezintă setul de măsuri menite să coreleze procedurile de insolvență deschise împotriva membrilor unui grup de societăți, cu scopul de a asigura celeritatea și armonizarea procedurilor, precum și minimizarea costurilor;
 
 14. creanțe bugetare reprezintă creanțele constând în impozite, taxe, contribuții, amenzi și alte venituri bugetare, precum și accesoriile acestora. Își păstrează această natură și creanțele bugetare care nu sunt acoperite în totalitate de valoarea privilegiilor, ipotecilor sau a gajurilor deținute, pentru partea de creanță neacoperită;
@@ -152,7 +154,7 @@ c) retragerea autorizației de funcționare a instituției de credit, potrivit p
 
 a) incapacitatea vădită de plată a datoriilor exigibile cu disponibilitățile bănești;
 
-b) retragerea autorizației de funcționare a societății de asigurare/reasigurare, ca urmare a imposibilității restabilirii, în cadrul procedurii de redresare financiară, a respectării cerinței de capital de solvabilitate - în cazul societăților supravegheate conform părții I „Regimul de supraveghere Solvabilitate II“ din Legea nr. 237/2015 privind autorizarea și supravegherea activității de asigurare și reasigurare, cu modificările ulterioare, sau ca urmare a imposibilității restabilirii marjei de solvabilitate disponibile cel puțin la limita minimă a marjei de solvabilitate - în cazul societăților supravegheate conform părții a II-a „Regimul național de supraveghere“ din Legea nr. 237/2015, cu modificările ulterioare;
+b) retragerea autorizației de funcționare ca urmare a constatării nerespectării sau a imposibilității restabilirii nivelului fondurilor proprii eligibile să acopere SCR - cerința de capital de solvabilitate și/sau MCR - cerința de capital minim, conform Legii nr. 237/2015 privind autorizarea și supravegherea activității de asigurare și reasigurare, cu modificările și completările ulterioare, în cazul societăților supravegheate conform părții I «Regimul de supraveghere Solvabilitate II» din Legea nr. 237/2015, cu modificările și completările ulterioare, sau ca urmare a scăderii valorii marjei de solvabilitate disponibile sub jumătate din limita minimă prevăzută de reglementările legale în vigoare pentru fondul de siguranță, în cazul societăților supravegheate conform părții a II-a «Regimul național de supraveghere» din Legea nr. 237/2015, cu modificările și completările ulterioare;
 
 c) retragerea autorizației în cazul asigurătorului rezidual rezultat din procesul de rezoluție conform prevederilor art. 71 din Legea nr. 246/2015 privind redresarea și rezoluția asigurătorilor;
 
@@ -286,10 +288,12 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 
 71. testul creditorului privat reprezintă analiza comparativă a gradului de îndestulare a creanței bugetare prin raportare la un creditor privat diligent, în cadrul unei proceduri de prevenire a insolvenței sau reorganizare, comparativ cu o procedură de faliment. Analiza are la bază un raport de evaluare întocmit de un evaluator sau un alt specialist și se raportează inclusiv la durata unei proceduri de faliment comparativ cu programul de plăți propus. Nu constituie ajutor de stat situația în care testul creditorului privat atestă faptul că distribuțiile pe care le-ar primi creditorul bugetar în cazul unei proceduri de prevenire a insolvenței sau reorganizare sunt superioare celor pe care le-ar primi într-o procedură de faliment;
 
-72. valoarea-prag reprezintă cuantumul minim al creanței, pentru a putea fi introdusă cererea de deschidere a procedurii de insolvență. Valoarea-prag este de 40.000 lei atât pentru creditori, cât și pentru debitori, inclusiv pentru cererile formulate de lichidatorul numit în procedura de lichidare prevăzută de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, pentru creanțe de altă natură decât cele salariale, iar pentru salariați este de 6 salarii medii brute pe economie/ salariat. Când cererea de deschidere a procedurii de insolvență este introdusă de debitor, cuantumul creanțelor bugetare trebuie să fie mai mic de 50% din totalul declarat al creanțelor debitorului.
+72. valoarea-prag reprezintă cuantumul minim al creanței, pentru a putea fi introdusă cererea de deschidere a procedurii de insolvență. Valoarea-prag este de 50.000 lei atât pentru creditori, cât și pentru debitori, inclusiv pentru cererile formulate de lichidatorul numit în procedura de lichidare prevăzută de Legea societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, pentru creanțe de altă natură decât cele salariale, iar pentru salariați este de 6 salarii medii brute pe economie/salariat.
 
 73. fondul de comerț reprezintă ansamblul bunurilor mobile și imobile, corporale și necorporale - mărci, firme, embleme, brevete de invenții, vad comercial -, utilizate de un operator economic în vederea desfășurării activității sale;
 
 74. activitate de interes public reprezintă orice activitate de interes general, local sau național, care, pentru a răspunde nevoilor sociale, se desfășoară în mod regulat și continuu.
+
+75. instrumente de datorie - în sensul art. 161^1 pct. 8 și al art. 234 pct. 8, înseamnă obligațiuni și alte forme de datorii transferabile și instrumente care creează sau recunosc o datorie și care îndeplinesc toate condițiile de la art. 234^1.
 
 (2) În scopul aplicării prevederilor art. 196^1, art. 196^3 și ale art. 204-214, 216-230 și 232-241, termenii și sintagmele grup, entitate din grup, firmă de investiții, rezoluție, autoritate de rezoluție, instituție supusă rezoluției, condiții de declanșare a procedurii de rezoluție, acțiune de rezoluție, instrumente de rezoluție, competențe de rezoluție, instrument public de stabilizare financiară, instrumente de capital, destinatar, administrator special au înțelesul prevăzut de legislația privind redresarea și rezoluția instituțiilor de credit și a firmelor de investiții.

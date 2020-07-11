@@ -1,12 +1,12 @@
 ---
 articol: 57
 titlu: ""
-cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a", "§5"]
 ---
 
 # Articolul 57
 
-(1) Practicienii în insolvență interesați vor depune la dosar o ofertă de preluare a poziției de administrator judiciar în dosarul respectiv, la care vor anexa dovada calității de practician în insolvență și o copie de pe polița de asigurare profesională. În ofertă, practicianul în insolvență interesat va arăta și disponibilitatea de timp și de resurse umane, precum și experiența generală sau specifică necesare preluării dosarului și bunei administrări a cazului. În cazul în care nu sunt oferte depuse la dosar, judecătorul-sindic va desemna provizoriu, până la prima adunare a creditorilor, un practician în insolvență ales în mod aleatoriu din Tabloul Uniunii Naționale a Practicienilor în Insolvență din România.
+(1) Practicienii în insolvență interesați vor depune la dosar o ofertă de preluare a poziției de administrator judiciar în dosarul respectiv, la care vor anexa dovada calității de practician în insolvență și o copie de pe polița de asigurare profesională. În ofertă, practicianul în insolvență interesat va putea arăta și disponibilitatea de timp și de resurse umane, precum și experiența generală sau specifică necesare preluării dosarului și bunei administrări a cazului. În cazul în care debitorul, respectiv creditorul/creditorii nu au formulat propuneri și nu sunt oferte depuse la dosar, judecătorul-sindic va desemna provizoriu, până la prima adunare a creditorilor, un practician în insolvență ales în mod aleatoriu din Tabloul Uniunii Naționale a Practicienilor în Insolvență din România.
 
 (2) În cadrul primei ședințe a adunării creditorilor, creditorii care dețin mai mult de 50% din valoarea totală a creanțelor cu drept de vot pot decide desemnarea unui administrator judiciar, stabilindu-i și onorariul. În cazul în care onorariul se va achita din fondul constituit potrivit prevederilor art. 39 alin. (4), acesta va fi stabilit pe baza criteriilor prevăzute în Ordonanța de urgență a Guvernului nr. 86/2006, republicată, cu modificările și completările ulterioare. Creditorii pot decide să confirme administratorul judiciar sau lichidatorul judiciar desemnat provizoriu, stabilindu-i onorariul. În această din urmă situație nu va mai fi necesară confirmarea judecătorului-sindic. Prima ședință a adunării creditorilor va avea în mod obligatoriu pe ordinea de zi atât confirmarea/desemnarea administratorului judiciar/lichidatorului judiciar, cât și stabilirea onorariului acestuia.
 

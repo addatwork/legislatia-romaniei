@@ -1,7 +1,7 @@
 ---
 articol: 76
 titlu: ""
-cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a", "§2"]
 ---
 
 # Articolul 76
