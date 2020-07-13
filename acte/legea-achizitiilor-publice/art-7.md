@@ -6,7 +6,7 @@ cale: ["Capitolul I", "Secțiunea a 4-a", "§1"]
 
 # Articolul 7
 
-(1) Autoritatea contractantă are obligația publicării unui anunț de participare și/sau de atribuire în Jurnalul Oficial al Uniunii Europene la atribuirea contractelor de achiziție publică/acordurilor-cadru a căror valoare estimată, fără TVA, este egală sau mai mare decât următoarele praguri valorice:
+(1) Autoritatea contractantă are obligația publicării unui anunț de participare și/sau de atribuire în Jurnalul Oficial al Uniunii Europene în cazul achizițiilor a căror valoare estimată, fără TVA, este egală sau mai mare decât următoarele praguri valorice:
 
 a) 25.013.925 lei, pentru contractele de achiziție publică/ acordurile-cadru de lucrări;
 

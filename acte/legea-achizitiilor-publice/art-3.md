@@ -70,6 +70,8 @@ dd) lot - fiecare parte din obiectul contractului de achiziție publică, obiect
 
 ee) lucrări de geniu civil - lucrările de construcții prevăzute în cadrul claselor 45.21, 45.23, 45.24 și 45.25 din anexa nr. 1, cu excepția celor care au ca obiect construcția de clădiri;
 
+ee^1) mecanism informatic pentru proceduri simplificate - facilitate tehnică implementată în SEAP pentru derularea procedurilor simplificate;
+
 ff) mijloace electronice - echipamente electronice de procesare, inclusiv compresie digitală, și stocare a datelor emise, transmise și recepționate prin cablu, radio, mijloace optice sau prin alte mijloace electromagnetice;
 
 gg) ofertant - orice operator economic care a depus o ofertă în cadrul unei proceduri de atribuire;

@@ -26,8 +26,4 @@ h) procedura de atribuire aplicabilă în cazul serviciilor sociale și al altor
 
 i) procedura simplificată.
 
-(2) Procedura de atribuire aplicată în cazul serviciilor sociale și al altor servicii specifice menționată la alin. (1) lit. h) este:
-
-a) una din procedurile prevăzute la alin. (1) lit. a)-g) în cazul în care valoarea estimată este egală sau mai mare decât pragul valoric prevăzut la art. 7 alin. (1) lit. d);
-
-b) procedura proprie, în cazul în care valoarea estimată este mai mică decât pragul valoric prevăzut la art. 7 alin. (1) lit. d).
+(2) Abrogat.
