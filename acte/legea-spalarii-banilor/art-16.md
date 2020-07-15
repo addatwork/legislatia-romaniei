@@ -32,7 +32,7 @@ b) factori de risc privind produsele, serviciile, tranzacțiile sau canalele de 
 
 6. produse care, prin natura lor și modul de tranzacționare, sunt încadrate în urma evaluărilor sectoriale sau naționale în categoriile de risc scăzut de spălare a banilor sau de finanțare a terorismului;
 
-c) factori de risc geografic:
+c) factori de risc geografic - înregistrare, stabilire, reședință în:
 
 1. state membre;
 

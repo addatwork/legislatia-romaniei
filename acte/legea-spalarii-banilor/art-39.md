@@ -10,6 +10,12 @@ cale: ["Capitolul IX"]
 
 (2) Obiectul de activitate al Oficiului îl constituie primirea, analiza, prelucrarea și diseminarea informațiilor cu caracter financiar, supravegherea și controlul, conform legii, al entităților raportoare în scopul prevenirii și combaterii spălării banilor și a finanțării terorismului.
 
+(2^1) Oficiul efectuează analiza tranzacțiilor suspecte:
+
+a) la sesizarea oricăreia dintre persoanele prevăzute la art. 5;
+
+b) din oficiu, când ia cunoștință pe orice cale despre o tranzacție suspectă.
+
 (3) În îndeplinirea obiectului său de activitate, Oficiul:
 
 a) primește rapoartele prevăzute în prezenta lege, precum și alte informații de la entități raportoare, autorități și instituții publice în legătură cu spălarea banilor, infracțiuni generatoare de bunuri supuse spălării banilor și finanțarea terorismului;
@@ -18,9 +24,9 @@ b) colectează informațiile primite prin crearea de baze de date proprii;
 
 c) solicită entităților raportoare, autorităților sau instituțiilor publice sau private datele și informațiile necesare îndeplinirii atribuțiilor stabilite de lege, inclusiv informații clasificate;
 
-d) evaluează, procesează și analizează informațiile primite;
+d) evaluează, prelucrează și analizează în regim de confidențialitate informațiile primite;
 
-e) dispune, în condițiile legii, suspendarea tranzacțiilor aflate în legătură cu o activitate suspectă de spălare a banilor sau de finanțare a terorismului și poate dispune revocarea măsurii suspendării, în temeiul prevederilor prezentei legi;
+e) dispune, în condițiile legii, suspendarea tranzacțiilor și poate dispune revocarea măsurii suspendării, în temeiul prevederilor prezentei legi;
 
 f) diseminează rezultatele analizelor efectuate către autoritățile abilitate în condițiile prezentei legi;
 

@@ -8,7 +8,7 @@ cale: ["Capitolul VIII"]
 
 (1) Este interzisă folosirea în scop personal de către salariații entităților raportoare a informațiilor confidențiale primite în temeiul prezentei legi, atât în timpul activității, cât și după încetarea acesteia.
 
-(2) Entitățile raportoare, organele de conducere, de administrare și de control ale societății, directorii și angajații entităților acestora au obligația de a nu transmite, în afara condițiilor prevăzute de lege, informațiile deținute în legătură cu spălarea banilor și finanțarea terorismului și de a nu divulga clienților vizați și nici altor terți faptul că informațiile sunt în curs de transmitere, au fost sau vor fi transmise în conformitate cu art. 6 și art. 9 alin. (1) sau că este în curs sau ar putea fi efectuată o analiză privind spălarea banilor sau finanțarea terorismului.
+(2) Entitățile raportoare, organele de conducere, de administrare și de control ale entității raportoare, directorii și angajații acestora au obligația de a nu transmite, în afara condițiilor prevăzute de lege, informațiile deținute în legătură cu spălarea banilor și finanțarea terorismului și de a nu divulga clienților vizați sau terților faptul că informațiile sunt în curs de transmitere, au fost sau vor fi transmise în conformitate cu art. 6 sau că este în curs sau ar putea fi efectuată o analiză privind spălarea banilor sau finanțarea terorismului.
 
 (3) Săvârșirea următoarelor fapte în exercitarea atribuțiilor de serviciu nu constituie o încălcare a interdicției prevăzute la alin. (2):
 

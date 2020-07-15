@@ -16,7 +16,7 @@ cale: ["Capitolul IX"]
 
 (5) Personalul Oficiului răspunde disciplinar pentru abaterile de la îndatoririle de serviciu.
 
-(6) Personalul Oficiului trebuie să fie absolvenți ai unei instituții de învățământ superior cu specializare economică sau juridică ori absolvenți cu studii medii, după caz, cu vechimea prevăzută de lege. Pentru activitatea informatică se pot angaja în funcția de analist financiar absolvenți ai unei instituții de învățământ superior de profil informatic, iar pentru activitatea de relații internaționale se pot angaja în funcția de analist financiar absolvenți ai unei instituții de învățământ superior cu specializare în limbi străine, comunicare și relații publice sau administrație publică.
+(6) Personalul Oficiului trebuie să fie absolvenți ai unei instituții de învățământ superior cu specializare economică sau juridică ori absolvenți cu studii medii, după caz, cu vechimea prevăzută de lege. Pentru activitatea informatică se pot angaja și absolvenți ai instituțiilor de învățământ superior în specializarea matematică sau informatică, domeniul științelor inginerești (calculatoare și tehnologia informației, electronică și telecomunicații, inginerie electrică, ingineria sistemelor) sau domeniul științelor economice (cibernetică, statistică și informatică economică). Pentru activitatea în domeniul relațiilor internaționale se pot angaja și absolvenți ai instituțiilor de învățământ superior în domeniul limbilor străine/științelor administrative/comunicare, în funcție de necesități.
 
 (7) Vechimea în Oficiu este considerată vechime în specialitate.
 

@@ -27,3 +27,5 @@ e) să aibă experiență managerială de minimum 3 ani în funcții de conducer
 f) să nu fi fost sancționați disciplinar în ultimii 5 ani.
 
 (5) În caz de absență ori de indisponibilitate a președintelui, atribuțiile acestuia sunt preluate de către vicepreședinte pe durata absenței sau a indisponibilității.
+
+(6) Președintele Oficiului poate delega, prin ordin, în condițiile legii, atribuții și sarcini vicepreședintelui, precum și altor persoane din conducerea structurilor Oficiului, împuternicite în acest scop.

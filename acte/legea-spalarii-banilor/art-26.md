@@ -18,11 +18,13 @@ d) Oficiul, pentru toate entitățile raportoare care nu sunt supuse supravegher
 
 e) organismele de autoreglementare, pentru entitățile raportoare pe care le reprezintă și coordonează.
 
-(2) Autoritățile și organismele competente prevăzute la alin. (1) vor informa de îndată Oficiul, după caz:
+(1^1) Lista autorităților și organismelor prevăzute la alin. (1), inclusiv datele de contact ale acestora, precum și orice modificări privind aceste informații, care vor servi drept punct de contact pentru autoritățile similare din celelalte state membre și, după caz, pentru Autoritatea Europeană de Supraveghere, se comunică de către Oficiu Comisiei Europene.
+
+(2) Autoritățile și organismele competente prevăzute la alin. (1) lit. a), b), c) și e) vor informa de îndată Oficiul, după caz:
 
 a) atunci când, în exercitarea atribuțiilor specifice, descoperă fapte care ar putea avea legătură cu spălarea banilor sau cu finanțarea terorismului;
 
-b) cu privire la alte încălcări ale dispozițiilor prezentei legi cu impact semnificativ asupra expunerii la riscul de spălare a banilor și finanțare a terorismului, constatate conform atribuțiilor specifice.
+b) cu privire la alte încălcări ale dispozițiilor prezentei legi, constatate conform atribuțiilor specifice.
 
 (3) Oficiul poate efectua controale la persoane juridice și la entități fără personalitate juridică, altele decât cele aflate sub supravegherea autorităților prevăzute la alin. (1) lit. a), atunci când din datele deținute de Oficiu există suspiciuni de spălare a banilor sau de finanțare a terorismului cu privire la tranzacțiile efectuate de acestea.
 

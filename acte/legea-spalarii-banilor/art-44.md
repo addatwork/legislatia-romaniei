@@ -30,7 +30,7 @@ i) o interdicție temporară de a exercita funcții de conducere în entitățil
 
 (3) Pentru faptele prevăzute la alin. (1), autoritățile de supraveghere pot aplica suplimentar și măsuri sancționatoare specifice, potrivit competenței acestora.
 
-(4) În măsura în care nu se dispune altfel, contravențiilor prevăzute de prezenta lege le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, cu excepția art. 7, 12, 27 și 28.
+(4) În măsura în care nu se dispune altfel, contravențiilor prevăzute de prezenta lege le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, cu excepția art. 8, 13, 28 și 29.
 
 (5) Prin derogare de la prevederile art. 15-42 din Ordonanța Guvernului nr. 2/2001, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, în situația entităților supravegheate de Autoritatea de Supraveghere Financiară, constatarea contravențiilor, aplicarea sancțiunilor contravenționale și complementare, precum și contestarea acestora se efectuează potrivit legislației proprii.
 

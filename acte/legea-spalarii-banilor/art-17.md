@@ -18,9 +18,17 @@ d) în cazul persoanelor fizice sau juridice stabilite în țări terțe identif
 
 e) în cazurile prevăzute în reglementările sau instrucțiunile sectoriale emise de autoritățile competente în aplicarea prevederilor art. 1 alin. (4).
 
-(2) Entitățile raportoare au obligația să examineze contextul și scopul tuturor tranzacțiilor complexe și care au valori neobișnuit de mari sau al tuturor tipurilor neobișnuite de tranzacții care nu au un scop economic, comercial sau legal evident.
+(2) Entitățile raportoare au obligația să examineze contextul și scopul tuturor tranzacțiilor care îndeplinesc cel puțin una dintre următoarele condiții:
 
-(3) Circumstanțele și scopul unor asemenea tranzacții trebuie să fie examinate cât mai curând posibil de către entitățile raportoare, inclusiv pe baza unor documente suplimentare solicitate clientului pentru justificarea tranzacției. De asemenea, entitățile raportoare măresc gradul și natura monitorizării relației de afaceri în scopul de a stabili dacă respectivele tranzacții sau activități par suspecte. Constatările verificărilor efectuate trebuie să fie consemnate în scris și vor fi disponibile la solicitarea autorităților competente sau organismelor de autoreglementare.
+a) sunt tranzacții complexe;
+
+b) sunt tranzacții cu valori neobișnuit de mari;
+
+c) nu se încadrează în tiparul obișnuit;
+
+d) nu au un scop economic, comercial sau legal evident.
+
+(3) Entitățile raportoare au obligația să crească gradul și natura monitorizării relației de afaceri în scopul de a stabili dacă respectivele tranzacții sau activități sunt suspecte.
 
 (4) Oficiul va informa autoritățile de supraveghere și control competente cu privire la vulnerabilitățile sistemelor de prevenire și combatere a spălării banilor și a finanțării terorismului din alte țări și publică pe site-ul propriu lista țărilor care prezintă vulnerabilități în sistemele de prevenire și combatere a spălării banilor și a finanțării terorismului și care nu aplică sau aplică insuficient standardele internaționale în domeniu, în conformitate cu comunicările publice ale organismelor internaționale din domeniu.
 
@@ -28,7 +36,7 @@ e) în cazurile prevăzute în reglementările sau instrucțiunile sectoriale em
 
 (6) În baza dispozițiilor specifice reglementate de autoritățile de supraveghere și control, precum și organismele de autoreglementare, entitățile raportoare vor examina circumstanțele și scopul tranzacțiilor care implică persoane din țări care prezintă vulnerabilități în sistemele de prevenire și combatere a spălării banilor și a finanțării terorismului și care nu aplică sau aplică insuficient standardele internaționale în domeniu și vor pune la dispoziția autorităților cu atribuții de control sau organismelor de autoreglementare, la cererea acestora, constatările consemnate în scris.
 
-(7) În cazul relațiilor de corespondent cu instituții respondente din alte state membre și state terțe, instituțiile de credit și instituțiile financiare corespondente aplică, în plus față de măsurile standard de cunoaștere a clientelei, următoarele măsuri:
+(7) În cazul relațiilor transfrontaliere de corespondent cu instituții respondente din alte state membre și țări terțe, care implică executarea de operațiuni de plată pentru clienții instituției respondente, instituțiile de credit și instituțiile financiare corespondente aplică, în plus față de măsurile standard de cunoaștere a clientelei, următoarele măsuri, înainte de stabilirea unei relații de afaceri:
 
 a) obțin suficiente informații despre instituția respondentă pentru a înțelege pe deplin natura activității acesteia și pentru a determina, pe baza informațiilor disponibile în mod public, reputația acesteia, inclusiv dacă a făcut subiectul unei măsuri de supraveghere ori investigații de spălare a banilor sau de finanțare a terorismului;
 
@@ -80,17 +88,21 @@ e) activități în care se rulează mult numerar;
 
 f) situația în care structura acționariatului societății pare neobișnuit sau excesiv de complexă, având în vedere natura activității sale;
 
+g) clientul este un resortisant al unei țări terțe care solicită drepturi de ședere sau cetățenia română în schimbul transferurilor de capital, al achiziționării de proprietăți sau de obligațiuni de stat sau al investițiilor în entități corporative.
+
 2. factori de risc privind produsele, serviciile, tranzacțiile sau canalele de distribuție:
 
 a) servicii bancare personalizate;
 
 b) produse sau tranzacții care ar putea favoriza anonimatul;
 
-c) relații de afaceri sau tranzacții la distanță, fără anumite măsuri de protecție, cum ar fi semnătura electronică;
+c) relații de afaceri sau tranzacții la distanță, fără anumite măsuri de protecție, cum ar fi mijloacele de identificare electronică sau serviciile de încredere relevante definite în Regulamentul (UE) nr. 910/2014 sau orice alt proces de identificare sigur, la distanță sau electronic, reglementat, recunoscut, aprobat sau acceptat de către Autoritatea pentru Digitalizarea României;
 
 d) plăți primite de la terți necunoscuți sau neasociați;
 
 e) produse noi și practici comerciale noi, inclusiv mecanisme noi de distribuție și utilizarea unor tehnologii noi sau în curs de dezvoltare atât pentru produsele noi, cât și pentru produsele preexistente;
+
+f) tranzacții cu petrol, arme, metale prețioase, produse din tutun, obiecte de artă și alte obiecte de importanță arheologică, istorică sau culturală, obiecte de cult sau obiecte rare cu valoare științifică, precum și fildeșul și speciile protejate.
 
 3. factori de risc geografic:
 

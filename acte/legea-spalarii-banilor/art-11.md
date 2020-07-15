@@ -8,7 +8,7 @@ cale: ["Capitolul IV"]
 
 (1) Entitățile raportoare sunt obligate să aplice măsuri standard de cunoaștere a clientelei care să permită:
 
-a) identificarea clientului și verificarea identității acestuia pe baza documentelor, datelor sau informațiilor obținute din surse credibile și independente, inclusiv prin mijloacele de identificare electronică prevăzute de Regulamentul (UE) nr. 910/2014 al Parlamentului European și al Consiliului din 23 iulie 2014 privind identificarea electronică și serviciile de încredere pentru tranzacțiile electronice pe piața internă și de abrogare a Directivei 1999/93/CE;
+a) identificarea clientului și verificarea identității acestuia pe baza documentelor, datelor sau informațiilor obținute din surse sigure și independente, inclusiv, dacă sunt disponibile, a mijloacelor de identificare electronică și a serviciilor de încredere relevante prevăzute de Regulamentul (UE) nr. 910/2014 al Parlamentului European și al Consiliului din 23 iulie 2014 privind identificarea electronică și serviciile de încredere pentru tranzacțiile electronice pe piața internă și de abrogare a Directivei 1.999/93/CE sau a oricărui alt proces de identificare sigur, la distanță sau electronic, reglementat, recunoscut, aprobat sau acceptat la nivel național de către Autoritatea pentru Digitalizarea României;
 
 b) identificarea beneficiarului real și adoptarea de măsuri rezonabile pentru a verifica identitatea acestuia, astfel încât entitatea raportoare să se asigure că a identificat beneficiarul real, inclusiv în ceea ce privește persoanele juridice, fiduciile, societățile, asociațiile, fundațiile și entitățile fără personalitate juridică similare, precum și pentru a înțelege structura de proprietate și de control a clientului;
 
@@ -37,5 +37,7 @@ d) reglementările și instrucțiunile sectoriale emise de autoritățile compet
 (7) Entitățile raportoare au responsabilitatea de a demonstra autorităților cu atribuții de supraveghere și control sau organismelor de autoreglementare că măsurile de cunoaștere a clientelei aplicate sunt corespunzătoare din punctul de vedere al riscurilor de spălare a banilor și de finanțare a terorismului care au fost identificate.
 
 (8) Entitățile raportoare au obligația verificării identității clientului și a beneficiarului real înainte de stabilirea unei relații de afaceri sau de desfășurarea tranzacției ocazionale.
+
+(8^1) Entitățile raportoare au obligația de a obține o dovadă a înregistrării beneficiarilor reali sau informații din registrele centrale ale beneficiarilor reali ori de câte ori încep o nouă relație de afaceri cu persoane care sunt supuse obligației înregistrării informațiilor privind beneficiarul real.
 
 (9) Atunci când entitatea raportoare nu este în măsură să aplice măsurile de cunoaștere a clientelei, aceasta nu trebuie să deschidă contul, să inițieze ori să continue relația de afaceri sau să efectueze tranzacția ocazională și trebuie să întocmească un raport de tranzacție suspectă în legătură cu clientul respectiv, ori de câte ori există motive de suspiciune, care va fi transmis Oficiului.

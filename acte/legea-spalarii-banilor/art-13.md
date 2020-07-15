@@ -18,6 +18,10 @@ b) la efectuarea tranzacțiilor ocazionale:
 
 c) în cazul persoanelor care comercializează bunuri, în calitate de profesioniști, atunci când efectuează tranzacții ocazionale în numerar în valoare de cel puțin 10.000 euro, indiferent dacă tranzacția se efectuează printr-o singură operațiune sau prin mai multe operațiuni care au o legătură între ele.
 
+d) când există suspiciuni de spălare a banilor sau de finanțare a terorismului, indiferent de incidența prevederilor derogatorii de la obligația de a aplica măsurile de cunoaștere a clientelei stabilite în prezenta lege și de valoarea operațiunii;
+
+e) dacă există îndoieli privind veridicitatea sau suficiența informațiilor de identificare deja deținute despre client sau beneficiarul real.
+
 (2) Entitățile raportoare prevăzute la art. 5 alin. (1) lit. d) au obligația de a aplica măsurile standard de cunoaștere a clientelei în momentul colectării câștigurilor, la cumpărarea sau schimbarea de jetoane atunci când se efectuează tranzacții a căror valoare minimă reprezintă echivalentul în lei a minimum 2.000 euro, printr-o singură operațiune.
 
 (3) Când suma nu este cunoscută în momentul acceptării tranzacției, entitatea raportoare aplică măsurile standard de cunoaștere a clientelei atunci când este informată despre valoarea tranzacției și când a stabilit că a fost atinsă limita minimă aplicabilă.
@@ -34,16 +38,6 @@ b) în cazul beneficiarilor desemnați după caracteristici sau categorie ori pr
 
 (7) În cazul beneficiarilor de fiducii sau de construcții juridice similare care sunt desemnați în funcție de caracteristici particulare sau de categorie, entitățile raportoare sunt obligate să obțină informații suficiente cu privire la beneficiar, astfel încât să se asigure că vor fi în măsură să stabilească identitatea beneficiarului la momentul plății sau al exercitării de către beneficiar a drepturilor sale dobândite.
 
-(8) Entitățile obligate pot să nu aplice măsuri de cunoaștere a clientelei cu privire la moneda electronică, în cazul în care sunt îndeplinite toate condițiile următoare de atenuare a riscurilor:
+(8) Abrogat.
 
-a) instrumentul de plată nu este reîncărcabil sau are o limită maximă de 150 euro pentru tranzacțiile de plăți lunare, care poate fi utilizată numai în statul membru respectiv;
-
-b) suma maximă depozitată electronic nu depășește 150 euro;
-
-c) instrumentul de plată este utilizat exclusiv pentru a achiziționa bunuri sau servicii;
-
-d) instrumentul de plată nu poate fi finanțat cu monedă electronică anonimă;
-
-e) emitentul efectuează o monitorizare suficientă a tranzacțiilor sau a relației de afaceri pentru a permite depistarea tranzacțiilor neobișnuite sau suspecte.
-
-(9) Derogarea prevăzută la alin. (8) nu este aplicabilă în cazul răscumpărării în numerar sau al retragerii în numerar a valorii monetare a monedei electronice în cazul în care suma răscumpărată depășește 150 euro.
+(9) Abrogat.

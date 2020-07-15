@@ -1,0 +1,11 @@
+---
+articol: 9^1
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 9^1
+
+(1) Oficiul informează Comisia Europeană cu privire la funcționarea și caracteristicile mecanismelor naționale prevăzute la art. 61^1 din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare.
+
+(2) Oficiul furnizează în timp util informațiile din registrul prevăzut la art. 61^1 din Legea nr. 207/2015, cu modificările și completările ulterioare, oricărei alte unități de informații financiare, în conformitate cu dispozițiile art. 36.

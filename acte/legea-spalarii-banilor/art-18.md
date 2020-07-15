@@ -24,7 +24,7 @@ b) sunt supravegheate referitor la aplicarea acestora într-un mod similar cu ce
 
 a) toate informațiile necesare potrivit procedurilor proprii pentru aplicarea măsurilor de cunoaștere a clientelei prevăzute la art. 11 alin. (1) lit. a)-c);
 
-b) la cerere, copii ale documentelor pe baza cărora terța parte a aplicat măsurile de cunoaștere a clientelei prevăzute la art. 11 alin. (1) lit. a)-c).
+b) la cerere, copii ale documentelor pe baza cărora terța parte a aplicat măsurile de cunoaștere a clientelei prevăzute la art. 11 alin. (1) lit. a)-c), inclusiv, atunci când sunt disponibile, datele obținute prin mijloacele de identificare electronică, serviciile de încredere relevante prevăzute în Regulamentul (UE) nr. 910/2014 sau orice alt proces de identificare sigur, la distanță sau electronic, reglementat, recunoscut, aprobat sau acceptat de către Autoritatea pentru Digitalizarea României.
 
 (7) Autoritățile și organismele prevăzute la art. 26 alin. (1) pot considera că o entitate raportoare, care aplică procedurile stabilite potrivit prevederilor art. 24 alin. (7) la nivelul grupului din care face parte, respectă cerințele prevăzute la alin. (1), (4) și (5), dacă sunt îndeplinite toate condițiile următoare:
 
