@@ -1,16 +1,16 @@
 {
   "cod": "oug-protectia-mediului",
   "titlu": "Protecția mediului (OUG nr. 195/2005)",
-  "in_vigoare_din": "2019-11-18",
+  "in_vigoare_din": "2020-07-16",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.196 din 30 decembrie 2005",
   "act_modificator": {
-    "titlu": "Legea nr. 219/2019",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 925 din 15 noiembrie 2019",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/219845"
+    "titlu": "Legea nr. 123/2020",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 613 din 13 iulie 2020",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/227780"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/219338",
-  "articole": 105,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/227310",
+  "articole": 111,
   "cuprins": [
     {
       "nivel": 0,
@@ -60,7 +60,7 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul X",
-      "denumire": "Protecția atmosferei, schimbările climatice, gestionarea zgomotului ambiental"
+      "denumire": "Protecția atmosferei, schimbările climatice, gestionarea zgomotului ambiental, prevenirea și controlul disconfortului olfactiv"
     },
     {
       "nivel": 0,

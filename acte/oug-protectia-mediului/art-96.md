@@ -8,7 +8,7 @@ cale: ["Capitolul XV"]
 
 (1) Constituie contravenții și se sancționează cu amendă de la 3.000 lei (RON) la 6.000 lei (RON), pentru persoane fizice, și de la 25.000 lei (RON) la 50.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
 
-1. obligațiile persoanelor juridice de a realiza sisteme de automonitorizare și de a raporta autorității publice teritoriale de protecție a mediului rezultatele automonitorizării și/sau alte date solicitate, precum și accidentele și incidentele care pot conduce la pericole de accidente;
+1. obligațiile persoanelor juridice de a realiza sisteme de automonitorizare inclusiv pentru disconfortul olfactiv și de a raporta autorității publice teritoriale de protecție a mediului rezultatele automonitorizării și/sau alte date solicitate, precum și accidentele și incidentele care pot conduce la pericole de accidente;
 
 2. obligațiile persoanelor juridice de a ține evidența strictă a substanțelor și preparatelor periculoase și de a furniza informațiile și datele cerute de autoritatea competentă pentru protecția mediului;
 
@@ -38,6 +38,10 @@ cale: ["Capitolul XV"]
 
 15. obligația autorităților administrației publice locale, precum și a persoanelor fizice și juridice, după caz, de a nu degrada mediul prin depozitări necontrolate de deșeuri de orice fel;
 
+15^1. obligația autorităților administrației publice locale de a prevedea la elaborarea planurilor de urbanism și amenajarea teritoriului măsuri de prevenire și reducere a disconfortului olfactiv;
+
+15^2. obligația autorităților administrației publice locale de a controla la sesizarea publicului activitățile care nu se supun reglementării din punctul de vedere al protecției mediului și care pot crea disconfort olfactiv;
+
 16. obligația desfășurării pe suprafața ariilor naturale protejate numai a acelor activități conforme prevederilor planurilor de management și regulamentelor ariilor naturale protejate;
 
 17. abrogat;
@@ -63,6 +67,8 @@ cale: ["Capitolul XV"]
 27. abrogat;
 
 28. obligația persoanelor fizice și juridice de a marca individual specimenele aparținând speciilor de floră și faună sălbatică pentru care există astfel de prevederi în regulamentele Comisiei Europene privind conservarea speciilor de faună și floră sălbatică prin reglementarea comerțului cu acestea sau în legislația națională specifică, conform metodelor aprobate ori recomandate de Conferința Părților a Convenției privind comerțul internațional cu specii sălbatice de faună și floră pe cale de dispariție, și, în particular, marcarea prin etichetare a caviarului atât pentru comerțul intern, cât și pentru cel internațional.
+
+29. obligația operatorilor economici/titularilor activităților de a elabora și de a respecta planul de gestionare a disconfortului olfactiv;
 
 (2) Constituie contravenții și se sancționează cu amendă de la 5.000 lei (RON) la 10.000 lei (RON), pentru persoane fizice, și de la 30.000 lei (RON) la 60.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
 
@@ -90,7 +96,15 @@ cale: ["Capitolul XV"]
 
 11. obligațiile autorităților administrației publice locale de a respecta prevederile din planurile de urbanism cu privire la amplasarea obiectivelor industriale, a căilor și mijloacelor de transport, a rețelelor de canalizare, a stațiilor de epurare, a depozitelor de deșeuri menajere, stradale și industriale, și a altor obiective, fără a prejudicia ambientul, spațiile de odihnă, tratament și recreere, starea de sănătate și de confort a populației;
 
-12. obligațiile autorităților administrației publice locale de a amenaja, întreține și dezvolta rețele de canalizare;
+12. obligațiile autorităților administrației publice locale de a amenaja, întreține și dezvolta rețele de canalizare, instalațiile de preepurare/stațiile de epurare și de a lua toate măsurile astfel încât să nu se creeze disconfort olfactiv;
+
+12^1. obligația autorităților administrației publice locale de a lua măsurile necesare prevenirii și reducerii disconfortului olfactiv provenit de la activitățile care nu se supun reglementării din punctul de vedere al protecției mediului și de a dispune măsurile legale ce se impun;
+
+12^2. obligația autorităților administrației publice locale de a respinge solicitările de dezvoltare a proiectelor dacă distanțele minime de protecție sanitară nu sunt respectate sau în zonă sunt instalații care produc disconfort și riscuri asupra sănătății populației;
+
+12^3. obligația autorităților administrației publice locale de a controla în scop preventiv și la sesizarea publicului, prin serviciile de specialitate, activitățile pentru care nu este necesară obținerea autorizației/autorizației integrate de mediu și care ar putea crea un disconfort olfactiv și de a dispune măsurile legale ce se impun;
+
+12^4. obligația autorității administrației publice locale de a reglementa inclusiv prin interzicerea permanentă sau temporară a desfășurării activităților generatoare de disconfort olfactiv în zonele de locuit, recreere, odihnă, tratament și agrement, unități sanitare și unități de învățământ;
 
 13. obligațiile persoanelor fizice și juridice de a furniza și/sau utiliza informații corecte pentru elaborarea evaluărilor de mediu, evaluărilor impactului asupra mediului, a bilanțurilor de mediu și a rapoartelor de amplasament;
 
@@ -140,7 +154,7 @@ cale: ["Capitolul XV"]
 
 (3) Constituie contravenții și se sancționează cu amendă de la 7.500 lei (RON) la 15.000 lei (RON), pentru persoane fizice, și de la 50.000 lei (RON) la 100.000 lei (RON), pentru persoane juridice, încălcarea următoarelor prevederi legale:
 
-1. obligația persoanelor fizice de a funcționa cu respectarea prevederilor autorizației de mediu și a persoanelor juridice de a funcționa cu respectarea prevederilor autorizației/autorizației integrate de mediu pentru activitățile care fac obiectul procedurilor de reglementare din punct de vedere al protecției mediului;
+1. obligația persoanelor fizice de a funcționa cu respectarea prevederilor autorizației de mediu și a persoanelor juridice de a funcționa cu respectarea prevederilor autorizației/autorizației integrate de mediu pentru activitățile care fac obiectul procedurilor de reglementare din punctul de vedere al protecției mediului, precum și cu respectarea planului de gestionare a disconfortului olfactiv;
 
 1^1. obligația titularului de a notifica autoritatea competentă pentru protecția mediului când intervin elemente noi, necunoscute la data emiterii actelor de reglementare sau cu privire la orice modificare a condițiilor care au stat la baza emiterii acestora, înainte de realizarea modificării;
 
@@ -150,7 +164,7 @@ cale: ["Capitolul XV"]
 
 3. abrogat;
 
-4. obligațiile persoanelor fizice și juridice de a diminua, modifica sau înceta activitățile generatoare de poluare la cererea motivată a autorităților pentru protecția mediului;
+4. obligațiile persoanelor fizice și juridice de a diminua, modifica sau înceta activitățile generatoare de poluare și/sau disconfort olfactiv la cererea motivată a autorităților pentru protecția mediului;
 
 5. obligațiile persoanelor fizice și juridice de a asista persoanele împuternicite cu activități de verificare, inspecție și control, punându-le la dispoziție evidența măsurătorilor proprii și toate celelalte documente relevante;
 
@@ -160,7 +174,7 @@ cale: ["Capitolul XV"]
 
 8. obligațiile persoanelor fizice și juridice de a asigura accesul persoanelor împuternicite la instalațiile tehnologice generatoare de impact asupra mediului, la echipamentele și instalațiile de depoluare a mediului, precum și în spațiile sau în zonele potențial generatoare de impact asupra mediului;
 
-9. obligațiile persoanelor fizice și juridice de a realiza în totalitate și la termen măsurile impuse, în conformitate cu actele de reglementare și prevederile legale, de persoanele împuternicite cu verificarea, inspecția și controlul în domeniul protecției mediului;
+9. obligațiile persoanelor fizice și juridice de a realiza în totalitate și la termen măsurile impuse, în conformitate cu actele de reglementare, planul de gestionare a disconfortului olfactiv și prevederile legale, de persoanele împuternicite cu verificarea, inspecția și controlul în domeniul protecției mediului;
 
 10. obligațiile persoanelor juridice de a acoperi costurile măsurilor necesare pentru prevenirea și/sau reducerea consecințelor efectelor adverse ale activităților cu organisme modificate genetic;
 
@@ -170,7 +184,7 @@ cale: ["Capitolul XV"]
 
 12^1. exportul exemplarelor aparținând speciilor non-CITES de floră și faună sălbatică sau deplasarea acestora în vederea comercializării în una dintre țările din Uniunea Europeană, cu excepția cazurilor prevăzute de legislația în vigoare, fără acordul pentru export, respectiv fără certificatul de origine eliberate de autoritatea publică centrală pentru protecția mediului;
 
-13. obligațiile persoanelor fizice și juridice de a îmbunătăți performanțele tehnologice în scopul reducerii emisiilor și de a nu pune în exploatare instalațiile ale căror emisii depășesc limitele stabilite prin actele de reglementare;
+13. obligațiile persoanelor fizice și juridice de a îmbunătăți performanțele tehnologice în scopul reducerii emisiilor, disconfortului olfactiv și de a nu pune în exploatare instalațiile ale căror emisii depășesc limitele stabilite prin actele de reglementare;
 
 14. obligațiile persoanelor fizice și juridice de a suporta costul pentru repararea unui prejudiciu și de a înlătura urmările produse de acesta, restabilind condițiile anterioare producerii prejudiciului, potrivit principiului "poluatorul plătește".
 

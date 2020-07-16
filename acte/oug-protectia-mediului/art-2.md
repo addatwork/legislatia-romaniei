@@ -72,6 +72,8 @@ c) cele mai bune - se referă la cele mai eficiente tehnici pentru atingerea în
 
 23. dezvoltare durabilă - dezvoltarea care corespunde necesităților prezentului, fără a compromite posibilitatea generațiilor viitoare de a-și satisface propriile necesități;
 
+23^1. disconfortul olfactiv - efectul generat de o activitate care poate avea impact asupra stării de sănătate a populației și a mediului, care se percepe subiectiv pe diferite scale de mirosuri sau se cuantifică obiectiv conform standardelor naționale, europene și internaționale în vigoare;
+
 24. echilibru ecologic - ansamblul stărilor și interrelațiilor dintre elementele componente ale unui sistem ecologic, care asigură menținerea structurii, funcționarea și dinamica ideală a acestuia;
 
 25. ecosistem - complex dinamic de comunități de plante, animale și microorganisme și mediul abiotic, care interacționează într-o unitate funcțională;
@@ -147,6 +149,8 @@ f) starea sănătății și siguranței umane, inclusiv contaminarea, ori de câ
 48. planuri și programe - planurile și programele, inclusiv cele cofinanțate de Comunitatea Europeană, ca și orice modificări ale acestora, care se elaborează și/sau se adoptă de către o autoritate la nivel național, regional sau local ori care sunt pregătite de o autoritate pentru adoptarea, printr-o procedură legislativă, de către Parlament sau Guvern și sunt cerute prin prevederi legislative, de reglementare sau administrative;
 
 49. plan de acțiuni - plan de măsuri cuprinzând etapele care trebuie parcurse în intervale de timp precizate prin prevederile autorizației integrate de mediu de către titularul activității sub controlul autorității competente pentru protecția mediului în scopul respectării prevederilor legale referitoare la prevenirea și controlul integrat al poluării; planul de acțiune face parte integrantă din autorizația integrantă de mediu;
+
+49^1. planul de gestionare a disconfortului olfactiv - plan de măsuri cuprinzând etapele care trebuie parcurse în intervale de timp precizate, în scopul identificării, prevenirii și reducerii disconfortului olfactiv care se realizează atât în cazul unor instalații/activități noi sau a instalațiilor/activităților existente, cât și în cazul unor modificări substanțiale ale instalațiilor/activităților existente;
 
 50. poluant - orice substanță, preparat sub formă solidă, lichidă, gazoasă sau sub formă de vapori ori de energie, radiație electromagnetică, ionizantă, termică, fonică sau vibrații care, introdusă în mediu, modifică echilibrul constituenților acestuia și al organismelor vii și aduce daune bunurilor materiale;
 

@@ -16,6 +16,8 @@ cale: ["Capitolul II"]
 
 (5) Autoritatea competentă pentru protecția mediului stabilește cu titularul activității programul pentru conformare, pe baza concluziilor și recomandărilor bilanțului de mediu.
 
-(6) Este obligatorie îndeplinirea măsurilor cuprinse în programul pentru conformare la termenele stabilite.
+(5^1) Planul de gestionare a disconfortului olfactiv se elaborează de către operatorii economici/titularii activităților care pot genera disconfort olfactiv.
+
+(6) Este obligatorie îndeplinirea măsurilor cuprinse în programul pentru conformare și măsurile stabilite în planul de gestionare a disconfortului olfactiv la termenele stabilite.
 
 (7) Activitățile desfășurate de structurile componente ale sistemului de apărare, ordine publica și securitate națională sunt exceptate de la obținerea autorizației de mediu.

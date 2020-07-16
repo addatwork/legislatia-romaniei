@@ -32,4 +32,6 @@ k) organizează activitatea de monitoring privind calitatea aerului la nivelul �
 
 l) stabilește, după caz, prin actele de reglementare, valori limită de emisie mai restrictive și măsurile necesare în vederea respectării plafoanelor naționale de emisii, respectiv a încărcărilor și nivelelor critice.
 
+m) aprobă împreună cu autoritatea publică centrală din domeniul sănătății metodologii cu privire la prevenirea și reducerea disconfortului olfactiv.
+
 (2) Atribuțiile și responsabilitățile autorității publice centrale pentru protecția mediului prevăzute la alin. (1) lit. g) și h) se realizează prin Agenția Națională pentru Protecția Mediului.

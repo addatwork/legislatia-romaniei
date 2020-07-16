@@ -8,8 +8,8 @@ cale: ["Capitolul X"]
 
 Autoritatea publică centrală pentru protecția mediului, prin autoritățile publice din subordinea sa, supraveghează și controlează aplicarea prevederilor legale privind protecția atmosferei și gestionarea zgomotului ambiental, în care scop:
 
-a) dispune încetarea temporară sau definitivă a activităților generatoare de poluare, în vederea aplicării unor măsuri de urgentă sau pentru nerespectarea programului pentru conformare/planului de acțiuni;
+a) dispune, în scris sau în actul de control, încetarea temporară sau definitivă a activităților generatoare de poluare, disconfort olfactiv, în vederea aplicării unor măsuri de urgență sau pentru nerespectarea programului pentru conformare și/sau a planului de gestionare a disconfortului olfactiv, după caz;
 
-b) solicită aplicarea măsurilor tehnologice, a restricțiilor și interdicțiilor în scopul prevenirii, limitării sau eliminării emisiilor de poluanți;
+b) solicită aplicarea măsurilor tehnologice, a restricțiilor și interdicțiilor în scopul prevenirii, limitării sau eliminării emisiilor de poluanți și a disconfortului olfactiv;
 
 c) solicită luarea măsurilor în vederea respectării nivelului maxim admis al zgomotului ambiental.
