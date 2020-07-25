@@ -180,6 +180,8 @@ cale: ["Capitolul XV"]
 
 11. obligațiile persoanelor fizice și juridice de a produce îngrășăminte chimice și produse de protecție a plantelor numai prin tehnologii și biotehnologii autorizate, potrivit prevederilor legale;
 
+11^1. obligațiile persoanelor fizice și juridice de a supraveghea și asigura depozitarea îngrășămintelor chimice potrivit fișei cu date de securitate emisă de producător;
+
 12. introducerea pe teritoriul țării, cu excepția cazurilor prevăzute de legislația în vigoare, de culturi de microorganisme, plante și animale vii din flora și fauna sălbatică, fără acordul eliberat de autoritatea publică centrală pentru protecția mediului cu consultarea Academiei Române și, după caz, a autorității centrale pentru sănătate;
 
 12^1. exportul exemplarelor aparținând speciilor non-CITES de floră și faună sălbatică sau deplasarea acestora în vederea comercializării în una dintre țările din Uniunea Europeană, cu excepția cazurilor prevăzute de legislația în vigoare, fără acordul pentru export, respectiv fără certificatul de origine eliberate de autoritatea publică centrală pentru protecția mediului;
