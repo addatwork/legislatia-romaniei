@@ -18,7 +18,7 @@ c) să creeze condițiile și serviciile necesare pentru ca persoana cu handicap
 
 d) să înființeze și să susțină complexe de servicii, formate din unități protejate autorizate și locuințe protejate;
 
-e) să inițieze și să dezvolte forme de stimulare a angajatorilor, în vederea angajării și păstrării în muncă a persoanelor cu handicap;
+e) să inițieze și să dezvolte forme de stimulare a angajatorilor, în vederea angajării și păstrării în muncă a persoanelor cu handicap, inclusiv prin încurajarea acestora în sensul adaptării programului și normelor de lucru.
 
 f) să acorde sprijin pentru organizarea unei piețe de desfacere pentru produsul muncii persoanei cu handicap;
 

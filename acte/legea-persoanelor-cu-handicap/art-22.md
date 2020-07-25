@@ -6,10 +6,10 @@ cale: ["Capitolul II", "Secțiunea a 5-a"]
 
 # Articolul 22
 
-Autoritățile administrației publice locale au obligația să ia următoarele măsuri specifice în vederea asigurării transportului în comun al persoanelor cu handicap:
+Autoritățile administrației publice locale, precum și societățile comerciale ce dețin licență de traseu au obligația să ia următoarele măsuri specifice în vederea asigurării transportului în comun al persoanelor cu handicap:
 
-a) să achiziționeze mijloace de transport în comun adaptate;
+a) să achiziționeze mijloace de transport în comun adaptate nevoilor persoanelor cu handicap, dotate inclusiv cu sisteme de avertizare audio și video;
 
-b) să adapteze mijloacele de transport în comun aflate în circulație în limitele tehnice posibile, conform reglementărilor în vigoare;
+b) să adapteze mijloacele de transport în comun aflate în circulație, în limitele tehnice posibile, conform reglementărilor în vigoare, pentru a răspunde nevoilor persoanelor cu handicap, inclusiv în ceea ce privește dotarea acestora cu sisteme de avertizare audio și video;
 
-c) să realizeze, în colaborare ori în parteneriat cu persoanele juridice, publice sau private, programe de transport al persoanelor cu handicap.
+c) să realizeze, în colaborare ori în parteneriat cu persoane juridice, publice sau private, programe de transport al persoanelor cu handicap.

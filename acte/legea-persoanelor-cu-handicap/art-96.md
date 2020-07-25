@@ -24,6 +24,8 @@ f) orice alte obiective corespunzătoare domeniului de activitate al Autorităț
 
 g) dezvoltarea de servicii de asistență vie și alte forme sau servicii de asistență adecvată a handicapului.
 
+h) accesibilizarea instituțiilor și a clădirilor publice pentru toate persoanele cu handicap, indiferent de tipul de handicap.
+
 (3) Programele de interes național prevăzute la alin. (1) se aprobă ca anexă la bugetul Ministerului Muncii și Justiției Sociale, pe baza fundamentărilor elaborate de Autoritatea Națională pentru Persoanele cu Dizabilități.
 
 (4) Metodologia de selectare și finanțare a programelor de interes național se aprobă prin ordin al ministrului muncii și justiției sociale.

@@ -16,7 +16,7 @@ c) să asigure accesul la formele de educație permanentă, adaptându-le nevoil
 
 d) să sprijine cooperarea dintre unitățile de învățământ special sau de masă cu familia și comunitatea, în vederea asigurării unei oferte educaționale care răspunde nevoilor individuale ale persoanelor cu handicap;
 
-e) să sprijine pregătirea cadrelor didactice în vederea adaptării practicilor educaționale pentru elevii cu handicap din grupe sau clase de învățământ obișnuit;
+e) să asigure pregătirea cadrelor didactice în vederea adaptării practicilor educaționale pentru elevii cu handicap din grupe sau clase de învățământ obișnuit;
 
 f) să asigure posibilitatea practicării unui sport de către orice persoană cu handicap, precum și pregătirea cadrelor didactice în vederea însușirii de către acestea a unor noțiuni medicale și tehnice specifice;
 

@@ -14,9 +14,9 @@ cale: ["Capitolul I"]
 
 3. adaptare - procesul de transformare a mediului fizic și informațional, a produselor sau sistemelor, pentru a le face disponibile și persoanelor cu handicap;
 
-4. adaptare rezonabilă la locul de muncă - totalitatea modificărilor făcute de angajator pentru a facilita exercitarea dreptului la muncă al persoanei cu handicap; presupune modificarea programului de lucru, achiziționarea de echipament, dispozitive și tehnologii asistive și alte măsuri asemenea;
+4. adaptare rezonabilă la locul de muncă - totalitatea modificărilor făcute de angajator pentru a facilita exercitarea dreptului la muncă al persoanei cu handicap; presupune modificarea și/sau adaptarea programului de lucru în conformitate cu potențialul funcțional al persoanei cu handicap, achiziționarea de echipament asistiv, dispozitive și tehnologii asistive și alte măsuri asemenea;
 
-5. angajare asistată - opțiunea de angajare care facilitează munca în locuri de muncă obișnuite de pe piața competitivă a muncii și care presupune oferirea de sprijin în căutarea locului de muncă și la locul de muncă, transport, tehnologii ajutătoare, instruire, specializare;
+5. angajare asistată - opțiunea de angajare care facilitează munca în locurile de muncă obișnuite de pe piața competitivă a muncii și care presupune oferirea de sprijin în căutarea locului de muncă și la locul de muncă, transport, tehnologii ajutătoare, instruire, specializare și adaptarea sarcinilor în conformitate cu potențialul persoanei cu handicap;
 
 6. asistent personal al persoanei cu handicap grav - persoana care supraveghează, acordă asistență și îngrijire copilului sau adultului cu handicap grav, pe baza planului de abilitare-reabilitare pentru copilul cu handicap, respectiv a planului individual de servicii al persoanei adulte cu handicap;
 
@@ -66,4 +66,4 @@ cale: ["Capitolul I"]
 
 28. tehnologie asistivă și de acces - tehnologia care asigură accesul cu șanse egale al persoanelor cu handicap la mediul fizic, informațional și comunicațional;
 
-29. unitate protejată autorizată - operatorul economic de drept public sau privat, cu gestiune proprie, în cadrul căruia cel puțin 30% din numărul total de angajați cu contract individual de muncă sunt persoane cu handicap.
+29. unitate protejată autorizată - entitatea de drept public sau privat, cu gestiune proprie, în cadrul căreia sunt angajate minimum 3 persoane cu handicap, care reprezintă cel puțin 30% din numărul total al angajaților, iar timpul de lucru cumulat al acestora reprezintă cel puțin 50% din totalul timpului de lucru al tuturor angajaților, precum și orice formă de organizare, potrivit legii, aleasă pentru desfășurarea unei activități economice de către o persoană fizică deținătoare a unui certificat de încadrare în grad de handicap;

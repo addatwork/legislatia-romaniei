@@ -10,7 +10,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 a) servicii educaționale de sprijin;
 
-b) dotarea cu echipament tehnic adaptat tipului și gradului de handicap și utilizarea acestuia;
+b) dotarea cu echipament tehnic adaptat cerințelor educaționale ale persoanei cu handicap, inclusiv aplicații informatice sau dispozitive pentru transformarea textului scris/vorbit în forme alternative de comunicare vizuală, auditivă, augmentativă, după caz.
 
 c) adaptarea mobilierului din sălile de curs;
 
