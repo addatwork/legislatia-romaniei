@@ -46,4 +46,4 @@ c) rezervele, cu excepția celor reprezentând facilități fiscale, reduse sau 
 
 d) rezervele reprezentând facilități fiscale, constituite în perioada în care microîntreprinderile au fost și plătitoare de impozit pe profit, care sunt utilizate pentru majorarea capitalului social, pentru distribuire către participanți sub orice formă, pentru acoperirea pierderilor sau pentru oricare alt motiv. În situația în care rezervele fiscale sunt menținute până la lichidare, acestea nu sunt luate în calcul pentru determinarea bazei impozabile ca urmare a lichidării.
 
-(3) În cazul în care o microîntreprindere achiziționează case de marcat, valoarea de achiziție a acestora se deduce din baza impozabilă, în conformitate cu documentul justificativ, în trimestrul în care au fost puse în funcțiune, potrivit legii.
+(3) Abrogat.
