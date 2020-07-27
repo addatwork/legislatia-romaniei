@@ -16,6 +16,8 @@ c) participarea în procesul de verificare/evaluare a solicitărilor de particip
 
 d) situația în care ofertantul individual/ofertantul asociat/candidatul/subcontractantul propus/terțul susținător are drept membri în cadrul consiliului de administrație/organului de conducere sau de supervizare și/sau are acționari ori asociați semnificativi persoane care sunt soț/soție, rudă sau afin până la gradul al doilea inclusiv ori care se află în relații comerciale cu persoane cu funcții de decizie în cadrul autorității contractante sau al furnizorului de servicii de achiziție implicat în procedura de atribuire;
 
-e) situația în care ofertantul/candidatul a nominalizat printre principalele persoane desemnate pentru executarea contractului persoane care sunt soț/soție, rudă sau afin până la gradul al doilea inclusiv ori care se află în relații comerciale cu persoane cu funcții de decizie în cadrul autorității contractante sau al furnizorului de servicii de achiziție implicat în procedura de atribuire.
+e) situația în care ofertantul/candidatul a nominalizat printre principalele persoane desemnate pentru executarea contractului persoane care sunt soț/soție, rudă sau afin până la gradul al doilea inclusiv ori care se află în relații comerciale cu persoane cu funcții de decizie în cadrul autorității contractante sau al furnizorului de servicii de achiziție implicat în procedura de atribuire;
+
+f) situația în care ofertantul individual/ofertantul asociat/candidatul/subcontractantul propus/terțul susținător organizat ca societate pe acțiuni cu capital social reprezentat prin acțiuni la purtător nu respectă prevederile art. 53 alin. (2) și (3).
 
 (2) În sensul dispozițiilor alin. (1) lit. d), prin acționar sau asociat semnificativ se înțelege persoana care exercită drepturi aferente unor acțiuni care, cumulate, reprezintă cel puțin 10% din capitalul social sau îi conferă deținătorului cel puțin 10% din totalul drepturilor de vot în adunarea generală.
