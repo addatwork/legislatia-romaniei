@@ -273,6 +273,14 @@ Articolul 15
 
 (3) Condițiile de acordare a dreptului prevăzut la alin. (1) se stabilesc prin norme metodologice aprobate prin ordin al ordonatorului principal de credite.
 
+Articolul 15^1
+
+(1) Personalul militar, polițiștii, polițiștii de penitenciare, precum și personalul civil din sistemul de apărare, ordine publică și securitate națională care ocupă o funcție cu acces la informații clasificate din clasa secret de stat beneficiază de un spor la salariul de bază/solda de funcție de până la 25%, în condițiile stabilite prin ordin al ordonatorului principal de credite.
+
+(2) Categoriile de personal și mărimea concretă a sporului prevăzut la alin. (1) se stabilesc în funcție de locul de muncă și certificatul/avizul de securitate deținut, obținut potrivit legii, precum și de nivelul de secretizare al informațiilor la care persoana are acces.
+
+(3) Sporul prevăzut la alin. (1) și indemnizația prevăzută la art. 18 nu se pot acorda cumulat aceleiași persoane.
+
 Articolul 16
 
 Personalul militar, polițiștii, funcționarii publici cu statut special din sistemul administrației penitenciare și personalul civil, trimiși în interesul serviciului în delegare sau detașați la aplicații, trageri, instrucție în tabără sau în alte misiuni în alte localități decât cele în care se află sediul unității din care fac parte, au dreptul la indemnizația de delegare sau de detașare, precum și la decontarea cheltuielilor de cazare, potrivit reglementărilor în vigoare aplicabile personalului din sectorul bugetar.

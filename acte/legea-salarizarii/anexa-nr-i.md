@@ -481,7 +481,7 @@ B. Indemnizațiile personalului din conducerea cultelor recunoscute și a unită
 | 2 | Arhiepiscop major, mitropolit Biserica Ortodoxă Română și Biserica Romano-Catolică | 11 | Secretarii și Chestorii Senatului și ai Camerei Deputaților |
 | 3 | Arhiepiscop, șef de cult (mitropolit, episcop, muftiu, șef rabin, președinte uniune, președinte) | 22 | Ministru |
 | 4 | Episcop, episcop-vicar patriarhal | 35 | Vicepreședinții comisiilor permanente ale Senatului și Camerei Deputaților |
-| 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 28 | Senatori, deputați |
+| 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 29 | Senatori, deputați |
 
 C. Personalul din conducerea cultelor și a unităților de cult, altul decât cel asimilat funcțiilor de demnitate publică
 
@@ -489,7 +489,7 @@ C. Personalul din conducerea cultelor și a unităților de cult, altul decât c
 | --- | --- | --- | --- |
 | 1 | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 54 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
 | 2 | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 41 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3 | Secretar cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 825 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 3 | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 853 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
 | 4 | Stareț, superioară, egumen | 466 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România
