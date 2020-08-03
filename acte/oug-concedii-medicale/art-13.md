@@ -18,4 +18,4 @@ b) un an și 6 luni, în intervalul ultimilor 2 ani, pentru SIDA și neoplazii, 
 
 c) pe toată perioada de tratament, până la vindecare, pentru tuberculoză.
 
-(4) În cazul persoanelor prevăzute la art. 1, modul și durata de acordare a concediilor și a indemnizațiilor pentru incapacitate temporară de muncă determinată de infecția cu COVID-19, în condițiile de la alin. (1), sunt prevăzute în normele de aplicare aprobate prin ordin al ministrului sănătății și al președintelui Casei Naționale de Asigurări de Sănătate.
+(4) În cazul persoanelor prevăzute la art. 1, concediile și indemnizațiile pentru incapacitate temporară de muncă determinată de bolile infectocontagioase pentru care se instituie măsura izolării, potrivit legii, se acordă până la data confirmării persoanei ca fiind vindecată pe baza examinărilor clinice și paraclinice sau a recomandării medicului care constată că riscul de transmitere a bolii nu mai există.
