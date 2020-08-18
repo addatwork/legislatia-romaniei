@@ -52,7 +52,7 @@ a) începând cu 1 ianuarie 2019 de prima tranșă de 1/4 din diferența dintre 
 
 b) începând cu 1 ianuarie 2020 de a doua tranșă de 1/4 din diferența dintre salariul de bază prevăzut de lege pentru anul 2022 și cel din luna decembrie 2018;
 
-c) începând cu 1 septembrie 2020 de salariile de bază prevăzute de lege pentru anul 2022.
+c) începând cu 1 septembrie 2021 de salariile de bază prevăzute de lege pentru anul 2022.
 
 (4^2) Prevederile alin. (4^1) nu se aplică personalului asimilat din punctul de vedere al salarizării cu personalul didactic încadrat în unitățile/instituțiile de învățământ preuniversitar și universitar de stat.
 
