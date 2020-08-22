@@ -8,7 +8,7 @@ cale: ["Capitolul IV"]
 
 (1) Cererile pentru emiterea ordinului de protecție se judecă în camera de consiliu, participarea procurorului fiind obligatorie.
 
-(2) La cerere, persoanei care solicită ordinul de protecție i se poate acorda asistență sau reprezentare prin avocat.
+(2) Asistența juridică a persoanei care solicită ordinul de protecție este obligatorie.
 
 (3) Asistența juridică a persoanei împotriva căreia se solicită ordinul de protecție este obligatorie.
 

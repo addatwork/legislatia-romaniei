@@ -38,7 +38,7 @@ II. Asistența juridică
 
 Victima are un avocat?
 
-Doresc/Nu doresc acordarea de asistență juridică prin avocat desemnat din oficiu.
+Dacă victima nu are avocat, i se va acorda asistență juridică din oficiu.
 
 DA/NU
 

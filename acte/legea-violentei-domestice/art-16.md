@@ -18,4 +18,4 @@ cale: ["Capitolul III"]
 
 (6) Instituția care a acordat finanțarea sau subvenția serviciilor sociale pentru prevenirea și combaterea violenței domestice, publice, private și în parteneriat public-privat, monitorizează folosirea fondurilor alocate.
 
-(7) Asistarea sau, după caz, găzduirea victimelor, respectiv asistarea agresorilor în serviciile sociale prevăzute la art. 15 alin. (1) lit. a)-c) se face în baza încheierii unui contract de acordare a serviciilor sociale. Pentru minori contractul de acordare a serviciilor sociale este semnat de părintele însoțitor sau, după caz, de reprezentantul legal.
+(7) Asistarea sau, după caz, găzduirea victimelor, respectiv asistarea agresorilor în unitățile prevăzute la art. 15 alin. (2) și (3) se face în baza încheierii unui contract de acordare a serviciilor sociale. Pentru minori contractul de acordare a serviciilor sociale este semnat de părintele însoțitor sau, după caz, de reprezentantul legal.
