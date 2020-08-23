@@ -14,11 +14,11 @@ a) instituții publice;
 
 b) furnizori publici de servicii medicale;
 
-c) furnizori privați de servicii medicale;
+c) furnizori privați de servicii medicale pentru serviciile medicale care excedează capacității furnizorilor publici de servicii medicale;
 
 d) furnizori privați de medicamente și dispozitive medicale, tehnologii și dispozitive asistive.
 
-(2^1) Pentru bolnavii incluși în programele naționale de sănătate decontate din bugetul FNUASS, respectiv bugetul Ministerului Sănătății, precum și pentru cei care beneficiază de servicii medicale în baza art. 100 și art. 111, furnizorii publici și privați au obligația de a nu încasa sume suplimentare față de cele decontate potrivit actelor normative în vigoare.
+(2^1) Încetat efectele juridice.
 
 (3) Unitățile de specialitate prevăzute la alin. (2) pot angaja personal pentru implementarea programelor naționale de sănătate ca acțiuni multianuale pe toată perioada de implementare a acestora, cu respectarea prevederilor legale în domeniu.
 
@@ -27,5 +27,3 @@ d) furnizori privați de medicamente și dispozitive medicale, tehnologii și di
 (5) Contractele de prestări de servicii/Convențiile civile încheiate în condițiile alin. (4) de către unitățile de specialitate stabilite la alin. (2) prevăd acțiuni multianuale, sunt de natură civilă și se încheie pentru toată perioada de implementare a programelor naționale de sănătate.
 
 (6) Sumele necesare pentru derularea contractelor prevăzute la alin. (3) și (4) sunt cuprinse în fondurile alocate programelor naționale de sănătate.
-
-> Alin. (2^1) este suspendat din 9 iulie 2020, odată cu întreaga Ordonanță de urgență a Guvernului nr. 25/2020: declarat neconstituțional prin Decizia Curții Constituționale nr. 229/2020 (Monitorul Oficial nr. 602 din 9 iulie 2020).
