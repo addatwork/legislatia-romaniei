@@ -26,4 +26,8 @@ c) a urmat cursurile de zi ale învățământului universitar, organizat potriv
 
 d) a beneficiat de indemnizație lunară pe perioada concediului de acomodare, potrivit Legii nr. 273/2004 privind procedura adopției, republicată, de indemnizație pentru creșterea copilului potrivit Ordonanței de urgență a Guvernului nr. 111/2010 privind concediul și indemnizația lunară pentru creșterea copiilor, aprobată cu modificări prin Legea nr. 132/2011, cu modificările și completările ulterioare;
 
+d^1) persoanele asigurate au realizat, în temeiul legislației interne a unui stat membru al Uniunii Europene, al Spațiului Economic European sau a Confederației Elvețiene pentru care sunt incidente prevederile legislației europene aplicabile în domeniul securității sociale, stagii de asigurare atestate prin intermediul formularului european privind totalizarea perioadelor de asigurare, eliberat de instituția competentă la care acestea au fost asigurate anterior;
+
+e) Eliminată.
+
 (3) Perioadele prevăzute la alin. (2) se asimilează stagiului de cotizare numai dacă în aceste perioade asiguratul nu a realizat stagii de cotizare în înțelesul prevederilor prezentei ordonanțe de urgență.
