@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul VII"]
 
 (2) Organizațiile cetățenilor aparținând minorităților naționale care depun candidaturi la Biroul Electoral Central, conform prevederilor art. 54 alin. (4), au acces la serviciile publice teritoriale și naționale de radiodifuziune și de televiziune, dacă participă la alegeri cu liste de candidați în circumscripțiile electorale din județe și în mod proporțional cu ponderea lor în totalul populației județului, respectiv a României.
 
-(3) Până la calcularea timpilor de antenă, conform prevederilor alin. (1) și (2), partidele politice și organizațiile cetățenilor aparținând minorităților naționale care au ca membri cel puțin 7 senatori sau 10 deputați sau care au obținut reprezentare parlamentară la scrutinul anterior primesc timpi de antenă proporțional cu numărul membrilor parlamentari.
+(3) Până la calcularea timpilor de antenă, conform alin. (1) și (2), partidele politice parlamentare primesc timpi de antenă proporțional cu numărul mandatelor obținute la ultimele alegeri pentru Senat și Camera Deputaților.
 
 (4) Accesul partidelor politice, alianțelor politice, alianțelor electorale, precum și al candidaților independenți și al organizațiilor cetățenilor aparținând minorităților naționale la posturile private de radiodifuziune și de televiziune, inclusiv de televiziune prin cablu, se face în aceleași condiții tarifare pentru toți competitorii electorali, numai în cadrul emisiunilor care au caracter electoral, potrivit art. 67.
 

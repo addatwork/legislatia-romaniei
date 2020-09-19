@@ -24,7 +24,7 @@ f) candidații, dacă aceștia candidează în circumscripția electorală respe
 
 (3) În listele electorale suplimentare utilizate în secțiile de votare din străinătate vor fi trecute, de către președintele biroului electoral al secției de votare, următoarele persoane:
 
-a) persoanele care se prezintă la vot la secțiile de votare organizate pe lângă misiunile diplomatice, oficiile consulare, secțiile consulare și institutele culturale din străinătate ale României și fac dovada că au domiciliul sau reședința în străinătate și care nu figurează în listele electorale permanente ale secțiilor de votare din străinătate;
+a) persoanele care se prezintă la vot la secțiile de votare organizate în străinătate și care fac dovada că au domiciliul sau reședința în străinătate;
 
 b) personalul misiunilor diplomatice și al oficiilor consulare, secțiilor consulare și institutelor culturale din străinătate;
 
@@ -34,6 +34,6 @@ d) candidații, dacă aceștia candidează în circumscripția electorală exter
 
 (4) Întâmpinările formulate cu privire la listele electorale suplimentare se soluționează de către biroul electoral al secției de votare, prin decizie.
 
-(5) În cadrul secțiilor de votare organizate pe lângă misiunile diplomatice, oficiile consulare, secțiile consulare sau institutele culturale din străinătate se utilizează numai liste electorale suplimentare.
+(5) La secțiile de votare organizate în străinătate se utilizează numai liste electorale suplimentare care sunt generate în format electronic, în mod automat, pe baza datelor înregistrate pe terminalele informatice din cadrul Sistemului informatic de monitorizare a prezenței la vot și de prevenire a votului ilegal.
 
-(6) În cadrul secțiilor de votare din străinătate organizate în afara misiunilor diplomatice și a oficiilor consulare, secțiilor consulare și institutelor culturale din străinătate ale României își pot exercita dreptul de vot numai alegătorii înscriși în listele electorale permanente și membrii biroului electoral al secției de votare, precum și operatorii de calculator, prevăzuți de prezenta lege.
+(6) În situația disfuncționalității Sistemului informatic de monitorizare a prezenței la vot și de prevenire a votului ilegal, listele electorale suplimentare din străinătate se întocmesc pe suport hârtie și cuprind rubrici pentru numele și prenumele, codul numeric personal, domiciliul sau reședința alegătorului, precum și semnătura acestuia.

@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul VI"]
 
 (2) Ordinea în care se înscriu listele de candidați și candidaturile independente pe buletinul de vot se stabilește de biroul electoral de circumscripție, după cum urmează:
 
-a) în prima etapă se trag la sorți partidele politice și organizațiile cetățenilor aparținând minorităților naționale care au ca membri cel puțin 7 senatori sau 10 deputați sau care au obținut reprezentare parlamentară la scrutinul anterior, precum și alianțele politice și alianțele electorale ce cuprind cel puțin un partid politic sau organizație a cetățenilor aparținând minorităților naționale care are ca membri minimum 7 senatori sau 10 deputați sau care a obținut reprezentare parlamentară la scrutinul anterior;
+a) în prima etapă se trag la sorți partidele politice parlamentare;
 
 b) în a doua etapă se trag la sorți partidele politice, alianțele politice și alianțele electorale, altele decât cele prevăzute la lit. a), precum și organizațiile cetățenilor aparținând minorităților naționale, altele decât cele prevăzute la lit. a), care au depus liste de candidați la biroul electoral de circumscripție;
 
