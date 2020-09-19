@@ -1,0 +1,17 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 8
+
+(1) Donațiile care au ca obiect imobile cu destinația de sedii ale partidelor politice sunt exceptate de la condițiile prevăzute la art. 6 alin. (2), (3), (4) și (5).
+
+(2) Donațiile în bani cu sarcina de a achiziționa clădiri cu destinația de sediu al partidului politic sunt exceptate de la condițiile prevăzute la art. 6 alin. (2), (3), (4) și (5).
+
+(3) Partidul politic are obligația de a îndeplini sarcina prevăzută la alin. (2) în termenul și condițiile prevăzute de contractul de donație.
+
+(4) Termenul de îndeplinire al sarcinii prevăzut la alin. (3) nu poate fi mai mare de 2 ani.
+
+(5) Neîndeplinirea termenului prevăzut la alin. (4) atrage după sine anularea excepțiilor prevăzute la alin. (1) și (2).

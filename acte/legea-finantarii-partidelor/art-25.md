@@ -1,0 +1,63 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 25
+
+(1) Veniturile care provin din subvenții de la bugetul de stat pot avea următoarele destinații:
+
+a) cheltuieli materiale pentru întreținerea și funcționarea sediilor;
+
+b) cheltuieli de personal;
+
+c) cheltuieli pentru presă și propagandă;
+
+d) cheltuieli privind organizarea de activități cu caracter politic;
+
+e) cheltuieli de deplasare în țară și în străinătate;
+
+f) cheltuieli pentru telecomunicații;
+
+g) cheltuieli cu delegațiile din străinătate;
+
+h) cheltuieli cu cotizațiile datorate organizațiilor politice internaționale la care este afiliat partidul politic;
+
+i) investiții în bunuri mobile și imobile, necesare activității partidelor respective;
+
+j) cheltuieli de protocol;
+
+k) cheltuieli de birotică;
+
+l) cheltuieli cu comisioane bancare;
+
+m) cheltuieli cu chiriile și utilitățile sediilor;
+
+n) cheltuieli de întreținere și reparații auto;
+
+o) cheltuieli cu prime de asigurare;
+
+p) cheltuieli de transport;
+
+q) cheltuieli cu combustibili și carburanți;
+
+r) cheltuieli cu producția și difuzarea de spoturi publicitare;
+
+s) cheltuieli cu consultanța politică;
+
+t) cheltuieli cu consultanța juridică;
+
+u) cheltuieli cu sondajele de opinie naționale și locale;
+
+v) cheltuieli cu onorariile avocaților, executorilor și experților;
+
+w) cheltuieli cu taxele de timbru;
+
+x) cheltuieli cu taxele mărcilor înregistrate;
+
+y) cheltuieli cu penalitățile.
+
+(2) Este interzisă folosirea veniturilor provenite din subvenții de la bugetul de stat pentru oricare alte destinații decât cele prevăzute la alin. (1).
+
+(3) Eficiența și oportunitatea acestor cheltuieli se hotărăsc de organele de conducere ale partidelor politice, potrivit statutului lor și dispozițiilor legale.

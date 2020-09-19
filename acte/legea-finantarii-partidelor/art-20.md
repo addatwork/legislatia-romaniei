@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 20
+
+25% din bugetul anual acordat partidelor politice vor fi împărțite partidelor politice, proporțional cu numărul de voturi valabil exprimate, primite la alegerile locale pentru alegerea consilierilor județeni și consilierilor din cadrul municipiului București, dacă au obținut cel puțin 50 de mandate de consilier județean și de consilier din cadrul municipiului București.

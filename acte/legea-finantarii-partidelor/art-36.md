@@ -1,0 +1,51 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 36
+
+(1) În campania electorală, candidații, partidele politice, alianțele politice, alianțele electorale, organizațiile cetățenilor aparținând minorităților naționale, precum și cetățenii cu drept de vot au dreptul să își exprime opiniile în mod liber și fără nicio discriminare, prin mitinguri, adunări, comunicare directă cu alegătorii, utilizare a televiziunii, a radioului, a presei scrise, a mijloacelor electronice și a celorlalte mijloace de informare în masă.
+
+(2) În campania electorală pot fi utilizate numai următoarele tipuri de materiale de propagandă electorală:
+
+a) afișe electorale cu dimensiunile de cel mult 500 mm o latură și 350 mm cealaltă latură; afișele electorale prin care se convoacă o reuniune electorală vor avea 400 mm o latură și 250 mm cealaltă latură și vor fi amplasate în locurile speciale pentru afișaj;
+
+b) materiale de propagandă electorală audio sau video, difuzate de mass-media audiovizuală;
+
+c) publicitate în presa scrisă;
+
+d) materiale de propagandă electorală online;
+
+e) broșuri, pliante și alte materiale tipărite.
+
+(3) Partidele și alianțele politice, precum și candidații independenți care au comandat materialele de propagandă electorală prevăzute la alin. (2) lit. a), c) și e) au obligația de a imprima pe acestea următoarele date:
+
+a) numele candidatului independent, denumirea partidului politic, a alianței electorale din care acesta face parte sau a alianței politice, după caz;
+
+b) denumirea operatorului economic care le-a realizat;
+
+c) codul unic de identificare prevăzut la art. 34 alin. (13);
+
+d) tirajul, pentru materialele prevăzute la alin. (2) lit. a) și e).
+
+(3^1) Înainte de difuzarea materialelor de propagandă electorală prevăzute la alin. (2) lit. b), mass-media audiovizuală are obligația să comunice datele prevăzute la alin. (3) lit. a), b) și c).
+
+(3^2) În termen de 30 de zile de la data încheierii campaniei electorale, competitorii electorali au obligația de a transmite la Autoritatea Electorală Permanentă o declarație cuprinzând informații privind descrierea materialelor de propagandă electorală online, producția, perioada și spațiul de difuzare a acestora.
+
+(4) Cheltuielile privitoare la realizarea materialelor de propagandă electorală sunt suportate exclusiv de beneficiarii acestora - candidați independenți, partide politice sau alianțe politice.
+
+(5) Producerea și difuzarea de materiale de propagandă electorală în alte condiții decât cele prevăzute de prezenta lege este interzisă.
+
+(6) Partidele și alianțele politice, precum și candidații independenți sunt obligați să declare Autorității Electorale Permanente, prin mandatar financiar, numărul de materiale de propagandă electorală produse și utilizate, defalcat pe categorii, în cel mult 15 zile de la data alegerilor sau a referendumului.
+
+(7) Este considerat material de propagandă electorală orice material scris, audio sau video, care îndeplinește următoarele condiții:
+
+a) se referă în mod direct la un candidat sau partid politic care participă la alegeri sau referendum, clar identificat;
+
+b) este utilizat în perioada campaniei electorale, stabilită potrivit legilor privitoare la organizarea alegerilor;
+
+c) are obiectiv electoral și se adresează publicului larg;
+
+d) depășește limitele activității jurnalistice de informare a publicului.

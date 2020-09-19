@@ -1,0 +1,41 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 42
+
+(1) Autoritatea Electorală Permanentă este abilitată să controleze respectarea prevederilor legale privind veniturile și cheltuielile partidelor politice, ale alianțelor politice sau electorale, ale candidaților independenți, precum și legalitatea finanțării campaniilor electorale.
+
+(2) Controlul privind subvențiile de la bugetul de stat va fi efectuat și de Curtea de Conturi, conform dispozițiilor Legii nr. 94/1992 privind organizarea și funcționarea Curții de Conturi, republicată, cu modificările și completările ulterioare.
+
+(2^1) Curtea de Conturi poate controla legalitatea validării sumelor în vederea rambursării către competitorii electorali în termen de 30 de zile de la data finalizării controlului finanțării campaniei electorale de către Autoritatea Electorală Permanentă.
+
+(2^2) În cazul efectuării de către Curtea de Conturi a controlului prevăzut la alin. (2^1), termenele pentru rambursarea cheltuielilor electorale prevăzute la art. 48 se prelungesc cu 30 de zile.
+
+(3) În cadrul Autorității Electorale Permanente se înființează, în termen de 60 de zile de la data intrării în vigoare a prezentei legi, Departamentul de control al finanțării partidelor politice și a campaniilor electorale, prin suplimentarea schemei de personal existente.
+
+(4) Întreg personalul Autorității Electorale Permanente beneficiază de un spor pentru complexitate a muncii de 30%, aplicat la salariul de bază brut lunar. Prevederile art. 22 alin. (1) din Legea-cadru nr. 284/2010 privind salarizarea unitară a personalului plătit din fonduri publice, cu modificările și completările ulterioare, nu se aplică Autorității Electorale Permanente.
+
+(5) Documentele și informațiile pe care le poate solicita Autoritatea Electorală Permanentă pot fi în legătură exclusiv cu activitățile partidelor politice care privesc obținerea de venituri și realizarea de cheltuieli.
+
+(6) Poate fi numit director general al Departamentului de control al finanțării partidelor politice și a campaniilor electorale orice persoană care îndeplinește cumulativ următoarele condiții:
+
+a) poate ocupa o funcție, în condițiile stabilite la art. 12 alin. (1) lit. a)-h) din Legea nr. 7/2006 privind statutul funcționarului public parlamentar, republicată, cu modificările și completările ulterioare;
+
+b) are studii superioare în domeniul științelor economice sau juridice;
+
+c) nu a fost membru al unui partid politic în ultimii 5 ani.
+
+(7) Concursul pentru ocuparea funcției prevăzute la alin. (5) este organizat de o comisie specială, formată din 7 membri, numită în termen de 30 de zile de la intrarea în vigoare a prezentei legi, prin ordin al președintelui Autorității Electorale Permanente, alcătuită din cadre didactice cu pregătire economică sau juridică.
+
+(8) Comisia prevăzută la alin. (7) va stabili regulamentul de concurs și va desemna candidatul câștigător al concursului, care va fi numit în funcție de către președintele Autorității Electorale Permanente, în termen de 15 zile de la desemnare.
+
+(9) Directorul general al Departamentului de control al finanțării partidelor politice și a campaniilor electorale are următoarele atribuții exclusive:
+
+a) organizează activitatea de control al finanțării partidelor politice;
+
+b) coordonează activitatea personalului din subordine;
+
+c) propune președintelui Autorității Electorale Permanente aplicarea sancțiunilor prevăzute de prezenta lege.

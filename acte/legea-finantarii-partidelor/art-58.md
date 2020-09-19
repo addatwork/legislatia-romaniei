@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 58
+
+Prin regulamentele Camerelor Parlamentului, precum și prin regulamentele consiliilor județene și locale se va reglementa procedura de aplicare a măsurilor prevăzute la art. 57.

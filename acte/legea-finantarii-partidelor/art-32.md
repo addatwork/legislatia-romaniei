@@ -1,0 +1,11 @@
+---
+articol: 32
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 32
+
+(1) Este interzisă finanțarea campaniei electorale, în mod direct sau indirect, de către persoane fizice care nu au cetățenia română sau de către persoane juridice de altă naționalitate decât cea română, cu excepția finanțării de către cetățenii statelor membre ale Uniunii Europene care au domiciliul în România și dețin calitatea de membru al partidului politic la a cărui campanie electorală contribuie financiar.
+
+(2) Sumele astfel primite se confiscă și se fac venit la bugetul de stat.

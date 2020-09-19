@@ -1,0 +1,19 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 18
+
+(1) Partidele politice primesc anual subvenție de la bugetul de stat, în condițiile legii.
+
+(2) Suma alocată anual partidelor politice de la bugetul de stat este de cel puțin 0,01% și de cel mult 0,04% din produsul intern brut. Pentru partidele politice care promovează femei pe listele electorale, pe locuri eligibile, suma alocată de la bugetul de stat va fi majorată dublu proporțional cu numărul mandatelor obținute în alegeri de candidații femei.
+
+(3) Subvenția de la bugetul de stat se acordă în funcție de următoarele criterii:
+
+a) numărul de voturi primite la alegerile generale pentru Camera Deputaților și Senat;
+
+b) numărul de voturi primite la alegerile generale pentru autoritățile administrației publice locale.
+
+(4) În cazul alianțelor politice sau electorale, subvenția se va împărți între membrii alianței după numărul de mandate obținute.

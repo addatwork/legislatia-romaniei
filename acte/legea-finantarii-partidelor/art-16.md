@@ -1,0 +1,31 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 16
+
+(1) Partidele politice nu pot desfășura activități specifice societăților reglementate de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare. Fac excepție următoarele activități din care partidele politice pot obține venituri:
+
+a) editarea, realizarea și difuzarea publicațiilor ori a altor materiale de propagandă și cultură politică proprii;
+
+b) vânzarea de bilete, taxe de participare sau altele asemenea la acțiuni culturale, sportive, precum și la întruniri și seminare cu tematică politică, economică sau socială;
+
+c) vânzarea materialelor tipărite cu însemnele partidului politic;
+
+d) serviciile oferite către membrii partidului pentru organizarea evenimentelor prevăzute la lit. b);
+
+e) închirierea spațiilor aflate în patrimoniul propriu, fără a aduce atingere moralei publice, ordinii sau imaginii partidului politic;
+
+f) înstrăinarea terenurilor și clădirilor din patrimoniu, dar numai după cel puțin 10 ani de la înregistrarea în patrimoniu, cu excepția partidelor politice aflate în curs de dizolvare. Termenul de 10 ani nu se aplică în situația bunurilor imobiliare moștenite;
+
+g) înstrăinarea bunurilor mobile din patrimoniu, numai dacă nu reprezintă activități de producție, comerț sau prestări de servicii;
+
+h) subînchirierea spațiilor primite conform prevederilor art. 26 alin. (1)-(3), pentru organizarea birourilor parlamentare, fără ca valoarea chiriei lunare prevăzute în contractul de subînchiriere să depășească valoarea chiriei lunare prevăzute în contractul de închiriere încheiat cu autoritățile locale. Cheltuielile de întreținere aferente spațiului subînchiriat revin biroului parlamentar, conform contractului încheiat;
+
+i) emiterea carnetelor/legitimațiilor de membru al partidului politic.
+
+(2) Partidele politice pot obține venituri din dobânzi bancare.
+
+(3) Până la data de 30 aprilie a fiecărui an, partidele politice au obligația de a publica în Monitorul Oficial al României, Partea I, cuantumurile totale ale veniturilor obținute în anul fiscal precedent din activitățile prevăzute la alin. (1) și din sursele prevăzute la alin. (2), defalcate pe fiecare tip de activitate și sursă.

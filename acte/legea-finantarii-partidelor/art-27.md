@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 27
+
+Plata tuturor cheltuielilor legate de telecomunicații, energie electrică și termică, gaze, apă, canal etc. ale unui partid cade în sarcina exclusivă a acestuia și se face la tariful spațiilor cu destinație de locuință.

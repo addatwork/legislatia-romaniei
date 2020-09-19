@@ -1,0 +1,21 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Prezenta lege reglementează finanțarea activității partidelor politice și a campaniilor electorale, precum și controlul finanțării activității partidelor politice și a campaniilor electorale.
+
+(2) Principiile finanțării activității partidelor politice și a campaniilor electorale sunt următoarele:
+
+a) principiul legalității;
+
+b) principiul egalității de șanse;
+
+c) principiul transparenței veniturilor și cheltuielilor;
+
+d) principiul independenței partidelor politice și a candidaților față de finanțatori;
+
+e) principiul integrității competiției politice și electorale.

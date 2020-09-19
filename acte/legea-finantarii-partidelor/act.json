@@ -1,0 +1,81 @@
+{
+  "cod": "legea-finantarii-partidelor",
+  "titlu": "Finanțarea partidelor politice și a campaniilor electorale (Legea nr. 334/2006)",
+  "in_vigoare_din": "2020-09-19",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 446 din 23 iunie 2015",
+  "act_modificator": {
+    "titlu": "Legea nr. 202/2020",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 849 din 16 septembrie 2020",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/230031"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/229493",
+  "articole": 68,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Finanțarea privată"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Cotizații"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Donații"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Alte surse de venituri"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Finanțarea publică. Subvenții de la bugetul de stat"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Finanțarea în timpul campaniilor electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Contribuțiile pentru campania electorală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Mandatarul financiar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Limitele maxime ale cheltuielilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Controlul finanțării partidelor politice și a campaniilor electorale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

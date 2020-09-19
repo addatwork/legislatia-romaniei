@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 3-a"]
+---
+
+# Articolul 40
+
+Atunci când un candidat este propus pentru mai multe funcții într-o campanie electorală, limita maximă a cheltuielilor ce pot fi efectuate se stabilește la valoarea cea mai mare, potrivit art. 37.

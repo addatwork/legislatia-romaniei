@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 9
+
+Donațiile în bani a căror valoare depășește 10 salarii de bază minime brute pe țară se vor efectua numai prin conturi bancare.

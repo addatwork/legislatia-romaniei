@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 3-a"]
+---
+
+# Articolul 37
+
+Limitele maxime ale cheltuielilor care pot fi efectuate în campania electorală sau pentru referendum într-o circumscripție electorală națională sau într-o circumscripție electorală județeană/a municipiului București/externă, după caz, trebuie să se încadreze în limitele maxime ale contribuțiilor pentru campania electorală sau pentru referendum, prevăzute la art. 28-31 pentru circumscripția electorală respectivă.

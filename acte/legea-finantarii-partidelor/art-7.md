@@ -1,0 +1,17 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 7
+
+(1) Sumele de bani care fac obiectul împrumuturilor primite de către un partid politic într-un an fiscal nu pot depăși 0,025% din veniturile prevăzute în bugetul de stat pe anul respectiv.
+
+(2) Sumele de bani care fac obiectul împrumuturilor primite de către un partid politic de la o persoană fizică într-un an pot fi de până la 200 de salarii de bază minime brute pe țară, la valoarea existentă la data de 1 ianuarie a anului respectiv.
+
+(3) Sumele de bani care fac obiectul împrumuturilor primite de către un partid politic de la o persoană juridică într-un an pot fi de până la 500 de salarii de bază minime brute pe țară, la valoarea existentă la data de 1 ianuarie a anului respectiv.
+
+(4) Valoarea totală a sumelor de bani care fac obiectul împrumuturilor acordate partidelor politice de către persoanele juridice controlate direct sau indirect de o altă persoană ori de un grup de persoane fizice sau juridice nu poate depăși limitele prevăzute la alin. (1)-(3).
+
+(5) Prevederile art. 6 alin. (7)-(9), precum și ale art. 14 alin. (1)-(3) se aplică în mod corespunzător.

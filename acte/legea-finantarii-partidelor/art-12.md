@@ -1,0 +1,13 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 12
+
+(1) Toate donațiile, inclusiv cele confidențiale, vor fi înregistrate și evidențiate în mod corespunzător în documentele contabile, cu menționarea datei la care au fost făcute și a altor informații care să permită identificarea surselor de finanțare și a donatorilor.
+
+(2) Donațiile de bunuri și servicii prestate cu titlu gratuit vor fi reflectate în contabilitate la valoarea de piață de la momentul donației.
+
+(3) Nu sunt considerate donații activitățile prestate pe bază de voluntariat în condițiile legii.

@@ -1,0 +1,11 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 54
+
+(1) Contravențiile prevăzute la art. 52 se constată de către reprezentanții Autorității Electorale Permanente, iar sancțiunea se aplică prin decizie a Autorității Electorale Permanente.
+
+(2) Decizia Autorității Electorale Permanente poate fi atacată la instanța competentă, în condițiile legii.

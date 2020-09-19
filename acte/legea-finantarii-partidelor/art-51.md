@@ -1,0 +1,11 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 51
+
+(1) Autoritatea Electorală Permanentă are obligația de a publica pe pagina de internet proprie toate raportările obligatorii a fi publicate în Monitorul Oficial al României, Partea I, conform art. 5 alin. (4), art. 13 alin. (1) și (2), art. 15 alin. (3), art. 16 alin. (3), art. 17 alin. (4) și art. 47 alin. (3), precum și declarațiile prevăzute la art. 28.
+
+(2) Partidele politice au obligația să furnizeze în format electronic datele prevăzute la alin. (1).

@@ -1,0 +1,11 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 53
+
+(1) În situațiile prevăzute la art. 52 alin. (1)-(3), contravenientul varsă la bugetul de stat sumele de bani și/sau contravaloarea în bani a bunurilor și serviciilor care au constituit obiectul contravenției, pe baza hotărârii Autorității Electorale Permanente.
+
+(2) În același mod se fac venit la bugetul de stat donațiile acceptate de un partid politic în curs de dizolvare sau de un partid politic care acționează în baza statutului modificat, deși modificările nu au fost comunicate Tribunalului București, conform prevederilor legale, sau instanța a respins cererea de încuviințare a modificării statutului.

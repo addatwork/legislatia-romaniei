@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 29
+
+Primirea altor materiale de propagandă electorală decât cele prevăzute la art. 15 alin. (2) de către partidele politice, alianțele politice, alianțele electorale și candidații independenți este interzisă.

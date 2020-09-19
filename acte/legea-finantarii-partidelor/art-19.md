@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 19
+
+75% din bugetul anual acordat partidelor politice vor fi împărțite partidelor politice, proporțional cu numărul de voturi primite la alegerile parlamentare, respectiv media voturilor valabil exprimate pentru Camera Deputaților și Senat, dacă au realizat pragul electoral.

@@ -1,0 +1,9 @@
+---
+articol: 61
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 61
+
+Datele cu caracter personal prelucrate de Autoritatea Electorală Permanentă sunt protejate de legea specială și nu pot fi utilizate în alte scopuri decât cele prevăzute de aceasta.

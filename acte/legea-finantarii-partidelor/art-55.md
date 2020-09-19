@@ -1,0 +1,9 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 55
+
+Prevederile art. 52 și 54 se completează cu dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

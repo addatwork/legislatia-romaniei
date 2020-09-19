@@ -1,0 +1,11 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 3-a"]
+---
+
+# Articolul 39
+
+(1) În termen de 15 zile de la data desfășurării alegerilor, partidele politice, alianțele politice și candidații independenți vor depune la Autoritatea Electorală Permanentă o declarație privind respectarea plafoanelor prevăzute la art. 37.
+
+(2) Sumele ce depășesc plafoanele prevăzute la art. 37 se fac venit la bugetul de stat.

@@ -1,0 +1,31 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 3-a"]
+---
+
+# Articolul 38
+
+(1) Cheltuielile aferente campaniei electorale pot fi efectuate numai prin intermediul conturilor prevăzute la art. 28 și 30.
+
+(2) Contribuțiile pentru campania electorală pot avea numai următoarele destinații:
+
+a) cheltuieli pentru producția și difuzarea materialelor de propagandă electorală la radio, televiziune și în presa scrisă în cuantum de maximum 40% din totalul cheltuielilor care pot fi efectuate în campania electorală;
+
+b) cheltuieli pentru producția și difuzarea materialelor de propagandă electorală online, în cuantum de maximum 30% din totalul cheltuielilor care pot fi efectuate în campania electorală;
+
+c) cheltuieli pentru cercetări sociologice, în cuantum de maximum 30% din totalul cheltuielilor care pot fi efectuate în campania electorală;
+
+d) cheltuieli pentru afișe electorale, în cuantum de maximum 20% din totalul cheltuielilor care pot fi efectuate în campania electorală;
+
+e) cheltuieli pentru broșuri, pliante și alte materiale de propagandă electorală tipărite, în cuantum de maximum 50% din totalul cheltuielilor care pot fi efectuate în campania electorală;
+
+f) cheltuieli aferente serviciilor de telefonie și internet, cheltuieli de transport și cazare ale candidaților, cheltuieli de hrană, cazare și transport ale voluntarilor și ale membrilor partidului politic, cheltuieli pentru închirierea de spații și echipamente, cheltuieli pentru vestimentația voluntarilor și a membrilor partidului politic inscripționată cu denumirea sau numele competitorului electoral, cheltuieli de protocol destinate organizării de reuniuni electorale, cheltuieli pentru asistență juridică și alte tipuri de consultanță, precum și pentru plata serviciilor mandatarilor financiari, în cuantum de maximum 30% din totalul cheltuielilor care pot fi efectuate în campania electorală;
+
+g) cheltuieli pentru comisioane bancare.
+
+(3) Prevederile alin. (1) și (2) se aplică în mod corespunzător campaniei pentru referendum.
+
+(4) Sumele de bani primite de la candidații propuși pentru alegeri de un partid politic sunt considerate donații și li se aplică în mod corespunzător prevederile prezentei legi.
+
+(5) Dispozițiile prezentei legi nu se aplică depozitelor constituite în vederea depunerii candidaturilor pentru funcția de deputat sau senator, prevăzute la art. 29 alin. (5)-(7) din Legea nr. 35/2008 pentru alegerea Camerei Deputaților și a Senatului și pentru modificarea și completarea Legii nr. 67/2004 pentru alegerea autorităților administrației publice locale, a Legii administrației publice locale nr. 215/2001 și a Legii nr. 393/2004 privind Statutul aleșilor locali, cu modificările și completările ulterioare.

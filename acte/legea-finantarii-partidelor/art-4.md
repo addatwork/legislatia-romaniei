@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 4
+
+Eficiența și oportunitatea cheltuielilor partidelor politice, alianțelor politice și ale organizațiilor cetățenilor aparținând minorităților naționale se hotărăsc de către organele de conducere ale acestora, potrivit statutului lor.
