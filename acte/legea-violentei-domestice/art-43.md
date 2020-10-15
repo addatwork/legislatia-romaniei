@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 43
+
+În cazurile prevăzute la art. 40 alin. (3) și art. 34 alin. (6), victima poate renunța, potrivit prevederilor art. 406 din Legea nr. 134/2010, republicată, cu modificările și completările ulterioare, la judecarea cererii privind ordinul de protecție.

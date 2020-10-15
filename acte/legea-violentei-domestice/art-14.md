@@ -16,8 +16,4 @@ c) identificarea situațiilor de risc pentru părțile implicate în conflict ș
 
 d) colaborarea cu instituții locale de protecție a copilului și raportarea cazurilor, în conformitate cu legislația în vigoare;
 
-e) abrogată;
-
-f) abrogată;
-
-g) instrumentarea cazului împreună cu asistentul social.
+e) instrumentarea cazului împreună cu asistentul social.

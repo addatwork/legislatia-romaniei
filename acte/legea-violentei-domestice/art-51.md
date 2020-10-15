@@ -1,10 +1,10 @@
 ---
-articol: 35^1
+articol: 51
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul VI"]
 ---
 
-# Articolul 35^1
+# Articolul 51
 
 (1) Intervenția de urgență se realizează din perspectiva acordării serviciilor sociale prin intermediul unei echipe mobile formate din reprezentanți ai Serviciului Public de Asistență Socială, denumit în continuare SPAS.
 

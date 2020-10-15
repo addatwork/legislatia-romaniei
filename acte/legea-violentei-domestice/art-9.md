@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 9
 
-(1) Ministerul Muncii și Protecției Sociale, Ministerul Afacerilor Interne, Ministerul Educației și Cercetării, Ministerul Sănătății și Ministerul Transporturilor, Infrastructurii și Comunicațiilor elaborează și difuzează materiale documentare privind prevenirea, cauzele și consecințele violenței domestice.
+(1) Ministerul Muncii și Protecției Sociale, Ministerul Afacerilor Interne, Ministerul Educației și Cercetării, Ministerul Sănătății și Ministerul Transporturilor, Infrastructurii și Comunicațiilor, elaborează și difuzează materiale documentare privind prevenirea, cauzele și consecințele violenței domestice.
 
 (2) Ministerul Sănătății are obligația de a elabora instrucțiuni pentru a se asigura de faptul că medicii de familie și medicii specialiști din sistemul de sănătate public sau privat notează în fișa pacientului suspiciunile de violență domestică.
 

@@ -18,15 +18,15 @@ d) să dezvolte programe de prevenire și combatere a violenței domestice;
 
 e) să sprijine accesul agresorilor familiali la consiliere psihologică, psihoterapie, tratamente psihiatrice, de dezintoxicare și dezalcoolizare;
 
-f) să elaboreze și să implementeze proiecte în domeniul prevenirii și combaterii violenței în familie;
+f) să elaboreze și să implementeze proiecte în domeniul prevenirii și combaterii violenței domestice;
 
 g) să își prevadă în bugetul anual sume pentru susținerea serviciilor sociale și a altor măsuri de asistență socială pentru victimele violenței domestice și pentru alte măsuri ce vizează prevenirea și combaterea violenței domestice;
 
 h) să suporte, din bugetul local, în cazurile de violență domestică constatate în urma luării în evidență a victimei de către serviciile publice de asistență socială, cheltuielile cu întocmirea actelor juridice, precum și cele necesare pentru obținerea certificatelor medico-legale pentru victimele violenței domestice;
 
-h^1) să suporte, din bugetul local, în cazurile de violență domestică constatate în urma luării în evidență a victimei de către serviciile publice de asistență socială, cheltuielile cu asistența medicală a victimelor violenței domestice care nu sunt asigurate medical;
+i) să suporte, din bugetul local, în cazurile de violență domestică constatate în urma luării în evidență a victimei de către serviciile publice de asistență socială, cheltuielile cu asistența medicală a victimelor violenței domestice care nu sunt asigurate medical;
 
-i) să colaboreze la implementarea unui sistem de înregistrare, raportare și management al cazurilor de violență domestică.
+j) să colaboreze la implementarea unui sistem de înregistrare, raportare și management al cazurilor de violență domestică.
 
 (2) Autoritățile administrației publice locale desemnează personalul specializat să implementeze sistemul de înregistrare, raportare și management al cazurilor de violență domestică.
 

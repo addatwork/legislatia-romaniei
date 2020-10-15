@@ -1,29 +1,19 @@
 ---
 articol: 40
 titlu: ""
-cale: ["Capitolul VI"]
+cale: ["Capitolul V"]
 ---
 
 # Articolul 40
 
-(1) Constituie contravenții, dacă potrivit legii penale nu constituie infracțiuni, și se sancționează cu amendă între 1.000 lei și 5.000 lei următoarele fapte:
+(1) Cererea pentru emiterea ordinului de protecție este de competența judecătoriei de pe raza teritorială în care își are domiciliul sau reședința victima.
 
-a) refuzul primirii în adăpost ori refuzul de a acorda, la solicitarea motivată a asistentului social, îngrijire medicală gratuită celui aflat în suferință vizibilă, pentru înlăturarea consecințelor violențelor;
+(2) Cererea pentru emiterea ordinului poate fi introdusă de victimă personal sau prin reprezentant legal.
 
-b) schimbarea destinației adăpostului.
+(3) Cererea poate fi introdusă în numele victimei și de:
 
-(2) Constituie contravenție și se sancționează cu amendă între 500 lei și 1.000 lei refuzul părăsirii adăpostului, indiferent de motiv, în momentul în care condițiile care au determinat internarea au dispărut.
+a) procuror;
 
-(3) Constituie contravenție și se sancționează cu amendă între 500 lei și 1.000 lei încercarea persoanei care a comis acte de agresiune de a pătrunde în incinta adăpostului în care se află sau crede că se află victima.
+b) reprezentantul autorității sau structurii competente, la nivelul unității administrativ-teritoriale, cu atribuții în materia protecției victimelor violenței domestice;
 
-(3^1) Constituie contravenții, dacă potrivit legii penale nu constituie infracțiuni, și se sancționează cu amendă de la 2.000 lei la 7.000 lei următoarele fapte:
-
-a) nerespectarea obligației de a lua măsurile specifice prevăzute la art. 13 alin. (1);
-
-b) nerespectarea obligației prevăzute la art. 16^1 alin. (2).
-
-(3^2) Constatarea contravențiilor și aplicarea sancțiunilor prevăzute la alin. (3^1) se realizează de către inspectorii sociali, conform prevederilor legale aplicabile în materie contravențională.
-
-(4) Contravențiile se constată și sancțiunile se aplică, conform legii, de către asistenții sociali, primar sau împuterniciții acestuia.
-
-(5) Contravențiilor le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.
+c) reprezentantul oricăruia dintre furnizorii de servicii sociale în domeniul prevenirii și combaterii violenței domestice, acreditați conform legii, cu acordul victimei.

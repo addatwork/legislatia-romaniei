@@ -10,4 +10,4 @@ cale: ["Capitolul II"]
 
 (2) Ministerul Educației și Cercetării stabilește procedura aplicabilă de către inspectoratele școlare județene în vederea transferării urgente, cu caracter temporar, a copiilor victime sau martori ai violenței domestice la unitatea școlară recomandată de către instituțiile care oferă servicii sociale pentru prevenirea și combaterea violenței domestice.
 
-(3) Ministerul Educației și Cercetării realizează, cu sprijinul celorlalte ministere implicate și în colaborare cu organizațiile neguvernamentale cu activitate în domeniu, programe educative pentru cadre didactice, părinți și copii, în vederea prevenirii violenței domestice, a hărțuirii și a violenței sexuale, inclusiv parteneriate școală - comunitate - familie.
+(3) Ministerul Educației și Cercetării realizează, cu sprijinul celorlalte ministere implicate și în colaborare cu organizațiile neguvernamentale cu activitate în domeniu, programe educative pentru cadre didactice, părinți și copii, în vederea prevenirii violenței domestice, a hărțuirii și a violenței sexuale, inclusiv parteneriate școală-comunitate-familie.

@@ -20,7 +20,7 @@ d) condițiile și procedura pentru acordarea asistenței juridice gratuite;
 
 e) drepturile procesuale ale persoanei vătămate, ale părții vătămate și ale părții civile;
 
-f) condițiile și procedura pentru acordarea compensațiilor financiare de către stat, potrivit legii.
+f) condițiile și procedura pentru acordarea compensațiilor financiare de către stat, potrivit legii;
 
 g) măsurile ce pot fi dispuse prin ordinul de protecție provizoriu și, după caz, prin ordinul de protecție, demersurile necesare pentru emiterea acestora și procedura de judecată.
 
@@ -32,7 +32,7 @@ g) măsurile ce pot fi dispuse prin ordinul de protecție provizoriu și, după 
 
 (6) Autoritățile locale au obligația de a asigura în cadrul serviciilor sociale existente găzduire pentru agresori în cadrul centrelor rezidențiale pentru persoanele fără adăpost și adăposturilor de noapte, care funcționează în conformitate cu Legea asistenței sociale nr. 292/2011, cu modificările și completările ulterioare.
 
-(7) Atribuțiile comisiei județene pentru egalitate de șanse se completează după cum urmează:
+(7) Atribuțiile comisiei județene în domeniul egalității de șanse între femei și bărbați se completează după cum urmează:
 
 a) promovarea abordării integrate a principiului egalității de șanse între femei și bărbați în scopul prevenirii și combaterii violenței domestice;
 

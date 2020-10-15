@@ -22,7 +22,7 @@ E-mail:
 
 Persoana desemnată cu formularea cererii:
 
-I^1. Date privind agresorul
+II. Date privind agresorul
 
 Numele și prenumele:
 
@@ -34,7 +34,7 @@ Fax:
 
 E-mail:
 
-II. Asistența juridică
+III. Asistența juridică
 
 Victima are un avocat?
 
@@ -42,61 +42,61 @@ Dacă victima nu are avocat, i se va acorda asistență juridică din oficiu.
 
 DA/NU
 
-III. Date privind victima violenței domestice
+IV. Date privind victima violenței domestice
 
 Numele:
 
 Prenumele:
 
-Locul și data nașterii
+Locul și data nașterii:
 
-Cetățenia
+Cetățenia:
 
 Sexul: F/M
 
-Prenumele tatălui
+Prenumele tatălui:
 
-Prenumele mamei
+Prenumele mamei:
 
 Act de identitate: CI/BI/Pașaport
 
-Serie nr.
+Serie ............ nr. ...................
 
 CNP
 
-Adresa*1): Dorește să rămână secretă?
+Adresa^1): Dorește să rămână secretă?
 
 DA/NU
 
-Telefon*2): Dorește ca numărul să rămână secret?
+Telefon^2): Dorește ca numărul să rămână secret?
 
 DA/NU
 
-*1) Dacă victima declară că dorește să abandoneze domiciliul familial, nu este necesar să se indice noua adresă la care se mută, ci doar adresa unde locuiește în prezent. Adresa indicată trebuie să fie una la care partea poate primi citațiile și celelalte acte de procedură.
+^1) Dacă victima declară că dorește să abandoneze domiciliul familial, nu este necesar să se indice noua adresă la care se mută, ci doar adresa unde locuiește în prezent. Adresa indicată trebuie să fie una la care partea poate primi citațiile și celelalte acte de procedură.
 
-*2) Poate fi indicat orice număr la care reclamantul are garanția că va putea primi citațiile și celelalte acte de procedură.
+^2) Poate fi indicat orice număr la care reclamantul are garanția că va putea primi citațiile și celelalte acte de procedură.
 
-IV. Reprezentantul legal al victimei (dacă este cazul)
+V. Reprezentantul legal al victimei (dacă este cazul)
 
 Numele:
 
 Prenumele:
 
-Locul și data nașterii
+Locul și data nașterii:
 
-Cetățenia
+Cetățenia:
 
-Sexul F/M
+Sexul: F/M
 
-Prenumele tatălui
+Prenumele tatălui:
 
-Prenumele mamei
+Prenumele mamei:
 
-Adresa
+Adresa:
 
-Telefon
+Telefon:
 
-V. Relația dintre victima violenței domestice și persoana împotriva căreia se solicită emiterea ordinului de protecție (pârât)
+VI. Relația dintre victima violenței domestice și persoana împotriva căreia se solicită emiterea ordinului de protecție (pârât)
 
 1. Victima a mai formulat anterior vreo cerere, plângere, reclamație etc. împotriva aceleiași persoane?
 
@@ -118,7 +118,7 @@ DA/NU
 | --- | --- | --- |
 |  |  |  |
 
-VI. Descrierea faptelor pentru care se solicită emiterea ordinului de protecție
+VII. Descrierea faptelor pentru care se solicită emiterea ordinului de protecție
 
 1. Relatarea faptelor și locul desfășurării lor
 
@@ -142,7 +142,7 @@ NOTĂ: Dacă la pct. 8 răspunsul a fost DA, menționați hotărârile judecăto
 
 Ordinul de protecție emis a fost respectat DA/NU.
 
-VII. Asistența medicală a victimei
+VIII. Asistența medicală a victimei
 
 1. Victima a suferit leziuni fizice sau a fost maltratată psihologic?
 
@@ -156,9 +156,11 @@ DA/NU
 
 DA/NU
 
-În caz afirmativ, acestea se vor anexa în copie. În caz negativ, se vor indica centrul medical și data consultului medical.
+În caz afirmativ, acestea se vor anexa în copie.
 
-VIII. Măsurile care se solicită a fi dispuse prin ordinul de protecție
+În caz negativ, se vor indica centrul medical și data consultului medical.
+
+IX. Măsurile care se solicită a fi dispuse prin ordinul de protecție
 
 a) evacuarea temporară a pârâtului din locuință, indiferent dacă acesta este titularul dreptului de proprietate;
 
@@ -212,17 +214,15 @@ i) suportarea de către pârât a chiriei și/sau a întreținerii pentru locuin
 
 DA/NU
 
-IX. Alte măsuri
+X. Alte măsuri
 
 1. Victima are o activitate remunerată?
 
-În caz afirmativ, se va indica, cu aproximație, suma pe care o primește
+În caz afirmativ, se va indica, cu aproximație, suma pe care o primește.
 
 DA/NU
 
-2. Pârâtul are loc de muncă sau desfășoară o activitate remunerată?
-
-În caz afirmativ, se indică suma lunară aproximativă pe care pârâtul o primește, dacă se cunoaște.
+2. Pârâtul are loc de muncă sau desfășoară o activitate remunerată? În caz afirmativ, se indică suma lunară aproximativă pe care pârâtul o primește, dacă se cunoaște.
 
 DA/NU
 
@@ -232,10 +232,14 @@ DA/NU
 
 DA/NU
 
-X. Alte precizări considerate ca relevante
+XI. Alte precizări considerate ca relevante
 
-Data .............................
+Data
 
-Semnătura .............................
+.............................
+
+Semnătura
+
+.............................
 
 Domnului președinte al Judecătoriei ............................

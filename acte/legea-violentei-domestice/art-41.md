@@ -1,9 +1,11 @@
 ---
 articol: 41
 titlu: ""
-cale: ["Capitolul VII"]
+cale: ["Capitolul V"]
 ---
 
 # Articolul 41
 
-Prezenta lege intră în vigoare la 90 de zile de la data publicării ei în Monitorul Oficial al României, Partea I.
+(1) Cererea privind emiterea ordinului de protecție se întocmește potrivit formularului de cerere prevăzut în anexa care face parte integrantă din prezenta lege.
+
+(2) Cererea este scutită de taxa judiciară de timbru.

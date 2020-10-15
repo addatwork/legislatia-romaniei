@@ -1,10 +1,10 @@
 ---
-articol: 35^2
+articol: 52
 titlu: ""
-cale: ["Capitolul IV"]
+cale: ["Capitolul VI"]
 ---
 
-# Articolul 35^2
+# Articolul 52
 
 (1) Pentru verificarea semnalărilor privind violența domestică, reprezentanții SPAS au drept de acces în sediile sau punctele de lucru ale persoanelor juridice, precum și la domiciliul persoanelor fizice.
 

@@ -6,12 +6,6 @@ cale: ["Capitolul V"]
 
 # Articolul 39
 
-Finanțarea serviciilor sociale pentru prevenirea și combaterea violenței domestice se asigură din:
+(1) Durata măsurilor dispuse prin ordinul de protecție se stabilește de judecător, fără a putea depăși 6 luni de la data emiterii ordinului.
 
-a) bugetele locale ale autorităților administrației publice locale care au aprobat înființarea acestora, precum și din subvenții acordate în condițiile legii;
-
-b) sume din donații și sponsorizări;
-
-c) fonduri externe, rambursabile și nerambursabile;
-
-d) din alte surse, cu respectarea legislației în domeniu.
+(2) Dacă hotărârea nu cuprinde nicio mențiune privind durata măsurilor dispuse, acestea vor produce efecte pentru o perioadă de 6 luni de la data emiterii ordinului.
