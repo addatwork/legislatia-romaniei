@@ -20,7 +20,9 @@ e) pentru producția de vinuri între 5.001 și 10.000 hl pe an - 25.000 lei;
 
 f) pentru producția de vinuri peste 10.000 hl pe an - 50.000 lei;
 
-g) pentru producția de băuturi fermentate, altele decât bere și vinuri, de maximum 5.000 hl pe an - 75.000 lei;
+f^1) pentru producția de vinuri fermentate, altele decât bere și vinuri, de maximum 1.000 hl pe an - 15.000lei;
+
+g) pentru producția de băuturi fermentate, altele decât bere și vinuri, între 1.000 și 5.000 hl pe an - 75.000 lei;
 
 h) pentru producția de băuturi fermentate, altele decât bere și vinuri, peste 5.000 hl pe an - 150.000 lei;
 

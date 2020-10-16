@@ -6,17 +6,17 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 3-a"]
 
 # Punctul 6 din titlul VIII
 
-(1) În aplicarea art. 345 alin. (1) din Codul fiscal, pentru produsele accizabile prevăzute la nr. crt. 5-9 din anexa nr. 1 la titlul VIII din Codul fiscal, sumele reprezentând contribuția pentru finanțarea unor cheltuieli de sănătate prevăzută la titlul XI din Legea nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările ulterioare, se virează în conturi colectoare deschise în structura clasificației bugetare la Trezoreria Statului de către persoana plătitoare de accize.
+(1) Abrogat.
 
-(2) În aplicarea art. 345 alin. (2) lit. b) din Codul fiscal, în cazul importului, sumele reprezentând contribuția pentru finanțarea unor cheltuieli de sănătate se virează de către autoritatea vamală în ziua lucrătoare imediat următoare celei în care accizele au fost încasate.
+(2) Abrogat.
 
-(3) Pentru produsele accizabile prevăzute la nr. crt. 1-7 din anexa nr. 1 la titlul VIII din Codul fiscal, cota de 1% datorată Ministerului Tineretului și Sportului, prevăzută în Legea educației fizice și sportului nr. 69/2000, cu modificările și completările ulterioare, se aplică asupra valorii accizelor datorate, diminuată cu suma reprezentând contribuția pentru finanțarea unor cheltuieli de sănătate prevăzută la titlul XI din Legea nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările ulterioare.
+(3) Abrogat.
 
-(4) În aplicarea art. 345 alin. (1) din Codul fiscal, sumele reprezentând cota de 1% prevăzute la alin. (3) se virează potrivit prevederilor art. 46 din Regulamentul de punere în aplicare a dispozițiilor Legii educației fizice și sportului nr. 69/2000, aprobat prin Hotărârea Guvernului nr. 884/2001, în termenul prevăzut la art. 345 alin. (1) din Codul fiscal.
+(4) Abrogat.
 
-(5) În aplicarea art. 345 alin. (2) lit. b) din Codul fiscal, în cazul importului, sumele reprezentând cota de 1% prevăzute la alin. (3) se virează de către autoritatea vamală, în ziua lucrătoare imediat următoare celei în care accizele au fost încasate, în contul Ministerului Tineretului și Sportului, prevăzut la art. 45 din regulamentul aprobat prin Hotărârea Guvernului nr. 884/2001.
+(5) Abrogat.
 
-(6) Valoarea accizelor de plată la bugetul de stat reprezintă valoarea accizelor datorate determinată potrivit pct. 5 alin. (1), din care se deduce contribuția pentru finanțarea unor cheltuieli de sănătate menționată la alin. (1), cota de 1% menționată la alin. (3) și, după caz, contravaloarea marcajelor utilizate pentru marcarea produselor supuse acestui regim potrivit art. 421 din Codul fiscal.
+(6) Valoarea accizelor de plată la bugetul de stat reprezintă valoarea accizelor datorate determinată potrivit pct. 5 alin. (1), din care se deduce contravaloarea marcajelor utilizate pentru marcarea produselor supuse acestui regim potrivit art. 421 din Codul fiscal, după caz.
 
 (7) În sensul art. 345 alin. (3) din Codul fiscal, livrarea produselor energetice prevăzute la art. 355 alin. (3) lit. a)-e) din Codul fiscal din antrepozitele fiscale sau din locurile în care au fost recepționate de către destinatarii înregistrați se efectuează numai în momentul în care furnizorul deține documentul care atestă plata la bugetul de stat a contravalorii accizelor aferente cantității ce urmează a fi facturată cumpărătorului.
 

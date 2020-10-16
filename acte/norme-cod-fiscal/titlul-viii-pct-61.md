@@ -26,6 +26,8 @@ b) administratorul solicitantului nu are înscrise fapte de natura celor prevăz
 
 c) solicitantul deține, sub orice formă legală, utilajele, terenurile și clădirile;
 
+d) solicitantul nu înregistrează obligații fiscale restante la bugetul general consolidat de natura celor administrate de Agenția Națională de Administrare Fiscală.
+
 (8) Autoritatea vamală teritorială atribuie și înscrie pe autorizația de utilizator final un cod de utilizator, modelul autorizației fiind prevăzut în anexa nr. 25.
 
 (9) După emiterea autorizației de utilizator final, autoritatea vamală teritorială transmite, la cerere, o copie a acestei autorizații operatorului economic care furnizează produsele energetice în regim de exceptare de accize.

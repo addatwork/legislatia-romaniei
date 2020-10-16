@@ -8,23 +8,15 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 3-a"]
 
 (1) Garanția prevăzută la art. 348 alin. (1) din Codul fiscal se constituie în favoarea autorității fiscale teritoriale.
 
-(2) Garanția prevăzută la alin. (1) poate fi constituită sub formă de:
+(2) Abrogat.
 
-a) depozit în numerar;
-
-b) garanție personală.
-
-(3) În cazul garanției constituite sub formă de depozit în numerar se aplică următoarele reguli:
+(3) În cazul garanției constituite potrivit art. 348 alin. (1) lit. a) din Codul fiscal se aplică următoarele reguli:
 
 a) se consemnează mijloacele bănești la unitatea Trezoreriei Statului la care este arondată autoritatea fiscală teritorială;
 
 b) orice dobândă plătită de trezorerie în legătură cu depozitul aparține deponentului.
 
-(4) În cazul garanției constituite sub formă de garanție personală se aplică următoarele reguli:
-
-a) garantul trebuie să fie o societate bancară înregistrată în Uniunea Europeană și Spațiul Economic European, autorizată să își desfășoare activitatea pe teritoriul României;
-
-b) trebuie să existe o scrisoare de garanție bancară ori un instrument de garantare emis în condițiile legii de către o societate bancară în favoarea autorității fiscale teritoriale la care operatorul economic este înregistrat ca plătitor de impozite și taxe.
+(4) Abrogat.
 
 (5) Antrepozitarul autorizat pentru producție nou-înființat are obligația de a constitui o garanție al cărei nivel corespunde unei cote de 6% din valoarea accizelor aferente produselor accizabile estimate a fi realizate în primul an de activitate.
 
@@ -48,7 +40,9 @@ e) pentru producția de vinuri între 5.001 hl și 10.000 hl pe an - 23.690 lei;
 
 f) pentru producția de vinuri peste 10.000 hl pe an - 47.380 lei;
 
-g) pentru producția de băuturi fermentate, altele decât bere și vinuri, de maximum 5.000 hl pe an - 94.760 lei;
+f^1) pentru producția de băuturi fermentate, altele decât bere și vinuri, de maximum 1.000 hl pe an - 18.952 lei;
+
+g) pentru producția de băuturi fermentate, altele decât bere și vinuri, între 1.000 și 5.000 hl pe an - 94.760 lei;
 
 h) pentru producția de băuturi fermentate, altele decât bere și vinuri, peste 5.000 hl pe an - 236.901 lei;
 
@@ -138,6 +132,8 @@ a) înregistrează întârzieri de la plata accizelor peste termenul prevăzut l
 
 b) înregistrează întârzieri de la plata altor obligații fiscale de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, cu mai mult de 30 de zile față de termenul legal de plată, autoritatea fiscală teritorială dispune executarea garanției și comunică acest fapt autorității vamale teritoriale în termen de cel mult două zile lucrătoare de la data executării garanției.
 
+(34^1) În cazul garanțiilor prevăzute la art. 348 alin. (1) din Codul fiscal, autoritatea fiscală teritorială dispune instituției de credit/societății de asigurare emitente a scrisorii de garanție/poliței de asigurare de garanție ori unității de Trezorerie a Statului, după caz, virarea sumei de bani în conturile de venituri bugetare corespunzătoare, în situațiile prevăzute la alin. (34).
+
 (35) Garanțiile constituite de antrepozitarii autorizați se depun la autoritatea fiscală teritorială în termen de maximum 30 de zile lucrătoare de la data când devine valabilă autorizația. Diferențele rezultate din actualizarea sau executarea garanției constituite de antrepozitarii autorizați, destinatarii înregistrați, expeditorii înregistrați, importatorii autorizați și reprezentanții fiscali se regularizează prin depunerea la autoritatea fiscală teritorială, în termen de maximum 30 de zile lucrătoare de la data actualizării sau executării garanției, după caz, a unui depozit în numerar sau a unei garanții personale. În termen de 5 zile lucrătoare de la data constituirii/reîntregirii garanției, autoritatea fiscală teritorială transmite la autoritatea vamală teritorială o copie a documentului care atestă constituirea/ reîntregirea garanției.
 
 (36) În toate situațiile, valoarea accizelor care constituie baza de calcul pentru stabilirea/actualizarea garanției se determină prin aplicarea nivelurilor accizelor în vigoare la momentul constituirii garanției, prevăzute în anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Codul fiscal, actualizate potrivit art. 342 din Codul fiscal.
@@ -151,6 +147,8 @@ b) înregistrează întârzieri de la plata altor obligații fiscale de natura c
 a) cu 50%, în situația în care în ultimii 2 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită;
 
 b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită.
+
+(39^1) Valoarea garanției reduse pentru antrepozitarii autorizați nu poate fi mai mică decât limita minimă stabilită potrivit alin. (9) sau (11), după caz.
 
 (40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a autorității fiscale teritoriale, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
 

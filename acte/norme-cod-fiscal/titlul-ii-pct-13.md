@@ -41,3 +41,5 @@ a) cheltuielile efectuate pentru securitate și sănătate în muncă, potrivit 
 b) cheltuielile cu primele de asigurare pentru asigurarea de riscuri profesionale efectuate potrivit legislației specifice;
 
 c) cheltuielile înregistrate ca urmare a restituirii subvențiilor primite, potrivit legii, de la Guvern, agenții guvernamentale și alte instituții naționale și internaționale.
+
+d) cheltuielile efectuate în vederea respectării obligațiilor de compensare prevăzute de Ordonanța de urgență a Guvernului nr. 189/2002 privind operațiunile compensatorii referitoare la contractele de achiziții pentru nevoi de apărare, ordine publică și siguranță națională, aprobată cu modificări și completări prin Legea nr. 354/2003, cu modificările și completările ulterioare.

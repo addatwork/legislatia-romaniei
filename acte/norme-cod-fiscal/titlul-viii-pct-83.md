@@ -20,6 +20,8 @@ c) solicitantul deține utilajele, terenurile și clădirile sub orice formă le
 
 d) solicitantul a utilizat alcoolul etilic și produsele alcoolice achiziționate anterior în scopul pentru care a obținut autorizație de utilizator final.
 
+e) solicitantul nu înregistrează obligații fiscale restante la bugetul general consolidat de natura celor administrate de Agenția Națională de Administrare Fiscală.
+
 (4) Autoritatea vamală teritorială atribuie și înscrie pe autorizația de utilizator final un cod de utilizator.
 
 (5) Modelul autorizației de utilizator final este prevăzut în anexa nr. 25.

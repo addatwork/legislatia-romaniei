@@ -19,3 +19,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea 1"]
 (6) Autoritățile și instituțiile publice nu sunt considerate ca efectuând activități economice, în cazul activităților sau tranzacțiilor în care se angajează în calitate de autorități publice.
 
 (7) În înțelesul prezentelor norme, nu se consideră a fi operator economic structurile fără personalitate juridică ale unui operator economic sau ale unei instituții publice.
+
+(8) Operatorii prevăzuți la art. 336 pct. 2, 8, 9, 13 și 28 din Codul fiscal, alții decât cei înființați în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, vor anexa cererilor privind acordarea autorizațiilor prevăzute pentru fiecare categorie în parte, în locul certificatului constatator eliberat de Oficiul Național al Registrului Comerțului din care să rezulte valoarea capitalului social, documentele prevăzute de legislația specifică prin care acestea au fost înființate din care să rezulte valoarea patrimoniului de afectațiune și/sau altele asemenea, astfel cum sunt prevăzute în legislația specifică respectivă.
+
+(9) În înțelesul prezentelor norme, pentru operatorii prevăzuți la art. 336 pct. 2, alții decât cei înființați în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, prin valoarea capitalului social minim subscris și vărsat se înțelege valoarea patrimoniului de afectațiune și/sau altele asemenea prevăzute în legislația specifică prin care acestea au fost înființate.

@@ -18,7 +18,7 @@ a) operatorii economici care au în obiectul de activitate desfășurarea activi
 
 b) persoana care deține certificat de autorizare pentru navigație sau care deține dreptul de folosință, sub orice formă, a unei nave pentru care există un certificat de autorizare pentru navigație. Prin certificat de autorizare pentru navigație se înțelege orice document care atestă că nava este luată în evidența autorităților competente din România ori din statul în care aceasta este înregistrată;
 
-c) instituțiile de stat care implică apărarea, ordinea publică, sănătatea publică, siguranța și securitatea națională.
+c) autoritățile publice.
 
 (5) Operatorii economici prevăzuți la alin. (4) lit. a), care dispun de spații de depozitare corespunzătoare și efectuează operațiuni de alimentare cu combustibil pentru navigație a navelor, au obligația să autorizeze respectivele spații de depozitare, ca antrepozite fiscale de depozitare.
 

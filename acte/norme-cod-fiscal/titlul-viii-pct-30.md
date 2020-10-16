@@ -60,6 +60,8 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 
 (17) Operatorii economici care solicită autorizarea ca antrepozitari pentru producția de alcool și de distilate sunt obligați să dețină certificate eliberate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta, pentru toate rezervoarele și recipientele calibrate în care se depozitează alcoolul, distilatele și materiile prime accizabile din care provin acestea, indiferent de natura lor.
 
+(17^1) Prin excepție de la prevederile alin. (17), operatorii economici care solicită autorizarea ca antrepozitari pentru producția de alcool și de distilate, care utilizează pentru realizarea producției exclusiv instalații tip alambic, trebuie să depună o declarație pe propria răspundere privind capacitatea vaselor de depozitare deținute, precum și capacitatea de încărcare a instalației/instalațiilor tip alambic aflate în incinta locației propuse pentru autorizare.
+
 (18) Prin excepție de la prevederile alin. (12)-(17), în cazul antrepozitelor fiscale autorizate ca mici distilerii potrivit art. 353 alin. (3) din Codul fiscal, care utilizează pentru realizarea producției instalații tip alambic, operatorii economici care solicită autorizarea ca antrepozitari trebuie să depună la autoritatea vamală teritorială o declarație pe propria răspundere privind capacitatea vaselor de depozitare deținute, precum și a capacității de încărcare a instalației tip alambic.
 
 (19) În cazul antrepozitelor fiscale prevăzute la alin. (18), instalațiile de tip alambic se sigilează pe perioada de nefuncționare de către autoritatea vamală teritorială.
@@ -72,7 +74,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 
 (23) Un loc poate fi autorizat ca antrepozit fiscal de depozitare de alcool etilic și de distilate în stare vărsată numai dacă deține rezervoare calibrate avizate de Biroul Român de Metrologie Legală.
 
-(24) Un loc poate fi autorizat ca antrepozit fiscal de producție sau de depozitare de produse energetice numai dacă este echipat cu rezervoare standardizate distincte pentru fiecare produs în parte, calibrate de Biroul Român de Metrologie Legală.
+(24) Un loc poate fi autorizat ca antrepozit fiscal de producție sau de depozitare de produse energetice numai dacă este echipat cu rezervoare standardizate distincte pentru fiecare produs în parte, calibrate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta.
 
 (25) Obligativitatea calibrării rezervoarelor aferente tancurilor plutitoare și a barjelor pentru depozitarea produselor energetice intervine potrivit reglementărilor specifice ale Biroului Român de Metrologie Legală.
 

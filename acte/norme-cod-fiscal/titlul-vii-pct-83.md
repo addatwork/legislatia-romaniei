@@ -12,7 +12,7 @@ cale: ["Titlul VII", "Capitolul XII", "Secțiunea 1"]
 
 (3) La determinarea cifrei de afaceri prevăzute la art. 310 alin. (1) din Codul fiscal se cuprind inclusiv facturile emise pentru avansuri încasate sau neîncasate și alte facturi emise înainte de data livrării/prestării pentru operațiunile prevăzute la art. 310 alin. (2) din Codul fiscal.
 
-(4) Persoanele impozabile care, dacă ar fi înregistrate normal în scopuri de taxă conform art. 316 din Codul fiscal, ar aplica un regim special de taxă conform prevederilor art. 311 și 312 din Codul fiscal vor lua în calculul determinării cifrei de afaceri prevăzute la art. 310 alin. (1) din Codul fiscal numai baza impozabilă pentru respectivele operațiuni determinată în conformitate cu prevederile art. 311 și 312 din Codul fiscal.
+(4) Abrogat.
 
 (5) Activele corporale fixe prevăzute la art. 310 alin. (2) din Codul fiscal sunt cele definite la art. 266 alin. (1) pct. 3 din Codul fiscal, iar activele necorporale sunt cele definite de legislația contabilă și care din punctul de vedere al taxei sunt considerate servicii.
 

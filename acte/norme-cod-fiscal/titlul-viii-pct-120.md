@@ -8,7 +8,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 15-a"]
 
 (1) Pentru băuturile alcoolice și produsele din tutun prelucrat retrase de pe piață în condițiile prevăzute la art. 400 alin. (2) din Codul fiscal, accizele plătite pot fi restituite. Prin retragere de pe piață se înțelege retragerea din circuitul economic a produselor eliberate pentru consum, în vederea reciclării, recondiționării sau distrugerii acestora.
 
-(2) În cazul prevăzut la alin. (1), operatorul economic anunță în scris autoritatea vamală teritorială despre intenția de a retrage de pe piață produsele accizabile, în vederea reciclării, recondiționării, distrugerii, cu cel puțin 7 zile lucrătoare înainte de data la care se realizează distrugerea acestora ori produsele sunt introduse în antrepozitul de producție, în cazul reciclării sau recondiționării. Distrugerea băuturilor alcoolice și a produselor din tutun prelucrat retrase de pe piață poate fi efectuată fie în antrepozit fiscal, fie într-o altă locație stabilită de operatorul care retrage produsele de pe piață, cu condiția respectării prevederilor legislației de mediu în materie de distrugere.
+(2) În cazul prevăzut la alin. (1), operatorul economic anunță în scris autoritatea vamală teritorială despre intenția de a retrage de pe piață produsele accizabile, în vederea reciclării, recondiționării, distrugerii, cu cel puțin 7 zile lucrătoare înainte de data la care începe/se realizează distrugerea acestora, ori produsele sunt introduse în antrepozitul fiscal de producție, în cazul reciclării sau recondiționării. Distrugerea băuturilor alcoolice și a produselor din tutun prelucrat retrase de pe piață poate fi efectuată fie în antrepozit fiscal, fie într-o altă locație stabilită de operatorul care retrage produsele de pe piață, cu condiția respectării prevederilor legislației de mediu în materie de distrugere.
 
 (3) Documentul prevăzut la alin. (2) cuprinde următoarele informații: cauzele, cantitățile de băuturi alcoolice și produse din tutun prelucrat care fac obiectul retragerii de pe piață, data eliberării pentru consum a acestora, valoarea accizelor plătite pentru acestea la momentul eliberării pentru consum, precum și procedura care urmează a fi aplicată acestora: reciclare, recondiționare, distrugere.
 
@@ -16,7 +16,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 15-a"]
 
 a) în cazul reciclării sau recondiționării ori în cazul distrugerii în antrepozit fiscal, asistă la reintroducerea băuturilor alcoolice și produselor din tutun prelucrat în antrepozitul fiscal și certifică documentul de recepție a produselor accizabile returnate;
 
-b) în cazul distrugerii, indiferent de locația în care aceasta se realizează, asistă la distrugerea băuturilor alcoolice și produselor din tutun prelucrat și certifică documentul de distrugere;
+b) în cazul distrugerii, indiferent de locația în care aceasta se realizează, asistă, începând cu data comunicată de operatorul economic conform alin. (2), la distrugerea băuturilor alcoolice și produselor din tutun prelucrat și certifică documentul de distrugere;
 
 c) în cazul reciclării sau recondiționării băuturilor alcoolice și produselor din tutun prelucrat marcate cu timbre sau banderole, vizează procesul-verbal de dezlipire a marcajelor, care cuprinde seria și numărul de identificare ale banderolelor sau timbrelor dezlipite.
 

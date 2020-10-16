@@ -1,16 +1,16 @@
 {
   "cod": "norme-cod-fiscal",
   "titlu": "Normele metodologice ale Codului fiscal (HG nr. 1/2016)",
-  "in_vigoare_din": "2020-05-06",
+  "in_vigoare_din": "2020-10-16",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 22 din 13 ianuarie 2016",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 340/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 364 din 6 mai 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225436"
+    "titlu": "Hotărârea Guvernului nr. 864/2020",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 956 din 16 octombrie 2020",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/231247"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225157",
-  "articole": 639,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/230788",
+  "articole": 640,
   "anexe": 53,
   "cuprins": [
     {
@@ -817,6 +817,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
       "denumire": "Achizițiile intracomunitare de bunuri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dispoziții comune livrărilor de bunuri și prestărilor de servicii"
     },
     {
       "nivel": 1,

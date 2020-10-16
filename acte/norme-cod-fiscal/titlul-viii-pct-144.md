@@ -13,3 +13,5 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 18-a"]
 (3) După sosirea produselor la destinație, în maximum 5 zile lucrătoare de la încheierea deplasării produselor, expeditorul întocmește raportul de primire, utilizând sistemul informatizat.
 
 (4) În cazul deplasării produselor energetice destinate utilizării drept combustibil pentru aviație, realizată de antrepozitul fiscal care alimentează efectiv aeronavele, aceasta este însoțită de avizul de însoțire.
+
+(5) În cazul aprovizionării cu produse energetice care provin din achiziții intracomunitare proprii a aeronavelor deținute de persoana prevăzută la pct. 92 alin. (4) lit. b), deplasarea produselor în cauză de la locul de primire din România către locul de aprovizionare/alimentare al aeronavelor este însoțită de un document comercial care conține informațiile din documentul administrativ electronic pe suport hârtie, prevăzut în anexa nr. 33, care face parte integrantă din prezentele norme metodologice, mai puțin codul de referință administrativ unic.

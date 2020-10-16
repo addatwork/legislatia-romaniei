@@ -12,6 +12,8 @@ cale: ["Titlul VII", "Capitolul IX", "Secțiunea 1"]
 
 (3) Printre altele, se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 1 din Codul fiscal și împrumuturile acordate de asociați/acționari societăților în vederea asigurării resurselor financiare ale societății, împrumuturile garantate cu bunuri imobile, inclusiv împrumuturile ipotecare, împrumuturile garantate cu bunuri mobile corporale, inclusiv împrumuturile acordate de casele de amanet.
 
+(3^1) Se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 1 și 2 din Codul fiscal și operațiunile de administrare a creditelor și/sau administrare a garanțiilor de credit, efectuate de către una dintre persoanele care acordă creditul sindicalizat și care este desemnată de ceilalți participanți la contractul de credit sindicalizat pentru administrarea creditului/administrarea garanțiilor de credit.
+
 (4) Componentele de finanțare din cadrul operațiunilor de leasing nu se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 1 din Codul fiscal, aceste componente reprezentând o parte a remunerației pentru respectivele bunuri sau servicii. În înțelesul art. 292 alin. (2) lit. a) pct. 1 din Codul fiscal, un furnizor de bunuri sau servicii care își autorizează clientul să amâne plata prețului după data livrării sau prestării, în schimbul plății unei dobânzi, efectuează o acordare de credit scutită. Dacă un furnizor de bunuri sau servicii acordă clientului său o amânare a plății prețului, în schimbul plății unei dobânzi, doar până la momentul livrării sau prestării, acea dobândă nu reprezintă plată pentru acordarea creditului, ci este o parte din contrapartida obținută pentru furnizarea bunurilor sau serviciilor în înțelesul art. 286 alin. (1) lit. a) din Codul fiscal. În acest sens a fost dată și decizia Curții Europene de Justiție în Cazul C281/91 - Muys' en De Winter's Bouw - en Aannemingsbedrijf BV.
 
 (5) Se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 3 din Codul fiscal servicii precum depozitarea, transferul și retragerea banilor către sau din conturile bancare, inclusiv prin mijloace electronice.
@@ -68,6 +70,6 @@ b) cesionarul se consideră că nu efectuează o prestare de servicii de recuper
 
 a) organismele de plasament colectiv definite conform legislației în vigoare care reglementează aceste organisme;
 
-b) fondurile de pensii administrate privat și fondurile de pensii facultative;
+b) fondurile de pensii administrate privat, fondurile de pensii facultative și fondurile de pensii ocupaționale.
 
 c) fondurile comune de garantare a creanțelor.
