@@ -66,6 +66,8 @@ k) în cazul activelor neamortizabile prevăzute la art. 28 alin. (4), cheltuiel
 
 (4^1) Sunt cheltuieli deductibile cheltuielile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, în conformitate cu reglementările legale din domeniul educației naționale, cu excepția cheltuielilor cu amortizarea care sunt deductibile potrivit prevederilor alin. (4) lit. d).
 
+(4^2) Sunt cheltuieli deductibile contravaloarea testelor medicale de diagnosticare a infecției COVID-19 efectuate pentru contribuabil, cu scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității, individual sau într-o formă de asociere, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
+
 (5) Următoarele cheltuieli sunt deductibile limitat:
 
 a) cheltuielile de sponsorizare, mecenat, precum și pentru acordarea de burse private, efectuate conform legii, în limita unei cote de 5% din baza de calcul determinată conform alin. (6);
