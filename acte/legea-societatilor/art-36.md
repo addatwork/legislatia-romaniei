@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul III"]
 
 a) actul constitutiv al societății;
 
-b) dovada efectuării vărsămintelor în condițiile actului constitutiv;
+b) dovada efectuării vărsămintelor în condițiile actului constitutiv, cu excepția societăților cu răspundere limitată;
 
 c) dovada sediului declarat și a disponibilității firmei;
 

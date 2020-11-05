@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Notarul public va refuza autentificarea actului constitutiv sau, după caz, persoana care dă dată certă va refuza operațiunile solicitate, dacă din documentația prezentată rezultă că nu sunt îndeplinite condițiile prevăzute la alin. (1).
 
-(3) La înmatricularea societății și la schimbarea sediului social se va prezenta la sediul oficiului registrului comerțului documentul care atestă dreptul de folosință asupra spațiului cu destinație de sediu social înregistrat la organul fiscal din cadrul Agenției Naționale de Administrare Fiscală în a cărui circumscripție se situează imobilul cu destinație de sediu social.
+(3) La înmatricularea societății și la schimbarea sediului social se va prezenta la sediul oficiului registrului comerțului documentul care atestă dreptul de folosință asupra spațiului cu destinație de sediu social. După înregistrarea în registrul comerțului, oficiul registrului comerțului transmite documentul care atestă dreptul de folosință asupra spațiului cu destinație de sediu social la organul fiscal din cadrul Agenției Naționale de Administrare Fiscală în a cărui circumscripție se situează imobilul cu destinație de sediu social.
 
 (4) Abrogat.
 

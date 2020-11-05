@@ -1,15 +1,22 @@
 {
   "cod": "legea-societatilor",
   "titlu": "Legea societăților (Legea nr. 31/1990)",
-  "in_vigoare_din": "2020-07-05",
+  "in_vigoare_din": "2020-11-05",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
-  "act_modificator": {
-    "titlu": "Legea nr. 102/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 583 din 2 iulie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/227560"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/227224",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 223/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1018 din 2 noiembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/232005"
+    },
+    {
+      "titlu": "Rectificarea Legii nr. 223/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1028 din 4 noiembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/232510"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/231464",
   "articole": 397,
   "cuprins": [
     {
