@@ -19,3 +19,5 @@ d) când s-a dispus distrugerea lucrurilor confiscate, dacă prin lege nu se pre
 (2) Cheltuielile de păstrare, întreținere și valorificare a bunurilor confiscate se acoperă din prețul obținut. Dacă nu este posibilă acoperirea integrală a acestor cheltuieli din prețul obținut, diferența rămâne în sarcina statului.
 
 (3) Cheltuielile de distrugere a bunurilor confiscate rămân în sarcina statului.
+
+(4) Agenția Națională de Administrare a Bunurilor Indisponibilizate încunoștințează judecătorul delegat cu executarea despre orice împiedicare ori întârziere survenită în cursul executării unei confiscări speciale sau confiscări extinse, pe baza informațiilor periodice primite de la Agenția Națională de Administrare Fiscală și de la alte autorități competente cu punerea în executare a acestor măsuri de siguranță.
