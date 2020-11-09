@@ -18,7 +18,7 @@ cale: ["Capitolul II"]
 
 (2^3) În cazul terenurilor aferente casei de locuit și anexelor gospodărești, precum și curții și grădinii din jurul acestora, care nu au fost cooperativizate, deținătorii sau moștenitorii acestora, inclusiv cei care au cumpărat imobilul potrivit prevederilor Legii nr. 112/1995 pentru reglementarea situației juridice a unor imobile cu destinația de locuințe, trecute în proprietatea statului, cu modificările ulterioare, pot solicita, la cerere, comisiei județene emiterea titlului de proprietate în condițiile prezentei legi, astfel:
 
-a) dacă solicitanții figurează în registrele agricole sau registrele cadastrale și în evidențele fiscale;
+a) dacă deținătorii sau moștenitorii acestora figurează cu casa de locuit în registrele agricole sau registrele cadastrale și în evidențele fiscale;
 
 b) dacă terenul este în proprietatea statului sau a unităților administrativ-teritoriale și persoanele solicitante au calitatea de proprietari ai construcțiilor;
 
