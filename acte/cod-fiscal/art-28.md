@@ -32,9 +32,9 @@ f) amenajările de terenuri;
 
 g) activele biologice, înregistrate de către contribuabili potrivit reglementărilor contabile aplicabile.
 
-h) mijloacele fixe deținute și utilizate pentru organizarea și desfășurarea învățământului profesional și tehnic, potrivit reglementărilor legale din domeniul educației naționale;
+h) mijloacele fixe deținute și utilizate pentru organizarea și desfășurarea învățământului profesional și tehnic, învățământului dual preuniversitar și universitar, potrivit reglementărilor legale din domeniul educației naționale;
 
-i) investițiile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, potrivit reglementărilor legale din domeniul educației naționale.
+i) investițiile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, învățământului dual preuniversitar și universitar, potrivit reglementărilor legale din domeniul educației naționale.
 
 (4) Nu reprezintă active amortizabile:
 

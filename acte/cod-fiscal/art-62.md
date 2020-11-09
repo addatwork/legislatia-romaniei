@@ -42,7 +42,7 @@ n) drepturile în bani și în natură primite de:
 
 o) bursele primite de persoanele care urmează orice formă de școlarizare sau perfecționare în cadru instituționalizat;
 
-o^1) bursele, premiile și alte drepturi sub formă de cazare, masă, transport, echipamente de lucru/protecție și altele asemenea primite de elevi pe parcursul învățământului profesional și tehnic, potrivit reglementărilor legale din domeniul educației naționale;
+o^1) bursele, premiile și alte drepturi sub formă de cazare, masă, transport, echipamente de lucru/protecție și altele asemenea primite de elevi pe parcursul învățământului profesional și tehnic și elevi/studenți pe parcursul învățământului dual preuniversitar/universitar, potrivit reglementărilor legale din domeniul educației naționale;
 
 p) sumele sau bunurile, inclusiv titluri de valoare și aur financiar, primite cu titlu de moștenire ori donație. Pentru proprietățile imobiliare, în cazul moștenirilor și donațiilor se aplică reglementările prevăzute la art. 111 alin. (2) și (3);
 

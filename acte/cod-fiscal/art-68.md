@@ -64,7 +64,7 @@ j) să fie efectuate în scopul desfășurării activității și reglementate p
 
 k) în cazul activelor neamortizabile prevăzute la art. 28 alin. (4), cheltuielile sunt deductibile la momentul înstrăinării și reprezintă prețul de cumpărare sau valoarea stabilită prin expertiză tehnică la data dobândirii, după caz.
 
-(4^1) Sunt cheltuieli deductibile cheltuielile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, în conformitate cu reglementările legale din domeniul educației naționale, cu excepția cheltuielilor cu amortizarea care sunt deductibile potrivit prevederilor alin. (4) lit. d).
+(4^1) Sunt cheltuieli deductibile cheltuielile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic și învățământului dual preuniversitar și universitar, în conformitate cu reglementările legale din domeniul educației naționale, cu excepția cheltuielilor cu amortizarea care sunt deductibile potrivit prevederilor alin. (4) lit. d).
 
 (4^2) Sunt cheltuieli deductibile contravaloarea testelor medicale de diagnosticare a infecției COVID-19 efectuate pentru contribuabil, cu scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității, individual sau într-o formă de asociere, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
 

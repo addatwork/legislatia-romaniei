@@ -130,6 +130,8 @@ u) avantajele în natură acordate persoanelor fizice care realizează venituri 
 
 v) contravaloarea cheltuielilor suportate de angajator/plătitor cu efectuarea testelor medicale de diagnosticare a infecției COVID-19, din inițiativa acestuia, pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității în condiții de securitate și sănătate în muncă, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
 
+x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
+
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 
 (6) Indemnizațiile și orice alte sume de aceeași natură, impozabile, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
