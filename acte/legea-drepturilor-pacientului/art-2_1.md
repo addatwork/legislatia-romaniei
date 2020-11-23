@@ -1,0 +1,9 @@
+---
+articol: 2^1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2^1
+
+Pacienții asigurați prin Casa Națională de Asigurări de Sănătate au dreptul la investigații gratuite de screening la justa solicitare proprie din momentul încadrării în grupul de risc sau pe baza unei trimiteri de la medicul specialist.
