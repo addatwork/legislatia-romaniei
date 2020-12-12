@@ -36,7 +36,7 @@ Nr.loc.tj - suma locuitorilor județelor;
 
 b) suprafața județului în proporție de 30%. Sumele defalcate cu destinație speciala se repartizează conform legii.
 
-(3) Din sumele defalcate din unele venituri ale bugetului de stat pentru echilibrarea bugetelor locale, aprobate anual prin legea bugetului de stat, și din cota de 18,5% prevăzută la art. 32 alin. (1), o cotă de 27% se alocă bugetului propriu al județului, iar diferența se repartizează pentru bugetele locale ale comunelor, orașelor și municipiilor, astfel:
+(3) Din sumele defalcate din unele venituri ale bugetului de stat pentru echilibrarea bugetelor locale, aprobate anual prin legea bugetului de stat, și din cota de 14% prevăzută la art. 32 alin. (1), o cotă de 27% se alocă bugetului propriu al județului, iar diferența se repartizează pentru bugetele locale ale comunelor, orașelor și municipiilor, astfel:
 
 a) 80% din sumă se repartizează în două etape, prin decizie a directorului direcției generale a finanțelor publice județene, în funcție de următoarele criterii: populație, suprafața din intravilanul unității administrativ-teritoriale și capacitatea financiară a unității administrativ-teritoriale;
 
