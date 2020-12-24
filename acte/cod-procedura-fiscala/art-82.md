@@ -16,7 +16,7 @@ c) pentru persoanele fizice care desfășoară activități economice în mod in
 
 d) pentru persoanele fizice, altele decât cele prevăzute la lit. c), codul numeric personal atribuit potrivit legii speciale;
 
-e) pentru persoanele fizice care nu dețin cod numeric personal, numărul de identificare fiscală atribuit de organul fiscal.
+e) pentru persoanele fizice care nu dețin cod numeric personal, numărul de identificare fiscală atribuit de organul fiscal. În cazul obținerii ulterioare a codului numeric personal, numărul de identificare fiscală atribuit anterior se înlocuiește de către organul fiscal, cu preluarea informațiilor fiscale înregistrate în perioada deținerii numărului de identificare fiscală pe codul numeric personal. Actele administrative fiscale, actele de executare sau alte acte emise de organele fiscale și comunicate anterior înlocuirii numărului de identificare fiscală rămân valabile.
 
 (2) În scopul administrării impozitului pe venit și contribuțiilor sociale, în cazul persoanelor fizice care sunt contribuabili potrivit Codului fiscal, codul de identificare fiscală este codul numeric personal.
 
@@ -51,3 +51,5 @@ e) data obținerii primului venit, în cazul persoanelor fizice și juridice ner
 a) data depunerii declarației fiscale, în cazul contribuabililor prevăzuți la alin. (5);
 
 b) data atribuirii codului de identificare fiscală, în celelalte cazuri.
+
+(12) Codul de identificare fiscală poate fi utilizat de contribuabili și pentru îndeplinirea obligațiilor fiscale aferente perioadelor anterioare datei de înregistrare fiscală.

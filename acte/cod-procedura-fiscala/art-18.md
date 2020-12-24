@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Împuternicitul este obligat să depună la organul fiscal actul de împuternicire, în original sau în copie legalizată. Revocarea împuternicirii operează față de organul fiscal de la data depunerii actului de revocare, în original sau în copie legalizată.
 
-(3) În cazul reprezentării contribuabilului/plătitorului în relația cu organul fiscal prin avocat, forma și conținutul împuternicirii sunt cele prevăzute de dispozițiile legale privind organizarea și exercitarea profesiei de avocat.
+(3) În cazul reprezentării contribuabilului/plătitorul în relația cu organul fiscal prin avocat, consultant fiscal sau expert contabil, forma și conținutul împuternicirii sunt cele prevăzute de dispozițiile legale privind organizarea și exercitarea profesiei de avocat, consultant fiscal sau expert contabil, după caz.
 
 (4) Contribuabilul/Plătitorul fără domiciliu fiscal în România, care are obligația de a depune declarații la organul fiscal, trebuie să desemneze un împuternicit, cu domiciliul fiscal în România, care să îndeplinească, în numele și din patrimoniul contribuabilului/plătitorului, obligațiile acestuia din urmă față de organul fiscal.
 
@@ -19,5 +19,7 @@ cale: ["Titlul II", "Capitolul I"]
 a) contribuabilului/plătitorului care are rezidența într-un stat membru al Uniunii Europene, respectiv al Spațiului Economic European;
 
 b) contribuabilului/plătitorului care are rezidența într-un stat care este parte a unui instrument juridic internațional semnat de România și care cuprinde prevederi privind cooperarea administrativă în domeniul fiscal și recuperarea creanțelor fiscale.
+
+c) contribuabilului/plătitorului care comunică cu organele fiscale prin mijloace electronice de transmitere la distanță potrivit art. 79.
 
 (6) Prevederile prezentului articol sunt aplicabile și reprezentanților fiscali desemnați potrivit Codului fiscal, dacă legea nu prevede altfel.

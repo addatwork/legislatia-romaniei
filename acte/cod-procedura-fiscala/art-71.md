@@ -14,4 +14,4 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 5-a"]
 
 (4) Informațiile se transmit la cererea autorității solicitante din statele cu care România s-a angajat printr-un instrument juridic de drept internațional, altele decât statele membre ale Uniunii Europene. Termenele prevăzute la art. 290 pentru transmiterea informațiilor se aplică și pentru schimbul de informații prevăzut de prezentul articol, cu excepția cazului în care prin instrumentul juridic de drept internațional sunt prevăzute alte termene.
 
-(5) Toate schimburile de informații efectuate în temeiul prezentului articol se realizează cu respectarea Legii nr. 677/2001, cu modificările și completările ulterioare.
+(5) Toate schimburile de informații efectuate în temeiul prezentului articol se realizează cu respectarea Regulamentului (UE) 2016/679, cu modificările ulterioare.

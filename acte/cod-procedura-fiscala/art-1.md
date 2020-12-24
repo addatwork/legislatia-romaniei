@@ -84,7 +84,7 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 
 30. organ fiscal - organul fiscal central, organul fiscal local, precum și alte instituții publice care administrează creanțe fiscale;
 
-31. organ fiscal central - Agenția Națională de Administrare Fiscală, denumită în continuare A.N.A.F., prin structurile de specialitate cu atribuții de administrare a creanțelor fiscale, inclusiv unitățile subordonate A.N.A.F.;
+31. organ fiscal central - Ministerul Finanțelor Publice și Agenția Națională de Administrare Fiscală, denumită în continuare A.N.A.F., prin structurile de specialitate cu atribuții de administrare a creanțelor fiscale, inclusiv unitățile subordonate ale Ministerului Finanțelor Publice sau A.N.A.F.;
 
 32. organ fiscal local - structurile de specialitate din cadrul autorităților administrației publice locale cu atribuții de administrare a creanțelor fiscale;
 

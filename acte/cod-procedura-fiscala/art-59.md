@@ -10,4 +10,4 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 2-a"]
 
 (2) Furnizarea informațiilor prevăzute la alin. (1) se face prin completarea unei declarații pe propria răspundere.
 
-(3) Natura informațiilor, periodicitatea, precum și modelul declarațiilor se aprobă prin ordin al președintelui A.N.A.F.
+(3) Natura informațiilor, periodicitatea, precum și modelul declarațiilor se aprobă prin ordin al președintelui A.N.A.F. sau al ministrului finanțelor publice, după caz, în funcție de autoritatea care trebuie să valorifice respectivele informații.

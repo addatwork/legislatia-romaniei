@@ -14,4 +14,4 @@ b) deciziile referitoare la bazele de impozitare;
 
 c) deciziile referitoare la obligațiile fiscale accesorii;
 
-d) deciziile privind nemodificarea bazei de impozitare.
+d) deciziile privind nemodificarea bazei de impozitare, inclusiv deciziile de încetare a procedurii de verificare a situației fiscale personale.

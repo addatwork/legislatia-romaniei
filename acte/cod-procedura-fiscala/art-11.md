@@ -18,7 +18,7 @@ b) autorităților fiscale ale altor țări, în condiții de reciprocitate, în
 
 c) autorităților judiciare competente, potrivit legii;
 
-d) oricărui solicitant, cu acordul scris al contribuabilului/ plătitorului despre care au fost solicitate informații. Prin acord scris se înțelege ca acordul să fie emis fie pe suport hârtie, fie în formă electronică, exprimat în condițiile legii;
+d) oricărui solicitant, cu consimțământul expres și neechivoc al contribuabilului/plătitorului despre care au fost solicitate informații. Responsabilitatea privind modalitatea de utilizare a informațiilor astfel obținute revine solicitantului;
 
 e) în alte cazuri prevăzute expres de lege.
 
@@ -32,6 +32,8 @@ b) succesorilor acestuia, precum și persoanelor cu vocație succesorală, calit
 
 (6) În scopul aplicării prevederilor alin. (3) lit. a) și c), autoritățile publice pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite.
 
+(6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic PatrimVen în conformitate cu art. 70^1.
+
 (7) Este permisă transmiterea de informații cu caracter fiscal în alte situații decât cele prevăzute la alin. (3), în condițiile în care se asigură că din acestea nu reiese identitatea vreunei persoane fizice, juridice ori unei entități fără personalitate juridică.
 
 (8) Organul fiscal poate aduce la cunoștință publică informațiile pe care le deține:
@@ -42,4 +44,4 @@ b) ori de câte ori, prin acte administrative sau prin hotărâri judecătoreșt
 
 (9) Procedura de aducere la cunoștință publică a informațiilor deținute de organul fiscal central se aprobă prin ordin al președintelui A.N.A.F., iar procedura de aducere la cunoștință publică a informațiilor deținute de organul fiscal local se aprobă prin ordin al ministrului dezvoltării regionale și administrației publice, cu avizul Ministerului Finanțelor Publice.
 
-(10) Prelucrarea datelor cu caracter personal de către organele fiscale centrale și locale se realizează cu respectarea prevederilor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulație a acestor date, cu modificările și completările ulterioare.
+(10) Prelucrarea datelor cu caracter personal de către organele fiscale centrale și locale se realizează cu respectarea prevederilor Regulamentului (UE) 2016/679 al Parlamentului European și al Consiliului din 27 aprilie 2016 privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal și privind libera circulație a acestor date și de abrogare a Directivei 95/46/CE (Regulamentul general privind protecția datelor), cu modificările ulterioare, în scopul exercitării atribuțiilor de administrare a creanțelor fiscale.
