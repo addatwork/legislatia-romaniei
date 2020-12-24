@@ -16,7 +16,7 @@ cale: ["Titlul II", "Capitolul V"]
 
 (5) Prevederile prezentului articol nu se aplică în cazul dividendelor plătite de o persoană juridică română:
 
-a) fondurilor de pensii administrate privat, fondurilor de pensii facultative;
+a) fondurilor de pensii administrate privat, fondurilor de pensii facultative și organismelor de plasament colectiv fără personalitate juridică, constituite potrivit legislației în materie;
 
 b) organelor administrației publice care exercită, prin lege, drepturile și obligațiile ce decurg din calitatea de acționar al statului/unității administrativ-teritoriale la acea persoană juridică română.
 

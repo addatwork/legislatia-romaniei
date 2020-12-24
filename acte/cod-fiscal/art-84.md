@@ -26,4 +26,4 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (10) Prin excepție de la prevederile alin. (1) și (2), contribuabilii pot opta pentru determinarea venitului net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68. Contribuabilii care obțin venituri din cedarea folosinței bunurilor și nu determină venitul net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
 
-(11) Dispozițiile privind opțiunea prevăzută la art. 71 alin. (2) și (3) se aplică și în cazul determinării venitului net potrivit prevederilor alin. (3).
+(11) Dispozițiile privind opțiunea prevăzută la art. 69^1 alin. (2) și (3) se aplică și în cazul determinării venitului net potrivit prevederilor alin. (3).

@@ -14,6 +14,6 @@ b) venituri din dobânzi;
 
 c) câștiguri din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, inclusiv instrumente financiare derivate;
 
-d) câștiguri din transferul aurului financiar, definit potrivit legii;
+d) câștiguri din transferul aurului de investiții, definit potrivit legii;
 
 e) venituri din lichidarea unei persoane juridice.

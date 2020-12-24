@@ -10,6 +10,10 @@ cale: ["Titlul IV", "Capitolul III"]
 
 (2) Orice contribuabil prevăzut la alin. (1) are obligația de a declara și de a plăti impozit lunar la bugetul de stat, până la data de 25 inclusiv a lunii următoare celei pentru care s-a realizat venitul. Impozitul aferent unei luni se stabilește potrivit art. 78.
 
+(2^1) În cazul contribuabililor care obțin avantaje în bani și/sau în natură de la terți care nu sunt rezidenți fiscali români, impozitul se calculează, se declară și se plătește de către contribuabil.
+
+(2^2) Prin excepție de la prevederile alin. (2^1), în cazul contribuabililor care obțin avantaje în bani și/sau în natură de la terți care nu sunt rezidenți fiscali români, angajatorul rezident poate opta pentru calcularea, reținerea și plata impozitului pe venit datorat.
+
 (3) Orice contribuabil prevăzut la alin. (1) care își prelungește perioada de ședere în România, peste perioada menționată în convenția de evitare a dublei impuneri, este obligat să declare și să plătească impozit pentru întreaga perioadă de desfășurare a activității în România, până la data de 25 inclusiv a lunii următoare împlinirii termenului prevăzut de respectiva convenție.
 
 (4) Misiunile diplomatice și posturile consulare acreditate în România, precum și reprezentanțele organismelor internaționale ori reprezentanțele societăților și ale organizațiilor economice străine, autorizate potrivit legii să își desfășoare activitatea în România, pot opta ca, pentru angajații acestora, care realizează venituri din salarii impozabile în România, să îndeplinească obligațiile privind calculul, reținerea și plata impozitului pe veniturile din salarii. Prevederile alin. (2) nu se aplică contribuabililor, în cazul în care opțiunea de mai sus este formulată și comunicată organului fiscal competent.

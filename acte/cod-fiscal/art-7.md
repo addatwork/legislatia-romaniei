@@ -108,7 +108,7 @@ b) o persoană fizică este afiliată cu o persoană juridică dacă persoana fi
 
 c) o persoană juridică este afiliată cu altă persoană juridică dacă cel puțin aceasta deține, în mod direct sau indirect, inclusiv deținerile persoanelor afiliate, minimum 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot la cealaltă persoană juridică ori dacă controlează în mod efectiv acea persoană juridică;
 
-d) o persoană juridică este afiliată cu altă persoană juridică dacă o persoană deține, în mod direct sau indirect, inclusiv deținerile persoanelor afiliate, minimum 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot la cealaltă persoană juridică ori dacă controlează în mod efectiv acea persoană juridică.
+d) o persoană juridică este afiliată cu altă persoană juridică dacă o persoană deține, în mod direct sau indirect, inclusiv deținerile persoanelor sale afiliate, minimum 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot atât la prima persoană juridică, cât și la cea de-a doua ori dacă le controlează în mod efectiv;
 
 Între persoane afiliate, prețul la care se transferă bunurile corporale sau necorporale ori se prestează servicii reprezintă preț de transfer;
 
@@ -176,7 +176,7 @@ f) plățile pentru utilizarea serviciilor de telecomunicații din acordurile de
 
 Pentru calificarea unui program ca fiind stock option plan, programul respectiv trebuie să cuprindă o perioadă minimă de un an între momentul acordării dreptului și momentul exercitării acestuia (achiziționării titlurilor de participare);
 
-40. titlu de participare - orice acțiune sau altă parte socială într-o societate în nume colectiv, societate în comandită simplă, societate pe acțiuni, societate în comandită pe acțiuni, societate cu răspundere limitată sau într-o altă persoană juridică ori la un fond deschis de investiții;
+40. titlu de participare - orice acțiune sau altă parte socială într-o societate în nume colectiv, societate în comandită simplă, societate pe acțiuni, societate în comandită pe acțiuni, societate cu răspundere limitată sau într-o altă persoană juridică ori deținerile la un fond de investiții;
 
 41. titlu de valoare - orice titlu de participare și orice instrumente financiare calificate astfel prin legislația în materie din statul în care au fost emise;
 

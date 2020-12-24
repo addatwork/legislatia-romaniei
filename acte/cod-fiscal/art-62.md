@@ -44,7 +44,7 @@ o) bursele primite de persoanele care urmează orice formă de școlarizare sau 
 
 o^1) bursele, premiile și alte drepturi sub formă de cazare, masă, transport, echipamente de lucru/protecție și altele asemenea primite de elevi pe parcursul învățământului profesional și tehnic și elevi/studenți pe parcursul învățământului dual preuniversitar/universitar, potrivit reglementărilor legale din domeniul educației naționale;
 
-p) sumele sau bunurile, inclusiv titluri de valoare și aur financiar, primite cu titlu de moștenire ori donație. Pentru proprietățile imobiliare, în cazul moștenirilor și donațiilor se aplică reglementările prevăzute la art. 111 alin. (2) și (3);
+p) sumele sau bunurile, inclusiv titluri de valoare și aur de investiții, primite cu titlu de moștenire ori donație. Pentru proprietățile imobiliare, în cazul moștenirilor și donațiilor se aplică reglementările prevăzute la art. 111 alin. (2) și (3);
 
 q) veniturile primite de membrii misiunilor diplomatice și ai posturilor consulare pentru activitățile desfășurate în România în calitatea lor oficială, în condiții de reciprocitate, în virtutea regulilor generale ale dreptului internațional sau a prevederilor unor acorduri speciale la care România este parte;
 

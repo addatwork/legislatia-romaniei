@@ -1,16 +1,16 @@
 ---
 articol: 94
-titlu: "Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului financiar"
+titlu: "Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului de investiții"
 cale: ["Titlul IV", "Capitolul V"]
 ---
 
-# Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului financiar
+# Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului de investiții
 
 (1) Câștigul/pierderea din transferul titlurilor de valoare, altele decât instrumentele financiare derivate și cele reglementate la alin. (2)-(6), reprezintă diferența pozitivă/negativă realizată între valoarea de înstrăinare/prețul de vânzare și valoarea lor fiscală, după caz, pe tipuri de titluri de valori, care include costurile aferente tranzacției și costuri legate de transferul de proprietate aferente împrumutului de valori mobiliare, dovedite cu documente justificative.
 
 (2) În cazul tranzacțiilor cu acțiuni primite de persoanele fizice cu titlu gratuit, în cadrul Programului de privatizare în masă, câștigul/pierderea se determină ca diferență pozitivă/negativă realizată între prețul de vânzare și valoarea fiscală, reprezentată de valoarea nominală a acestora.
 
-(3) În cazul tranzacțiilor cu acțiuni dobândite la preț preferențial sau gratuit, în cadrul sistemului stock options plan, câștigul se determină ca diferență între prețul de vânzare și valoarea fiscală a acestora reprezentată de prețul de achiziție preferențial care include costurile aferente tranzacției. Pentru cele dobândite cu titlu gratuit valoarea fiscală este considerată egală cu zero.
+(3) În cazul tranzacțiilor cu titluri de participare dobândite la preț preferențial sau gratuit, în cadrul sistemului stock options plan, câștigul se determină ca diferență între prețul de vânzare și valoarea fiscală a acestora reprezentată de prețul de achiziție preferențial care include costurile aferente tranzacției. Pentru cele dobândite cu titlu gratuit valoarea fiscală este considerată egală cu zero.
 
 (4) În cazul transferului dreptului de proprietate asupra valorilor mobiliare, câștigul/pierderea se determină ca diferență pozitivă/negativă între prețul de vânzare și valoarea fiscală, reprezentată de prețul de cumpărare, definit în norme aprobate prin instrucțiuni comune emise de președintele Autorității de Supraveghere Financiară și ministrul finanțelor publice.
 
@@ -22,7 +22,7 @@ Pentru vânzarea în lipsă a valorilor mobiliare, câștigul/pierderea obținut
 
 (5) În cazul transferului dreptului de proprietate asupra titlurilor de participare la organismele de plasament colectiv câștigul/pierderea se determină ca diferență pozitivă/ negativă între prețul de vânzare/răscumpărare și valoarea fiscală, reprezentată de prețul de cumpărare/subscriere/emisiune care include și cheltuielile de tranzacționare/subscriere, definite în norme aprobate prin instrucțiuni comune emise de președintele Autorității de Supraveghere Financiară și ministrul finanțelor publice.
 
-(6) Câștigul/pierderea din operațiuni cu aur financiar, definit potrivit legii, reprezintă diferența pozitivă/negativă dintre prețul de vânzare și valoarea fiscală, care include și costurile aferente tranzacției.
+(6) Câștigul/pierderea din operațiuni cu aur de investiții, definit potrivit legii, reprezintă diferența pozitivă/negativă dintre prețul de vânzare și valoarea fiscală, care include și costurile aferente tranzacției.
 
 (7) Câștigul/pierderea din transferul titlurilor de valoare dobândite prin schimb, inclusiv cu ocazia reorganizărilor, se determină la înstrăinarea ulterioară a acestora, ca fiind diferența pozitivă/negativă dintre prețul de vânzare și valoarea fiscală definită/stabilită potrivit prevederilor art. 32 și 33, după caz.
 

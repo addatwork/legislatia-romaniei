@@ -36,11 +36,13 @@ l) despăgubirile primite în baza hotărârilor Curții Europene a Drepturilor 
 
 m) veniturile obținute dintr-un stat străin cu care România are încheiată convenție de evitare a dublei impuneri, dacă acestea au fost impozitate în statul străin.
 
+n) dividendele primite de la o persoană juridică română.
+
 (2) Pentru determinarea impozitului pe veniturile microîntreprinderilor, la baza impozabilă determinată potrivit alin. (1) se adaugă următoarele:
 
 a) valoarea reducerilor comerciale primite ulterior facturării, înregistrate în contul "609", potrivit reglementărilor contabile aplicabile;
 
-b) în trimestrul IV sau în ultimul trimestru al perioadei impozabile, în cazul contribuabililor care își încetează existența, diferența favorabilă dintre veniturile din diferențe de curs valutar/veniturile financiare aferente creanțelor și datoriilor cu decontare în funcție de cursul unei valute, rezultate din evaluarea sau decontarea acestora, și cheltuielile din diferențe de curs valutar/cheltuielile financiare aferente, înregistrate cumulat de la începutul anului;
+b) în trimestrul IV sau în ultimul trimestru al perioadei impozabile, în cazul contribuabililor care își încetează existența, diferența favorabilă dintre veniturile din diferențe de curs valutar/veniturile financiare aferente creanțelor și datoriilor cu decontare în funcție de cursul unei valute, rezultate din evaluarea sau decontarea acestora, și cheltuielile din diferențe de curs valutar/cheltuielile financiare aferente, înregistrate cumulat de la începutul anului; în cazul microîntreprinderilor care devin plătitoare de impozit pe profit potrivit art. 48 alin. (3^1) și art. 52, această diferență reprezintă elemente similare veniturilor în primul trimestru pentru care datorează impozit pe profit; în cazul microîntreprinderilor care exercită opțiunea prevăzută la art. 48 alin. (3^1) sau depășesc limita veniturilor, conform art. 52, în primul trimestru al anului fiscal, diferența respectivă nu reprezintă elemente similare veniturilor în acest prim trimestru.
 
 c) rezervele, cu excepția celor reprezentând facilități fiscale, reduse sau anulate, reprezentând rezerva legală, rezerve din reevaluarea mijloacelor fixe, inclusiv a terenurilor, care au fost deduse la calculul profitului impozabil și nu au fost impozitate în perioada în care microîntreprinderile au fost și plătitoare de impozit pe profit, indiferent dacă reducerea sau anularea este datorată modificării destinației rezervei, distribuirii acesteia către participanți sub orice formă, lichidării, divizării, fuziunii contribuabilului sau oricărui altui motiv;
 

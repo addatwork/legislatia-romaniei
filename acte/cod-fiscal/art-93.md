@@ -20,7 +20,7 @@ d) veniturile aferente titlurilor de plată obținute de persoanele îndreptăț
 
 (2) Nu generează venituri impozabile următoarele:
 
-a) transferul de titluri de valoare și/sau aur financiar la momentul dobândirii acestora cu titlu de moștenire ori donație;
+a) transferul de titluri de valoare și/sau aur de investiții la momentul dobândirii acestora cu titlu de moștenire ori donație;
 
 b) transferurile directe de proprietate asupra valorilor mobiliare/părților sociale, în următoarele situații:
 

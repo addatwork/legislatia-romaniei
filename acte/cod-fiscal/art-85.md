@@ -12,7 +12,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (3) Direcțiile generale regionale ale finanțelor publice au obligația publicării anuale a normelor anuale de venit, în cursul trimestrului IV al anului anterior celui în care urmează a se aplica.
 
-(4) Contribuabilii prevăzuți la alin. (1) au obligația să depună la organul fiscal competent, pentru fiecare an fiscal, până la data de 15 martie inclusiv a anului de realizare a veniturilor, a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice. În cazul în care contribuabilii încep să realizeze în cursul anului venituri definite potrivit art. 83 alin. (3), au obligația completării și depunerii declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - cap. II, în termen de 30 de zile de la data producerii evenimentului, pentru anul fiscal în curs.
+(4) Contribuabilii prevăzuți la alin. (1) au obligația să depună la organul fiscal competent, pentru fiecare an fiscal, până la data de 25 mai inclusiv a anului de realizare a veniturilor, a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice. În cazul în care contribuabilii încep să realizeze în cursul anului venituri definite potrivit art. 83 alin. (3), au obligația completării și depunerii declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - cap. II, în termen de 30 de zile de la data producerii evenimentului, pentru anul fiscal în curs.
 
 (5) Abrogat.
 
@@ -20,7 +20,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (7) Impozitul anual datorat se plătește integral la bugetul de stat.
 
-(8) Plata impozitului se efectuează la bugetul de stat până la data de 15 martie inclusiv a anului fiscal următor celui de realizare a venitului.
+(8) Plata impozitului se efectuează la bugetul de stat până la data de 25 mai, inclusiv a anului fiscal următor celui de realizare a venitului.
 
 (8^1) În cazul încetării sau suspendării temporare a activității în cursul anului, contribuabilul va notifica evenimentul organului fiscal competent în termen de 30 de zile de la data producerii acestuia, prin depunerea declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice și își va recalcula impozitul anual datorat.
 

@@ -10,6 +10,8 @@ cale: ["Titlul II", "Capitolul II"]
 
 (2) Cheltuielile cu salariile și cele asimilate salariilor astfel cum sunt definite potrivit titlului IV sunt cheltuieli deductibile pentru determinarea rezultatului fiscal, cu excepția celor reglementate la alin. (3) și (4).
 
+(2^1) Cheltuielile suportate de angajator aferente activității în regim de telemuncă pentru salariații care desfășoară activitatea în acest regim, potrivit legii, sunt cheltuieli deductibile pentru determinarea rezultatului fiscal.
+
 (3) Următoarele cheltuieli au deductibilitate limitată:
 
 a) cheltuielile de protocol în limita unei cote de 2% aplicată asupra profitului contabil la care se adaugă cheltuielile cu impozitul pe profit și cheltuielile de protocol. În cadrul cheltuielilor de protocol se includ și cheltuielile înregistrate cu taxa pe valoarea adăugată colectată potrivit prevederilor titlului VII, pentru cadourile oferite de contribuabil, cu valoare mai mare de 100 lei;
@@ -20,7 +22,7 @@ b) cheltuielile sociale, în limita unei cote de până la 5%, aplicată asupra 
 
 2. cheltuielile pentru funcționarea corespunzătoare a unor unități aflate în administrarea contribuabililor, precum: școli, muzee, biblioteci, cantine, baze sportive, cluburi, cămine de nefamiliști și altele asemenea;
 
-2^1. cheltuielile pentru funcționarea corespunzătoare a unor unități de educație timpurie, conform alin. (4) lit. i^1) și i^2);
+2^1. Abrogat.
 
 3. cheltuielile reprezentând: cadouri în bani sau în natură, inclusiv tichete cadou oferite salariaților și copiilor minori ai acestora, servicii de sănătate acordate în cazul bolilor profesionale și al accidentelor de muncă până la internarea într-o unitate sanitară, tichete culturale și tichete de creșă acordate de angajator în conformitate cu legislația în vigoare, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, acordate de angajator pentru salariații proprii și membrii lor de familie, precum și contribuția la fondurile de intervenție ale asociațiilor profesionale ale minerilor;
 
@@ -136,7 +138,7 @@ o) cheltuielile din evaluarea activelor biologice în cazul în care, ca urmare 
 
 p) cheltuielile cu dobânzile, stabilite în conformitate cu reglementările contabile conforme cu Standardele internaționale de raportare financiară, în cazul în care mijloacele fixe/imobilizările necorporale/stocurile sunt achiziționate în baza unor contracte cu plată amânată, pentru contribuabilii care nu aplică prevederile art. 40^2 ;
 
-q) cheltuielile cu beneficiile acordate salariaților în instrumente de capitaluri cu decontare în acțiuni. Acestea reprezintă elemente similare cheltuielilor la momentul acordării efective a beneficiilor, dacă acestea sunt impozitate conform titlului IV;
+q) cheltuielile cu beneficiile acordate salariaților în instrumente de capitaluri cu decontare în acțiuni. Acestea reprezintă elemente similare cheltuielilor la momentul acordării efective a beneficiilor;
 
 r) cheltuielile cu beneficiile acordate salariaților în instrumente de capitaluri cu decontare în numerar la momentul acordării efective a beneficiilor, dacă acestea nu sunt impozitate conform titlului IV;
 
@@ -179,3 +181,7 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 (10) În cazul creanțelor cesionate, pierderea netă reprezentând diferența dintre prețul de cesiune și valoarea creanței cesionate este deductibilă în limita unui plafon de 30% din valoarea acestei pierderi. În cazul în care cesionarul cedează creanța, pierderea netă se determină ca diferență între prețul de cesiune și costul de achiziție al creanței. În cazul instituțiilor de credit, în situația în care creanțele cesionate sunt acoperite parțial sau integral cu ajustări pentru pierderi așteptate, precum și în situația în care creanțele sunt scoase din evidență în conturi în afara bilanțului și apoi sunt cesionate, 70% din diferența dintre valoarea creanței înstrăinate și prețul de cesiune reprezintă elemente similare veniturilor.
 
 (11) Prevederile alin. (10) nu se aplică în cazul cesiunilor de titluri de stat, obligațiuni și alte instrumente de datorie care conferă deținătorului un drept contractual de a încasa numerar, cheltuielile înregistrate din aceste cesiuni fiind deductibile la calculul rezultatului fiscal.
+
+(12) În situația în care un beneficiar al unei sponsorizări/ burse private/mecenat restituie suma respectivă contribuabilului, potrivit legii, într-un an fiscal diferit de cel în care a fost acordată sponsorizarea/bursa privată/mecenatul, suma dedusă pentru acea sponsorizare/bursă privată sau mecenat din impozitul pe profit, în perioade fiscale precedente, în limita prevăzută de lege, se adaugă ca diferență de plată la impozitul pe profit datorat în trimestrul/anul restituirii sponsorizării/bursei private/mecenatului. Pentru situațiile în care restituirile de sponsorizări/burse private/mecenat se efectuează în același an fiscal, contribuabilul regularizează în trimestrul/anul restituirii sponsorizării/bursei private/mecenatului sumele deduse din impozitul pe profit, în trimestrele precedente, în limita prevăzută de lege.
+
+(13) Cheltuielile reprezentând amortizarea aparatelor de marcat electronice fiscale, care se scad din impozitul pe profit potrivit alin. (4) lit. t), sunt cheltuieli nedeductibile la calculul rezultatului fiscal.

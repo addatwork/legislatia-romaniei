@@ -48,7 +48,7 @@ n) indemnizațiile și orice alte sume de aceeași natură, altele decât cele a
 
 o) remunerația administratorilor societăților, companiilor/societăților naționale și regiilor autonome, desemnați/numiți în condițiile legii, precum și sumele primite de reprezentanții în adunarea generală a acționarilor și în consiliul de administrație;
 
-p) sume reprezentând salarii/solde, diferențe de salarii/solde, dobânzi acordate în legătură cu acestea, precum și actualizarea lor cu indicele de inflație, stabilite în baza unor hotărâri judecătorești rămase definitive și irevocabile/ hotărâri judecătorești definitive și executorii;
+p) sume reprezentând salarii/solde, diferențe de salarii/solde, dobânzi acordate în legătură cu acestea, precum și actualizarea lor cu indicele de inflație, stabilite în baza unor hotărâri judecătorești rămase definitive și irevocabile/hotărâri judecătorești definitive și executorii, inclusiv cele acordate potrivit hotărârilor primei instanțe, executorii de drept;
 
 q) indemnizațiile lunare plătite conform legii de angajatori pe perioada de neconcurență, stabilite conform contractului individual de muncă;
 
@@ -58,7 +58,7 @@ r^1) veniturile obținute de către persoanele fizice care desfășoară activit
 
 s) orice alte sume sau avantaje în bani ori în natură.
 
-(3) Avantajele, în bani sau în natură, cu excepția celor prevăzute la alin. (4), primite în legătură cu o activitate menționată la alin. (1) și (2) includ, însă nu sunt limitate la:
+(3) Avantajele, în bani sau în natură, primite în legătură cu o activitate menționată la alin. (1) și (2), precum și cele primite de la terți ca urmare a unei relații contractuale între părți, cu excepția celor prevăzute la alin. (4), includ, însă nu sunt limitate la:
 
 a) utilizarea oricărui bun, inclusiv a unui vehicul de orice tip, din patrimoniul afacerii sau închiriat de la o terță persoană, în scop personal, cu excepția deplasării pe distanță dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității;
 
@@ -80,7 +80,17 @@ i) indemnizația de hrană și indemnizația de vacanță acordate potrivit prev
 
 (4) Următoarele venituri nu sunt impozabile, în înțelesul impozitului pe venit:
 
-a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, cât și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă. Cadourile, inclusiv tichetele cadou, oferite de angajatori salariaților, cât și cele oferite în beneficiul copiilor minori ai acestora, cu ocazia Paștelui, zilei de 1 iunie, Crăciunului și a sărbătorilor similare ale altor culte religioase, precum și cadourile, inclusiv tichetele cadou, oferite salariatelor cu ocazia zilei de 8 martie sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai sus, nu depășește 150 lei. Nu sunt incluse în veniturile salariale și nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și finanțate din buget;
+a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, cât și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului de odihnă, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă.
+
+În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 150 lei:
+
+(i) cadouri oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
+
+(ii) cadouri oferite salariatelor cu ocazia zilei de 8 martie;
+
+(iii) cadouri oferite salariaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie. Contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, sunt neimpozabile, în măsura în care valoarea totală a acestora nu depășește într-un an fiscal nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate.
+
+Nu sunt incluse în veniturile salariale și nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și finanțate din buget, cu excepția contravalorii serviciilor turistice și a indemnizațiilor de vacanță acordate potrivit legii.
 
 b) drepturile de hrană acordate de angajatori angajaților, în conformitate cu legislația în vigoare;
 
@@ -122,13 +132,19 @@ s) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 ș) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 
-t) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+t) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană.
 
 ț) avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cota de 50% conform prevederilor art. 25 alin. (3) lit. l) și art. 68 alin. (7) lit. k).
 
-u) avantajele în natură acordate persoanelor fizice care realizează venituri din salarii și asimilate salariilor ca urmare a ocupării unor funcții considerate de către angajator/plătitor esențiale pentru desfășurarea activității și care se află în izolare preventivă la locul de muncă sau în zone special dedicate în care nu au acces persoane din exterior, pentru o perioadă stabilită de angajator/plătitor, în cazul instituirii stării de asediu sau de urgență, potrivit legii.
+ț^1) avantajele sub forma utilizării în scop personal a vehiculelor prevăzute la art. 25 alin. (3) lit. l) care nu sunt utilizate exclusiv în scopul activității economice, aflate în proprietatea sau folosința persoanelor juridice ce aplică regimul de impozitare al microîntreprinderilor sau impozitul specific unor activități.
+
+u) avantajele în natură acordate persoanelor fizice care realizează venituri din salarii și asimilate salariilor ca urmare a ocupării unor funcții considerate de către angajator/plătitor esențiale pentru desfășurarea activității și care se află în izolare preventivă la locul de muncă sau în zone special dedicate în care nu au acces persoane din exterior, pentru o perioadă stabilită de angajator/plătitor, în cazul instituirii stării de asediu, de urgență sau de alertă, potrivit legii.
 
 v) contravaloarea cheltuielilor suportate de angajator/plătitor cu efectuarea testelor medicale de diagnosticare a infecției COVID-19, din inițiativa acestuia, pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității în condiții de securitate și sănătate în muncă, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
+
+w) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele vor fi acordate fără necesitatea de prezentare a documentelor justificative;
+
+y) acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea angajaților pentru împiedicarea răspândirii bolilor care pun în pericol sănătatea angajaților și cea publică.
 
 x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
 

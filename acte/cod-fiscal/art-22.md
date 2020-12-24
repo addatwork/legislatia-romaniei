@@ -14,9 +14,9 @@ cale: ["Titlul II", "Capitolul II"]
 
 (3) Pentru contribuabilii care au obligația de a plăti impozit pe profit trimestrial, în situația în care se efectuează investiții în trimestrele anterioare, din profitul contabil brut cumulat de la începutul anului se scade suma profitului investit anterior pentru care s-a aplicat facilitatea. În cazul în care în trimestrul în care se pun în funcțiune activele prevăzute la alin. (1) se înregistrează pierdere contabilă, iar în trimestrul următor sau la sfârșitul anului se înregistrează profit contabil, impozitul pe profit aferent profitului investit nu se recalculează.
 
-(4) În cazul contribuabililor prevăzuți la art. 47 care devin plătitori de impozit pe profit în conformitate cu prevederile art. 48 alin. (5^2) și art. 52, pentru aplicarea facilității se ia în considerare profitul contabil brut cumulat de la începutul trimestrului respectiv investit în activele prevăzute la alin. (1), puse în funcțiune începând cu trimestrul în care aceștia au devenit plătitori de impozit pe profit.
+(4) În cazul contribuabililor prevăzuți la art. 47 care devin plătitori de impozit pe profit în conformitate cu prevederile art. 48 alin. (3^1) și art. 52, pentru aplicarea facilității se ia în considerare profitul contabil brut cumulat de la începutul trimestrului respectiv investit în activele prevăzute la alin. (1), puse în funcțiune începând cu trimestrul în care aceștia au devenit plătitori de impozit pe profit.
 
-(5) Scutirea se calculează trimestrial sau anual, după caz. Suma profitului pentru care s-a beneficiat de scutirea de impozit pe profit, mai puțin partea aferentă rezervei legale, se repartizează la sfârșitul exercițiului financiar, cu prioritate pentru constituirea rezervelor, până la concurența profitului contabil înregistrat la sfârșitul exercițiului financiar. În cazul în care la sfârșitul exercițiului financiar se realizează pierdere contabilă nu se efectuează recalcularea impozitului pe profit aferent profitului investit, iar contribuabilul nu repartizează la rezerve suma profitului investit.
+(5) Scutirea se calculează trimestrial sau anual, după caz. Suma profitului pentru care s-a beneficiat de scutirea de impozit pe profit, mai puțin partea aferentă rezervei legale, se repartizează la sfârșitul exercițiului financiar sau în cursul anului următor, cu prioritate pentru constituirea rezervelor, până la concurența profitului contabil înregistrat la sfârșitul exercițiului financiar. În cazul în care la sfârșitul exercițiului financiar se realizează pierdere contabilă nu se efectuează recalcularea impozitului pe profit aferent profitului investit, iar contribuabilul nu repartizează la rezerve suma profitului investit.
 
 (6) Pentru activele prevăzute la alin. (1), care se realizează pe parcursul mai multor ani consecutivi, facilitatea se acordă pentru investițiile puse în funcțiune parțial în anul respectiv, în baza unor situații parțiale de lucrări.
 
@@ -35,5 +35,7 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 (9) Prin excepție de la prevederile art. 28 alin. (5) lit. b), contribuabilii care beneficiază de prevederile alin. (1) nu pot opta pentru metoda de amortizare accelerată pentru activele respective.
 
 (10) Contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) aplică prevederile prezentului articol în mod corespunzător pentru anul fiscal modificat.
+
+(10^1) Contribuabilii care aplică prevederile Legii nr. 153/2020 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, precum și pentru completarea Legii nr. 170/2016 privind impozitul specific unor activități, pentru achizițiile reprezentând aparate de marcat electronice fiscale, definite potrivit legii, nu aplică prevederile prezentului articol.
 
 (11) Abrogat.

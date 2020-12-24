@@ -1,12 +1,14 @@
 ---
 articol: 96
-titlu: "Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, precum și din transferul aurului financiar"
+titlu: "Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, precum și din transferul aurului de investiții"
 cale: ["Titlul IV", "Capitolul V"]
 ---
 
-# Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, precum și din transferul aurului financiar
+# Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, precum și din transferul aurului de investiții
 
-(1) Câștigul net anual/pierderea netă anuală se determină ca diferență între câștigurile și pierderile înregistrate în cursul anului fiscal respectiv, cumulat de la începutul anului din transferul titlurilor de valoare, și orice alte operațiuni cu instrumente financiare, inclusiv instrumente financiare derivate, precum și din transferul aurului financiar, definit potrivit legii. La determinarea câștigului net anual/pierderii nete anuale sunt luate în calcul și costurile aferente tranzacțiilor care nu pot fi alocate direct fiecărei tranzacții.
+(1) Câștigul net anual/pierderea netă anuală se determină ca diferență între câștigurile și pierderile înregistrate în cursul anului fiscal respectiv, cumulat de la începutul anului din transferul titlurilor de valoare, și orice alte operațiuni cu instrumente financiare, inclusiv instrumente financiare derivate, precum și din transferul aurului de investiții, definit potrivit legii.
+
+La determinarea câștigului net anual/pierderii nete anuale sunt luate în calcul și costurile aferente tranzacțiilor care nu pot fi alocate direct fiecărei tranzacții.
 
 (2) Câștigul net anual/Pierderea netă anuală se determină de către contribuabil, pe baza declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, depusă potrivit prevederilor art. 122.
 
