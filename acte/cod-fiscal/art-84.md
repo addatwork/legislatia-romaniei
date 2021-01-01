@@ -12,6 +12,8 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (3) Venitul net din cedarea folosinței bunurilor se stabilește prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei de 40% asupra venitului brut.
 
+(3^1) În situația în care chiria reprezintă echivalentul în lei al unei valute, venitul brut anual se determină pe baza chiriei lunare evaluate la cursul de schimb mediu anual al pieței valutare, comunicat de Banca Națională a României, din anul de realizare a venitului.
+
 (4) În cazul veniturilor obținute din arendarea bunurilor agricole din patrimoniul personal, venitul brut se stabilește pe baza raportului juridic/contractului încheiat între părți și reprezintă totalitatea sumelor în bani încasate și/sau echivalentul în lei al veniturilor în natură primite.
 
 (5) În cazul în care arenda se exprimă în natură, evaluarea în lei se face pe baza prețurilor medii ale produselor agricole, stabilite prin hotărâri ale consiliilor județene și, respectiv, ale Consiliului General al Municipiului București, ca urmare a propunerilor direcțiilor teritoriale de specialitate ale Ministerului Agriculturii și Dezvoltării Rurale, hotărâri ce trebuie emise înainte de începerea anului fiscal. Aceste hotărâri se transmit, în cadrul aceluiași termen, direcțiilor generale regionale ale finanțelor publice, pentru a fi comunicate unităților fiscale din subordine.

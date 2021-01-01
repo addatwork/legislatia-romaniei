@@ -12,7 +12,7 @@ a) persoanele juridice române, cu excepțiile prevăzute la alin. (2);
 
 b) persoanele juridice străine care desfășoară activitate prin intermediul unui sediu permanent/mai multor sedii permanente în România;
 
-c) persoanele juridice străine care au locul de exercitare a conducerii efective în România;
+c) persoanele juridice străine rezidente în România potrivit locului conducerii efective;
 
 d) persoanele juridice străine care realizează venituri astfel cum sunt prevăzute la art. 12 lit. h);
 

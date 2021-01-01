@@ -22,6 +22,8 @@ d) veniturile aferente titlurilor de plată obținute de persoanele îndreptăț
 
 a) transferul de titluri de valoare și/sau aur de investiții la momentul dobândirii acestora cu titlu de moștenire ori donație;
 
+a^1) transferul de titluri de valoare și/sau aur de investiții la momentul dobândirii acestora în cazul partajului judiciar sau voluntar, precum și al regimului separației de bunuri;
+
 b) transferurile directe de proprietate asupra valorilor mobiliare/părților sociale, în următoarele situații:
 
 (i) ieșirea din indiviziune, la momentul transferului respectiv, inclusiv în cazul celor operate de către depozitarul central, potrivit legislației pieței de capital;

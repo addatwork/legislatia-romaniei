@@ -14,7 +14,7 @@ a) sumele încasate și echivalentul în lei al veniturilor în natură din desf
 
 b) veniturile sub formă de dobânzi din creanțe comerciale sau din alte creanțe utilizate în legătură cu o activitate independentă;
 
-c) câștigurile din transferul activelor din patrimoniul afacerii, utilizate într-o activitate independentă, exclusiv contravaloarea bunurilor rămase după încetarea definitivă a activității;
+c) câștigurile din transferul activelor din patrimoniul afacerii, utilizate într-o activitate independentă, exclusiv contravaloarea bunurilor din patrimoniul personal afectate exercitării activității, rămase la încetarea activității;
 
 d) veniturile din angajamentul de a nu desfășura o activitate independentă sau de a nu concura cu o altă persoană;
 
@@ -146,7 +146,19 @@ Cheltuielile care intră sub incidența acestor prevederi nu includ cheltuielile
 
 Modalitatea de aplicare a acestor prevederi se stabilește prin normele metodologice date în aplicarea art. 68;
 
+k^1) cheltuielile cu amortizarea bunurilor din patrimoniul personal afectate exercitării activității, potrivit legii;
+
+k^2) cheltuielile cu costul de achiziție al aparatelor de marcat electronice fiscale, astfel cum sunt definite la art. 3 alin. (2) din Ordonanța de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare, puse în funcțiune în anul respectiv, potrivit legii.
+
 l) alte sume prevăzute prin legislația în vigoare.
+
+(7^1) În cazul transformării/schimbării formei de exercitare a unei activități, cu respectarea legislației în materie specifică fiecărei forme de exercitare, în condițiile continuării activității, sunt aplicabile următoarele reguli:
+
+a) nu se include în venitul brut al activității care urmează să se transforme/schimbe și nu este supusă impozitării contravaloarea bunurilor și drepturilor, inclusiv creanțele neîncasate care se transferă în patrimoniul afacerii în care s-a transformat/schimbat;
+
+b) pentru cheltuielile reprezentând sumele datorate de entitatea care se transformă/schimbă, la data transformării/schimbării, se respectă regulile generale privind deducerea cheltuielilor la entitatea în care s-a transformat/schimbat;
+
+c) în venitul brut al activității care urmează să se transforme/schimbe se include și suma reprezentând contravaloarea bunurilor și drepturilor din patrimoniul afacerii care trec în patrimoniul personal al contribuabilului, la momentul transformării/schimbării activității, operațiune considerată din punct de vedere fiscal o înstrăinare. Evaluarea acestora se face la prețurile practicate pe piață sau stabilite prin expertiză tehnică.
 
 (8) Contribuabilii pentru care determinarea venitului anual se efectuează în sistem real au obligația să completeze Registrul de evidență fiscală, în vederea stabilirii venitului net anual.
 

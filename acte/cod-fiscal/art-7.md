@@ -84,7 +84,11 @@ Se consideră dividende din punct de vedere fiscal și se supun aceluiași regim
 
 17. know-how - orice informație cu privire la o experiență industrială, comercială sau științifică care este necesară pentru fabricarea unui produs sau pentru aplicarea unui proces existent și a cărei dezvăluire către alte persoane nu este permisă fără autorizația persoanei care a furnizat această informație; în măsura în care provine din experiență, know-how-ul reprezintă ceea ce un producător nu poate ști din simpla examinare a produsului și din simpla cunoaștere a progresului tehnicii;
 
-18. locul conducerii efective - locul în care se iau deciziile economice strategice necesare pentru conducerea activității persoanei juridice străine în ansamblul său și/sau locul unde își desfășoară activitatea directorul executiv și alți directori care asigură gestionarea și controlul activității acestei persoane juridice;
+18. locul conducerii efective - locul în care, dacă nu se demonstrează altfel, persoana juridică străină realizează operațiuni care corespund unor scopuri economice, reale și de substanță și unde este îndeplinită cel puțin una dintre următoarele condiții:
+
+a) deciziile economico-strategice necesare pentru conducerea activității persoanei juridice străine în ansamblul său se iau în România de către directorii executivi/membrii consiliului de administrație; sau
+
+b) cel puțin 50% din directorii executivi/membrii consiliului de administrație ai persoanei juridice străine sunt rezidenți;
 
 19. metoda creditului fiscal - o diminuare a impozitului pe venit sau a impozitului pe profit cu suma impozitului plătit în alt stat, conform convențiilor de evitare a dublei impuneri;
 
@@ -168,7 +172,7 @@ e) plățile pentru accesul la sateliți prin închirierea de transpondere sau p
 
 f) plățile pentru utilizarea serviciilor de telecomunicații din acordurile de roaming, a frecvențelor radio, a comunicațiilor electronice între operatori;
 
-37. rezident - orice persoană juridică română, orice persoană juridică străină având locul de exercitare a conducerii efective în România, orice persoană juridică cu sediul social în România, înființată potrivit legislației europene, și orice persoană fizică rezidentă;
+37. rezident - orice persoană juridică română, orice persoană juridică străină având locul de exercitare a conducerii efective în România, orice persoană juridică cu sediul social în România, înființată potrivit legislației europene sau orice persoană fizică rezidentă. Rezidentul are obligație fiscală integrală în România, fiind contribuabil supus impozitării în România pentru veniturile mondiale obținute din orice sursă, atât din România cât și din afara României, conform prevederilor prezentei legi și ale tratatelor în vigoare încheiate de România;
 
 38. România - teritoriul de stat al României, inclusiv marea sa teritorială și spațiul aerian de deasupra teritoriului și mării teritoriale, asupra cărora România își exercită suveranitatea, precum și zona contiguă, platoul continental și zona economică exclusivă, asupra cărora România își exercită drepturile suverane și jurisdicția în conformitate cu legislația sa și potrivit normelor și principiilor dreptului internațional;
 

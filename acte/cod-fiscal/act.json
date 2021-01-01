@@ -1,16 +1,43 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2020-12-24",
+  "in_vigoare_din": "2021-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": {
-    "titlu": "Legea nr. 296/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1269 din 21 decembrie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/235513"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/171282",
-  "articole": 548,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 230/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1030 din 4 noiembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/232582"
+    },
+    {
+      "titlu": "Legea nr. 241/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1041 din 6 noiembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/232723"
+    },
+    {
+      "titlu": "Legea nr. 248/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1079 din 13 noiembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/233146"
+    },
+    {
+      "titlu": "Legea nr. 296/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1269 din 21 decembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/235513"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 226/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1332 din 31 decembrie 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/235879"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 69/2020",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 393 din 14 mai 2020",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225588"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/234680",
+  "articole": 561,
   "anexe": 6,
   "cuprins": [
     {
@@ -67,6 +94,11 @@
       "nivel": 1,
       "eticheta": "Capitolul IV",
       "denumire": "Plata impozitului și depunerea declarațiilor fiscale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV^1",
+      "denumire": "Reguli privind consolidarea fiscală în domeniul impozitului pe profit"
     },
     {
       "nivel": 1,
@@ -206,12 +238,12 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
-      "denumire": "Contribuția de asigurări sociale datorată de persoanele fizice care realizează venituri din activități independente"
+      "denumire": "Contribuția de asigurări sociale datorată de persoanele fizice care realizează venituri din activități independente și din drepturi de proprietate intelectuală"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 6-a",
-      "denumire": "Stabilirea și plata contribuției de asigurări sociale în cazul persoanelor care realizează venituri din activități independente"
+      "denumire": "Stabilirea și plata contribuției de asigurări sociale în cazul persoanelor care realizează venituri din activități independente și din drepturi de proprietate intelectuală"
     },
     {
       "nivel": 1,

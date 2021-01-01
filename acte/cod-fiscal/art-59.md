@@ -18,7 +18,9 @@ d) în cazul persoanelor fizice nerezidente, care desfășoară activitate depen
 
 e) în cazul persoanelor fizice nerezidente, care obțin veniturile prevăzute la art. 58 lit. d), venitului determinat conform regulilor prevăzute în prezentul titlu, ce corespund categoriei respective de venit.
 
-(2) Persoanele fizice nerezidente care îndeplinesc condițiile de rezidență prevăzute la art. 7 pct. 28 lit. b) sau c) vor fi supuse impozitului pe venit pentru veniturile obținute din orice sursă, atât din România, cât și din afara României, începând cu data de la care acestea devin rezidente în România.
+(2) Persoana fizică nerezidentă care îndeplinește condiția de rezidență prevăzută la art. 7 pct. 28 lit. b) este supusă impozitului pe venit pentru veniturile obținute din orice sursă, atât din România, cât și din afara României, începând cu prima zi în care declară că centrul intereselor vitale se află în România.
+
+(2^1) Persoana fizică nerezidentă care îndeplinește condiția de rezidență prevăzută la art. 7 pct. 28 lit. c) este supusă impozitului pe venit pentru veniturile obținute din orice sursă, atât din România, cât și din afara României, începând cu prima zi a sosirii în România.
 
 (3) Fac excepție de la prevederile alin. (2) persoanele fizice care dovedesc că sunt rezidenți ai unor state cu care România are încheiate convenții de evitare a dublei impuneri, cărora le sunt aplicabile prevederile convențiilor.
 
