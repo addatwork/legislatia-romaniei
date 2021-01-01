@@ -149,7 +149,7 @@ NOTĂ:
 
 4^
 
-1. Salariile de bază prevăzute la lit. c) și d) se aplică și personalului din cadrul Gărzilor Forestiere.
+1. Salariile de bază prevăzute la lit. c), d) și e) se aplică și personalului din cadrul gărzilor forestiere, Gărzii Naționale de Mediu și Administrației Rezervației Biosferei ”Delta Dunării”
 
 4^2. Prevederile pct. 3 și 4 se aplică în mod corespunzător și funcționarilor publici din cadrul Autorității Naționale pentru Restituirea Proprietăților.
 
@@ -158,6 +158,10 @@ NOTĂ:
 5. Salariile de bază prevăzute la lit. d)-f) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
 6. Salariile de bază prevăzute la lit. c), majorate conform pct. 3, se aplică și funcțiilor de conducere din cadrul Secretariatului general al Curții Constituționale.
+
+7. În Compartimentul inspecție și pază ecologică al Administrației Rezervației Biosferei «Delta Dunării» va fi utilizată funcția de inspector ecolog în locul funcției de consilier, pentru cei cu studii superioare, respectiv funcția de agent ecolog în locul funcției de referent, pentru cei cu studii medii, fiind salarizați în mod corespunzător la nivelul funcției înlocuite.
+
+8. Personalul din cadrul Administrației Rezervației Biosferei «Delta Dunării» și comisariatul Rezervației Biosferei «Delta Dunării» din cadrul Gărzii Naționale de Mediu, care își desfășoară activitatea în teritoriul rezervației, beneficiază de un spor de izolare de până la 20% din salariul de bază, care nu se ia în calcul la limita sporurilor prevăzută la art. 25. Sporul se acordă proporțional cu timpul lucrat în rezervație.
 
 II. Salarii pentru personalul din unitățile teritoriale
 
@@ -222,7 +226,7 @@ c) Funcții publice specifice de execuție
 
 NOTĂ:
 
-1. În compartimentul Inspecție și Pază Ecologică al Administrației Rezervației Biosferei Delta Dunării va fi utilizată funcția de inspector ecolog în locul funcției de consilier, pentru cei cu studii superioare, respectiv funcția de agent ecolog în locul funcției de referent, pentru cei cu studii medii, fiind salarizați în mod corespunzător la nivelul funcției înlocuite.
+1. Abrogat.
 
 2. Funcționarii publici din serviciile publice deconcentrate ale instituțiilor din subordinea, coordonarea sau sub autoritatea Ministerului Mediului, Apelor și Pădurilor, Ministerului Sănătății, Ministerului Educației și Cercetării și Ministerului Muncii și Protecției Sociale beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
@@ -1498,7 +1502,7 @@ NOTĂ:
 
 2. Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
-H. PROTECȚIA MEDIULUI AGENȚII DE PROTECȚIE A MEDIULUI, ADMINISTRAȚIA REZERVAȚIEI BIOSFEREI „DELTA DUNĂRII“
+H. PROTECȚIA MEDIULUI AGENȚII DE PROTECȚIE A MEDIULUI
 
 Salarii de bază pentru funcțiile de specialitate
 
@@ -1517,7 +1521,7 @@ a) Funcții de execuție pe grade profesionale
 
 *) Specialitatea funcției de inginer este cea care se regăsește în activitatea de bază a unității. Cu același nivel pot fi salarizate, în activitatea de bază, și funcțiile de biolog, chimist, fizician și altele, dacă persoanele încadrate pe aceste funcții desfășoară activitate în specialitatea funcției.
 
-NOTĂ: Pentru personalul din cadrul Administrației Rezervației Biosferei „Delta Dunării“ și comisariatul Rezervației Biosferei „Delta Dunării“ din cadrul Gărzii Naționale de Mediu, care își desfășoară activitatea în teritoriul rezervației, beneficiază de un spor de izolare de până la 20% din salariul de bază, care nu se ia în calcul la limita sporurilor prevăzută la art. 25. Sporul se acordă proporțional cu timpul lucrat în rezervație.
+Abrogată.
 
 b) Funcții de execuție pe trepte profesionale
 

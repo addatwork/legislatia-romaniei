@@ -89,6 +89,12 @@ NOTĂ:
 
 4^3. Salariul de bază pentru funcția de director centru național/șef centru din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 5%.
 
+4^4. Nivelul de salarizare al funcției de la nr. crt. 6 se aplică și funcției de șef serviciu din cadrul Institutului Național de Sănătate Publică.
+
+4^5. Nivelul de salarizare al funcției de la nr. crt. 7 se aplică și funcției de șef birou din cadrul Institutului Național de Sănătate Publică.
+
+4^6. Personalul care ocupă funcția de asistent medical-șef pe unitate beneficiază de majorarea salariului de bază cu 15% dacă își desfășoară activitatea într-un spital cu un număr de paturi cuprins între 250 și 400, respectiv cu 7,5% dacă își desfășoară activitatea într-un spital cu un număr de paturi mai mic de 250.
+
 5. Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
 
 1.4. Persoanele care exercită funcțiile nominalizate în următorul tabel, pe perioada cât exercită aceste funcții, beneficiază de majorarea salariului de bază avut, după cum urmează:
