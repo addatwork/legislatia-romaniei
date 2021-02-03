@@ -16,11 +16,13 @@ A. Funcții publice corespunzătoare categoriei înalților funcționari publici
 
 2. secretar general adjunct din ministere și alte organe de specialitate ale administrației publice centrale;
 
-3. prefect;
+3. abrogat.
 
-4. subprefect;
+4. abrogat.
 
 5. inspector guvernamental.
+
+6. secretar general al instituției prefectului.
 
 B. Funcții publice de conducere
 
