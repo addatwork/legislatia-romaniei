@@ -10,10 +10,12 @@ Ordonanța de urgență a Guvernului nr. 97/2005 privind evidența, domiciliul, 
 
 1. La articolul 26, alineatul (1) va avea următorul cuprins:
 
-"ART. 26
+Articolul 26
 
-(1) Domiciliul persoanei fizice este acolo unde aceasta declară că are locuința principală."
+(1) Domiciliul persoanei fizice este acolo unde aceasta declară că are locuința principală.
 
 2. Articolul 29 va avea următorul cuprins:
 
-"ART. 29
+Articolul 29
+
+Reședința este acolo unde persoana fizică declară că are locuința secundară, alta decât cea de domiciliu.

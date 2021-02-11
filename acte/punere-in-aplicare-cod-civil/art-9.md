@@ -10,7 +10,7 @@ Titlul preliminar "Despre legea civilă" al Codului civil se modifică după cum
 
 1. Articolul 1 va avea următorul cuprins:
 
-"ART. 1
+Articolul 1
 
 Izvoarele dreptului civil
 
@@ -24,25 +24,25 @@ Izvoarele dreptului civil
 
 (5) Partea interesată trebuie să facă dovada existenței și a conținutului uzanțelor. Uzanțele publicate în culegeri elaborate de către entitățile sau organismele autorizate în domeniu se prezumă că există, până la proba contrară.
 
-(6) În sensul prezentului cod, prin uzanțe se înțelege obiceiul (cutuma) și uzurile profesionale."
+(6) În sensul prezentului cod, prin uzanțe se înțelege obiceiul (cutuma) și uzurile profesionale.
 
 2. Articolul 2 va avea următorul cuprins:
 
-"ART. 2
+Articolul 2
 
 Obiectul și conținutul Codului civil
 
 (1) Dispozițiile prezentului cod reglementează raporturile patrimoniale și nepatrimoniale dintre persoane, ca subiecte de drept civil.
 
-(2) Prezentul cod este alcătuit dintr-un ansamblu de reguli care constituie dreptul comun pentru toate domeniile la care se referă litera sau spiritul dispozițiilor sale."
+(2) Prezentul cod este alcătuit dintr-un ansamblu de reguli care constituie dreptul comun pentru toate domeniile la care se referă litera sau spiritul dispozițiilor sale.
 
 3. La articolul 3, alineatul (3) va avea următorul cuprins:
 
-"(3) Constituie exploatarea unei întreprinderi exercitarea sistematică, de către una sau mai multe persoane, a unei activități organizate ce constă în producerea, administrarea ori înstrăinarea de bunuri sau în prestarea de servicii, indiferent dacă are sau nu un scop lucrativ."
+(3) Constituie exploatarea unei întreprinderi exercitarea sistematică, de către una sau mai multe persoane, a unei activități organizate ce constă în producerea, administrarea ori înstrăinarea de bunuri sau în prestarea de servicii, indiferent dacă are sau nu un scop lucrativ.
 
 4. Articolul 6 va avea următorul cuprins:
 
-"ART. 6
+Articolul 6
 
 Aplicarea în timp a legii civile
 
@@ -56,28 +56,28 @@ Aplicarea în timp a legii civile
 
 (5) Dispozițiile legii noi se aplică tuturor actelor și faptelor încheiate sau, după caz, produse ori săvârșite după intrarea sa în vigoare, precum și situațiilor juridice născute după intrarea sa în vigoare.
 
-(6) Dispozițiile legii noi sunt de asemenea aplicabile și efectelor viitoare ale situațiilor juridice născute anterior intrării în vigoare a acesteia, derivate din starea și capacitatea persoanelor, din căsătorie, filiație, adopție și obligația legală de întreținere, din raporturile de proprietate, inclusiv regimul general al bunurilor, și din raporturile de vecinătate, dacă aceste situații juridice subzistă după intrarea în vigoare a legii noi."
+(6) Dispozițiile legii noi sunt de asemenea aplicabile și efectelor viitoare ale situațiilor juridice născute anterior intrării în vigoare a acesteia, derivate din starea și capacitatea persoanelor, din căsătorie, filiație, adopție și obligația legală de întreținere, din raporturile de proprietate, inclusiv regimul general al bunurilor, și din raporturile de vecinătate, dacă aceste situații juridice subzistă după intrarea în vigoare a legii noi.
 
 5. Articolul 10 va avea următorul cuprins:
 
-"ART. 10
+Articolul 10
 
 Interzicerea analogiei
 
-Legile care derogă de la o dispoziție generală, care restrâng exercițiul unor drepturi civile sau care prevăd sancțiuni civile se aplică numai în cazurile expres și limitativ prevăzute de lege."
+Legile care derogă de la o dispoziție generală, care restrâng exercițiul unor drepturi civile sau care prevăd sancțiuni civile se aplică numai în cazurile expres și limitativ prevăzute de lege.
 
 6. Articolul 11 va avea următorul cuprins:
 
-"ART. 11
+Articolul 11
 
 Respectarea ordinii publice și a bunelor moravuri
 
-Nu se poate deroga prin convenții sau acte juridice unilaterale de la legile care interesează ordinea publică sau de la bunele moravuri."
+Nu se poate deroga prin convenții sau acte juridice unilaterale de la legile care interesează ordinea publică sau de la bunele moravuri.
 
 7. La articolul 14, alineatul (1) va avea următorul cuprins:
 
-"(1) Orice persoană fizică sau persoană juridică trebuie să își exercite drepturile și să își execute obligațiile civile cu bună-credință, în acord cu ordinea publică și bunele moravuri."
+(1) Orice persoană fizică sau persoană juridică trebuie să își exercite drepturile și să își execute obligațiile civile cu bună-credință, în acord cu ordinea publică și bunele moravuri.
 
 8. La articolul 18, alineatul (2) va avea următorul cuprins:
 
-"(2) Publicitatea se realizează prin cartea funciară, Arhiva Electronică de Garanții Reale Mobiliare, denumită în cuprinsul prezentului cod și arhivă, prin registrul comerțului, precum și prin alte forme de publicitate prevăzute de lege."
+(2) Publicitatea se realizează prin cartea funciară, Arhiva Electronică de Garanții Reale Mobiliare, denumită în cuprinsul prezentului cod și arhivă, prin registrul comerțului, precum și prin alte forme de publicitate prevăzute de lege.

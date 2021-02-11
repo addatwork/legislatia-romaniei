@@ -10,21 +10,21 @@ Legea nr. 33/1994 privind exproprierea pentru cauză de utilitate publică, publ
 
 1. Articolul 35 va avea următorul cuprins:
 
-"ART. 35
+Articolul 35
 
-Dacă în termen de un an bunurile imobile expropriate nu au fost utilizate potrivit scopului pentru care au fost preluate de la expropriat sau, după caz, lucrările nu au fost începute, foștii proprietari pot să ceară retrocedarea lor, dacă nu s-a făcut o nouă declarare de utilitate publică. În acest scop, foștii proprietari vor fi notificați la adresa inițială comunicată expropriatorului în vederea plății despăgubirii cuvenite pentru imobilul expropriat."
+Dacă în termen de un an bunurile imobile expropriate nu au fost utilizate potrivit scopului pentru care au fost preluate de la expropriat sau, după caz, lucrările nu au fost începute, foștii proprietari pot să ceară retrocedarea lor, dacă nu s-a făcut o nouă declarare de utilitate publică. În acest scop, foștii proprietari vor fi notificați la adresa inițială comunicată expropriatorului în vederea plății despăgubirii cuvenite pentru imobilul expropriat.
 
 2. Articolul 36 va avea următorul cuprins:
 
-"ART. 36
+Articolul 36
 
 Cererea de retrocedare se introduce la tribunal, în termenul general de prescripție, care curge de la data notificării prevăzute la art. 35.
 
-În acest caz, tribunalul, verificând temeiurile cererii, va dispune retrocedarea, iar prețul imobilului se va stabili ca și în situația exproprierii, fără a putea însă depăși despăgubirea actualizată."
+În acest caz, tribunalul, verificând temeiurile cererii, va dispune retrocedarea, iar prețul imobilului se va stabili ca și în situația exproprierii, fără a putea însă depăși despăgubirea actualizată.
 
 3. Articolul 37 va avea următorul cuprins:
 
-"ART. 37
+Articolul 37
 
 În cazul în care lucrările pentru care s-a făcut exproprierea nu s-au realizat, iar expropriatorul dorește înstrăinarea imobilului, expropriatul - fost proprietar - are un drept prioritar la dobândire, la un preț ce nu poate fi mai mare decât despăgubirea actualizată.
 
@@ -36,4 +36,4 @@ Dacă dreptul prioritar de dobândire este încălcat, fostul proprietar se poat
 
 Dispozițiile privind oferta de plată urmată de consemnațiune se aplică în mod corespunzător.
 
-Procesul-verbal încheiat de executorul judecătoresc pentru a constata primirea plății de către terțul cumpărător sau, după caz, încheierea executorului judecătoresc de constatare a consemnării plății prețului de către terțul cumpărător rămasă definitivă ține loc de titlu de proprietate. Dispozițiile în materie de carte funciară rămân aplicabile."
+Procesul-verbal încheiat de executorul judecătoresc pentru a constata primirea plății de către terțul cumpărător sau, după caz, încheierea executorului judecătoresc de constatare a consemnării plății prețului de către terțul cumpărător rămasă definitivă ține loc de titlu de proprietate. Dispozițiile în materie de carte funciară rămân aplicabile.

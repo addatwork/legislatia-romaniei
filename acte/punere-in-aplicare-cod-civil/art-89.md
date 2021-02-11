@@ -10,7 +10,7 @@ Legea nr. 213/1998 privind proprietatea publică și regimul juridic al acesteia
 
 1. Titlul va avea următorul cuprins:
 
-"LEGE privind bunurile proprietate publică"
+LEGE privind bunurile proprietate publică
 
 2. Articolele 1, 2, 5, 7, alineatul (1) al articolului 10 și articolul 11 se abrogă.
 
@@ -18,6 +18,6 @@ Legea nr. 213/1998 privind proprietatea publică și regimul juridic al acesteia
 
 4. La articolul 12, alineatul (5) va avea următorul cuprins:
 
-"(5) În litigiile privitoare la dreptul de administrare, statul este reprezentat de Ministerul Finanțelor Publice, iar unitățile administrativ-teritoriale de către consiliile județene, de Consiliul General al Municipiului București sau de consiliile locale, care dau mandat scris, în fiecare caz, președintelui consiliului județean ori primarului. Acesta poate desemna un alt funcționar de stat sau un avocat care să îl reprezinte în fața instanței."
+(5) În litigiile privitoare la dreptul de administrare, statul este reprezentat de Ministerul Finanțelor Publice, iar unitățile administrativ-teritoriale de către consiliile județene, de Consiliul General al Municipiului București sau de consiliile locale, care dau mandat scris, în fiecare caz, președintelui consiliului județean ori primarului. Acesta poate desemna un alt funcționar de stat sau un avocat care să îl reprezinte în fața instanței.
 
 5. Alineatul (6) al articolului 12 și articolele 13 și 17 se abrogă.

@@ -10,10 +10,10 @@ Ordonanța de urgență a Guvernului nr. 86/2006 privind organizarea activităț
 
 1. La articolul 9, alineatul (5) va avea următorul cuprins:
 
-"(5) SPRL este titulară a unui patrimoniu propriu. Obligațiile și răspunderea SPRL sunt garantate cu patrimoniul propriu. Asociații SPRL răspund personal în limita aportului social al fiecăruia."
+(5) SPRL este titulară a unui patrimoniu propriu. Obligațiile și răspunderea SPRL sunt garantate cu patrimoniul propriu. Asociații SPRL răspund personal în limita aportului social al fiecăruia.
 
 2. La articolul 12, alineatul (1) va avea următorul cuprins:
 
-"ART. 12
+Articolul 12
 
-(1) Contractul de societate al societății profesionale cu răspundere limitată este încheiat în formă scrisă. Dacă printre bunurile subscrise ca aport la capitalul social se află și un imobil, contractul de societate va fi încheiat în formă autentică."
+(1) Contractul de societate al societății profesionale cu răspundere limitată este încheiat în formă scrisă. Dacă printre bunurile subscrise ca aport la capitalul social se află și un imobil, contractul de societate va fi încheiat în formă autentică.
