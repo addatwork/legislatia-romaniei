@@ -12,4 +12,4 @@ cale: ["Capitolul III"]
 
 (3) Subvențiile de la bugetul de stat acordate partidelor politice au statut de afectațiune specială și nu sunt supuse executării silite prin poprire.
 
-> Textul „nu sunt supuse executării silite prin poprire” de la alin. (3) este suspendat din 30 decembrie 2020: declarat neconstituțional prin Decizia Curții Constituționale nr. 686/2020 (Monitorul Oficial nr. 1.313 din 30 decembrie 2020).
+> Textul „nu sunt supuse executării silite prin poprire” de la alin. (3) nu mai produce efecte din 13 februarie 2021: declarat neconstituțional prin Decizia Curții Constituționale nr. 686/2020 (Monitorul Oficial nr. 1.313 din 30 decembrie 2020).
