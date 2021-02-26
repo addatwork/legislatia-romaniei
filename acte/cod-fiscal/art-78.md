@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul III"]
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
 
-(1) Beneficiarii de venituri din salarii și asimilate salariilor datorează un impozit lunar, final, care se calculează și se reține la sursă de către plătitorii de venituri.
+(1) Beneficiarii de venituri din salarii și asimilate salariilor datorează un impozit lunar, final, care se calculează și se reține la sursă de către plătitorii de venituri, cu excepția persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu sunt rezidenți fiscali români, pentru care sunt aplicabile prevederile art. 82.
 
 (2) Impozitul lunar prevăzut la alin. (1) se determină astfel:
 
@@ -26,7 +26,7 @@ b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 10%
 
 a) angajatorului rezident fiscal român, când avantajele în bani și/sau în natură sunt acordate de alte entități decât acesta și plata se efectuează prin intermediul angajatorului;
 
-b) plătitorilor de venituri rezidenți fiscali români, când avantajele în bani și/sau în natură sunt acordate de alte entități decât angajatorul, cu excepția situației persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu au sediu social, sediu permanent sau reprezentanță în România, pentru care sunt aplicabile prevederile art. 82.
+b) plătitorilor de venituri rezidenți fiscali români, când avantajele în bani și/sau în natură sunt acordate de alte entități decât angajatorul, cu excepția situației persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu sunt rezidenți fiscali români, pentru care sunt aplicabile prevederile art. 82.
 
 (3) În cazul veniturilor din salarii și/sau al diferențelor de venituri din salarii stabilite pentru perioade anterioare, conform legii, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare privind veniturile realizate în afara funcției de bază la data plății, și se plătește până la data de 25 a lunii următoare celei în care s-au plătit.
 

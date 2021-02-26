@@ -94,7 +94,7 @@ e) cheltuielile aferente veniturilor neimpozabile. În situația în care eviden
 
 f) cheltuielile cu serviciile de management, consultanță, asistență sau alte servicii, prestate de o persoană situată într-un stat cu care România nu are încheiat un instrument juridic în baza căruia să se realizeze schimbul de informații. Aceste prevederi se aplică numai în situația în care cheltuielile sunt efectuate ca urmare a unor tranzacții calificate ca fiind artificiale conform art. 11 alin. (3);
 
-f^1) cheltuielile efectuate ca urmare a unor tranzacții cu o persoană situată într-un stat care, la data înregistrării cheltuielilor, este inclus în anexa I și/sau anexa II din Lista UE a jurisdicțiilor necooperante în scopuri fiscale, publicată în Jurnalul Oficial al Uniunii Europene;
+f^1) cheltuielile privind tranzacțiile efectuate cu o persoană situată într-un stat care, la data înregistrării cheltuielilor, este inclus în anexa I din Lista UE a jurisdicțiilor necooperante în scopuri fiscale, publicată în Jurnalul Oficial al Uniunii Europene, pentru tranzacțiile efectuate începând cu data de 1 ianuarie 2021, numai în situația în care cheltuielile sunt efectuate ca urmare a unor tranzacții care nu au un scop economic;
 
 g) cheltuielile cu primele de asigurare care nu privesc activele și riscurile asociate activității contribuabilului, cu excepția celor care privesc bunurile reprezentând garanție bancară pentru creditele utilizate în desfășurarea activității pentru care este autorizat contribuabilul sau utilizate în cadrul unor contracte de închiriere sau de leasing, potrivit clauzelor contractuale;
 
