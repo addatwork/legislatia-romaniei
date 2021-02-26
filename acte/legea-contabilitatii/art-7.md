@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 7
 
-(1) Persoanele prevăzute la art. 1 au obligația să efectueze inventarierea generală a elementelor de natura activelor, datoriilor și capitalurilor proprii deținute la începutul activității, cel puțin o dată în cursul exercițiului financiar, precum și în cazul fuziunii, divizării sau lichidării și în alte situații prevăzute de lege.
+(1) Persoanele prevăzute la art. 1 au obligația să efectueze inventarierea generală a elementelor de natura activelor, datoriilor și capitalurilor proprii deținute la începutul activității, cel puțin o dată în cursul exercițiului financiar, precum și în cazul fuziunii, divizării ori transformării sau al lichidării și în alte situații prevăzute de lege.
 
 (2) Ministerul Finanțelor Publice poate aproba excepții de la regula inventarierii anuale pentru unele bunuri cu caracter special aflate în administrarea instituțiilor publice, la propunerea ordonatorilor principali de credite.
 

@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 (2) Instituțiile publice, asociațiile și celelalte persoane juridice cu și fără scop patrimonial au obligația să organizeze și să conducă contabilitatea financiară.
 
-(3) Subunitățile fără personalitate juridică, cu sediul în străinătate, care aparțin persoanelor prevăzute la alin. (1) și (2), cu sediul în România, precum și subunitățile fără personalitate juridică din România care aparțin unor persoane juridice cu sediul în străinătate au obligația să organizeze și să conducă contabilitatea proprie, potrivit prezentei legi.
+(3) Unitățile fără personalitate juridică, cu sediul în străinătate, care aparțin persoanelor prevăzute la alin. (1) și (2), cu sediul în România, unitățile fără personalitate juridică din România care aparțin unor persoane juridice cu sediul în străinătate, persoanele juridice străine care desfășoară activitate prin intermediul unui sediu permanent/mai multor sedii permanente în România, precum și persoanele juridice străine care au locul de exercitare a conducerii efective în România au obligația să organizeze și să conducă contabilitatea proprie, potrivit prezentei legi.
 
 (4) Organismele de plasament colectiv care nu sunt constituite prin act constitutiv, astfel cum sunt prevăzute în legislația pieței de capital, fondurile de pensii facultative, fondurile de pensii administrate privat și alte entități organizate pe baza Codului civil au obligația să organizeze și să conducă contabilitatea financiară.
 

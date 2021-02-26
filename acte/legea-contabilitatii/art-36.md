@@ -16,7 +16,7 @@ b) celelalte persoane juridice, în termen de 120 de zile de la încheierea exer
 
 (3) Pe perioada lichidării, persoanele juridice aflate în lichidare, potrivit legii, depun, în termen de 90 de zile de la încheierea fiecărui an calendaristic, la unitățile teritoriale ale Ministerului Finanțelor Publice o raportare contabilă anuală, al cărei conținut se stabilește prin ordin al ministrului finanțelor publice.
 
-(4) Situațiile financiare anuale întocmite în vederea efectuării operațiunilor de fuziune, divizare sau a lichidării persoanelor respective se depun la unitățile teritoriale ale Ministerului Finanțelor Publice în condițiile prevăzute de reglementările contabile emise în acest sens.
+(4) Situațiile financiare anuale întocmite în vederea efectuării operațiunilor de fuziune, divizare ori transformare sau a lichidării persoanelor respective se depun la unitățile teritoriale ale Ministerului Finanțelor în condițiile prevăzute de reglementările contabile emise în acest sens.
 
 (5) Consiliul de administrație, respectiv directoratul societății-mamă, definită astfel de reglementările contabile aplicabile, este obligat să depună la unitățile teritoriale ale Ministerului Finanțelor Publice situațiile financiare anuale consolidate, potrivit prevederilor legale în vigoare, în termen de 15 zile de la aprobarea acestora, dar nu mai târziu de 8 luni de la încheierea exercițiului financiar al societății-mamă.
 
