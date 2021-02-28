@@ -16,6 +16,8 @@ c) infracțiunile cu privire la care urmărirea penală a fost efectuată de că
 
 c^1) infracțiunile de spălare a banilor și infracțiunile de evaziune fiscală prevăzute de art. 9 din Legea nr. 241/2005 pentru prevenirea și combaterea evaziunii fiscale, cu modificările ulterioare;
 
+c^2) infracțiunile cu privire la care urmărirea penală a fost efectuată de către Parchetul European, potrivit Regulamentului (UE) 2017/1.939 al Consiliului din 12 octombrie 2017 de punere în aplicare a unei forme de cooperare consolidată în ceea ce privește instituirea Parchetului European (EPPO);
+
 d) alte infracțiuni date prin lege în competența sa.
 
 (2) Tribunalul soluționează conflictele de competență ivite între judecătoriile din circumscripția sa, precum și contestațiile formulate împotriva hotărârilor pronunțate de judecătorie în cazurile prevăzute de lege.
