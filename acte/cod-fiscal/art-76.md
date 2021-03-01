@@ -80,17 +80,19 @@ i) indemnizația de hrană și indemnizația de vacanță acordate potrivit prev
 
 (4) Următoarele venituri nu sunt impozabile, în înțelesul impozitului pe venit:
 
-a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, cât și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului de odihnă, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă.
+a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
+
+Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și/sau finanțate din buget, cu excepția indemnizațiilor de vacanță acordate potrivit legii.
 
 În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 150 lei:
 
-(i) cadouri oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
+(i) cadouri oferite angajaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
 
-(ii) cadouri oferite salariatelor cu ocazia zilei de 8 martie;
+(ii) cadouri oferite angajatelor cu ocazia zilei de 8 martie;
 
-(iii) cadouri oferite salariaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie. Contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, sunt neimpozabile, în măsura în care valoarea totală a acestora nu depășește într-un an fiscal nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate.
+(iii) cadouri oferite angajaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie.
 
-Nu sunt incluse în veniturile salariale și nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și finanțate din buget, cu excepția contravalorii serviciilor turistice și a indemnizațiilor de vacanță acordate potrivit legii.
+Contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, este neimpozabilă, în măsura în care valoarea totală a acestora nu depășește într-un an fiscal, pentru fiecare angajat, nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
 
 b) drepturile de hrană acordate de angajatori angajaților, în conformitate cu legislația în vigoare;
 
