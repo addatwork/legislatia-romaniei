@@ -20,7 +20,7 @@ c) întocmirea și utilizarea documentelor justificative și contabile pentru to
 
 d) efectuarea inventarierii;
 
-e) întocmirea, semnarea și depunerea în termenul legal la unitățile teritoriale ale Ministerului Finanțelor Publice a situațiilor financiare anuale și, după caz, a situațiilor financiare anuale consolidate, precum și a raportărilor contabile;
+e^1) întocmirea și depunerea în termenul legal la unitățile teritoriale ale Ministerului Finanțelor a rapoartelor prevăzute de art. 28 alin. (7) și art. 29 alin. (2^1);
 
 f) întocmirea, semnarea și depunerea la Ministerul Finanțelor Publice și la unitățile teritoriale ale acestuia, precum și la instituțiile publice ierarhic superioare a situațiilor financiare trimestriale și anuale ale instituțiilor publice, potrivit legii;
 
@@ -34,8 +34,8 @@ g) depunerea declarației din care să rezulte că persoanele prevăzute la art.
 
 6. nerespectarea prevederilor referitoare la obligația membrilor organelor de administrație, conducere și supraveghere ale societății-mamă de a întocmi și de a publica situațiile financiare anuale consolidate;
 
-7. nerespectarea obligației privind auditarea, conform legii, a situațiilor financiare anuale și a situațiilor financiare anuale consolidate;
+7. nerespectarea obligației privind auditarea, conform legii, a situațiilor financiare anuale, a situațiilor financiare anuale consolidate, precum și a situațiilor financiare interimare;
 
-8. nedepunerea, potrivit prezentei legi, a situațiilor financiare anuale, a situațiilor financiare anuale consolidate, precum și a raportărilor contabile;
+8. nedepunerea, potrivit prezentei legi, a situațiilor financiare anuale, a situațiilor financiare anuale consolidate, a situațiilor financiare interimare, precum și a raportărilor contabile;
 
 9. nerespectarea prevederilor art. 10 și 36^1.
