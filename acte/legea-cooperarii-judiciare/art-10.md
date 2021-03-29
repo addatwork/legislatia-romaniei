@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 a) Ministerul Justiției, prin direcția de specialitate, dacă cererile au ca obiect extrădarea, mandatul european de arestare, transferarea persoanelor condamnate, ordinul de indisponibilizare, ordinul de confiscare, recunoașterea și executarea hotărârilor și a actelor judiciare penale, comisiile rogatorii internaționale, orice altă formă de asistență judiciară internațională care se referă la activitatea de judecată ori la faza executării hotărârilor penale, precum și, indiferent de faza procesuală, atunci când, după caz, se prevede altfel prin prezenta lege sau cererea este formulată în temeiul curtoaziei internaționale sau Ministerul Justiției este desemnat autoritate centrală unică potrivit tratatelor internaționale la care România este parte;
 
-b) Ministerul Public, prin structurile de specialitate, atunci când comisiile rogatorii internaționale sau celelalte forme de asistență judiciară internațională se referă la activitatea de cercetare și urmărire penală;
+b) Parchetul de pe lângă Înalta Curte de Casație și Justiție, prin structurile de specialitate, atunci când comisiile rogatorii internaționale sau celelalte forme de asistență judiciară internațională se referă la activitatea de cercetare și urmărire penală;
 
 c) Ministerul Afacerilor Interne, prin structura de specialitate, dacă se referă la cazierul judiciar.
 

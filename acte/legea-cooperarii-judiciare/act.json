@@ -1,12 +1,16 @@
 {
   "cod": "legea-cooperarii-judiciare",
   "titlu": "Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004)",
-  "in_vigoare_din": "2019-05-27",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2021-03-29",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 411 din 27 mai 2019",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/214172",
-  "articole": 355,
+  "act_modificator": {
+    "titlu": "Legea nr. 51/2021",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 310 din 26 martie 2021",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/240088"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/239494",
+  "articole": 361,
   "anexe": 14,
   "cuprins": [
     {
@@ -343,6 +347,11 @@
       "nivel": 3,
       "eticheta": "§3",
       "denumire": "Procedura de executare de către autoritățile române a ordinelor de confiscare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5^1-a",
+      "denumire": "Măsuri necesare punerii în aplicare la nivel național a prevederilor art. 2 alin. (8) și (9), art. 6 alin. (3), art. 14 alin. (3), art. 17 alin. (3) și ale art. 24 alin. (2) din Regulamentul (UE) 2018/1.805 al Parlamentului European și al Consiliului din 14 noiembrie 2018 privind recunoașterea reciprocă a ordinelor de indisponibilizare și de confiscare"
     },
     {
       "nivel": 2,

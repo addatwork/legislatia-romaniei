@@ -8,7 +8,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (1) În caz de urgență, la cererea motivată a statului solicitant, persoana urmărită poate fi arestată provizoriu în vederea extrădării, anterior primirii cererii de extrădare.
 
-(2) Notița roșie sau difuziunea de urmărire internațională prin canalele Organizației Internaționale de Poliție Criminală - Interpol echivalează cu o cerere de arestare provizorie în vederea extrădării dacă se prevede expres în tratatul aplicabil ori există reciprocitate. Lipsa reciprocității nu împiedică să se dea curs cererii de arestare provizorie dacă măsura se dovedește necesară având în vedere nevoia de a lupta împotriva formelor grave ale criminalității.
+(2) Notița roșie sau difuziunea de urmărire internațională prin canalele Organizației Internaționale de Poliție Criminală - Interpol echivalează cu o cerere de arestare provizorie în vederea extrădării dacă se prevede expres în tratatul aplicabil ori există reciprocitate. Lipsa reciprocității nu împiedică echivalarea notiței roșii sau difuziunii de urmărire internațională cu cererea de arestare provizorie, dacă măsura se dovedește necesară având în vedere nevoia de a lupta împotriva formelor grave ale criminalității.
 
 (3) Persoanele prevăzute la art. 19 nu pot fi arestate în baza unei notițe roșii sau a unei difuziuni de urmărire internațională prin canalele Organizației Internaționale de Poliție Criminală - Interpol.
 
