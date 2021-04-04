@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 9
 
-(1) Constituie infracțiuni de evaziune fiscală și se pedepsesc cu închisoare de la 2 ani la 8 ani și interzicerea unor drepturi următoarele fapte săvârșite în scopul sustragerii de la îndeplinirea obligațiilor fiscale:
+(1) Constituie infracțiuni de evaziune fiscală și se pedepsesc cu închisoare de la 2 la 8 ani și interzicerea unor drepturi sau cu amenda următoarele fapte săvârșite în scopul sustragerii de la îndeplinirea obligațiilor fiscale:
 
 a) ascunderea bunului ori a sursei impozabile sau taxabile;
 
