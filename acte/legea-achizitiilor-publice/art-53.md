@@ -6,7 +6,9 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 # Articolul 53
 
-(1) Orice operator economic are dreptul de a participa la procedura de atribuire în calitate de ofertant sau candidat, individual ori în comun cu alți operatori economici, inclusiv în forme de asociere temporară constituite în scopul participării la procedura de atribuire, în condițiile prevăzute de prezenta lege.
+(1) Au dreptul de a participa la procedurile de atribuire prevăzute la art. 68, în calitate de ofertant individual/ofertant asociat/candidat/terț susținător/subcontractant, operatorii economici definiți la art. 3 alin. (1) lit. jj).
+
+(1^1) Autoritatea contractantă exclude din procedura de atribuire orice persoană fizică sau juridică, având calitatea de ofertant individual/ofertant asociat/candidat/terț susținător/subcontractant, care nu se încadrează în definiția de la art. 3 alin. (1) lit. jj), fără a mai fi necesară verificarea încadrării în prevederile art. 164, 165 și 167.
 
 (2) În vederea respectării principiilor transparenței și tratamentului egal, autoritatea contractantă are dreptul de a solicita, iar operatorul economic are obligația de a comunica datele de identificare a deținătorilor/beneficiarilor reali ai acțiunilor la purtător, în situația în care forma de organizare a operatorului economic ofertant/candidat, terț susținător sau subcontractant la procedură este de societate pe acțiuni, cu capital social reprezentat prin acțiuni la purtător.
 

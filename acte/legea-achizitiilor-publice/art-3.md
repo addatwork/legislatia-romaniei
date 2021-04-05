@@ -80,7 +80,17 @@ hh) ofertă - actul juridic prin care operatorul economic își manifestă voin�
 
 ii) ofertă alternativă - oferta care respectă cerințele minime și eventualele cerințe specifice prevăzute în documentele achiziției, dar care propune o soluție diferită într-o măsură mai mare sau mai mică;
 
-jj) operator economic - orice persoană fizică sau juridică, de drept public ori de drept privat, sau grup ori asociere de astfel de persoane, care oferă în mod licit pe piață executarea de lucrări și/sau a unei construcții, furnizarea de produse ori prestarea de servicii, inclusiv orice asociere temporară formată între două ori mai multe dintre aceste entități;
+jj) operator economic - orice persoană fizică sau juridică, de drept public ori de drept privat, sau grup ori asociere de astfel de persoane, inclusiv orice asociere temporară formată între două ori mai multe dintre aceste entități, care oferă în mod licit pe piață executarea de lucrări, furnizarea de produse ori prestarea de servicii, și care este/sunt stabilită/stabilite în:
+
+(i) un stat membru al Uniunii Europene;
+
+(ii) un stat membru al Spațiului Economic European (SEE);
+
+(iii) țări terțe care au ratificat Acordul privind Achizițiile Publice al Organizației Mondiale a Comerțului (AAP), în măsura în care contractul de achiziție publică atribuit intră sub incidența anexelor 1, 2, 4 și 5, 6 și 7 la Apendicele I al Uniunii Europene la acordul respectiv;
+
+(iv) țări terțe care se află în proces de aderare la Uniunea Europeană;
+
+(v) țări terțe care nu intră sub incidența pct. (iii), dar care sunt semnatare ale altor acorduri internaționale prin care Uniunea Europeană este obligată să acorde accesul liber la piața în domeniul achizițiilor publice;
 
 kk) parteneriat pentru inovare - procedura de atribuire utilizată de autoritatea contractantă pentru dezvoltarea și achiziția ulterioară a unui produs, serviciu sau a unor lucrări inovatoare, în condițiile în care soluțiile disponibile pe piață la un anumit moment nu satisfac necesitățile autorității contractante;
 
