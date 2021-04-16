@@ -14,15 +14,19 @@ cale: ["Capitolul V"]
 
 (2) Autoritățile și instituțiile publice, persoanele juridice, publice sau private, care au cel puțin 50 de angajați, au obligația de a angaja persoane cu handicap într-un procent de cel puțin 4% din numărul total de angajați.
 
-(3) Autoritățile și instituțiile publice, persoanele juridice, publice sau private, care nu angajează persoane cu handicap în condițiile prevăzute la alin. (2), pot opta pentru una dintre următoarele obligații:
+(3) Autoritățile și instituțiile publice, precum și persoanele juridice, publice sau private, care nu angajează persoane cu handicap în condițiile prevăzute la alin. (2), pot opta pentru una dintre următoarele obligații:
 
-a) să plătească lunar către bugetul de stat o sumă reprezentând salariul de bază minim brut pe țară garantat în plată înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap;
+a) să plătească, lunar, către bugetul de stat o sumă reprezentând salariul de bază minim brut pe țară garantat în plată înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap;
 
-b) să plătească lunar către bugetul de stat o sumă reprezentând echivalentul a minimum 50% din salariul de bază minim brut pe țară garantat în plată înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap, iar cu suma reprezentând diferența până la nivelul sumei prevăzute la lit. a) să achiziționeze, pe bază de parteneriat, produse sau servicii realizate prin activitatea proprie a persoanelor cu handicap angajate în unități protejate autorizate.
+b) să plătească, lunar, către bugetul de stat o sumă reprezentând echivalentul a minimum 50% din salariul de bază minim brut pe țară garantat în plată înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap, iar cu suma reprezentând diferența până la nivelul sumei prevăzute la lit. a) să achiziționeze, pe bază de parteneriat, produse și/sau servicii realizate prin activitatea proprie a persoanelor cu handicap angajate în unități protejate autorizate.
 
 (4) Fac excepție de la prevederile alin. (2) instituțiile publice de apărare națională, ordine publică și siguranță națională.
 
 (4^1) Abrogat.
+
+(4^2) Fac excepție de la prevederile alin. (3) lit. b) unitățile protejate autorizate înființate în cadrul organizațiilor persoanelor cu handicap, care pot desfășura și activități de vânzări și/sau intermedieri, cu condiția ca minimum 75% din profitul obținut să fie destinat programelor de integrare socioprofesională pentru persoanele cu handicap din organizațiile respective. Aceste unități au obligația prezentării unui raport financiar la fiecare început de an, din care să rezulte cum au fost utilizate fondurile obținute prin activitatea comercială.
+
+(4^3) Activitățile de intermedieri prevăzute la alin. (4^2) se referă numai la produse și/sau servicii oferite de către o altă unitate protejată autorizată potrivit dispozițiilor prezentei legi.
 
 (5) Monitorizarea și controlul respectării prevederilor art. 78 alin. (2) și (3) se fac de către organele fiscale din cadrul Agenției Naționale de Administrare Fiscală.
 

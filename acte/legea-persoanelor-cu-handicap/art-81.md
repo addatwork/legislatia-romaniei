@@ -18,8 +18,8 @@ b) este persoană fizică autorizată sau membru titular al unei întreprinderi 
 
 a) cu personalitate juridică;
 
-b) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri în cadrul instituțiilor publice.
+b) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri din cadrul operatorilor economici, instituțiilor publice ori din cadrul organizațiilor neguvernamentale, care au angajate minimum 3 persoane cu handicap, reprezentând cel puțin 30% din totalul angajaților structurii respective, iar timpul de lucru cumulat al acestora reprezintă cel puțin 50% din totalul timpului de lucru al tuturor angajaților secției, atelierului sau structurii respective.
 
-c) fără personalitate juridică, cu gestiune proprie, sub formă de secții, ateliere sau alte structuri în cadrul organizațiilor fără scop patrimonial, care au angajate minimum 3 persoane cu handicap reprezentând cel puțin 30% din totalul angajaților secției, atelierului sau structurii respective.
+c) Abrogată;
 
 (3) Procedura de autorizare a unităților protejate se stabilește prin ordin al ministrului muncii și justiției sociale.
