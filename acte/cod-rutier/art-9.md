@@ -8,6 +8,8 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (1) Pentru a fi înmatriculate, înregistrate sau admise în circulație, autovehiculele și tractoarele agricole sau forestiere, remorcile și tramvaiele trebuie să fie omologate în condițiile legii.
 
+(1^1) Sunt exceptate de la prevederile alin. (1) vehiculele lente și mașinile autopropulsate.
+
 (2) Categoriile de vehicule care pot fi admise în circulație fără a fi omologate se stabilesc prin ordin al ministrului transporturilor cu avizul Ministerului Afacerilor Interne - Inspectoratul General al Poliției Române, care se publică în Monitorul Oficial al României, Partea I.
 
 (3) Documentul care atestă omologarea este cartea de identitate a vehiculului, eliberată în condițiile legii.

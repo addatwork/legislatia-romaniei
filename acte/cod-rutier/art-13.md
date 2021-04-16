@@ -6,7 +6,9 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 13
 
-(1) Autovehiculele, cu excepția mopedelor și a troleibuzelor, precum și remorcile se înmatriculează permanent sau temporar la autoritatea competentă în a cărei rază teritorială proprietarii își au domiciliul, reședința ori sediul, în condițiile stabilite prin reglementările în vigoare.
+(1) Autovehiculele și remorcile se înmatriculează permanent sau temporar la autoritatea competentă în a cărei rază teritorială proprietarii își au domiciliul, reședința ori sediul, în condițiile stabilite prin reglementările în vigoare.
+
+(1^1) Sunt exceptate de la prevederile alin. (1) mopedele, troleibuzele, remorcile destinate a fi tractate de tractoarele agricole sau forestiere și vehiculele lente.
 
 (2) Autovehiculele, remorcile și tractoarele agricole sau forestiere din dotarea Ministerului Apărării Naționale, a Ministerului Afacerilor Interne, precum și cele ale Serviciului Român de Informații se înregistrează la aceste instituții. Autovehiculele și remorcile pot, după caz, să fie înmatriculate în condițiile prevăzute la alin. (1).
 

@@ -96,6 +96,8 @@ cale: ["Capitolul I"]
 
 35^1. vehicul nou - vehicul care nu a mai fost niciodată înmatriculat;
 
+35^2. vehicul lent - vehicul cu viteza maximă constructivă de până la 25 km/h inclusiv, cu excepția vehiculelor cu două sau trei roți, a cvadriciclurilor, a tractoarelor agricole sau forestiere, a remorcilor destinate a fi tractate de tractoarele agricole sau forestiere, precum și a mașinilor autopropulsate.
+
 36. vehicul cu mase sau dimensiuni de gabarit depășite - vehiculul care, datorită dimensiunilor sale ori mărfurilor transportate, depășește masele totale maxime admise sau dimensiunile de gabarit admise, prevăzute în reglementările legale;
 
 37. vehicul în circulație internațională sau în trafic internațional - vehiculul care, prin deplasarea sa, depășește cel puțin o frontieră de stat;
