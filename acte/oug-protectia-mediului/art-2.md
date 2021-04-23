@@ -62,6 +62,8 @@ c) cele mai bune - se referă la cele mai eficiente tehnici pentru atingerea în
 
 18^1. certificat de emisii de gaze cu efect de seră titlul care conferă dreptul de a emite o tonă de dioxid de carbon echivalent într-o perioadă definită;
 
+18^2. daună semnificativă adusă mediului - daună ireversibilă sau de lungă durată, cuantificabilă ori nu în bani, produsă în orice mod asupra mediului;
+
 19. deșeu - orice substanță, preparat sau orice obiect din categoriile stabilite de legislația specifică privind regimul deșeurilor, pe care deținătorul îl aruncă, are intenția sau are obligația de a-l arunca;
 
 20. deșeu reciclabil - deșeu care poate constitui materie primă într-un proces de producție pentru obținerea produsului inițial sau pentru alte scopuri;

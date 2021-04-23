@@ -26,7 +26,9 @@ e) omisiunea de a raporta imediat despre orice accident major de către persoane
 
 f) producerea, livrarea sau utilizarea îngrășămintelor chimice, precum și a oricăror produse de protecție a plantelor neautorizate, pentru culturi destinate comercializării;
 
-g) nerespectarea interdicțiilor privind utilizarea pe terenuri agricole de produse de protecție a plantelor sau îngrășăminte chimice.
+g) nerespectarea interdicțiilor privind utilizarea pe terenuri agricole de produse de protecție a plantelor sau îngrășăminte chimice;
+
+h) producția, importul, exportul, introducerea pe piață sau folosirea de substanțe care diminuează stratul de ozon, cu încălcarea dispozițiilor legale în domeniu.
 
 (3) Constituie infracțiuni și se pedepsesc cu închisoare de la 6 luni la 3 ani următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
@@ -38,11 +40,15 @@ c) transportul și tranzitul de substanțe și preparate periculoase, cu încăl
 
 d) desfășurarea de activități cu organisme modificate genetic sau produse ale acestora, fără a solicita și a obține acordul de import/export sau autorizațiile prevăzute de reglementările specifice;
 
-e) cultivarea plantelor superioare modificate genetic în vederea testării sau în scop comercial, fără înregistrarea prevăzută de lege.
+e) cultivarea plantelor superioare modificate genetic în vederea testării sau în scop comercial, fără înregistrarea prevăzută de lege;
+
+f) exploatarea, cu încălcarea dispozițiilor legale în domeniu, a unei instalații în care se desfășoară o activitate periculoasă sau în care sunt depozitate ori utilizate substanțe sau preparate periculoase, de natură a provoca în afara instalației decesul ori vătămarea corporală a unei persoane sau o daună semnificativă adusă mediului.
 
 (4) Constituie infracțiuni și se pedepsesc cu închisoare de la un an la 5 ani următoarele fapte, dacă au fost de natură să pună în pericol viața ori sănătatea umană, animală sau vegetală:
 
 a) provocarea, datorită nesupravegherii surselor de radiații ionizante, a contaminării mediului și/sau a expunerii populației la radiații ionizante, omisiunea de a raporta prompt creșterea peste limitele admise a contaminării mediului, aplicarea necorespunzătoare ori neluarea măsurilor de intervenție în caz de accident nuclear;
+
+a^1) deversarea, emiterea sau introducerea, cu încălcarea dispozițiilor legale în domeniu, de surse de radiații ionizante în aer, apă sau sol care sunt de natură să provoace contaminarea mediului sau expunerea populației la radiații ionizante;
 
 b) descărcarea apelor uzate și a deșeurilor de pe nave sau platforme plutitoare direct în apele naturale ori provocarea, cu știință, de poluare, prin evacuarea sau scufundarea în apele naturale, direct ori de pe nave sau platforme plutitoare, a unor substanțe ori deșeuri periculoase.
 
@@ -57,3 +63,9 @@ c) refuzul intervenției în cazul poluării accidentale a apelor și a zonelor 
 d) refuzul controlului la introducerea și scoaterea din țară a substanțelor și preparatelor periculoase sau introducerea în țară a culturilor de microorganisme, plante și animale vii din flora și fauna sălbatică, fără acordul eliberat de autoritatea publică centrală pentru protecția mediului.
 
 (6) Tentativa se pedepsește.
+
+(7) În cazul infracțiunilor prevăzute la alin. (2) lit. a) și h) și alin. (4) lit. a^1), săvârșite din culpă, limitele de pedeapsă se reduc la jumătate.
+
+(8) Infracțiunea prevăzută la alin. (3) lit. f), săvârșită din culpă, se pedepsește cu pedeapsa închisorii, prevăzută la alin. (3), ale cărei limite speciale se reduc la jumătate, sau cu amendă.
+
+(9) Prin derogare de la dispozițiile art. 137 alin. (2) din Legea nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare, în cazul infracțiunilor prevăzute în prezentul articol, suma corespunzătoare unei zile-amendă pentru persoana juridică este cuprinsă între 500 lei și 25.000 lei.
