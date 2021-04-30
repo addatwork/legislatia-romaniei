@@ -44,7 +44,7 @@ a) nerespectarea măsurilor de supraveghere dispuse de Banca Națională a Româ
 
 b) nefurnizarea, furnizarea cu întârziere sau furnizarea de date și informații eronate către Banca Națională a României, în cadrul exercitării atribuțiilor acesteia de supraveghere și control;
 
-c) încălcarea gravă, repetată, sistematică - sau o combinație a acestora - a prevederilor art. 6 alin. (1)-(3), art. 7 alin. (1)-(5) și (7), art. 8 alin. (1), (3), (4), (9), (12) și (14), art. 9 alin. (1), art. 10, art. 11, art. 13 alin. (1) și (3), art. 14-16, art. 17 alin. (1)-(3), alin. (6)-(14), art. 17^1 alin. (1) și (2), art. 18 alin. (2), (3), (6) și (8), art. 19 alin. (4), (7^1), (10) și (11), art. 21 alin. (1)-(3), art. 23 alin. (1)-(3), (5) și (6), art. 24 alin. (1)-(7) și (9), art. 25, art. 26 alin. (5), art. 29 alin. (4) și art. 33 alin. (1)-(3);
+c) încălcarea gravă, repetată, sistematică - sau o combinație a acestora - a prevederilor art. 6 alin. (1) și (3), art. 7 alin. (1)-(5) și (7), art. 8 alin. (1), (3), (4), (9), (12) și (14), art. 9 alin. (1), art. 10, art. 11, art. 13 alin. (1) și (3), art. 14-16, art. 17 alin. (1)-(3), alin. (6)-(14), art. 17^1 alin. (1) și (2), art. 18 alin. (2), (3), (6) și (8), art. 19 alin. (4), (7^1), (10) și (11), art. 21 alin. (1)-(3), art. 23 alin. (1)-(3), (5) și (6), art. 24 alin. (1)-(7) și (9), art. 25, art. 26 alin. (5), art. 29 alin. (4) și art. 33 alin. (1)-(3);
 
 d) obstrucționarea persoanelor împuternicite de conducerea Băncii Naționale a României să efectueze acțiuni de supraveghere și control;
 

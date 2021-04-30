@@ -16,8 +16,12 @@ c) dobândirea, deținerea sau folosirea de bunuri de către o altă persoană d
 
 (2) Tentativa se pedepsește.
 
+(2^1) Constituie circumstanță agravantă săvârșirea infracțiunii de spălare a banilor de către una dintre entitățile raportoare prevăzute la art. 5, în exercitarea activității sale profesionale.
+
 (3) Dacă fapta a fost săvârșită de o persoană juridică, pe lângă pedeapsa amenzii, instanța aplică, după caz, una sau mai multe dintre pedepsele complementare prevăzute la art. 136 alin. (3) lit. a)-c) din Legea nr. 286/2009, cu modificările și completările ulterioare.
 
 (4) Cunoașterea provenienței bunurilor sau scopul urmărit trebuie stabilită/stabilit din circumstanțele faptice obiective.
 
 (5) Dispozițiile alin. (1)-(4) se aplică indiferent dacă infracțiunea din care provine bunul a fost comisă pe teritoriul României sau în alte state membre sau state terțe.
+
+(6) Dispozițiile alin. (1)-(4) se aplică și infracțiunilor de spălare a banilor săvârșite în afara teritoriului țării de către un cetățean român sau de către o persoană juridică română chiar dacă fapta nu este prevăzută ca infracțiune și de legea penală a țării unde a fost săvârșită.

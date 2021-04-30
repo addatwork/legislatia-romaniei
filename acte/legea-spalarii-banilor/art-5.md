@@ -12,7 +12,7 @@ a) instituțiile de credit persoane juridice române și sucursalele instituții
 
 b) instituțiile financiare persoane juridice române și sucursalele instituțiilor financiare persoane juridice străine;
 
-c) administratorii de fonduri de pensii private, în nume propriu și pentru fondurile de pensii private pe care le administrează, cu excepția caselor de pensii ocupaționale profesionale;
+c) administratorii de fonduri de pensii facultative și/sau ocupaționale, în nume propriu și pentru fondurile de pensii facultative și/sau fondurile de pensii ocupaționale pe care le administrează, cu excepția caselor de pensii ocupaționale profesionale;
 
 d) furnizorii de servicii de jocuri de noroc;
 

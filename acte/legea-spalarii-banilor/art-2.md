@@ -30,9 +30,9 @@ g) instituție financiară înseamnă:
 
 2. asigurătorii, asigurătorii compozit, asigurătorii captivi, asigurătorii micști, reasigurătorii, astfel cum sunt definiți la art. 1 alin. (2) din Legea nr. 237/2015 privind autorizarea și supravegherea activității de asigurare și reasigurare, cu modificările și completările ulterioare, și intermediarii de asigurări și/sau reasigurări, astfel cum sunt definiți la art. 3 alin. (1) pct. 11 și 13 din Legea nr. 236/2018 privind distribuția de asigurări, cu completările ulterioare, cu excepția intermediarilor secundari, astfel cum sunt definiți la art. 3 pct. 16 din Legea nr. 236/2018, cu completările ulterioare;
 
-3. depozitarii centrali, administratorii de fonduri alternative de investiții, contrapărțile centrale, societățile de servicii de investiții financiare și alte entități autorizate în baza legislației naționale în vederea prestării serviciilor și activităților de investiții, societățile de administrare a investițiilor, societățile de investiții, entitățile care administrează un loc de tranzacționare, Fondul de compensare a investitorilor, așa cum sunt definiți potrivit prevederilor legale;
+3. depozitarii centrali, administratorii de fonduri alternative de investiții, contrapărțile centrale, societățile de servicii de investiții financiare și alte entități autorizate în baza legislației naționale în vederea prestării serviciilor și activităților de investiții, societățile de administrare a investițiilor, societățile de investiții, entitățile care administrează un loc de tranzacționare, așa cum sunt definiți potrivit prevederilor legale;
 
-4. administratorii de fonduri de pensii private, în nume propriu și pentru fondurile de pensii private pe care le administrează;
+4. administratorii de fonduri de pensii facultative și/sau ocupaționale, în nume propriu și pentru fondurile de pensii facultative și/sau fondurile de pensii ocupaționale pe care le administrează;
 
 5. sucursale situate într-un stat membru ale instituțiilor financiare prevăzute la pct. 1-4, indiferent dacă sediile lor reale sunt situate într-un stat membru sau într-un stat terț;
 

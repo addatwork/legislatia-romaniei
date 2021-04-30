@@ -1,15 +1,22 @@
 {
   "cod": "legea-spalarii-banilor",
   "titlu": "Legea spălării banilor (Legea nr. 129/2019)",
-  "in_vigoare_din": "2020-09-26",
+  "in_vigoare_din": "2021-04-30",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 589 din 18 iulie 2019",
-  "act_modificator": {
-    "titlu": "Legea nr. 208/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 869 din 23 septembrie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/230399"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/230127",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 102/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 446 din 27 aprilie 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/241836"
+    },
+    {
+      "titlu": "Legea nr. 101/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 446 din 27 aprilie 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/241834"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/241341",
   "articole": 70,
   "cuprins": [
     {

@@ -30,14 +30,20 @@ h) încălcările prevăzute la art. 18 din Regulamentul (UE) 2015/847;
 
 (4) Prevederile art. 8 alin. (2) lit. a) din Ordonanța Guvernului nr. 2/2001, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, nu se aplică sancțiunilor prevăzute la alin. (2), (3), (5) și (6).
 
-(5) În situația în care oricare dintre contravențiile de la alin. (1) este săvârșită de o entitate raportoare, alta decât cele supravegheate de Banca Națională a României, și dacă aceasta este gravă, repetată, sistematică sau o combinație a acestora, fără a fi săvârșită în astfel de condiții încât să constituie infracțiune, limitele superioare ale amenzilor prevăzute la alin. (2) și (3) se majorează astfel:
+(5) În situația în care oricare dintre contravențiile de la alin. (1) este săvârșită de o entitate raportoare, alta decât cele supravegheate de Banca Națională a României sau de Autoritatea de Supraveghere Financiară, și dacă aceasta este gravă, repetată, sistematică sau o combinație a acestora, fără a fi săvârșită în astfel de condiții încât să constituie infracțiune, limitele superioare ale amenzilor prevăzute la alin. (2) și (3) se majorează astfel:
 
 a) pentru persoanele juridice, cu 5.000.000 lei;
 
 b) pentru persoanele fizice, cu 50.000 lei.
 
-(6) În situația în care oricare dintre contravențiile de la alin. (1) este săvârșită de o instituție financiară, alta decât cele supravegheate de Banca Națională a României, limitele superioare ale amenzilor prevăzute la alin. (2) și (3) se majorează astfel:
+(6) În situația în care oricare dintre contravențiile de la alin. (1) este săvârșită de o instituție financiară, alta decât cele supravegheate de Banca Națională a României sau Autoritatea de Supraveghere Financiară, limitele superioare ale amenzilor prevăzute la alin. (2) și (3) se majorează astfel:
 
 a) pentru persoanele juridice, până la 10% din cifra de afaceri anuală totală, calculată pe baza ultimelor situații financiare disponibile aprobate de organul de conducere, dar nu mai puțin de 23.000.000 lei;
 
 b) pentru persoanele fizice, până la 23.000.000 lei.
+
+(7) Săvârșirea contravențiilor prevăzute la alin. (1) de către o instituție financiară supravegheată de către Autoritatea de Supraveghere Financiară, dacă nu sunt săvârșite astfel încât, potrivit legii, să constituie infracțiune, se sancționează astfel:
+
+a) avertisment sau amendă de la 10.000 lei până la 23.000.000 lei, pentru persoanele fizice;
+
+b) avertisment sau amendă de la 10.000 lei până la 23.000.000 lei sau până la 10% din cifra de afaceri anuală totală, calculată pe baza ultimelor situații financiare disponibile aprobate de organul de conducere, pentru persoanele juridice.

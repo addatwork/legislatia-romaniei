@@ -16,7 +16,7 @@ cale: ["Capitolul VIII"]
 
 (5) Pentru a răspunde cererilor de informații în timp util, Oficiul exercită toate competențele stabilite de lege referitoare la primirea și analizarea informațiilor.
 
-(6) Atunci când Oficiul primește o solicitare de la o unitate de informații financiare din alt stat membru, având ca obiect obținerea de informații suplimentare de la o entitate obligată stabilită pe teritoriul României și care desfășoară activitate pe teritoriul statului solicitant, aprobarea prealabilă se transferă cu promptitudine.
+(6) Atunci când Oficiul primește o solicitare de la o unitate de informații financiare din alt stat membru, având ca obiect obținerea de informații suplimentare de la o entitate raportoare stabilită pe teritoriul României, cererea în cauză și răspunsul obținut în conformitate cu art. 33 alin. (1) se transferă cu promptitudine.
 
 (7) În cazul în care Oficiul dorește să obțină informații suplimentare de la o entitate care își desfășoară activitatea pe teritoriul României și este stabilită într-un alt stat membru, formulează o cerere în acest sens către unitatea de informații financiare a statului membru în cauză.
 

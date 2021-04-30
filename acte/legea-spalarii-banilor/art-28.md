@@ -6,7 +6,7 @@ cale: ["Capitolul VII"]
 
 # Articolul 28
 
-(1) Autoritatea de Supraveghere Financiară are atribuții exclusive de reglementare, supraveghere și control în ceea ce privește respectarea dispozițiilor prezentei legi de către instituțiile financiare aflate sub supravegherea sa, potrivit legislației proprii, inclusiv de către sucursalele instituțiilor financiare străine ce desfășoară activitate și au prezență fizică pe teritoriul României.
+(1) Autoritatea de Supraveghere Financiară are atribuții exclusive de reglementare, supraveghere și control în ceea ce privește respectarea dispozițiilor prezentei legi și ale reglementărilor emise în aplicarea acesteia, de către instituțiile financiare aflate sub supravegherea sa, potrivit competențelor stabilite prin legislația specifică, inclusiv de către sucursalele instituțiilor financiare străine ce desfășoară activitate și au prezență fizică pe teritoriul României.
 
 (2) Entitățile prevăzute la alin. (1) transmit Autorității de Supraveghere Financiară orice informații solicitate în scopul supravegherii și controlului respectării dispozițiilor prezentei legi sau îndeplinirii altor atribuții legale.
 
@@ -16,8 +16,8 @@ cale: ["Capitolul VII"]
 
 (5) Pentru aplicarea prezentei legi, Autoritatea de Supraveghere Financiară este singura autoritate în măsură a se pronunța asupra oportunității, a evaluărilor și analizelor calitative care stau la baza emiterii actelor sale.
 
-(6) Autoritatea de Supraveghere Financiară poate să dispună entităților prevăzute la alin. (1) care încalcă dispozițiile prezentei legi, ale reglementărilor ori ale altor acte emise în aplicarea prezentei legi recomandări, măsuri de remediere și/sau de sancționare prin reglementările emise potrivit competențelor statutare ale acesteia, în scopul reducerii riscurilor sau al înlăturării deficiențelor și al cauzelor acestora.
+(6) Autoritatea de Supraveghere Financiară poate să dispună entităților prevăzute la alin. (1) care încalcă dispozițiile prezentei legi, ale reglementărilor ori ale altor acte emise în aplicarea prezentei legi recomandări, măsuri de remediere și/sau de supraveghere și/sau de sancționare potrivit reglementărilor emise conform competențelor statutare ale acesteia, în scopul reducerii riscurilor sau al înlăturării deficiențelor și al cauzelor acestora.
 
-(7) Recomandările sau măsurile de remediere se pot emite/dispune independent sau concomitent cu aplicarea unor sancțiuni.
+(7) Recomandările sau măsurile de remediere și supraveghere se pot emite/dispune independent sau concomitent cu aplicarea unor sancțiuni și măsuri sancționatoare.
 
 (8) Deciziile de sancționare sau de dispunere de măsuri sunt adoptate de către Consiliul Autorității de Supraveghere Financiară, sub semnătura președintelui Autorității de Supraveghere Financiară.

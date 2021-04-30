@@ -10,11 +10,7 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 a) bunurile provin din săvârșirea de infracțiuni sau au legătură cu finanțarea terorismului; sau
 
-b) persoana sau împuternicitul/reprezentantul/mandatarul acesteia nu este cine pretinde a fi; sau
-
-c) informațiile pe care entitatea raportoare le deține pot folosi pentru impunerea prevederilor prezentei legi; sau
-
-d) în orice alte situații sau cu privire la elemente care sunt de natură să ridice suspiciuni referitoare la caracterul, scopul economic sau motivația tranzacției, cum ar fi existența unor anomalii față de profilul clientului, precum și atunci când există indicii că datele deținute despre client ori beneficiarul real nu sunt reale sau de actualitate, iar clientul refuză să le actualizeze ori oferă explicații care nu sunt plauzibile.
+b) informațiile pe care entitatea raportoare le deține pot folosi pentru impunerea prevederilor prezentei legi.
 
 (2) Abrogat.
 
