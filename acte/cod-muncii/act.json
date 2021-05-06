@@ -1,15 +1,22 @@
 {
   "cod": "cod-muncii",
   "titlu": "Codul muncii (Legea nr. 53/2003)",
-  "in_vigoare_din": "2020-12-27",
+  "in_vigoare_din": "2021-05-06",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 345 din 18 mai 2011",
-  "act_modificator": {
-    "titlu": "Legea nr. 298/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1293 din 24 decembrie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/235631"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/234702",
+  "act_modificator": [
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 36/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 474 din 6 mai 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/242068"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 37/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 474 din 6 mai 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/242069"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/241424",
   "articole": 287,
   "cuprins": [
     {
