@@ -36,11 +36,11 @@ b) un avantaj fiscal care derivă sau nu din aranjamentul respectiv. Aceasta ar 
 
 B. Semne distinctive specifice legate de testul beneficiului principal
 
-1. Un aranjament transfrontalier prin care un participant la aranjamentul respectiv ia măsuri artificiale, prin aceasta înțelegând inclusiv tranzacții transfrontaliere artificiale definite conform art. 11 alin. (3) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, care constau în achiziționarea unei societăți care înregistrează pierderi, întreruperea activității principale a respectivei societăți și utilizarea pierderilor societății pentru a reduce obligațiile fiscale, inclusiv prin intermediul unui transfer al acestor pierderi către o altă jurisdicție sau prin accelerarea utilizării acestor pierderi
+1. Un aranjament transfrontalier prin care un participant la aranjamentul respectiv ia măsuri artificiale care constau în achiziționarea unei societăți care înregistrează pierderi, întreruperea activității principale a respectivei societăți și utilizarea pierderilor societății pentru a reduce obligațiile fiscale, inclusiv prin intermediul unui transfer al acestor pierderi către o altă jurisdicție sau prin accelerarea utilizării acestor pierderi
 
 2. Un aranjament transfrontalier care are ca efect conversia veniturilor în capital, donații sau alte categorii de venituri care sunt impozitate la un nivel mai redus sau sunt scutite de la plata impozitelor
 
-3. Un aranjament transfrontalier care include tranzacții circulare care au ca rezultat spălarea banilor, anume prin implicarea unor entități interpuse fără alt scop comercial primar sau prin tranzacții care se compensează ori se anulează reciproc sau care au alte caracteristici similare
+3. Un aranjament transfrontalier care include tranzacții circulare care au ca rezultat un carusel de fonduri (round-tripping of funds), anume prin implicarea unor entități interpuse fără alt scop comercial primar sau prin tranzacții care se compensează ori se anulează reciproc sau care au alte caracteristici similare
 
 C. Semne distinctive specifice asociate tranzacțiilor transfrontaliere
 
@@ -48,7 +48,11 @@ C. Semne distinctive specifice asociate tranzacțiilor transfrontaliere
 
 a) destinatarul nu este rezident fiscal în nicio jurisdicție;
 
-b) cu toate că destinatarul este rezident fiscal într-o jurisdicție, acea jurisdicție nu impune un impozit pe profit, impune un impozit pe profit la o cotă egală cu zero ori mai mică de 1% sau este inclusă într-o listă de jurisdicții ale unor țări terțe care au fost evaluate de statele membre, în mod colectiv sau în cadrul Organizației pentru Cooperare și Dezvoltare Economică, și au fost calificate ca fiind necooperante;
+b) cu toate că destinatarul este rezident fiscal într-o jurisdicție, acea jurisdicție:
+
+(i) nu impune un impozit pe profit sau impune un impozit pe profit la o cotă egală cu zero ori mai mică de 1%; sau
+
+(ii) este inclusă într-o listă de jurisdicții ale unor țări terțe care au fost evaluate de statele membre, în mod colectiv sau în cadrul Organizației pentru Cooperare și Dezvoltare Economică, și au fost calificate ca fiind necooperante;
 
 c) plata beneficiază de o scutire integrală de impozit în jurisdicția în care destinatarul este rezident fiscal;
 
@@ -86,12 +90,12 @@ c) în cazul în care beneficiarii reali ai acestor persoane, construcții jurid
 
 E. Semne distinctive specifice privind prețurile de transfer
 
-1. Un aranjament transfrontalier care implică utilizarea unor reglementări unilaterale privind „zona de siguranță“, potrivit înțelesului atribuit acestei noțiuni de Liniile directoare privind prețurile de transfer emise de către Organizația pentru Cooperare și Dezvoltare Economică pentru societățile multinaționale și administrațiile fiscale, cu modificările și completările ulterioare
+1. Un aranjament transfrontalier care implică utilizarea unor reglementări unilaterale privind «zona de siguranță», potrivit înțelesului atribuit acestei noțiuni de Liniile directoare privind prețurile de transfer emise de către Organizația pentru Cooperare și Dezvoltare Economică pentru societățile multinaționale și administrațiile fiscale, cu modificările și completările ulterioare
 
-2. Un aranjament transfrontalier care implică transferul de active necorporale greu de evaluat. Noțiunea „active necorporale greu de evaluat“ vizează activele necorporale sau drepturile asupra acestora pentru care, la momentul transferului lor între întreprinderi asociate:
+2. Un aranjament transfrontalier care implică transferul de active necorporale greu de evaluat, potrivit înțelesului atribuit acestei noțiuni de Liniile directoare privind prețurile de transfer emise de către Organizația pentru Cooperare și Dezvoltare Economică pentru societățile multinaționale și administrațiile fiscale, cu modificările și completările ulterioare. Noțiunea «active necorporale greu de evaluat» vizează activele necorporale sau drepturile asupra acestora pentru care, la momentul transferului lor între întreprinderi asociate:
 
 a) nu există elemente comparabile fiabile; și
 
 b) la data la care a fost încheiată tranzacția, previziunile privind viitoarele fluxuri de numerar sau veniturile preconizate a fi obținute din activul necorporal transferat sau ipotezele utilizate în evaluarea activului necorporal sunt incerte, generând dificultăți în preconizarea nivelului final de succes al activului necorporal la momentul transferului.
 
-3. Un aranjament transfrontalier care implică un transfer transfrontalier de funcții și/sau riscuri și/sau de active în interiorul unui grup, dacă veniturile anuale preconizate, determinate înainte de a calcula impactul dobânzilor și a impozitelor asupra acestora (EBIT), în perioada de 3 ani ulterioară transferului, de către entitatea/entitățile între care se realizează transferul, sunt mai mici de 50% din EBIT anuale preconizate de către această entitate/aceste entități care efectuează transferul dacă transferul nu ar fi avut loc
+3. Un aranjament transfrontalier care implică un transfer transfrontalier de funcții și/sau riscuri și/sau de active în interiorul unui grup, dacă profiturile anuale preconizate, determinate înainte de a calcula impactul dobânzilor și a impozitelor asupra acestora (EBIT), pentru perioada de 3 ani ulterioară transferului, de către entitatea/entitățile care efectuează transferul, sunt mai mici de 50% din EBIT anuale preconizate de către această entitate/aceste entități care efectuează transferul, dacă transferul nu ar fi avut loc

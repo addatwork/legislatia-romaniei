@@ -1,15 +1,22 @@
 {
   "cod": "cod-procedura-fiscala",
   "titlu": "Codul de procedură fiscală (Legea nr. 207/2015)",
-  "in_vigoare_din": "2020-12-24",
+  "in_vigoare_din": "2021-05-10",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 547 din 23 iulie 2015",
-  "act_modificator": {
-    "titlu": "Legea nr. 295/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.266 din 21 decembrie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/235501"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/234657",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 123/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 476 din 7 mai 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/242093"
+    },
+    {
+      "titlu": "Legea nr. 127/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 476 din 7 mai 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/242095"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/241444",
   "articole": 395,
   "anexe": 4,
   "cuprins": [
