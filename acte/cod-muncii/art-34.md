@@ -18,4 +18,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 (6) În cazul încetării activității angajatorului, registrul general de evidență a salariaților se depune la autoritatea publică competentă, potrivit legii, în a cărei rază teritorială se află sediul sau domiciliul angajatorului, după caz.
 
+(6^1) În cazul în care angajatorul se află în procedură de insolvență, faliment sau lichidare conform prevederilor legale în vigoare, administratorul judiciar sau, după caz, lichidatorul judiciar este obligat să elibereze salariaților un document care să ateste activitatea desfășurată de aceștia, conform prevederilor alin. (5), să înceteze și să transmită în registrul general de evidență a salariaților încetarea contractelor individuale de muncă.
+
 (7) Metodologia de întocmire a registrului general de evidență a salariaților, înregistrările care se efectuează, precum și orice alte elemente în legătură cu întocmirea acestora se stabilesc prin hotărâre a Guvernului.
