@@ -28,11 +28,13 @@ i) timp de 3 luni consecutive se înregistrează mandate poștale returnate;
 
 j) abrogată.
 
+k) persoana îndreptățită nu mai realizează venituri supuse impozitului și solicită acordarea concediului pentru îngrijirea copilului.
+
 (2) Drepturile prevăzute la art. 31 se suspendă începând cu ziua următoare celei în care persoana îndreptățită realizează venituri supuse impozitului.
 
 (3) Drepturile prevăzute la art. 31 nu se suspendă în situațiile prevăzute la art. 16 alin. (3).
 
-(4) Reluarea acordării drepturilor prevăzute la art. 31, suspendate în situațiile prevăzute la alin. (1) și (2), se face la cerere, prevederile art. 18 aplicându-se corespunzător.
+(4) Reluarea acordării drepturilor prevăzute la art. 31, suspendate în situațiile prevăzute la alin. (1) și (2), se face la cerere, prevederile art. 18 alin. (1)-(3) aplicându-se corespunzător.
 
 (5) Reluarea acordării drepturilor prevăzute la art. 32, suspendate în situațiile prevăzute la alin. (1), se face la cerere, începând cu ziua sau, după caz, cu luna următoare celei în care se depune cererea.
 

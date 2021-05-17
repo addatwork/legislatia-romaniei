@@ -14,9 +14,11 @@ b) începând cu data nașterii copilului, dacă cererea este depusă în termen
 
 c) începând cu data adopției, a instituirii tutelei, plasamentului sau încredințării, dacă cererea este depusă în termen de 60 de zile lucrătoare de la data la care s-au aprobat ori, după caz, s-au instituit măsurile de protecție a copilului;
 
-d) de la data depunerii cererii, pentru toate celelalte situații, inclusiv pentru cazul în care cererea a fost depusă peste termenele prevăzute la lit. a)-c).
+c^1) începând cu ziua următoare celei în care persoana îndreptățită realizează venituri supuse impozitului pe venit de natura celor prevăzute la art. 3 alin. (1), dacă cererea este depusă în termen de 30 de zile lucrătoare de la această dată;
 
-(1^1) Prevederile alin. (1) lit. d) se aplică și în situația în care se solicită stimulentul de inserție prevăzut la art. 7 alin. (2).
+d) de la data depunerii cererii, pentru toate celelalte situații, inclusiv pentru cazul în care cererea a fost depusă peste termenele prevăzute la lit. a)-c^1).
+
+(1^1) Abrogat.
 
 (2) Abrogat.
 

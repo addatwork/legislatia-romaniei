@@ -14,4 +14,4 @@ cale: []
 
 (4) Pe perioada suprapunerii situațiilor prevăzute la alin. (2), cuantumul indemnizației lunare prevăzut la art. 2 alin. (2) se majorează cu suma rezultată din aplicarea unui coeficient de multiplicare de 2,5 la valoarea indicatorului social de referință, pentru fiecare dintre copii, începând cu cel de-al doilea.
 
-(5) Prevederile alin. (4) se aplică inclusiv pentru situațiile în care persoana se află cu primul copil în perioada de concediu și indemnizație pentru creșterea copilului în baza Ordonanței de urgență a Guvernului nr. 148/2005 privind susținerea familiei în vederea creșterii copilului, aprobată cu modificări și completări prin Legea nr. 7/2007, cu modificările și completările ulterioare, și naște un alt/alți copil/copii sau se află în una dintre situațiile prevăzute la art. 8 alin. (2).
+(5) Abrogat.

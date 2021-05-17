@@ -12,6 +12,6 @@ cale: []
 
 (3) Cererile prevăzute la alin. (1) se soluționează în termen de 15 zile lucrătoare de la data înregistrării la agenția teritorială, prin decizie de admitere sau, după caz, de respingere, emisă de directorul executiv.
 
-(4) Decizia prevăzută la alin. (3) se comunică solicitantului în termen de 5 zile lucrătoare de la data emiterii.
+(4) Decizia prevăzută la alin. (3) se comunică solicitantului în termen de 5 zile lucrătoare de la data emiterii, direct sau prin poștă, inclusiv poșta electronică sau orice alt mijloc de comunicare.
 
 (5) Contestațiile formulate împotriva deciziei prevăzute la alin. (3) se soluționează potrivit Legii contenciosului administrativ nr. 554/2004, cu modificările și completările ulterioare.

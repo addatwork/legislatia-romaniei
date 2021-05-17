@@ -12,6 +12,10 @@ cale: []
 
 (3) Reluarea plății drepturilor suspendate în situațiile prevăzute la art. 16 alin. (2) și art. 17 alin. (2) și (3) se face la cerere, după cum urmează:
 
-a) începând cu ziua următoare pentru situațiile prevăzute la art. 16 alin. (2) lit. i) și art. 17 alin. (3), dacă cererea a fost depusă în termen de 60 de zile de la acea dată;
+a) începând cu ziua următoare pentru situațiile prevăzute la art. 16 alin. (2) lit. i) și art. 17 alin. (2) lit. b), dacă cererea a fost depusă în termen de 60 de zile de la acea dată;
 
 b) cu data depunerii cererii pentru toate celelalte situații.
+
+(4) În situația de suspendare prevăzută la art. 17 alin. (2) lit. b), plata stimulentului de inserție se reia în cuantumul prevăzut de art. 7 alin. (1) și (2), în funcție de vârsta copilului.
+
+(5) În situația de suspendare prevăzută la art. 16 alin. (4), agenția teritorială verifică, în termen de maximum 30 de zile lucrătoare, cauzele care au condus la suspendarea plății. În situația în care în urma verificărilor nu se constată una din cauzele care conduc la încetarea dreptului, atunci plata indemnizației pentru creșterea copilului se reia cu ziua următoare finalizării termenului, în cuantumul anterior sau, după caz, în cuantumul recalculat, inclusiv pentru perioada de suspendare.
