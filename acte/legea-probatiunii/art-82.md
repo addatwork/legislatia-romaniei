@@ -14,4 +14,6 @@ cale: ["Titlul VII", "Capitolul I"]
 
 (3) După primirea copiei de pe actul prin care s-a dispus controlul judiciar, organul de poliție procedează de îndată la stabilirea programului de supraveghere și cheamă persoana aflată sub control judiciar, pentru a-i aduce la cunoștință acest program.
 
+(3^1) În cadrul programului de supraveghere, se va stabili ca, cel puțin o dată la 7 zile calendaristice, persoana aflată sub control judiciar să se prezinte la organul de poliție desemnat cu supravegherea sa.
+
 (4) Revocarea sau modificarea conținutului controlului judiciar se comunică în condițiile alin. (1) și (2).
