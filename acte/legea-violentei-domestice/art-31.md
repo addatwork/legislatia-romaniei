@@ -14,7 +14,7 @@ b) reintegrarea victimei și, după caz, a copiilor în locuința comună;
 
 c) obligarea agresorului la păstrarea unei distanțe minime determinate față de victimă, față de membrii familiei acesteia, astfel cum sunt definiți potrivit prevederilor art. 5, ori față de reședința, locul de muncă sau unitatea de învățământ a persoanei protejate;
 
-d) obligarea agresorului de a purta permanent un sistem electronic de supraveghere;
+d) obligarea agresorului de a purta permanent un dispozitiv electronic de supraveghere;
 
 e) obligarea agresorului de a preda poliției armele deținute.
 
@@ -24,7 +24,7 @@ e) obligarea agresorului de a preda poliției armele deținute.
 
 a) a fost dispusă măsura prevăzută la alin. (1) lit. c);
 
-b) atunci când s-a dispus obligarea agresorului de a păstra o distanță minimă față de victimă și, după caz, membrii familiei acesteia, persoanele protejate își exprimă acordul de a purta un sistem electronic de supraveghere care să permită verificarea respectării obligației agresorului.
+b) atunci când s-a dispus obligarea agresorului de a păstra o distanță minimă față de victimă și, după caz, membrii familiei acesteia, persoanele protejate își exprimă acordul de a purta un dispozitiv electronic de supraveghere care să permită verificarea respectării obligației agresorului.
 
 (4) Ordinul de protecție provizoriu va cuprinde și mențiunea că încălcarea oricăreia dintre măsurile dispuse la alin. (1) constituie infracțiune, potrivit prevederilor art. 47 alin. (2).
 

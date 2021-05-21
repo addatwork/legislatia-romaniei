@@ -6,4 +6,4 @@ cale: ["Capitolul VIII"]
 
 # Articolul 58
 
-Supravegherea respectării măsurilor de protecție dispuse potrivit art. 31 alin. (1) și art. 38 alin. (1), cu ajutorul unui sistem electronic de supraveghere, se realizează în condiții stabilite prin lege.
+Supravegherea respectării măsurilor de protecție dispuse potrivit art. 31 alin. (1) și art. 38 alin. (1), cu ajutorul unui dispozitiv electronic de supraveghere, se realizează în condiții stabilite prin lege.

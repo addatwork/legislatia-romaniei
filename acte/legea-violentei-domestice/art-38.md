@@ -20,7 +20,7 @@ e) obligarea agresorului la păstrarea unei distanțe minime determinate față 
 
 f) interdicția pentru agresor de a se deplasa în anumite localități sau zone determinate pe care persoana protejată le frecventează ori le vizitează periodic;
 
-g) obligarea agresorului de a purta permanent un sistem electronic de supraveghere;
+g) obligarea agresorului de a purta permanent un dispozitiv electronic de supraveghere;
 
 h) interzicerea oricărui contact, inclusiv telefonic, prin corespondență sau în orice alt mod, cu victima;
 
@@ -32,7 +32,7 @@ j) încredințarea copiilor minori sau stabilirea reședinței acestora.
 
 a) a fost dispusă una dintre măsurile prevăzute la alin. (1) lit. e) sau f);
 
-b) atunci când s-a dispus obligarea agresorului de a păstra o distanță minimă față de victimă și, după caz, membrii familiei acesteia, persoanele protejate își exprimă acordul de a purta un sistem electronic de supraveghere care să permită verificarea respectării obligației agresorului.
+b) atunci când s-a dispus obligarea agresorului de a păstra o distanță minimă față de victimă și, după caz, membrii familiei acesteia, persoanele protejate își exprimă acordul de a purta un dispozitiv electronic de supraveghere care să permită verificarea respectării obligației agresorului.
 
 (3) Prin aceeași hotărâre, instanța poate dispune și suportarea de către agresor a chiriei și/sau a întreținerii pentru locuința temporară unde victima, copiii minori sau alți membri de familie locuiesc ori urmează să locuiască din cauza imposibilității de a rămâne în locuința familială.
 

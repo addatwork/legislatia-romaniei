@@ -1,11 +1,15 @@
 {
   "cod": "legea-violentei-domestice",
   "titlu": "Legea violenței domestice (Legea nr. 217/2003)",
-  "in_vigoare_din": "2020-10-15",
-  "forma": "republicată, cu textele renumerotate",
+  "in_vigoare_din": "2021-05-21",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 948 din 15 octombrie 2020",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/231227",
+  "act_modificator": {
+    "titlu": "Legea nr. 146/2021",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 515 din 18 mai 2021",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/242354"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/241574",
   "articole": 59,
   "anexe": 1,
   "cuprins": [
