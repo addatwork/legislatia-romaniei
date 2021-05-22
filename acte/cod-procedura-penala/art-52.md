@@ -12,4 +12,4 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 3-a"]
 
 (3) Hotărârile definitive ale altor instanțe decât cele penale asupra unei chestiuni prealabile în procesul penal au autoritate de lucru judecat în fața instanței penale, cu excepția împrejurărilor care privesc existența infracțiunii.
 
-> Sintagma „cu excepția împrejurărilor care privesc existența infracțiunii” de la alin. (3) este suspendat din 7 aprilie 2021: declarat neconstituțional prin Decizia Curții Constituționale nr. 102/2021 (Monitorul Oficial nr. 357 din 7 aprilie 2021).
+> Sintagma „cu excepția împrejurărilor care privesc existența infracțiunii” de la alin. (3) nu mai produce efecte din 22 mai 2021: declarat neconstituțional prin Decizia Curții Constituționale nr. 102/2021 (Monitorul Oficial nr. 357 din 7 aprilie 2021).
