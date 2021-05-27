@@ -11,3 +11,5 @@ cale: []
 (2) Asupra drepturilor prevăzute de prezenta ordonanță de urgență nu se datorează impozit și nici contribuțiile sociale obligatorii stabilite de lege.
 
 (3) Abrogat.
+
+> Alin. (1) este suspendat din 27 mai 2021, cu referire la indemnizația lunară prevăzută la art. 2 alin. (1): declarat neconstituțional prin Decizia Curții Constituționale nr. 232/2021 (Monitorul Oficial nr. 549 din 27 mai 2021).
