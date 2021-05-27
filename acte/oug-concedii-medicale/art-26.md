@@ -15,3 +15,5 @@ cale: ["Capitolul V"]
 (1^3) La includerea afecțiunilor în lista prevăzută la alin. (1^2), pe aparate și sisteme, se au în vedere elemente clinice, evolutive și complicații ce determină prin severitatea tulburărilor morfologice și funcționale o durată cumulată a îngrijirilor medicale acordate copilului, exclusiv pentru afecțiunea de bază, de peste 90/180 de zile calendaristice pe an.
 
 (2) Indemnizațiile prevăzute la alin. (1) și (1^1) se suportă integral din bugetul Fondului național unic de asigurări sociale de sănătate.
+
+> Sintagma „în vârstă de până la 16 ani” din alin. (1^1) este suspendat din 27 mai 2021: declarat neconstituțional prin Decizia Curții Constituționale nr. 244/2021 (Monitorul Oficial nr. 551 din 27 mai 2021).
