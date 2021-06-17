@@ -24,7 +24,7 @@ Categorii de semne distinctive
 
 A. Semne distinctive generice legate de testul beneficiului principal
 
-1. Un aranjament transfrontalier în cazul căruia contribuabilul relevant sau un participant la aranjamentul transfrontalier acceptă să respecte o clauză de confidențialitate care îi poate impune să nu comunice modul în care aranjamentul respectiv ar putea duce la obținerea unui avantaj fiscal către alți intermediari sau către autoritățile fiscale
+1. Un aranjament transfrontalier în cazul căruia contribuabilul relevant sau un participant la aranjamentul transfrontalier acceptă să respecte o clauză de confidențialitate care îi poate impune să nu comunice modul în care aranjamentul respectiv ar putea duce la obținerea unui avantaj fiscal către alți intermediari sau către autoritățile fiscale.
 
 2. Un aranjament transfrontalier pentru care intermediarul este îndreptățit să primească un comision sau o dobândă, o remunerație aferentă costurilor financiare și altor cheltuieli pentru aranjamentul respectiv, stabilite prin referire la:
 
@@ -32,15 +32,15 @@ a) cuantumul avantajului fiscal care rezultă din aranjamentul respectiv; sau
 
 b) un avantaj fiscal care derivă sau nu din aranjamentul respectiv. Aceasta ar include obligația intermediarului să restituie parțial sau integral comisioanele, în cazul în care avantajul fiscal urmărit ce derivă din aranjamentul respectiv nu a fost obținut parțial sau integral.
 
-3. Un aranjament transfrontalier care conține o documentație și/sau o structură puternic standardizată și care este disponibil pentru mai mult de un contribuabil relevant fără a fi necesară personalizarea substanțială a acestuia pentru implementare
+3. Un aranjament transfrontalier care conține o documentație și/sau o structură puternic standardizată și care este disponibil pentru mai mult de un contribuabil relevant fără a fi necesară personalizarea substanțială a acestuia pentru implementare.
 
 B. Semne distinctive specifice legate de testul beneficiului principal
 
-1. Un aranjament transfrontalier prin care un participant la aranjamentul respectiv ia măsuri artificiale care constau în achiziționarea unei societăți care înregistrează pierderi, întreruperea activității principale a respectivei societăți și utilizarea pierderilor societății pentru a reduce obligațiile fiscale, inclusiv prin intermediul unui transfer al acestor pierderi către o altă jurisdicție sau prin accelerarea utilizării acestor pierderi
+1. Un aranjament transfrontalier prin care un participant la aranjamentul respectiv ia măsuri artificiale care constau în achiziționarea unei societăți care înregistrează pierderi, întreruperea activității principale a respectivei societăți și utilizarea pierderilor societății pentru a reduce obligațiile fiscale, inclusiv prin intermediul unui transfer al acestor pierderi către o altă jurisdicție sau prin accelerarea utilizării acestor pierderi.
 
-2. Un aranjament transfrontalier care are ca efect conversia veniturilor în capital, donații sau alte categorii de venituri care sunt impozitate la un nivel mai redus sau sunt scutite de la plata impozitelor
+2. Un aranjament transfrontalier care are ca efect conversia veniturilor în capital, donații sau alte categorii de venituri care sunt impozitate la un nivel mai redus sau sunt scutite de la plata impozitelor.
 
-3. Un aranjament transfrontalier care include tranzacții circulare care au ca rezultat un carusel de fonduri (round-tripping of funds), anume prin implicarea unor entități interpuse fără alt scop comercial primar sau prin tranzacții care se compensează ori se anulează reciproc sau care au alte caracteristici similare
+3. Un aranjament transfrontalier care include tranzacții circulare care au ca rezultat un carusel de fonduri (round-tripping of funds), anume prin implicarea unor entități interpuse fără alt scop comercial primar sau prin tranzacții care se compensează ori se anulează reciproc sau care au alte caracteristici similare.
 
 C. Semne distinctive specifice asociate tranzacțiilor transfrontaliere
 
@@ -90,7 +90,7 @@ c) în cazul în care beneficiarii reali ai acestor persoane, construcții jurid
 
 E. Semne distinctive specifice privind prețurile de transfer
 
-1. Un aranjament transfrontalier care implică utilizarea unor reglementări unilaterale privind «zona de siguranță», potrivit înțelesului atribuit acestei noțiuni de Liniile directoare privind prețurile de transfer emise de către Organizația pentru Cooperare și Dezvoltare Economică pentru societățile multinaționale și administrațiile fiscale, cu modificările și completările ulterioare
+1. Un aranjament transfrontalier care implică utilizarea unor reglementări unilaterale privind «zona de siguranță», potrivit înțelesului atribuit acestei noțiuni de Liniile directoare privind prețurile de transfer emise de către Organizația pentru Cooperare și Dezvoltare Economică pentru societățile multinaționale și administrațiile fiscale, cu modificările și completările ulterioare.
 
 2. Un aranjament transfrontalier care implică transferul de active necorporale greu de evaluat, potrivit înțelesului atribuit acestei noțiuni de Liniile directoare privind prețurile de transfer emise de către Organizația pentru Cooperare și Dezvoltare Economică pentru societățile multinaționale și administrațiile fiscale, cu modificările și completările ulterioare. Noțiunea «active necorporale greu de evaluat» vizează activele necorporale sau drepturile asupra acestora pentru care, la momentul transferului lor între întreprinderi asociate:
 
@@ -98,4 +98,4 @@ a) nu există elemente comparabile fiabile; și
 
 b) la data la care a fost încheiată tranzacția, previziunile privind viitoarele fluxuri de numerar sau veniturile preconizate a fi obținute din activul necorporal transferat sau ipotezele utilizate în evaluarea activului necorporal sunt incerte, generând dificultăți în preconizarea nivelului final de succes al activului necorporal la momentul transferului.
 
-3. Un aranjament transfrontalier care implică un transfer transfrontalier de funcții și/sau riscuri și/sau de active în interiorul unui grup, dacă profiturile anuale preconizate, determinate înainte de a calcula impactul dobânzilor și a impozitelor asupra acestora (EBIT), pentru perioada de 3 ani ulterioară transferului, de către entitatea/entitățile care efectuează transferul, sunt mai mici de 50% din EBIT anuale preconizate de către această entitate/aceste entități care efectuează transferul, dacă transferul nu ar fi avut loc
+3. Un aranjament transfrontalier care implică un transfer transfrontalier de funcții și/sau riscuri și/sau de active în interiorul unui grup, dacă profiturile anuale preconizate, determinate înainte de a calcula impactul dobânzilor și a impozitelor asupra acestora (EBIT), pentru perioada de 3 ani ulterioară transferului, de către entitatea/entitățile care efectuează transferul, sunt mai mici de 50% din EBIT anuale preconizate de către această entitate/aceste entități care efectuează transferul, dacă transferul nu ar fi avut loc.
