@@ -16,4 +16,4 @@ cale: ["Capitolul V"]
 
 (2) Indemnizațiile prevăzute la alin. (1) și (1^1) se suportă integral din bugetul Fondului național unic de asigurări sociale de sănătate.
 
-> Sintagma „în vârstă de până la 16 ani” din alin. (1^1) este suspendat din 27 mai 2021: declarat neconstituțional prin Decizia Curții Constituționale nr. 244/2021 (Monitorul Oficial nr. 551 din 27 mai 2021).
+> Sintagma „în vârstă de până la 16 ani” din alin. (1^1) nu mai produce efecte din 11 iulie 2021: declarat neconstituțional prin Decizia Curții Constituționale nr. 244/2021 (Monitorul Oficial nr. 551 din 27 mai 2021).
