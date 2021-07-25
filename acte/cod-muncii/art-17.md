@@ -40,7 +40,7 @@ m) indicarea contractului colectiv de muncă ce reglementează condițiile de mu
 
 n) durata perioadei de probă;
 
-o) procedurile privind utilizarea semnăturii electronice avansate sau semnăturii electronice calificate însoțite de marca temporală electronică sau marca temporală electronică calificată și sigiliul electronic calificat al angajatorului.
+o) procedurile privind utilizarea semnăturii electronice, semnăturii electronice avansate și semnăturii electronice calificate.
 
 (4) Elementele din informarea prevăzută la alin. (3) trebuie să se regăsească și în conținutul contractului individual de muncă, cu excepția fișei postului pentru salariații microîntreprinderilor definite la art. 4 alin. (1) lit. a) din Legea nr. 346/2004 privind stimularea înființării și dezvoltării întreprinderilor mici și mijlocii, cu modificările și completările ulterioare, pentru care specificarea atribuțiilor postului se poate face verbal.
 
