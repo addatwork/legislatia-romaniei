@@ -10,8 +10,8 @@ cale: ["Capitolul III", "Secțiunea a 7-a"]
 
 (2) Instruirea prevăzută la art. 20 alin. (1) și (2) trebuie să se realizeze în timpul programului de lucru.
 
-(3) Instruirea prevăzută la art. 20 alin. (4) trebuie să se efectueze în timpul programului de lucru, fie în interiorul, fie în afară întreprinderii și/sau unității.
+(3) Instruirea prevăzută la art. 20 alin. (4) trebuie să se efectueze în timpul programului de lucru, fie în interiorul, fie în afara întreprinderii și/sau unității, fie online.
 
 (4) Dovada instruirii prevăzută la art. 20 poate fi realizată în format electronic sau pe suport hârtie în funcție de modalitatea aleasă de către angajator, stabilită prin regulamentul intern.
 
-(5) În cazul folosirii variantei în format electronic prevăzute la alin. (4), dovada instruirii trebuie să fie semnată cu semnătură electronică avansată sau semnătură electronică calificată însoțită de marca temporală electronică sau marca temporală electronică calificată și sigiliul electronic calificat al angajatorului.
+(5) În cazul folosirii variantei în format electronic prevăzute la alin. (4), dovada instruirii trebuie să fie semnată cu semnătură electronică, semnătură electronică avansată sau semnătură electronică calificată.
