@@ -6,13 +6,13 @@ cale: ["Capitolul I"]
 
 # Articolul 10
 
-(1) Pentru persoanele prevăzute la art. 1 alin. (1) lit. A și B, baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor brute lunare din ultimele 6 luni din cele 12 luni din care se constituie stagiul de cotizare, până la limita a 12 salarii minime brute pe țară lunar, pe baza cărora se calculează contribuția asiguratorie pentru muncă.
+(1) Pentru persoanele prevăzute la art. 1 alin. (1) lit. A și B, baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor brute lunare din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 12 salarii minime brute pe țară lunar, pe baza cărora se calculează contribuția asiguratorie pentru muncă.
 
-(2) Pentru persoanele prevăzute la art. 1 alin. (1) lit. C, baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor brute lunare reprezentând indemnizație de șomaj, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de cotizare, până la limita a 12 salarii minime brute pe țară lunar.
+(2) Pentru persoanele prevăzute la art. 1 alin. (1) lit. C, baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor brute lunare reprezentând indemnizație de șomaj, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 12 salarii minime brute pe țară lunar.
 
-(3) Pentru persoanele prevăzute la art. 1 alin. (2), baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor asigurate, înscrise în contractul de asigurare, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de cotizare, până la limita a 12 salarii minime brute pe țară lunar.
+(3) Pentru persoanele prevăzute la art. 1 alin. (2), baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor asigurate, înscrise în contractul de asigurare, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 3 salarii de bază minime brute pe țară garantate în plată, cu excepția persoanelor care optează pentru încheierea contractului de asigurare pentru a beneficia de concedii medicale și indemnizații pentru maternitate, pentru care baza de calcul al indemnizațiilor se determină ca medie a veniturilor asigurate, înscrise în contractul de asigurare, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 12 salarii minime brute pe țară lunar.
 
-(4) În situația în care la stabilirea celor 6 luni din care, potrivit prevederilor alin. (1)-(3), se constituie baza de calcul al indemnizațiilor se utilizează perioadele asimilate stagiului de cotizare prevăzute la art. 8 alin. (2), veniturile care se iau în considerare sunt:
+(4) În situația în care la stabilirea celor 6 luni din care, potrivit prevederilor alin. (1)-(3), se constituie baza de calcul al indemnizațiilor se utilizează perioadele asimilate stagiului de asigurare prevăzute la art. 8 alin. (2), veniturile care se iau în considerare sunt:
 
 a) indemnizațiile de asigurări sociale de care au beneficiat asigurații, prevăzute la art. 8 alin. (2) lit. a);
 
@@ -26,9 +26,9 @@ d) Eliminată.
 
 (5) Prevederile alin. (1)-(3) se aplică și în cazul pensionarilor de invaliditate gradul III, precum și în cazul pensionarilor nevăzători, pe perioada în care se află în situațiile prevăzute la art. 1 alin. (1) lit. A și B și alin. (2).
 
-(6) Pentru persoanele prevăzute la art. 1 alin. (1), în cazul în care stagiul de cotizare este mai mic de 6 luni, pentru situațiile prevăzute la art. 9 și 31, baza de calcul al indemnizațiilor de asigurări sociale o constituie media veniturilor lunare realizate sau, după caz, venitul lunar din prima lună de activitate, cu respectarea prevederilor alin. (4).
+(6) Pentru persoanele prevăzute la art. 1 alin. (1), în cazul în care stagiul de asigurare este mai mic de 6 luni, pentru situațiile prevăzute la art. 9 și 31, baza de calcul al indemnizațiilor de asigurări sociale o constituie media veniturilor lunare realizate sau, după caz, venitul lunar din prima lună de activitate, cu respectarea prevederilor alin. (4).
 
-(7) Pentru persoanele prevăzute la art. 1 alin. (2), în cazul în care stagiul de cotizare este mai mic de 6 luni, pentru situațiile prevăzute la art. 9 și 31, baza de calcul al indemnizațiilor de asigurări sociale o constituie media veniturilor lunare asigurate, înscrise în contractul de asigurare sau, după caz, venitul lunar din prima lună de asigurare cu respectarea prevederilor alin. (4).
+(7) Pentru persoanele prevăzute la art. 1 alin. (2), în cazul în care stagiul de asigurare este mai mic de 6 luni, pentru situațiile prevăzute la art. 9, baza de calcul al indemnizațiilor de asigurări sociale o constituie media veniturilor lunare asigurate, înscrise în contractul de asigurare, sau, după caz, venitul lunar din prima lună de asigurare cu respectarea prevederilor alin. (4).
 
 (8) Din duratele de acordare a concediilor medicale, exprimate în zile calendaristice, se plătesc zilele lucrătoare.
 

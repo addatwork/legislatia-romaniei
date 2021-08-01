@@ -10,6 +10,6 @@ cale: ["Capitolul VI"]
 
 (2) Pe durata concediului de risc maternal se acordă o indemnizație de risc maternal care se suportă integral din bugetul Fondului național unic de asigurări sociale de sănătate.
 
-(3) Concediul și indemnizația de risc maternal se acordă fără condiție de stagiu de cotizare.
+(3) Concediul și indemnizația de risc maternal se acordă fără condiție de stagiu de asigurare.
 
 (4) Cuantumul indemnizației prevăzute la alin. (2) reprezintă 75% din baza de calcul stabilită conform prevederilor art. 10.

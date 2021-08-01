@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 8
 
-(1) Stagiul de cotizare în sistemul de asigurări sociale de sănătate, prevăzut la art. 7, se constituie din însumarea perioadelor:
+(1) Stagiul de asigurare în sistemul de asigurări sociale de sănătate, prevăzut la art. 7, se constituie din însumarea perioadelor:
 
 a) pentru care s-a achitat contribuția asiguratorie pentru muncă;
 
@@ -16,7 +16,7 @@ c) pentru care s-a achitat contribuția prevăzută la art. 3 alin. (3);
 
 d) pentru care persoanele sunt asigurate fără plata contribuției potrivit art. 3 alin. (2).
 
-(2) Se asimilează stagiului de cotizare în sistemul de asigurări sociale de sănătate perioadele în care:
+(2) Se asimilează stagiului de asigurare în sistemul de asigurări sociale de sănătate perioadele în care:
 
 a) asiguratul beneficiază de concediile și indemnizațiile prevăzute de prezenta ordonanță de urgență;
 
@@ -30,4 +30,4 @@ d^1) persoanele asigurate au realizat, în temeiul legislației interne a unui s
 
 e) Eliminată.
 
-(3) Perioadele prevăzute la alin. (2) se asimilează stagiului de cotizare numai dacă în aceste perioade asiguratul nu a realizat stagii de cotizare în înțelesul prevederilor prezentei ordonanțe de urgență.
+(3) Perioadele prevăzute la alin. (2) se asimilează stagiului de asigurare numai dacă în aceste perioade asiguratul nu a realizat stagii de asigurare în înțelesul prevederilor prezentei ordonanțe de urgență.

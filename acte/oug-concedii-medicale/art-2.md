@@ -16,6 +16,6 @@ c) concedii medicale și indemnizații pentru maternitate;
 
 d) concedii medicale și indemnizații pentru îngrijirea copilului bolnav;
 
-e) concedii medicale și indemnizații de risc maternal.
+e) concedii medicale și indemnizații de risc maternal care se acordă persoanelor asigurate în condițiile prevăzute de Ordonanța de urgență a Guvernului nr. 96/2003 privind protecția maternității la locurile de muncă, aprobată cu modificări și completări prin Legea nr. 25/2004, cu modificările și completările ulterioare.
 
 (2) Concediile medicale și indemnizațiile de asigurări sociale de sănătate prevăzute la alin. (1) sunt denumite în continuare concedii și indemnizații.
