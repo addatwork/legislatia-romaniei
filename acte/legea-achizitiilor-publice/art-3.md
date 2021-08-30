@@ -120,7 +120,7 @@ ww) standard național - un standard adoptat de un organism de standardizare na�
 
 xx) stat membru - orice stat membru al Uniunii Europene sau al Spațiului Economic European;
 
-yy) subcontractant - orice operator economic care nu este parte a unui contract de achiziție publică și care execută și/sau furnizează anumite părți ori elemente ale lucrărilor sau ale construcției ori îndeplinesc activități care fac parte din obiectul contractului de achiziție publică, răspunzând în fața contractantului de organizarea și derularea tuturor etapelor necesare în acest scop;
+yy) subcontractant/subantreprenor - orice operator economic care nu este parte a unui contract de achiziție publică și care execută anumite părți ori elemente ale lucrărilor/serviciilor, răspunzând în fața contractantului de organizarea și derularea tuturor etapelor necesare în acest scop. Punerea la dispoziție a unui utilaj sau furnizarea de materiale/bunuri în cadrul unui contract de achiziție publică nu este considerată subcontractare în sensul prezentei legi;
 
 zz) TFUE - Tratatul privind funcționarea Uniunii Europene; aaa) Tratate - Tratatul privind Uniunea Europeană și Tratatul privind funcționarea Uniunii Europene; bbb) unitate de achiziții centralizate - o autoritate contractantă care furnizează activități de achiziție centralizate și, după caz, activități de achiziție auxiliare; ccc) unitate operațională separată - structură din cadrul autorității contractante, separată din punct de vedere tehnic, geografic sau organizatoric de alte structuri ale autorității contractante; ddd) zile - zile calendaristice, cu excepția cazurilor în care se prevede expres că sunt zile lucrătoare.
 
