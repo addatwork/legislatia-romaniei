@@ -16,4 +16,4 @@ b) sănătate publică;
 
 c) farmaceutic;
 
-d) dispozitive medicale, tehnologii și dispozitive asistive.
+d) dispozitive medicale.

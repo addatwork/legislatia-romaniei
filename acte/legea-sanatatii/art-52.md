@@ -16,7 +16,7 @@ b) furnizori publici de servicii medicale;
 
 c) furnizori privați de servicii medicale pentru serviciile medicale care excedează capacității furnizorilor publici de servicii medicale;
 
-d) furnizori privați de medicamente și dispozitive medicale, tehnologii și dispozitive asistive.
+d) furnizori privați de medicamente și dispozitive medicale.
 
 (2^1) Încetat efectele juridice.
 
@@ -27,3 +27,11 @@ d) furnizori privați de medicamente și dispozitive medicale, tehnologii și di
 (5) Contractele de prestări de servicii/Convențiile civile încheiate în condițiile alin. (4) de către unitățile de specialitate stabilite la alin. (2) prevăd acțiuni multianuale, sunt de natură civilă și se încheie pentru toată perioada de implementare a programelor naționale de sănătate.
 
 (6) Sumele necesare pentru derularea contractelor prevăzute la alin. (3) și (4) sunt cuprinse în fondurile alocate programelor naționale de sănătate.
+
+(7) Bunurile achiziționate din sumele alocate pentru derularea programelor naționale de sănătate, aflate în perioada de valabilitate, pot fi transmise fără plată de la o unitate de specialitate la alta, în condițiile stabilite prin normele tehnice de realizare a programelor naționale de sănătate, prevăzute la art. 51 alin. (5), în următoarele cazuri:
+
+a) dacă nu mai sunt necesare unității de specialitate care lea achiziționat și care le are în gestiune;
+
+b) dacă unitatea de specialitate care are în gestiune bunurile estimează că nu le poate utiliza integral în perioada de valabilitate a acestora;
+
+c) pentru a asigura accesul și/sau continuitatea în diagnosticul și/sau tratamentul pacienților, dacă unitatea de specialitate care primește bunurile nu le are în stoc sau dacă pacientul beneficiază de acordarea unor servicii medicale în cadrul altor unități sanitare.

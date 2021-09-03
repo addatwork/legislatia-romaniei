@@ -60,6 +60,10 @@ y) dispecerat medical de urgență - structura specializată de preluare și tra
 
 z) dispeceratul integrat de urgență - structura specializată care, pe lângă preluarea apelului la numărul de urgență, asigură alarmarea și coordonarea echipajelor de intervenție ale tuturor serviciilor specializate de intervenție, cu caracter medical și nemedical, din aceeași locație fizică. Coordonarea se face de către personal special pregătit, având un coordonator medical cu studii superioare din cadrul serviciului de ambulanță sau SMURD, în serviciu permanent.
 
+aa) compartiment de primire urgențe de specialitate, denumit în continuare CPU - S, structura aflată în cadrul unui spital de specialitate, cu personal din specialitatea secției sau a secțiilor de specialitate, destinată triajului, evaluării și tratamentului de urgență al pacienților cu afecțiuni acute specifice profilului spitalului respectiv;
+
+ab) modul medical pentru autospecialele de intervenție, unități mobile, rapid deplasabile, utilizate în răspunsul medical de urgență la un eveniment generator sau potențial generator de victime multiple, ce au componentă logistică și medicală și sunt deservite de personal din cadrul UPU-SMURD și al inspectoratelor pentru situații de urgență, dar și din alte structuri, în funcție de necesitățile operative.
+
 (2) În înțelesul prezentului titlu, în sistemul național de servicii medicale de urgență și de prim ajutor calificat, termenii și noțiunile folosite au următoarea semnificație:
 
 a) centre de expertiză și coordonare medicală la distanță - centrele aflate în structura unor dispecerate medicale sau în structura unor centre de apel unic 112, destinate furnizării de informații de specialitate specifice necesare echipajelor de urgență din teren și/sau spitalelor de urgență, precum și coordonării la distanță a echipajelor de prim ajutor calificat, pe baza informațiilor primite telefonic de la membrii echipajelor sau pe baza informațiilor și a datelor primite prin sistemele telemedicale de transmisie de date;
