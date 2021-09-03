@@ -12,7 +12,7 @@ La determinarea câștigului net anual/pierderii nete anuale sunt luate în calc
 
 (2) Câștigul net anual/Pierderea netă anuală se determină de către contribuabil, pe baza declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, depusă potrivit prevederilor art. 122.
 
-(3) Intermediarii, societățile de administrare a investițiilor sau societățile de investiții autoadministrate, care efectuează tranzacțiile prevăzute la art. 94 și 95, au următoarele obligații:
+(3) Intermediarii, societățile de administrare a investițiilor sau societățile de investiții autoadministrate, administratorii de fonduri de investiții alternative, rezidenți fiscali români, care efectuează tranzacțiile prevăzute la art. 94 și 95, atât pentru veniturile obținute din România, cât și pentru cele obținute din străinătate, au următoarele obligații:
 
 a) calcularea câștigului/pierderii pentru fiecare tranzacție efectuată pentru contribuabil sau anual, după caz;
 

@@ -6,7 +6,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 # Articolul 87 - Reguli de stabilire a impozitului final pentru veniturile realizate din închirierea în scop turistic în cazul depășirii numărului de 5 camere în cursul anului fiscal
 
-(1) Contribuabilii care într-un an fiscal au realizat venituri din închirierea în scop turistic a unui număr de peste 5 camere închiriate în scop turistic, situate în locuințe proprietate personală, indiferent de numărul de locuințe în care sunt situate acestea, determină, începând cu anul fiscal următor, venitul net anual în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, și au obligația de a completa Registrul de evidență fiscală.
+(1) Contribuabilii care într-un an fiscal au realizat venituri din închirierea în scop turistic a unui număr de peste 5 camere închiriate în scop turistic, situate în locuințe proprietate personală, indiferent de numărul de locuințe în care sunt situate acestea, determină, în anul fiscal următor, venitul net anual în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, și au obligația de a completa Registrul de evidență fiscală.
 
 (2) Contribuabilii prevăzuți la alin. (1) au obligația de a depune declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice la organul fiscal competent pentru fiecare an fiscal, până la data de 25 mai, inclusiv a anului următor celui de realizare a venitului.
 

@@ -12,7 +12,7 @@ a) dividendele distribuite unei persoane juridice române, societate-mamă, de o
 
 1. are una dintre următoarele forme de organizare: societate în nume colectiv, societate în comandită simplă, societate pe acțiuni, societate în comandită pe acțiuni, societate cu răspundere limitată;
 
-2. plătește impozit pe profit, potrivit prevederilor titlului II, fără posibilitatea unei opțiuni sau exceptări;
+2. plătește impozit pe profit, potrivit prevederilor titlului II, fără posibilitatea unei opțiuni sau exceptări, sau un alt impozit care substituie impozitul pe profit, potrivit legislației naționale;
 
 3. deține minimum 10% din capitalul social al filialei situate într-un alt stat membru, care distribuie dividendele;
 
@@ -24,7 +24,7 @@ b) dividendele distribuite unor persoane juridice străine din state membre, soc
 
 2. în conformitate cu legislația fiscală a statului membru este considerată a fi rezident al statului membru respectiv și, în temeiul unei convenții privind evitarea dublei impuneri încheiate cu un stat terț, nu se consideră că are sediul fiscal în afara Uniunii Europene;
 
-3. plătește, în conformitate cu legislația fiscală a unui stat membru, fără posibilitatea unei opțiuni sau exceptări, unul dintre impozitele prevăzute în anexa nr. 2 care face parte integrantă din prezentul titlu sau un impozit similar impozitului pe profit reglementat de prezentul titlu;
+3. plătește, în conformitate cu legislația fiscală a unui stat membru, fără posibilitatea unei opțiuni sau exceptări, unul dintre impozitele prevăzute în anexa nr. 2 care face parte integrantă din prezentul titlu sau un alt impozit care substituie unul dintre aceste impozite;
 
 4. deține minimum 10% din capitalul social al filialei situate într-un alt stat membru, care distribuie dividendele;
 
@@ -46,7 +46,7 @@ b) filială dintr-un stat membru - persoană juridică străină al cărei capit
 
 2. în conformitate cu legislația fiscală a statului membru este considerată a fi rezident al statului membru respectiv și, în temeiul unei convenții privind evitarea dublei impuneri încheiate cu un stat terț, nu se consideră că are sediul fiscal în afara Uniunii Europene;
 
-3. plătește, în conformitate cu legislația fiscală a unui stat membru, fără posibilitatea unei opțiuni sau exceptări, unul dintre impozitele prevăzute în anexa nr. 2 care face parte integrantă din prezentul titlu sau un impozit similar impozitului pe profit reglementat de prezentul titlu;
+3. plătește, în conformitate cu legislația fiscală a unui stat membru, fără posibilitatea unei opțiuni sau exceptări, unul dintre impozitele prevăzute în anexa nr. 2 care face parte integrantă din prezentul titlu sau un alt impozit care substituie unul dintre aceste impozite;
 
 c) stat terț - oricare alt stat care nu este stat membru al Uniunii Europene.
 

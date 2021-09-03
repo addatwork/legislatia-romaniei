@@ -32,7 +32,7 @@ k) pensiile pentru invalizii de război, orfanii, văduvele/văduvii de război,
 
 l) sumele sau bunurile primite sub formă de sponsorizare sau mecenat, conform legii;
 
-m) veniturile primite ca urmare a transferului dreptului de proprietate asupra bunurilor imobile și mobile din patrimoniul personal, altele decât câștigurile din transferul titlurilor de valoare și/sau aurului financiar prevăzute la cap. V - Venituri din investiții, precum și altele decât cele definite la cap. IX - Venituri din transferul proprietăților imobiliare din patrimoniul personal;
+m) veniturile primite ca urmare a transferului dreptului de proprietate asupra bunurilor imobile și mobile din patrimoniul personal, altele decât câștigurile din transferul titlurilor de valoare și/sau aurului de investiții prevăzute la cap. V - Venituri din investiții, precum și altele decât cele definite la cap. IX - Venituri din transferul proprietăților imobiliare din patrimoniul personal;
 
 n) drepturile în bani și în natură primite de:
 

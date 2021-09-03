@@ -18,6 +18,8 @@ b) de la data înregistrării în registrul ținut de instanțele judecătoreșt
 
 c) pentru sediul permanent, de la data la care persoana juridică străină începe să își desfășoare, integral sau parțial, activitatea în România, potrivit art. 8, cu excepția sediului care, potrivit legii, se înregistrează în registrul comerțului, pentru care perioada impozabilă începe la data înregistrării în registrul comerțului.
 
+d) de la data înregistrării la organul fiscal central, pentru persoanele juridice străine care au locul de exercitare a conducerii efective în România.
+
 (4) Când un contribuabil încetează în cursul unui an fiscal, perioada impozabilă se încheie:
 
 a) în cazul fuziunilor sau divizărilor care au ca efect juridic încetarea existenței persoanelor juridice absorbite/divizate prin dizolvare fără lichidare, la una dintre următoarele date:
