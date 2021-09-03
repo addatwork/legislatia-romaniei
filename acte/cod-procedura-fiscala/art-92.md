@@ -46,6 +46,8 @@ b) nu înregistrează obligații fiscale restante.
 
 (9) Ori de câte ori se constată că un contribuabil/plătitor a fost declarat inactiv din eroare, organul fiscal central emitent anulează decizia de declarare a contribuabilului/plătitorului ca inactiv, cu efect pentru viitor și pentru trecut.
 
+(9^1) În cazul suspendării executării deciziei de declarare în inactivitate, dispusă de instanțele de judecată în baza prevederilor Legii nr. 554/2004, cu modificările și completările ulterioare, toate efectele deciziei de inactivare sunt suspendate până la încetarea acesteia și contribuabilul/plătitorul se reactivează pe perioada suspendării.
+
 (10) A.N.A.F. organizează evidența contribuabililor/plătitorilor declarați inactivi/reactivați în cadrul Registrului contribuabililor/plătitorilor inactivi/reactivați, care conține:
 
 a) datele de identificare a contribuabilului/plătitorului;

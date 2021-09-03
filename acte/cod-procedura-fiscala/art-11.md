@@ -32,7 +32,7 @@ b) succesorilor acestuia, precum și persoanelor cu vocație succesorală, calit
 
 (6) În scopul aplicării prevederilor alin. (3) lit. a) și c), autoritățile publice pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite.
 
-(6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic PatrimVen în conformitate cu art. 70^1.
+(6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic în conformitate cu art. 70^1.
 
 (7) Este permisă transmiterea de informații cu caracter fiscal în alte situații decât cele prevăzute la alin. (3), în condițiile în care se asigură că din acestea nu reiese identitatea vreunei persoane fizice, juridice ori unei entități fără personalitate juridică.
 

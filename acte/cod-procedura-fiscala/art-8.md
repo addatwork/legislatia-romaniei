@@ -14,4 +14,6 @@ cale: ["Titlul I", "Capitolul II"]
 
 (4) Petițiile, documentele justificative, certificatele sau înscrisurile redactate într-o limbă străină depuse fără respectarea alin. (2) sau (3), după caz, nu se iau în considerare de organul fiscal dacă acesta a solicitat traducerea în limba română potrivit alin. (2) sau (3), după caz, iar contribuabilul/ plătitorul nu s-a conformat solicitării.
 
+(4^1) Dacă traducerea în limba română se efectuează dintr-o scriere care nu are caractere latine, la documentul tradus se va atașa și copia legalizată de pe înscrisul original.
+
 (5) Dispozițiile art. 19 din Legea administrației publice locale nr. 215/2001, republicată, cu modificările și completările ulterioare, sunt aplicabile în mod corespunzător.
