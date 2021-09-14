@@ -10,6 +10,6 @@ cale: ["Titlul VII", "Capitolul XI", "Secțiunea 1"]
 
 (2) În sensul art. 307 alin. (5) din Codul fiscal, persoana obligată la plata taxei pe valoarea adăugată este persoana din cauza căreia bunurile ies din regimurile sau situațiile prevăzute la art. 295 alin. (1) lit. a) din Codul fiscal, cu excepția cazului în care bunurile ies din regimurile ori situațiile respective printr-un import, caz în care se aplică prevederile art. 309 din Codul fiscal și pct. 82.
 
-(3) Prevederile art. 307 alin. (6) din Codul fiscal nu se aplică în cazul vânzărilor la distanță realizate dintr-un stat membru în România de o persoană nestabilită în România, pentru care locul livrării este în România conform art. 275 alin. (2) și (3) din Codul fiscal, persoana nestabilită în România fiind obligată să se înregistreze în România în scopuri de TVA, conform art. 316 din Codul fiscal.
+(3) Abrogat.
 
 (4) În cazul serviciilor taxabile achiziționate intracomunitar, taxa este datorată conform art. 307 alin. (2) din Codul fiscal, inclusiv în situația în care beneficiarul persoană impozabilă stabilit în România nu și-a îndeplinit obligația de a se înregistra în scopuri de TVA conform art. 316 sau 317 din Codul fiscal.

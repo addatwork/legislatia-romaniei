@@ -16,7 +16,9 @@ b) pe parcursul perioadei de rambursare nu a livrat bunuri și nu a prestat serv
 
 2. livrarea de bunuri și prestarea de servicii către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal;
 
-3. prestarea de servicii electronice, de telecomunicații, de radiodifuziune sau de televiziune către persoane neimpozabile stabilite în România, supuse regimului special prevăzut la art. 314 din Codul fiscal.
+3. prestarea de servicii către persoane neimpozabile stabilite în România, supuse regimului special prevăzut la art. 314 din Codul fiscal.
+
+4. vânzarea la distanță de bunuri importate din teritorii terțe sau țări terțe, impozabilă în România conform art. 275 alin. (3) sau (4) din Codul fiscal, supuse regimului special prevăzut la art. 315^2 din Codul fiscal.
 
 (2) Nu se va acorda rambursarea pentru:
 
@@ -36,7 +38,7 @@ b) operațiuni efectuate către o persoană care are obligația de a plăti TVA 
 
 (4) Perioada pentru care se rambursează taxa pe valoarea adăugată este de maximum un an calendaristic și de minimum 3 luni calendaristice. Cererile de rambursare pot însă viza o perioadă mai mică de 3 luni, în cazul în care aceasta reprezintă perioada rămasă până la sfârșitul anului calendaristic.
 
-(5) Pentru a îndeplini condițiile pentru rambursare, orice persoană impozabilă prevăzută la alin. (1) trebuie să desemneze un reprezentant în România în scopul rambursării. Prin excepție persoanele prevăzute la art. 314 alin. (11) din Codul fiscal nu au obligația de a desemna un reprezentant în România în scopul rambursării, toate obligațiile reprezentantului, prevăzute de prezentul punct, revenind acestor persoane.
+(5) Pentru a îndeplini condițiile pentru rambursare, orice persoană impozabilă prevăzută la alin. (1) trebuie să desemneze un reprezentant în România în scopul rambursării. Prin excepție, persoanele prevăzute la art. 314 alin. (12) din Codul fiscal, respectiv la art. 315^2 alin. (24) din Codul fiscal nu au obligația de a desemna un reprezentant în România în scopul rambursării, toate obligațiile reprezentantului, prevăzute de prezentul punct, revenind acestor persoane.
 
 (6) Reprezentantul prevăzut la alin. (5) acționează în numele și în contul persoanei impozabile pe care o reprezintă și este ținut răspunzător individual și în solidar alături de persoana impozabilă prevăzută la alin. (3) pentru obligațiile și drepturile persoanei impozabile cu privire la cererea de rambursare.
 

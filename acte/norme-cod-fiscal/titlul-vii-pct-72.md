@@ -18,6 +18,10 @@ c) pe parcursul perioadei de rambursare nu a livrat bunuri și nu a prestat serv
 
 2. livrarea de bunuri și prestarea de servicii către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal.
 
+3. prestarea de servicii către persoane neimpozabile stabilite în România, vânzarea intracomunitară de bunuri la distanță impozabilă în România conform art. 275 alin. (2) din Codul fiscal, livrarea de bunuri efectuată de către o persoană impozabilă care facilitează această livrare în conformitate cu art. 270 alin. (16) din Codul fiscal, atunci când expedierea sau transportul bunurilor livrate începe și se încheie în România, efectuate de către persoana impozabilă prevăzută la art. 315 alin. (14) din Codul fiscal;
+
+4. vânzarea la distanță de bunuri importate din teritorii terțe sau țări terțe, impozabilă în România conform art. 275 alin. (3) sau (4) din Codul fiscal, efectuată de către persoana impozabilă prevăzută la art. 315^2 alin. (24) din Codul fiscal.
+
 (2) Nu se rambursează:
 
 a) taxa pe valoarea adăugată care, conform Codului fiscal, a fost facturată incorect;
@@ -52,7 +56,7 @@ c) descrierea activității economice a solicitantului pentru care sunt achiziț
 
 d) perioada de rambursare acoperită de cerere;
 
-e) o declarație din partea solicitantului că nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României pe parcursul perioadei de rambursare, cu excepția operațiunilor prevăzute la alin. (1) lit. c) pct. 1 și 2;
+e) o declarație din partea solicitantului că nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României pe parcursul perioadei de rambursare, cu excepția operațiunilor prevăzute la alin. (1) lit. c) pct. 1-4.
 
 f) codul de înregistrare în scopuri de TVA sau codul de înregistrare fiscală al solicitantului;
 

@@ -36,7 +36,7 @@ b) valoarea achizițiilor intracomunitare de mijloace noi de transport;
 
 c) valoarea achizițiilor de bunuri a căror livrare a fost o livrare de bunuri cu instalare sau montaj, pentru care locul livrării se consideră a fi în România, în conformitate cu prevederile art. 275 alin. (1) lit. b) din Codul fiscal;
 
-d) valoarea achizițiilor de bunuri a căror livrare a fost o vânzare la distanță, pentru care locul livrării se consideră a fi în România, în conformitate cu prevederile art. 275 alin. (2) și (3) din Codul fiscal;
+d) valoarea achizițiilor de bunuri a căror livrare a fost o vânzare intracomunitară de bunuri la distanță, pentru care locul livrării se consideră a fi în România, în conformitate cu prevederile art. 275 alin. (2) din Codul fiscal;
 
 e) valoarea achizițiilor de bunuri second-hand, de opere de artă, de obiecte de colecție și antichități, așa cum sunt definite la art. 312 din Codul fiscal, în cazul în care aceste bunuri au fost taxate conform unui regim special similar celui prevăzut la art. 312 din Codul fiscal în statul membru din care au fost livrate;
 

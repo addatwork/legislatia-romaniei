@@ -1,16 +1,16 @@
 {
   "cod": "norme-cod-fiscal",
   "titlu": "Normele metodologice ale Codului fiscal (HG nr. 1/2016)",
-  "in_vigoare_din": "2020-10-16",
+  "in_vigoare_din": "2021-09-14",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 22 din 13 ianuarie 2016",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 864/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 956 din 16 octombrie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/231247"
+    "titlu": "Hotărârea Guvernului nr. 928/2021",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 878 din 14 septembrie 2021",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/246324"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/230788",
-  "articole": 640,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/245650",
+  "articole": 641,
   "anexe": 53,
   "cuprins": [
     {
@@ -1052,6 +1052,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 5-a",
       "denumire": "Evidența operațiunilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5^1-a",
+      "denumire": "Evidențe speciale"
     },
     {
       "nivel": 2,
