@@ -12,7 +12,7 @@ a) energia electrică provine de la operatori economici autorizați de Autoritat
 
 b) produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal sunt aprovizionate direct de la un antrepozit fiscal, de la un destinatar înregistrat, de la un importator, sau provin din achiziții intracomunitare proprii ori din operațiuni proprii de import;
 
-c) cărbunele și cocsul de la art. 355 alin. (3) lit. h) din Codul fiscal provin de la operatorii economici prevăzuți la pct. 16 alin. (1);
+c) anulată;
 
 d) gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal provine de la un distribuitor autorizat sau redistribuitor autorizat, în sensul prevăzut la pct. 15 alin. (1).
 
