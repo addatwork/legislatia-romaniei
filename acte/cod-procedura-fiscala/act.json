@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-fiscala",
   "titlu": "Codul de procedură fiscală (Legea nr. 207/2015)",
-  "in_vigoare_din": "2021-09-30",
+  "in_vigoare_din": "2021-10-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 547 din 23 iulie 2015",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 107/2021",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 935 din 30 septembrie 2021",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/246769"
+    "titlu": "Ordonanța Guvernului nr. 11/2021",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 832 din 31 august 2021",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/245928"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/245569",
-  "articole": 396,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/247074",
+  "articole": 410,
   "anexe": 4,
   "cuprins": [
     {
@@ -227,6 +227,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Procedura de acordare a eșalonării la plată de către organul fiscal central"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV^1",
+      "denumire": "Eșalonare la plată, în formă simplificată, pentru obligațiile fiscale administrate de organul fiscal central"
     },
     {
       "nivel": 1,
