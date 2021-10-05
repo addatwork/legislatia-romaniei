@@ -26,13 +26,13 @@ e) centre respiro/centre de criză.
 
 (5) Admiterea unei persoane cu handicap într-un centru rezidențial, cu excepția celor prevăzute la alin. (3) lit. e), se face în cazul în care acesteia nu i se pot asigura servicii la domiciliu sau în comunitate.
 
-(6) Centrele de zi și centrele rezidențiale publice pentru persoane adulte cu handicap se înființează ca structuri cu sau fără personalitate juridică, cu avizul Autorității Naționale pentru Persoanele cu Dizabilități, astfel:
+(6) Centrele de zi și centrele rezidențiale publice pentru persoane adulte cu handicap se înființează ca structuri cu sau fără personalitate juridică, astfel:
 
 a) în subordinea consiliilor județene, respectiv locale ale sectoarelor municipiului București, în structura direcțiilor generale de asistență socială și protecția copilului;
 
 b) în subordinea autorității administrației publice locale la nivel de municipiu, oraș sau comună, în structura serviciului public de asistență socială, cu excepția celor de la alin. (3) lit. b)-d).
 
-(7) Centrele de zi și centrele rezidențiale private pentru persoanele adulte cu handicap se înființează ca structuri cu sau fără personalitate juridică, cu avizul Autorității Naționale pentru Persoanele cu Dizabilități.
+(7) Centrele de zi și centrele rezidențiale private pentru persoanele adulte cu handicap se înființează ca structuri cu sau fără personalitate juridică.
 
 (8) Centrele de zi și centrele rezidențiale publice și private pentru persoane adulte cu handicap funcționează cu respectarea standardelor specifice de calitate.
 
