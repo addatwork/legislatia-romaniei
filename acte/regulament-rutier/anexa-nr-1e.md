@@ -8,56 +8,40 @@ cale: []
 
 ROMÂNIA
 
-MINISTERUL ADMINISTRAȚIEI ȘI INTERNELOR
+MINISTERUL AFACERILOR INTERNE
 
-........................................
+Localitatea …………………………… ziua /_/_/ luna /_/_/ anul /_/_/_/_/ora /_/_/
 
-........................................
-
-APROB
-
-Șeful Serviciului Poliției Rutiere
-
-...................................
-
-Localitatea .........................
-
-ziua /_/_/ luna /_/_/ anul /_/_/_/_/ ora /_/_/
-
-Art. din Ordonanța de urgenta a Guvernului nr. 195/2002, republicată
-
-Locul constatării ...............................
-
-Propun suspendarea exercitării dreptului de a conduce autovehicule/tramvaie pentru o perioadă de ......... zile
+Locul constatării …………………….
 
 RAPORT DE REȚINERE
 
-Azi, data de mai sus, am depistat pe ............., având domiciliul/reședința/sediul în localitatea ........., str.
+Astăzi, data de mai sus, am depistat pe .........., având domiciliul/reședința în localitatea .........., str. ......... nr. ...., bl. ......, sc. ....., ap. ..........., sectorul/județul .................., care la data de /_/_/ /_/_/ /_/_/_/_/, conducând vehiculul cu numărul de înmatriculare/înregistrare /_/_/_/_/_/_/_/, a săvârșit fapta prevăzută de:
 
-nr. ..., bl. ..., sc. ..., ap. ...., sectorul/județul ..........., care la data de /_/_/_/_/_/_/_/_/, conducand autovehiculul cu numărul de înmatriculare/înregistrare /_/_/_/_/_/_/_/, nu a respectat dispozițiile art. ..... din Ordonanța de urgenta a Guvernului nr. 195/2002, republicată, prin aceea ca:
+– art. ………… din Ordonanța de urgență a Guvernului nr. 195/2002, republicată, cu modificările și completările ulterioare, conform Procesului-verbal seria …. nr. …………;
 
-...............................................................
-
-...............................................................
-
-...............................................................
+– art. ........... din Codul penal, conform Dosarului penal nr. ........, prin aceea că: ...................... ......................................................................................... .........................................................................................
 
 Pentru care am stabilit:
 
-a) /__/ AVERTISMENT/ /__/ AMENDA în suma de ........... lei;
+a) /_/ AVERTISMENT//_/ AMENDĂ în sumă de ………… lei;
 
-b) /__/ PUNCTE-AMENDA, în suma de .............. lei;
+b) /_/ PUNCTE-AMENDĂ, în sumă de …………….. lei;
 
-c) /__/ PUNCTE DE PENALIZARE;
+c) /_/ PUNCTE DE PENALIZARE;
 
-d) CONFISCAREA: ..................;
+d) SUSPENDAREA exercitării dreptului de a conduce pentru o perioadă de: ……………;
 
-e) IMOBILIZAREA VEHICULULUI (marca) ...... nr. de inmatric./inreg. ....... cf. art.
+e) CONFISCAREA: ……………………………...................................................................................................…………….;
 
-din .......;
+f) IMOBILIZAREA VEHICULULUI (marca) …….....................................….. nr. de înmatriculare/înregistrare …........…….. conform art. ……… din …………….;
 
-f) REȚINEREA /__/ permisului de conducere/ /__/ certificatului de înmatriculare (înregistrare)/ /__/ plăcuțelor cu numărul de înmatriculare (înregistrare)/ /__/ atestatului profesional.
+g) REȚINEREA /_/ permisului de conducere//_/ certificatului de înmatriculare (înregistrare)//_/ plăcuțelor cu numărul de înmatriculare (înregistrare)//_/ dovezii înlocuitoare a ……………………............................................................………………………, în temeiul art. 111 alin. (…) lit. …) / art. 112 alin. (…) lit. …) din Ordonanța de urgență a Guvernului nr. 195/2002, republicată, cu modificările și completările ulterioare.
 
-Sancțiuni aplicate prin Procesul-verbal de constatare a contravenției seria .... nr. .....
+Nu s-a dispus măsura tehnico-administrativă a reținerii, întrucât ............................... ..............................................................................
 
-Agent constatator .......(grad profesional, nume și prenume)........
+Agent constatator,
+
+………....................……………….
+
+(grad profesional, numele și prenumele)

@@ -12,4 +12,4 @@ cale: ["Capitolul IV", "Secțiunea a 4-a"]
 
 (3) Marcajul transversal constând din linii paralele cu axul drumului indică locul pe unde pietonii trebuie să traverseze drumul. Aceste linii au lățimea mai mare decât a oricăror alte marcaje.
 
-(4) Marcajul transversal constând din linii discontinue paralele, aplicate perpendicular sau oblic față de axul drumului, indică locul destinat traversării părții carosabile de către bicicliști.
+(4) Marcajul transversal constând din linii discontinue paralele, aplicate perpendicular sau oblic față de axul drumului, indică locul destinat traversării părții carosabile de către conducători de biciclete sau trotinete electrice.

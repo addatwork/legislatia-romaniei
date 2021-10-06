@@ -36,7 +36,7 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (2^3) Copiii cu vârsta de peste 3 ani, având o înălțime de până la 150 cm, pot fi transportați în autovehicule care nu sunt echipate cu sisteme de siguranță doar dacă ocupă, pe timpul transportului, orice alt loc decât cel de pe scaunele din față.
 
-(3) Se interzice conducătorilor de autovehicule, precum și persoanelor care ocupă scaunul din față să țină în brațe animale în timpul deplasării pe drumurile publice.
+(3) Se interzice conducătorilor de autovehicule, tractoare agricole sau forestiere, precum și persoanelor care ocupă scaunul din față să țină în brațe animale în timpul deplasării pe drumurile publice.
 
 (4) Se exceptează de la obligația de a purta centura de siguranță:
 

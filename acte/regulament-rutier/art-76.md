@@ -24,7 +24,7 @@ c) transversale, care pot fi:
 
 3. de traversare pentru pietoni;
 
-4. de traversare pentru bicicliști;
+4. de traversare pentru conducători de biciclete sau trotinete electrice;
 
 d) diverse, care pot fi:
 

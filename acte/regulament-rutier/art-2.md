@@ -18,7 +18,7 @@ cale: ["Capitolul I"]
 
 5. reținerea permisului de conducere, a certificatului de înmatriculare sau de înregistrare ori a dovezii înlocuitoare a acestora - măsura tehnico-administrativă dispusă de poliția rutieră constând în ridicarea documentului din posesia unei persoane și păstrarea lui la sediul poliției rutiere până la soluționarea cauzei care a determinat aplicarea acestei măsuri;
 
-6. retragerea permisului de conducere - măsura tehnico-administrativă dispusă de poliția rutieră în baza unui certificat medico-legal prin care titularul a fost declarat inapt medical, constând în reținerea documentului și interzicerea dreptului de a conduce autovehicule sau tramvaie;
+6. retragerea permisului de conducere - măsura tehnico-administrativă dispusă de poliția rutieră în baza unui certificat medico-legal prin care titularul a fost declarat inapt medical, constând în reținerea documentului și interzicerea dreptului de a conduce autovehicule, tractoare agricole sau forestiere ori tramvaie;
 
 7. retragerea certificatului de înmatriculare - măsura tehnico-administrativă dispusă de poliția rutieră constând în reținerea documentului și interzicerea dreptului de a pune în mișcare pe drumurile publice vehiculul respectiv;
 

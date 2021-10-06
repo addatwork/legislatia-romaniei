@@ -20,7 +20,7 @@ b) să elibereze foaie de parcurs sau ordin de serviciu pentru vehiculele care s
 
 c) să nu permită conducerea vehiculului de către persoane care nu poseda permis de conducere corespunzător sau atestat profesional;
 
-d) să nu permită conducătorilor de vehicule să plece în cursa sub influența băuturilor alcoolice, a substanțelor ori produselor stupefiante sau a medicamentelor cu efecte similare acestora ori într-o stare accentuată de oboseala;
+d) să nu permită conducătorilor de vehicule să plece în cursa sub influența băuturilor alcoolice, a substanțelor psihoactive ori într-o stare accentuată de oboseala;
 
 e) să țină seama de observațiile făcute de polițiști sau de conducătorii de vehicule în foaia de parcurs;
 

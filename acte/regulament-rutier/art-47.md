@@ -12,7 +12,7 @@ cale: ["Capitolul IV", "Secțiunea 1", "§1"]
 
 a) cu un corp de iluminat, cu lumina intermitentă de avertizare;
 
-b) cu două corpuri de iluminat, pentru pietoni și bicicliști;
+b) cu două corpuri de iluminat, pentru pietoni și conducători de biciclete sau trotinete electrice;
 
 c) cu trei corpuri de iluminat, pentru vehicule;
 

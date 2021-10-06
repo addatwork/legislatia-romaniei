@@ -1,16 +1,16 @@
 {
   "cod": "regulament-rutier",
   "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
-  "in_vigoare_din": "2020-05-28",
+  "in_vigoare_din": "2021-10-06",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 424/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 451 din 28 mai 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/226160"
+    "titlu": "Hotărârea Guvernului nr. 1.075/2021",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 954 din 6 octombrie 2021",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/247203"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/225788",
-  "articole": 231,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/246914",
+  "articole": 233,
   "anexe": 6,
   "cuprins": [
     {
@@ -31,12 +31,12 @@
     {
       "nivel": 2,
       "eticheta": "§1",
-      "denumire": "Condițiile minime de iluminare, semnalizare luminoasa și avertizare sonora pe care trebuie să le îndeplinească autovehiculele, tramvaiele, remorcile, tractoarele folosite în exploatări agricole și forestiere și vehiculele pentru efectuarea de servicii sau lucrări"
+      "denumire": "Condițiile minime de iluminare, semnalizare luminoasă și avertizare sonoră pe care trebuie să le îndeplinească autovehiculele, tramvaiele, remorcile, tractoarele agricole sau forestiere"
     },
     {
       "nivel": 2,
       "eticheta": "§2",
-      "denumire": "Condițiile tehnice minime pe care trebuie să le îndeplinească bicicletele, mopedele, vehiculele cu tracțiune animala și cele trase sau impinse cu mana"
+      "denumire": "Condițiile tehnice minime pe care trebuie să le îndeplinească bicicletele, trotinetele electrice, mopedele, vehiculele cu tracțiune animală și cele trase sau împinse cu mâna"
     },
     {
       "nivel": 1,
@@ -51,7 +51,7 @@
     {
       "nivel": 2,
       "eticheta": "§2",
-      "denumire": "Numerele de înmatriculare sau de înregistrare, cele provizorii și de probe ale autovehiculelor sau tramvaielor"
+      "denumire": "Numerele de înmatriculare sau de înregistrare, cele provizorii și de probe ale autovehiculelor, tractoarelor agricole sau forestiere ori tramvaielor"
     },
     {
       "nivel": 1,
@@ -181,7 +181,7 @@
     {
       "nivel": 2,
       "eticheta": "§9",
-      "denumire": "Alte obligații și interdicții pentru conducătorii de autovehicule și tramvaie"
+      "denumire": "Alte obligații și interdicții pentru conducătorii de autovehicule, tractoare agricole sau forestiere și tramvaie"
     },
     {
       "nivel": 2,
@@ -206,7 +206,7 @@
     {
       "nivel": 2,
       "eticheta": "§1",
-      "denumire": "Circulația bicicletelor"
+      "denumire": "Circulația bicicletelor și a trotinetelor electrice"
     },
     {
       "nivel": 2,
@@ -291,7 +291,7 @@
     {
       "nivel": 2,
       "eticheta": "§2",
-      "denumire": "Suspendarea exercitării dreptului de a conduce autovehicule sau tramvaie"
+      "denumire": "Suspendarea exercitării dreptului de a conduce autovehicule, tractoare agricole sau forestiere ori tramvaie"
     },
     {
       "nivel": 2,

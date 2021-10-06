@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea 1", "§2"]
 
 # Articolul 14
 
-În circulația pe drumurile publice bicicletă trebuie să fie:
+În circulația pe drumurile publice bicicleta sau trotineta electrică, după caz, trebuie să fie:
 
 a) prevăzută cu dispozitiv de frânare eficace;
 

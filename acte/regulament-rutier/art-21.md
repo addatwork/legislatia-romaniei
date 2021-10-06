@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a", "§1"]
 
 # Articolul 21
 
-(1) Autovehiculul, tramvaiul sau remorca ce nu pot fi identificate din cauza lipsei, alterării ori distrugerii elementelor de identificare poansonate sau ștanțate de constructor, precum și autovehiculul ori remorca asamblate din piese ce nu pot fi identificate sau pentru care nu se poate stabili identitatea unuia sau mai multor deținători ori proprietari succesivi nu pot fi omologate în vederea admiterii în circulația pe drumurile publice. Se exceptează autovehiculul și remorca pentru care poliția poate stabili proveniența legală a acestora.
+(1) Autovehiculul, tractorul agricol sau forestier, tramvaiul ori remorca ce nu pot fi identificate din cauza lipsei, alterării ori distrugerii elementelor de identificare poansonate sau ștanțate de constructor, precum și autovehiculul ori remorca asamblate din piese ce nu pot fi identificate sau pentru care nu se poate stabili identitatea unuia sau mai multor deținători ori proprietari succesivi nu pot fi omologate în vederea admiterii în circulația pe drumurile publice. Se exceptează autovehiculul și remorca pentru care poliția poate stabili proveniența legală a acestora.
 
 (2) Autovehiculele și remorcile reclamate ca fiind furate în România sau în străinătate și date în urmărire de Inspectoratul General al Poliției Române nu se înmatriculează.
 
