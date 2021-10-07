@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 5
+
+Facturarea electronică în domeniul achizițiilor publice se aplică în cazul existenței unei relații B2G, definită conform art. 2 alin. (1) lit. m), în situația în care operatorii economici optează pentru utilizarea sistemului național privind factura electronică RO e-Factura.

@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 5-a"]
+---
+
+# Articolul 13
+
+Operatorii economici nerezidenți pot opta pentru utilizarea sistemului național privind factura electronică RO e-Factura în relația comercială B2B sau în relația B2G, potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală emis în termen de 15 zile de la data publicării prezentei ordonanțe de urgență în Monitorul Oficial al României, Partea I.

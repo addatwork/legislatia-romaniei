@@ -1,0 +1,9 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 20
+
+La data intrării în vigoare a prezentei ordonanțe de urgență, Legea nr. 199/2020 privind facturarea electronică în domeniul achizițiilor publice, publicată în Monitorul Oficial al României, Partea I, nr. 825 din 9 septembrie 2020, se abrogă.

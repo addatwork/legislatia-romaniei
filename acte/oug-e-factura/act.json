@@ -1,0 +1,47 @@
+{
+  "cod": "oug-e-factura",
+  "titlu": "Sistemul RO e-Factura (OUG nr. 120/2021)",
+  "in_vigoare_din": "2021-10-07",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 960 din 7 octombrie 2021",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/247243",
+  "articole": 20,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Administrarea, funcționarea și implementarea sistemului național privind factura electronică RO e-Factura și factura electronică în România"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Sistemul național privind factura electronică RO e-Factura și factura electronică în România"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Facturarea electronică în domeniul achizițiilor publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Facturarea electronică în relația B2B"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dispoziții finale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Completarea și abrogarea unor acte normative"
+    }
+  ]
+}
