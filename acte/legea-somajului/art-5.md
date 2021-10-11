@@ -42,6 +42,8 @@ e) a executat una sau mai multe pedepse privative de libertate;
 
 f) este victimă a traficului de persoane.
 
+g) se află în executarea unei pedepse, a unei măsuri educative sau a altor măsuri neprivative de libertate dispuse de organele judiciare.
+
 IV^4. tânăr NEET - persoana cu vârsta cuprinsă între 16 ani și până la împlinirea vârstei de 30 de ani, care nu are loc de muncă, nu urmează o formă de învățământ și nu participă la activități de formare profesională;
 
 V. stagiu de cotizare - perioada de timp pentru care persoana a fost asigurată obligatoriu în sistemul asigurărilor pentru șomaj, precum și perioada de timp pentru care persoana a fost asigurată facultativ prin încheierea unui contract de asigurare pentru șomaj și prin plata în temeiul acestui contract de asigurare a contribuției la bugetul asigurărilor pentru șomaj;

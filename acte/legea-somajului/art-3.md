@@ -25,3 +25,5 @@ g) îmbunătățirea structurii ocupării pe ramuri economice și zone geografic
 h) creșterea mobilității forței de muncă în condițiile schimbărilor structurale care se produc în economia națională;
 
 i) protecția persoanelor în cadrul sistemului asigurărilor pentru șomaj.
+
+j) sprijinirea ocupării persoanelor care au executat o pedeapsă privativă de libertate sau care au fost condamnate la executarea unei pedepse, a unei măsuri educative ori a altor măsuri neprivative de libertate dispuse de organele judiciare.
