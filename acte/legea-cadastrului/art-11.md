@@ -22,7 +22,7 @@ e) identificarea amplasamentelor imobilelor în cadrul sectoarelor cadastrale;
 
 f) identificarea titularilor drepturilor reale și a posesorilor, precum și preluarea, în cazul în care înscrisul nu există în arhiva oficiului teritorial sau a autorității administrației publice locale ori a emitentului acestora, de către persoana autorizată care efectuează lucrările de înregistrare sistematică, a actelor în original sau în copie legalizată;
 
-g) sesizarea camerei notarilor publici de către oficiul teritorial, în cazul succesiunilor nedezbătute, în vederea repartizării cauzei succesorale notarului public competent;
+g) sesizarea camerei notarilor publici de către primărie, în cazul succesiunilor nedezbătute, în vederea repartizării cauzei succesorale notarului public competent;
 
 h) actualizarea informațiilor culese din teren cu cele din înregistrarea sporadică și întocmirea documentelor tehnice cadastrale;
 

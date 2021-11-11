@@ -10,6 +10,8 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Numărul registratorilor pentru fiecare oficiu teritorial se stabilește prin ordin al directorului general al Agenției Naționale.
 
+(2^1) La soluționarea cererilor de înscriere, recepție sau avizare depuse online prin intermediul sistemului informatic, competența personalului de specialitate este la nivel de oficiu de cadastru și publicitate imobiliară.
+
 (3) În cadrul oficiilor teritoriale, activitatea de publicitate imobiliară este în responsabilitatea unui registrator-șef, iar în cadrul birourilor teritoriale, în responsabilitatea unui registrator coordonator, numiți prin ordin al directorului general al Agenției Naționale, în urma unui concurs.
 
 (4) Poate fi numită registrator persoana care îndeplinește în mod cumulativ următoarele condiții:

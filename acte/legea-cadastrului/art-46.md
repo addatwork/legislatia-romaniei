@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 46
 
-(1) Agenția Națională este împuternicită să controleze activitatea tuturor persoanelor fizice și juridice autorizate în condițiile prezentei legi, care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei, cu excepția instituțiilor din domeniul apărării, ordinii publice și al securității naționale, care exercită acest atribut prin structurile proprii.
+(1) Agenția Națională, precum și instituțiile subordonate, în funcție de competența lor, sunt împuternicite să controleze activitatea tuturor persoanelor fizice și juridice autorizate în condițiile prezentei legi, care desfășoară activități pe teritoriul României în domeniile cadastrului, geodeziei și cartografiei, cu excepția instituțiilor din domeniul apărării, ordinii publice și al securității naționale, care exercită acest atribut prin structurile proprii.
 
 (2) Constituie contravenții următoarele fapte:
 

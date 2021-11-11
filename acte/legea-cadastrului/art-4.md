@@ -14,7 +14,9 @@ b) controlează executarea lucrărilor de cartografie, topografie, geodezie, fot
 
 c) elaborează regulamente și norme, promovează tehnici, procedee și metodologii de specialitate compatibile cu cele ale Uniunii Europene, conform progreselor științifice și tehnice în domeniul cadastrului, geodeziei, cartografiei și publicității imobiliare;
 
-d) autorizează persoanele fizice și juridice care pot executa lucrări de specialitate din domeniile cadastrului, geodeziei și cartografiei, pe teritoriul României, în condițiile legii, prin ordin cu caracter normativ al directorul general al Agenției Naționale;
+d) aprobă, prin ordin cu caracter normativ al directorului general al Agenției Naționale, regulamentul privind autorizarea și recunoașterea autorizării persoanelor fizice și juridice, de către Agenția Națională și instituțiile subordonate, în vederea executării lucrărilor de specialitate în domeniul cadastrului, geodeziei și cartografiei pe teritoriul României;
+
+d^1) aprobă, prin ordin cu caracter normativ al directorului general al Agenției Naționale, codul deontologic al persoanelor fizice și juridice autorizate, precum și componența și atribuțiile comisiei de etică și disciplină a acestora. Din cadrul acestei comisii fac parte reprezentanți ai Agenției Naționale și ai asociațiilor profesionale din domeniu legal constituite.
 
 e) organizează și administrează fondul național de geodezie și cartografie, precum și baza de date a sistemului integrat de cadastru și carte funciară;
 

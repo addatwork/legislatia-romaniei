@@ -42,7 +42,19 @@ d) Abrogată.
 
 (7) Abrogat.
 
-(8) În cazul proprietății private, în lipsa actelor de proprietate asupra imobilelor neînscrise în cartea funciară sau înscrise în cartea funciară deschisă în baza Decretului-lege nr. 115/1938, în care nu s-au efectuat înscrieri în ultimii 30 de ani anteriori intrării în vigoare a Legii nr. 287/2009, republicată, cu modificările ulterioare, persoana interesată poate solicita notarea posesiei, în baza următoarelor documente:
+(8) În cadrul înregistrării sporadice, persoana interesată poate solicita notarea posesiei în cartea funciară în următoarele cazuri:
+
+a) pentru imobile neînscrise în cartea funciară, în lipsa actelor de proprietate asupra acestora;
+
+b) pentru imobilele înscrise în cărțile funciare din regiunile unde au fost aplicate prevederile Decretului-lege nr. 115/1938, în care nu s-au efectuat înscrieri în ultimii 30 de ani anteriori intrării în vigoare a Legii nr. 287/2009, republicată, cu modificările ulterioare;
+
+c) pentru imobilele cu privire la care s-au emis titluri de proprietate, situate în zonele foste cooperativizate și înscrise în cartea funciară la cerere sau ca urmare a finalizării lucrărilor de înregistrare sistematică;
+
+d) pentru imobilele situate în zonele necooperativizate cu privire la care a fost înscris provizoriu dreptul de proprietate al unității administrativ-teritoriale, ca urmare a finalizării lucrărilor de înregistrare sistematică, în condițiile art. 13 alin. (15);
+
+e) pentru imobile cu privire la care a fost înscris provizoriu dreptul de proprietate al unității administrativ-teritoriale, în cadrul procedurii de expropriere în condițiile art. 41^1.
+
+(8^1) Pentru cazurile prevăzute la alin. (8), notarea posesiei se efectuează în baza următoarelor documente:
 
 a) documentația cadastrală recepționată de oficiul de cadastru și publicitate imobiliară;
 

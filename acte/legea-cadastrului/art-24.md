@@ -22,16 +22,14 @@ c) hotărâri judecătorești.
 
 (5) Intabularea în cartea funciară a transmisiunii drepturilor reale imobiliare ce operează prin efectul fuziunii/divizării se efectuează pe baza unei documentații cuprinzând:
 
-a) hotărârea instanței de judecată referitoare la proiectul de fuziune/divizare a persoanei/persoanelor juridice supuse reorganizării;
+a) hotărârea instanței de judecată care se pronunță asupra legalității fuziunii/divizării;
 
-b) actul de înființare prin care se constituie persoana/ persoanele juridice nou-înființată/nou-înființate;
+b) dovada de înregistrare în registrul comerțului;
 
-c) actul de modificare a actului constitutiv al persoanei/ persoanelor juridice supuse reorganizării sau, după caz, contractul încheiat între persoanele juridice prin care se constată modificările privind capitalul social și/sau patrimoniul acesteia;
+c) certificatul de înmatriculare în registrul comerțului;
 
-d) hotărârea adunării generale a acționarilor/decizia asociatului unic privind modul de reorganizare a persoanei/persoanelor juridice;
+d) proiectul de fuziune/divizare încheiat în formă autentică.
 
-e) certificatul de înmatriculare emis de registrul comerțului pentru persoana/persoanele juridice nou-creată/nou-create.
-
-(6) Înscrisurile prevăzute la alin. (5) lit. b)-d) se încheie în formă autentică, iar în cuprinsul lor imobilele se identifică prin număr cadastral și de carte funciară, aceste înscrisuri fiind însoțite de dovada de înregistrare a mențiunii formei de reorganizare suportate de cea/cele existentă/existente.
+(6) Pentru autentificarea proiectului de fuziune/divizare, notarul public va solicita extras de carte funciară pentru autentificare.
 
 (7) Abrogat.

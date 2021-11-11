@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 14
 
-(1) Documentele tehnice realizate la nivelul întregii unități administrativ-teritoriale se afișează, prin grija oficiului teritorial, în condițiile art. 11 alin. (2) lit. k), pentru o perioadă de 60 de zile. Cererile de rectificare a documentelor tehnice ale cadastrului se formulează în termen de 60 de zile de la data afișării și sunt însoțite de documente doveditoare. Comisia de soluționare a cererilor de rectificare de la nivelul oficiului teritorial, numită prin decizie a directorului oficiului teritorial, soluționează cererile în perioada de afișare publică, dar nu mai târziu de 30 de zile de la finalizarea perioadei de afișare, conform unei proceduri stabilite prin regulament, aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale.
+(1) Documentele tehnice realizate la nivelul întregii unități administrativ-teritoriale sau, după caz, cele realizate la nivel de sectoare cadastrale se afișează, prin grija oficiului teritorial, în condițiile art. 11 alin. (2) lit. k), pentru o perioadă de 60 de zile. Cererile de rectificare a documentelor tehnice ale cadastrului se formulează în termen de 60 de zile de la data afișării și sunt însoțite de documente doveditoare. Comisia de soluționare a cererilor de rectificare, formată din reprezentanți desemnați de primar, reprezentanți mandatați ai executantului lucrării de înregistrare sistematică și reprezentanți desemnați de oficiul de cadastru și publicitate imobiliară, soluționează cererile în perioada de afișare publică, dar nu mai târziu de 90 de zile de la finalizarea perioadei de afișări, conform realității din teren și unei proceduri stabilite prin regulament, aprobat prin ordin cu caracter normativ al directorului general al Agenției Naționale.
 
 (2) În regiunile de transcripțiuni și inscripțiuni imobiliare, titularii sarcinilor înscrise în vechile registre de publicitate imobiliară vor solicita transcrierea acestora în cărțile funciare, în termen de 60 de zile de la afișare. Prin sarcini se înțelege ipotecile, privilegiile, somațiile, sechestrele, litigiile și orice acte juridice înscrise în vechile registre de publicitate imobiliară.
 
@@ -28,9 +28,9 @@ b) înscrise în evidențele de carte funciară, indiferent dacă situația cada
 
 (7) Înscrierile din cărțile funciare deschise ca urmare a finalizării înregistrării sistematice pot fi modificate din oficiu sau la cerere, fără plata unui tarif, până la data primei înscrieri subsecvente efectuate în condițiile alin. (8).
 
-(8) Efectul constitutiv de drepturi cu privire la un imobil ce a făcut obiectul înregistrării sistematice operează de la data efectuării primei înscrieri subsecvente ce are la bază acte juridice constitutive sau translative de drepturi reale încheiate ulterior deschiderii din oficiu a cărților funciare, pentru întreaga unitate administrativ-teritorială.
+(8) Efectul constitutiv de drepturi cu privire la un imobil operează de la data efectuării primei înscrieri subsecvente ce are la bază acte juridice constitutive sau translative de drepturi reale încheiate ulterior deschiderii din oficiu a cărților funciare, pentru întreaga unitate administrativ-teritorială.
 
-(9) În perioada de efectuare a înregistrării sistematice, precum și ulterior integrării documentelor tehnice în sistem, până la finalizarea soluționării cererilor de rectificare, în cuprinsul cărților funciare ale imobilelor situate în unitatea administrativ-teritorială respectivă se va menționa din oficiu faptul că acestea fac obiectul Programului național de cadastru și carte funciară.
+(9) Abrogat.
 
 (9^1) În situația în care, cu prilejul înregistrării sistematice nu se pot identifica codurile numerice personale, respectiv codurile unice de înregistrare ale anumitor titulari de drepturi asupra imobilelor, documentele tehnice se recepționează, iar în partea a II-a a cărții funciare se vor efectua mențiuni cu privire la lipsa codului numeric personal, respectiv lipsa codului unic de înregistrare.
 
@@ -43,3 +43,5 @@ b) înscrise în evidențele de carte funciară, indiferent dacă situația cada
 (10) Descrierea imobilelor din documentele tehnice ale cadastrului constituie o modalitate de punere în concordanță a situației tehnice a imobilului cu situația juridică cuprinsă în actele juridice. În caz de discrepanță, prevalează situația tehnică identificată în urma măsurătorilor efectuate. De la data înființării din oficiu a cărților funciare orice evidențe cadastrale și de publicitate imobiliară anterioare realizării înregistrării sistematice își pierd valabilitatea.
 
 (11) Răspunderea pentru corectitudinea întocmirii documentelor tehnice ale cadastrului și pentru corespondența acestora cu realitatea din teren, precum și pentru identificarea limitelor imobilelor în concordanță cu actele juridice puse la dispoziție de deținători revine persoanei autorizate să execute lucrări de specialitate.
+
+(12) În cazul deschiderii din oficiu a noilor cărți funciare, înscrierile active din vechile cărți funciare se transcriu cu aceleași efecte juridice și sub același rang avute anterior.

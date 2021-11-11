@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 # Articolul 3
 
-(1) Agenția Națională de Cadastru și Publicitate Imobiliară, denumită în continuare Agenția Națională, se organizează ca instituție publică cu personalitate juridică, în subordinea Guvernului și în coordonarea Ministerul Dezvoltării Regionale și Administrației Publice.
+(1) Agenția Națională de Cadastru și Publicitate Imobiliară, denumită în continuare Agenția Națională, se organizează ca instituție publică cu personalitate juridică, în subordinea Ministerului Dezvoltării, Lucrărilor Publice și Administrației, personalul acesteia, precum și cel al instituțiilor subordonate fiind încadrat cu contract individual de muncă.
 
 (2) La nivelul fiecărui județ și în municipiul București funcționează oficiile de cadastru și publicitate imobiliară, denumite în continuare oficii teritoriale, ca instituții cu personalitate juridică în subordinea Agenției Naționale, conduse de directori, care au calitatea de ordonatori terțiari de credite.
 
@@ -24,13 +24,13 @@ cale: ["Titlul I", "Capitolul I"]
 
 (5) În aplicarea prevederilor alin. (4), Agenția Națională stabilește întâlniri periodice de lucru cu colaboratorii, în vederea identificării modalității de îmbunătățire a serviciilor prestate de instituție.
 
-(6) În îndeplinirea obligațiilor ce le revin, autoritățile publice centrale și locale, instituțiile publice, instanțele judecătorești, notarii publici, experții judiciari, persoanele autorizate să realizeze lucrări de cadastru, geodezie, cartografie și fotogrammetrie, precum și executorii judecătorești au acces gratuit, direct, permanent, personal sau prin reprezentant, la platforma și serviciile on-line ale sistemului integrat de cadastru și carte funciară, în condițiile reglementate prin ordin al directorului general al Agenției Naționale.
+(6) Pentru îndeplinirea obligațiilor sale, Agenția Națională acordă gratuit acces online la seturile de date administrate de aceasta și instituțiile sale subordonate, în funcție de disponibilitatea datelor în format electronic, notarilor publici, avocaților, executorilor judecătorești, persoanelor fizice și juridice autorizate să efectueze lucrări de cadastru, geodezie, cartografie, experților judiciari, instituțiilor și autorităților publice, precum și altor entități care îndeplinesc un serviciu public, în scopul îndeplinirii atribuțiilor acestora, în condițiile stabilite prin ordin al directorului general al Agenției Naționale.
 
-(6^1) Prin ordinul directorului general al Agenției Naționale prevăzut la alin. (6) se acordă și se revocă dreptul de acces pentru orice alte persoane și entități, se stabilesc seturile de date, tariful pe unitatea de timp, modul și termenul de plată. Dreptul de acces poate fi revocat individual în condițiile prevăzute de normele tehnice, fără un aviz prealabil, și expiră odată cu sfârșitul perioadei pentru care a fost achitat tariful.
+(6^1) Prin ordin al directorului general al Agenției Naționale dreptul de acces se poate revoca, fără un aviz prealabil, pentru nerespectarea condițiilor în baza cărora a fost acordat accesul la seturile de date.
 
-(6^2) Accesul on-line pentru entitățile care au atribuții specifice, prevăzute la alin. (6), este permis în vederea consultării cărții funciare, planului cadastral, obținerii pe cale electronică a datelor cadastrale necesare întocmirii și transmiterii, inclusiv pe cale electronică, a actelor și documentațiilor cadastrale instrumentate, în vederea înscrierii acestora în cartea funciară, precum și în alte situații reglementate prin ordinul prevăzut la alin. (6).
+(6^2) Seturile de date disponibile, forma acestora, modalitatea de accesare și ghidurile de utilizare se publică și se actualizează permanent pe pagina web a Agenției Naționale și se pot comunica utilizatorilor, după caz, prin alte mijloace de comunicare.
 
-(6^3) Agenția Națională va asigura până la data de 31 decembrie 2017 punerea în aplicare a acestor dispoziții.
+(6^3) Ordinul prevăzut la alin. (6) se publică în Monitorul Oficial al României, Partea I, și pe pagina de internet a Agenției Naționale.
 
 (6^4) Procedura comunicării actelor către birourile teritoriale se va stabili prin protocoale de colaborare aprobate prin hotărâre a Consiliului Uniunii Naționale a Notarilor Publici din România, respectiv prin hotărâre a Consiliului Uniunii Naționale a Executorilor Judecătorești, și prin ordin cu caracter normativ al directorului general al Agenției Naționale, protocoale care se vor publica în Monitorul Oficial al României, Partea I.
 

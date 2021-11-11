@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul II"]
 
 # Articolul 47
 
-(1) Constatarea contravențiilor și aplicarea sancțiunilor se realizează de către Agenția Națională, prin împuterniciții săi.
+(1) Constatarea contravențiilor și aplicarea sancțiunilor se realizează de către Agenția Națională și, după caz, de către instituțiile subordonate, prin împuterniciții lor.
 
 (2) Constatarea contravențiilor prevăzute de prezenta lege, săvârșite de către personalul propriu din cadrul instituțiilor din domeniul apărării, ordinii publice și al securității naționale, și aplicarea sancțiunilor se realizează de către împuterniciții acestor instituții.
 
