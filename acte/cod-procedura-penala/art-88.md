@@ -21,3 +21,5 @@ d) o altă parte sau un alt subiect procesual.
 (3) Avocatul ales sau desemnat din oficiu este obligat să asigure asistența juridică a părților ori a subiecților procesuali principali.
 
 (4) Părțile sau subiecții procesuali principali cu interese contrare nu pot fi asistați sau reprezentați de același avocat.
+
+> Alin. (2) lit. b) este constituțional numai în măsura în care nu se referă la persoanele care s-au prevalat de dreptul de a refuza să dea declarații ca martor, în temeiul art. 117 alin. (1) lit. a) și b): Decizia Curții Constituționale nr. 637/2021 (Monitorul Oficial nr. 1155 din 6 decembrie 2021).
