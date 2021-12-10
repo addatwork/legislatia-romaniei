@@ -12,4 +12,4 @@ cale: ["Titlul I", "Capitolul II", "Secțiunea 1"]
 
 (3) Salarizarea, precum și drepturile și îndatoririle personalului vamal sunt cele prevăzute de lege pentru funcționarii publici și de Statutul personalului vamal.
 
-(4) Funcțiile generale și specifice utilizate în Agenția Națională de Administrare Fiscală, în direcțiile regionale vamale, în birourile și în punctele vamale se stabilesc prin lege.
+(4) Funcțiile generale și specifice utilizate în Autoritatea Vamală Română, în direcțiile regionale vamale, în birourile și în punctele vamale se stabilesc prin lege.

@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul III", "Secțiunea a 4-a"]
 
 # Articolul 38
 
-(1) Agenția Națională de Administrare Fiscală emite informații tarifare obligatorii sau informații obligatorii în materie de origine, la solicitarea scrisă a persoanei interesate, conform regulamentului vamal.
+(1) Autoritatea Vamală Română emite informații tarifare obligatorii sau informații obligatorii în materie de origine, la solicitarea scrisă a persoanei interesate, conform regulamentului vamal.
 
 (2) Informațiile prevăzute la alin. (1) obligă autoritatea vamală în fața solicitantului numai în privința clasificării tarifare a mărfurilor sau pentru determinarea originii mărfurilor. Informațiile obligă autoritatea vamală doar pentru mărfurile care sunt vămuite după data la care au fost furnizate informațiile.
 

@@ -10,6 +10,6 @@ cale: ["Titlul I", "Capitolul I"]
 
 (2) Introducerea sau scoaterea din țară a mărfurilor, a mijloacelor de transport și a oricăror alte bunuri este permisă numai prin punctele de trecere a frontierei de stat.
 
-(3) În punctele de trecere a frontierei de stat și pe teritoriul țării sunt organizate birouri vamale care funcționează potrivit legii.
+(3) În punctele de trecere a frontierei de stat și pe teritoriul țării sunt organizate birouri și puncte vamale care funcționează potrivit legii.
 
 (4) La trecerea frontierei de stat, mărfurile, mijloacele de transport și orice alte bunuri sunt supuse controlului vamal și aplicării reglementărilor vamale numai de autoritatea vamală.
