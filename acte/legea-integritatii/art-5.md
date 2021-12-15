@@ -8,15 +8,15 @@ cale: ["Partea I", "Titlul I", "Capitolul II"]
 
 (1) În cadrul entităților în care persoanele au obligația de a depune declarații de avere și declarații de interese, în conformitate cu prevederile legale, se desemnează persoane responsabile care asigură implementarea prevederilor legale privind declarațiile de avere și declarațiile de interese.
 
-(2) Declarațiile de avere și declarațiile de interese se depun după cum urmează:
+(2) Declarațiile de avere și declarațiile de interese se depun exclusiv prin intermediul e-DAI, după cum urmează:
 
-a) Președintele României, consilierii prezidențiali și consilierii de stat - la persoana desemnată de șeful Cancelariei Administrației Prezidențiale;
+a) Președintele României, consilierii prezidențiali și consilierii de stat - la persoana desemnată de șeful Secretariatului General al Administrației Prezidențiale;
 
 b) președinții Camerelor Parlamentului, deputații și senatorii - la persoana desemnată de secretarul general al Camerei din care aceștia fac parte;
 
 c) membrii din România în Parlamentul European și membrii în Comisia Europeană din partea României - la Autoritatea Electorală Permanentă;
 
-d) primul-ministru, membrii Guvernului, secretarii de stat, subsecretarii de stat și asimilații acestora, precum și consilierii de stat din aparatul de lucru al primului-ministru - la persoana desemnată de secretarul general al Guvernului;
+d) prim-ministrul, membrii Guvernului, secretarii de stat, subsecretarii de stat și asimilații acestora, precum și consilierii de stat din aparatul de lucru al prim-ministrului - la persoana desemnată de secretarul general al Guvernului;
 
 e) membrii Consiliului Superior al Magistraturii, judecătorii, procurorii, asistenții judiciari și magistrații-asistenți - la persoana desemnată de secretarul general al Consiliului Superior al Magistraturii;
 
