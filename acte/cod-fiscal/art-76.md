@@ -84,7 +84,7 @@ a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, 
 
 Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și/sau finanțate din buget, cu excepția indemnizațiilor de vacanță acordate potrivit legii.
 
-În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 150 lei:
+În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 300 lei:
 
 (i) cadouri oferite angajaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
 

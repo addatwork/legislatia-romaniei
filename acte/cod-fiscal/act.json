@@ -1,23 +1,16 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2021-12-12",
+  "in_vigoare_din": "2021-12-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 286/2021",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1168 din 9 decembrie 2021",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/249093"
-    },
-    {
-      "titlu": "Legea nr. 287/2021",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1168 din 9 decembrie 2021",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/249095"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/248162",
-  "articole": 567,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 130/2021",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1202 din 18 decembrie 2021",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/249349"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/248227",
+  "articole": 569,
   "anexe": 6,
   "cuprins": [
     {
@@ -243,12 +236,12 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 3-a",
-      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate în cazul persoanelor care realizează venituri din salarii sau asimilate salariilor, precum și în cazul persoanelor aflate sub protecția sau în custodia statului"
+      "denumire": "Baza de calcul al contribuției de asigurări sociale de sănătate datorate în cazul persoanelor care realizează venituri din salarii sau asimilate salariilor, venituri din pensii, precum și în cazul persoanelor aflate sub protecția sau în custodia statului"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
-      "denumire": "Stabilirea, plata și declararea contribuției de asigurări sociale de sănătate în cazul veniturilor din salarii și asimilate salariilor"
+      "denumire": "Stabilirea, plata și declararea contribuției de asigurări sociale de sănătate în cazul veniturilor din salarii și asimilate salariilor, precum și al veniturilor din pensii"
     },
     {
       "nivel": 2,
