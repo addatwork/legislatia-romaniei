@@ -82,15 +82,15 @@ A. Funcții publice de conducere
 
 14. inspector-șef adjunct;
 
-15. inspector general antifraudă;
+15. abrogat.
 
-16. inspector general adjunct antifraudă;
+16. abrogat.
 
-17. inspector-șef antifraudă (șef serviciu);
+17. abrogat.
 
-18. inspector-șef antifraudă (director);
+18. abrogat.
 
-19. inspector-șef antifraudă (șef birou);
+19. abrogat.
 
 20. inspector-șef regional;
 
@@ -156,7 +156,7 @@ B. Funcții publice de execuție
 
 19. inspector vamal;
 
-20. inspector antifraudă;
+20. abrogat.
 
 21. inspector în construcții;
 
@@ -166,7 +166,7 @@ B. Funcții publice de execuție
 
 24. manager public;
 
-25. specialist antifraudă;
+25. abrogat.
 
 26. ofițer de legătură la SELEC;
 
@@ -174,4 +174,4 @@ B. Funcții publice de execuție
 
 NOTĂ:
 
-Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile art. 384 alin. (1) din prezentul cod.
+Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile prevăzute la art. 384 alin. (1) și (2) din prezentul cod.
