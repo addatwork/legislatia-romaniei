@@ -12,7 +12,7 @@ a) rezerva legală este deductibilă în limita unei cote de 5% aplicate asupra 
 
 b) provizioanele pentru garanții de bună execuție acordate clienților. Provizioanele pentru garanții de bună execuție acordate clienților se deduc trimestrial/anual numai pentru bunurile livrate, lucrările executate și serviciile prestate în cursul trimestrului/anului respectiv pentru care se acordă garanție în perioadele următoare, la nivelul cotelor prevăzute în convențiile încheiate sau la nivelul procentelor de garantare prevăzut în tariful lucrărilor executate ori serviciilor prestate;
 
-c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 30% din valoarea acestora, altele decât cele prevăzute la lit. d), e), f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
+c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 50% din valoarea acestora, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
 
 1. sunt neîncasate într-o perioadă ce depășește 270 de zile de la data scadenței;
 
