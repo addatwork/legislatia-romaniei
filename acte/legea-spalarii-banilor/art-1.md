@@ -20,7 +20,7 @@ d) autorități administrative autonome și instituții cu rol de reglementare �
 
 (2) Unitatea de informații financiare a României este Oficiul Național de Prevenire și Combatere a Spălării Banilor, denumit în continuare Oficiul.
 
-(3) Oficiul este autoritatea care coordonează realizarea evaluării riscurilor de spălare a banilor și finanțare a terorismului la nivel național, evaluare care se realizează în cooperare cu autoritățile și instituțiile prevăzute la alin. (1), cu asigurarea protecției datelor cu caracter personal. Oficiul coordonează răspunsul național la riscurile evaluate, în cooperare cu autoritățile și instituțiile prevăzute la alin. (1), și informează, în acest sens Comisia Europeană, Autoritatea europeană de supraveghere și statele membre.
+(3) Oficiul este autoritatea care coordonează realizarea evaluării riscurilor de spălare a banilor și finanțare a terorismului la nivel național, evaluare care se realizează în cooperare cu autoritățile și instituțiile prevăzute la alin. (1), cu asigurarea protecției datelor cu caracter personal. Oficiul coordonează răspunsul național la riscurile evaluate, în cooperare cu autoritățile și instituțiile prevăzute la alin. (1), și informează în acest sens Comisia Europeană, Autoritatea Bancară Europeană și statele membre.
 
 (4) În scopul prevenirii și combaterii riscurilor de spălare a banilor și finanțare a terorismului, autoritățile și instituțiile prevăzute la alin. (1) lit. b)-d) realizează evaluări ale riscului de producere a acestor fenomene infracționale la nivel sectorial și, după caz, emit reglementări sau instrucțiuni cu privire la factorii de risc și măsurile de contracarare și diminuare.
 
@@ -58,6 +58,6 @@ f) numărul și tipul de acțiuni de supraveghere, numărul de încălcări iden
 
 (11) Oficiul transmite anual Comisiei Europene statisticile prevăzute la alin. (10).
 
-(12) Oficiul transmite Comisiei Europene, Autorității Europene de Supraveghere și statelor membre evaluarea de risc prevăzută la alin. (3).
+(12) Oficiul transmite Comisiei Europene, Autorității Bancare Europene și statelor membre evaluarea de risc menționată la alin. (3).
 
 (13) Oficiul poate furniza informații suplimentare relevante altor state membre care efectuează evaluarea riscului, dacă este cazul. Un rezumat al evaluării riscului și actualizări ale acesteia, care nu conțin informații clasificate, sunt puse la dispoziția publicului, prin postarea pe site-ul Oficiului.

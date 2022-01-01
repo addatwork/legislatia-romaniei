@@ -18,7 +18,7 @@ d) Oficiul, pentru toate entitățile raportoare care nu sunt supuse supravegher
 
 e) organismele de autoreglementare, pentru entitățile raportoare pe care le reprezintă și coordonează.
 
-(1^1) Lista autorităților și organismelor prevăzute la alin. (1), inclusiv datele de contact ale acestora, precum și orice modificări privind aceste informații, care vor servi drept punct de contact pentru autoritățile similare din celelalte state membre și, după caz, pentru Autoritatea Europeană de Supraveghere, se comunică de către Oficiu Comisiei Europene.
+(1^1) Lista autorităților și organismelor prevăzute la alin. (1), inclusiv datele de contact ale acestora, precum și orice modificări privind aceste informații, care vor servi drept punct de contact pentru autoritățile similare din celelalte state membre și, după caz, pentru Autoritatea Bancară Europeană, se comunică de către Oficiu Comisiei Europene.
 
 (2) Autoritățile și organismele competente prevăzute la alin. (1) lit. a), b), c) și e) vor informa de îndată Oficiul, după caz:
 
