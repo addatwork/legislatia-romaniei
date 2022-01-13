@@ -12,7 +12,7 @@ cale: ["Partea a II-a", "Titlul I", "Capitolul II", "Secțiunea a 2-a"]
 
 (2^1) În exercitarea atribuțiilor care îi revin, șeful Cancelariei Prim-Ministrului emite ordine și instrucțiuni, în condițiile legii.
 
-(3) Atribuțiile, organizarea și funcționarea Cancelariei Prim-Ministrului se stabilesc prin decizie a prim-ministrului.
+(3) Atribuțiile, organizarea și funcționarea, structura organizatorică și numărul maxim de posturi ale Cancelariei Prim-Ministrului se stabilesc prin hotărâre a Guvernului.
 
 (4) Personalul din cadrul Cancelariei Prim-Ministrului este format din personal contractual și funcționari publici.
 
