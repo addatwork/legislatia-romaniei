@@ -107,3 +107,5 @@ cale: ["Capitolul I"]
 39. zonă pietonală - perimetrul care cuprinde una sau mai multe străzi rezervate circulației pietonilor, unde accesul vehiculelor este supus unor reguli speciale de circulație, având intrările și ieșirile semnalizate în conformitate cu prevederile legale;
 
 40. zonă rezidențială - perimetrul dintr-o localitate unde se aplică reguli speciale de circulație, având intrările și ieșirile semnalizate în conformitate cu prevederile legale.
+
+41. conducere auto defensivă - pregătire specială a conducătorilor auto în vederea prevenirii accidentelor rutiere;
