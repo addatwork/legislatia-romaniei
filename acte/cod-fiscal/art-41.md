@@ -80,6 +80,8 @@ Nu intră sub incidența acestor prevederi contribuabilii care se dizolvă cu li
 
 (17) Persoanele juridice care, în cursul anului fiscal, se dizolvă fără lichidare au obligația să depună declarația anuală de impozit pe profit și să plătească impozitul până la închiderea perioadei impozabile.
 
+(17^1) Contribuabilii care aplică și prevederile art. 40^3 au obligația de a calcula, declara și plăti, trimestrial, impozitul pe profit stabilit potrivit art. 40^3, până la data de 25 a lunii următoare trimestrului pentru care se calculează impozitul. Plata acestui impozit se efectuează într-un cont de venituri distinct.
+
 (18) Impozitul reglementat de prezentul titlu reprezintă venit al bugetului de stat.
 
 (19) Prin excepție de la prevederile alin. (18), impozitul pe profit, dobânzile/majorările de întârziere și amenzile datorate de regiile autonome din subordinea consiliilor locale și a consiliilor județene, precum și cele datorate de societățile în care consiliile locale și/sau județene sunt acționari majoritari, care realizează proiecte cu asistență financiară din partea Uniunii Europene sau a altor organisme internaționale, în baza unor acorduri/contracte de împrumut ratificate, respectiv aprobate prin acte normative, sunt venituri ale bugetelor locale respective până la sfârșitul anului fiscal în care se încheie proiectul care face obiectul acordului/contractului de împrumut.

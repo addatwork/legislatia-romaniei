@@ -112,7 +112,7 @@ h) pierderile înregistrate la scoaterea din evidență a creanțelor, pentru pa
 
 6. au fost încheiate contracte de asigurare;
 
-i) cheltuielile de sponsorizare și/sau mecenat, cheltuielile privind bursele private, acordate potrivit legii; contribuabilii care efectuează sponsorizări și/sau acte de mecenat, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, ale Legii bibliotecilor nr. 334/2002, republicată, cu modificările și completările ulterioare, și a prevederilor art. 25 alin. (4) lit. c) din Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare, precum și cei care acordă burse private, potrivit legii, scad sumele aferente din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
+i) cheltuielile de sponsorizare și/sau mecenat, cheltuielile privind bursele private, acordate potrivit legii; contribuabilii care efectuează sponsorizări și/sau acte de mecenat, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, ale Legii bibliotecilor nr. 334/2002, republicată, cu modificările și completările ulterioare, și prevederilor art. 25 alin. (4) lit. c) din Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare, precum și cei care acordă burse private, potrivit legii, scad sumele aferente din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
 
 1. valoarea calculată prin aplicarea a 0,75% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
 
