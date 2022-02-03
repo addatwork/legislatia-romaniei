@@ -28,7 +28,7 @@ cale: ["Titlul III", "Capitolul IV"]
 
 (11) Soluția fiscală individuală anticipată și acordul de preț în avans sunt opozabile și obligatorii față de organul fiscal, numai dacă termenii și condițiile acestora au fost respectate de contribuabil/plătitor.
 
-(12) Termenul pentru soluționarea cererii de emitere a unui acord de preț în avans este de 12 luni în cazul unui acord unilateral, respectiv de 18 luni în cazul unui acord bilateral sau multilateral, după caz. Termenul pentru soluționarea cererii de emitere a soluției fiscale individuale anticipate este de până la 3 luni. Dispozițiile art. 77 sunt aplicabile în mod corespunzător.
+(12) Termenul pentru soluționarea cererii de emitere a unui acord de preț în avans este de 12 luni în cazul unui acord unilateral, respectiv de 18 luni în cazul unui acord bilateral sau multilateral, după caz. Termenul pentru soluționarea cererii de emitere a soluției fiscale individuale anticipate este de până la 6 luni. Dispozițiile art. 77 sunt aplicabile în mod corespunzător.
 
 (13) Contribuabilul/Plătitorul, titular al unui acord de preț în avans, are obligația de a depune anual, la organul fiscal emitent al acordului, un raport privind modul de realizare a termenilor și condițiilor acordului în anul de raportare. Raportul se depune până la termenul prevăzut de lege pentru depunerea situațiilor financiare anuale, respectiv a raportărilor contabile anuale.
 
@@ -54,6 +54,6 @@ b) de 10.000 euro, la cursul comunicat de Banca Națională a României în ziua
 
 (20) Soluția fiscală individuală anticipată și acordul de preț în avans nu mai sunt valabile dacă prevederile legale de drept material fiscal în baza cărora a fost luată decizia se modifică.
 
-(21) Soluția fiscală individuală anticipată și acordul de preț în avans, precum și respingerea cererii de emitere a soluției fiscale individuale anticipate și acordului de preț în avans se aprobă prin ordin al președintelui A.N.A.F.
+(21) Soluția fiscală individuală anticipată, precum și respingerea cererii de emitere a soluției fiscale individuale anticipate se aprobă prin ordin al ministrului finanțelor. Acordul de preț în avans, precum și respingerea cererii de emitere a acordului de preț în avans se aprobă prin ordin al președintelui A.N.A.F.
 
-(22) Prin ordin al președintelui A.N.A.F. se stabilește procedura privind emiterea soluției fiscale individuale anticipate sau a acordului de preț în avans, precum și conținutul cererii pentru emiterea soluției fiscale individuale anticipate sau a acordului de preț în avans și a cererii de modificare, extindere sau revizuire a acordului de preț în avans.
+(22) Prin ordin al ministrului finanțelor se stabilește procedura privind emiterea soluției fiscale individuale anticipate, precum și conținutul cererii pentru emiterea soluției fiscale individuale anticipate. Prin ordin al președintelui A.N.A.F. se stabilește procedura privind emiterea acordului de preț în avans, precum și conținutul cererii pentru emiterea acordului de preț în avans și a cererii de modificare, extindere sau revizuire a acordului de preț în avans.

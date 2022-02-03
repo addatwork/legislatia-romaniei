@@ -12,7 +12,9 @@ cale: ["Titlul I", "Capitolul II"]
 
 (3) Organul fiscal poate transmite informațiile pe care le deține:
 
-a) autorităților publice, în scopul îndeplinirii obligațiilor prevăzute de lege;
+a) autorităților și instituțiilor publice în scopul îndeplinirii obligațiilor prevăzute de lege;
+
+a^1) instituțiilor de interes public definite potrivit actelor normative de organizare și funcționare, care sunt învestite să îndeplinească un serviciu de interes public, în scopul îndeplinirii obligațiilor prevăzute de lege;
 
 b) autorităților fiscale ale altor țări, în condiții de reciprocitate, în baza unor instrumente juridice internaționale semnate de România și care cuprind prevederi privind cooperarea administrativă în domeniul fiscal și/sau recuperarea creanțelor fiscale;
 
@@ -30,7 +32,7 @@ a) contribuabilului/plătitorului însuși;
 
 b) succesorilor acestuia, precum și persoanelor cu vocație succesorală, calitate dovedită potrivit legii.
 
-(6) În scopul aplicării prevederilor alin. (3) lit. a) și c), autoritățile publice pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite.
+(6) În scopul aplicării prevederilor alin. (3) lit. a), a^1) și c), autoritățile publice, instituțiile publice, instituțiile de interes public și autoritățile judiciare pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației, ce se transmite prin sistemul informatic propriu al Ministerului Finanțelor/A.N.A.F., denumit PatrimVen.
 
 (6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic în conformitate cu art. 70^1.
 
