@@ -8,6 +8,8 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 5-a"]
 
 (1) Autoritățile publice, instituțiile publice sau de interes public sunt obligate să colaboreze în realizarea scopului prezentului cod.
 
+(1^1) Autoritățile publice, instituțiile publice sau de interes public sunt obligate să se înroleze în sistemul informatic PatrimVen, astfel cum acesta este definit la art. 70^1 alin. (2).
+
 (2) Nu constituie activitate de colaborare acțiunile întreprinse de autoritățile prevăzute la alin. (1), în conformitate cu atribuțiile ce le revin potrivit legii.
 
 (3) Organul fiscal care solicită colaborarea răspunde pentru legalitatea solicitării, iar autoritatea solicitată răspunde pentru datele furnizate.
