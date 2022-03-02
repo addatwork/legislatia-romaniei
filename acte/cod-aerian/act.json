@@ -1,10 +1,14 @@
 {
   "cod": "cod-aerian",
   "titlu": "Codul aerian (Legea nr. 21/2020)",
-  "in_vigoare_din": "2020-06-19",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2022-03-02",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 222 din 19 martie 2020",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 17/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 208 din 2 martie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/252331"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/223897",
   "articole": 136,
   "cuprins": [

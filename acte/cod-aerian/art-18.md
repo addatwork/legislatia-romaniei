@@ -14,7 +14,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 a) zborurile VFR;
 
-b) zborurile efectuate de aeronave de stat românești și zborurile militare efectuate de aeronave militare străine pentru cazurile în care există tratate bilaterale sau multilaterale în acest sens;
+b) zborurile efectuate de aeronave de stat românești și zborurile militare efectuate de aeronavele unui stat membru al NATO;
 
 c) zborurile efectuate exclusiv pentru transportul în misiune oficială al monarhilor aflați la conducere și al membrilor apropiați ai familiei acestora, al șefilor de stat, al președinților camerelor parlamentare, al șefilor de guvern și al miniștrilor; în toate aceste cazuri, scutirea trebuie justificată prin indicarea în planul de zbor a statutului sau a observației corespunzătoare;
 
@@ -28,9 +28,11 @@ g) zborurile efectuate de aeronave nominalizate prin Programul S.A.C., înmatric
 
 h) zborurile umanitare, autorizate în conformitate cu procedura prevăzută la art. 13 alin. (1).
 
+i) alte zboruri, conform tratatelor la care România este parte.
+
 (4) Sunt scutite de la plata tarifelor pentru servicii de navigație aeriană terminală următoarele categorii de zboruri:
 
-a) zborurile efectuate de aeronave de stat românești și zborurile militare efectuate de aeronave militare străine pentru cazurile în care există tratate bilaterale sau multilaterale în acest sens;
+a) zborurile efectuate de aeronave de stat românești și zborurile militare efectuate de aeronavele unui stat membru al NATO;
 
 b) zborurile efectuate exclusiv pentru transportul în misiune oficială al monarhilor aflați la conducere și al membrilor apropiați ai familiei acestora, al șefilor de stat, al președinților camerelor parlamentare, al șefilor de guvern și al miniștrilor; în toate aceste cazuri, scutirea trebuie justificată prin indicarea în planul de zbor a statutului sau a observației corespunzătoare;
 
@@ -47,6 +49,8 @@ g) zborurile efectuate de aeronave nominalizate prin Programul S.A.C., înmatric
 h) zborurile efectuate de aeronave cu o masă maximă la decolare autorizată mai mică de două tone;
 
 i) zborurile efectuate cu aeronavele care decolează și se întorc pe același aerodrom.
+
+j) alte zboruri, conform tratatelor la care România este parte.
 
 (5) Furnizorii de servicii civile de navigație aeriană de rută, respectiv furnizorii de servicii civile de navigație aeriană terminală cărora li se aplică o schemă comună de tarifare pentru serviciile de navigație aeriană, stabilită prin reglementări europene, primesc sub formă de rambursare contravaloarea serviciilor furnizate, aferente zborurilor scutite de la plata tarifelor conform alin. (3) și, respectiv, alin. (4).
 

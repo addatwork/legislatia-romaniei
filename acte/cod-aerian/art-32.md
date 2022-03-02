@@ -12,7 +12,7 @@ cale: ["Capitolul V"]
 
 a) aeronavele de stat românești;
 
-b) aeronavele militare străine, pentru care există acorduri bilaterale în acest sens, încheiate în conformitate cu prevederile legale în vigoare;
+b) aeronavele unui stat membru al NATO care execută zboruri militare, situație în care scutirea trebuie justificată prin indicarea statutului zborului în planul de zbor;
 
 c) aeronavele care execută zboruri speciale, numai în cazul demnitarilor aflați în misiuni oficiale;
 
@@ -31,6 +31,8 @@ i) aeronavele care aterizează pentru verificarea încărcăturii din dispoziți
 j) zborurile efectuate cu aeronave civile cu masa maximă autorizată la decolare mai mică de 2.000 kg pentru aerodromurile cu mai puțin de 300.000 de pasageri pe an;
 
 k) zborurile efectuate cu aeronavele care decolează și se întorc pe același aerodrom.
+
+l) alte categorii de aeronave, conform tratatelor la care România este parte.
 
 (3) Administratorul unui aerodrom civil deschis utilizării publice poate acorda, în mod transparent și nediscriminatoriu, scutiri de la plata tarifelor prevăzute la alin. (1) și altor categorii de aeronave, cu respectarea legislației în domeniul concurenței și ajutorului de stat.
 
