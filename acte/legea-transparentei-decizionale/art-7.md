@@ -38,4 +38,4 @@ d) în termen de 10 zile calendaristice de la încheierea dezbaterii publice se 
 
 (12) În toate cazurile în care se organizează dezbateri publice, acestea trebuie să se desfășoare în cel mult 10 zile calendaristice de la publicarea datei și locului unde urmează să fie organizate. Autoritatea publică în cauză trebuie să analizeze toate recomandările referitoare la proiectul de act normativ în discuție.
 
-(13) În cazul reglementării unei situații care, din cauza circumstanțelor sale excepționale, impune adoptarea de soluții imediate, în vederea evitării unei grave atingeri aduse interesului public, proiectele de acte normative se supun adoptării în procedura de urgență prevăzută de reglementările în vigoare.
+(13) Prin excepție de la prevederile alin. (2), în cazul reglementării unei situații urgente sau a uneia care, din cauza circumstanțelor sale excepționale, impune adoptarea de soluții imediate, în vederea evitării unei grave atingeri aduse interesului public, proiectele de acte normative se supun adoptării și anterior expirării termenului prevăzut de respectivul alineat.
