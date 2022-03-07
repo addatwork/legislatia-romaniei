@@ -24,6 +24,8 @@ g) promovează drepturile persoanelor cu handicap în toate activitățile pe ca
 
 (1^1) Pentru persoanele cu handicap a căror afecțiune a generat deficiențe funcționale și/sau structural-anatomice într-un stadiu ireversibil și care nu pot urma programe de recuperare, Comisia de evaluare va stabili un termen permanent de valabilitate a certificatului fără a fi necesară prezentarea acestora la reevaluările periodice.
 
+(1^2) Pentru persoanele cu handicap, pentru care comisia de evaluare a stabilit anterior încadrarea în gradul de handicap grav, cu excepția celor prevăzute la alin. (1^1), reevaluarea periodică se poate face la domiciliul persoanei, la cererea acesteia ori a reprezentantului său legal. Comisia de evaluare se deplasează la domiciliul persoanei după o prealabilă programare și informare a acesteia cu privire la data și ora efectuării evaluării periodice.
+
 (2) Comisia de evaluare îndeplinește orice alte atribuții prevăzute de lege.
 
 (3) Organizarea și metodologia de funcționare a comisiei de evaluare se reglementează prin hotărâre a Guvernului.
