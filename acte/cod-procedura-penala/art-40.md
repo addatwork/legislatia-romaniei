@@ -6,7 +6,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea 1"]
 
 # Articolul 40 - Competența Înaltei Curți de Casație și Justiție
 
-(1) Înalta Curte de Casație și Justiție judecă în primă instanță infracțiunile de înaltă trădare, infracțiunile săvârșite de senatori, deputați și membri din România în Parlamentul European, de membrii Guvernului, de judecătorii Curții Constituționale, de membrii Consiliului Superior al Magistraturii, de judecătorii Înaltei Curți de Casație și Justiție și de procurorii de la Parchetul de pe lângă Înalta Curte de Casație și Justiție.
+(1) Înalta Curte de Casație și Justiție judecă în primă instanță infracțiunile de înaltă trădare, infracțiunile săvârșite de senatori, deputați și membri din România în Parlamentul European, de membrii Guvernului, de judecătorii Curții Constituționale, de membrii Consiliului Superior al Magistraturii, de judecătorii Înaltei Curți de Casație și Justiție și de procurorii de la Parchetul de pe lângă Înalta Curte de Casație și Justiție, de judecătorii de la curțile de apel și Curtea Militară de Apel, precum și de procurorii de la parchetele de pe lângă aceste instanțe.
 
 (2) Înalta Curte de Casație și Justiție judecă apelurile împotriva hotărârilor penale pronunțate în primă instanță de curțile de apel, de curțile militare de apel și de Secția penală a Înaltei Curți de Casație și Justiție.
 

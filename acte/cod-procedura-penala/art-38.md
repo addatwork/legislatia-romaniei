@@ -18,7 +18,7 @@ d) infracțiunile săvârșite de avocați, notari publici, executori judecător
 
 e) infracțiunile săvârșite de șefii cultelor religioase organizate în condițiile legii și de ceilalți membri ai înaltului cler, care au cel puțin rangul de arhiereu sau echivalent al acestuia;
 
-f) infracțiunile săvârșite de magistrații-asistenți de la Înalta Curte de Casație și Justiție, de judecătorii de la curțile de apel și Curtea Militară de Apel, precum și de procurorii de la parchetele de pe lângă aceste instanțe;
+f) infracțiunile săvârșite de magistrații-asistenți de la Înalta Curte de Casație și Justiție;
 
 g) infracțiunile săvârșite de membrii Curții de Conturi, de președintele Consiliului Legislativ, de Avocatul Poporului, de adjuncții Avocatului Poporului și de chestori;
 
