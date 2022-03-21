@@ -18,6 +18,8 @@ c) furnizori privați de servicii medicale pentru serviciile medicale care exced
 
 d) furnizori privați de medicamente și dispozitive medicale.
 
+e) furnizori de servicii conexe actului medical pentru persoane cu tulburări din spectrul autist și cu tulburări de sănătate mintală asociate.
+
 (2^1) Încetat efectele juridice.
 
 (3) Unitățile de specialitate prevăzute la alin. (2) pot angaja personal pentru implementarea programelor naționale de sănătate ca acțiuni multianuale pe toată perioada de implementare a acestora, cu respectarea prevederilor legale în domeniu.
