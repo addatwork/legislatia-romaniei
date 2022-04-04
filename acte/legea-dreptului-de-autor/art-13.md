@@ -25,3 +25,5 @@ g) radiodifuzarea operei;
 h) retransmiterea prin cablu a operei;
 
 i) realizarea de opere derivate.
+
+j) retransmisia operei.

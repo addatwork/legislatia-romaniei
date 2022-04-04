@@ -10,7 +10,7 @@ Transformarea unei opere, fără consimțământul autorului și fără plata un
 
 a) dacă este o transformare privată, care nu este destinată și nu este pusă la dispoziția publicului;
 
-b) dacă rezultatul transformării este o parodie sau o caricatură, cu condiția ca rezultatul să nu creeze confuzie în ce privește opera originală și autorul acesteia;
+b) dacă rezultatul transformării este o caricatură, parodie sau pastișă, cu condiția ca rezultatul să nu creeze confuzie în ce privește opera originală și autorul acesteia;
 
 c) dacă transformarea este impusă de scopul utilizării permise de autor;
 

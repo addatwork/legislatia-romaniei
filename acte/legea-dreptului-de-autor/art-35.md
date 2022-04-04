@@ -34,7 +34,7 @@ b) de scurte fragmente ale conferințelor, alocuțiunilor, pledoariilor și ale 
 
 c) de scurte fragmente ale operelor, în cadrul informațiilor privind evenimentele de actualitate, dar numai în măsura justificată de scopul informării;
 
-d) de opere, în cazul utilizării exclusiv pentru ilustrare în învățământ sau pentru cercetare științifică;
+d) de opere, utilizate în scopul unic de ilustrare didactică sau de cercetare științifică;
 
 e) de opere, în beneficiul persoanelor cu handicap, care sunt direct legate de acel handicap și în limita cerută de handicapul respectiv.
 

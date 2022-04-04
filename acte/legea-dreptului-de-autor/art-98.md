@@ -28,6 +28,8 @@ i) punerea la dispoziția publicului a interpretării sau a execuției sale fixa
 
 j) retransmiterea prin cablu a interpretării sau a execuției fixate.
 
+k) retransmisia interpretării sau a execuției fixate.
+
 (2) În sensul prezentei legi, se consideră fixare încorporarea sunetelor, imaginilor ori a sunetelor și imaginilor sau a reprezentării digitale a acestora pe suport care permite perceperea, reproducerea ori comunicarea publică a lor, cu ajutorul unui dispozitiv.
 
 (3) Remunerația echitabilă prevăzută la alin. (1) lit. g) se stabilește și se colectează conform procedurii prevăzute la art. 163-165 și 168.

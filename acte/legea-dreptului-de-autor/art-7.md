@@ -18,7 +18,7 @@ d) operele dramatice, dramatico-muzicale, operele coregrafice și pantomimele;
 
 e) operele cinematografice, precum și orice alte opere audiovizuale;
 
-f) operele fotografice, precum și orice alte opere exprimate printr-un procedeu analog fotografiei;
+f) operele fotografice, fotogramele peliculelor cinematografice, precum și orice alte opere exprimate printr-un procedeu analog fotografiei;
 
 g) operele de artă grafică sau plastică, cum ar fi: operele de sculptură, pictură, gravură, litografie, artă monumentală, scenografie, tapiserie, ceramică, plastica sticlei și a metalului, desene, design, precum și alte opere de artă aplicată produselor destinate unei utilizări practice;
 
