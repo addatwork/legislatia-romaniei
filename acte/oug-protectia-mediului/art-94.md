@@ -34,7 +34,7 @@ l) informează autoritățile competente, în caz de eliminări accidentale de p
 
 m) depozitează deșeurile de orice fel numai pe amplasamente autorizate în acest sens;
 
-n) nu ard miriștile, stuful, tufărișurile sau vegetația ierboasă fără acceptul autorității competente pentru protecția mediului și fără informarea în prealabil a serviciilor publice comunitare pentru situații de urgență;
+n) nu ard miriștile, turbăriile, litiera pădurii, stuful, tufărișurile sau vegetația ierboasă;
 
 o) aplică măsurile de conservare stabilite de autoritatea publică centrală pentru protecția mediului pe suprafețele terestre și acvatice supuse unui regim de conservare ca habitate naturale pe care le gestionează precum și pentru refacerea ecologică a acestora;
 
@@ -64,6 +64,6 @@ a) să respecte prevederile planurilor de management și ale regulamentelor arii
 
 b) să nu desfășoare activități care contravin planurilor de management sau regulamentelor, ariilor naturale protejate, precum și prevederilor prezentei ordonanțe de urgență;
 
-c) Abrogată;
+c) abrogată;
 
 d) să permită accesul în aria naturala protejată a administratorilor sau custozilor precum și a împuterniciților acestora pe terenurile deținute cu orice titlu.

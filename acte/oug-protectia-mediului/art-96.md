@@ -24,7 +24,7 @@ cale: ["Capitolul XV"]
 
 8. obligația proprietarilor și deținătorilor de terenuri cu titlu sau fără titlu, de a asigura la amplasarea, proiectarea, construirea și punerea în funcțiune a obiectivelor de orice fel, cât și la schimbarea destinației terenurilor, condițiile prevăzute în acordul și în autorizația/autorizația integrată de mediu;
 
-9. obligația proprietarilor și deținătorilor de terenuri cu titlu sau fără titlu, de a nu arde miriștile, stuful, tufărișurile sau vegetația ierboasă, fără acceptul autorității competente pentru protecția mediului și fără informarea în prealabil a serviciilor publice comunitare pentru situații de urgență;
+9. Abrogat.
 
 10. obligația proprietarilor și deținătorilor de terenuri cu titlu sau fără titlu, de a lua măsuri de salubrizare a terenurilor neocupate productiv sau funcțional, în special a celor situate de-a lungul căilor de comunicație rutiere, feroviare și de navigație;
 
@@ -191,5 +191,7 @@ cale: ["Capitolul XV"]
 14. obligațiile persoanelor fizice și juridice de a suporta costul pentru repararea unui prejudiciu și de a înlătura urmările produse de acesta, restabilind condițiile anterioare producerii prejudiciului, potrivit principiului "poluatorul plătește".
 
 15. obligația persoanelor fizice și juridice să nu deverseze în apele de suprafață sau subterane ape uzate, substanțe petroliere sau periculoase, ape care conțin substanțe periculoase.
+
+16. obligația proprietarilor și deținătorilor de terenuri cu titlu sau fără titlu de a nu arde și de a preveni arderea miriștilor, turbăriilor, litierelor pădurii, stufului, tufărișurilor sau vegetației ierboase
 
 (4) Amenzile aplicate în temeiul unei legi, ordonanțe de urgență, ordonanțe sau hotărâri ale Guvernului din domeniul protecției mediului și gospodăririi apelor se fac venit la bugetul de stat.
