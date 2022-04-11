@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: []
+---
+
+# Articolul 10
+
+Conducătorul vehiculului de transport este obligat să prezinte, la solicitarea organelor competente din cadrul Agenției Naționale de Administrare Fiscală sau al Autorității Vamale Române, documentele care însoțesc transportul de bunuri cu risc fiscal ridicat.

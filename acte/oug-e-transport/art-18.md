@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: []
+---
+
+# Articolul 18
+
+Prevederile art. 13 și 14 intră în vigoare la data de 1 iulie 2022.

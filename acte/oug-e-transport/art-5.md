@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: ""
+cale: []
+---
+
+# Articolul 5
+
+Ministerul Finanțelor, prin Agenția Națională de Administrare Fiscală și Autoritatea Vamală Română, monitorizează transporturile de bunuri cu risc fiscal ridicat pe teritoriul național prin intermediul Sistemului RO e-Transport.

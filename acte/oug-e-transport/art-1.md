@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: []
+---
+
+# Articolul 1
+
+Se instituie Sistemul național privind monitorizarea transporturilor rutiere de bunuri cu risc fiscal ridicat, denumit în continuare Sistemul RO e-Transport.
