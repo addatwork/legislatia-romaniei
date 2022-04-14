@@ -331,6 +331,12 @@ Articolul 8
 
 (3) Personalului prevăzut la alin. (1) nu îi sunt aplicabile prevederile altor acte normative privind sporul de izolare.
 
+Articolul 9
+
+(1) În situațiile de risc epidemiologic și biologic prevăzute la art. 6 din Legea nr. 136/2020 privind instituirea unor măsuri în domeniul sănătății publice în situații de risc epidemiologic și biologic, republicată, cu modificările și completările ulterioare, directorul executiv, directorii executivi adjuncți, precum și funcționarii publici încadrați în cadrul structurilor de control în sănătate publică din cadrul direcțiilor de sănătate publică beneficiază de un spor de 30% din salariul de bază.
+
+(2) Cuantumul sporului prevăzut la alin. (1) nu se ia în calcul la determinarea limitei prevăzute la art. 25 din prezenta lege.
+
 Capitolul II - A. Salarizarea personalului contractual din administrația publică centrală de specialitate, servicii deconcentrate ale ministerelor și ale altor organe centrale de specialitate, prefecturi, consilii județene, municipii, administrația publică locală - consilii, primării și servicii publice din subordinea acestora
 
 I. Salarii pentru administrația publică centrală

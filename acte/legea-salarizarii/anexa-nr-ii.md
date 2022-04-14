@@ -680,3 +680,9 @@ g) pentru asigurarea continuității în muncă, asistenții maternali profesion
 (2) Locurile de muncă, categoriile de personal, mărimea concretă a sporului, precum și condițiile de acordare a acestuia se stabilesc de către ordonatorul de credite, cu consultarea sindicatelor sau, după caz, a reprezentanților salariaților, în limita prevederilor din regulamentul elaborat potrivit prezentei legi, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
 
 (3) Sporurile prevăzute la alin. (1) lit. d) și e) nu pot fi acordate cumulat aceleiași persoane.
+
+Articolul 15
+
+(1) În situațiile de risc epidemiologic și biologic prevăzute la art. 6 din Legea nr. 136/2020 privind instituirea unor măsuri în domeniul sănătății publice în situații de risc epidemiologic și biologic, republicată, cu modificările și completările ulterioare, personalul care ocupă funcții de conducere din cadrul Institutului Național de Sănătate Publică beneficiază de un spor de 30% din salariul de bază.
+
+(2) Cuantumul sporului prevăzut la alin. (1) nu se ia în calcul la determinarea limitei prevăzute la art. 25 din prezenta lege.
