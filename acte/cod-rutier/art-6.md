@@ -42,6 +42,8 @@ cale: ["Capitolul I"]
 
 14. drum public - orice cale de comunicație terestră, cu excepția căilor ferate, special amenajată pentru traficul pietonal sau rutier, deschisă circulației publice; drumurile care sunt închise circulației publice sunt semnalizate la intrare cu inscripții vizibile;
 
+14^1. drum pentru cicliști - sunt căi de comunicație terestră proiectate și construite special pentru circulația cicliștilor;
+
 15. unități de asistență medicală autorizate - unitățile sanitare cu personal calificat și cu dotare corespunzătoare pentru examinarea medicală ambulatorie a candidaților la obținerea permisului de conducere și a conducătorilor de autovehicule, de tractoare agricole sau forestiere ori de tramvaie, autorizate de autoritatea de sănătate publică județeană sau de cea a municipiului București, după caz;
 
 16. intersecție - orice încrucișare, joncțiune sau bifurcare de drumuri la nivel, inclusiv spațiile formate de acestea;
@@ -68,7 +70,7 @@ cale: ["Capitolul I"]
 
 24. participant la trafic - persoana fizică ce utilizează, la un moment dat, drumul public;
 
-25. pistă pentru biciclete - subdiviziunea părții carosabile, a trotuarului ori a acostamentului sau pistă separată de drum, special amenajată, semnalizată și marcată corespunzător, destinată numai circulației bicicletelor și trotinetelor electrice;
+25. pistă pentru biciclete - subdiviziunea părții carosabile, a trotuarului ori a acostamentului, special amenajată, semnalizată și marcată corespunzător;
 
 26. prioritate de trecere - dreptul unui participant la trafic de a trece înaintea celorlalți participanți la trafic cu care se intersectează, în conformitate cu prevederile legale privind circulația pe drumurile publice;
 
