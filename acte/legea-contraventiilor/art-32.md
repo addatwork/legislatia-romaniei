@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 32
 
-(1) Plângerea se depune la judecătoria în a cărei circumscripție a fost săvârșită contravenția.
+(1) Plângerea se depune și se soluționează în baza competenței alternative la judecătoria în a cărei circumscripție a fost săvârșită contravenția ori la judecătoria în a cărei rază teritorială își are domiciliul sau sediul contravenientul.
 
 (2) Controlul aplicării și executării sancțiunilor contravenționale principale și complementare este de competența exclusivă a instanței prevăzute la alin. (1).
 
