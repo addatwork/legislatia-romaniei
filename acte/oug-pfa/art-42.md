@@ -6,4 +6,4 @@ cale: ["Capitolul IV"]
 
 # Articolul 42
 
-Abrogat
+Abrogat.
