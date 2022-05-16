@@ -16,6 +16,8 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§5"]
 
 a) pe autostrăzi - 130 km/h;
 
-b) pe drumurile expres sau pe cele naționale europene (E) - 100 km/h;
+b) pe drumurile expres - 120 km/h;
 
-c) pe celelalte categorii de drumuri - 90 km/h.
+c) pe drumurile naționale europene (E) - 100 km/h;
+
+d) pe celelalte categorii de drumuri - 90 km/h.
