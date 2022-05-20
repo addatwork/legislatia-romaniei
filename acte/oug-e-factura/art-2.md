@@ -14,7 +14,7 @@ b) operator economic - orice entitate care desfășoară o activitate economică
 
 c) emitent al facturii electronice - operatorul economic care emite factura electronică către destinatar și o transmite în sistemul național privind factura electronică RO e-Factura;
 
-d) destinatar al facturii electronice - operatorul economic, autoritatea contractantă, entitatea contractantă și orice altă entitate care primește factura electronică însoțită de semnătura electronică a Ministerului Finanțelor în sistemul național privind factura electronică RO e-Factura;
+d) destinatar al facturii electronice - operatorul economic, autoritatea contractantă, entitatea contractantă și orice altă entitate care primește factura electronică însoțită de sigiliul electronic al Ministerului Finanțelor în sistemul național privind factura electronică RO e-Factura;
 
 e) elemente principale ale unei facturi electronice - un ansamblu de componente esențiale de informații pe care trebuie să le conțină o factură electronică pentru a permite interoperabilitatea transfrontalieră, inclusiv informațiile necesare pentru a asigura conformitatea juridică;
 
@@ -38,6 +38,6 @@ n) relația comercială dintre doi operatori economici - B2B - tranzacția avân
 
 o) emitentul unei facturi electronice în relația B2G - operatorul economic aflat într-o relație definită la lit. m) care emite, în baza unui angajament legal, factura electronică și o transmite în sistemul național privind factura electronică RO eFactura;
 
-p) destinatarul unei facturi electronice emise în relația B2G - autoritatea contractantă, entitatea contractantă sau unitatea de achiziții centralizate cu atribuții în acest sens potrivit legii, care primește factura electronică însoțită de semnătura electronică a Ministerului Finanțelor în sistemul național privind factura electronică RO e-Factura.
+p) destinatarul unei facturi electronice emise în relația B2G - autoritatea contractantă, entitatea contractantă sau unitatea de achiziții centralizate cu atribuții în acest sens potrivit legii care primește factura electronică însoțită de sigiliul electronic al Ministerului Finanțelor în sistemul național privind factura electronică RO e-Factura.
 
 (2) Definițiile de la alin. (1) se completează cu cele existente în Legea nr. 98/2016, cu modificările și completările ulterioare, Legea nr. 99/2016, cu modificările și completările ulterioare, Legea nr. 100/2016, cu modificările și completările ulterioare, Ordonanța de urgență a Guvernului nr. 114/2011, aprobată cu modificări și completări prin Legea nr. 195/2012, cu modificările și completările ulterioare.

@@ -1,11 +1,15 @@
 {
   "cod": "oug-e-factura",
   "titlu": "Sistemul RO e-Factura (OUG nr. 120/2021)",
-  "in_vigoare_din": "2021-10-07",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2022-05-20",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 960 din 7 octombrie 2021",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/247243",
+  "act_modificator": {
+    "titlu": "Legea nr. 139/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 490 din 17 mai 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255495"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255162",
   "articole": 20,
   "cuprins": [
     {

@@ -6,4 +6,6 @@ cale: ["Capitolul I", "Secțiunea a 5-a"]
 
 # Articolul 16
 
-Sistemul național privind factura electronică RO eFactura asigură interoperabilitatea cu sistemele de facturare ale operatorilor economici.
+(1) Sistemul național privind factura electronică RO eFactura asigură interoperabilitatea cu sistemele de facturare ale operatorilor economici.
+
+(2) Toate funcționalitățile sistemului național privind factura electronică RO e-Factura utilizate de către operatorii economici înrolați sunt accesibile acestora și prin servicii digitale de tip mașină-la-mașină, respectiv interfețe de aplicație programabile.

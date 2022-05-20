@@ -15,3 +15,5 @@ cale: ["Capitolul I", "Secțiunea a 4-a"]
 (4) În vederea utilizării sistemului național privind factura electronică RO e-Factura, emitentul și destinatarul trebuie să fie înregistrați în Registrul RO e-Factura.
 
 (5) Procedura privind organizarea și înscrierea în cadrul Registrului RO e-Factura se stabilește prin ordin al președintelui Agenției Naționale de Administrare Fiscală în termen de 15 zile de la data publicării prezentei ordonanțe de urgență în Monitorul Oficial al României, Partea I. Registrul RO e-Factura este public și se afișează pe site-ul Agenției Naționale de Administrare Fiscală.
+
+(6) Operatorii economici înregistrați în Registrul RO eFactura care nu dispun de o aplicație de conversie pot utiliza aplicația informatică pusă la dispoziție de Ministerul Finanțelor, prin Centrul Național pentru Informații Financiare, la momentul operaționalizării sistemului național privind factura electronică RO e-Factura.
