@@ -24,7 +24,9 @@ g) inițierea sau continuarea relației de afaceri sau executarea unor tranzacț
 
 h) încălcările prevăzute la art. 18 din Regulamentul (UE) 2015/847;
 
-(2) Pentru persoanele fizice, contravențiile prevăzute la alin. (1) lit. a), d), g) și h) se sancționează cu avertisment sau amendă de la 25.000 lei la 150.000 lei, contravențiile prevăzute la alin. (1) lit. b) se sancționează cu avertisment sau amendă de la 20.000 lei la 120.000 lei, iar contravențiile prevăzute la alin. (1) lit. c), e) și f) se sancționează cu avertisment sau amendă de la 10.000 lei la 90.000 lei.
+i) nerespectarea prevederilor art. 30^2 alin. (1).
+
+(2) Pentru persoanele fizice, contravențiile prevăzute la alin. (1) lit. a), d), g) și h) se sancționează cu avertisment sau amendă de la 25.000 lei la 150.000 lei, contravențiile prevăzute la alin. (1) lit. b) se sancționează cu avertisment sau amendă de la 20.000 lei la 120.000 lei, contravențiile prevăzute la alin. (1) lit. c), e) și f) se sancționează cu avertisment sau amendă de la 10.000 lei la 90.000 lei, iar contravenția prevăzută la alin. (1) lit. i) se sancționează cu avertisment sau amendă de la 5.000 lei la 10.000 lei.
 
 (3) Pentru persoanele juridice contravențiile prevăzute la alin. (1) se sancționează cu avertisment sau cu amendă prevăzută la alin. (2) ale cărei limite maxime se majorează cu 10% din veniturile totale raportate la perioada fiscală încheiată, anterioară datei întocmirii procesului-verbal de constatare și sancționare a contravenției. Sancțiunile și măsurile pot fi aplicate membrilor organului de conducere și altor persoane fizice care sunt responsabile de încălcarea legii.
 
