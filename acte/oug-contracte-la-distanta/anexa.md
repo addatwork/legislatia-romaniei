@@ -32,62 +32,60 @@ Instrucțiuni de completare
 
 1. Introduceți următoarele formulări între ghilimele:
 
-a) în cazul unui contract de prestări de servicii sau al unui contract pentru furnizarea de apă, gaze naturale, energie electrică, atunci când acestea nu prevăd vânzarea într-un volum limitat sau cantitate stabilită, de energie termică sau conținuturi digitale care nu sunt livrate pe un suport material: "încheierii contractului.";
+a) în cazul unui contract de prestări de servicii sau al unui contract pentru furnizarea de apă, gaze naturale, energie electrică, atunci când acestea nu prevăd vânzarea într-un volum limitat sau cantitate stabilită, de energie termică sau conținuturi digitale care nu sunt livrate pe un suport material: «încheierii contractului»;
 
-b) în cazul unui contract de vânzare: "la care intrați dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a produselor.";
+b) în cazul unui contract de vânzare: «la care intrați dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a bunurilor»;
 
-c) în cazul unui contract privind bunuri multiple comandate de consumator printr-o singură comandă și livrate separat: "la care intrați dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a ultimului produs":
+c) în cazul unui contract privind bunuri multiple comandate de consumator printr-o singură comandă și livrate separat: «la care intrați dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a ultimului bun»;
 
-d) în cazul unui contract privind livrarea unui produs constând din mai multe loturi sau părți: "la care intrați dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a ultimului lot sau a ultimei piese.";
+d) în cazul unui contract privind livrarea unui bun constând din mai multe loturi sau părți: «la care intrați dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a ultimului lot sau a ultimei piese»;
 
-e) în cazul unui contract pentru livrarea periodică de produse pe o perioadă de timp determinată: "la care intrați, dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a primului produs."
+e) în cazul unui contract pentru livrarea periodică de bunuri pe o perioadă de timp determinată: «la care intrați, dumneavoastră sau o parte terță, alta decât transportatorul, indicată de dumneavoastră, în posesia fizică a primului bun».
 
-2. Introduceți numele dumneavoastră, adresa dumneavoastră poștală și, dacă este cazul, numărul dumneavoastră de telefon, numărul de fax și adresa de e-mail.
+2. Introduceți numele dumneavoastră, adresa dumneavoastră fizică, numărul dumneavoastră de telefon și adresa de e-mail.
 
-3. Dacă pe site-ul dumneavoastră oferiți consumatorului opțiunea de a completa și transmite electronic informațiile privind retragerea sa din contract, introduceți următoarele: "De asemenea, puteți completa și transmite electronic de pe site-ul nostru [introduceți adresa de internet] formularul standard de retragere sau orice altă declarație neechivocă. Dacă folosiți această opțiune, vă vom transmite fără întârziere, pe un suport durabil, de exemplu prin e-mail, confirmarea de primire a cererii de retragere."
+3. Dacă pe site-ul dumneavoastră oferiți consumatorului opțiunea de a completa și transmite electronic informațiile privind retragerea sa din contract, introduceți următoarele: «De asemenea, puteți completa și transmite electronic de pe site-ul nostru [introduceți adresa de internet] formularul standard de retragere sau orice altă declarație neechivocă. Dacă folosiți această opțiune, vă vom transmite fără întârziere, pe un suport durabil, de exemplu, prin e-mail, confirmarea de primire a cererii de retragere.»
 
-4. În cazul contractelor de vânzări în care nu v-ați oferit să recuperați produsele în caz de retragere, introduceți următoarele: "Putem amâna rambursarea până la data la care primim înapoi produsele sau până la momentul la care ne-ați furnizat dovada că ați trimis înapoi produsele, fiind valabilă data cea mai apropiată."
+4. În cazul contractelor de vânzări în care nu v-ați oferit să recuperați bunurile în caz de retragere, introduceți următoarele: «Putem amâna rambursarea până la data la care primim înapoi bunurile sau până la momentul la care ne-ați furnizat dovada că ați trimis înapoi bunurile, fiind valabilă data cea mai apropiată.»
 
-5. În cazul în care consumatorul a recepționat produse în legătură cu contractul, introduceți următoarele:
+5. În cazul în care consumatorul a recepționat bunuri în legătură cu contractul, introduceți următoarele:
 
 a) introduceți:
 
-- "Vom recupera produsele."; sau
+– «Vom recupera bunurile.»; sau
 
-- "Expediați produsele sau înmânați-le direct nouă sau... [se introduce numele și, dacă este cazul, adresa poștală a persoanei autorizate de dumneavoastră să primească produsele], fără întârzieri nejustificate și, în orice caz, în decurs de maximum 14 zile de la data la care ne-ați comunicat retragerea. Termenul este respectat dacă produsele sunt trimise înapoi înainte de expirarea perioadei de 14 zile.";
+– «Expediați bunurile sau înmânați-le direct nouă sau … [se introduc numele și, dacă este cazul, adresa poștală a persoanei autorizate de dumneavoastră să primească bunurile], fără întârzieri nejustificate și, în orice caz, în decurs de maximum 14 zile de la data la care ne-ați comunicat retragerea. Termenul este respectat dacă bunurile sunt trimise înapoi înainte de expirarea perioadei de 14 zile.»;
 
 b) introduceți:
 
-- "Vom suporta costul returnării produselor.";
+– «Vom suporta costul returnării bunurilor.»;
 
-- "Va trebui să suportați costul direct al returnării produselor.";
+– «Va trebui să suportați costul direct al returnării bunurilor.»;
 
-- Dacă, într-un contract la distanță, nu vă oferiți să suportați costul returnării produselor, iar produsele, prin natura lor, în mod normal nu pot fi returnate prin poștă: "Va trebui să suportați costul direct al returnării produselor, lei/[introduceți cuantumul]."; sau, dacă costul returnării produselor nu poate fi calculat cu anticipație în mod rezonabil: "Va trebui să suportați costul direct al returnării produselor. Costul aproximativ este estimat la maximum ...... lei/[introduceți cuantumul]."; sau
+– Dacă, într-un contract la distanță, nu vă oferiți să suportați costul returnării bunurilor, iar bunurile, prin natura lor, în mod normal nu pot fi returnate prin poștă: «Va trebui să suportați costul direct al returnării bunurilor, ............… lei/[introduceți cuantumul].»; sau, dacă costul returnării bunurilor nu poate fi calculat cu anticipație în mod rezonabil: «Va trebui să suportați costul direct al returnării bunurilor. Costul aproximativ este estimat la maximum … lei/[introduceți cuantumul].»; sau
 
-- Dacă, în cazul contractelor în afara spațiilor comerciale, produsele, prin natura lor, nu pot fi returnate în mod normal prin poștă și au fost livrate la domiciliul consumatorului în momentul încheierii contractului: "Vom recupera produsele și vom suporta costurile aferente."; și
+– Dacă, în cazul contractelor în afara spațiilor comerciale, bunurile, prin natura lor, nu pot fi returnate în mod normal prin poștă și au fost livrate la domiciliul consumatorului în momentul încheierii contractului: «Vom recupera bunurile și vom suporta costurile aferente.»; și
 
-c) introduceți: "Sunteți responsabil doar pentru diminuarea valorii produselor care rezultă din manipulări, altele decât cele necesare pentru determinarea naturii, calităților și funcționării produselor."
+c) introduceți: «Sunteți responsabil doar pentru diminuarea valorii bunurilor care rezultă din manipulări, altele decât cele necesare pentru determinarea naturii, calităților și funcționării bunurilor.»
 
-6. În cazul unui contract de prestări de servicii sau privind furnizarea de apă, gaze naturale sau electricitate, atunci când acestea nu prevăd vânzarea într-un volum limitat sau într-o cantitate stabilită, sau de energie termică, introduceți următoarele: "Dacă ați solicitat începerea prestării serviciilor sau a furnizării de apă/gaze naturale/energie electrică/energie termică [tăiați mențiunile inutile] în perioada de retragere, ne datorați o sumă proporțională cu serviciile furnizate până în momentul în care ne-ați comunicat exercitarea dreptului de retragere din prezentul contract, în raport cu acoperirea totală a contractului."
+6. În cazul unui contract de prestări de servicii sau privind furnizarea de apă, gaze naturale sau electricitate, atunci când acestea nu prevăd vânzarea într-un volum limitat sau într-o cantitate stabilită, sau de energie termică, introduceți următoarele: «Dacă ați solicitat începerea prestării serviciilor sau a furnizării de apă/gaze naturale/energie electrică/energie termică [tăiați mențiunile inutile] în perioada de retragere, ne datorați o sumă proporțională cu serviciile furnizate până în momentul în care ne-ați comunicat exercitarea dreptului de retragere din prezentul contract, în raport cu acoperirea totală a contractului.»
 
 B. Model de formular de retragere
 
 Prezentul formular se trimite înapoi completat doar dacă doriți să vă retrageți din contract.
 
-- Către [aici se introduce numele, adresa poștală și, dacă este cazul, numărul de telefon, numărul de fax și adresa de email ale profesionistului]:
+– Către [aici se introduc numele, adresa fizică și adresa de e-mail ale profesionistului]:
 
-- Vă informez/Vă informăm *) prin prezenta cu privire la retragerea mea/noastră *) din contractul referitor la vânzarea următoarelor produse(*)/ prestarea următoarelor servicii *)
+– Vă informez/Vă informăm (*) prin prezenta cu privire la retragerea mea/noastră (*) din contractul referitor la vânzarea următoarelor bunuri (*)/prestarea următoarelor servicii (*)
 
-- Comandate la data *)/primite la data *)
+– Comandate la data (*)/Primite la data (*)
 
-- Numele consumatorului (consumatorilor)
+– Numele consumatorului (consumatorilor)
 
-- Adresa consumatorului (consumatorilor)
+– Adresa consumatorului (consumatorilor)
 
-- Semnătura consumatorului (consumatorilor) (doar în cazul în care acest formular este notificat pe hârtie)
+– Semnătura consumatorului (consumatorilor) (doar în cazul în care acest formular este notificat pe hârtie)
 
-- Data
+– Data
 
-Notă
-
-*) A se elimina mențiunea inutilă, după caz.
+(*) A se elimina mențiunea inutilă, după caz.
