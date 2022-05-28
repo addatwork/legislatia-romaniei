@@ -172,6 +172,8 @@ B. Funcții publice de execuție
 
 27. inspector de monitorizare.
 
+28. expert dezvoltare durabilă.
+
 NOTĂ:
 
 Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile prevăzute la art. 384 alin. (1) și (2) din prezentul cod.
