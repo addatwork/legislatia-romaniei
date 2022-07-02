@@ -1,0 +1,29 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a VI-a"]
+---
+
+# Articolul 20
+
+(1) Persoana care se consideră discriminată poate sesiza Consiliul în termen de un an de la data săvârșirii faptei sau de la data la care putea să ia cunoștință de săvârșirea ei.
+
+(2) Consiliul soluționează sesizarea prin hotărâre a Colegiului director prevăzut la art. 23 alin. (1).
+
+(3) Prin cererea introdusă potrivit alin. (1), persoana care se consideră discriminată are dreptul să solicite înlăturarea consecințelor faptelor discriminatorii și restabilirea situației anterioare discriminării.
+
+(4) Colegiul director al Consiliului dispune măsurile specifice constatării existenței discriminării, cu citarea obligatorie a părților. Citarea se poate face prin orice mijloc care asigură confirmarea primirii. Neprezentarea părților nu împiedică soluționarea sesizării.
+
+(5) Acțiunea de investigare întreprinsă de Colegiul director se desfășoară la sediul instituției sau în alt loc stabilit de acesta.
+
+(6) Persoana interesată va prezenta fapte pe baza cărora poate fi prezumată existența unei discriminări directe sau indirecte, iar persoanei împotriva căreia s-a formulat sesizarea îi revine sarcina de a dovedi că nu a avut loc o încălcare a principiului egalității de tratament. În fața Colegiului director se poate invoca orice mijloc de probă, respectând regimul constituțional al drepturilor fundamentale, inclusiv înregistrări audio și video sau date statistice.
+
+(7) Hotărârea Colegiului director de soluționare a unei sesizări se adoptă în termen de 90 de zile de la data sesizării și cuprinde: numele membrilor Colegiului director care au emis hotărârea, numele, domiciliul sau reședința părților, obiectul sesizării și susținerile părților, descrierea faptei de discriminare, motivele de fapt și de drept care au stat la baza hotărârii Colegiului director, modalitatea de plată a amenzii, dacă este cazul, calea de atac și termenul în care aceasta se poate exercita.
+
+(8) Hotărârea se comunică părților în termen de 30 de zile de la adoptare și produce efecte de la data comunicării.
+
+(9) Hotărârea Colegiului director poate fi atacată la instanța de contencios administrativ, potrivit legii.
+
+(10) Hotărârile emise potrivit prevederilor alin. (2) și care nu sunt atacate în termenul de 15 zile constituie de drept titlu executoriu.
+
+> Alin. (3) nu se aplică în înțelesul că Consiliul Național pentru Combaterea Discriminării poate să anuleze ori să refuze aplicarea unor acte normative cu putere de lege, considerând că sunt discriminatorii, și să le înlocuiască cu norme create pe cale judiciară: Decizia Curții Constituționale nr. 997/2008 (Monitorul Oficial nr. 774 din 18 noiembrie 2008).

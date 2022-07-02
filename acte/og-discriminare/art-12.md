@@ -1,0 +1,11 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a IV-a"]
+---
+
+# Articolul 12
+
+(1) Constituie contravenție, conform prezentei ordonanțe, orice acțiuni constând în amenințări, constrângeri, folosirea forței sau orice alte mijloace de asimilare, strămutare sau colonizare de persoane, în scopul modificării compoziției etnice, rasiale sau sociale a unei zone a țării sau a unei localități.
+
+(2) Constituie contravenție, conform prezentei ordonanțe, orice comportament constând în determinarea părăsirii domiciliului, în deportare sau în îngreunarea condițiilor de viață și de trai cu scopul de a se ajunge la renunțarea la domiciliul tradițional al unei persoane sau al unui grup de persoane aparținând unei anumite rase, naționalități, etnii sau religii, respectiv al unei comunități, fără acordul acestora. Constituie o încălcare a prevederilor prezentei ordonanțe atât obligarea unui grup de persoane aflate în minoritate de a părăsi localitatea, aria sau zonele în care locuiește, cât și obligarea unui grup de persoane aparținând majorității de a se stabili în localități, arii sau zone locuite de o populație aparținând minorităților naționale.

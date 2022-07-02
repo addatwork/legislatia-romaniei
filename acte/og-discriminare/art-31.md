@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 31
+
+Prezenta ordonanță intră în vigoare în termen de 60 de zile de la data publicării ei în Monitorul Oficial al României, Partea I.

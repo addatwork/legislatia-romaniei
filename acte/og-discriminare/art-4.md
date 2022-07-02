@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 4
+
+În înțelesul prezentei ordonanțe, categorie defavorizată este acea categorie de persoane care fie se află pe o poziție de inegalitate în raport cu majoritatea cetățenilor datorită diferențelor identitare față de majoritate, fie se confruntă cu un comportament de respingere și marginalizare.

@@ -1,0 +1,23 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+Dispozițiile prezentei ordonanțe se aplică tuturor persoanelor fizice sau juridice, publice sau private, precum și instituțiilor publice cu atribuții în ceea ce privește:
+
+a) condițiile de încadrare în muncă, criteriile și condițiile de recrutare, selectare și promovare, accesul la toate formele și nivelurile de orientare, formare și perfecționare profesională;
+
+b) protecția și securitatea socială;
+
+c) serviciile publice sau alte servicii, accesul la bunuri și facilități;
+
+d) sistemul educațional;
+
+e) asigurarea libertății de circulație;
+
+f) asigurarea liniștii și ordinii publice;
+
+g) alte domenii ale vieții sociale.

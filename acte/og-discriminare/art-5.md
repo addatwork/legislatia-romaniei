@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 5
+
+Diferența de tratament bazată pe o caracteristică legată de criteriile prevăzute la art. 2 alin. (1) nu constituie discriminare atunci când, în temeiul naturii activităților ocupaționale sau al contextului în care acestea se desfășoară, o asemenea caracteristică reprezintă o cerință profesională reală și determinantă, cu condiția ca obiectivul să fie legitim și cerința proporțională.

@@ -1,0 +1,25 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a II-a"]
+---
+
+# Articolul 10
+
+Constituie contravenție, conform prezentei ordonanțe, dacă fapta nu intră sub incidența legii penale, discriminarea unei persoane fizice, a unui grup de persoane din cauza apartenenței acestora ori a persoanelor care administrează persoana juridică la o anumită rasă, naționalitate, etnie, religie, categorie socială sau la o categorie defavorizată, respectiv din cauza convingerilor, vârstei, sexului sau orientării sexuale a persoanelor în cauză prin:
+
+a) refuzarea acordării serviciilor publice administrative și juridice;
+
+b) refuzarea accesului unei persoane sau unui grup de persoane la serviciile de sănătate publică - alegerea medicului de familie, asistență medicală, asigurările de sănătate, serviciile de urgență sau alte servicii de sănătate;
+
+c) refuzul de a vinde sau de a închiria un teren sau imobil cu destinație de locuință;
+
+d) refuzul de a acorda un credit bancar sau de a încheia orice alt tip de contract;
+
+e) refuzul accesului unei persoane sau unui grup de persoane la serviciile oferite de teatre, cinematografe, biblioteci, muzee și expoziții;
+
+f) refuzul accesului unei persoane sau unui grup de persoane la serviciile oferite de magazine, hoteluri, restaurante, baruri, discoteci sau de orice alți prestatori de servicii, indiferent dacă sunt în proprietate privată ori publică;
+
+g) refuzul accesului unei persoane sau unui grup de persoane la serviciile oferite de companiile de transport în comun - prin avion, vapor, tren, metrou, autobuz, troleibuz, tramvai, taxi sau prin alte mijloace;
+
+h) refuzarea acordării pentru o persoană sau un grup de persoane a unor drepturi sau facilități.

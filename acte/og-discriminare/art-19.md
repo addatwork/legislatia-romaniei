@@ -1,0 +1,21 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a VI-a"]
+---
+
+# Articolul 19
+
+(1) În vederea combaterii faptelor de discriminare, Consiliul își exercită atribuțiile în următoarele domenii:
+
+a) prevenirea faptelor de discriminare;
+
+b) medierea faptelor de discriminare;
+
+c) investigarea, constatarea și sancționarea faptelor de discriminare;
+
+d) monitorizarea cazurilor de discriminare;
+
+e) acordarea de asistență de specialitate victimelor discriminării.
+
+(2) Consiliul își exercită competențele la sesizarea unei persoane fizice sau juridice ori din oficiu.

@@ -1,0 +1,9 @@
+---
+articol: 32
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 32
+
+La data intrării în vigoare a prezentei ordonanțe se abrogă orice alte dispoziții contrare.

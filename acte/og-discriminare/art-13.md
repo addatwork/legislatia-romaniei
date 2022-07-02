@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a IV-a"]
+---
+
+# Articolul 13
+
+Constituie contravenție, conform prezentei ordonanțe, orice comportament care are ca scop mutarea sau alungarea unei persoane sau unui grup de persoane dintr-un cartier sau dintr-un imobil din cauza apartenenței acestora la o anumită rasă, naționalitate, etnie, religie, categorie socială sau la o categorie defavorizată, respectiv din cauza convingerilor, vârstei, sexului sau orientării sexuale a persoanelor în cauză.

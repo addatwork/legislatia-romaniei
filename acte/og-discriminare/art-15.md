@@ -1,0 +1,9 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a V-a"]
+---
+
+# Articolul 15
+
+Constituie contravenție, conform prezentei ordonanțe, dacă fapta nu intră sub incidența legii penale, orice comportament manifestat în public, având caracter de propagandă naționalist-șovină, de instigare la ură rasială sau națională, ori acel comportament care are ca scop sau vizează atingerea demnității ori crearea unei atmosfere de intimidare, ostile, degradante, umilitoare sau ofensatoare, îndreptat împotriva unei persoane, unui grup de persoane sau unei comunități și legat de apartenența acestora la o anumită rasă, naționalitate, etnie, religie, categorie socială sau la o categorie defavorizată ori de convingerile, sexul sau orientarea sexuală a acestuia.

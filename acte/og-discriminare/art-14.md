@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a IV-a"]
+---
+
+# Articolul 14
+
+Constituie contravenție, conform prezentei ordonanțe, interzicerea accesului unei persoane sau al unui grup de persoane în locurile publice din cauza apartenenței acestora la o anumită rasă, naționalitate, etnie, religie, categorie socială sau la o categorie defavorizată, respectiv din cauza convingerilor, vârstei, sexului sau orientării sexuale a persoanelor în cauză.

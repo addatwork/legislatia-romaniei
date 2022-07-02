@@ -1,0 +1,9 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II", "Secțiunea I"]
+---
+
+# Articolul 6
+
+Constituie contravenție, conform prezentei ordonanțe, condiționarea participării la o activitate economică a unei persoane ori a alegerii sau exercitării libere a unei profesii de apartenența sa la o anumită rasă, naționalitate, etnie, religie, categorie socială, respectiv de convingerile, de sexul sau orientarea sexuală, de vârsta sau de apartenența sa la o categorie defavorizată.

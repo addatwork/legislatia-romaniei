@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a VI-a"]
+---
+
+# Articolul 16
+
+Consiliul Național pentru Combaterea Discriminării, denumit în continuare Consiliul, este autoritatea de stat în domeniul discriminării, autonomă, cu personalitate juridică, aflată sub control parlamentar și totodată garant al respectării și aplicării principiului nediscriminării, în conformitate cu legislația internă în vigoare și cu documentele internaționale la care România este parte.

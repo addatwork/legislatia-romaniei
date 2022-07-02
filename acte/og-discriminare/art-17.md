@@ -1,0 +1,9 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a VI-a"]
+---
+
+# Articolul 17
+
+În exercitarea atribuțiilor sale, Consiliul își desfășoară activitatea în mod independent, fără ca aceasta să fie îngrădită sau influențată de către alte instituții ori autorități publice.

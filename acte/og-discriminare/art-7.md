@@ -1,0 +1,23 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II", "Secțiunea I"]
+---
+
+# Articolul 7
+
+Constituie contravenție, conform prezentei ordonanțe, discriminarea unei persoane pentru motivul că aparține unei anumite rase, naționalități, etnii, religii, categorii sociale sau unei categorii defavorizate, respectiv din cauza convingerilor, vârstei, sexului sau orientării sexuale a acesteia, într-un raport de muncă și protecție socială, cu excepția cazurilor prevăzute de lege, manifestată în următoarele domenii:
+
+a) încheierea, suspendarea, modificarea sau încetarea raportului de muncă;
+
+b) stabilirea și modificarea atribuțiilor de serviciu, locului de muncă sau a salariului;
+
+c) acordarea altor drepturi sociale decât cele reprezentând salariul;
+
+d) formarea, perfecționarea, reconversia și promovarea profesională;
+
+e) aplicarea măsurilor disciplinare;
+
+f) dreptul de aderare la sindicat și accesul la facilitățile acordate de acesta;
+
+g) orice alte condiții de prestare a muncii, potrivit legislației în vigoare.

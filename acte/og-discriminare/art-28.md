@@ -1,0 +1,11 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 28
+
+(1) Organizațiile neguvernamentale care au ca scop protecția drepturilor omului sau care au interes legitim în combaterea discriminării au calitate procesuală activă în cazul în care discriminarea se manifestă în domeniul lor de activitate și aduce atingere unei comunități sau unui grup de persoane.
+
+(2) Organizațiile prevăzute la alin. (1) au calitate procesuală activă și în cazul în care discriminarea aduce atingere unei persoane fizice, la cererea acesteia din urmă.

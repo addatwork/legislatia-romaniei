@@ -1,0 +1,15 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a VI-a"]
+---
+
+# Articolul 24
+
+(1) Propunerile nominale pentru Colegiul director se înaintează birourilor permanente ale Camerei Deputaților și Senatului, cu 60 de zile înainte de data la care mandatele vor deveni vacante. Propunerile vor fi însoțite de: curriculum vitae, cazier judiciar și declarații pe propria răspundere ale candidaților din care să reiasă că nu se încadrează în prevederile art. 23 alin. (3) lit. e) și f).
+
+(2) Birourile permanente ale celor două Camere ale Parlamentului publică pe paginile de internet ale Camerei Deputaților și Senatului candidaturile depuse și înaintează propunerile comisiilor permanente de specialitate, în vederea audierii candidaților în ședință comună. În termen de 10 zile de la publicarea candidaturilor se pot depune la comisiile permanente de specialitate, în scris, obiecțiuni argumentate cu privire la candidaturile depuse.
+
+(3) În urma audierii candidaților, comisiile permanente de specialitate întocmesc un aviz comun, pe care îl prezintă în ședința comună a Camerei Deputaților și Senatului, până la data la care expiră mandatele.
+
+(4) Candidaturile se aprobă cu votul majorității deputaților și senatorilor prezenți.

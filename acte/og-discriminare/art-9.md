@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II", "Secțiunea I"]
+---
+
+# Articolul 9
+
+Constituie contravenție, conform prezentei ordonanțe, discriminarea angajaților de către angajatori, în raport cu prestațiile sociale acordate, din cauza apartenenței angajaților la o anumită rasă, naționalitate, origine etnică, religie, categorie socială sau la o categorie defavorizată ori pe baza vârstei, sexului, orientării sexuale sau convingerilor promovate de ei.

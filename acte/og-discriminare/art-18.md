@@ -1,0 +1,11 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a VI-a"]
+---
+
+# Articolul 18
+
+(1) Consiliul este responsabil cu aplicarea și controlul respectării prevederilor prezentei legi în domeniul său de activitate, precum și în ceea ce privește armonizarea dispozițiilor din cuprinsul actelor normative sau administrative care contravin principiului nediscriminării.
+
+(2) Consiliul elaborează și aplică politici publice în materia nediscriminării. În acest sens, Consiliul va consulta autoritățile publice, organizațiile neguvernamentale, sindicatele și alte entități legale care urmăresc protecția drepturilor omului sau care au un interes legitim în combaterea discriminării.

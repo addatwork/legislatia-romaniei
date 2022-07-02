@@ -1,0 +1,57 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+(1) Potrivit prezentei ordonanțe, prin discriminare se înțelege orice deosebire, excludere, restricție sau preferință, pe bază de rasă, naționalitate, etnie, limbă, religie, categorie socială, convingeri, sex, orientare sexuală, vârstă, handicap, boală cronică necontagioasă, infectare HIV, apartenență la o categorie defavorizată, precum și orice alt criteriu care are ca scop sau efect restrângerea, înlăturarea recunoașterii, folosinței sau exercitării, în condiții de egalitate, a drepturilor omului și a libertăților fundamentale sau a drepturilor recunoscute de lege, în domeniul politic, economic, social și cultural sau în orice alte domenii ale vieții publice.
+
+(2) Dispoziția de a discrimina persoanele pe oricare dintre temeiurile prevăzute la alin. (1) este considerată discriminare în înțelesul prezentei ordonanțe.
+
+(3) ) Sunt discriminatorii, potrivit prezentei ordonanțe, prevederile, criteriile sau practicile aparent neutre care dezavantajează anumite persoane, pe baza criteriilor prevăzute la alin. (1), față de alte persoane, în afara cazului în care aceste prevederi, criterii sau practici sunt justificate obiectiv de un scop legitim, iar metodele de atingere a acelui scop sunt adecvate și necesare.
+
+(4) Orice comportament activ ori pasiv care, prin efectele pe care le generează, favorizează sau defavorizează nejustificat ori supune unui tratament injust sau degradant o persoană, un grup de persoane sau o comunitate față de alte persoane, grupuri de persoane sau comunități atrage răspunderea contravențională conform prezentei ordonanțe, dacă nu intră sub incidența legii penale.
+
+(5) Constituie hărțuire și se sancționează contravențional orice comportament pe criteriu de rasă, naționalitate, etnie, limbă, religie, categorie socială, convingeri, gen, orientare sexuală, apartenență la o categorie defavorizată, vârstă, handicap, statut de refugiat ori azilant sau orice alt criteriu care duce la crearea unui cadru intimidant, ostil, degradant ori ofensiv.
+
+(5^1) Constituie hărțuire morală la locul de muncă și se sancționează disciplinar, contravențional sau penal, după caz, orice comportament exercitat cu privire la un angajat de către un alt angajat care este superiorul său ierarhic, de către un subaltern și/sau de către un angajat comparabil din punct de vedere ierarhic, în legătură cu raporturile de muncă, care să aibă drept scop sau efect o deteriorare a condițiilor de muncă prin lezarea drepturilor sau demnității angajatului, prin afectarea sănătății sale fizice sau mentale ori prin compromiterea viitorului profesional al acestuia, comportament manifestat în oricare dintre următoarele forme:
+
+a) conduită ostilă sau nedorită;
+
+b) comentarii verbale;
+
+c) acțiuni sau gesturi.
+
+(5^2) Constituie hărțuire morală la locul de muncă orice comportament care, prin caracterul său sistematic, poate aduce atingere demnității, integrității fizice ori mentale a unui angajat sau grup de angajați, punând în pericol munca lor sau degradând climatul de lucru. În înțelesul prezentei legi, stresul și epuizarea fizică intră sub incidența hărțuirii morale la locul de muncă.
+
+(5^3) Fiecare angajat are dreptul la un loc de muncă lipsit de acte de hărțuire morală. Niciun angajat nu va fi sancționat, concediat sau discriminat, direct sau indirect, inclusiv cu privire la salarizare, formare profesională, promovare sau prelungirea raporturilor de muncă, din cauză că a fost supus sau că a refuzat să fie supus hărțuirii morale la locul de muncă.
+
+(5^4) Angajații care săvârșesc acte sau fapte de hărțuire morală la locul de muncă răspund disciplinar, în condițiile legii și ale regulamentului intern al angajatorului. Răspunderea disciplinară nu înlătură răspunderea contravențională sau penală a angajatului pentru faptele respective.
+
+(5^5) Angajatorul are obligația de a lua orice măsuri necesare în scopul prevenirii și combaterii actelor de hărțuire morală la locul de muncă, inclusiv prin prevederea în regulamentul intern al unității de sancțiuni disciplinare pentru angajații care săvârșesc acte sau fapte de hărțuire morală la locul de muncă.
+
+(5^6) Este interzisă stabilirea de către angajator, în orice formă, de reguli sau măsuri interne care să oblige, să determine sau să îndemne angajații la săvârșirea de acte sau fapte de hărțuire morală la locul de muncă.
+
+(5^7) Angajatul, victimă a hărțuirii morale la locul de muncă, trebuie să dovedească elementele de fapt ale hărțuirii morale, sarcina probei revenind angajatorului, în condițiile legii. Intenția de a prejudicia prin acte sau fapte de hărțuire morală la locul de muncă nu trebuie dovedită.
+
+(6) Orice deosebire, excludere, restricție sau preferință bazată pe două sau mai multe criterii prevăzute la alin. (1) constituie circumstanță agravantă la stabilirea răspunderii contravenționale dacă una sau mai multe dintre componentele acesteia nu intră sub incidența legii penale.
+
+(7) Constituie victimizare și se sancționează contravențional conform prezentei ordonanțe orice tratament advers, venit ca reacție la o plângere sau acțiune în justiție cu privire la încălcarea principiului tratamentului egal și al nediscriminării.
+
+(8) Prevederile prezentei ordonanțe nu pot fi interpretate în sensul restrângerii dreptului la libera exprimare, a dreptului la opinie și a dreptului la informație.
+
+(9) Măsurile luate de autoritățile publice sau de persoanele juridice de drept privat în favoarea unei persoane, unui grup de persoane sau a unei comunități, vizând asigurarea dezvoltării lor firești și realizarea efectivă a egalității de șanse a acestora în raport cu celelalte persoane, grupuri de persoane sau comunități, precum și măsurile pozitive ce vizează protecția grupurilor defavorizate nu constituie discriminare în sensul prezentei ordonanțe.
+
+(10) În înțelesul prezentei ordonanțe, eliminarea tuturor formelor de discriminare se realizează prin:
+
+a) prevenirea oricăror fapte de discriminare, prin instituirea unor măsuri speciale, inclusiv a unor acțiuni afirmative, în vederea protecției persoanelor defavorizate care nu se bucură de egalitatea șanselor;
+
+b) mediere prin soluționarea pe cale amiabilă a conflictelor apărute în urma săvârșirii unor acte/fapte de discriminare;
+
+c) sancționarea comportamentului discriminatoriu prevăzut în dispozițiile alin. (1)-(7).
+
+(11) Comportamentul discriminatoriu prevăzut la alin. (1)-(7) atrage răspunderea civilă, contravențională sau penală, după caz, în condițiile legii.
+
+> Alin. (3) nu se aplică în înțelesul că instanțele judecătorești pot să anuleze ori să refuze aplicarea unor acte normative cu putere de lege, considerând că sunt discriminatorii, și să le înlocuiască cu norme create pe cale judiciară: Decizia Curții Constituționale nr. 818/2008 (Monitorul Oficial nr. 537 din 16 iulie 2008).
