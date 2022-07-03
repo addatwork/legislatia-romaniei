@@ -17,3 +17,5 @@ c) copilul abuzat sau neglijat;
 d) copilul găsit sau copilul părăsit în unități sanitare;
 
 e) copilul care a săvârșit o faptă prevăzută de legea penală și care nu răspunde penal.
+
+f) copilul neînsoțit, cetățean străin sau apatrid, inclusiv cel care solicită azil sau beneficiază de protecție internațională în România, în condițiile Legii nr. 122/2006, cu modificările și completările ulterioare.

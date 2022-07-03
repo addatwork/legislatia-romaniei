@@ -12,7 +12,7 @@ cale: ["Capitolul I"]
 
 (3) Principiul interesului superior al copilului este impus inclusiv în legătură cu drepturile și obligațiile ce revin părinților copilului, altor reprezentanți legali ai săi, precum și oricăror persoane cărora acesta le-a fost plasat în mod legal.
 
-(4) Principiul interesului superior al copilului va prevala în toate demersurile și deciziile care privesc copiii, întreprinse de autoritățile publice și de organismele private autorizate, precum și în cauzele soluționate de instanțele judecătorești.
+(4) Principiul interesului superior al copilului va prevala în toate demersurile și deciziile care privesc copiii, întreprinse de autoritățile publice și de furnizorii privați acreditați, precum și în cauzele soluționate de instanțele judecătorești.
 
 (5) Persoanele prevăzute la alin. (4) sunt obligate să implice familia în toate deciziile, acțiunile și măsurile privitoare la copil și să sprijine îngrijirea, creșterea și formarea, dezvoltarea și educarea acestuia în cadrul familiei.
 

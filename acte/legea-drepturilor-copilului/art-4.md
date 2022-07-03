@@ -12,9 +12,9 @@ a) copil - persoana care nu a împlinit vârsta de 18 ani și nici nu a dobândi
 
 b) familie - părinții și copiii acestora;
 
-c) familie extinsă - rudele copilului, până la gradul IV inclusiv;
+c) familie extinsă - rudele copilului, până la gradul III inclusiv, cu care copilul sau familia acestuia a menținut relații personale și contacte directe;
 
-d) familie substitutivă - persoanele, altele decât cele care aparțin familiei extinse, inclusiv afinii până la gradul IV și asistenții maternali care asigură creșterea și îngrijirea copilului, în condițiile legii;
+d) familie substitutivă - persoanele, altele decât cele care aparțin familiei extinse, inclusiv afinii până la gradul III, cu care copilul sau familia acestuia a menținut relații personale și contacte directe, precum și persoana, familia sau asistentul maternal care asigură creșterea și îngrijirea copilului, în condițiile legii;
 
 e) plan individualizat de protecție - documentul prin care se realizează planificarea serviciilor, prestațiilor și a măsurilor de protecție specială a copilului, pe baza evaluării psihosociale a acestuia și a familiei sale, în vederea integrării copilului care a fost separat de familia sa într-un mediu familial stabil permanent, în cel mai scurt timp posibil;
 

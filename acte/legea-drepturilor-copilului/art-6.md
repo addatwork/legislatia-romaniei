@@ -16,7 +16,7 @@ c) responsabilizarea părinților cu privire la exercitarea drepturilor și înd
 
 d) primordialitatea responsabilității părinților cu privire la respectarea și garantarea drepturilor copilului;
 
-e) descentralizarea serviciilor de protecție a copilului, intervenția multisectorială și parteneriatul dintre instituțiile publice și organismele private autorizate;
+e) descentralizarea serviciilor de protecție a copilului, intervenția multisectorială și parteneriatul dintre instituțiile publice și furnizorii privați acreditați;
 
 f) asigurarea unei îngrijiri individualizate și personalizate pentru fiecare copil;
 

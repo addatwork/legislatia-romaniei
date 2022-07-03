@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 70
 
-(1) În situația plasamentului în regim de urgență dispus de către directorul direcției generale de asistență socială și protecția copilului, aceasta este obligată să sesizeze instanța judecătorească în termen de 5 zile de la data la care a dispus această măsură.
+(1) În situația plasamentului în regim de urgență dispus de către directorul direcției generale de asistență socială și protecția copilului, acesta este obligat să sesizeze instanța judecătorească în termen de 5 zile de la data la care a dispus această măsură.
 
 (2) În situația în care nu se mai mențin împrejurările care au stat la baza stabilirii măsurii plasamentului în regim de urgență, directorul direcției generale de asistență socială și protecția copilului poate dispune, în termenul prevăzut la alin. (1), revocarea măsurii de plasament în regim de urgență.
 

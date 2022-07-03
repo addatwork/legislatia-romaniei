@@ -28,7 +28,7 @@ g) verificarea periodică a tratamentului copiilor care au fost plasați pentru 
 
 h) asigurarea confidențialității consultanței medicale acordate la solicitarea copilului;
 
-i) derularea sistematică în unitățile școlare, cel puțin o dată pe semestru, de programe de educație pentru viață, inclusiv educație sexuală pentru copii, în vederea prevenirii contactării bolilor cu transmitere sexuală și a gravidității minorelor;
+i) derularea sistematică în unitățile școlare, începând cu clasa a VIII-a, cu acordul scris al părinților sau al reprezentanților legali ai copiilor, de programe de educație pentru sănătate, în vederea prevenirii contractării bolilor cu transmitere sexuală și a gravidității minorelor;
 
 j) derularea sistematică în unitățile școlare, cel puțin o dată pe semestru, de programe de educație pentru sănătate, inclusiv pentru dezvoltarea capacităților psihoemoționale, a competențelor sociale și interpersonale.
 

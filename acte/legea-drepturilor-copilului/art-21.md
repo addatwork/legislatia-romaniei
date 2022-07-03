@@ -14,7 +14,7 @@ b) disponibilitatea fiecăruia dintre părinți de a permite celuilalt menținer
 
 c) situația locativă din ultimii 3 ani a fiecărui părinte;
 
-d) istoricul cu privire la violența părinților asupra copilului sau asupra altor persoane;
+d) istoricul cu privire la violența părinților asupra copilului sau asupra altor persoane. Acest istoric poate fi probat prin certificate medico-legale, rapoarte de evaluare realizate de către asistentul social sau rapoarte de expertiză psihologică a minorului, ascultarea minorului în camera de consiliu, coroborate cu orice alte mijloace de probă prevăzute de lege;
 
 e) distanța dintre locuința fiecărui părinte și instituția care oferă educație copilului.
 

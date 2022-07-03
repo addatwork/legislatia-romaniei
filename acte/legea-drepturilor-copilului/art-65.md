@@ -10,6 +10,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (2) Măsura plasamentului se stabilește de către instanța judecătorească, la cererea direcției generale de asistență socială și protecția copilului:
 
-a) în situația copilului prevăzut la art. 60 lit. a), precum și în situația copilului prevăzut la art. 60 lit. c) și d), dacă se impune înlocuirea plasamentului în regim de urgență dispus de către direcția generală de asistență socială și protecția copilului;
+a) în situația copilului prevăzut la art. 60 lit. a) și f), precum și în situația copilului prevăzut la art. 60 lit. c) și d), dacă se impune înlocuirea plasamentului în regim de urgență dispus de către direcția generală de asistență socială și protecția copilului;
 
 b) în situația copilului prevăzut la art. 60 lit. b) și e), atunci când nu există acordul părinților sau, după caz, al unuia dintre părinți, pentru instituirea acestei măsuri.

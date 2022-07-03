@@ -10,9 +10,9 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (2) În situația copilului pentru care a fost instituită tutela, dispozițiile alin. (1) nu sunt aplicabile.
 
-(3) La stabilirea obiectivelor planului individualizat de protecție se acordă prioritate reintegrării copilului în familie, iar dacă aceasta nu este posibilă, se va proceda la deschiderea procedurii adopției.
+(3) La stabilirea obiectivelor planului individualizat de protecție, managerul de caz are obligația de a acorda prioritate reintegrării copilului în familie în termenele și condițiile prevăzute la art. 28 alin. (1) și art. 29 din Legea nr. 273/2004 privind procedura adopției, republicată, cu modificările și completările ulterioare, precum și integrării socio-profesionale pentru copiii cu vârsta mai mare de 16 ani, iar dacă acestea nu sunt posibile, managerul de caz are obligația de a stabili adopția, ca finalitate a planului individualizat de protecție, în conformitate cu prevederile legale în vigoare.
 
-(4) Reintegrarea copilului în familie ca obiectiv al planului individualizat de protecție se stabilește cu consultarea obligatorie a părinților și a membrilor familiei extinse care au putut fi găsiți.
+(4) Reintegrarea copilului în familie ca obiectiv al planului individualizat de protecție se stabilește cu consultarea obligatorie a părinților și a membrilor familiei extinse.
 
 (5) Deschiderea procedurii adopției se realizează în condițiile legii speciale, adopția ca obiectiv al planului individualizat de protecție stabilindu-se fără consultarea părinților și a membrilor familiei extinse.
 

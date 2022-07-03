@@ -1,16 +1,16 @@
 {
   "cod": "legea-drepturilor-copilului",
   "titlu": "Legea drepturilor copilului (Legea nr. 272/2004)",
-  "in_vigoare_din": "2022-06-29",
+  "in_vigoare_din": "2022-07-03",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 159 din 5 martie 2014",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 95/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 647 din 29 iunie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/256883"
+    "titlu": "Legea nr. 191/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 652 din 30 iunie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/256905"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255217",
-  "articole": 155,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/256303",
+  "articole": 157,
   "cuprins": [
     {
       "nivel": 0,
@@ -135,7 +135,7 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul VIII",
-      "denumire": "Organisme private"
+      "denumire": "Furnizori privați"
     },
     {
       "nivel": 0,
