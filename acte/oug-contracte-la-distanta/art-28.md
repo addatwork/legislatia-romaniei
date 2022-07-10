@@ -16,7 +16,7 @@ b) Autoritatea Națională pentru Administrare și Reglementare în Comunicații
 
 (3) Dispozițiile art. 137, 138 și art. 141 alin. (1) și alin. (2) lit. b) și f), art. 144, 146, 147 lit. a), art. 149 și 151 din cadrul Ordonanței de urgență a Guvernului nr. 111/2011 privind comunicațiile electronice, aprobată cu modificări și completări prin Legea nr. 140/2012, se aplică în mod corespunzător contravențiilor constatate de Autoritatea Națională pentru Administrare și Reglementare în Comunicații ca urmare a încălcării dispozițiilor prezentei ordonanțe de urgență.
 
-(4) În vederea exercitării atribuțiilor prevăzute de prezenta ordonanță de urgență, Autoritatea Națională pentru Administrare și Reglementare în Comunicații poate solicita furnizorilor informații, în conformitate cu dispozițiile art. 120 din Ordonanța de urgență a Guvernului nr. 111/2011, aprobată cu modificări și completări prin Legea nr. 140/2012.
+(4) În vederea exercitării atribuțiilor prevăzute de prezenta ordonanță de urgență, Autoritatea Națională pentru Administrare și Reglementare în Comunicații poate solicita informații oricărei persoane, în conformitate cu dispozițiile art. 120 din Ordonanța de urgență a Guvernului nr. 111/2011, aprobată cu modificări și completări prin Legea nr. 140/2012, cu modificările și completările ulterioare.
 
 (5) Constituie contravenții următoarele fapte:
 

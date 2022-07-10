@@ -34,7 +34,7 @@ b) încheiat ca urmare a unei oferte din partea utilizatorului final în acelea�
 
 c) încheiat în spațiile comerciale ale furnizorului sau prin orice mijloace de comunicare la distanță, imediat după ce utilizatorul final a fost abordat în mod personal și individual, într-un loc care nu este spațiul comercial al furnizorului, în prezența fizică simultană a acestuia și a utilizatorului final;
 
-d) încheiat în cursul unei deplasări organizate de furnizor cu scopul sau efectul de a promova și a vinde utilizatorului final produse sau servicii.
+d) încheiat în cursul unei deplasări organizate de furnizor cu scopul sau efectul de a promova și a vinde utilizatorului final bunuri sau servicii.
 
 3. La articolul 4, alineatul (2) se modifică și va avea următorul cuprins:
 
@@ -90,7 +90,7 @@ j) în cazul în care utilizatorul final își exercită dreptul de retragere du
 
 k) în cazul în care dreptul de retragere nu este prevăzut în conformitate cu art. 59^3, informația conform căreia utilizatorul final nu va beneficia de un drept de retragere sau, după caz, circumstanțele în care utilizatorul final își pierde dreptul de retragere;
 
-l) o mențiune referitoare la existența unei garanții legale privind conformitatea produselor;
+l) o mențiune referitoare la existența unei garanții legale privind conformitatea bunurilor;
 
 m) acolo unde este cazul, existența și condițiile de asistență după vânzare acordată utilizatorului final, serviciile prestate după vânzare și garanțiile comerciale;
 
@@ -106,7 +106,7 @@ r) acolo unde este cazul, posibilitatea și modalitatea de a recurge la un mecan
 
 (2) Informațiile menționate la alin. (1) fac parte integrantă din contractul la distanță sau din contractul în afara spațiilor comerciale și nu pot fi modificate decât în cazul în care părțile contractante decid altfel în mod explicit.
 
-(3) În cazul în care furnizorul nu îndeplinește cerințele în materie de informare cu privire la costuri suplimentare, conform celor menționate la alin. (1) lit. e), sau la costurile aferente returnării produselor, conform celor menționate la alin. (1) lit. i), utilizatorul final nu suportă respectivele costuri.
+(3) În cazul în care furnizorul nu îndeplinește cerințele în materie de informare cu privire la costuri suplimentare, conform celor menționate la alin. (1) lit. e), sau la costurile aferente returnării bunurilor, conform celor menționate la alin. (1) lit. i), utilizatorul final nu suportă respectivele costuri.
 
 (4) Informațiile contractuale se prezintă în limba română într-o formă accesibilă, astfel încât acestea să fie înțelese cu ușurință de utilizatorul final, fără a exclude prezentarea acestora și în alte limbi.
 
@@ -136,7 +136,7 @@ Articolul 55
 
 (3) Site-urile comerciale indică clar și lizibil, cel mai târziu la începutul procesului de formulare a comenzii, dacă se aplică vreo restricție în ceea ce privește livrarea și care sunt mijloacele de plată acceptate.
 
-(4) În cazul în care contractul este încheiat printr-un mijloc de comunicare la distanță ce permite un spațiu sau un timp limitat pentru afișarea informației, furnizorul transmite prin mijlocul de comunicare respectiv, înaintea încheierii contractului, cel puțin informațiile precontractuale referitoare la principalele caracteristici ale produsului sau serviciului, identitatea furnizorului, prețul total, dreptul la retragere, durata contractului și, în cazul contractelor pe durată nedeterminată, modalitățile de încetare a contractului, prevăzute la art. 53 alin. (1) lit. a), b), e), h) și o). Celelalte informații menționate la art. 53 alin. (1) sunt furnizate utilizatorului final de furnizor într-un mod adecvat, în conformitate cu alin. (1) din prezentul articol.
+(4) În cazul în care contractul este încheiat printr-un mijloc de comunicare la distanță ce permite un spațiu sau un timp limitat pentru afișarea informației, furnizorul transmite prin mijlocul de comunicare respectiv, înaintea încheierii contractului, cel puțin informațiile precontractuale referitoare la principalele caracteristici ale bunului sau serviciului, identitatea furnizorului, prețul total, dreptul la retragere, durata contractului și, în cazul contractelor pe durată nedeterminată, modalitățile de încetare a contractului, prevăzute la art. 53 alin. (1) lit. a), b), e), h) și o). Celelalte informații menționate la art. 53 alin. (1) sunt furnizate utilizatorului final de furnizor într-un mod adecvat, în conformitate cu alin. (1) din prezentul articol.
 
 (5) Fără a aduce atingere alin. (4), în cazul în care furnizorul apelează telefonic utilizatorul final în vederea încheierii unui contract la distanță, furnizorul își declină identitatea la începutul conversației cu utilizatorul final și, dacă este cazul, declină identitatea persoanei în numele căreia a efectuat apelul telefonic și specifică scopul comercial al apelului.
 
@@ -164,13 +164,13 @@ Articolul 56
 
 a) data încheierii contractului, în cazul contractelor de prestări servicii;
 
-b) ziua în care utilizatorul final sau o parte terță alta decât transportatorul și care este indicată de utilizatorul final intră în posesia fizică a produselor, în cazul contractelor de vânzare, sau:
+b) ziua în care utilizatorul final sau o parte terță alta decât transportatorul și care este indicată de utilizatorul final intră în posesia fizică a bunurilor, în cazul contractelor de vânzare, sau:
 
-(i) în cazul în care utilizatorul final comandă printr-o singură comandă produse multiple care vor fi livrate separat, ziua în care utilizatorul final sau o parte terță, alta decât transportatorul și care este indicată de utilizatorul final, intră în posesia fizică a ultimului produs;
+(i) în cazul în care utilizatorul final comandă printr-o singură comandă bunuri multiple care vor fi livrate separat, ziua în care utilizatorul final sau o parte terță, alta decât transportatorul și care este indicată de utilizatorul final, intră în posesia fizică a ultimului bun;
 
-(ii) în cazul livrării unui produs care constă din mai multe loturi sau piese, ziua în care utilizatorul final sau o parte terță, alta decât transportatorul și care este indicată de utilizatorul final, intră în posesia fizică a ultimului produs sau piesă;
+(ii) în cazul livrării unui bun care constă din mai multe loturi sau piese, ziua în care utilizatorul final sau o parte terță, alta decât transportatorul și care este indicată de utilizatorul final, intră în posesia fizică a ultimului bun sau piesă;
 
-(iii) în cazul contractelor pentru livrarea periodică de produse pe o perioadă de timp determinată, ziua în care utilizatorul final sau o parte terță, alta decât transportatorul și care este indicată de utilizatorul final, intră în posesia fizică a primului produs;
+(iii) în cazul contractelor pentru livrarea periodică de bunuri pe o perioadă de timp determinată, ziua în care utilizatorul final sau o parte terță, alta decât transportatorul și care este indicată de utilizatorul final, intră în posesia fizică a primului bun;
 
 (3) Părțile contractante își îndeplinesc obligațiile contractuale pe parcursul perioadei de retragere conform prevederilor prezentei ordonanțe de urgență.
 
@@ -214,15 +214,15 @@ Articolul 59^1
 
 (3) Fără a aduce atingere alin. (1), furnizorul nu este obligat să ramburseze costurile suplimentare în cazul în care utilizatorul final a ales în mod explicit un alt tip de livrare decât livrarea standard oferită de furnizor.
 
-(4) Cu excepția cazului în care furnizorul s-a oferit să recupereze el însuși produsele, în cazul contractelor de vânzare, furnizorul poate amâna rambursarea până la data recepționării produselor care au făcut obiectul vânzării sau până la momentul primirii unei dovezi din partea utilizatorului final conform căreia acesta a trimis produsele către furnizor, luându-se în considerare data cea mai apropiată.
+(4) Cu excepția cazului în care furnizorul s-a oferit să recupereze el însuși bunurile, în cazul contractelor de vânzare, furnizorul poate amâna rambursarea până la data recepționării bunurilor care au făcut obiectul vânzării sau până la momentul primirii unei dovezi din partea utilizatorului final conform căreia acesta a trimis bunurile către furnizor, luându-se în considerare data cea mai apropiată.
 
-Art. 59^2. - (1) Cu excepția cazului în care furnizorul s-a oferit să recupereze el însuși produsele, utilizatorul final returnează produsele sau le înmânează furnizorului sau unei persoane autorizate de furnizor să recepționeze produsele, fără întârziere nejustificată și în decurs de cel mult 14 zile de la data la care acesta a comunicat furnizorului decizia sa de retragere din contract în conformitate cu art. 58. Termenul este respectat dacă produsele sunt trimise înapoi de utilizatorul final înainte de expirarea perioadei de 14 zile.
+Art. 59^2. - (1) Cu excepția cazului în care furnizorul s-a oferit să recupereze el însuși bunurile, utilizatorul final returnează bunurile sau le înmânează furnizorului sau unei persoane autorizate de furnizor să recepționeze bunurile, fără întârziere nejustificată și în decurs de cel mult 14 zile de la data la care acesta a comunicat furnizorului decizia sa de retragere din contract în conformitate cu art. 58. Termenul este respectat dacă bunurile sunt trimise înapoi de utilizatorul final înainte de expirarea perioadei de 14 zile.
 
-(2) Utilizatorul final suportă doar costurile directe legate de returnarea produselor, cu excepția cazului în care furnizorul acceptă să suporte acele costuri sau în care furnizorul nu a informat utilizatorul final că aceste costuri trebuie suportate de utilizatorul final. În cazul contractelor în afara spațiilor comerciale, în cazul cărora produsele au fost livrate la domiciliul utilizatorului final la momentul încheierii contractului, furnizorul preia produsele pe cheltuiala sa, dacă produsele, prin natura lor, nu pot fi returnate în mod normal prin poștă.
+(2) Utilizatorul final suportă doar costurile directe legate de returnarea bunurilor, cu excepția cazului în care furnizorul acceptă să suporte acele costuri sau în care furnizorul nu a informat utilizatorul final că aceste costuri trebuie suportate de utilizatorul final. În cazul contractelor în afara spațiilor comerciale, în cazul cărora bunurile au fost livrate la domiciliul utilizatorului final la momentul încheierii contractului, furnizorul preia bunurile pe cheltuiala sa, dacă bunurile, prin natura lor, nu pot fi returnate în mod normal prin poștă.
 
-(3) Utilizatorul final este responsabil doar în ceea ce privește diminuarea valorii produselor rezultată din manipularea acestora, diferit de ceea ce este necesar pentru determinarea naturii, caracteristicilor și funcționării produselor. Diminuarea valorii produselor nu trebuie să fie descurajantă pentru utilizatorul final în a-și exercita dreptul de retragere. Indiferent de situație, utilizatorul final nu este responsabil pentru diminuarea valorii produselor în cazul în care furnizorul a omis să îl informeze cu privire la dreptul de retragere în conformitate cu art. 53 alin. (1) lit. h).
+(3) Utilizatorul final este responsabil doar în ceea ce privește diminuarea valorii bunurilor rezultată din manipularea acestora, diferit de ceea ce este necesar pentru determinarea naturii, caracteristicilor și funcționării bunurilor. Diminuarea valorii bunurilor nu trebuie să fie descurajantă pentru utilizatorul final în a-și exercita dreptul de retragere. Indiferent de situație, utilizatorul final nu este responsabil pentru diminuarea valorii bunurilor în cazul în care furnizorul a omis să îl informeze cu privire la dreptul de retragere în conformitate cu art. 53 alin. (1) lit. h).
 
-(4) Furnizorul trebuie să poată face dovada diminuării valorii produselor care rezultă diferit de ceea ce este necesar pentru determinarea naturii, caracteristicilor și funcționării produselor.
+(4) Furnizorul trebuie să poată face dovada diminuării valorii bunurilor care rezultă diferit de ceea ce este necesar pentru determinarea naturii, caracteristicilor și funcționării bunurilor.
 
 (5) Atunci când utilizatorul final își exercită dreptul de retragere după transmiterea cererii în conformitate cu art. 54 alin. (3) sau cu art. 55 alin. (8), utilizatorul final plătește furnizorului o sumă proporțională cu ceea ce s-a furnizat până la momentul în care utilizatorul final a informat furnizorul cu privire la exercitarea dreptului de retragere, în raport cu acoperirea totală a contractului. Suma proporțională care trebuie plătită furnizorului de către utilizatorul final este calculată pe baza prețului total convenit în contract. Dacă prețul total este excesiv, suma proporțională este calculată pe baza valorii de piață a ceea ce s-a furnizat.
 
@@ -236,11 +236,11 @@ b) utilizatorul final nu a cerut expres ca prestarea să înceapă în timpul pe
 
 Art. 59^3. - Sunt exceptate de la dreptul de retragere prevăzut la art. 56-59^2 în ceea ce privește contractele la distanță și contractele în afara spațiilor comerciale contractele de prestări servicii, după prestarea completă a serviciilor, dacă executarea a început cu acordul prealabil expres al utilizatorului final și după ce acesta a confirmat că a luat cunoștință de faptul că își va pierde dreptul la retragere după executarea completă a contractului de către furnizor.
 
-Art. 59^4. - (1) Cu excepția cazului în care părțile au convenit altfel cu privire la momentul livrării, furnizorul livrează produsele transferând posesia fizică sau controlul asupra produselor către utilizatorul final, fără întârziere nejustificată și în orice caz în decurs de cel mult 30 de zile de la încheierea contractului.
+Art. 59^4. - (1) Cu excepția cazului în care părțile au convenit altfel cu privire la momentul livrării, furnizorul livrează bunurile transferând posesia fizică sau controlul asupra bunurilor către utilizatorul final, fără întârziere nejustificată și în orice caz în decurs de cel mult 30 de zile de la încheierea contractului.
 
-(2) În cazul în care furnizorul nu și-a îndeplinit obligația de a livra produsele în momentul convenit cu utilizatorul final sau în termenul stabilit la alin. (1), utilizatorul final îi solicită să efectueze livrarea într-un termen suplimentar, corespunzător circumstanțelor. În cazul în care furnizorul nu livrează produsele în termenul suplimentar respectiv, utilizatorul final are dreptul, după caz, la rezoluțiunea sau rezilierea contractului.
+(2) În cazul în care furnizorul nu și-a îndeplinit obligația de a livra bunurile în momentul convenit cu utilizatorul final sau în termenul stabilit la alin. (1), utilizatorul final îi solicită să efectueze livrarea într-un termen suplimentar, corespunzător circumstanțelor. În cazul în care furnizorul nu livrează bunurile în termenul suplimentar respectiv, utilizatorul final are dreptul, după caz, la rezoluțiunea sau rezilierea contractului.
 
-(3) Alineatul (2) nu se aplică contractelor de vânzare în cazul în care furnizorul a refuzat să livreze produsele sau în cazul în care livrarea în termenul convenit este esențială având în vedere toate circumstanțele existente la încheierea contractului sau în cazul în care utilizatorul final informează furnizorul, înainte de încheierea contractului, că livrarea înainte de sau la o dată precizată este esențială. În aceste cazuri, dacă furnizorul nu livrează produsele în momentul convenit cu utilizatorul final sau în termenul stabilit la alin. (1), utilizatorul final are dreptul, după caz, la rezoluțiunea sau rezilierea contractului.
+(3) Alineatul (2) nu se aplică contractelor de vânzare în cazul în care furnizorul a refuzat să livreze bunurile sau în cazul în care livrarea în termenul convenit este esențială având în vedere toate circumstanțele existente la încheierea contractului sau în cazul în care utilizatorul final informează furnizorul, înainte de încheierea contractului, că livrarea înainte de sau la o dată precizată este esențială. În aceste cazuri, dacă furnizorul nu livrează bunurile în momentul convenit cu utilizatorul final sau în termenul stabilit la alin. (1), utilizatorul final are dreptul, după caz, la rezoluțiunea sau rezilierea contractului.
 
 (4) Prin excepție de la art. 1.549-1.554 din Codul civil, la rezoluțiunea sau, după caz, la rezilierea contractului, furnizorul rambursează fără întârzieri nejustificate toate sumele plătite în temeiul contractului de către utilizatorul final și în decurs de cel mult 7 zile de la data la care utilizatorul final a comunicat furnizorului decizia sa de terminare a contractului.
 
@@ -258,7 +258,7 @@ Art. 59^7. - (1) În cazul furnizării de servicii sau livrării de echipamente 
 
 (3) În cazul prevăzut la alin. (1), cheltuielile de returnare a echipamentului terminal sunt suportate de către furnizor.
 
-Art. 59^8. - În cazul contractelor în care furnizorul livrează produsele către utilizatorul final, riscul de pierdere sau de deteriorare a produselor este transferat utilizatorului final în momentul în care acesta sau o parte terță desemnată de acesta, alta decât transportatorul, intră în posesia fizică a produselor. Cu toate acestea, riscul este transferat utilizatorului final în momentul livrării produselor către transportator, dacă transportatorul a fost însărcinat de către utilizatorul final să transporte produsele, iar această opțiune nu a fost oferită de către furnizor, fără a aduce atingere drepturilor utilizatorului final față de transportator.
+Art. 59^8. - În cazul contractelor în care furnizorul livrează bunurile către utilizatorul final, riscul de pierdere sau de deteriorare a bunurilor este transferat utilizatorului final în momentul în care acesta sau o parte terță desemnată de acesta, alta decât transportatorul, intră în posesia fizică a bunurilor. Cu toate acestea, riscul este transferat utilizatorului final în momentul livrării bunurilor către transportator, dacă transportatorul a fost însărcinat de către utilizatorul final să transporte bunurile, iar această opțiune nu a fost oferită de către furnizor, fără a aduce atingere drepturilor utilizatorului final față de transportator.
 
 16. La articolul 120, alineatul (1) și alineatul (2) litera a) se modifică și vor avea următorul cuprins:
 
@@ -318,6 +318,6 @@ a) verificarea respectării obligațiilor prevăzute de dispozițiile prezentei 
 
 24^17. nerespectarea dreptului utilizatorului final privind exonerarea de la efectuarea oricărei contraprestații exercitat în condițiile prevederilor art. 59^7 referitoare la lipsa consimțământului;
 
-24^18. nerespectarea prevederilor art. 59^8 referitoare la riscul de pierdere sau de deteriorare a produselor.
+24^18. nerespectarea prevederilor art. 59^8 referitoare la riscul de pierdere sau de deteriorare a bunurilor.
 
 (5) Prevederile paragrafului 2 din capitolul V secțiunea 1 subsecțiunea 2 din Ordonanța de urgență a Guvernului nr. 111/2011 privind comunicațiile electronice, publicată în Monitorul Oficial al României, Partea I, nr. 925 din 27 decembrie 2011, aprobată cu modificări și completări prin Legea nr. 140/2012, astfel cum au fost modificate și completate de alin. (4) al prezentului articol, se aplică contractelor încheiate după data intrării în vigoare a prevederilor prezentei ordonanțe de urgență.
