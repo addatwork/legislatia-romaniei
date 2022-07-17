@@ -1,16 +1,16 @@
 {
   "cod": "legea-insolventei",
   "titlu": "Legea insolvenței (Legea nr. 85/2014)",
-  "in_vigoare_din": "2022-05-09",
+  "in_vigoare_din": "2022-07-17",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 466 din 25 iunie 2014",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 62/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 464 din 9 mai 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/254988"
+    "titlu": "Legea nr. 216/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 709 din 14 iulie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257536"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/254159",
-  "articole": 358,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257116",
+  "articole": 397,
   "cuprins": [
     {
       "nivel": 0,
@@ -25,7 +25,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Principiile fundamentale ale procedurilor de prevenire a insolvenței și de insolvență. Definiții"
+      "denumire": "Principii și definiții"
     },
     {
       "nivel": 2,
@@ -36,6 +36,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Definiții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Avertizarea timpurie"
     },
     {
       "nivel": 0,
@@ -50,7 +55,7 @@
     {
       "nivel": 1,
       "eticheta": "Capitolul II",
-      "denumire": "Mandatul ad-hoc"
+      "denumire": "Procedura acordului de restructurare"
     },
     {
       "nivel": 1,
@@ -65,7 +70,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 2-a",
-      "denumire": "Încheierea și omologarea concordatului preventiv"
+      "denumire": "Negocierea, votarea și omologarea planului de restructurare"
     },
     {
       "nivel": 2,
@@ -155,7 +160,7 @@
     {
       "nivel": 3,
       "eticheta": "§2",
-      "denumire": "Anularea actelor frauduloase"
+      "denumire": "Anularea actelor și operațiunilor frauduloase ale debitorului din perioada suspectă"
     },
     {
       "nivel": 3,

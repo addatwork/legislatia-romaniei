@@ -10,19 +10,19 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
 
 (2) Procedura simplificată prevăzută de prezentul capitol se aplică debitorilor aflați în stare de insolvență care se încadrează în una dintre următoarele categorii:
 
-a) profesioniști persoane fizice supuse obligației de înregistrare în registrul comerțului, cu excepția celor care exercită profesii liberale;
+a) abrogată;
 
-b) întreprinderi familiale, membrii întreprinderii familiale;
+b) abrogată;
 
 c) debitori care fac parte din categoriile prevăzute la alin. (1) și îndeplinesc una dintre următoarele condiții:
 
 1. nu dețin niciun bun în patrimoniul lor;
 
-2. actele constitutive sau documentele contabile nu pot fi găsite;
+2. documentele contabile nu pot fi găsite;
 
-3. administratorul nu poate fi găsit;
+3. societatea nu mai are organe de administrare sau acestea nu mai pot funcționa;
 
-4. sediul social/profesional nu mai există sau nu corespunde adresei din registrul comerțului;
+4. nu mai sunt îndeplinite condițiile referitoare la sediul social/profesional;
 
 d) persoane juridice dizolvate voluntar, judiciar sau de drept, anterior formulării cererii introductive, chiar dacă lichidatorul judiciar nu a fost numit sau, deși numit, mențiunea privitoare la numirea sa nu a fost înscrisă în registrul comerțului;
 

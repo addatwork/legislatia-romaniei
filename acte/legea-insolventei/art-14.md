@@ -6,4 +6,4 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 14
 
-Onorariul mandatarului ad-hoc va fi stabilit provizoriu de către președintele tribunalului, la propunerea debitorului și cu acordul mandatarului ad-hoc, sub forma unui onorariu fix sau a unui onorariu lunar. Acesta va putea fi modificat ulterior, la cererea mandatarului ad-hoc, cu acordul debitorului.
+Abrogat.

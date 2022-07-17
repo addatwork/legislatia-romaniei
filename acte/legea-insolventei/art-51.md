@@ -22,7 +22,7 @@ f) să introducă acțiuni pentru anularea unor acte sau operațiuni frauduloase
 
 (2) Comitetul creditorilor se întrunește ori de câte ori este necesar, la cererea administratorului judiciar sau a lichidatorului judiciar, după caz, ori la cererea oricărui membru al comitetului creditorilor. Comunicarea și votul se vor putea efectua prin orice mijloc care asigură transmiterea textului și confirmarea primirii acestuia.
 
-(3) Deliberările comitetului creditorilor vor avea loc în prezența administratorului judiciar/lichidatorului judiciar și vor fi consemnate într-un proces-verbal, care va reține pe scurt conținutul deliberărilor, precum și hotărârile luate.
+(3) Deliberările comitetului creditorilor vor avea loc în prezența administratorului judiciar/lichidatorului judiciar și vor fi consemnate într-un proces-verbal, care va reține pe scurt conținutul deliberărilor, precum și hotărârile luate. În cazul în care ședința comitetului creditorilor se organizează prin mijloace electronice de comunicare la distanță indicate de administratorul judiciar sau de lichidatorul judiciar în convocator care permite identificarea participanților, procesul-verbal se va semna doar de administratorul judiciar sau de lichidatorul judiciar. În acest caz, înregistrarea ședinței este obligatorie și constituie probă în instanță în cazul contestării procesului-verbal al comitetului. Procesul-verbal va fi depus, prin grija administratorului judiciar/lichidatorului judiciar, la dosarul cauzei și trimis spre publicare în BPI, în termen de două zile lucrătoare de la data comitetului creditorilor.
 
 (4) Deciziile comitetului creditorilor se iau cu majoritatea simplă din totalul numărului de membri ai acestuia.
 

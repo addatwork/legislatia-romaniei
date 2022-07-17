@@ -1,0 +1,11 @@
+---
+articol: 9^6
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 9^6
+
+(1) Creanțele bugetare pentru care este în derulare o înlesnire la plată potrivit prevederilor legislației fiscale, inclusiv cele care reprezintă condiție de menținere a valabilității înlesnirilor la plată, vor fi achitate în conformitate cu documentele din care aceasta rezultă, fiind considerate creanțe neafectate.
+
+(2) Măsurile prevăzute de prezentul titlu se vor aplica cu respectarea regulilor în materia ajutorului de stat.

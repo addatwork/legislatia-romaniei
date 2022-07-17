@@ -6,14 +6,22 @@ cale: ["Titlul I", "Capitolul III", "Secțiunea 1"]
 
 # Articolul 17
 
-Judecătorul-sindic are următoarele atribuții în procedura concordatului preventiv:
+(1) Judecătorul-sindic are următoarele atribuții în procedura concordatului preventiv:
 
-a) să numească administratorul concordatar provizoriu;
+a) soluționarea cererii de deschidere a procedurii de concordat preventiv;
 
-b) să omologheze, la cererea administratorului concordatar, concordatul preventiv;
+b) numirea administratorului concordatar contractat de către debitor;
 
-c) să constate, la cererea oricărui creditor nesemnatar al concordatului preventiv, îndeplinirea condițiilor cerute pentru a fi înscris pe lista creditorilor ce au aderat la concordatul preventiv;
+c) omologarea, la cererea administratorului concordatar, a planului de restructurare;
 
-d) să dispună prin încheiere, potrivit prevederilor art. 18, suspendarea provizorie a executărilor silite contra debitorului, în baza ofertei de concordat preventiv formulate de debitor și transmise creditorilor;
+d) verificarea legalității constituirii categoriilor și subcategoriilor de creanțe în vederea exercitării dreptului de vot asupra planului de restructurare;
 
-e) să judece acțiunile în nulitate și în rezoluțiune a concordatului preventiv.
+e) judecarea contestațiilor potrivit art. 29^1;
+
+f) dispunerea, prin încheiere, a menținerii sau prelungirii suspendării judiciare a executărilor silite contra debitorilor sau ridicarea suspendării în condițiile prezentului capitol;
+
+g) soluționarea cererii de închidere a procedurii de concordat;
+
+h) orice alte atribuții prevăzute de lege.
+
+(2) Judecătorul-sindic, trimestrial, analizează și ia act de stadiul procedurii, în baza rapoartelor întocmite de administratorul concordatar, putând stabili, în condițiile legii, și alte obligații în sarcina debitorului.

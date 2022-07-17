@@ -32,7 +32,7 @@ k) verificarea creanțelor și, atunci când este cazul, formularea de obiecțiu
 
 l) încasarea creanțelor, urmărirea încasării creanțelor referitoare la bunurile din averea debitorului sau la sumele de bani transferate de către debitor înainte de deschiderea procedurii, formularea și susținerea acțiunilor în pretenții pentru încasarea creanțelor debitorului, pentru aceasta putând angaja avocați;
 
-m) încheierea de tranzacții, descărcarea de datorii, descărcarea fideijusorilor, renunțarea la garanții reale, cu condiția confirmării acestor operațiuni de către judecătorul-sindic;
+m) încheierea de tranzacții, descărcarea de obligații, descărcarea fidejusorilor, renunțarea la garanții reale, cu condiția confirmării acestor operațiuni de către judecătorul-sindic;
 
 n) sesizarea judecătorului-sindic în legătură cu orice problemă care ar cere o soluționare de către acesta;
 

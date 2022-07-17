@@ -6,8 +6,10 @@ cale: ["Titlul I", "Capitolul III", "Secțiunea 1"]
 
 # Articolul 22
 
-(1) Votul creditorilor concordatari poate fi exercitat și prin corespondență.
+(1) Votul creditorilor concordatari poate fi exercitat și prin corespondență, inclusiv prin mijloace de comunicare rapidă.
 
-(2) Ședința adunării creditorilor concordatari va fi organizată și prezidată de administratorul concordatar.
+(2) O ședință colectivă a creditorilor concordatari poate fi organizată și prezidată de administratorul concordatar, dacă votul asupra planului urmează a se acorda în cadrul unei astfel de ședințe.
 
-(3) La adunările creditorilor concordatari va fi invitat și debitorul.
+(3) La ședințele creditorilor concordatari va putea fi invitat și debitorul.
+
+(4) În cazul în care ședința colectivă a creditorilor se organizează pe o platformă electronică indicată de administratorul concordatar în convocator, procesul-verbal al ședinței va fi semnat doar de reprezentantul administratorului concordatar și va fi comunicat, prin mijloace de comunicare rapidă, tuturor creditorilor care au participat la ședință, inclusiv celor care și-au exercitat votul prin corespondență.

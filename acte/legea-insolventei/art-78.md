@@ -8,11 +8,11 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a", "§2"]
 
 (1) Creditorul titular al unei creanțe ce beneficiază de o cauză de preferință poate solicita judecătorului-sindic, cu citarea comitetului creditorilor, a administratorului special și a administratorului judiciar, ridicarea suspendării prevăzute la art. 75 alin. (1) cu privire la creanța sa și valorificarea imediată, în cadrul procedurii, cu aplicarea corespunzătoare a dispozițiilor art. 154-158 și cu condiția achitării din preț a cheltuielilor prevăzute la art. 159 alin. (1) pct. 1, a bunului asupra căruia poartă cauza de preferință, în una dintre următoarele situații:
 
-A. atunci când valoarea obiectului garanției, determinată de un evaluator conform standardelor internaționale de evaluare, este pe deplin acoperită de valoarea totală a creanțelor și a părților de creanțe garantate cu acel obiect, dacă:
+A. atunci când valoarea obiectului garanției, determinată de un evaluator autorizat, este pe deplin acoperită de valoarea totală a creanțelor și a părților de creanțe garantate cu acel obiect, dacă:
 
 a) obiectul garanției nu prezintă o importanță determinantă pentru reușita planului de reorganizare propus;
 
-b) obiectul garanției face parte dintr-un subansamblu funcțional, iar prin desprinderea și vânzarea lui separată, valoarea bunurilor rămase nu se diminuează;
+b) obiectul garanției face parte dintr-un ansamblu independent, iar prin desprinderea și vânzarea lui separată, valoarea bunurilor rămase nu se diminuează;
 
 B. atunci când nu există o protecție corespunzătoare a creanței garantate în raport cu obiectul garanției, din cauza:
 
@@ -32,4 +32,4 @@ c) novația obligației de garanție prin constituirea unei garanții suplimenta
 
 (3) În cererea de ridicare a suspendării creditorul trebuie să facă dovada faptului prevăzut la alin. (1) lit. A pct. b), rămânându-i debitorului/administratorului judiciar sau altei părți interesate sarcina producerii dovezii contrare și, respectiv, a celorlalte elemente.
 
-(4) Valoarea bunului asupra căruia poartă cauza de preferință se va stabili printr-o evaluare efectuată de către un evaluator desemnat potrivit prevederilor art. 61.
+(4) Valoarea bunului asupra căruia poartă cauza de preferință se va stabili printr-o evaluare efectuată de către un evaluator autorizat desemnat potrivit prevederilor art. 61.

@@ -26,7 +26,7 @@ h) primirea plăților pe seama debitorului și consemnarea lor în contul averi
 
 i) vânzarea bunurilor din averea debitorului, potrivit prevederilor prezentei legi;
 
-j) sub condiția confirmării de către judecătorul-sindic, încheierea de tranzacții, descărcarea de datorii, descărcarea fideijusorilor, renunțarea la garanții reale;
+j) sub condiția confirmării de către judecătorul-sindic, încheierea de tranzacții, descărcarea de obligații, descărcarea fidejusorilor, renunțarea la garanții reale;
 
 k) sesizarea judecătorului-sindic cu orice problemă care ar cere o soluționare de către acesta;
 

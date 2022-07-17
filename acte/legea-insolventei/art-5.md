@@ -28,7 +28,11 @@ c) asigurarea finanțării capitalului de lucru în limite curente;
 
 4. administrator special este persoana fizică sau juridică desemnată de adunarea generală a acționarilor/asociaților/membrilor debitorului, împuternicită să le reprezinte interesele în procedură și, atunci când debitorului i se permite să își administreze activitatea, să efectueze, în numele și pe contul acestuia, actele de administrare necesare;
 
+4^1. ansamblu independent reprezintă un grup de bunuri ale debitorului care asigură realizarea unor bunuri sau servicii și permite desfășurarea activității întreprinderii;
+
 5. averea debitorului reprezintă totalitatea bunurilor și drepturilor sale patrimoniale, inclusiv cele dobândite în cursul procedurii insolvenței, care pot face obiectul executării silite potrivit Codului de procedură civilă;
+
+5^1. avertizarea timpurie reprezintă alertarea asupra existenței unor circumstanțe care ar putea da naștere stării de dificultate sau de insolvență a debitorului și care îi pot semnala acestuia necesitatea de a acționa fără întârziere și/sau furnizarea, cu titlu gratuit, a unor informații cu privire la soluții de redresare;
 
 6. Buletinul procedurilor de insolvență, denumit în continuare BPI, este publicația editată de Oficiul Național al Registrului Comerțului, care are drept scop publicarea citațiilor, convocărilor, notificărilor și comunicărilor actelor de procedură efectuate de instanțele judecătorești, administratorul judiciar/lichidatorul judiciar după deschiderea procedurii de insolvență prevăzute de prezenta lege, precum și a altor acte care, potrivit legii, trebuie publicate;
 
@@ -41,6 +45,10 @@ b) sediul profesional al persoanei fizice care exercită o activitate economică
 c) domiciliul persoanei fizice care nu exercită o activitate economică sau o profesie independentă;
 
 8. cererea comună de deschidere a procedurii insolvenței este cererea formulată de debitor sau creditor, având drept scop deschiderea procedurii insolvenței în mod concomitent împotriva a 2 sau a mai multor membri ai grupului de societăți, în cadrul unor dosare separate, repartizate spre soluționare aceluiași judecător-sindic;
+
+8^1. contracte în derulare reprezintă acele contracte care nu au fost executate în totalitate sau substanțial de toate părțile la data confirmării acordului de restructurare sau, după caz, la data deschiderii procedurii concordatului preventiv sau insolvenței;
+
+8^2. contracte în derulare esențiale reprezintă contractele din categoria prevăzută la pct. 8^1 necesare pentru continuarea activității curente, inclusiv cele care au ca obiect furnizarea unor bunuri sau servicii, a cărei suspendare ar duce la întreruperea acesteia, acestea incluzând fără a se limita la contracte de leasing, licență, franciză, furnizare pe termen lung, cum ar fi energie electrică, apă, telecomunicații, gaze;
 
 9. controlul este capacitatea de a determina sau influența în mod dominant, direct ori indirect, politica financiară și operațională a unei societăți sau deciziile la nivelul organelor societare. O persoană va fi considerată ca deținând controlul atunci când:
 
@@ -92,7 +100,11 @@ a) o reducere a cuantumului creanței și/sau a accesoriilor acesteia la care cr
 
 b) o reducere a garanțiilor ori reeșalonarea plăților în defavoarea creditorului, fără acordul expres al acestuia;
 
-17. concordat preventiv este un contract încheiat între debitorul în dificultate financiară, pe de o parte, și creditorii care dețin cel puțin 75% din valoarea creanțelor acceptate și necontestate, pe de altă parte, omologat de judecătorul-sindic, contract prin care debitorul propune un plan de redresare și de realizare a creanțelor acestor creditori, iar creditorii acceptă să sprijine eforturile debitorului de depășire a dificultății în care se află;
+16^1. creanțele în litigiu reprezintă creanțele a căror existență sau întindere este contestată și în privința cărora nu s-a pronunțat o hotărâre definitivă până la data întocmirii acordului de restructurare sau, după caz, a deschiderii procedurii de concordat;
+
+16^2. creanțe neafectate reprezintă creanțele care nu sunt modificate în mod direct de un acord de restructurare sau de un concordat preventiv; orice creanță neinclusă în lista creanțelor afectate este creanță neafectată;
+
+17. Abrogat.
 
 18. creanțe salariale sunt creanțele ce izvorăsc din raporturi de muncă și raporturi asimilate între debitor și angajații acestuia. Aceste creanțe sunt înregistrate din oficiu în tabelul de creanțe de către administratorul judiciar/lichidatorul judiciar;
 
@@ -104,7 +116,7 @@ b) o reducere a garanțiilor ori reeșalonarea plăților în defavoarea credito
 
 22. creditori chirografari sunt creditorii debitorului înscriși în tabelele de creanțe care nu beneficiază de o cauză de preferință. Sunt creditori chirografari și creditorii care beneficiază de cauze de preferință, ale căror creanțe nu sunt acoperite în totalitate de valoarea privilegiilor, a ipotecilor sau a gajurilor deținute, pentru partea de creanță neacoperită. Simpla înscriere în Arhiva Electronică de Garanții Reale Mobiliare a unei creanțe nu determină transformarea acesteia în creanță care beneficiază de o cauză de preferință;
 
-23. creditori indispensabili sunt creditorii chirografari care furnizează servicii, materii prime, materiale sau utilități fără de care activitatea debitorului nu se poate desfășura și care nu pot fi înlocuiți de niciun alt furnizor care oferă servicii, materii prime, materiale sau utilități de același fel, în aceleași condiții financiare;
+23. creditori indispensabili sunt furnizorii care nu pot fi înlocuiți în condiții economice sau financiare rezonabile, raportat la continuarea activității debitorului;
 
 24. creditor străin este creditorul al cărui domiciliu sau, după caz, sediu este stabilit într-un stat străin;
 
@@ -118,7 +130,11 @@ c) în cazul insolvenței transfrontaliere, momentul la care hotărârea de desc
 
 26. debitor este persoana fizică sau juridică care poate fi subiect al unei proceduri prevăzute de prezenta lege;
 
-27. debitor în dificultate financiară este debitorul care, deși execută sau este capabil să execute obligațiile exigibile, are un grad de lichiditate pe termen scurt redus și/sau un grad de îndatorare pe termen lung ridicat, ce pot afecta îndeplinirea obligațiilor contractuale în raport cu resursele generate din activitatea operațională sau cu resursele atrase prin activitatea financiară;
+26^1. descărcare definitivă de obligații reprezintă stingerea, în condițiile prezentei legi, a diferențelor dintre datoriile existente la data deschiderii procedurii și a datoriilor reduse printr-un acord de restructurare, plan de concordat sau de reorganizare, după caz, ca urmare a închiderii procedurii pentru motivul îndeplinirii cu succes a acordului/planului propus în condițiile legii. În cazul falimentului, aceasta operează în baza hotărârii definitive de închidere a procedurii;
+
+26^2. dificultatea reprezintă starea generată de orice împrejurare care determină o afectare temporară a activității ce dă naștere unei amenințări reale și grave la adresa capacității viitoare a debitorului de a-și plăti datoriile la scadență, dacă nu sunt luate măsuri adecvate; debitorul în stare de dificultate este capabil să își execute obligațiile pe măsură ce devin scadente;
+
+27. Abrogat.
 
 28. extras al raportului de activitate reprezintă un rezumat al măsurilor luate de administratorul judiciar/lichidatorul judiciar. Menționarea următoarelor elemente este obligatorie:
 
@@ -136,11 +152,11 @@ f) măsuri privind acordarea unei protecții corespunzătoare creditorului care 
 
 g) stadiul efectuării inventarierii, dacă este cazul;
 
-29. insolvența este acea stare a patrimoniului debitorului care se caracterizează prin insuficiența fondurilor bănești disponibile pentru plata datoriilor certe, lichide și exigibile, astfel:
+28^1. finanțare intermediară înseamnă orice finanțare, inclusiv constituire de garanții, credit furnizor cu termen de plată mai mare de 90 de zile, acordată de un creditor existent sau un creditor nou, pentru perioada suspendării executărilor silite individuale, în procedura concordatului preventiv și pe durata perioadei de observație, în procedura insolvenței. Aceasta trebuie să fie rezonabilă și imediat necesară pentru ca activitatea debitorului să se poată derula în continuare sau pentru ca valoarea afacerii debitorului să fie păstrată ori sporită;
 
-a) insolvența debitorului se prezumă atunci când acesta, după 60 de zile de la scadență, nu a plătit datoria sa față de creditor; prezumția este relativă;
+28^2. finanțare nouă înseamnă orice finanțare, inclusiv constituire de garanții, credit furnizor cu termen de plată mai mare de 90 de zile, acordată de un creditor existent sau un creditor nou, în vederea punerii în aplicare a unui acord/plan de restructurare/plan de reorganizare și inclusă în acesta;
 
-b) insolvența este iminentă atunci când se dovedește că debitorul nu va putea plăti la scadență datoriile exigibile angajate, cu fondurile bănești disponibile la data scadenței;
+29. insolvența este acea stare a patrimoniului debitorului care se caracterizează prin insuficiența fondurilor bănești disponibile pentru plata datoriilor certe, lichide și exigibile și care se prezumă atunci când debitorul, după 60 de zile de la scadență, nu a plătit datoria sa față de creditor; prezumția este relativă;
 
 30. insolvența instituției de credit este acea stare a instituției de credit aflate în una dintre următoarele situații:
 
@@ -166,7 +182,7 @@ c) retragerea autorizației în cazul asigurătorului rezidual rezultat din proc
 
 35. grup de societăți înseamnă două sau mai multe societăți interconectate prin control și/sau deținerea participațiilor calificate;
 
-36. mandat ad-hoc este o procedură confidențială, declanșată la cererea debitorului în dificultate financiară, prin care un mandatar ad-hoc, desemnat de instanță, negociază cu creditorii în scopul realizării unei înțelegeri între unul sau mai mulți dintre aceștia și debitor, în vederea depășirii stării de dificultate în care se află;
+36. Abrogat.
 
 37. membru al grupului poate fi oricare din societățile grupului, indiferent dacă este societatea-mamă sau un membru controlat al grupului;
 
@@ -196,9 +212,15 @@ d) compensarea, până la obținerea unei sume nete (off-set), a oricăror valor
 
 42. perioada de observație este perioada cuprinsă între data deschiderii procedurii insolvenței și data confirmării planului de reorganizare sau, după caz, a intrării în faliment;
 
+42^1. perioada suspectă reprezintă oricare dintre intervalele prevăzute de prezenta lege, anterioare deschiderii unei proceduri de insolvență, în care sunt încheiate acte sau operațiuni frauduloase ale debitorului în dauna drepturilor creditorilor, supuse verificării potrivit prevederilor prezentei legi;
+
 43. piața reglementată este sistemul de tranzacționare prevăzut de art. 125 din Legea nr. 297/2004 privind piața de capital, cu modificările și completările ulterioare;
 
+43^1. procedura acordului de restructurare reprezintă procedura de prevenire a insolvenței prin care debitorul supune confirmării judecătorului-sindic un acord de restructurare negociat în prealabil cu creditorii ale căror creanțe sunt afectate și aprobat în condițiile prezentei legi, în baza căruia își redresează activitatea și își achită total sau parțial creanțele afectate în perioada stabilită prin acordul de restructurare;
+
 44. procedura colectivă este procedura în care creditorii participă împreună la urmărirea și recuperarea creanțelor lor, în modalitățile prevăzute de prezenta lege;
+
+44^1. procedura concordatului preventiv reprezintă procedura judiciară de prevenire a insolvenței, a cărei deschidere suspendă executările silite în condițiile prezentei legi, iar debitorul își redresează activitatea și își achită total sau parțial creanțele afectate în baza unui plan de restructurare votat de creditorii ale căror creanțe sunt afectate și omologat de judecătorul-sindic;
 
 45. procedura falimentului este procedura de insolvență, concursuală, colectivă și egalitară, care se aplică debitorului în vederea lichidării averii acestuia pentru acoperirea pasivului, urmată de radierea debitorului din registrul în care este înmatriculat;
 
@@ -216,9 +238,9 @@ d) compensarea, până la obținerea unei sume nete (off-set), a oricăror valor
 
 52. profesia liberală este profesia exercitată în baza unei calificări profesionale, cu titlu personal, pe propria răspundere și în mod independent, implicând activități de natură intelectuală în interesul clientului și servind interesul public. Caracteristice pentru aceste profesii sunt: existența unui cod de etică, pregătirea profesională continuă și confidențialitatea relațiilor cu clientul;
 
-53. programul de plată a creanțelor este graficul de achitare a acestora menționat în planul de reorganizare care include:
+53. programul de plată a creanțelor este graficul de achitare a creanțelor, menționat în acordul de restructurare, în planul de restructurare sau în planul de reorganizare, care include:
 
-a) cuantumul sumelor pe care debitorul se obligă să le plătească creditorilor, dar nu mai mult decât sumele datorate conform tabelului definitiv de creanțe; în cazul creditorilor beneficiari ai unei cauze de preferință sumele vor putea include și dobânzile;
+a) cuantumul sumelor pe care debitorul se obligă să le plătească creditorilor; dar nu mai mult decât sumele datorate conform listei creanțelor afectate sau tabelului definitiv de creanțe; în cazul creditorilor beneficiari ai unei cauze de preferință sumele vor putea include și dobânzile;
 
 b) termenele la care debitorul urmează să plătească aceste sume;
 
@@ -238,7 +260,7 @@ c) restrângerea activității prin lichidarea parțială sau totală a activulu
 
 58. sediul principal este, în situația procedurii de insolvență cu element de extraneitate, locul în care se află, într-un mod verificabil de către terți, centrul principal de conducere, supraveghere și gestiune a activității statutare a persoanei juridice, chiar dacă hotărârile organului de conducere respectiv sunt adoptate potrivit directivelor transmise de membri, acționari sau asociați din alte state;
 
-59. sediul profesional este locul în care funcționează, într-un mod verificabil de către terți, conducerea activității economice ori a exercitării profesiei independente a persoanei fizice;
+59. sediul profesional este locul în care funcționează, într-un mod verificabil de către terți, conducerea activității economice ori a exercitării profesiei liberale a persoanei fizice;
 
 60. sistemul alternativ de tranzacționare este sistemul de tranzacționare prevăzut la art. 2 alin. (1) pct. 26 din Legea nr. 297/2004, cu modificările și completările ulterioare;
 
@@ -256,7 +278,7 @@ b) pentru bunurile și drepturile pe care proprietarul sau titularul trebuie să
 
 c) pentru creanțe - statul pe teritoriul căruia se află centrul principalelor interese ale debitorului creanței, astfel cum este determinat la pct. 7;
 
-65. subansamblul funcțional reprezintă un grup de bunuri ale debitorului care asigură realizarea unui produs finit, de sine stătător, sau permite desfășurarea unei afaceri independente;
+65. Abrogat.
 
 66. supravegherea exercitată de administratorul judiciar, în condițiile în care nu s-a ridicat dreptul de administrare al debitorului, constă în analiza permanentă a activității acestuia, avizarea prealabilă atât a măsurilor care implică patrimonial debitorul, cât și a celor menite să conducă la restructurarea/ reorganizarea acestuia și urmărirea operațiunilor efectuate în baza avizului prealabil. Avizarea se efectuează având la bază o raportare întocmită de către administratorul special, care menționează și faptul că au fost verificate și că sunt îndeplinite condițiile privind realitatea și oportunitatea operațiunilor juridice supuse avizării. Supravegherea operațiunilor de gestionare a patrimoniului debitorului se face prin avizul prealabil acordat cel puțin cu privire la următoarele operațiuni:
 
@@ -286,7 +308,7 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 
 70. tabelul suplimentar cuprinde toate creanțele născute după data deschiderii procedurii generale și până la data începerii procedurii falimentului, acceptate de către lichidatorul judiciar în urma verificării acestora. În tabel vor fi menționate atât suma solicitată de către creditor, cât și suma acceptată și rangul de preferință;
 
-71. testul creditorului privat reprezintă analiza comparativă a gradului de îndestulare a creanței bugetare prin raportare la un creditor privat diligent, în cadrul unei proceduri de prevenire a insolvenței sau reorganizare, comparativ cu o procedură de faliment. Analiza are la bază un raport de evaluare întocmit de un evaluator sau un alt specialist și se raportează inclusiv la durata unei proceduri de faliment comparativ cu programul de plăți propus. Nu constituie ajutor de stat situația în care testul creditorului privat atestă faptul că distribuțiile pe care le-ar primi creditorul bugetar în cazul unei proceduri de prevenire a insolvenței sau reorganizare sunt superioare celor pe care le-ar primi într-o procedură de faliment;
+71. testul creditorului privat reprezintă analiza comparativă a gradului de îndestulare a creanței bugetare prin raportare la un creditor mediu diligent, în cadrul unei proceduri de prevenire a insolvenței sau reorganizare, comparativ cu o procedură de faliment. Analiza are la bază un raport de evaluare întocmit de un evaluator autorizat și se raportează inclusiv la durata unei proceduri de faliment comparativ cu programul de plăți propus. Nu constituie ajutor de stat situația în care testul creditorului privat atestă faptul că distribuțiile pe care le-ar primi creditorul bugetar în cazul unei proceduri de prevenire a insolvenței sau reorganizare sunt superioare celor pe care le-ar primi într-o procedură de faliment. Testul creditorului privat poate fi efectuat și la solicitarea părții care propune un acord/plan de restructurare sau un plan de reorganizare, pe cheltuiala acesteia, de un expert independent, inclusiv de practicianul în insolvență din cadrul procedurii, și va fi comunicat creditorului bugetar odată cu acordul de restructurare/planul de restructurare sau odată cu planul de reorganizare;
 
 72. valoarea-prag reprezintă cuantumul minim al creanței, pentru a putea fi introdusă cererea de deschidere a procedurii de insolvență. Valoarea-prag este de 50.000 lei atât pentru creditori, cât și pentru debitori, inclusiv pentru cererile formulate de lichidatorul numit în procedura de lichidare prevăzută de Legea societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, pentru creanțe de altă natură decât cele salariale, iar pentru salariați este de 6 salarii medii brute pe economie/salariat.
 

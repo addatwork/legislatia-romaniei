@@ -8,7 +8,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a", "§1"]
 
 (1) Toate procedurile prevăzute de prezentul capitol, cu excepția apelului, sunt de competența tribunalului sau, dacă este cazul, a tribunalului specializat în a cărui circumscripție debitorul și-a avut sediul social/profesional cel puțin 6 luni anterior datei sesizării instanței. Dacă în cadrul tribunalului a fost creată o secție specială de insolvență, acesteia îi aparține competența pentru derularea procedurilor prevăzute de prezenta lege.
 
-(2) Sediul social/profesional al debitorului este cel cu care figurează acesta în registrul comerțului, respectiv în registrul societăților agricole sau în registrul asociaților și fundațiilor. În cazul în care sediul a fost schimbat cu mai puțin de 6 luni anterior depunerii cererii de deschidere a procedurii insolvenței, sediul social/profesional al debitorului este cel cu care acesta figura la registrul comerțului, respectiv în registrul societăților agricole sau în registrul asociațiilor și fundațiilor înainte de schimbare.
+(2) Sediul social/profesional al debitorului este cel cu care figurează acesta în registrul în care este înregistrat. În cazul în care sediul a fost schimbat cu mai puțin de 6 luni anterior depunerii cererii de deschidere a procedurii insolvenței, sediul social/profesional al debitorului este cel cu care acesta figura în registrul în care acesta era înregistrat.
 
 (3) Tribunalul, legal învestit cu o cerere de deschidere a procedurii insolvenței potrivit alin. (1), rămâne competent să soluționeze cauza, indiferent de schimbările ulterioare de sediu al debitorului.
 

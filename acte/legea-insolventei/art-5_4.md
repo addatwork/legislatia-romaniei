@@ -1,0 +1,11 @@
+---
+articol: 5^4
+titlu: ""
+cale: ["Titlul preliminar", "Capitolul III"]
+---
+
+# Articolul 5^4
+
+(1) Ministerul Antreprenoriatului și Turismului pune la dispoziție o linie telefonică de îndrumare și asistență în domeniul avertizării timpurii, pentru o evaluare generală a afacerii în vederea accesării unor soluții de redresare.
+
+(2) Procedura de acordare a îndrumării și asistenței se stabilește prin ordin al ministrului antreprenoriatului și turismului.
