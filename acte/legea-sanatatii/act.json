@@ -1,15 +1,15 @@
 {
   "cod": "legea-sanatatii",
   "titlu": "Legea sănătății (Legea nr. 95/2006)",
-  "in_vigoare_din": "2022-07-10",
+  "in_vigoare_din": "2022-07-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 652 din 28 august 2015",
   "act_modificator": {
-    "titlu": "Legea nr. 198/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 681 din 7 iulie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257364"
+    "titlu": "Ordonanța Guvernului nr. 14/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 711 din 15 iulie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257548"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257055",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257129",
   "articole": 1083,
   "cuprins": [
     {
@@ -835,7 +835,7 @@
     {
       "nivel": 0,
       "eticheta": "Titlul XVII",
-      "denumire": "Înființarea, organizarea și funcționarea Școlii Naționale de Sănătate Publică și Management Sanitar"
+      "denumire": "Înființarea, organizarea și funcționarea Institutului Național de Management al Serviciilor de Sănătate"
     },
     {
       "nivel": 0,
