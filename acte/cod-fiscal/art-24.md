@@ -10,7 +10,7 @@ cale: ["Titlul II", "Capitolul II"]
 
 a) dividendele distribuite unei persoane juridice române, societate-mamă, de o filială a sa situată într-un stat membru, inclusiv cele distribuite sediului său permanent situat într-un alt stat membru decât cel al filialei, dacă persoana juridică română întrunește cumulativ următoarele condiții:
 
-1. are una dintre următoarele forme de organizare: societate în nume colectiv, societate în comandită simplă, societate pe acțiuni, societate în comandită pe acțiuni, societate cu răspundere limitată;
+1. este constituită ca o «societate pe acțiuni», «societate în comandită pe acțiuni», «societate cu răspundere limitată», «societate în nume colectiv», «societate în comandită simplă» sau are forma de organizare a unei alte persoane juridice aflate sub incidența legislației române;
 
 2. plătește impozit pe profit, potrivit prevederilor titlului II, fără posibilitatea unei opțiuni sau exceptări, sau un alt impozit care substituie impozitul pe profit, potrivit legislației naționale;
 

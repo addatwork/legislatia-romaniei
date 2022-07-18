@@ -10,9 +10,23 @@ cale: ["Titlul II", "Capitolul V"]
 
 (2) Impozitul pe dividende se stabilește prin aplicarea unei cote de impozit de 5% asupra dividendului brut plătit unei persoane juridice române. Impozitul pe dividende se declară și se plătește la bugetul de stat, până la data de 25 inclusiv a lunii următoare celei în care se plătește dividendul.
 
-(3) Prin excepție de la prevederile alin. (1) și (2), în cazul în care dividendele distribuite, potrivit legii, nu au fost plătite până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende aferent se plătește, după caz, până la data de 25 ianuarie a anului următor, respectiv până la data de 25 a primei luni a anului fiscal modificat următor anului în care s-a aprobat distribuirea dividendelor. Aceste prevederi nu se aplică pentru dividendele distribuite și neplătite până la sfârșitul anului în care s-a aprobat distribuirea acestora, dacă persoana juridică română care primește dividendele îndeplinește condițiile prevăzute la alin. (4) în ultima zi a anului calendaristic sau în ultima zi a anului fiscal modificat, după caz.
+(3) Prin excepție de la prevederile alin. (1) și (2), în cazul în care dividendele distribuite, potrivit legii, nu au fost plătite până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende aferent se plătește, după caz, până la data de 25 ianuarie a anului următor, respectiv până la data de 25 a primei luni a anului fiscal modificat următor anului în care s-a aprobat distribuirea dividendelor. Aceste prevederi nu se aplică pentru dividendele distribuite și neplătite până la sfârșitul anului în care s-a aprobat distribuirea acestora, dacă în ultima zi a anului fiscal respectiv, calendaristic sau modificat, după caz, sunt îndeplinite condițiile prevăzute la alin. (4) lit. a) și b).
 
-(4) Prevederile prezentului articol nu se aplică în cazul dividendelor plătite de o persoană juridică română unei alte persoane juridice române, dacă persoana juridică română care primește dividendele deține, la data plății dividendelor, minimum 10% din titlurile de participare ale celeilalte persoane juridice, pe o perioadă de un an împlinit până la data plății acestora inclusiv.
+(4) Prevederile prezentului articol nu se aplică în cazul dividendelor plătite de o persoană juridică română unei alte persoane juridice române, dacă, la data plății dividendelor, fiecare dintre aceste persoane îndeplinește cumulativ următoarele condiții:
+
+a) persoana juridică beneficiară a dividendelor:
+
+(i) deține minimum 10% din titlurile de participare ale persoanei juridice române care plătește dividendele, pe o perioadă de un an împlinit până la data plății acestora inclusiv;
+
+(ii) este constituită ca o «societate pe acțiuni», «societate în comandită pe acțiuni», «societate cu răspundere limitată», «societate în nume colectiv», «societate în comandită simplă» sau are forma de organizare a unei alte persoane juridice aflate sub incidența legislației române;
+
+(iii) plătește, fără posibilitatea unei opțiuni sau exceptări, impozit pe profit sau orice alt impozit care substituie impozitul pe profit;
+
+b) persoana juridică care plătește dividendele:
+
+(i) este constituită ca o «societate pe acțiuni», «societate în comandită pe acțiuni», «societate cu răspundere limitată», «societate în nume colectiv», «societate în comandită simplă» sau are forma de organizare a unei alte persoane juridice aflate sub incidența legislației române;
+
+(ii) plătește, fără posibilitatea unei opțiuni sau exceptări, impozit pe profit sau orice alt impozit care substituie impozitul pe profit.
 
 (5) Prevederile prezentului articol nu se aplică în cazul dividendelor plătite de o persoană juridică română:
 

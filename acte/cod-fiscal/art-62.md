@@ -12,7 +12,7 @@ a) ajutoarele, indemnizațiile și alte forme de sprijin cu destinație special�
 
 b) indemnizațiile pentru incapacitate temporară de muncă acordate, potrivit legii, persoanelor fizice, altele decât cele care obțin venituri din salarii și asimilate salariilor;
 
-c) indemnizațiile pentru: risc maternal, maternitate, creșterea copilului și îngrijirea copilului bolnav, potrivit legii;
+c) indemnizațiile pentru: risc maternal, maternitate, creșterea copilului și îngrijirea copilului bolnav, îngrijirea pacientului cu afecțiuni oncologice, potrivit legii;
 
 d) recompense acordate conform legii din fonduri publice;
 

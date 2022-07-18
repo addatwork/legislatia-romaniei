@@ -150,7 +150,7 @@ v) contravaloarea cheltuielilor suportate de angajator/plătitor cu efectuarea t
 
 w) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele vor fi acordate fără necesitatea de prezentare a documentelor justificative;
 
-y) acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea angajaților pentru împiedicarea răspândirii bolilor care pun în pericol sănătatea angajaților și cea publică.
+y) contravaloarea cheltuielilor suportate de angajator/plătitor cu acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul împiedicării răspândirii bolilor care pun în pericol sănătatea acestora și cea publică.
 
 x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
 
