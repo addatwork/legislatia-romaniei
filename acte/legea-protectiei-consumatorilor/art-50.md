@@ -20,4 +20,16 @@ e) încălcarea dispozițiilor art. 9^1, art. 9^2 și art. 9^3, cu amendă contr
 
 f) încălcarea dispozițiilor art. 9^4-9^11, cu amendă contravențională de la 3.000 lei la 30.000 lei.
 
+g) încălcarea dispozițiilor art. 4 alin. (4), cu amendă contravențională de la 50.000 lei la 500.000 lei.
+
 (2) Sancțiunile se pot aplica și persoanelor juridice.
+
+(3) Individualizarea sancțiunilor prevăzute la alin. (1) lit. g) se face ținând seama de gravitatea și durata faptei, cu respectarea principiului eficacității, proporționalității și al efectului disuasiv al sancțiunii aplicate. Prin instrucțiuni adoptate de către Autoritatea Națională pentru Protecția Consumatorilor se stabilește mecanismul de individualizare și aplicare, precum și celelalte elemente în funcție de care se face individualizarea sancțiunilor, precum:
+
+a) veniturile totale anuale ale întreprinderii realizate pe teritoriul României, veniturile realizate la nivelul unui punct de lucru sau alte tipuri de venituri;
+
+b) circumstanțele atenuante și agravante;
+
+c) capacitatea întreprinderii de a plăti amenda;
+
+d) majorarea specifică pe care o poate stabili Autoritatea Națională pentru Protecția Consumatorilor în realizarea efectului disuasiv.
