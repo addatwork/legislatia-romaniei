@@ -1,10 +1,12 @@
 ---
 articol: 16
-titlu: "Exceptări de la dreptul de retragere"
+titlu: ""
 cale: ["Capitolul III"]
 ---
 
-# Articolul 16 - Exceptări de la dreptul de retragere
+# Articolul 16
+
+(1) Exceptări de la dreptul de retragere
 
 Sunt exceptate de la dreptul de retragere prevăzut la art. 9-15 în ceea ce privește contractele la distanță și contractele în afara spațiilor comerciale următoarele:
 
