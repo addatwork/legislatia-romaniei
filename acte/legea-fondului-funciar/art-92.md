@@ -8,7 +8,7 @@ cale: ["Capitolul VII"]
 
 (1) Amplasarea construcțiilor de orice fel, definite la art. 91 alin. (2), pe terenuri agricole din extravilan, pe cele amenajate cu lucrări de îmbunătățiri funciare, precum și pe cele plantate cu vii și livezi, parcuri naționale, rezervații, monumente, ansambluri arheologice și istorice, este interzisă.
 
-(2) Prin excepție de la prevederile alin. (1), pe terenurile agricole de clasa a III-a, a IV-a și a V-a de calitate, având categoria de folosință arabil, vii și livezi, precum și pe cele amenajate cu lucrări de îmbunătățiri funciare, situate în extravilan, în baza autorizației de construire și a aprobării scoaterii definitive sau temporare din circuitul agricol, pot fi amplasate următoarele obiective de investiție:
+(2) Prin excepție de la prevederile alin. (1), pe terenurile agricole de clasa a III-a, a IV-a și a V-a de calitate, având categoria de folosință arabil, pășune, vii și livezi, precum și pe cele amenajate cu lucrări de îmbunătățiri funciare, situate în extravilan, în baza autorizației de construire și a aprobării scoaterii definitive sau temporare din circuitul agricol, pot fi amplasate următoarele obiective de investiție:
 
 a) care fac obiectul unor proiecte publice și private și pot genera efecte poluante factorilor de mediu;
 
@@ -28,19 +28,25 @@ h) pentru îmbunătățiri funciare și regularizarea cursurilor de apă, respec
 
 i) infrastructuri de comunicații radio-TV sau telefonie, drumuri publice și private, drumuri tehnologice.
 
+j) specifice producerii de energie electrică din surse regenerabile: capacități de producție a energiei solare, energiei eoliene, energiei din biomasă, biolichide și biogaz, unități de stocare a electricității, stații de transformare sau alte sisteme similare care se pot amplasa pe terenurile agricole situate în extravilan, în suprafață de maximum 50 ha.
+
 (3) Pe terenurile agricole din extravilan de clasa I și a II-a de calitate, precum și pe terenurile ocupate de parcuri naționale, rezervații, monumente, ansambluri arheologice și istorice se pot amplasa, în baza autorizației de construire și a aprobării scoaterii definitive sau temporare din circuitul agricol, doar construcțiile care servesc activităților agricole, cu destinație militară, căile ferate, șoselele de importanță deosebită, liniile electrice de înaltă tensiune, forarea și echiparea sondelor, lucrările aferente exploatării țițeiului și gazului, conductele magistrale de transport gaze sau petrol, lucrările de gospodărire a apelor, canalizare și realizarea de surse de apă, precum și pentru îmbunătățiri funciare și regularizarea cursurilor de apă, respectiv: irigații, desecări, taluzări, protecția malurilor și altele asemenea.
 
 (4) Culturile energetice nonagricole se pot înființa numai pe terenurile arabile, de clasa a IV-a - a V-a de calitate, stabilită de către oficiile de studii pedologice și agrochimice. Distanța minimă la care se amplasează aceste culturi față de celelalte culturi agricole învecinate este egală cu cel puțin înălțimea culturii energetice ajunse la maturitate.
 
 (4^1) În situația în care se realizează lucrări de împădurire, crearea de suprafețe împădurite sau perdele de protecție pe terenuri agricole situate în extravilan, se aplică procedura cu privire la scoaterea din circuitul agricol a terenurilor, fără plata tarifului la Fondul de ameliorare a fondului funciar.
 
-(5) Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan, precum și a terenurilor silvice se face cu plata tarifelor prevăzute în anexele nr. 1 și 2 la prezenta lege de către beneficiari. Din aceste tarife se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Dezvoltării Rurale, respectiv a Ministerului Apelor și Pădurilor.
+(4^2) În situația în care se realizează obiectivele prevăzute la alin. (2) lit. j), suprafața de teren agricol situată în extravilan, cu excepția terenurilor având categoria de folosință arabil, se poate utiliza în sistem dual atât pentru producția agricolă, cât și pentru producerea de energie electrică din surse regenerabile. În aceste cazuri, scoaterea definitivă sau temporară din circuitul agricol se poate face numai pentru suprafețele de teren ocupate de aceste obiective de investiție, restul suprafeței rămânând în circuitul agricol.
+
+(5) Scoaterea definitivă sau temporară din circuitul agricol a terenurilor agricole situate în extravilan, precum și a terenurilor silvice se face la momentul autorizării construcției, cu plata tarifelor prevăzute în anexele nr. 1 și 2 la prezenta lege de către beneficiari. Din aceste tarife se constituie Fondul de ameliorare a fondului funciar, aflat la dispoziția Ministerului Agriculturii și Dezvoltării Rurale, respectiv a Ministerului Mediului, Apelor și Pădurilor.
 
 (6) Prin excepție de la alin. (5), tariful prevăzut în anexa nr. 1 nu se datorează pentru scoaterea din circuitul agricol a terenurilor situate în extravilan privind:
 
 a) amplasarea construcțiilor care servesc activităților agricole, anexele gospodărești ale exploatațiilor agricole, lucrările de îmbunătățiri funciare și regularizarea cursurilor de apă, canalizare, realizarea surselor de apă potabilă, puțuri, aducții de apă pentru exploatația agricolă, obiective meteorologice, obiective de investiții de interes național, județean sau local, declarate de utilitate publică, în condițiile legislației în vigoare;
 
 b) în cazul perimetrelor agricole din satele sau cătunele demolate, aflate în curs de reconstrucție.
+
+c) amplasarea obiectivelor prevăzute la alin. (2) lit. j), în sistem dual, numai pentru suprafața utilizată pentru producția agricolă.
 
 (7) Abrogat.
 

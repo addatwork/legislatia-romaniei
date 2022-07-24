@@ -12,10 +12,10 @@ cale: ["Capitolul II"]
 
 (2) Foștii proprietari vor fi compensați cu o suprafață de teren echivalenta în intravilan sau, în lipsa, în extravilan, acceptată de ei, iar, dacă nu mai exista teren, se vor acorda despăgubiri.
 
-(3) Terenurile aferente construcțiilor edificate de către fostele cooperative agricole de producție, de fostele asociații economice intercooperatiste, de fostele organizații și entități ale cooperației de consum, indiferent de denumirea acestora, precum și ale altor construcții aflate în proprietate privată se înscriu, la cerere, în proprietatea actualilor deținători, cu îndeplinirea cumulativă a următoarelor condiții:
+(3) Pentru proprietarii actuali ai construcțiilor edificate de către fostele cooperative agricole de producție, de fostele asociații economice intercooperatiste, de fostele organizații și entități ale cooperației de consum ori de alte foste entități cooperatiste, indiferent de denumirea acestora, comisia județeană de fond funciar va emite, la cerere, titluri de proprietate privind constituirea dreptului de proprietate pentru terenurile aferente acestor construcții, terenuri având categoria de curți-construcții, cu îndeplinirea cumulativă a următoarelor condiții:
 
-a) sunt deținători de construcții de la data dobândirii și până la data solicitării înscrierii dreptului de proprietate;
+a) solicitanții fac dovada proprietății asupra construcțiilor;
 
-b) fac dovada că imobilul este înregistrat în registrul agricol și a plății impozitelor și taxelor aferente în conformitate cu prevederile legale;
+b) solicitanții fac dovada înregistrării construcției în registrul agricol, cu excepția persoanelor pentru ale căror construcții nu există obligația legală de înscriere în registrul agricol, precum și dovada plății impozitelor și taxelor aferente acesteia în conformitate cu prevederile legale;
 
-c) pentru terenul aferent construcției nu a fost constituit sau reconstituit dreptul de proprietate.
+c) pentru terenul aferent construcției nu a fost constituit sau reconstituit dreptul de proprietate în favoarea altei persoane.
