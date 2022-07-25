@@ -68,6 +68,8 @@ g) semnătura celui care a afișat înștiințarea.
 
 (17) În cazul actelor administrative fiscale emise de organul fiscal local, mijloacele electronice de transmitere la distanță, procedura de comunicare a actelor administrative fiscale prin mijloace electronice de transmitere la distanță, precum și condițiile în care aceasta se realizează se aprobă prin ordin al ministrului dezvoltării regionale, administrației publice și fondurilor europene, cu avizul Ministerului Finanțelor Publice și al Ministerului Comunicațiilor și Societății Informaționale. Pentru organul fiscal local, consiliul local stabilește, prin hotărâre, în funcție de capacitatea tehnică disponibilă, mijloacele electronice de transmitere la distanță ce urmează a fi utilizate de către respectivul organ fiscal local.
 
+(17^1) Pentru organul fiscal local, consiliul local poate hotărî, în condițiile prevăzute la alin. (17), să utilizeze mijloacele electronice de transmitere la distanță utilizate de către organul fiscal central, prin aderare la procedurile de lucru specifice acestuia.
+
 (18) Prin excepție de la prevederile alin. (1), în cazul societăților aflate în procedura insolvenței sau în dizolvare, potrivit legii, comunicarea actului administrativ fiscal se face administratorului judiciar/lichidatorului judiciar la locul indicat de acesta ori de câte ori se solicită, în scris, acest lucru.
 
 (19) În termen de cel mult 10 zile lucrătoare de la data emiterii actului administrativ fiscal, organul fiscal trebuie să inițieze acțiunile pentru comunicarea actului.
