@@ -16,7 +16,7 @@ c) administrația publică centrală - totalitatea activităților desfășurate
 
 d) administrația publică locală - totalitatea activităților desfășurate, în regim de putere publică, de organizare a executării și de executare în concret a legii și de prestare de servicii publice, în scopul satisfacerii interesului public local;
 
-e) aglomerările urbane - asociațiile de dezvoltare intercomunitară constituite pe bază de parteneriat între municipii, altele decât cele care sunt prevăzute la lit. i), pe de o parte, și orașe împreună cu localitățile urbane și rurale aflate în zona de influență, pe de altă parte;
+e) abrogată;
 
 f) aleșii locali - primarul, viceprimarul, consilierii locali, președintele consiliului județean, vicepreședinții consiliului județean și consilierii județeni; în exercitarea mandatului lor, aleșii locali îndeplinesc o funcție de autoritate publică;
 
@@ -96,4 +96,4 @@ oo) standardele de cost - costurile normative utilizate pentru determinarea cuan
 
 pp) unitățile administrativ-teritoriale - comune, orașe, municipii și județe;
 
-qq) zona metropolitană - asociația de dezvoltare intercomunitară constituită pe bază de parteneriat între capitala României sau municipiile de rangul I ori municipiile reședință de județ și unitățile administrativ-teritoriale aflate în zona limitrofă.
+qq) zona metropolitană - asociația de dezvoltare intercomunitară constituită pe bază de parteneriat între capitala României sau municipiile reședință de județ ori municipii, altele decât cele reședință de județ, pe de o parte, și unități administrativ-teritoriale aflate în teritoriul metropolitan, pe de altă parte.
