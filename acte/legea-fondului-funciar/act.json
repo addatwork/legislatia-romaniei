@@ -1,23 +1,16 @@
 {
   "cod": "legea-fondului-funciar",
   "titlu": "Legea fondului funciar (Legea nr. 18/1991)",
-  "in_vigoare_din": "2022-07-24",
+  "in_vigoare_din": "2022-07-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1 din 5 ianuarie 1998",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 263/2022",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 736 din 21 iulie 2022",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257729"
-    },
-    {
-      "titlu": "Legea nr. 254/2022",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 736 din 21 iulie 2022",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257727"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257191",
-  "articole": 130,
+  "act_modificator": {
+    "titlu": "Legea nr. 262/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 744 din 25 iulie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257792"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257221",
+  "articole": 131,
   "anexe": 2,
   "cuprins": [
     {
