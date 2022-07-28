@@ -174,7 +174,7 @@ a) cheltuielile aferente producerii și emiterii permiselor de ședere temporar�
 
 b) cheltuielile aferente producerii și eliberării cărții electronice de identitate, a cărții de identitate, a cărții de alegător aferente și a cărții de identitate provizorii, în condițiile prevăzute la art. 10 alin. (2) din Ordonanța Guvernului nr. 69/2002 privind unele măsuri pentru operaționalizarea sistemului informatic de emitere și punere în circulație a documentelor electronice de identitate și rezidență, republicată, cu modificările și completările ulterioare;
 
-c) cheltuielile aferente producerii și eliberării cărții electronice de rezidență și a cărții de rezidență în condițiile prevăzute la art. 10 alin. (3) din Ordonanța Guvernului nr. 69/2002, republicată, cu modificările și completările ulterioare.
+c) abrogată.
 
 (7) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate de operatorii economici cu evaluarea/reevaluarea activelor fixe corporale care aparțin domeniului public al statului sau al unităților administrativ-teritoriale, primite în administrare/concesiune, după caz, cheltuieli efectuate la solicitarea conducătorului instituției titulare a dreptului de proprietate.
 
