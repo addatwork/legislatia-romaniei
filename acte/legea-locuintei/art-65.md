@@ -1,0 +1,9 @@
+---
+articol: 65
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 65
+
+Construirea caselor de vacanță se autorizează, la cererea persoanelor fizice și a agenților economici, numai pe terenurile aflate în proprietatea acestora sau concesionate în condițiile legii, în zonele stabilite prin documentațiile de urbanism și amenajare a teritoriului, aprobate potrivit legii.

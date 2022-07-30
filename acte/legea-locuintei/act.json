@@ -1,0 +1,67 @@
+{
+  "cod": "legea-locuintei",
+  "titlu": "Legea locuinței (Legea nr. 114/1996)",
+  "in_vigoare_din": "2022-07-30",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 393 din 31 decembrie 1997",
+  "act_modificator": {
+    "titlu": "Legea nr. 253/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 754 din 27 iulie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257863"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257270",
+  "articole": 83,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Dezvoltarea construcției de locuințe"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Închirierea locuințelor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Administrarea clădirilor de locuit"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Locuința socială"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Locuința de serviciu și locuința de intervenție"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Locuința de necesitate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII^1",
+      "denumire": "Locuința de sprijin"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Locuința de protocol"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IX",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

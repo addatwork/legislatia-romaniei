@@ -1,0 +1,11 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 44
+
+Contractul de închiriere se încheie de către primar sau de către o persoană împuternicită de acesta cu beneficiarii stabiliți de consiliul local, pe o perioada de 5 ani, cu posibilitatea de prelungire pe baza declarației de venituri și a actelor doveditoare necesare conform prevederilor legale.
+
+Nivelul chiriei nu va depăși 10% din venitul net lunar, calculat pe ultimele 12 luni, pe familie. Diferența până la valoarea nominală a chiriei, calculată potrivit art. 31, va fi subvenționată de la bugetul local al unității administrativ-teritoriale unde este situată locuința socială.

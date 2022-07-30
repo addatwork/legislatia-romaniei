@@ -1,0 +1,15 @@
+---
+articol: 12
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 12
+
+Lucrările de viabilizare a terenurilor destinate construcțiilor de locuințe, care constau în: drumuri publice, rețele de alimentare cu apă și canalizare, rețele electrice și, după caz, rețele de gaze, telefonice și de termoficare se finanțează după cum urmează:
+
+a) drumurile publice, rețelele de alimentare cu apă și canalizare și, după caz, rețelele de termoficare, din bugetele locale și din alte fonduri legal constituite cu această destinație;
+
+b) rețelele electrice stradale, inclusiv posturile de transformare aferente și, după caz, de gaze și telefonice stradale, din bugetele de venituri și cheltuieli ale regiilor autonome de profil, din credite bancare contractate de acestea, precum și din alte fonduri constituite cu această destinație.
+
+Abrogat.

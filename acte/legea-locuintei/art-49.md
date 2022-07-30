@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 49
+
+Beneficiarii locuințelor sociale nu au dreptul să subinchirieze, să transmită dreptul de locuire sau să schimbe destinația spațiului închiriat, sub sancțiunea rezilierii contractului de închiriere și a suportării eventualelor daune aduse locuinței și clădirii, după caz.

@@ -1,0 +1,11 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 35
+
+În clădirile de locuit cu mai multe locuințe, proprietarul răspunde de asigurarea condițiilor de funcționare normală a locuinței aflate în proprietate exclusivă și a spațiilor aflate în proprietate indiviză.
+
+În acest scop proprietarii se pot constitui în asociații cu personalitate juridică.

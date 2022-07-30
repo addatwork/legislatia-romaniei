@@ -1,0 +1,9 @@
+---
+articol: 71
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 71
+
+Persoanele care beneficiază de drepturi mai favorabile decât cele prevăzute în prezenta lege, consacrate prin legi speciale, care se referă, printre altele, la materia raporturilor juridice locative și a celor conexe acestora, se bucură în continuare de aplicarea drepturilor mai favorabile.

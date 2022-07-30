@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 4
+
+Persoanele fizice sau juridice române pot realiza, cu respectarea prevederilor legale, construcții de locuințe pentru folosința proprie sau în scopul valorificării acestora.

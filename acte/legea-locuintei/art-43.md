@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 43
+
+Locuințele sociale se repartizează de către autoritățile administrației publice locale care le au în administrare pe baza criteriilor stabilite anual de acestea, în condițiile prevederilor prezentului capitol, și de ele pot beneficia, în ordinea de prioritate stabilită de autoritățile administrației publice locale, potrivit legii, oricare dintre următoarele categorii de persoane: persoanele și familiile evacuate sau care urmează a fi evacuate din locuințele retrocedate foștilor proprietari, tinerii care au vârsta de până la 35 de ani, tinerii proveniți din instituții de ocrotire socială și care au împlinit vârsta de 18 ani, invalizii de gradele I și II, persoanele cu handicap, pensionarii, veteranii și văduvele de război, beneficiarii prevederilor Legii recunoștinței pentru victoria Revoluției Române din Decembrie 1989, pentru revolta muncitorească anticomunistă de la Brașov din noiembrie 1987 și pentru revolta muncitorească anticomunistă din Valea Jiului - Lupeni - august 1977 nr. 341/2004, cu modificările și completările ulterioare, și ai prevederilor Decretului-lege nr. 118/1990 privind acordarea unor drepturi persoanelor persecutate din motive politice de dictatura instaurată cu începere de la 6 martie 1945, precum și celor deportate în străinătate ori constituite în prizonieri, republicat, cu modificările și completările ulterioare, victimele violenței domestice sau alte persoane sau familii îndreptățite.

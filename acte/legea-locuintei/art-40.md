@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 40
+
+Locuințele sociale se vor amplasa numai pe terenurile aparținând unităților administrativ-teritoriale, potrivit prevederilor art. 11.

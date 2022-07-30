@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 13
+
+Deschiderea finanțării și începerea lucrărilor din fonduri publice se efectuează după contractarea cu viitorii beneficiari a cel puțin 70% din numărul locuințelor prevăzute a fi începute.
+
+Locuințele nerepartizate sau necontractate până la finalizare pot fi vândute în condițiile prevederilor legale.

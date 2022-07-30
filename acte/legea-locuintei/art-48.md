@@ -1,0 +1,19 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 48
+
+(1) Nu pot beneficia de locuințe sociale, potrivit prezentei legi, persoanele sau familiile care:
+
+a) dețin în proprietate o locuință;
+
+b) au înstrăinat o locuință după data de 1 ianuarie 1990;
+
+c) au beneficiat de sprijinul statului în credite și execuție pentru realizarea unei locuințe;
+
+d) dețin, în calitate de chiriaș, o altă locuință din fondul locativ de stat.
+
+(2) Prin excepție de la prevederile alin. (1) lit. a) pot beneficia de locuințe sociale victimele violenței domestice numai până la data finalizării partajului prin una dintre modalitățile prevăzute de lege.

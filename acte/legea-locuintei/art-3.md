@@ -1,0 +1,11 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+Autorizarea executării construcțiilor de locuințe noi, indiferent de natura proprietății sau a amplasamentului, se face pe baza satisfacerii exigențelor minimale, prevăzute în anexa nr. 1 la prezenta lege.
+
+Consiliile județene și locale, potrivit competențelor stabilite prin lege, pot autoriza executarea etapizată a construcțiilor de locuințe.

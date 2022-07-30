@@ -1,0 +1,9 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 17
+
+Prin familie, în sensul prezentei legi, se înțelege soțul, soția, copiii și părinții soților, care locuiesc și gospodăresc împreună.

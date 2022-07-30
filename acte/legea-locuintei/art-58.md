@@ -1,0 +1,13 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 58
+
+Președintele României, președintele Senatului, președintele Camerei Deputaților și primul-ministru beneficiază, în condițiile prezentei legi, de câte o locuință de protocol, ca reședință oficială.
+
+Reședințele oficiale ale persoanelor prevăzute la alin. (1) se atribuie de către Guvern și sunt puse la dispoziția lor, împreună cu dotările aferente, pe perioada exercitării funcției, de către Regia Autonomă „Administrația Patrimoniului Protocolului de Stat”.
+
+Lista cuprinzând imobilele cu destinație de reședință oficială, precum și celelalte locuințe de protocol și condițiile pe care acestea trebuie să le îndeplinească, inclusiv cele de dotare și confort, se stabilesc prin hotărâre a Guvernului.

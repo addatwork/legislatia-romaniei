@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 14
+
+Folosirea sumelor existente în depozitele constituite la nivelul consiliilor locale este de competența și în răspunderea acestora.

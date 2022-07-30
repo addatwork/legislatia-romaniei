@@ -1,0 +1,15 @@
+---
+articol: 60
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 60
+
+Pentru reședințele oficiale, Regia Autonoma "Administrația Patrimoniului Protocolului de Stat" va încheia contracte de închiriere cu serviciile de specialitate ale instituțiilor în care își desfășoară activitatea persoanele beneficiare.
+
+Pentru locuințele de protocol, contractele de închiriere se încheie de către Regia Autonoma "Administrația Patrimoniului Protocolului de Stat" cu beneficiarii direcți, care, pe această bază, vor putea ocupa locuința respectivă împreună cu membrii familiei.
+
+Contractul de închiriere a locuințelor de protocol și a celor cu destinație de reședință oficială încetează de drept în termen de 60 de zile de la data eliberării din funcție a beneficiarului.
+
+Atribuirea, în condițiile prezentei legi, a unei reședințe oficiale, respectiv a unei locuințe de protocol, nu afectează drepturile locative deținute de persoanele prevăzute la art. 58 și 59.

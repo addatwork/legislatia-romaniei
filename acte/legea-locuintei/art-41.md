@@ -1,0 +1,11 @@
+---
+articol: 41
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 41
+
+Locuința socială se realizează cu respectarea suprafeței utile și a dotărilor stabilite în limita suprafeței construite, potrivit anexei nr. 1 la prezenta lege.
+
+Pentru locuințele care se realizează prin reabilitarea construcțiilor existente se considera obligatorii numai prevederile legate de dotarea minimă.

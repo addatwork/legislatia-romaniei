@@ -1,0 +1,13 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 10
+
+De prevederile art. 7 din prezenta lege beneficiază, o singura data, persoanele fizice care, împreună cu familia, nu au deținut și nu au în proprietate o locuință, cu excepția persoanelor prevăzute la art. 7 lit. c), sau dacă locuința în care gospodăresc împreună nu satisface exigentele minimale de suprafață, prevăzute în anexa nr. 1, corespunzător numărului de persoane din familie.
+
+Abrogat.
+
+Abrogat.

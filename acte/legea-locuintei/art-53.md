@@ -1,0 +1,19 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 53
+
+Locuințele de serviciu finanțate de la bugetul de stat sau de la bugetele locale se realizează cu respectarea suprafeței utile și a dotărilor, în limita suprafeței construite pe apartament, potrivit anexei nr. 1.
+
+Locuințele de serviciu se vor amplasa după cum urmează:
+
+a) pe terenurile aflate în proprietatea statului sau a unităților administrativ-teritoriale, pentru locuințele finanțate de la bugetul de stat sau de la bugetele locale, cu asigurarea viabilizării terenurilor, potrivit prevederilor art. 12;
+
+b) pe terenurile aparținând agenților economici, pentru locuințele și lucrările de viabilizare a terenurilor, finanțate din bugetele acestora.
+
+În situații deosebite, determinate de natura amplasamentului și de caracterul zonei, cu aprobarea ordonatorilor de credite, locuințele prevăzute la alin. 1 se pot construi cu suprafețe majorate cu până la 20% față de cele prevăzute în anexa nr. 1, iar peste această limită, cu aprobarea Guvernului.
+
+Locuințele de serviciu realizate în condițiile prezentei legi, finanțate din bugetul de stat și din bugetele locale, pot fi vândute în condițiile legii, cu aprobarea Guvernului, în situația în care activitatea care a generat realizarea locuințelor respective s-a restrâns sau a încetat.

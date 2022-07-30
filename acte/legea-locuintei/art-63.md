@@ -1,0 +1,13 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 63
+
+Abrogat.
+
+Persoanele juridice române care investesc din profit pentru lucrările prevăzute la art. 5, 6 și 12, separat sau cumulativ, beneficiază de scutirea de impozit pe profitul investit, conform prevederilor art. 5 din prezenta lege.
+
+Abrogat.

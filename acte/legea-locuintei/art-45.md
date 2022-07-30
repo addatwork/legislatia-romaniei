@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 45
+
+Titularul contractului de închiriere este obligat să comunice primarului, în termen de 30 de zile, orice modificare produsă în venitul net lunar al familiei acestuia, sub sancțiunea rezilierii contractului de închiriere.
+
+În cazurile în care venitul net lunar pe familie s-a modificat, autoritatea administrației publice locale va opera modificarea chiriei și a subvenției acordate, cuvenite proprietarului.

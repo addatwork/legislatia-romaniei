@@ -1,0 +1,13 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 52
+
+Locuințele noi se finanțează, în condițiile legii, din:
+
+a) bugetul de stat și bugetele locale, în limitele prevederilor bugetare aprobate anual cu această destinație;
+
+b) bugetele agenților economici, pentru salariații acestora.

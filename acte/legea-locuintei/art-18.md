@@ -1,0 +1,9 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 18
+
+Până la restituirea sumelor datorate de către beneficiarii locuințelor, se instituie ipoteca legală asupra locuinței.

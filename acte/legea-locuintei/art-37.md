@@ -1,0 +1,11 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 37
+
+Chiriașii clădirilor cu mai multe locuințe se pot asocia, potrivit legii, în scopul reprezentării intereselor lor în raporturile cu proprietarii, precum și cu alte persoane juridice sau persoane fizice.
+
+În același scop, în cazul neconstituirii asociației, chiriașii pot mandata un reprezentant.

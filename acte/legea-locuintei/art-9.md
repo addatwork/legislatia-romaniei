@@ -1,0 +1,17 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 9
+
+Depozitele special constituite pe seama consiliilor locale se alimentează din următoarele surse:
+
+a) sumele aprobate anual în bugetele locale, destinate realizării locuințelor;
+
+b) încasările realizate din vânzarea locuințelor și a spațiilor cu altă destinație din clădirile de locuit, cu excepția celor care se fac venituri la bugetele locale, potrivit prevederilor legale în vigoare, precum și sumele încasate potrivit prevederilor art. 7;
+
+c) alocațiile din bugetul de stat, în limita prevederilor aprobate anual cu această destinație;
+
+d) alte surse constituite potrivit legii.

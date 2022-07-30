@@ -1,0 +1,13 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 54
+
+Locuința de intervenție urmează regimul locuinței de serviciu.
+
+Locuințele de intervenție se realizează o dată cu obiectivul de investiție și se amplasează în incinta acestuia sau în imediata apropiere.
+
+Locuințele de intervenție nu pot fi vândute chiriașilor.
