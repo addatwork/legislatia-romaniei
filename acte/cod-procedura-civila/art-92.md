@@ -6,7 +6,7 @@ cale: ["Cartea I", "Titlul II", "Capitolul III"]
 
 # Articolul 92 - Modalități de participare
 
-(1) Procurorul poate porni orice acțiune civilă, ori de câte ori este necesar pentru apărarea drepturilor și intereselor legitime ale minorilor, ale persoanelor puse sub interdicție și ale dispăruților, precum și în alte cazuri expres prevăzute de lege.
+(1) Procurorul poate porni orice acțiune civilă, ori de câte ori este necesar, pentru apărarea drepturilor, libertăților și intereselor legitime ale minorilor, ale persoanelor care beneficiază de consiliere judiciară sau tutelă specială și ale dispăruților, precum și în alte cazuri expres prevăzute de lege.
 
 (2) Procurorul poate să pună concluzii în orice proces civil, în oricare fază a acestuia, dacă apreciază că este necesar pentru apărarea ordinii de drept, a drepturilor și intereselor cetățenilor.
 

@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-civila",
   "titlu": "Codul de procedură civilă (Legea nr. 134/2010)",
-  "in_vigoare_din": "2022-07-11",
+  "in_vigoare_din": "2022-08-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 247 din 10 aprilie 2015",
   "act_modificator": {
-    "titlu": "Legea nr. 199/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 682 din 8 iulie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257379"
+    "titlu": "Legea nr. 140/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 500 din 20 mai 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255575"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/256300",
-  "articole": 1136,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257061",
+  "articole": 1143,
   "cuprins": [
     {
       "nivel": 1,
@@ -865,7 +865,17 @@
     {
       "nivel": 1,
       "eticheta": "Titlul II",
-      "denumire": "Procedura punerii sub interdicție judecătorească"
+      "denumire": "Procedura instituirii consilierii judiciare sau a tutelei speciale. Încuviințarea mandatului de ocrotire"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Procedura instituirii consilierii judiciare sau a tutelei speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Încuviințarea mandatului de ocrotire"
     },
     {
       "nivel": 1,
