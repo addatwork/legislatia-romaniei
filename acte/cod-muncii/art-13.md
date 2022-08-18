@@ -12,6 +12,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 (3) Încadrarea în muncă a persoanelor sub vârsta de 15 ani este interzisă.
 
-(4) Încadrarea în muncă a persoanelor puse sub interdicție judecătorească este interzisă.
+(4) Încadrarea în muncă a persoanelor care beneficiază de tutelă specială este interzisă.
 
 (5) Încadrarea în muncă în locuri de muncă grele, vătămătoare sau periculoase se poate face după împlinirea vârstei de 18 ani; aceste locuri de muncă se stabilesc prin hotărâre a Guvernului.
