@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea a 6-a"]
 
 (1) Persoanele cu handicap beneficiază de protecție împotriva neglijării și abuzului, indiferent de locul unde acestea se află.
 
-(2) În cazul în care persoana cu handicap, indiferent de vârstă, este în imposibilitate totală sau parțială de a-și administra bunurile personale, aceasta beneficiază de protecție juridică sub forma curatelei sau tutelei și de asistență juridică.
+(2) În cazul în care persoana cu handicap, indiferent de vârstă, nu se poate îngriji de interesele sale, aceasta beneficiază de protecție juridică sub forma curatelei, a consilierii judiciare sau a tutelei speciale ori a tutelei și de asistență juridică gratuită în condițiile art. 8^1 din Ordonanța de urgență a Guvernului nr. 51/2008 privind ajutorul public judiciar în materie civilă, aprobată cu modificări și completări prin Legea nr. 193/2008, cu modificările și completările ulterioare.
 
 (3) Odată cu preluarea tutelei, tutorele are obligația de a face un inventar al tuturor bunurilor mobile și imobile ale persoanei cu handicap și prezintă anual un raport de gestiune autorității tutelare din unitatea administrativ-teritorială în care persoana cu handicap are domiciliul sau reședința.
 
