@@ -10,10 +10,10 @@ cale: ["Cartea I", "Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 a) minorul care nu a împlinit vârsta de 14 ani;
 
-b) interzisul judecătoresc.
+b) cel care beneficiază de măsura tutelei speciale.
 
-(2) Pentru cei care nu au capacitate de exercițiu, actele juridice se încheie, în numele acestora, de reprezentanții lor legali, în condițiile prevăzute de lege. Dispozițiile art. 42 alin. (1) sunt aplicabile în mod corespunzător.
+(2) Pentru cei care nu au capacitate de exercițiu, actele juridice se încheie, în numele acestora, de reprezentanții lor legali, în condițiile prevăzute de lege.
 
-(3) Cu toate acestea, persoana lipsită de capacitatea de exercițiu poate încheia singură actele anume prevăzute de lege, actele de conservare, precum și actele de dispoziție de mică valoare, cu caracter curent și care se execută la momentul încheierii lor.
+(3) Cu toate acestea, persoana lipsită de capacitatea de exercițiu poate încheia singură actele anume prevăzute de lege, actele de conservare, precum și actele de dispoziție de mică valoare, cu caracter curent și care se execută la momentul încheierii lor. Dispozițiile art. 168 alin. (4) rămân aplicabile.
 
-(4) Actele pe care minorul le poate încheia singur pot fi făcute și de reprezentantul său legal, afară de cazul în care legea ar dispune altfel sau natura actului nu i-ar permite acest lucru.
+(4) Actele pe care cel lipsit de capacitate de exercițiu le poate încheia singur pot fi făcute și de reprezentantul său legal, în afară de cazul în care legea ar dispune altfel sau natura actului nu i-ar permite acest lucru.

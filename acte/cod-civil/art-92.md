@@ -1,10 +1,10 @@
 ---
 articol: 92
-titlu: "Domiciliul minorului și al celui pus sub interdicție judecătorească"
+titlu: "Domiciliul minorului și al celui care beneficiază de măsura tutelei speciale"
 cale: ["Cartea I", "Titlul II", "Capitolul III", "Secțiunea a 2-a"]
 ---
 
-# Articolul 92 - Domiciliul minorului și al celui pus sub interdicție judecătorească
+# Articolul 92 - Domiciliul minorului și al celui care beneficiază de măsura tutelei speciale
 
 (1) Domiciliul minorului care nu a dobândit capacitate deplină de exercițiu în condițiile prevăzute de lege este la părinții săi sau la acela dintre părinți la care el locuiește în mod statornic.
 
@@ -12,4 +12,4 @@ cale: ["Cartea I", "Titlul II", "Capitolul III", "Secțiunea a 2-a"]
 
 (3) Prin excepție, în situațiile prevăzute de lege, domiciliul minorului poate fi la bunici, la alte rude ori persoane de încredere, cu consimțământul acestora. De asemenea, domiciliul minorului poate fi și la o instituție de ocrotire.
 
-(4) Domiciliul minorului, în cazul în care numai unul dintre părinții săi îl reprezintă ori în cazul în care se află sub tutelă, precum și domiciliul persoanei puse sub interdicție judecătorească este la reprezentantul legal.
+(4) Domiciliul minorului, în cazul în care numai unul dintre părinții săi îl reprezintă ori în cazul în care se află sub tutelă, precum și domiciliul persoanei care beneficiază de tutelă specială este la reprezentantul legal, în afară de cazul în care pentru aceasta din urmă instanța de tutelă dispune altfel.

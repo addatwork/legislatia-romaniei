@@ -1,16 +1,16 @@
 {
   "cod": "cod-civil",
   "titlu": "Codul civil (Legea nr. 287/2009)",
-  "in_vigoare_din": "2021-03-13",
+  "in_vigoare_din": "2022-08-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 505 din 15 iulie 2011",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 601/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 88 din 27 ianuarie 2021",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/236752"
+    "titlu": "Legea nr. 140/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 500 din 20 mai 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255575"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/237956",
-  "articole": 2664,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255190",
+  "articole": 2674,
   "cuprins": [
     {
       "nivel": 1,
@@ -180,7 +180,7 @@
     {
       "nivel": 2,
       "eticheta": "Capitolul III",
-      "denumire": "Ocrotirea interzisului judecătoresc"
+      "denumire": "Ocrotirea majorului prin consiliere judiciară și tutelă specială"
     },
     {
       "nivel": 2,
@@ -2281,6 +2281,11 @@
       "nivel": 4,
       "eticheta": "§3",
       "denumire": "Obligațiile mandantului"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "§3^1",
+      "denumire": "Dispoziții privind mandatul de ocrotire"
     },
     {
       "nivel": 4,
