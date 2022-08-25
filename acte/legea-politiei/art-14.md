@@ -1,0 +1,11 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 14
+
+(1) În municipii și orașe funcționează poliții municipale și orășenești, iar în comune, posturi de poliție.
+
+(2) În municipii pot fi înființate secții de poliție, iar în comunele cu sate și cătune dispersate pot fi înființate birouri de poliție, potrivit criteriilor prevăzute la art. 13 alin. (2).

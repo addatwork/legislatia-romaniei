@@ -1,0 +1,9 @@
+---
+articol: 60
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 60
+
+Inspectoratul General al Poliției Române și unitățile teritoriale ale poliției folosesc locuințe de protocol, de serviciu, de intervenție și sociale ce pot fi repartizate polițiștilor, celorlalți funcționari publici și personalului contractual, precum și familiilor acestora.

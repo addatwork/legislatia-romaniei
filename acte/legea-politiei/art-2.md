@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Activitatea Poliției Române constituie serviciu public specializat și se realizează în interesul persoanei, al comunității, precum și în sprijinul instituțiilor statului, exclusiv pe baza și în executarea legii.

@@ -1,0 +1,11 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 27
+
+(1) Ministrul afacerilor interne, cu avizul procurorului general al Parchetului de pe lângă Înalta Curte de Casație și Justiție, desemnează polițiști care au calitatea de organe de cercetare ale poliției judiciare.
+
+(2) Urmărirea penală se efectuează în mod obligatoriu de procuror în cazul infracțiunilor săvârșite de polițiștii care au calitatea de organe de cercetare ale poliției judiciare.

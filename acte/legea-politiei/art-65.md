@@ -1,0 +1,9 @@
+---
+articol: 65
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 65
+
+Înființarea, organizarea și funcționarea poliției comunitare pentru ordinea publică la nivelul unităților administrativ-teritoriale se reglementează prin lege.

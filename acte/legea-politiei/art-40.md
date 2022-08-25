@@ -1,0 +1,11 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 40
+
+(1) Polițistul întocmește un proces-verbal în care consemnează motivele conducerii persoanei la sediul poliției, măsurile realizate cu această ocazie, modalitatea de exercitare a drepturilor prevăzute la art. 38, ca urmare a aducerii la cunoștință, rezultatul controlului corporal, al bagajelor și al vehiculului, dacă a utilizat mijloace de constrângere, prezența unor urme vizibile de violență la momentul legitimării și al finalizării verificărilor, ora inițierii deplasării la sediul poliției și finalizării verificării situației persoanei și luării măsurilor legale.
+
+(2) Procesul-verbal prevăzut la alin. (1) se înregistrează în evidențele unității de poliție și se semnează de polițist și de persoana în cauză sau de reprezentatul legal. O copie a procesului-verbal se predă persoanei în cauză sau reprezentantului legal, refuzul semnării sau primirii consemnându-se în cuprinsul documentului.

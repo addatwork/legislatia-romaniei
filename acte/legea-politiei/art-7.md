@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 7
+
+Inspectoratul General al Poliției Române este unitatea centrală a poliției, cu personalitate juridică și competență teritorială generală, care conduce, îndrumă și controlează activitatea unităților de poliție subordonate, desfășoară activități de investigare și cercetare a infracțiunilor deosebit de grave, circumscrise crimei organizate, criminalității economico-financiare sau bancare, a altor infracțiuni ce fac obiectul cauzelor penale aflate în supravegherea Parchetului de pe lângă Înalta Curte de Casație și Justiție, precum și orice alte atribuții date în competența sa prin lege.

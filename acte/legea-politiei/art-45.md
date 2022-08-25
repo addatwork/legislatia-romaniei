@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 45
+
+Polițistul este obligat ca, în cel mai scurt timp, să solicite serviciilor specializate acordarea asistenței medicale de urgență persoanelor împotriva cărora au fost utilizate dispozitive cu electroșocuri, persoanelor afectate de utilizarea substanțelor iritant-lacrimogene, precum și persoanelor rănite prin utilizarea mijloacelor de constrângere. De îndată ce va fi posibil, situația se raportează verbal și, ulterior, se întocmește un proces-verbal.

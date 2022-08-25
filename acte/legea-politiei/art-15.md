@@ -1,0 +1,13 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 15
+
+(1) În structura organizatorică a Poliției Române pot fi înființate și alte unități pentru prevenirea și combaterea infracționalității.
+
+(2) Numărul, competența și structura organizatorică ale acestor unități se stabilesc prin ordin al ministrului afacerilor interne, la propunerea inspectorului general al Inspectoratului General al Poliției Române, după consultarea Corpului Național al Polițiștilor.
+
+(3) Șefii unităților organizate în condițiile alin. (1) și (2) sunt numiți și eliberați din funcție prin ordin al ministrului afacerilor interne.

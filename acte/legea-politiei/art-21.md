@@ -1,0 +1,9 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 21
+
+Regulamentul de organizare și funcționare a autorității teritoriale de ordine publică se aprobă prin hotărâre a Guvernului, la propunerea Ministerului Afacerilor Interne și a Ministerului Lucrărilor Publice, Dezvoltării și Administrației, în termen de 60 de zile de la data intrării în vigoare a prezentei legi.

@@ -1,0 +1,11 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 16
+
+(1) Atribuțiile și structura organizatorică ale Inspectoratului General al Poliției Române, Direcției generale de poliție a municipiului București și inspectoratelor de poliție județene se stabilesc prin regulamente de organizare și funcționare.
+
+(2) Regulamentul de organizare și funcționare a Inspectoratului General al Poliției Române se aprobă de ministrul afacerilor interne, iar cele ale unităților teritoriale, de către inspectorul general al Inspectoratului General al Poliției Române.

@@ -1,0 +1,17 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 5
+
+Poliția Română are următoarea structură organizatorică:
+
+a) Inspectoratul General al Poliției Române;
+
+b) unități teritoriale aflate în subordinea Inspectoratului General al Poliției Române, Direcția generală de poliție a municipiului București și inspectoratele județene de poliție;
+
+c) instituții de învățământ pentru formarea și pregătirea continuă a personalului;
+
+d) alte unități necesare pentru îndeplinirea atribuțiilor specifice poliției, înființate potrivit legii.

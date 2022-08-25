@@ -1,0 +1,71 @@
+{
+  "cod": "legea-politiei",
+  "titlu": "Legea Poliției Române (Legea nr. 218/2002)",
+  "in_vigoare_din": "2022-08-25",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 170 din 2 martie 2020",
+  "act_modificator": {
+    "titlu": "Legea nr. 250/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 747 din 26 iulie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257822"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/35841",
+  "articole": 68,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizare și funcționare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Structura organizatorică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Unități teritoriale din subordinea Inspectoratului General al Poliției Române"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Autoritatea teritorială de ordine publică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Raporturile dintre poliție și autoritățile administrației publice locale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Atribuțiile Poliției Române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Personalul Poliției Române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Drepturi și obligații"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Asigurarea logistică, materială și financiară"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

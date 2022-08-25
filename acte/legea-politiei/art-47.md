@@ -1,0 +1,11 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 47
+
+(1) Se interzice folosirea cătușelor sau a altor mijloace de imobilizare, a armelor albe sau a armelor de foc, precum și a mijloacelor prevăzute la art. 44 împotriva femeilor cu semne vizibile de sarcină, persoanelor cu semne vizibile ale unei dizabilități și copiilor, cu excepția cazurilor în care aceștia înfăptuiesc un atac armat sau în grup, care pune în pericol viața sau integritatea corporală a uneia ori mai multor persoane.
+
+(2) Polițistul este obligat să permită persoanei aflate în spațiul public, împotriva căreia sunt folosite cătușe sau alte mijloace de imobilizare, să adopte măsuri adecvate pentru acoperirea feței și a mijloacelor de imobilizare.

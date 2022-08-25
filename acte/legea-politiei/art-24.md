@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 24
+
+Unitățile teritoriale de poliție cooperează cu consiliile locale și, după caz, cu primarii pentru îndeplinirea hotărârilor sau dispozițiilor scrise ale acestora, emise în limita competențelor lor în domeniul ordinii publice.

@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 48
+
+În exercitarea atribuțiilor de serviciu, polițistul are obligația să poarte asupra sa insigna de polițist sau legitimația de serviciu și mijloacele de constrângere și de protecție din dotare, precum și să utilizeze mijloacele din dotare necesare îndeplinirii atribuțiilor prevăzute de lege.

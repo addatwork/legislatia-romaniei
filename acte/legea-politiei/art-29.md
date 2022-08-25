@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 29
+
+(1) Personalul Poliției Române se compune din polițiști, alți funcționari publici și personal contractual.
+
+(2) Drepturile și îndatoririle specifice ale polițistului se stabilesc prin statut.

@@ -1,0 +1,9 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 63
+
+Poliția Română cooperează cu instituții similare din alte state și cu organisme internaționale de profil, pe baza înțelegerilor la care România este parte, inclusiv prin ofițeri de legătură.

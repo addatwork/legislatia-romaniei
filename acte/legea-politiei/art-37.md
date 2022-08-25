@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 37
+
+Dacă persoana legitimată sau condusă la sediul poliției sau al altor instituții prezintă simptome vizibile care relevă necesitatea acordării asistenței medicale de urgență, în cel mai scurt timp, polițistul solicită serviciilor specializate acordarea acestei asistențe.

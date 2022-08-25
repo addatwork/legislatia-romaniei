@@ -1,0 +1,11 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 46
+
+(1) În caz de necesitate polițistul poate folosi, în situațiile și în condițiile prevăzute de lege, forța armelor albe sau a armelor de foc. Armele de foc se folosesc după somația: „Stai, stai că trag!”
+
+(2) În cazurile de legitimă apărare polițistul poate folosi armele de foc, fără somație.

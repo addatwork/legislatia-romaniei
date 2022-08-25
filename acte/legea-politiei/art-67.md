@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 67
+
+Uniforma de polițist, forma și conținutul insignei și ale documentelor de legitimare a polițiștilor se stabilesc prin hotărâre a Guvernului.

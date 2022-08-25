@@ -1,0 +1,15 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 50
+
+(1) Poliția Română poate interveni în forță, în condițiile legii, împotriva celor care pun în pericol viața, integritatea sau sănătatea persoanelor ori a organelor de ordine, precum și împotriva celor care amenință cu distrugerea unor clădiri sau bunuri de interes public ori privat.
+
+(2) Folosirea mijloacelor din dotare se face numai după avertizarea și somarea, prin mijloace de amplificare sonoră, a participanților la dezordine asupra necesității respectării legii și ordinii publice. Dacă după avertizare se încalcă în continuare ordinea publică și legile, polițistul numit ca șef al dispozitivului de ordine sau șefii ierarhici îi somează pe participanți folosind formula: Prima somație: „Atențiune, vă rugăm să părăsiți... Vom folosi forța!”, urmată de semnale sonore și luminoase. Dacă după trecerea perioadei de timp necesare dispersării cei somați nu se supun, se folosește o ultimă somație, astfel: Ultima somație: „Părăsiți...Se va folosi forța!”
+
+(3) Dacă în astfel de situații, precum și în cele prevăzute de art. 47 din Legea nr. 17/1996 privind regimul armelor de foc și al munițiilor, cu modificările și completările ulterioare, se impune uzul de armă, în prealabil se va folosi o ultimă somație, astfel: „Părăsiți...Se vor folosi armele de foc!”
+
+(4) Folosirea mijloacelor de împiedicare și constrângere încetează de îndată ce s-a restabilit ordinea publică.

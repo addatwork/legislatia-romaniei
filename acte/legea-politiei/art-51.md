@@ -1,0 +1,9 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 51
+
+Fiecare situație în care s-a făcut uz de armă se raportează de urgență ierarhic. De îndată ce va fi posibil, raportul va fi întocmit în scris. Dacă în urma uzului de armă s-a produs moartea sau vătămarea unei persoane, fapta se comunică de îndată procurorului competent, potrivit legii.

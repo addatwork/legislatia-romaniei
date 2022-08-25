@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 53
+
+În toate situațiile în care ia cunoștință direct ori când este sesizat despre posibile cazuri de abuz, neglijare, exploatare și orice formă de violență asupra copilului, polițistul este obligat să sesizeze direcția generală de asistență socială și protecția copilului, pentru luarea măsurilor prevăzute de lege.

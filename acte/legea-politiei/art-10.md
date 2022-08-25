@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 10
+
+În aplicarea legii inspectorul general al Inspectoratului General al Poliției Române emite dispoziții obligatorii pentru personalul din subordine, la elaborarea cărora consultă Corpul Național al Polițiștilor și Consiliul.

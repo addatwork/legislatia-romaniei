@@ -1,0 +1,11 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 8
+
+(1) Inspectoratul General al Poliției Române este condus de un inspector general, cu rang de secretar de stat, numit prin decizie a prim-ministrului, la propunerea ministrului afacerilor interne, după consultarea Corpului Național al Polițiștilor.
+
+(2) Inspectorul general este ajutat de adjuncți numiți de către ministrul afacerilor interne, la propunerea sa, cu consultarea Corpului Național al Polițiștilor.

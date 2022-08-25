@@ -1,0 +1,37 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 36
+
+(1) Polițistul este îndreptățit să conducă o persoană la sediul poliției, atunci când:
+
+a) în condițiile art. 34 alin. (3), nu s-a putut stabili identitatea acesteia ori există motive verosimile pentru a bănui că identitatea declarată nu este reală sau documentele prezentate nu sunt veridice;
+
+b) din cauza comportamentului, locului, momentului, circumstanțelor ori a bunurilor aflate asupra sa, creează motive verosimile pentru a bănui că pregătește sau a comis o faptă ilegală;
+
+c) prin acțiunile sale periclitează viața, sănătatea sau integritatea corporală, a sa ori a altei persoane, sau ordinea publică;
+
+d) luarea unor măsuri legale, pe loc, ar putea crea un pericol pentru aceasta sau pentru ordinea publică.
+
+(2) Polițistul are obligația de a raporta șefului său ierarhic despre conducerea persoanei la sediul poliției, în cel mai scurt timp posibil de la momentul sosirii la sediu.
+
+(3) Persoana este condusă la cea mai apropiată unitate de poliție la care se poate realiza identificarea sa, verificarea situației de fapt și, după caz, luarea măsurilor legale.
+
+(4) Verificarea situației de fapt și, după caz, luarea măsurilor legale față de persoana condusă la sediul poliției se realizează de îndată, fără a depăși un termen de 8 ore de la momentul inițierii deplasării.
+
+(4^1) În situația în care identitatea persoanei nu a putut fi stabilită în termenul prevăzut la alin. (4), acest termen se prelungește cu perioada necesară stabilirii identității, verificării situației de fapt și, după caz, luării măsurilor legale, fără a depăși un termen de 12 ore de la momentul inițierii deplasării.
+
+(5) Polițistul are obligația de a permite persoanei să părăsească de îndată sediul poliției:
+
+a) după finalizarea activităților, chiar dacă termenele prevăzute la alin. (4) și (4^1) nu au expirat;
+
+b) după expirarea termenului prevăzut la alin. (4), dacă identitatea persoanei a fost stabilită;
+
+c) după expirarea termenului prevăzut la alin. (4^1), chiar dacă identitatea persoanei nu a putut fi stabilită.
+
+(6) Se interzice introducerea persoanei aflate în sediul poliției într-un centru de reținere și arestare preventivă.
+
+(7) Dacă în cadrul verificărilor se constată existența unor indicii cu privire la săvârșirea unei infracțiuni, se procedează conform normelor de procedură penală. Dispozițiile alin. (5) și (6) nu se aplică în cazul în care s-a dispus reținerea ori arestarea preventivă.

@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Poliția Română face parte din Ministerul Afacerilor Interne și este instituția specializată a statului, care exercită atribuții privind apărarea drepturilor și libertăților fundamentale ale persoanei, a proprietății private și publice, prevenirea și descoperirea infracțiunilor, respectarea ordinii și liniștii publice, în condițiile legii.

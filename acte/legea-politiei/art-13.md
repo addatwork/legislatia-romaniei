@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 13
+
+(1) În cadrul Direcției generale de poliție a municipiului București se organizează și funcționează unități de poliție ale sectoarelor, corespunzător organizării administrativ-teritoriale a acestuia.
+
+(2) În fiecare sector se organizează și funcționează secții de poliție. Numărul acestora se stabilește prin ordin al ministrului afacerilor interne, în funcție de întinderea teritoriului, numărul populației, de numărul și importanța obiectivelor economice, sociale și politice.

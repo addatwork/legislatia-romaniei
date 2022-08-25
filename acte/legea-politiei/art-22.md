@@ -1,0 +1,11 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 22
+
+(1) În plan teritorial unitățile de poliție cooperează cu prefecții, autoritățile administrației publice locale, autoritățile judecătorești, serviciile publice deconcentrate ale ministerelor și ale celorlalte organe de specialitate ale administrației publice centrale, precum și cu reprezentanți ai comunității.
+
+(2) În vederea înființării unor noi unități, secții, birouri sau posturi de poliție vor fi consultate Consiliul General al Municipiului București, consiliile județene și consiliile locale ale municipiilor, orașelor ori comunelor, după caz, care vor pune la dispoziție spațiile necesare funcționării acestora.
