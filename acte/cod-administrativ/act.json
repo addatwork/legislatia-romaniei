@@ -1,22 +1,15 @@
 {
   "cod": "cod-administrativ",
   "titlu": "Codul administrativ (OUG nr. 57/2019)",
-  "in_vigoare_din": "2022-07-28",
+  "in_vigoare_din": "2022-08-29",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 246/2022",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 745 din 25 iulie 2022",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257798"
-    },
-    {
-      "titlu": "Legea nr. 261/2022",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 744 din 25 iulie 2022",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257790"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257218",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 116/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 845 din 29 august 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/258698"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/258136",
   "articole": 643,
   "anexe": 8,
   "cuprins": [
