@@ -20,7 +20,7 @@ e) coordonează, implementează și monitorizează proiectele finanțate în cad
 
 f) coordonează din punct de vedere științific și metodologic, prin comisiile de specialitate ale Ministerului Sănătății, rețeaua de asistență medicală;
 
-g) aprobă, prin ordin al ministrului, ghiduri și protocoale de practică medicală, elaborate de comisiile de specialitate ale Ministerului Sănătății, cu consultarea societăților medicale de profil și cu avizul Colegiului Medicilor din România.
+g) aprobă, prin ordin al ministrului, respectiv ordin comun al ministrului și al președintelui Casei Naționale de Asigurări de Sănătate, protocoalele prevăzute la art. 4 alin. (1)lit. g^1) și g^3);
 
 h) plătește, în condițiile legii, contribuții obligatorii sau voluntare la organizațiile constituite în baza tratatelor și convențiilor internaționale la care România este parte, prin Ministerul Sănătății, în limita bugetului aprobat;
 
@@ -31,6 +31,18 @@ j) elaborează politica și strategiile în sistemul informatic și informațion
 k) finanțează, în limita bugetului alocat cu această destinație, activități de cercetare științifică în domeniul medical, prevăzute în Planul sectorial care se aprobă prin ordin al ministrului sănătății.
 
 l) elaborează normele de organizare și funcționare a unităților care asigură asistența de sănătate publică, cu luarea în considerare și a prevederilor art. 7 lit. m), autorizează și controlează activitatea instituțiilor de sănătate publică și asigură funcționarea unităților din subordine.
+
+(1^1) Din bugetul Ministerului Sănătății nu se suportă contravaloarea medicamentelor, cu excepția:
+
+a) medicamentelor prevăzute la art. 20 alin. (2) și (3), art. 41, 42, 42^1, art. 100 alin. (5), (5^1), (7) și (8), art. 248 alin. (1) lit. n), art. 248 alin. (5) din prezenta lege;
+
+b) medicamentelor din trusa de urgență a centrelor de permanență;
+
+c) 40% din prețul de referință al medicamentelor acordate în cadrul Programului pentru compensarea cu 90% a prețului de referință al medicamentelor, aprobat prin Hotărârea Guvernului nr. 186/2009, cu modificările și completările ulterioare, care se suportă de la bugetul de stat prin bugetul aprobat Ministerului Sănătății sub formă de transferuri către bugetul Fondului național unic de asigurări sociale de sănătate, potrivit prevederilor acestui act normativ;
+
+d) medicamentelor acordate potrivit legii, în cadrul programelor naționale de sănătate publică;
+
+e) medicamentelor prevăzute în metodologia de trimitere a unor categorii de bolnavi pentru tratament în străinătate aprobată prin ordin al ministrului sănătății.
 
 (2) În exercitarea atribuțiilor și responsabilităților prevăzute la alin. (1), Ministerul Sănătății și structurile de specialitate ale acestuia au acces nemijlocit și utilizează datele din cadrul Platformei informatice din asigurările de sănătate, cu respectarea prevederilor Regulamentului (UE) 2016/679 al Parlamentului European și al Consiliului din 27 aprilie 2016 privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal și privind libera circulație a acestor date și de abrogare a Directivei 95/46/CE (Regulamentul general privind protecția datelor), precum și legislația națională aplicabilă domeniului protecției datelor. CNAS, precum și furnizorul Platformei informatice din asigurările de sănătate au obligația de a acorda Ministerului Sănătății drepturi și privilegii de acces la datele informatice, egale cu cele ale CNAS.
 
