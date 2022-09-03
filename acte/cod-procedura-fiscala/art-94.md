@@ -10,7 +10,7 @@ cale: ["Titlul V", "Capitolul I"]
 
 (2) Decizia de impunere sub rezerva verificării ulterioare poate fi desființată sau modificată, din inițiativa organului fiscal ori la solicitarea contribuabilului/plătitorului, pe baza constatărilor organului fiscal competent.
 
-(3) Rezerva verificării ulterioare se anulează numai la împlinirea termenului de prescripție a dreptului de a stabili creanțe fiscale sau ca urmare a inspecției fiscale ori a verificării situației fiscale personale
+(3) Rezerva verificării ulterioare se anulează numai la împlinirea termenului de prescripție a dreptului de a stabili creanțe fiscale sau ca urmare a inspecției fiscale ori a verificării situației fiscale personale, finalizată cu raport de inspecție/raport de verificare și decizie emisă potrivit prevederilor art. 131, 145 și 146, după caz.
 
 (4) În situația în care contribuabilul/plătitorul corectează declarațiile de impunere în condițiile art. 105 alin. (6), se redeschide rezerva verificării ulterioare astfel:
 

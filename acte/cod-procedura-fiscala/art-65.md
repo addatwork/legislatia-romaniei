@@ -32,6 +32,6 @@ g) alte mențiuni considerate relevante.
 
 (6) La cererea organului fiscal, organele de poliție, jandarmerie ori alți agenți ai forței publice sunt obligați să îi acorde sprijinul pentru aplicarea prevederilor prezentului articol.
 
-(7) Competența de efectuare a constatării la fața locului de către organul fiscal central se poate delega altui organ fiscal central din cadrul A.N.A.F., în condițiile stabilite prin ordin al președintelui A.N.A.F.
+(7) Competența de efectuare a constatării la fața locului de către organul fiscal central se poate delega altui organ fiscal central din cadrul A.N.A.F. sau Autorității Vamale Române, în condițiile stabilite prin ordin al președintelui A.N.A.F. și/sau al președintelui Autorității Vamale Române, după caz, în funcție de obligațiile fiscale pe care le administrează fiecare autoritate.
 
 (8) În cazul delegării competenței potrivit alin. (7), organul fiscal central căruia i s-a delegat competența înștiințează în scris contribuabilul/plătitorul despre delegarea de competență.

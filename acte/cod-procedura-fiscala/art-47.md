@@ -58,7 +58,7 @@ g) semnătura celui care a afișat înștiințarea.
 
 (14) Ori de câte ori comunicarea se realizează prin publicitate, potrivit alin. (5) sau prin afișare potrivit alin. (9), organul fiscal întocmește un proces-verbal. Procesul-verbal se întocmește și în situația în care contribuabilul/plătitorul ori împuternicitul sau curatorul acestora primește actul administrativ fiscal, dar refuză să semneze dovada de înmânare ori, din motive întemeiate, nu o poate semna.
 
-(15) Actul administrativ fiscal emis în formă electronică se comunică prin mijloace electronice de transmitere la distanță ori de câte ori contribuabilul/plătitorul a optat pentru această modalitate de emitere și de comunicare, iar acesta se consideră comunicat în termen de 15 zile de la data transmiterii actului către contribuabil/plătitor ori împuternicitul sau curatorul acestora.
+(15) Actul administrativ fiscal emis în formă electronică se comunică prin mijloace electronice de transmitere la distanță potrivit alin. (16) sau (17), după caz, iar acesta se consideră comunicat la data punerii la dispoziția contribuabilului/plătitorului prin aceste mijloace.
 
 (16) În cazul actelor administrative fiscale emise de către organul fiscal central, mijloacele electronice de transmitere la distanță, procedura de comunicare a actelor administrative fiscale prin mijloace electronice de transmitere la distanță, precum și condițiile în care aceasta se realizează se aprobă prin ordin al președintelui A.N.A.F., cu avizul Autorității pentru Digitalizarea României. Actele administrative fiscale emise de organul fiscal central care se transmit obligatoriu prin asemenea mijloace se stabilesc prin ordin al președintelui A.N.A.F.
 

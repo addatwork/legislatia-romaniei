@@ -6,11 +6,11 @@ cale: ["Titlul III", "Capitolul IV"]
 
 # Articolul 52 - Soluția fiscală individuală anticipată și acordul de preț în avans
 
-(1) Soluția fiscală individuală anticipată este actul administrativ emis de organul fiscal central în vederea soluționării unei cereri a contribuabilului/plătitorului referitoare la reglementarea unor situații fiscale de fapt viitoare. Situația fiscală de fapt viitoare se apreciază în funcție de data depunerii cererii.
+(1) Soluția fiscală individuală anticipată este actul administrativ emis de organul fiscal central în vederea soluționării unei cereri a contribuabilului/plătitorului referitoare la reglementarea unei situații fiscale de fapt viitoare. Cererea pentru emiterea soluției fiscale se depune pentru o singură situație fiscală de fapt viitoare și o singură obligație fiscală principală. Contribuabilul/Plătitorul poate depune mai multe cereri în vederea reglementării mai multor situații fiscale de fapt viitoare. Situația fiscală de fapt viitoare se apreciază în funcție de data depunerii cererii.
 
 (2) Acordul de preț în avans este actul administrativ emis de organul fiscal central în vederea soluționării unei cereri a contribuabilului/plătitorului, referitoare la stabilirea condițiilor și modalităților în care urmează să fie determinate, pe parcursul unei perioade fixe, prețurile de transfer, în cazul tranzacțiilor efectuate cu persoane afiliate, astfel cum sunt definite în Codul fiscal. Tranzacțiile viitoare care fac obiectul acordului de preț în avans se apreciază în funcție de data depunerii cererii. Contribuabilul/plătitorul va putea solicita un acord de preț în avans și pentru determinarea rezultatului fiscal atribuibil unui sediu permanent.
 
-(3) Anterior depunerii cererii de emitere a unei soluții fiscale individuale anticipate sau de emitere/modificare a unui acord de preț în avans, contribuabilul/plătitorul poate solicita în scris organului fiscal competent o discuție preliminară în vederea stabilirii existenței stării de fapt viitoare pentru emiterea unei soluții fiscale, respectiv pentru încheierea unui acord sau, după caz, a condițiilor pentru modificarea acordului.
+(3) Anterior depunerii cererii de emitere a unei soluții fiscale individuale anticipate sau de emitere/modificare a unui acord de preț în avans, contribuabilul/Plătitorul poate solicita în scris organului fiscal competent o discuție preliminară pentru emiterea unei soluții fiscale, respectiv pentru încheierea unui acord sau, după caz, stabilirea condițiilor pentru modificarea acordului.
 
 (4) Cererea pentru emiterea soluției fiscale individuale anticipate sau a acordului de preț în avans trebuie să fie însoțită de documente relevante pentru emitere, precum și de dovada plății taxei de emitere.
 
@@ -36,9 +36,9 @@ cale: ["Titlul III", "Capitolul IV"]
 
 (15) Acordul de preț în avans poate fi emis unilateral, bilateral sau multilateral. Acordul de preț în avans unilateral este emis de organul fiscal competent din România. Acordul de preț în avans bilateral sau multilateral este emis în comun de către organul fiscal competent din România și autoritățile fiscale competente din statele în a căror jurisdicție se află persoanele afiliate contribuabilului/plătitorului solicitant. Acordul de preț în avans bilateral/multilateral poate fi emis numai pentru tranzacții cu contribuabili/plătitori care provin din țări cu care România are încheiate convenții pentru evitarea dublei impuneri. În acest caz, sunt aplicabile prevederile referitoare la "Procedura amiabilă" prevăzute în convențiile pentru evitarea dublei impuneri.
 
-(16) Emiterea unei soluții fiscale individuale anticipate se supune unei taxe de emitere după cum urmează
+(16) Emiterea unei soluții fiscale individuale anticipate se supune unei taxe de emitere după cum urmează:
 
-a) de 5.000 euro, la cursul comunicat de Banca Națională a României pentru ziua efectuării plății, pentru contribuabilii mari;
+a) de 5.000 euro, la cursul comunicat de Banca Națională a României pentru ziua efectuării plății, pentru contribuabilii mari și contribuabilii nerezidenți;
 
 b) de 3.000 euro, la cursul comunicat de Banca Națională a României pentru ziua efectuării plății, pentru celelalte categorii de contribuabili/plătitori.
 
@@ -50,7 +50,21 @@ b) de 10.000 euro, la cursul comunicat de Banca Națională a României în ziua
 
 (18) Eventualele diferențe de taxă datorate potrivit alin. (17) se achită la data depunerii raportului privind modul de realizare a termenilor și condițiilor acordului în care se constată depășirea plafonului sau încadrarea la categoria "mari contribuabili".
 
-(19) Contribuabilul/Plătitorul solicitant are dreptul la restituirea taxei achitate în cazul în care organul fiscal competent respinge emiterea soluției fiscale individuale anticipate, respectiv emiterea/modificarea acordului de preț în avans.
+(19) Contribuabilul/Plătitorul solicitant are dreptul la restituirea taxei achitate în cazul în care organul fiscal competent respinge emiterea/modificarea acordului de preț în avans.
+
+(19^1) Contribuabilul/Plătitorul solicitant nu are dreptul la restituirea taxei achitate pentru emiterea soluției fiscale individuale anticipate în cazul în care cererea intră în procedura de analiză pe fond în vederea soluționării prin emiterea ordinului ministrului finanțelor de aprobare/respingere a cererii de emitere a soluției fiscale individuale anticipate. Prin excepție de la prevederile prezentului alineat, taxa pentru emiterea soluției fiscale individuale anticipate se restituie contribuabilului/ plătitorului în următoarele situații:
+
+a) contribuabilul/plătitorul renunță la cererea pentru emiterea soluției fiscale individuale anticipate în 15 zile de la data depunerii cererii, termenul alocat analizei prealabile;
+
+b) contribuabilul/plătitorul care este notificat de organul fiscal competent despre faptul că cererea nu a fost luată în considerare ca urmare a analizei prealabile și, totodată, despre posibilitatea depunerii unei noi cereri sau renunțarea la cererea curentă comunică opțiunea sa cu privire la renunțare și solicită restituirea taxei de emitere.
+
+În înțelesul prezentului alineat, termenii de analiză prealabilă și analiză de fond au următoarele semnificații:
+
+a) analiză prealabilă - analiza desfășurată de organul fiscal competent, în termen de 15 zile de la depunerea cererii contribuabilului/plătitorului, în scopul verificării respectării condițiilor legale de formă, precum și confirmarea încasării tarifului pentru emiterea soluției fiscale individuale anticipate;
+
+b) analiză pe fond - analiza efectuată de organul fiscal competent, ulterior finalizării analizei prealabile, în scopul soluționării cererii contribuabilului/plătitorului pentru emiterea soluției fiscale individuale anticipate.
+
+(19^2) Prin excepție de la prevederile alin. (19^1), contribuabilii/plătitorii care au depus cereri pentru emiterea soluției fiscale individuale anticipate, anterior intrării în vigoare a prevederilor alin. (19^1), au dreptul la restituirea taxei achitate în cazul în care organul fiscal competent respinge emiterea soluției fiscale individuale anticipate.
 
 (20) Soluția fiscală individuală anticipată și acordul de preț în avans nu mai sunt valabile dacă prevederile legale de drept material fiscal în baza cărora a fost luată decizia se modifică.
 

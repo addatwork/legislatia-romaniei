@@ -32,4 +32,4 @@ e) contravaloarea bunului livrat.
 
 (3) Furnizarea informațiilor prevăzute la alin. (1)-(2^1) se face prin completarea unei declarații pe propria răspundere de către contribuabili/plătitori ori, după caz, de către furnizorii de servicii poștale de trimitere contra ramburs.
 
-(4) Natura informațiilor, periodicitatea, precum și modelul declarațiilor se aprobă prin ordin al președintelui A.N.A.F.
+(4) Natura informațiilor, periodicitatea, precum și modelul declarațiilor se aprobă prin ordin al președintelui A.N.A.F. și/sau al președintelui Autorității Vamale Române, după caz, în funcție de obligațiile fiscale pe care le administrează fiecare autoritate.
