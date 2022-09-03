@@ -12,4 +12,4 @@ cale: ["Capitolul IV"]
 
 (3) Prevederile art. 274 din Codul de procedura civilă sunt aplicabile.
 
-> Alin. (1) teza a doua este suspendat din 20 iulie 2022: declarat neconstituțional prin Decizia Curții Constituționale nr. 355/2022 (Monitorul Oficial nr. 728 din 20 iulie 2022).
+> Alin. (1) teza a doua nu mai produce efecte din 3 septembrie 2022: declarat neconstituțional prin Decizia Curții Constituționale nr. 355/2022 (Monitorul Oficial nr. 728 din 20 iulie 2022).
