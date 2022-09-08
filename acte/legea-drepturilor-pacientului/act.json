@@ -1,16 +1,16 @@
 {
   "cod": "legea-drepturilor-pacientului",
   "titlu": "Legea drepturilor pacientului (Legea nr. 46/2003)",
-  "in_vigoare_din": "2020-11-23",
+  "in_vigoare_din": "2022-09-08",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 51 din 29 ianuarie 2003",
   "act_modificator": {
-    "titlu": "Legea nr. 257/2020",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.110 din 20 noiembrie 2020",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/233481"
+    "titlu": "Legea nr. 200/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 682 din 8 iulie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257381"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/232304",
-  "articole": 42,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257062",
+  "articole": 44,
   "cuprins": [
     {
       "nivel": 0,
@@ -31,6 +31,11 @@
       "nivel": 0,
       "eticheta": "Capitolul IV",
       "denumire": "Dreptul la confidențialitatea informațiilor și viața privată a pacientului"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV^1",
+      "denumire": "Dreptul de a fi uitat"
     },
     {
       "nivel": 0,

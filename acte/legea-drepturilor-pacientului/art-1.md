@@ -21,3 +21,7 @@ e) prin îngrijiri terminale se înțelege îngrijirile acordate unui pacient cu
 f) prin reprezentant legal se înțelege soțul/soția, copiii, părinții sau celelalte rude până la gradul al IV-lea ale pacientului, tutorele, precum și orice persoană cu vârsta de minimum 18 ani împliniți pe care pacientul o desemnează în acest scop prin declarație încheiată în formă autentică, care se înregistrează în Registrul național notarial de evidență a procurilor și revocărilor acestora și care va cuprinde drepturile prevăzute de lege ce pot fi exercitate de reprezentant.
 
 g) prin screening se înțelege examinarea inițială de prezumție sau stabilirea existenței reale a bolilor sau a altor caracteristici biologice ori comportamentale într-o populație, care constă în aplicarea unui ansamblu de procedee și tehnici de investigație în scopul descoperirii precoce și evidențierii lor într-un stadiu incipient.
+
+h) prin supraviețuitor de cancer se înțelege persoana, astfel cum este definită la art. 1 alin. (2) din Legea nr. 18/2022 privind declararea primei zile de duminică din luna iunie ca Ziua națională a supraviețuitorilor de cancer;
+
+i) prin distribuitor de asigurări se înțelege persoana fizică sau juridică, astfel cum este definită la art. 3 alin. (1) pct. 6 din Legea nr. 236/2018 privind distribuția de asigurări, cu completările ulterioare.
