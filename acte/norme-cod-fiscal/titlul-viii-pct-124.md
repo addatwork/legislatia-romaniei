@@ -18,7 +18,7 @@ b) locul de livrare directă îndeplinește condițiile pentru recepția fizică
 
 c) antrepozitarul autorizat sau destinatarul înregistrat întocmește raportul de primire. Cantitatea înscrisă în raportul de primire este înregistrată în evidențele privind stocurile de astfel de produse ale antrepozitarului autorizat sau destinatarului înregistrat, concomitent atât ca intrare, cât și ca eliberare pentru consum;
 
-d) produsele accizabile trebuie păstrate la locul de livrare directă pentru o eventuală verificare, potrivit prevederilor din ordinul președintelui Agenției Naționale de Administrare Fiscale.
+d) produsele accizabile trebuie păstrate la locul de livrare directă pentru o eventuală verificare, potrivit prevederilor din ordinul președintelui Autorității Vamale Române.
 
 (4) Un antrepozitar autorizat sau un expeditor înregistrat în România poate expedia produse accizabile în regim suspensiv de accize către un loc de livrare directă dintr-un alt stat membru dacă această operațiune este permisă în acel stat membru.
 

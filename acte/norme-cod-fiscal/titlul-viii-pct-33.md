@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 # Punctul 33 din titlul VIII
 
-(1) În sensul prevederilor art. 365 alin. (5) din Codul fiscal, antrepozitarii autorizați pot solicita autorității fiscale teritoriale modificarea autorizației atunci când constată erori în redactarea autorizației de antrepozit fiscal. În alte situații cum ar fi introducerea unui nou produs accizabil în nomenclatorul de fabricație sau înscrierea de noi materii prime accizabile în autorizația de antrepozit fiscal, solicitările se depun la autoritatea vamală teritorială, care, după ce le analizează, le transmite, împreună cu propunerea de soluționare, către autoritatea fiscală teritorială.
+(1) În aplicarea prevederilor art. 365 alin. (5) din Codul fiscal, antrepozitarii autorizați pot solicita autorității vamale teritoriale competente pentru autorizare modificarea autorizației atunci când constată erori în redactarea autorizației de antrepozit fiscal. În alte situații cum ar fi introducerea unui nou produs accizabil în nomenclatorul de fabricație sau înscrierea de noi materii prime accizabile în autorizația de antrepozit fiscal, solicitările se depun la autoritatea vamală teritorială, care, după ce le analizează, le transmite, împreună cu propunerea de soluționare, către autoritatea vamală teritorială competentă pentru autorizare.
 
 (2) În cazul oricărui nou produs ce urmează a intra în nomenclatorul de fabricație, antrepozitarul autorizat are obligația de a prezenta autorității vamale centrale documentația completă potrivit prevederilor pct. 24 alin. (3), în vederea obținerii încadrării tarifare a produsului, precum și a încadrării în nomenclatorul codurilor de produse accizabile, efectuate de această autoritate.
 

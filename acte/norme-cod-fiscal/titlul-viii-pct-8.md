@@ -142,7 +142,7 @@ b) înregistrează întârzieri de la plata altor obligații fiscale de natura c
 
 (38) În cazul antrepozitarului autorizat pentru producție de alcool etilic și băuturi alcoolice în sistem integrat, garanția va fi stabilită în funcție de producția realizată cea mai mare, respectiv a alcoolului etilic ca materie primă sau a băuturilor alcoolice.
 
-(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, autoritatea fiscală teritorială aprobă reducerea garanției, la cerere, după cum urmează:
+(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, autoritatea vamală teritorială competentă pentru autorizare aprobă reducerea garanției, la cerere, după cum urmează:
 
 a) cu 50%, în situația în care în ultimii 2 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită;
 
@@ -150,8 +150,10 @@ b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pe
 
 (39^1) Valoarea garanției reduse pentru antrepozitarii autorizați nu poate fi mai mică decât limita minimă stabilită potrivit alin. (9) sau (11), după caz.
 
-(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a autorității fiscale teritoriale, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
+(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a autorității vamale teritoriale competente pentru autorizare, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
 
 (41) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne neschimbat în cazul în care antrepozitarul autorizat solicită autorizarea unui nou loc ca antrepozit fiscal sau solicită reautorizarea.
 
 (42) Garanția poate fi deblocată, total sau parțial, la solicitarea operatorului economic, cu viza autorității fiscale teritoriale, numai după verificarea asupra conformării cu prevederile legale ale titlului VIII din Codul fiscal.
+
+(43) În sensul alin. (39) lit. a) și b), prin 2 ani, respectiv 3 ani consecutivi de activitate se înțelege ultimele 24 de luni, respectiv 36 de luni consecutive de activitate, după caz, anterioare momentului depunerii cererii de reducere a garanției.

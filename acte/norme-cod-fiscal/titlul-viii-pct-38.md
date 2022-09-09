@@ -24,7 +24,7 @@ b) să determine concentrația zaharometrică a berii, conform standardelor în 
 
 (7) Sigiliile prevăzute la alin. (2) aparțin autorității vamale teritoriale, sunt înseriate și poartă, în mod obligatoriu, însemnele acestei autorități. Operațiunile de sigilare și desigilare, atunci când se impun, se efectuează de către reprezentantul desemnat de autoritatea vamală teritorială, astfel încât să nu se deterioreze aparatele și piesele componente.
 
-(8) Stabilirea tipului de sigilii, prevăzut la alin. (7), și a caracteristicilor acestora, uniformizarea și/sau personalizarea, precum și coordonarea tuturor operațiunilor ce se impun revin Agenției Naționale de Administrare Fiscală.
+(8) Stabilirea tipului de sigilii, prevăzut la alin. (7), și a caracteristicilor acestora, uniformizarea și/sau personalizarea, precum și coordonarea tuturor operațiunilor ce se impun revin Autorității Vamale Române.
 
 (9) Sigiliile prevăzute la alin. (2) sunt complementare sigiliilor metrologice aplicate contoarelor.
 

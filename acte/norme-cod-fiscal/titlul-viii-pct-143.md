@@ -14,4 +14,4 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 18-a"]
 
 (4) Deplasarea produselor accizabile prevăzute la alin. (1) de la un destinatar înregistrat către deținătorul autorizației de utilizator final, atunci când nu se aplică prevederile pct. 124 aferente locului de livrare directă, este însoțită de un document comercial care conține aceleași informații ca și exemplarul pe suport hârtie al documentului administrativ electronic, al cărui model este prezentat în anexa nr. 33.
 
-(5) La sosirea produselor accizabile prevăzute la alin. (1), operatorul economic utilizator înștiințează autoritatea vamală teritorială și păstrează produsele în locul de recepție maximum 24 de ore pentru o posibilă verificare din partea acestei autorități, în condițiile prevăzute prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(5) La sosirea produselor accizabile prevăzute la alin. (1), operatorul economic utilizator înștiințează autoritatea vamală teritorială și păstrează produsele în locul de recepție maximum 24 de ore pentru o posibilă verificare din partea acestei autorități, în condițiile prevăzute prin ordin al președintelui Autorității Vamale Române.

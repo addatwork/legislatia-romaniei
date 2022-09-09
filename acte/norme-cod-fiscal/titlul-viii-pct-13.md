@@ -6,7 +6,11 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 5-a"]
 
 # Punctul 13 din titlul VIII
 
-(1) În aplicarea art. 354 din Codul fiscal, antrepozitarii autorizați, destinatarii înregistrați sau importatorii autorizați pentru produse din grupa tutunului prelucrat sunt obligați să prezinte lunar, odată cu situația utilizării marcajelor, situația eliberărilor pentru consum de astfel de produse în luna de raportare, potrivit modelului prevăzut în anexa nr. 3 sau în anexa nr. 4, care fac parte integrantă din prezentele norme metodologice, după caz.
+(1) În aplicarea prevederilor art. 354 din Codul fiscal, antrepozitarii autorizați, destinatarii înregistrați sau importatorii autorizați pentru produse din grupa tutunului prelucrat sunt obligați să declare lunar, până la data de 15 inclusiv a fiecărei luni, situația eliberărilor pentru consum de țigarete, țigări și țigări de foi, tutun fin tăiat, destinat rulării în țigarete, alte tutunuri de fumat, după caz, pentru luna anterioară celei în care se face raportarea.
+
+(1^1) Situația eliberărilor pentru consum de țigarete, țigări și țigări de foi, tutun fin tăiat, destinat rulării în țigarete, alte tutunuri de fumat prevăzută la alin. (1) se depune on-line.
+
+(1^2) Modelul și conținutul «Situației eliberărilor pentru consum de țigarete, țigări și țigări de foi, tutun fin tăiat, destinat rulării în țigarete, alte tutunuri de fumat» și modalitatea de depunere a «Situației eliberărilor pentru consum de țigarete, țigări și țigări de foi, tutun fin tăiat, destinat rulării în țigarete, alte tutunuri de fumat» prevăzută la alin. (1) se aprobă prin ordin al ministrului finanțelor.
 
 (2) Situația eliberărilor pentru consum prevăzută la alin. (1) se întocmește în 3 exemplare, cu următoarele destinații: primul exemplar rămâne la operatorul economic, exemplarul al doilea se transmite autorității vamale teritoriale care aprobă notele de comandă pentru timbre, iar exemplarul al treilea se transmite autorității fiscale centrale - direcția cu atribuții în elaborarea legislației în domeniul accizelor.
 

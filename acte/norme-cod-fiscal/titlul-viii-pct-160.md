@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 22-a"]
 
 # Punctul 160 din titlul VIII
 
-(1) În sensul art. 435 alin. (2) din Codul fiscal, noțiunea de "alcool etilic" nu cuprinde distilatele.
+(1) În sensul art. 435 alin. (1) din Codul fiscal, prin comercializarea pe piața națională a alcoolului sanitar în vrac se înțelege comercializarea alcoolului sanitar către consumatori, iar în sensul art. 435 alin. (2) din Codul fiscal, noțiunea de alcool etilic nu cuprinde distilatele.
 
 (2) Benzina, motorina, petrolul lampant, gazul petrolier lichefiat prevăzute la art. 435 alin. (3) și (4) din Codul fiscal reprezintă produsele energetice prevăzute la art. 355 alin. (3) lit. a)-e) din Codul fiscal. Biocombustibilii prevăzuți la art. 435 alin. (3) și (4) din Codul fiscal reprezintă produsele energetice utilizate drept combustibili pentru motor care sunt obținute în totalitate din biomasă, denumiți biocarburanți.
 

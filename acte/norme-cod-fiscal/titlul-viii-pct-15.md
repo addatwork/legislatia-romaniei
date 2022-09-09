@@ -8,7 +8,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 6-a"]
 
 (1) În sensul art. 356 alin. (1) din Codul fiscal, prin distribuitor sau redistribuitor de gaz natural se înțelege operatorul economic autorizat de autoritatea competentă în domeniu să furnizeze gazul natural direct consumatorilor finali prevăzuți la art. 336 pct. 6 din Codul fiscal.
 
-(2) În aplicarea art. 356 alin. (2) din Codul fiscal, distribuitorii și redistribuitorii prevăzuți la alin. (1) au obligația de înregistrare la autoritatea fiscală teritorială. Înregistrarea se face pe baza unei cereri care se întocmește potrivit modelului prezentat în anexa nr. 5, care face parte integrantă din prezentele norme metodologice.
+(2) În aplicarea prevederilor art. 356 alin. (2) din Codul fiscal, distribuitorii și redistribuitorii prevăzuți la alin. (1) au obligația de înregistrare la autoritatea vamală teritorială competentă pentru autorizare. Înregistrarea se face pe baza unei cereri care se întocmește potrivit modelului prezentat în anexa nr. 5, care face parte integrantă din prezentele norme metodologice.
 
 (3) În aplicarea art. 356 alin. (3) din Codul fiscal, în cazul gazului natural provenit de la un distribuitor sau redistribuitor stabilit în alt stat membru, plata accizelor se efectuează de către un operator economic desemnat de acel distribuitor sau redistribuitor pentru a-l reprezenta în România. Desemnarea persoanei care reprezintă distribuitorul sau redistribuitorul din alt stat membru se realizează potrivit prevederilor Codului de procedură fiscală. Operatorul economic desemnat are obligația de a se înregistra la autoritatea fiscală teritorială în calitatea sa de reprezentant al furnizorului extern și de a se înregistra ca plătitor de accize.
 

@@ -24,4 +24,4 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 19-a"]
 
 (9) Distrugerea într-un antrepozit fiscal de producție din România, atunci când se impune, a marcajelor achiziționate de clienți prin autoritățile competente din țările lor de rezidență, este permisă dacă este admisă de acele autorități. În acest caz, antrepozitul fiscal înștiințează autoritatea vamală teritorială în vederea desemnării unui reprezentant care să asigure supravegherea fiscală și semnarea procesului-verbal întocmit după încheierea operațiunii respective.
 
-(10) Distrugerea marcajelor neutilizate și a celor deteriorate se face cu aprobarea și sub supravegherea autorității vamale teritoriale, conform procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(10) Distrugerea marcajelor neutilizate și a celor deteriorate se face cu aprobarea și sub supravegherea autorității vamale teritoriale, conform procedurii stabilite prin ordin al președintelui Autorității Vamale Române.

@@ -12,9 +12,27 @@ a) energia electrică provine de la operatori economici autorizați de Autoritat
 
 b) produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal sunt aprovizionate direct de la un antrepozit fiscal, de la un destinatar înregistrat, de la un importator, sau provin din achiziții intracomunitare proprii ori din operațiuni proprii de import;
 
-c) anulată;
+c) Abrogat.
 
 d) gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal provine de la un distribuitor autorizat sau redistribuitor autorizat, în sensul prevăzut la pct. 15 alin. (1).
+
+(1^1) Pentru cărbune și cocs, scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal se acordă:
+
+a) direct, dacă centralele de producție de energie electrică sau producție combinată de energie electrică și termică achiziționează direct cărbunele și cocsul prevăzut la art. 355 alin. (3) lit. h) din Codul fiscal de la operatorii economici prevăzuți la pct. 16 alin. (1);
+
+b) indirect, dacă centralele de producție de energie electrică sau producție combinată de energie electrică și termică achiziționează cărbunele și cocsul prevăzut la art. 355 alin. (3) lit. h) din Codul fiscal de la alți operatorii economici decât cei prevăzuți la pct. 16 alin. (1).
+
+(1^2) Operatorii economici prevăzuți la pct. 16 alin. (1) livrează cărbune și cocs către centralele de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, în baza autorizațiilor de utilizator final deținute de acestea.
+
+(1^3) Operatorii, alții decât cei prevăzuți la pct. 16 alin. (1), achiziționează cărbunele și cocsul la prețuri cu accize și îl livrează către centralele de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, în baza autorizațiilor de utilizator final deținute de acestea.
+
+(1^4) Pentru cantitățile de cărbune și cocs livrate către centralele de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, operatorii, alții decât cei prevăzuți la pct. 16 alin. (1), au dreptul să solicite restituirea accizelor. În acest sens, depun la autoritatea fiscală teritorială cererea de restituire de accize, însoțită de:
+
+a) copia facturii de achiziție a cărbunelui și cocsului, în care acciza să fie evidențiată distinct;
+
+b) dovada plății accizelor către furnizor, constând în documentul de plată confirmat de banca la care utilizatorul are contul deschis;
+
+c) dovada cantității de cărbune și cocs livrată centralelor de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, constând întro situație centralizatoare a beneficiarilor livrărilor și a documentelor aferente cantităților efectiv livrate.
 
 (2) În vederea aplicării scutirii directe conform pct. 95, beneficiarii scutirilor de la plata accizelor prevăzute la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal solicită autorității vamale teritoriale în raza căreia își au sediul eliberarea de autorizații de utilizator final.
 

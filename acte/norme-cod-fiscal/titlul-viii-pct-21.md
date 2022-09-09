@@ -20,17 +20,17 @@ c) produse energetice.
 
 (4) În sensul art. 362 alin. (1) din Codul fiscal, produsele accizabile pentru care accizele au fost plătite pot fi amestecate în afara antrepozitului fiscal, între ele sau cu produse neaccizabile, cu condiția ca accizele aferente produselor accizabile care fac obiectul amestecului să fi fost plătite anterior și suma plătită să nu fie mai mică decât contravaloarea accizei care ar putea fi aplicată asupra amestecului.
 
-(5) În aplicarea art. 362 alin. (2) lit. a) din Codul fiscal, prin gospodărie individuală se înțelege gospodăria care aparține unei persoane fizice producătoare, a cărei producție este consumată de către aceasta și membrii familiei sale.
+(5) Abrogat.
 
-(6) Gospodăriile individuale care produc pentru consumul propriu bere, vinuri și/sau băuturi fermentate, altele decât bere și vinuri, au obligația de a depune o declarație la autoritatea vamală teritorială în raza căreia își au domiciliul până pe data de 15 ianuarie inclusiv a anului următor celui în care se produc aceste produse. Declarația se întocmește potrivit modelului prevăzut în anexa nr. 6, care face parte integrantă din prezentele norme metodologice.
+(6) Abrogat.
 
-(7) Autoritatea vamală teritorială ține o evidență a gospodăriilor individuale menționate la alin. (6), în care se înscriu datele de identificare ale acestora, precum și informații privind cantitățile de produse declarate.
+(7) Abrogat.
 
-(8) În situația în care gospodăria individuală intenționează să vândă bere, vinuri sau băuturi fermentate, altele decât bere și vinuri, aceasta are obligația de a se autoriza în calitate de antrepozitar autorizat.
+(8) Abrogat.
 
-(9) În aplicarea art. 362 alin. (2) lit. a) din Codul fiscal, producția de vinuri pentru consumul propriu al unei gospodării individuale din recolta proprie poate fi realizată în sistem de prestări de servicii numai în antrepozite fiscale autorizate pentru producția de vinuri.
+(9) Producția de vinuri pentru consumul propriu al unei persoane fizice din recolta proprie poate fi realizată în sistem de prestări de servicii numai în antrepozite fiscale autorizate pentru producția de vinuri.
 
-(10) Antrepozitele fiscale autorizate pentru producția de vinuri primesc pentru prelucrare, în sistem de prestări de servicii, strugurii aparținând unei gospodării individuale numai dacă aceasta prezintă carnetul de viticultor, eliberat conform normelor emise de Ministerul Agriculturii și Dezvoltării Rurale, care este valabil pentru anul de producție viticolă.
+(10) Antrepozitele fiscale autorizate pentru producția de vinuri primesc pentru prelucrare, în sistem de prestări de servicii, strugurii aparținând unei persoane fizice numai dacă aceasta prezintă carnetul de viticultor, eliberat conform normelor emise de Ministerul Agriculturii și Dezvoltării Rurale, care este valabil pentru anul de producție viticolă.
 
 (11) Persoanele juridice care dețin în proprietate suprafețe viticole pot preda struguri către prelucrare în vederea realizării de vin în sistem de prestări de servicii numai către antrepozite fiscale autorizate pentru producție de vinuri.
 

@@ -38,13 +38,15 @@ a) pentru produsele energetice prevăzute la art. 355 alin. (3) lit. a)-e) și g
 
 b) pentru produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal, altele decât cele de la alin. (3) de la același articol, nivelul garanției ce trebuie constituite reprezintă o sumă echivalentă cu 50% din valoarea obținută prin aplicarea nivelului accizelor prevăzut la nr. crt. 12 din anexa nr. 1 de la titlul VIII din Codul fiscal, asupra cantităților de produse energetice înscrise în autorizația de utilizator final;
 
-(11) Garanția stabilită în conformitate cu prevederile alin. (10) se reduce după cum urmează:
+(11) Garanția stabilită în conformitate cu prevederile alin. (10) se reduce, la cerere, după cum urmează:
 
 a) cu 50%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 2 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
 
 b) cu 75%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 3 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
 
 c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
+
+(11^1) În sensul alin. (11), prin 2 ani, 3 ani, respectiv 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor, se înțelege ultimele 24 de luni, 36 de luni, respectiv 48 de luni consecutive, după caz, anterioare momentului depunerii cererii de reducere a garanției.
 
 (12) Garanția se constituie sub formă de depozit în numerar și/sau de garanții personale, cu respectarea prevederilor pct. 8.
 

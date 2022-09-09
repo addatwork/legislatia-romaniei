@@ -12,4 +12,6 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 (3) Atunci când utilizatorul face achiziții intracomunitare de alcool etilic în vederea utilizării în scopurile prevăzute la art. 397 alin. (1) lit. b)-i) din Codul fiscal, trebuie să dețină și calitatea de destinatar înregistrat.
 
+(3^1) Achizițiile intracomunitare de arome alimentare de către operatorii care utilizează aromele alimentare pentru prepararea de alimente sau băuturi nealcoolice ce au o concentrație ce nu depășește 1,2% în volum se fac la prețuri fără accize, în baza autorizației de utilizator final.
+
 (4) În cazul alcoolului etilic importat dintr-o țară terță în vederea utilizării în scopurile prevăzute la art. 397 alin. (1) lit. b)-i) din Codul fiscal, importatorul trebuie să fie și utilizatorul materiei prime.

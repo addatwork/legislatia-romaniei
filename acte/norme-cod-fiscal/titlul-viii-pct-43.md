@@ -26,6 +26,6 @@ c) tipurile de produse accizabile, identificate prin încadrarea în nomenclator
 
 d) capacitatea acesteia de a asigura garanția conform prevederilor pct. 8 alin. (20) și (21).
 
-(7) Destinatarii înregistrați care primesc produse energetice în vrac potrivit pct. 14 alin. (1) trebuie să facă dovada deținerii, sub orice formă, de rezervoare fixe, standardizate, calibrate de Biroul Român de Metrologie Legală, în locul în care urmează a fi recepționate produsele energetice.
+(7) Destinatarii înregistrați care primesc produse energetice în vrac potrivit pct. 14 alin. (1) trebuie să facă dovada deținerii, sub orice formă, de rezervoare fixe, standardizate, calibrate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta, în locul în care urmează a fi recepționate produsele energetice.
 
 (8) În acțiunea de verificare, autoritatea vamală teritorială poate solicita sprijinul organelor cu atribuții de control pentru furnizarea unor elemente de preinvestigare în ceea ce privește îndeplinirea condițiilor de autorizare a fiecărui solicitant.

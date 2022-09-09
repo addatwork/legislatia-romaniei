@@ -18,7 +18,7 @@ c) în cazul în care distrugerea totală este autorizată de către autoritatea
 
 a) în contabilitatea operatorului economic, în cazul produselor accizabile din antrepozitul fiscal;
 
-b) în raportul de eveniment prevăzut în ordinul președintelui Agenției Naționale de Administrare Fiscală, în cazul produselor deplasate în regim suspensiv de accize.
+b) în raportul de eveniment prevăzut în ordinul președintelui Autorității Vamale Române în cazul produselor deplasate în regim suspensiv de accize.
 
 (3) În cazul pierderilor iremediabile apărute ca urmare a unor cauze care țin de natura produselor accizabile, acestea se evidențiază după cum urmează:
 
@@ -38,6 +38,6 @@ b) la nivelul prevăzut pentru motorină, în cazul în care pentru respectivul 
 
 (6) În cazul pierderilor de bioetanol aflat sub regim suspensiv de accize, destinat utilizării în producția de produse energetice, pe care autoritatea vamală teritorială le consideră impozabile, se datorează accize la nivelul prevăzut pentru benzina fără plumb, dacă acesta este denaturat potrivit pct. 78, respectiv la nivelul prevăzut pentru alcoolul etilic, dacă acesta este nedenaturat.
 
-(7) În toate situațiile în care distrugerea sau pierderea produselor accizabile nu se admite ca neimpozabilă, accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală teritorială și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală teritorială stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(7) În toate situațiile în care distrugerea sau pierderea produselor accizabile nu se admite ca neimpozabilă, accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală centrală sau teritorială, după caz, și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală centrală sau teritorială, după caz, stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Autorității Vamale Române.
 
 (8) Abrogat.

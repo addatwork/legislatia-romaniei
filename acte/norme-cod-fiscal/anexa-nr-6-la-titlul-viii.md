@@ -6,41 +6,54 @@ cale: ["Titlul VIII"]
 
 # Anexa nr. 6 la titlul VIII
 
-Nr. înregistrare ...............
+Nr. de înregistrare .........................
 
-Data ...............
+Data .…….........…...
 
-DECLARAȚIE pentru înregistrarea gospodăriei individuale care realizează băuturi alcoolice destinate consumului propriu
+DECLARAȚIE pentru înregistrarea persoanelor fizice care produc pentru consumul propriu bere, vin, băuturi fermentate, altele decât bere și vinuri, alcool din fructe
 
-| 1. Numele și prenumele persoanei fizice |  |
-| --- | --- |
-| 2. Adresa | Județul ............., sectorul ............, localitatea ........., str...................., nr......, bl......, sc......, et....., ap......, cod poștal ............... |
+1. Numele și prenumele persoanei fizice
 
-| 3. Telefon |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| 4. Codul numeric personal |  |  |  |  |  |
-| 5. Descrierea activității ce urmează a se desfășura | Producție |  |  |  |  |
-|  | [ ] | [ ] | [ ] | [ ] | [ ] |
-|  | Bere | Vinuri | Băuturi fermentate, altele decât bere și vinuri | Țuică | Rachiuri |
-| 6. Menționați cantitatea (în litri) obținută în anul anterior: |  |  |  |  |  |
-| 6.1. — bere |  |  |  |  |  |
-| 6.2. — vinuri |  |  |  |  |  |
-| 6.3. — băuturi fermentate, altele decât bere și vinuri |  |  |  |  |  |
-| 7. Menționați instalațiile de producție deținute pentru producție de țuică și rachiuri din fructe*) |  |  |  |  |  |
-| 7.1. — țuică |  |  |  |  |  |
-| 7.2. — rachiuri din fructe |  |  |  |  |  |
-| 7.3. — alte rachiuri |  |  |  |  |  |
-| 8. Menționați cantitatea obținută în anul anterior, în litri și concentrația alcoolică: |  |  |  |  |  |
-| 8.1 — țuică |  |  |  |  |  |
-| 8.2. — rachiuri din fructe |  |  |  |  |  |
-| 8.3. — alte rachiuri |  |  |  |  |  |
+2. Adresa
 
-Notă
+Județul ............................................., sectorul ......................, localitatea ................................................................................, str. ............................................................................. nr. ........, bl. ..........., sc. ......, et. ....., ap. ........, cod poștal ..........................
 
-*) Se vor anexa și copiile documentelor cu privire la deținerea instalațiilor pentru producție de țuică și rachiuri din fructe.
+3. Telefon
 
-Cunoscând dispozițiile art. 326 privind falsul în declarații din Codul penal, declar că datele înscrise în acest formular sunt corecte și complete.
+4. Codul numeric personal
 
-Numele și prenumele ........ .............
+5. Descrierea activității ce urmează a se desfășura
 
-Semnătura ............ Data
+Producție
+
+[ ] Bere
+
+[ ] Vinuri
+
+[ ] Băuturi fermentate, altele decât bere și vinuri
+
+[ ] Alcool din fructe
+
+6. Menționați cantitatea (în litri) obținută în anul anterior:
+
+6.1. - bere;
+
+6.2. - vinuri*);
+
+6.3. - băuturi fermentate, altele decât bere și vinuri.
+
+7. Menționați instalațiile de producție deținute pentru producție de alcool din fructe**).
+
+8. Menționați cantitatea de alcool din fructe obținută în anul anterior, în litri, și concentrația alcoolică.
+
+*) Pentru vinuri, prin anul anterior se înțelege producția realizată în anul vitivinicol prevăzut la pct. 5 alin. (11) din prezentele norme metodologice.
+
+**) Se vor anexa și copiile documentelor cu privire la deținerea instalațiilor pentru producție de alcool din fructe.
+
+Cunoscând dispozițiile art. 326 din Codul penal privind falsul în declarații, declar că datele înscrise în acest formular sunt corecte și complete.
+
+Numele și prenumele ....................................
+
+Data .........................
+
+Semnătura .................
