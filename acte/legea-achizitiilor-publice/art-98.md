@@ -16,4 +16,4 @@ cale: ["Capitolul III", "Secțiunea 1", "§6"]
 
 (5) Autoritatea contractantă poate decide să implementeze parteneriatul pentru inovare cu un singur partener sau cu mai mulți parteneri care desfășoară activități de cercetare și dezvoltare separate.
 
-(6) Criteriile de atribuire utilizate în cazul parteneriatului pentru inovare sunt cel mai bun raport calitate-preț sau cel mai bun raport calitate-cost, prevăzute la art. 187 alin. (3) lit. c) și d).
+(6) Criteriile de atribuire utilizate în cazul parteneriatului pentru inovare sunt cel mai bun raport calitate-preț sau cel mai bun raport calitate-cost, prevăzute la art. 187 alin. (3) lit. a) și b).

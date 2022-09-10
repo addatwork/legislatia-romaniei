@@ -10,4 +10,4 @@ cale: ["Capitolul III", "Secțiunea 1", "§5"]
 
 (2) Autoritatea contractantă stabilește și definește în cadrul anunțului de participare și/sau al documentului descriptiv prevăzut la alin. (1) criteriul de atribuire și factorii de evaluare aleși, precum și un termen orientativ pentru desfășurarea procedurii de atribuire.
 
-(3) Criteriile de atribuire utilizate în cazul procedurii de dialog competitiv sunt cel mai bun raport calitate-preț sau cel mai bun raport calitate-cost, prevăzute la art. 187 alin. (3) lit. c) și d).
+(3) Criteriile de atribuire utilizate în cazul procedurii de dialog competitiv sunt cel mai bun raport calitate-preț sau cel mai bun raport calitate-cost, prevăzute la art. 187 alin. (3) lit. a) și b).
