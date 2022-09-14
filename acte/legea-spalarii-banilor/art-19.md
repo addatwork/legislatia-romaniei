@@ -18,7 +18,7 @@ cale: ["Capitolul IV", "Secțiunea a 5-a"]
 
 (5) Informațiile prevăzute la alin. (1) sunt înregistrate:
 
-a) într-un registru central organizat la nivelul Oficiului Național al Registrului Comerțului pentru persoanele juridice care au obligația de înmatriculare în registrul comerțului, cu excepția regiilor autonome, companiilor și societăților naționale;
+a) într-un registru central organizat la nivelul Oficiului Național al Registrului Comerțului pentru persoanele juridice care au obligația de înmatriculare în registrul comerțului;
 
 b) într-un registru central organizat la nivelul Ministerului Justiției pentru asociații și fundații;
 

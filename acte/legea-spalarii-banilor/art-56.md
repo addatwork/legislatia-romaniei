@@ -6,7 +6,7 @@ cale: ["Capitolul XI"]
 
 # Articolul 56
 
-(1) Persoanele juridice supuse obligației de înregistrare în registrul comerțului depun la înmatriculare și ori de câte ori intervine o modificare o declarație privind beneficiarul real al persoanei juridice, în vederea înregistrării în Registrul beneficiarilor reali al societăților, cu excepția regiilor autonome, companiilor și societăților naționale și societăților deținute integral sau majoritar de stat.
+(1) Persoanele juridice supuse obligației de înregistrare în registrul comerțului depun la înmatriculare și ori de câte ori intervine o modificare o declarație privind beneficiarul real al persoanei juridice, în vederea înregistrării în Registrul beneficiarilor reali al societăților.
 
 (1^1) Abrogat.
 
