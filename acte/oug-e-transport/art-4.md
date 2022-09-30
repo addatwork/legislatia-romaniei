@@ -10,7 +10,7 @@ cale: []
 
 a) module informatice de gestiune a transporturilor de bunuri prin care sunt înregistrate datele referitoare la expeditor și beneficiar, denumirea, caracteristicile, cantitățile și contravaloarea bunurilor transportate, locurile de încărcare și descărcare, detalii cu privire la mijlocul de transport utilizat, precum și codul UIT generat;
 
-b) elemente de interconectare cu alte sisteme de monitorizare: camere de luat vederi, instrumente sau dispozitive pentru determinarea cantităților de produse transportate, precum și orice alte dispozitive specifice de monitorizare a traficului rutier;
+b) elemente de interconectare cu alte sisteme de monitorizare deținute și/sau utilizate de instituțiile sau autoritățile publice, direct sau prin intermediul structurilor sau entităților subordonate sau coordonate: camere de luat vederi, instrumente sau dispozitive pentru determinarea cantităților de produse transportate, precum și orice alte dispozitive specifice de monitorizare a traficului rutier;
 
 c) componente software pentru analiza integrată a datelor.
 
@@ -23,3 +23,5 @@ c) componente software pentru analiza integrată a datelor.
 (5) Pe măsura dezvoltării sistemelor informatice, Sistemul RO e-Transport se poate interconecta cu alte sisteme de monitorizare și control.
 
 (6) Pentru realizarea atribuțiilor specifice prevăzute în actele normative, autoritățile sau instituțiile publice pot avea acces la datele și informațiile din Sistemul RO e-Transport, pe bază de protocol încheiat în acest sens cu Agenția Națională de Administrare Fiscală.
+
+(7) Informațiile cu privire la încheierea protocoalelor dintre autoritățile sau instituțiile publice și Agenția Națională de Administrare Fiscală, prevăzute la alin. (3) și (6), vor fi publicate pe site-ul instituțiilor sau autorităților respective și pe site-ul Agenției Naționale de Administrare Fiscală.

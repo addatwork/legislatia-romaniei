@@ -12,7 +12,7 @@ a) nerespectarea prevederilor art. 9 alin. (2), art. 11 alin. (2) și (4);
 
 b) declararea în Sistemul RO e-Transport a unor cantități diferite de cele care fac obiectul transportului de bunuri;
 
-c) nerespectarea prevederilor art. 8 alin. (2), art. 11 alin. (3) și art. 12;
+c) nerespectarea prevederilor art. 8 alin. (1^1), (1^3) și (2), art. 11 alin. (3) și art. 12;
 
 d) nerespectarea de către conducătorul vehiculului de transport a prevederilor art. 10.
 

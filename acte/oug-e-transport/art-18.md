@@ -6,4 +6,4 @@ cale: []
 
 # Articolul 18
 
-Prevederile art. 13 și 14 intră în vigoare la data de 1 octombrie 2022.
+Prevederile art. 13 și 14 intră în vigoare la data de 1 ianuarie 2023.
