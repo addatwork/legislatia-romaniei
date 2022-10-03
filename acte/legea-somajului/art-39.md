@@ -14,9 +14,9 @@ b) 9 luni, pentru persoanele cu un stagiu de cotizare de cel puțin 5 ani;
 
 c) 12 luni, pentru persoanele cu un stagiu de cotizare mai mare de 10 ani.
 
-(2) Cuantumul indemnizației de șomaj prevăzute la alin. (1) este o sumă acordată lunar și în mod diferențiat, în funcție de stagiul de cotizare, după cum urmează:
+(2) Cuantumul indemnizației de șomaj prevăzute la alin. (1) este o sumă acordată lunar și în mod diferențiat, în funcție de stagiul de cotizare, și este egal cu:
 
-a) 75% din valoarea indicatorului social de referință în vigoare la data stabilirii acestuia, pentru persoanele cu un stagiu de cotizare de cel puțin un an;
+a) valoarea indicatorului social de referință în vigoare la data stabilirii acestuia, pentru persoanele cu un stagiu de cotizare de cel puțin un an;
 
 b) suma prevăzută la lit. a), la care se adaugă o sumă calculată prin aplicarea, asupra mediei veniturilor care constituie baza de calcul al indemnizației de șomaj pe ultimele 12 luni în care s-a realizat stagiu de cotizare, a unei cote procentuale diferențiate în funcție de stagiul de cotizare.
 
