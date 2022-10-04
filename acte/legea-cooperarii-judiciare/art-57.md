@@ -17,3 +17,5 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 (5) Sub rezerva cazului prevăzut la alin. (6), dacă persoana extrădată nu va fi preluată la data stabilită, ea va putea fi pusă în libertate la expirarea unui termen de 15 zile, socotit de la această dată; acest termen nu va putea fi prelungit decât cel mult cu încă 15 zile.
 
 (6) În caz de forță majoră, care împiedică predarea sau primirea persoanei extrădate, autoritățile române și cele ale statului solicitant se vor pune de acord asupra unei noi date de predare, dispozițiile art. 56 alin. (3) fiind aplicabile.
+
+> Alin. (6) și trimiterea la el din alin. (5) este suspendat din 4 octombrie 2022: declarat neconstituțional prin Decizia Curții Constituționale nr. 359/2022 (Monitorul Oficial nr. 964 din 4 octombrie 2022).
