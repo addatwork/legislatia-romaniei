@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul III", "Secțiunea a 2-a"]
 
 # Punctul 172 din titlul VIII
 
-(1) Constatarea și sancționarea faptelor ce constituie contravenție potrivit pct. 171 se fac de organele competente din cadrul Ministerului Finanțelor Publice, prin Agenția Națională de Administrare Fiscală și unitățile sale subordonate.
+(1) Constatarea contravențiilor și aplicarea sancțiunilor prevăzute la pct. 171 se fac de către agenții constatatori ai organelor competente din cadrul Ministerului Finanțelor, prin Autoritatea Vamală Română și unitățile sale subordonate.
 
 (2) Sancțiunile contravenționale prevăzute la pct. 171 se aplică, după caz, persoanelor fizice sau persoanelor juridice. În cazul asocierilor și al altor entități fără personalitate juridică, sancțiunile se aplică reprezentanților acestora.
 
