@@ -14,7 +14,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 a) identitatea părților;
 
-b) locul de muncă sau, în lipsa unui loc de muncă fix, posibilitatea ca salariatul să muncească în diverse locuri;
+b) locul de muncă sau, în lipsa unui loc de muncă fix, posibilitatea ca salariatul să își desfășoare activitatea în locuri de muncă diferite, precum și dacă deplasarea între acestea este asigurată sau decontată de către angajator, după caz;
 
 c) sediul sau, după caz, domiciliul angajatorului;
 
@@ -32,20 +32,28 @@ i) durata concediului de odihnă la care salariatul are dreptul;
 
 j) condițiile de acordare a preavizului de către părțile contractante și durata acestuia;
 
-k) salariul de bază, alte elemente constitutive ale veniturilor salariale, precum și periodicitatea plății salariului la care salariatul are dreptul;
+k) salariul de bază, alte elemente constitutive ale veniturilor salariale, evidențiate separat, periodicitatea plății salariului la care salariatul are dreptul și metoda de plată;
 
-l) durata normală a muncii, exprimată în ore/zi și ore/săptămână;
+l) durata normală a muncii, exprimată în ore/zi și/sau ore/săptămână, condițiile de efectuare și de compensare sau de plată a orelor suplimentare, precum și, dacă este cazul, modalitățile de organizare a muncii în schimburi;
 
 m) indicarea contractului colectiv de muncă ce reglementează condițiile de muncă ale salariatului;
 
-n) durata perioadei de probă;
+n) durata și condițiile perioadei de probă, dacă există.
 
 o) procedurile privind utilizarea semnăturii electronice, semnăturii electronice avansate și semnăturii electronice calificate.
 
-(4) Elementele din informarea prevăzută la alin. (3) trebuie să se regăsească și în conținutul contractului individual de muncă.
+p) dreptul și condițiile privind formarea profesională oferită de angajator;
+
+q) suportarea de către angajator a asigurării medicale private, a contribuțiilor suplimentare la pensia facultativă sau la pensia ocupațională a salariatului, în condițiile legii, precum și acordarea, din inițiativa angajatorului, a oricăror alte drepturi, atunci când acestea constituie avantaje în bani acordate sau plătite de angajator salariatului ca urmare a activității profesionale a acestuia, după caz.
+
+(4) Elementele din informarea prevăzută la alin. (3) trebuie să se regăsească și în conținutul contractului individual de muncă, cu excepția informațiilor prevăzute la lit. m), o) și p).
 
 (5) Orice modificare a unuia dintre elementele prevăzute la alin. (3) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, anterior producerii modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege sau în contractul colectiv de muncă aplicabil.
 
 (6) La negocierea, încheierea sau modificarea contractului individual de muncă ori pe durata concilierii unui conflict individual de muncă, oricare dintre părți poate fi asistată de către un consultant extern specializat în legislația muncii sau de către un reprezentant al sindicatului al cărui membru este, conform propriei opțiuni, cu respectarea prevederilor alin. (7).
 
 (7) Cu privire la informațiile furnizate, prealabil încheierii contractului individual de muncă sau pe parcursul executării acestuia, inclusiv pe durata concilierii, între părți poate interveni un contract de confidențialitate.
+
+(8) Inspecția Muncii pune la dispoziția angajaților și a angajatorilor modelul-cadru al contractului individual de muncă, stabilit prin ordin al ministrului muncii și solidarității sociale, prin publicarea pe site-ul instituției.
+
+(9) Toate informațiile menționate la art. 17 alin. (3) vor fi cuprinse în modelul-cadru al contractului individual de muncă prevăzut la alin. (8).

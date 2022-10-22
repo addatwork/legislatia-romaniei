@@ -34,6 +34,8 @@ l) dreptul de a participa la acțiuni colective;
 
 m) dreptul de a constitui sau de a adera la un sindicat;
 
+m^1) dreptul de a solicita trecerea pe un post vacant care îi asigură condiții de muncă mai favorabile dacă și-a încheiat perioada de probă și are o vechime de cel puțin 6 luni la același angajator;
+
 n) alte drepturi prevăzute de lege sau de contractele colective de muncă aplicabile.
 
 (2) Salariatului îi revin, în principal, următoarele obligații:

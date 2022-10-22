@@ -24,6 +24,8 @@ g) încetat efecte juridice;
 
 h) pe durata efectuării concediului de odihnă.
 
+i) pe durata efectuării concediului paternal și a concediului de îngrijitor sau pe durata absentării de la locul de muncă în condițiile reglementate la art. 152^2.
+
 (2) Prevederile alin. (1) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare, a falimentului sau a dizolvării angajatorului, în condițiile legii.
 
 > Alin. (1) lit. g) nu mai produce efecte din 6 februarie 2016: declarat neconstituțional prin Decizia Curții Constituționale nr. 814/2015 (Monitorul Oficial nr. 950 din 22 decembrie 2015).

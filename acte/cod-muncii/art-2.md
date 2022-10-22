@@ -21,3 +21,5 @@ e) ucenicilor care prestează muncă în baza unui contract de ucenicie la locul
 f) angajatorilor, persoane fizice și juridice;
 
 g) organizațiilor sindicale și patronale.
+
+h) persoanelor angajate, care prestează muncă legal pentru un angajator cu sediul în România.

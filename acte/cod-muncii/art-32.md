@@ -10,4 +10,6 @@ cale: ["Titlul II", "Capitolul I"]
 
 (2) Prin excepție, salariatul poate fi supus la o nouă perioadă de probă în situația în care acesta debutează la același angajator într-o nouă funcție sau profesie ori urmează să presteze activitatea într-un loc de muncă cu condiții grele, vătămătoare sau periculoase.
 
+(2^1) Este interzisă stabilirea unei noi perioade de probă în cazul în care, în termen de 12 luni, între aceleași părți se încheie un nou contract individual de muncă pentru aceeași funcție și cu aceleași atribuții
+
 (3) Perioada de probă constituie vechime în muncă.

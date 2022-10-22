@@ -11,3 +11,7 @@ cale: ["Titlul I", "Capitolul II"]
 (2) Tuturor salariaților care prestează o muncă le sunt recunoscute dreptul la negocieri colective, dreptul la protecția datelor cu caracter personal, precum și dreptul la protecție împotriva concedierilor nelegale.
 
 (3) Pentru munca egală sau de valoare egală este interzisă orice discriminare bazată pe criteriul de sex cu privire la toate elementele și condițiile de remunerare.
+
+(4) În cazul în care salariații, reprezentanții salariaților sau membrii de sindicat înaintează angajatorului o plângere sau inițiază proceduri în scopul asigurării respectării drepturilor prevăzute în prezenta lege, beneficiază de protecție împotriva oricărui tratament advers din partea angajatorului.
+
+(5) Salariatul care se consideră victima unui tratament advers din partea angajatorului în sensul alin. (4) se poate adresa instanței de judecată competente cu o cerere pentru acordarea de despăgubiri și restabilirea situației anterioare sau anularea situației create ca urmare a tratamentului advers, cu prezentarea faptelor în baza cărora poate fi prezumată existența respectivului tratament.

@@ -18,8 +18,10 @@ cale: ["Titlul I", "Capitolul II"]
 
 (6) Discriminarea prin asociere constă din orice act sau faptă de discriminare săvârșit(ă) împotriva unei persoane care, deși nu face parte dintr-o categorie de persoane identificată potrivit criteriilor prevăzute la alin. (2), este asociată sau prezumată a fi asociată cu una sau mai multe persoane aparținând unei astfel de categorii de persoane.
 
-(7) Constituie victimizare orice tratament advers, venit ca reacție la o plângere sau acțiune în justiție cu privire la încălcarea principiului tratamentului egal și al nediscriminării.
+(7) Constituie victimizare orice tratament advers, venit ca reacție la o plângere sau sesizare a organelor competente, respectiv la o acțiune în justiție cu privire la încălcarea drepturilor legale sau a principiului tratamentului egal și al nediscriminării.
 
 (8) Orice comportament care constă în a dispune, scris sau verbal, unei persoane să utilizeze o formă de discriminare, care are la bază unul dintre criteriile prevăzute la alin. (2), împotriva uneia sau mai multor persoane este considerat discriminare.
 
 (9) Nu constituie discriminare excluderea, deosebirea, restricția sau preferința în privința unui anumit loc de muncă în cazul în care, prin natura specifică a activității în cauză sau a condițiilor în care activitatea respectivă este realizată, există anumite cerințe profesionale esențiale și determinante, cu condiția ca scopul să fie legitim și cerințele proporționale.
+
+(10) Orice tratament nefavorabil salariaților și reprezentanților salariaților aplicat ca urmare a solicitării sau exercitării unuia dintre drepturile prevăzute la art. 39 alin. (1) este interzis.
