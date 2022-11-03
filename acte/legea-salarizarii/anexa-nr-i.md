@@ -224,6 +224,10 @@ NOTĂ:
 
 *) Funcțiile se ocupă potrivit prevederilor Legii educației naționale nr. 1/2011.
 
+NOTĂ:
+
+Salariile de bază de la nr. crt. 1-8 și 17-21 se aplică și funcției didactice de educator-puericultor, conform studiilor absolvite. Diferențierea salariilor de bază în funcție de studiile absolvite se stabilește prin ordin al ministrului educației, cu consultarea federațiilor sindicale reprezentative la nivelul sectorului de activitate învățământ preuniversitar.
+
 6. Salarii de bază pentru funcțiile didactice auxiliare
 
 | Nr. crt. | Funcția, gradul sau treapta profesională | Nivelul studiilor | Salarii de bază - lei - Gradația 0 Anul 2022 | Coeficient Anul 2022 |
