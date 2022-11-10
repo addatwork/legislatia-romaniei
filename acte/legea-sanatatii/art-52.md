@@ -18,7 +18,7 @@ c) furnizori privați de servicii medicale pentru serviciile medicale care exced
 
 d) furnizori privați de medicamente și dispozitive medicale.
 
-e) furnizori de servicii conexe actului medical pentru persoane cu tulburări din spectrul autist și cu tulburări de sănătate mintală asociate.
+e) furnizori de servicii conexe actului medical pentru persoane cu tulburări din spectrul autist potrivit art. 3 alin. (4) din Legea nr. 151/2010, cu modificările și completările ulterioare.
 
 (2^1) Încetat efectele juridice.
 

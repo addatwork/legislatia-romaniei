@@ -16,7 +16,17 @@ b) prin furnizori de servicii medicale din rețeaua autorităților administraț
 
 (1^2) Sancțiunile care se aplică furnizorilor de servicii medicale și instituțiilor publice în cazul nerespectării obligațiilor prevăzute în contractele încheiate cu direcțiile de sănătate publică sau, după caz, instituțiile publice din subordinea Ministerului Sănătății se stabilesc prin hotărârea Guvernului prevăzută la art. 51 alin. (4).
 
-(2) Implementarea programelor naționale de sănătate curative se realizează din sumele alocate din bugetul Fondului național unic de asigurări sociale de sănătate prin furnizorii de servicii medicale, furnizorii de medicamente și dispozitive medicale evaluați și furnizorii de servicii conexe actului medical pentru persoane cu tulburări din spectrul autist și cu tulburări de sănătate mintală asociate în baza contractelor încheiate cu casele de asigurări de sănătate.
+(2) Implementarea programelor naționale de sănătate curative se realizează în baza contractelor încheiate cu casele de asigurări de sănătate din sumele alocate din bugetul Fondului național unic de asigurări sociale de sănătate prin unitățile de specialitate, care îndeplinesc următoarele condiții:
+
+a) sunt autorizați și evaluați potrivit art. 253, pentru furnizorii exceptați de la obligativitatea acreditării sau care nu intră sub incidența prevederilor referitoare la acreditare, potrivit art. 7 alin. (5) din Legea nr. 185/2017 privind asigurarea calității în sistemul de sănătate, cu modificările și completările ulterioare;
+
+b) sunt autorizați și acreditați sau înscriși în procesul de acreditare, pentru furnizorii obligați să se acrediteze și, respectiv, sunt autorizați și acreditați, pentru furnizorii care au optat să parcurgă voluntar procesul de acreditare;
+
+c) dispun de un sistem informațional și informatic a cărui utilizare permite evidența, raportarea, decontarea și controlul activității desfășurate în cadrul programelor naționale de sănătate curative, după caz, conform cerințelor CNAS;
+
+d) utilizează pentru tratamentul afecțiunilor numai medicamente din Nomenclatorul medicamentelor pentru uz uman;
+
+e) utilizează materiale sanitare și dispozitive medicale autorizate.
 
 (3) Relațiile dintre furnizorii de servicii medicale, medicamente, materiale sanitare, dispozitive medicale și altele asemenea și casele de asigurări de sănătate, pentru implementarea programelor naționale de sănătate curative, sunt de natură civilă, reprezintă acțiuni multianuale și se stabilesc și se desfășoară pe bază de contract. În situația în care este necesară modificarea sau completarea clauzelor, acestea sunt negociate și stipulate în acte adiționale.
 

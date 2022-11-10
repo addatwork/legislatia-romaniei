@@ -22,6 +22,10 @@ f) asistența tehnică - totalul activităților de pregătire și informare a u
 
 g) cheltuieli eligibile - cheltuielile de natura bunurilor și serviciilor efectuate de către unitățile de specialitate cu atribuții în implementarea programelor naționale de sănătate, potrivit prevederilor normelor tehnice de realizare a programelor naționale de sănătate.
 
+h) servicii conexe actului medical pentru persoanele cu tulburări din spectrul autist - acele servicii furnizate de către unitățile de specialitate, potrivit dispozițiilor Legii nr. 151/2010 privind serviciile specializate integrate de sănătate, educație și sociale adresate persoanelor cu tulburări din spectrul autist și cu tulburări de sănătate mintală asociate, cu modificările și completările ulterioare, în condițiile prezentului titlu;
+
+i) evaluarea furnizorilor de servicii conexe actului medical acordate în cadrul programelor naționale de sănătate curative - procesul extern care certifică faptul că aceștia pot furniza servicii conexe actului medical pentru persoanele cu tulburări din spectrul autist.
+
 (2) Programele naționale de sănătate se adresează domeniilor de intervenție în sănătatea publică după cum urmează:
 
 a) programe naționale de sănătate publică, care au drept scop:
