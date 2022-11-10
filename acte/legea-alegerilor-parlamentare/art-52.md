@@ -38,4 +38,4 @@ cale: ["Titlul I", "Capitolul V"]
 
 (13) Toți candidații născuți înainte de data de 1 ianuarie 1976 vor da o declarație pe propria răspundere, potrivit legii penale, privind apartenența sau neapartenența la securitate ca poliție politică.
 
-(14) Nu pot candida persoanele care, la data depunerii candidaturii, nu îndeplinesc condițiile prevăzute de lege pentru a fi alese.
+(14) Nu pot candida persoanele care, la data depunerii candidaturii, nu îndeplinesc condițiile prevăzute de lege, condițiile prevăzute la art. 37 din Constituția României, republicată, pentru a fi alese și persoanele care la data depunerii candidaturii au fost condamnate definitiv la pedepse privative de libertate pentru infracțiuni săvârșite cu intenție, dacă nu a intervenit reabilitarea, amnistia postcondamnatorie sau dezincriminarea.
