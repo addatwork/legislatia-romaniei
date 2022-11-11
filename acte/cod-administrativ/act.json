@@ -1,16 +1,16 @@
 {
   "cod": "cod-administrativ",
   "titlu": "Codul administrativ (OUG nr. 57/2019)",
-  "in_vigoare_din": "2022-08-29",
+  "in_vigoare_din": "2022-11-11",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 116/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 845 din 29 august 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/258698"
+    "titlu": "Legea nr. 283/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.013 din 19 octombrie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/260561"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/258136",
-  "articole": 643,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/260028",
+  "articole": 646,
   "anexe": 8,
   "cuprins": [
     {
@@ -622,6 +622,11 @@
       "nivel": 3,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Tipuri de acte administrative"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2^1-a",
+      "denumire": "Dispoziții comune privind informațiile referitoare la raportul de serviciu al funcționarului public"
     },
     {
       "nivel": 3,
