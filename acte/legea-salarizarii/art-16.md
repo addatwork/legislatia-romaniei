@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 16 - Drepturi salariale pentru activitatea prestată în proiecte finanțate din fonduri europene
 
-(1) Personalul din instituțiile și/sau autoritățile publice nominalizat în echipele de proiecte finanțate din fonduri europene nerambursabile beneficiază de majorarea salariilor de bază, soldelor de funcție/salariilor de funcție, indemnizațiilor de încadrare cu până la 50%, indiferent de numărul de proiecte în care este implicat. Această majorare se aplică proporțional cu timpul efectiv alocat activităților pentru fiecare proiect.
+(1) Personalul din instituțiile și/sau autoritățile publice nominalizat în echipele de proiecte finanțate din fonduri europene nerambursabile și/sau fonduri externe rambursabile, precum și personalul implicat în implementarea Mecanismului de redresare și reziliență prevăzut la art. 6 din Ordonanța de urgență a Guvernului nr. 155/2020 privind unele măsuri pentru elaborarea Planului național de redresare și reziliență necesar României pentru accesarea de fonduri externe rambursabile și nerambursabile în cadrul Mecanismului de redresare și reziliență, aprobată prin Legea nr. 230/2021, cu modificările și completările ulterioare, beneficiază de majorarea salariilor de bază, soldelor de funcție/salariilor de funcție, indemnizațiilor de încadrare cu până la 50%, indiferent de numărul de proiecte în care este implicat. Această majorare se aplică proporțional cu timpul efectiv alocat activităților pentru fiecare proiect.
 
 (2) Indemnizațiile lunare ale președinților și vicepreședinților consiliilor județene și primarilor și viceprimarilor unităților administrativ-teritoriale care implementează proiecte finanțate din fonduri europene nerambursabile se majorează cu până la 25%.
 
@@ -20,7 +20,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (7) Procentele prevăzute la alin. (1) și (2) se acordă de la data implementării contractului/acordului/ordinului de finanțare de către părțile contractante, respectiv instituția beneficiară și autoritatea finanțatoare, începând cu data intrării în vigoare a prezentei legi. Acesta se acordă numai pe perioada de implementare a proiectului, astfel cum a fost stabilită în contractul/acordul/ordinul de finanțare semnat, pe răspunderea ordonatorului de credite în cadrul căruia este organizată echipa de proiect.
 
-(8) Prevederile prezentului articol nu sunt aplicabile personalului care beneficiază de prevederile art. 17 și demnitarilor, cu excepția funcțiilor de președinte/vicepreședinte al consiliului județean și primar/viceprimar.
+(8) Prevederile prezentului articol nu sunt aplicabile personalului care beneficiază de prevederile art. 17 alin. (1)-(2^1) și demnitarilor, cu excepția funcțiilor de președinte/vicepreședinte al consiliului județean și primar/viceprimar.
 
 (9) Cheltuielile cu salariile lunare, soldele lunare/salariile lunare și indemnizațiile de încadrare ale personalului din echipele de proiect, inclusiv contribuțiile salariale aferente, pot fi rambursate de către autoritatea finanțatoare, în conformitate cu regulile de eligibilitate și procedurile de rambursare aplicabile, precum și cu procentul de cofinanțare stabilit în contractul/acordul/ordinul de finanțare semnat cu autoritatea finanțatoare. Pentru persoanele implicate în mai multe echipe de proiecte, rambursarea cheltuielilor se face pentru fiecare proiect în parte, proporțional cu timpul efectiv realizat, conform fișei de pontaj.
 
@@ -34,7 +34,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (10^4) Conducătorul instituției/autorității publice care încadrează personal cu contract individual de muncă pe perioadă determinată, pe posturi în afara organigramei, asigură respectarea condițiilor legale privind numărul maxim de ore lucrate și cumulul de funcții.
 
-(10^5) Condițiile de înființare a posturilor în afara organigramei potrivit alin. (10) și criteriile pe baza cărora se stabilește procentul de majorare salarială pentru persoanele care își desfășoară activitatea în cadrul proiectelor finanțate din fonduri europene nerambursabile se realizează pe baza unui regulament-cadru elaborat de Ministerul Lucrărilor Publice, Dezvoltării și Administrației și Ministerului Fondurilor Europene, care se aprobă prin hotărâre a Guvernului.
+(10^5) Condițiile de înființare a posturilor în afara organigramei potrivit alin. (10) și criteriile pe baza cărora se stabilește procentul de majorare salarială pentru persoanele care își desfășoară activitatea în cadrul proiectelor finanțate din fonduri europene nerambursabile, precum și în implementarea Mecanismului de redresare și reziliență se realizează pe baza unui regulament-cadru elaborat de Ministerul Dezvoltării, Lucrărilor Publice și Administrației și Ministerul Investițiilor și Proiectelor Europene, care se aprobă prin hotărâre a Guvernului.
 
 (10^6) Pentru personalul încadrat cu contract individual de muncă pe durată determinată potrivit alin. (10), ocuparea posturilor se face în baza unei proceduri interne de recrutare și selecție, aprobată prin decizie a ordonatorului principal de credite, care să respecte cel puțin principiile transparenței, tratamentului egal și nediscriminării și utilizării eficiente a fondurilor publice.
 
