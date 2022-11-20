@@ -18,7 +18,7 @@ d) atunci când arestarea și predarea se solicită:
 
 (i) în vederea exercitării urmăririi penale ori a judecății, pedeapsa prevăzută de legea română pentru infracțiunea săvârșită este detențiunea pe viață sau închisoarea de 2 ani sau mai mare;
 
-(ii) în vederea executării pedepsei, pedeapsa aplicată sau restul de pedeapsă rămas de executat este detențiunea pe viață sau închisoarea de un an sau mai mare;
+(ii) în vederea executării pedepsei, pedeapsa aplicată este detențiunea pe viață sau restul de pedeapsă rămas de executat din pedeapsa închisorii este de un an sau mai mare;
 
 (iii) în vederea executării măsurii privative de libertate, durata măsurii este de 6 luni sau mai mare.
 
