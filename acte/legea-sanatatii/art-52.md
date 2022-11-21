@@ -16,7 +16,7 @@ b) furnizori publici de servicii medicale;
 
 c) furnizori privați de servicii medicale pentru serviciile medicale care excedează capacității furnizorilor publici de servicii medicale;
 
-d) furnizori privați de medicamente și dispozitive medicale.
+d) furnizori privați de medicamente și dispozitive medicale, tehnologii și dispozitive asistive.
 
 e) furnizori de servicii conexe actului medical pentru persoane cu tulburări din spectrul autist potrivit art. 3 alin. (4) din Legea nr. 151/2010, cu modificările și completările ulterioare.
 

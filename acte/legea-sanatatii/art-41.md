@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul VII"]
 
 # Articolul 41
 
-(1) Pentru situații speciale cu implicații asupra sănătății publice se constituie rezerva Ministerului Sănătății, care cuprinde medicamente, seruri, vaccinuri, dezinfectante, insecticide, dispozitive medicale și alte materiale specifice, iar la nivelul direcțiilor de sănătate publică județene și a municipiului București, rezerva antiepidemică.
+(1) Pentru situații speciale cu implicații asupra sănătății publice se constituie rezerva Ministerului Sănătății, care cuprinde medicamente, seruri, vaccinuri, dezinfectante, insecticide, dispozitive medicale, tehnologii și dispozitive asistive și alte materiale specifice, iar la nivelul direcțiilor de sănătate publică județene și a municipiului București, rezerva antiepidemică
 
 (2) Medicamentele, serurile, vaccinurile, dezinfectantele, insecticidele, materialele sanitare, produsele tehnico-medicale, consumabilele și alte materiale specifice cuprinse în rezerva pentru situații speciale, începând cu 1 septembrie 2007, constituie rezerva Ministerului Sănătății.
 
