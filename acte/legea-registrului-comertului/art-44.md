@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 44
+
+Pentru operațiunile prevăzute la art. 41 și 43 nu se percep taxe și tarife.

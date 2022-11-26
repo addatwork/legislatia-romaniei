@@ -1,0 +1,11 @@
+---
+articol: 82
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 4-a"]
+---
+
+# Articolul 82
+
+(1) Cererea de înregistrare se semnează olograf sau cu semnătură electronică calificată.
+
+(2) Actul constitutiv, inclusiv formularul-tip de act constitutiv, se semnează olograf sau cu semnătură electronică calificată de către toți fondatorii sau de către reprezentanții convenționali ai acestora.

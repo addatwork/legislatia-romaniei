@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 58
+
+Firma unei microîntreprinderi aparținând întreprinzătorului debutant se compune dintr-o denumire proprie însoțită de sintagma scrisă în întregime „societate cu răspundere limitată - debutant“ sau abrevierea „S.R.L.-D.“.

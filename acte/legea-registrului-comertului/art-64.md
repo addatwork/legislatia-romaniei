@@ -1,0 +1,9 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 64
+
+Firma casei centrale de credit se compune din denumirea proprie menționată la art. 62, însoțită de sintagma „casă centrală“ sau „bancă centrală cooperatistă“.

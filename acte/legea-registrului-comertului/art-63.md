@@ -1,0 +1,11 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 63
+
+(1) Firma cooperativei de credit se compune dintr-o denumire proprie, însoțită de sintagma „cooperativă de credit“ sau „bancă cooperatistă“, cu indicarea denumirii localității în care are sediul social.
+
+(2) Sintagma aleasă este obligatorie pentru toate cooperativele de credit din cadrul aceleiași rețele cooperatiste.

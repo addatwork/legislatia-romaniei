@@ -1,0 +1,9 @@
+---
+articol: 86
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 5-a"]
+---
+
+# Articolul 86
+
+Solicitanții înregistrării și, după caz, reprezentanții legali/împuterniciții acestora răspund, potrivit legii, pentru legalitatea, autenticitatea, exactitatea datelor cuprinse în cererile de înregistrare și în documentele depuse de aceștia în susținere.

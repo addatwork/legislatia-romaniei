@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 3-a"]
+---
+
+# Articolul 77
+
+Lipsa unui element obligatoriu al cererii de înregistrare sau a unuia dintre înscrisurile obligatorii în susținerea acestora atrage respingerea cererii de înregistrare.

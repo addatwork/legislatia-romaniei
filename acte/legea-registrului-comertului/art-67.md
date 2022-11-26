@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 67
+
+Firma grupului de interes economic se compune dintr-o denumire proprie, precedată sau urmată de sintagma „grup de interes economic“ sau de inițialele „G.I.E.“.

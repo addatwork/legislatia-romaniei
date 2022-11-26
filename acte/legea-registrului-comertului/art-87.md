@@ -1,0 +1,9 @@
+---
+articol: 87
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 5-a"]
+---
+
+# Articolul 87
+
+Cererea de înregistrare în registrul comerțului se depune, dacă legea nu prevede altfel, în termen de 15 zile de la data încheierii actului constitutiv sau a actului modificator, în cazul persoanelor juridice, iar pentru persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale, înainte de începerea activității economice sau, în cazul în care reprezentantul întreprinderii familiale nu formulează cererea, în termen de 15 zile de la data încheierii acordului de constituire.

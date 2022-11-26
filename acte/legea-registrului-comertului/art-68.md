@@ -1,0 +1,9 @@
+---
+articol: 68
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 68
+
+Firma grupului european de interes economic se compune dintr-o denumire proprie, precedată sau urmată de sintagma „grup european de interes economic“ sau de inițialele „G.E.I.E.“.

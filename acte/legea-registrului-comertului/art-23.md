@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 23
+
+Personalul din cadrul ONRC și al oficiilor registrului comerțului este salarizat potrivit Legii-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare.

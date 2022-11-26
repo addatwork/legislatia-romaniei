@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 40
+
+Dispozițiile prezentului capitol se completează, în măsura compatibilității, cu prevederile legislației muncii.

@@ -1,0 +1,9 @@
+---
+articol: 56
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 56
+
+Firma unei societăți pe acțiuni sau în comandită pe acțiuni constă dintr-o denumire proprie, de natură a o deosebi de firma altor societăți, și va fi însoțită de mențiunea scrisă în întregime „societate pe acțiuni“ sau „S.A.“ ori, după caz, „societate în comandită pe acțiuni“.
