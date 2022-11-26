@@ -10,6 +10,6 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (2) Prin hotărârea judecătorească de declarare a nulității se vor numi și lichidatorii societății.
 
-(3) Tribunalul va comunica hotărârea judecătorească oficiului registrului comerțului, care, după menționare, o va trimite Monitorului Oficial al României spre publicare în Partea a IV-a, în extras.
+(3) Tribunalul va comunica hotărârea judecătorească oficiului registrului comerțului, care, după înregistrarea în registrul comerțului, se va publica în Buletinul electronic al registrului comerțului.
 
 (4) Asociații răspund pentru obligațiile sociale până la acoperirea acestora în conformitate cu prevederile art. 3.

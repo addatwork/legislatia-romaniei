@@ -6,4 +6,4 @@ cale: ["Titlul II", "Capitolul IV"]
 
 # Articolul 51
 
-Terții pot invoca însă actele sau faptele cu privire la care nu s-a îndeplinit publicitatea, în afară de cazul în care omisiunea publicității le lipsește de efecte.
+Terții sunt întotdeauna în măsură să invoce actele sau faptele cu privire la care nu s-a îndeplinit publicitatea, în afară de cazul în care omisiunea publicității le lipsește de efecte.

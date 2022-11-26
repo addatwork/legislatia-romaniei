@@ -14,7 +14,7 @@ b) toți fondatorii au fost, potrivit legii, incapabili, la data constituirii so
 
 c) obiectul de activitate al societății este ilicit sau contrar ordinii publice;
 
-d) lipsește încheierea judecătorului delegat de înmatriculare a societății;
+d) lipsește încheierea registratorului de registrul comerțului de înmatriculare a societății;
 
 e) lipsește autorizarea legală administrativă de constituire a societății;
 

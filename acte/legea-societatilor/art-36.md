@@ -12,15 +12,15 @@ cale: ["Titlul II", "Capitolul III"]
 
 a) actul constitutiv al societății;
 
-b) dovada efectuării vărsămintelor în condițiile actului constitutiv, cu excepția societăților cu răspundere limitată;
+b) abrogată;
 
-c) dovada sediului declarat și a disponibilității firmei;
+c) dovada sediului declarat;
 
-d) în cazul aporturilor în natură subscrise și vărsate la constituire, actele privind proprietatea, iar în cazul în care printre ele figurează și imobile, certificatul constatator al sarcinilor de care sunt grevate;
+d) abrogată;
 
-e) actele constatatoare ale operațiunilor încheiate în contul societății și aprobate de asociați;
+e) abrogată;
 
-f) declarația pe propria răspundere a fondatorilor, a primilor administratori și, după caz, a primilor directori, respectiv a primilor membri ai directoratului și ai consiliului de supraveghere și, dacă este cazul, a primilor cenzori, că îndeplinesc condițiile prevăzute de prezenta lege;
+f) abrogată;
 
 g) alte acte sau avize prevăzute de legi speciale în vederea constituirii.
 

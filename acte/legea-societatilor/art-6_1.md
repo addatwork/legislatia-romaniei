@@ -1,0 +1,9 @@
+---
+articol: 6^1
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 6^1
+
+Prin semnarea actului constitutiv, fondatorii își asumă răspunderea pentru îndeplinirea condițiilor prevăzute la art. 6 pentru a fonda o societate, în actul constitutiv fiind prevăzută o clauză în acest sens.

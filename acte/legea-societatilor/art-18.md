@@ -10,6 +10,6 @@ cale: ["Titlul II", "Capitolul II"]
 
 (2) Prospectul de emisiune semnat de fondatori în formă autentică va trebui depus, înainte de publicare, la oficiul registrului comerțului din județul în care se va stabili sediul societății.
 
-(3) Judecătorul delegat la oficiul registrului comerțului, constatând îndeplinirea condițiilor de la alin. (1) și (2), va autoriza publicarea prospectului de emisiune.
+(3) Registratorul de registrul comerțului dispune înregistrarea în registrul comerțului a prospectului de emisiune.
 
 (4) Prospectele de emisiune care nu cuprind toate mențiunile sunt nule. Subscriitorul nu va putea invoca această nulitate, dacă a luat parte la adunarea constitutivă sau dacă a exercitat drepturile și îndatoririle de acționar.

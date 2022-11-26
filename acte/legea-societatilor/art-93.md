@@ -12,7 +12,7 @@ cale: ["Titlul III", "Capitolul IV", "Secțiunea I"]
 
 a) denumirea și durata societății;
 
-b) data actului constitutiv, numărul din registrul comerțului sub care este înmatriculată societatea, codul unic de înregistrare și numărul Monitorului Oficial al României, Partea a IV-a, în care s-a făcut publicarea;
+b) data actului constitutiv, numărul de ordine din registrul comerțului și codul unic de înregistrare;
 
 c) capitalul social, numărul acțiunilor și numărul lor de ordine, valoarea nominală a acțiunilor și vărsămintele efectuate;
 

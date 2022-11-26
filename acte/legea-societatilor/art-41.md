@@ -8,4 +8,4 @@ cale: ["Titlul II", "Capitolul III"]
 
 (1) Societatea este persoană juridică de la data înmatriculării în registrul comerțului.
 
-(2) Înmatricularea se efectuează în termen de 24 de ore de la data pronunțării încheierii judecătorului delegat prin care se autorizează înmatricularea societății.
+(2) Abrogat.

@@ -22,7 +22,7 @@ f) numărul și valoarea nominală a acțiunilor;
 
 f^1) dacă sunt mai multe categorii de acțiuni, numărul, valoarea nominală și drepturile conferite fiecărei categorii de acțiuni;
 
-f^2) orice restricție cu privire la transferul de acțiuni;
+f^2) tipul societății, respectiv închis sau deschis, precum și orice restricție cu privire la transferul de acțiuni;
 
 g) datele de identificare a primilor membri ai consiliului de administrație, respectiv a primilor membri ai consiliului de supraveghere;
 
@@ -37,6 +37,8 @@ i^1) abrogată;
 j) durata societății;
 
 k) modul de distribuire a beneficiilor și de suportare a pierderilor;
+
+k^1) după caz, datele de identificare a beneficiarilor reali și a modalităților în care se exercită controlul asupra societății;
 
 l) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
 
