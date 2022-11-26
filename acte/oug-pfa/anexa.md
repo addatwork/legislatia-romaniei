@@ -12,7 +12,7 @@ cale: []
 
 1.2. Înscris care atestă dreptul de folosință asupra sediului profesional/punctului de lucru - orice act juridic care conferă dreptul de folosință și/sau atestă afectațiunea specială a spațiului, în fotocopie certificată olograf de către titular privind conformitatea cu originalul
 
-1.2^1. Declarație pe propria răspundere olografă privind îndeplinirea condițiilor legale pentru desfășurarea activităților ca persoană fizică autorizată/întreprindere individuală/întreprindere familială
+1.2^1. Abrogat.
 
 1.3. Declarație pe propria răspundere care să ateste îndeplinirea condițiilor legale de funcționare prevăzute de legislația specială din domeniul sanitar, sanitar-veterinar, protecției mediului și protecției muncii
 

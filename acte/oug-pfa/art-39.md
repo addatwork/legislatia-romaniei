@@ -14,4 +14,4 @@ cale: ["Capitolul IV"]
 
 (4) Persoanele prevăzute la alin. (2) care nu și-au exercitat dreptul de opțiune își încetează activitatea și vor fi radiate din registrul comerțului, din oficiu, fără nicio altă formalitate.
 
-(5) Rezoluția prin care directorul oficiului registrului comerțului de pe lângă tribunal dispune radierea se publică pe pagina de internet a Oficiului Național al Registrului Comerțului și se afișează, sub formă tabelară, la sediul oficiului registrului comerțului unde s-a dispus radierea. Împotriva rezoluției se poate formula plângere, în condițiile art. 12, care se aplică în mod corespunzător.
+(5) Încheierea prin care registratorul de registrul comerțului de pe lângă tribunal dispune radierea se publică pe pagina de internet a Oficiului Național al Registrului Comerțului și se afișează, sub formă tabelară, la sediul oficiului registrului comerțului unde s-a dispus radierea. Împotriva încheierii se poate formula plângere, în condițiile art. 12, care se aplică în mod corespunzător.
