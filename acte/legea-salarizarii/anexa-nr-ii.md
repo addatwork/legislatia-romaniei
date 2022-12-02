@@ -83,11 +83,11 @@ NOTĂ:
 
 4. Medicii în specialitatea anatomie patologică și medicină legală care ocupă funcții de conducere în comitetul director al unităților sanitare cu paturi beneficiază de majorarea cu 10% a salariului de bază avut.
 
-4^1. Salariul de bază pentru funcția de director general din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 10%.
+4^1. Salariul de bază pentru funcția de director general din cadrul Institutului Național de Sănătate Publică și al Institutului Național de Management al Serviciilor de Sănătate nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 10%.
 
-4^2. Salariul de bază pentru funcția de director general adjunct din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 7,5%.
+4^2. Salariul de bază pentru funcția de director general adjunct din cadrul Institutului Național de Sănătate Publică și al Institutului Național de Management al Serviciilor de Sănătate nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 7,5%.
 
-4^3. Salariul de bază pentru funcția de director centru național/șef centru din cadrul Institutului Național de Sănătate Publică nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 5%.
+4^3. Salariul de bază pentru funcția de director centru național/director/șef centru din cadrul Institutului Național de Sănătate Publică și al Institutului Național de Management al Serviciilor de Sănătate nu poate fi mai mic decât salariul de bază corespunzător funcției de medic deținute sau aflate în subordine, după caz, majorat cu 5%.
 
 4^4. Nivelul de salarizare al funcției de la nr. crt. 6 se aplică și funcției de șef serviciu din cadrul Institutului Național de Sănătate Publică.
 
