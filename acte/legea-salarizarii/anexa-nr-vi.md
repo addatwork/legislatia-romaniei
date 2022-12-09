@@ -263,7 +263,7 @@ Articolul 14
 
 (4) Abrogat.
 
-(5) Unitățile, categoriile de personal, condițiile, criteriile și mărimea compensației se stabilesc prin ordin al ordonatorului principal de credite.
+(5) Unitățile, categoriile de personal și mărimea compensației se stabilesc prin ordin al ordonatorului principal de credite.
 
 Articolul 15
 
@@ -1021,5 +1021,3 @@ Articolul 92
 Articolul 93
 
 Drepturile specifice prevăzute la art. 20, 32, 33, 34 și art. 45 alin. (2)-(5) din prezenta anexă nu se iau în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzute la art. 25 alin. (2) din prezenta lege.
-
-> Art. 14 alin. (5) nu mai produce efecte din 7 august 2022: declarat neconstituțional prin Decizia Curții Constituționale nr. 294/2022 (Monitorul Oficial nr. 616 din 23 iunie 2022).
