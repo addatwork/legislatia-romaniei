@@ -20,7 +20,7 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 a) "Acest proiect de lege a fost adoptat de Camera Deputaților/Senat în ședința din..., cu respectarea prevederilor art. 76 alin. (1) sau, după caz, art. 76 alin. (2) din Constituția României, republicată." - în cazul în care Camera Deputaților/Senatul adoptă proiectul de lege sau propunerea legislativă, cu sau fără amendamente;
 
-b) "Acest proiect de lege se consideră adoptat de Camera Deputaților/Senat în forma inițială, în condițiileart. 75 alin. (2) teza a III-a sau ale art. 115 alin. (5) teza a III-a, după caz, din Constituția României, republicată." - în cazul în care se depășește termenul prevăzut pentru adoptare.
+b) "Acest proiect de lege se consideră adoptat de Camera Deputaților/Senat în forma inițială, în condițiile art. 75 alin. (2) teza a III-a sau ale art. 115 alin. (5) teza a III-a, după caz, din Constituția României, republicată." - în cazul în care se depășește termenul prevăzut pentru adoptare.
 
 (7) Formula de atestare a legalității adoptării legii va avea următorul cuprins: Această lege a fost adoptată de Parlamentul României, cu respectarea prevederilor art. 75 și ale art. 76 alin. (1) sau (2), după caz, din Constituția României, republicată.
 
