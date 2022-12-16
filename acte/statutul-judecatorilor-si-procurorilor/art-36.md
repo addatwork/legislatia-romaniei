@@ -1,0 +1,9 @@
+---
+articol: 36
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 36
+
+Fiecare comisie este alcătuită din judecători, procurori și formatori ai Institutului Național al Magistraturii, specializați în disciplinele de examen. Dispozițiile art. 9 alin. (3) se aplică în mod corespunzător.

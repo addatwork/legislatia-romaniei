@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 19
+
+După cele două etape ale concursului sunt declarați admiși candidații care au obținut calificativul „admis” la interviu, în ordinea descrescătoare a notei obținute la prima etapă a concursului, stabilite conform art. 12 alin. (4), în limita numărului de locuri de auditori de justiție, respectiv a numărului de posturi vacante de personal de specialitate juridică asimilat judecătorilor și procurorilor scoase la concurs.

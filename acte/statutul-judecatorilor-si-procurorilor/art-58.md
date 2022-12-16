@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 58
+
+Cu cel puțin 24 de ore înainte de desfășurarea probelor orale, comisia de organizare a examenului de capacitate întocmește lista alfabetică a candidaților, cu precizarea orei la care trebuie să se prezinte grupele de candidați, și asigură publicarea listelor candidaților pe pagina de internet a Consiliului Superior al Magistraturii și pe cea a Institutului Național al Magistraturii.

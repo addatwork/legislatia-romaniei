@@ -1,0 +1,9 @@
+---
+articol: 56
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 56
+
+Corectarea lucrărilor scrise se face pentru fiecare materie respectându-se baremele de evaluare și de notare definitive. Lucrările scrise se notează, pentru fiecare materie, cu note de la 0 la 10, cu două zecimale.

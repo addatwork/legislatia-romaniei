@@ -1,0 +1,173 @@
+{
+  "cod": "statutul-judecatorilor-si-procurorilor",
+  "titlu": "Statutul judecătorilor și procurorilor (Legea nr. 303/2022)",
+  "in_vigoare_din": "2022-12-16",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1.102 din 16 noiembrie 2022",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/261399",
+  "articole": 294,
+  "anexe": 2,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Cariera judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Admiterea la Institutul Național al Magistraturii și formarea profesională inițială a judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Judecătorii stagiari și procurorii stagiari"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Numirea judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Formarea profesională continuă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Evaluarea profesională a judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Procedura de evaluare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Promovarea judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Promovarea în funcția de judecător la Înalta Curte de Casație și Justiție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Promovarea judecătorilor și procurorilor la tribunale, tribunale specializate, curți de apel și parchete de pe lângă acestea, precum și la Parchetul de pe lângă Înalta Curte de Casație și Justiție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Numirea în funcții de conducere la instanțe și parchete și revocarea din aceste funcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Numirea în funcții de conducere la Înalta Curte de Casație și Justiție, Parchetul de pe lângă Înalta Curte de Casație și Justiție, Direcția Națională Anticorupție și Direcția de Investigare a Infracțiunilor de Criminalitate Organizată și Terorism"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Numirea în funcțiile de conducere din cadrul judecătoriilor, tribunalelor, tribunalelor specializate, curților de apel și parchetelor de pe lângă acestea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§2",
+      "denumire": "Concursul/Examenul pentru numirea în funcții de conducere"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "§3",
+      "denumire": "Numirea în alte funcții de conducere la instanțe sau parchete"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Revocarea din funcții de conducere a judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Delegarea, detașarea și transferul judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Suspendarea din funcție și încetarea funcției de judecător sau de procuror"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Drepturi, îndatoriri, incompatibilități și interdicții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Drepturi și îndatoriri"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Incompatibilități și interdicții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Magistrații-asistenți ai Înaltei Curți de Casație și Justiție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Concursul pentru numirea în funcția de magistrat-asistent gradul III la Înalta Curte de Casație și Justiție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Concursul pentru numirea în funcția de prim-magistrat-asistent și magistrat-asistent-șef la Înalta Curte de Casație și Justiție"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Răspunderea judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Răspunderea disciplinară"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

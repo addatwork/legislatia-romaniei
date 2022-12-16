@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 30
+
+Cheltuielile de transport al personalului de instruire al Institutului Național al Magistraturii care nu are domiciliul sau reședința în municipiul București, care participă la activitățile de formare profesională inițială organizate de Institutul Național al Magistraturii, se suportă din bugetul acestei instituții.

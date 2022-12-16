@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 24
+
+Regulamentul privind admiterea la Institutul Național al Magistraturii se aprobă prin hotărâre a Plenului Consiliului Superior al Magistraturii, la propunerea Institutului Național al Magistraturii, și se publică în Monitorul Oficial al României, Partea I.

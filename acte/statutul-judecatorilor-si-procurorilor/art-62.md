@@ -1,0 +1,9 @@
+---
+articol: 62
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 62
+
+În perioada dintre data validării examenului de capacitate și data intrării în vigoare a decretului de numire de către Președintele României, judecătorii și procurorii care au promovat examenul de capacitate primesc drepturile salariale corespunzătoare funcției imediat superioare celei de judecător sau procuror stagiar.

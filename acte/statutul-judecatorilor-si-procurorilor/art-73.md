@@ -1,0 +1,9 @@
+---
+articol: 73
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 73
+
+Candidații declarați admiși la cele două probe scrise susțin testarea psihologică prin care se constată îndeplinirea condiției de a fi apt din punct de vedere psihologic pentru exercitarea funcției. Dispozițiile art. 17 sunt aplicabile în mod corespunzător.

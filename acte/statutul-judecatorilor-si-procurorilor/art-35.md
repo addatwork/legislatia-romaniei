@@ -1,0 +1,9 @@
+---
+articol: 35
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 35
+
+Comisia de organizare a examenului numită de Institutul Național al Magistraturii coordonează organizarea și desfășurarea examenului și este alcătuită dintr-un președinte, vicepreședinte și membri.
