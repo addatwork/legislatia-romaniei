@@ -1,0 +1,9 @@
+---
+articol: 55
+titlu: ""
+cale: ["Titlul II", "Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 55
+
+În cazul în care s-a dispus excluderea din magistratură a unui judecător sau a unui procuror, hotărârea definitivă se transmite Președintelui României, în vederea emiterii decretului de eliberare din funcție.

@@ -1,0 +1,17 @@
+---
+articol: 5
+titlu: ""
+cale: ["Titlul II", "Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 5
+
+Secția pentru procurori a Consiliului Superior al Magistraturii este alcătuită din:
+
+a) un procuror de la Parchetul de pe lângă Înalta Curte de Casație și Justiție, de la Direcția Națională Anticorupție sau de la Direcția de Investigare a Infracțiunilor de Criminalitate Organizată și Terorism;
+
+b) un procuror de la parchetele de pe lângă curțile de apel;
+
+c) 2 procurori de la parchetele de pe lângă tribunale;
+
+d) un procuror de la parchetele de pe lângă judecătorii.

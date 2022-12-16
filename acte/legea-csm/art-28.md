@@ -1,0 +1,13 @@
+---
+articol: 28
+titlu: ""
+cale: ["Titlul II", "Capitolul II"]
+---
+
+# Articolul 28
+
+(1) Președintele Înaltei Curți de Casație și Justiție participă la lucrările Secției pentru judecători, procurorul general al Parchetului de pe lângă Înalta Curte de Casație și Justiție, la lucrările Secției pentru procurori, iar ministrul justiției, la lucrările ambelor secții.
+
+(2) Președintele Înaltei Curți de Casație și Justiție, ministrul justiției și procurorul general al Parchetului de pe lângă Înalta Curte de Casație și Justiție nu au drept de vot în situațiile în care secțiile îndeplinesc rolul de instanță de judecată în domeniul răspunderii disciplinare și la soluționarea cererilor privind încuviințarea percheziției, reținerii, arestării preventive, arestului la domiciliu, controlului judiciar sau pe cauțiune cu privire la judecători ori procurori.
+
+(3) Reprezentanții societății civile participă, cu drept de vot, la lucrările Plenului Consiliului Superior al Magistraturii.

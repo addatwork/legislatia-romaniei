@@ -1,0 +1,9 @@
+---
+articol: 95
+titlu: ""
+cale: ["Titlul IV"]
+---
+
+# Articolul 95
+
+Avizele reglementate de prezenta lege pentru care nu se prevede caracterul lor conform sunt consultative.

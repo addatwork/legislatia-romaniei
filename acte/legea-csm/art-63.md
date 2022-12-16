@@ -1,0 +1,11 @@
+---
+articol: 63
+titlu: ""
+cale: ["Titlul II", "Capitolul V"]
+---
+
+# Articolul 63
+
+(1) Aparatul propriu al Consiliului Superior al Magistraturii este organizat în direcții, servicii și birouri.
+
+(2) Structura organizatorică a aparatului propriu al Consiliului Superior al Magistraturii se stabilește prin hotărâre a Plenului.

@@ -1,0 +1,9 @@
+---
+articol: 90
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 90
+
+La încetarea mandatului de inspector judiciar, judecătorii și procurorii revin la instanța sau parchetul de unde provin sau își continuă activitatea la o altă instanță sau parchet la care au dreptul să funcționeze, potrivit legii.

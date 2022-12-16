@@ -1,0 +1,9 @@
+---
+articol: 85
+titlu: ""
+cale: ["Titlul III", "Capitolul II"]
+---
+
+# Articolul 85
+
+La sesizarea secției corespunzătoare a Consiliului Superior al Magistraturii, în cazurile și termenele prevăzute de lege, Inspecția Judiciară efectuează verificări în vederea evaluării dacă eroarea judiciară cauzată de judecător sau procuror este urmarea exercitării funcției de către judecător sau procuror cu rea-credință sau gravă neglijență.

@@ -1,0 +1,98 @@
+{
+  "cod": "legea-csm",
+  "titlu": "Legea Consiliului Superior al Magistraturii (Legea nr. 305/2022)",
+  "in_vigoare_din": "2022-12-16",
+  "forma": "forma inițială",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1.105 din 16 noiembrie 2022",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/261415",
+  "articole": 96,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Organizarea, funcționarea și atribuțiile Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Organizarea Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Structura Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Alegerea membrilor Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Funcționarea Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Atribuțiile Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Atribuțiile Plenului Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Atribuțiile secțiilor Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Atribuțiile Consiliului Superior al Magistraturii în domeniul răspunderii disciplinare a judecătorilor și procurorilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Statutul membrilor Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Aparatul propriu al Consiliului Superior al Magistraturii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Inspecția Judiciară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea Inspecției Judiciare și statutul inspectorilor judiciari"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

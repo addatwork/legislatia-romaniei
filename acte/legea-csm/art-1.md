@@ -1,0 +1,11 @@
+---
+articol: 1
+titlu: ""
+cale: ["Titlul I"]
+---
+
+# Articolul 1
+
+(1) Consiliul Superior al Magistraturii este garantul independenței justiției.
+
+(2) Consiliul Superior al Magistraturii este independent și se supune în activitatea sa numai legii. Membrii Consiliului Superior al Magistraturii răspund în fața judecătorilor și procurorilor pentru activitatea desfășurată în exercitarea mandatului.
