@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 4-a"]
+---
+
+# Articolul 38
+
+În cazul în care Înalta Curte de Casație și Justiție judecă în Secții Unite, la judecată trebuie să ia parte cel puțin două treimi din numărul judecătorilor în funcție. Decizia poate fi luată numai cu majoritatea voturilor celor prezenți.

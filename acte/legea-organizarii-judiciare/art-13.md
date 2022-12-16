@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 13
+
+Activitatea de judecată se desfășoară cu respectarea principiilor distribuirii aleatorii a dosarelor și continuității, cu excepția situațiilor în care judecătorul nu poate participa la judecată din motive obiective.

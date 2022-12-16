@@ -1,0 +1,17 @@
+---
+articol: 61
+titlu: ""
+cale: ["Titlul II", "Capitolul III"]
+---
+
+# Articolul 61
+
+(1) Instanțele militare sunt:
+
+a) tribunalele militare;
+
+b) Curtea Militară de Apel București.
+
+(2) Circumscripțiile instanțelor militare sunt prevăzute în anexa nr. 2.
+
+(3) Instanțele militare au, fiecare, statut de unitate militară, cu indicativ propriu.

@@ -1,0 +1,9 @@
+---
+articol: 87
+titlu: ""
+cale: ["Titlul III", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 87
+
+Sunt declarați admiși la concursul prevăzut la art. 86 candidații care au obținut minimum 70 de puncte, în ordinea descrescătoare a notelor obținute și în limita numărului de locuri scoase la concurs. La punctaje egale au prioritate, în următoarea ordine: candidații care au vechime mai mare la Parchetul de pe lângă Înalta Curte de Casație și Justiție, la parchetul de pe lângă curtea de apel, la parchetul de pe lângă tribunal sau, după caz, vechime mai mare în funcția de procuror sau judecător, candidații care au deținut anterior funcții de conducere, candidații care au titlul științific de doctor în drept.

@@ -1,0 +1,11 @@
+---
+articol: 43
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 43
+
+(1) În raport cu natura și numărul cauzelor, în cadrul judecătoriilor se pot înființa secții sau completuri specializate.
+
+(2) În cadrul judecătoriilor se vor organiza secții sau completuri specializate pentru minori și familie.

@@ -1,0 +1,11 @@
+---
+articol: 95
+titlu: ""
+cale: ["Titlul III", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 95
+
+(1) Procurorii numiți în cadrul Direcției Naționale Anticorupție pot fi revocați prin ordin al procurorului-șef al direcției, cu avizul Secției pentru procurori a Consiliului Superior al Magistraturii, în cazul exercitării necorespunzătoare a atribuțiilor specifice funcției sau în cazul aplicării uneia dintre sancțiunile disciplinare prevăzute de lege, cu excepția sancțiunii disciplinare a avertismentului.
+
+(2) Dispozițiile art. 88 alin. (2)-(13) sunt aplicabile în mod corespunzător.

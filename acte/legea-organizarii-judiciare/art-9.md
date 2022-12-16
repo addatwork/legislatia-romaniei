@@ -1,0 +1,11 @@
+---
+articol: 9
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 9
+
+(1) Toate persoanele sunt egale în fața legii, fără privilegii și fără discriminări.
+
+(2) Justiția se realizează în mod egal pentru toți, fără deosebire de rasă, naționalitate, origine etnică, limbă, religie, sex, orientare sexuală, opinie, apartenență politică, avere, origine, stare de sănătate ori condiție socială sau de orice alte criterii discriminatorii.

@@ -1,0 +1,13 @@
+---
+articol: 27
+titlu: ""
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
+---
+
+# Articolul 27
+
+Înalta Curte de Casație și Justiție se constituie în Secții Unite pentru:
+
+a) soluționarea, în condițiile prezentei legi, a sesizărilor privind schimbarea jurisprudenței Înaltei Curți de Casație și Justiție;
+
+b) sesizarea Curții Constituționale pentru controlul constituționalității legilor înainte de promulgare.

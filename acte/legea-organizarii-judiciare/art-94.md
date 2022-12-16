@@ -1,0 +1,11 @@
+---
+articol: 94
+titlu: ""
+cale: ["Titlul III", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 94
+
+(1) Direcția Națională Anticorupție se încadrează cu procurori numiți prin ordin al procurorului-șef al direcției, cu avizul Secției pentru procurori a Consiliului Superior al Magistraturii, în limita posturilor prevăzute în statul de funcții, aprobat potrivit legii.
+
+(2) Dispozițiile art. 86 alin. (2)-(17) și art. 87 se aplică în mod corespunzător.

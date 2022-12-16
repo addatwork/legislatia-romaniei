@@ -1,0 +1,9 @@
+---
+articol: 4
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 4
+
+Competența organelor judiciare și procedura judiciară sunt stabilite de lege.

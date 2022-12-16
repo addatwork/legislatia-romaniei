@@ -1,0 +1,13 @@
+---
+articol: 33
+titlu: ""
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 33
+
+(1) Adunarea generală a judecătorilor Înaltei Curți de Casație și Justiție este legal constituită în prezența majorității judecătorilor în funcție.
+
+(2) Hotărârile adunării generale se adoptă cu votul majorității membrilor prezenți.
+
+(3) Adunarea generală a judecătorilor Înaltei Curți de Casație și Justiție se convoacă de președintele Înaltei Curți de Casație și Justiție, din propria inițiativă sau la cererea a cel puțin unei treimi din numărul judecătorilor în funcție.

@@ -1,0 +1,11 @@
+---
+articol: 57
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 57
+
+(1) Colegiile de conducere stabilesc compunerea completurilor de judecată la începutul anului, urmărind asigurarea continuității completului. Schimbarea membrilor completurilor de judecată se face în mod excepțional, pe baza criteriilor obiective stabilite de Regulamentul de ordine interioară a instanțelor judecătorești, care vor exclude înlocuirea arbitrară a acestora.
+
+(2) Completul de judecată este prezidat, prin rotație, de unul dintre membrii acestuia.

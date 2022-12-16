@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 7
+
+Existența și conținutul actelor prevăzute la art. 6 sunt informații de interes public la care accesul liber este garantat, prin derogare de la prevederile art. 12 din Legea nr. 544/2001 privind liberul acces la informațiile de interes public, cu modificările și completările ulterioare.

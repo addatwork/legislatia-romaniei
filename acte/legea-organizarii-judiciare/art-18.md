@@ -1,0 +1,13 @@
+---
+articol: 18
+titlu: ""
+cale: ["Titlul I", "Capitolul III"]
+---
+
+# Articolul 18
+
+(1) Hotărârile judecătorești trebuie respectate și duse la îndeplinire în condițiile legii.
+
+(2) Hotărârile judecătorești pot fi desființate sau modificate numai în căile de atac prevăzute de lege și exercitate conform dispozițiilor legale.
+
+(3) Hotărârile judecătorești pot fi semnate și cu semnătură electronică calificată.

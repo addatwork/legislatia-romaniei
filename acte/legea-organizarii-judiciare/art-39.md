@@ -1,0 +1,11 @@
+---
+articol: 39
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 39
+
+(1) Curțile de apel sunt instanțe cu personalitate juridică, în circumscripția cărora funcționează mai multe tribunale și tribunale specializate, potrivit anexei nr. 1.
+
+(2) În cadrul curților de apel funcționează, în raport cu complexitatea și numărul cauzelor, secții sau, după caz, completuri specializate pentru cauze civile, cauze penale, cauze cu minori și de familie, cauze de contencios administrativ și fiscal, cauze privind conflicte de muncă și asigurări sociale, cauze civile izvorând din exploatarea unei întreprinderi, insolvență, concurență neloială sau pentru alte materii, precum și completuri specializate pentru cauze maritime și fluviale.

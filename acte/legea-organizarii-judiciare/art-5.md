@@ -1,0 +1,13 @@
+---
+articol: 5
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 5
+
+(1) Ministerul Justiției contribuie la buna organizare și administrare a justiției ca serviciu public și exercită atribuțiile de autoritate centrală în domeniul cooperării judiciare internaționale, în limita competențelor prevăzute de lege în sarcina sa.
+
+(2) Ministrul justiției exercită autoritatea constituțională sub care își desfășoară activitatea procurorii, în limita competențelor prevăzute de lege în sarcina sa.
+
+(3) Ministerul Justiției și Consiliul Superior al Magistraturii cooperează loial în exercitarea propriilor competențe referitoare la buna organizare și administrare a justiției ca serviciu public.

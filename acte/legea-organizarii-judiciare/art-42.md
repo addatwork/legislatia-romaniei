@@ -1,0 +1,11 @@
+---
+articol: 42
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 42
+
+(1) Judecătoriile sunt instanțe fără personalitate juridică, organizate în județe și în sectoarele municipiului București, potrivit anexei nr. 1.
+
+(2) Localitățile care fac parte din circumscripțiile judecătoriilor din fiecare județ se stabilesc prin hotărâre a Guvernului, la propunerea ministrului justiției, cu avizul Consiliului Superior al Magistraturii.

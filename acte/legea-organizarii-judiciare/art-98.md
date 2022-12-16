@@ -1,0 +1,11 @@
+---
+articol: 98
+titlu: ""
+cale: ["Titlul III", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 98
+
+(1) Adunarea generală a procurorilor Direcției Naționale Anticorupție se convoacă de către procurorul-șef al acestei direcții, anual sau ori de câte ori este necesar.
+
+(2) Dispozițiile art. 56 se aplică în mod corespunzător.

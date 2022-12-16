@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a"]
+---
+
+# Articolul 29
+
+(1) La sfârșitul fiecărui an sau ori de câte ori este necesar, Înalta Curte de Casație și Justiție, în Secții Unite, stabilește cazurile în care este necesară îmbunătățirea legislației și le comunică ministrului justiției, precum și celor două Camere ale Parlamentului.
+
+(2) Președintele Înaltei Curți de Casație și Justiție poate încuviința ca judecătorii să se informeze la sediul instanțelor asupra aspectelor privind aplicarea corectă și unitară a legii, făcând cunoscută jurisprudența Înaltei Curți de Casație și Justiție, și să constate situații care justifică propuneri de îmbunătățire a legislației.

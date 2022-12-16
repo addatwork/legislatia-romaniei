@@ -1,0 +1,9 @@
+---
+articol: 79
+titlu: ""
+cale: ["Titlul III", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 79
+
+Procurorul general al Parchetului de pe lângă Înalta Curte de Casație și Justiție desemnează, dintre procurorii acestui parchet, pe procurorii care participă la ședințele Curții Constituționale, în cazurile prevăzute de lege.

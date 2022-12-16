@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Titlul I", "Capitolul II"]
+---
+
+# Articolul 10
+
+Configurația sălii de judecată trebuie să reflecte principiul egalității de arme în ceea ce privește așezarea judecătorului, procurorilor și avocaților.
