@@ -10,21 +10,21 @@ cale: ["Titlul VIII"]
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | Alcool și băuturi alcoolice | | | | | | | |
-| 1 | Bere, din care: | hl/1 grad Plato | 3,96 | 3,96 | 3,96 | 3,96 | 3,96 |
-| 1 | 1.1. Bere produsă de producătorii independenți a căror producție anuală nu depășește 200 mii hl | hl/1 grad Plato | 2,18 | 2,18 | 2,18 | 2,18 | 2,18 |
+| 1 | Bere, din care: | hl/1 grad Plato | 3,96 | 4,20 | 4,20 | 4,20 | 4,20 |
+| 1 | 1.1. Bere produsă de producătorii independenți a căror producție anuală nu depășește 200 mii hl | hl/1 grad Plato | 2,18 | 2,31 | 2,31 | 2,31 | 2,31 |
 | 2 | Vinuri | hl de produs | | | | | |
 | 2 | 2.1. Vinuri liniștite | hl de produs | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| 2 | 2.2. Vinuri spumoase | hl de produs | 56,86 | 56,86 | 56,86 | 56,86 | 56,86 |
+| 2 | 2.2. Vinuri spumoase | hl de produs | 56,86 | 60,31 | 60,31 | 60,31 | 60,31 |
 | 3 | Băuturi fermentate, altele decât bere și vinuri | hl de produs | | | | | |
-| 3 | 3.1. liniștite, din care: | hl de produs | 476,21 | 476,21 | 476,21 | 476,21 | 476,21 |
+| 3 | 3.1. liniștite, din care: | hl de produs | 476,21 | 505,07 | 505,07 | 505,07 | 505,07 |
 | 3 | 3.1.1. cidru de mere și de pere | hl de produs | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | 3 | 3.1.2. hidromel obținut prin fermentarea unei soluții de miere în apă | hl de produs | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | 3 | 3.1.3. obținute din fructe de pădure, fără alte adaosuri de arome sau alcool | hl de produs | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| 3 | 3.2. spumoase | hl de produs | 56,86 | 56,86 | 56,86 | 56,86 | 56,86 |
+| 3 | 3.2. spumoase | hl de produs | 56,86 | 60,31 | 60,31 | 60,31 | 60,31 |
 | 3 | 3.2.1. cidru de mere și de pere | hl de produs | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| 4 | Produse intermediare | hl de produs | 476,21 | 476,21 | 476,21 | 476,21 | 476,21 |
-| 5 | Alcool etilic, din care: | hl de alcool pur | 3.968,38 | 3.968,38 | 3.968,38 | 3.968,38 | 3.968,38 |
-| 5 | 5.1. Alcool etilic produs de micile distilerii | hl de alcool pur | 1.984,19 | 1.984,19 | 1.984,19 | 1.984,19 | 1.984,19 |
+| 4 | Produse intermediare | hl de produs | 476,21 | 505,07 | 505,07 | 505,07 | 505,07 |
+| 5 | Alcool etilic, din care: | hl de alcool pur | 3.968,38 | 4.208,86 | 4.208,86 | 4.208,86 | 4.208,86 |
+| 5 | 5.1. Alcool etilic produs de micile distilerii | hl de alcool pur | 1.984,19 | 2.104,43 | 2.104,43 | 2.104,43 | 2.104,43 |
 | Tutun prelucrat | | | | | | | |
 | 6 | Țigarete | 1.000 țigarete | 594,97 | 625,97 | 656,97 | 687,97 | 718,97 |
 | 7 | Țigări și țigări de foi | 1.000 bucăți | 346,50 | 550 | 578 | 606 | 634 |
@@ -39,7 +39,7 @@ cale: ["Titlul VIII"]
 | 12 | Motorină | 1.000 litri | 1.518,04 | 1.518,04 | 1.518,04 | 1.518,04 | 1.518,04 |
 | 13 | Păcură | tonă | | | | | |
 | 13 | 13.1. utilizată în scop comercial | tonă | 71,07 | 71,07 | 71,07 | 71,07 | 71,07 |
-| 13 | 13.2. utilizată în scop necomercial | tonă | 71,07 | 71,07 | 71,07 | 71,07 | 71,07 |
+| 13 | 13.2.utilizată în scop necomercial | tonă | 71,07 | 71,07 | 71,07 | 71,07 | 71,07 |
 | 14 | Gaz petrolier lichefiat | tonă | | | | | |
 | 14 | 14.1. utilizat drept combustibil pentru motor | tonă | 607,70 | 607,70 | 607,70 | 607,70 | 607,70 |
 | 14 | 14.2. utilizat drept combustibil pentru încălzire | tonă | 537,76 | 537,76 | 537,76 | 537,76 | 537,76 |
@@ -55,11 +55,11 @@ cale: ["Titlul VIII"]
 | 16 | 16.2. utilizat drept combustibil pentru încălzire | tonă | 2.226,35 | 2.226,35 | 2.226,35 | 2.226,35 | 2.226,35 |
 | 16 | 16.2. utilizat drept combustibil pentru încălzire | 1.000 litri | 1.781,07 | 1.781,07 | 1.781,07 | 1.781,07 | 1.781,07 |
 | 17 | Cărbune și cocs | GJ | | | | | |
-| 17 | 17.1. utilizate în scopuri comerciale | GJ | 0,71 | 0,71 | 0,71 | 0,71 | 0,71 |
-| 17 | 17.2. utilizate în scopuri necomerciale | GJ | 1,42 | 1,42 | 1,42 | 1,42 | 1,42 |
+| 17 | 17.1. utilizate în scopuri comerciale | | 0,71 | 0,71 | 0,71 | 0,71 | 0,71 |
+| 17 | 17.2. utilizate în scopuri necomerciale | | 1,42 | 1,42 | 1,42 | 1,42 | 1,42 |
 | 18 | Electricitate | Mwh | | | | | |
-| 18 | 18.1. Electricitate utilizată în scop comercial | Mwh | 2,37 | 2,37 | 2,37 | 2,37 | 2,37 |
-| 18 | 18.2. Electricitate utilizată în scop necomercial | Mwh | 4,74 | 4,74 | 4,74 | 4,74 | 4,74 |
+| 18 | 18.1. Electricitate utilizată în scop comercial | | 2,37 | 2,37 | 2,37 | 2,37 | 2,37 |
+| 18 | 18.2. Electricitate utilizată în scop necomercial | | 4,74 | 4,74 | 4,74 | 4,74 | 4,74 |
 
 *) Prin gaze petroliere lichefiate utilizate în consum casnic se înțelege gazele petroliere lichefiate, distribuite în butelii tip aragaz. Buteliile tip aragaz sunt acele butelii cu o capacitate de până la maximum 12,5 kg.
 
