@@ -155,6 +155,10 @@ NOTĂ:
 
 4^3. Prevederile pct. 3 și 4 se aplică în mod corespunzător și funcționarilor publici din cadrul Agenției Naționale pentru Achiziții Publice.
 
+4^4. Funcționarii publici din cadrul Cancelariei Prim-Ministrului beneficiază de aceleași drepturi salariale de care beneficiază funcționarii publici din cadrul Secretariatului General al Guvernului, prevăzute la pct. 1-3.
+
+4^5. În cazul reorganizării instituțiilor și transferului personalului cu menținerea drepturilor salariale, potrivit legii, majorările salariale se aplică numai dacă funcționarii publici din instituția la care se transferă beneficiază de acestea.
+
 5. Salariile de bază prevăzute la lit. d)-f) sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
 
 6. Salariile de bază prevăzute la lit. c), majorate conform pct. 3, se aplică și funcțiilor de conducere din cadrul Secretariatului general al Curții Constituționale.
@@ -615,6 +619,40 @@ NOTĂ:
 
 ^1) Nivelul minim și maxim al salariilor de bază se stabilesc și se aprobă prin hotărâre a Birourilor permanente reunite ale Camerei Deputaților și Senatului, având ca limită minimă salariul minim brut pe țară garantat în plată, iar ca limită maximă salariul de bază al funcției echivalente utilizate în cabinetul demnitarului.
 
+2.10. Funcții specifice din aparatul propriu și din structurile teritoriale ale Directoratului Național de Securitate Cibernetică
+
+a) Funcții de conducere
+
+| Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei - Anul 2022 Grad I | Salariul de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. | Manager superior securitate cibernetică | S | 14.916 | 15.975 | 5,97 | 6,39 |
+| 2. | Manager securitate cibernetică | S | 14.275 | 14.916 | 5,70 | 5,97 |
+| 3. | Coordonator superior securitate cibernetică | S | 13.705 | 14.037 | 5,48 | 5,62 |
+| 4. | Coordonator securitate cibernetică | S | 13.126 | 13.705 | 5,25 | 5,48 |
+
+NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
+
+b) Funcții de execuție
+
+| Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei - Gradația 0 Anul 2022 | Coeficient Anul 2022 |
+| --- | --- | --- | --- | --- |
+| 1. | Expert securitate cibernetică; expert preluare, analiză primară și răspuns la incidente securitate cibernetică; expert investigații digitale și analiză malware; expert dezvoltare, implementare și administrare infrastructuri securitate cibernetică; expert analiză surse deschise, riscuri și amenințări securitate cibernetică; expert accesare fonduri, implementare și administrare proiecte securitate cibernetică; expert legal politici, standardizare de securitate cibernetică; expert evaluare și impact financiar securitate cibernetică; expert politici, strategii și cooperare securitate cibernetică; expert dezvoltare competențe, aptitudini și cunoștințe specifice de securitate cibernetică Superior | S | 12.500 | 5,00 |
+|  | Principal | S | 12.250 | 4,90 |
+|  | Asistent | S | 11.933 | 4,77 |
+|  | Debutant | S | 8.774 | 3,51 |
+| 2. | Asistent securitate cibernetică; asistent preluare, analiză primară și răspuns la incidente securitate cibernetică; asistent investigații digitale și analiză malware; asistent dezvoltare, implementare și administrare infrastructuri securitate cibernetică; asistent analiză surse deschise, riscuri și amenințări securitate cibernetică; asistent accesare fonduri, implementare și administrare proiecte securitate cibernetică; asistent legal politici, standardizare de securitate cibernetică; asistent evaluare și impact financiar securitate cibernetică; asistent politici, strategii și cooperare securitate cibernetică; asistent dezvoltare competențe, aptitudini și cunoștințe specifice de securitate cibernetică Treapta IA | M | 4.372 | 1,75 |
+|  | Treapta I | M | 4.302 | 1,72 |
+|  | Treapta II | M | 4.259 | 1,70 |
+|  | Debutant | M | 3.950 | 1,58 |
+
+NOTĂ:
+
+1. Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gradațiile 1-5 se determină prin majorarea salariilor de bază pentru gradația 0 potrivit prevederilor art. 10 din prezenta lege.
+
+2. Personalul prevăzut la lit. a) și b) beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+
+3. Premiile de excelență prevăzute de art. 26 din prezenta lege se acordă strict pe baza unor criterii măsurabile și măsurate obiectiv, stabilite prin Regulamentul intern de organizare și funcționare, aduse la cunoștința fiecărui angajat cu cel puțin 6 luni înaintea acordării acestora, precum și pe baza rapoartelor individuale de evaluare a activității profesionale.
+
 NOTĂ:
 
 1. Pentru personalul de specialitate din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
@@ -628,6 +666,10 @@ NOTĂ:
 5. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Autorității Naționale pentru Restituirea Proprietăților.
 
 6. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Agenției Naționale pentru Achiziții Publice.
+
+7. Personalul contractual din cadrul Cancelariei Prim-Ministrului beneficiază de aceleași drepturi salariale de care beneficiază personalul contractual din cadrul Secretariatului General al Guvernului, prevăzute la pct. 1-3.
+
+8. În cazul reorganizării instituțiilor și transferului personalului cu menținerea drepturilor salariale, potrivit legii, majorările salariale se aplică numai dacă personalul contractual din instituția la care se transferă beneficiază de acestea.
 
 II. Salarizarea personalului din autorități publice și agenții
 
