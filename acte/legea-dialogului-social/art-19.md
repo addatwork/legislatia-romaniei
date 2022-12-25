@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 19
+
+Originalul procesului-verbal de constituire și al statutului, pe care judecătoria certifică înscrierea pe fiecare pagină, împreună cu câte un exemplar al celorlalte acte depuse, se restituie sindicatului, iar al doilea exemplar al actelor prevăzute la art. 14 alin. (2), în copii semnate pentru conformitate pe fiecare pagină, de către împuternicitul special, și vizate de judecătorie, se păstrează în arhiva acesteia.

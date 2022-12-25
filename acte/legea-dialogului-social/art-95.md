@@ -1,0 +1,9 @@
+---
+articol: 95
+titlu: ""
+cale: ["Titlul VI", "Capitolul I"]
+---
+
+# Articolul 95
+
+Prezentul titlu reglementează organizarea și desfășurarea negocierilor colective, precum și încheierea contractelor colective de muncă sau a acordurilor colective de muncă, după caz.

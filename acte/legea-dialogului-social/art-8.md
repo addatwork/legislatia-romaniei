@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 8
+
+Pot fi alese în organele de conducere ale organizațiilor sindicale persoane care au cel puțin vârsta de 18 ani și nu execută pedeapsa complementară a interzicerii dreptului de a ocupa o funcție ori de a desfășura activitatea de care s-a folosit pentru săvârșirea infracțiunii.

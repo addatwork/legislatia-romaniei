@@ -1,0 +1,13 @@
+---
+articol: 75
+titlu: ""
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 75
+
+(1) Organizațiile patronale pot dobândi, în condițiile prevăzute de lege, cu titlu gratuit sau cu titlu oneros, orice fel de bunuri mobile și imobile necesare realizării scopului pentru care sunt înființate.
+
+(2) Pentru construirea de sedii proprii, confederațiile și federațiile patronale reprezentative pot primi, în condițiile prevăzute de lege, în concesiune sau cu chirie, terenuri din proprietatea statului sau a unităților administrativ-teritoriale.
+
+(3) Urmărirea silită a bunurilor mobile și imobile dobândite de către o organizație patronală în condițiile prevăzute de lege, necesare desfășurării activității potrivit prezentei legi, nu poate duce la desființarea organizației patronale.

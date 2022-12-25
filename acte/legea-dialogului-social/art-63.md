@@ -1,0 +1,9 @@
+---
+articol: 63
+titlu: ""
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 63
+
+Organizațiile patronale sunt independente față de autoritățile publice, de partidele politice și de sindicate.

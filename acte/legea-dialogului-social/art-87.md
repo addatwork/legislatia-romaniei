@@ -1,0 +1,9 @@
+---
+articol: 87
+titlu: ""
+cale: ["Titlul IV"]
+---
+
+# Articolul 87
+
+Consiliul Național Tripartit își elaborează regulamentul propriu de organizare și funcționare, care se aprobă în plenul acestuia.

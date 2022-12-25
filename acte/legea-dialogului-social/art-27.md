@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 5-a"]
+---
+
+# Articolul 27
+
+În vederea realizării scopului pentru care sunt constituite, organizațiile sindicale au dreptul să folosească, în condițiile prevăzute de lege, mijloace specifice, cum sunt: negocierile, procedurile de soluționare a litigiilor prin conciliere, mediere, arbitraj, petiție, pichet de protest, marș, miting și demonstrație sau grevă.

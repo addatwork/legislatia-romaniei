@@ -1,0 +1,11 @@
+---
+articol: 24
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 24
+
+(1) La cererea organizației sindicale și cu acordul membrilor acesteia, angajatorii vor reține și vor vira sindicatului cotizația de sindicat pe statele lunare de plată.
+
+(2) Cotizația plătită de membrii de sindicat este deductibilă în cuantum de maximum 1% din venitul brut realizat, potrivit prevederilor Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.

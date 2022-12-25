@@ -1,0 +1,9 @@
+---
+articol: 12
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 12
+
+Pentru persoanele alese în organele de conducere ale organizațiilor sindicale, prin contractele colective de muncă sau, după caz, prin acordurile colective de muncă, se pot stabili, în condițiile legii, și alte măsuri de protecție în afara celor prevăzute la art. 10 și 11.

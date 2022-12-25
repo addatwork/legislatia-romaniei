@@ -1,0 +1,9 @@
+---
+articol: 70
+titlu: ""
+cale: ["Titlul III", "Capitolul I", "Secțiunea a 2-a"]
+---
+
+# Articolul 70
+
+Organizațiile patronale reprezintă, susțin și apără interesele membrilor lor în relațiile cu autoritățile publice, cu organizațiile sindicale și cu alte persoane juridice și fizice, în raport cu obiectul și scopul lor de activitate, în plan național și internațional, potrivit propriilor statute și în acord cu prevederile prezentei legi.

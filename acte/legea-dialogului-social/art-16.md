@@ -1,0 +1,13 @@
+---
+articol: 16
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 16
+
+(1) Hotărârea judecătoriei este supusă numai apelului.
+
+(2) Termenul de apel este de 15 zile și curge de la data comunicării hotărârii.
+
+(3) Apelul se judecă cu citarea împuternicitului special al membrilor fondatori ai organizației sindicale, în termen de 30 de zile. Instanța de apel redactează decizia și restituie dosarul judecătoriei în termen de 5 zile de la pronunțare.

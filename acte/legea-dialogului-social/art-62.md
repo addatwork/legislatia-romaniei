@@ -1,0 +1,11 @@
+---
+articol: 62
+titlu: ""
+cale: ["Titlul II", "Capitolul VI"]
+---
+
+# Articolul 62
+
+(1) Pe toată durata mandatului sunt interzise modificarea și/sau desfacerea contractelor individuale de muncă/raporturilor de serviciu ale reprezentanților angajaților/lucrătorilor pe motive ce țin de îndeplinirea mandatului primit de la angajați/lucrători.
+
+(2) Este interzisă orice intervenție din partea autorităților publice, a angajatorilor și a organizațiilor patronale de natură să limiteze ori să împiedice exercitarea mandatului prevăzut la art. 57 alin. (1) și a atribuțiilor stabilite potrivit art. 60.

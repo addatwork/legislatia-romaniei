@@ -1,0 +1,11 @@
+---
+articol: 23
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 23
+
+(1) Bunurile mobile și imobile dobândite de către o organizație sindicală de la autoritățile publice centrale sau locale, cu titlu gratuit, ori primite în folosință pot fi utilizate, direct sau indirect, în scop lucrativ sau nelucrativ potrivit destinației date prin actul inițial de constituire a dreptului respectiv.
+
+(2) Urmărirea silită a bunurilor mobile și imobile dobândite de către o organizație sindicală în condițiile prevăzute de lege, necesare desfășurării activității sindicale, nu poate duce la desființarea organizației sindicale.

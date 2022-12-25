@@ -1,0 +1,9 @@
+---
+articol: 5
+titlu: ""
+cale: ["Titlul II", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 5
+
+Constituirea, organizarea, funcționarea, reorganizarea și încetarea activității organizației sindicale se reglementează prin statutul adoptat de membrii săi, cu respectarea prezentei legi. În absența unor prevederi statutare exprese cu privire la reorganizarea și încetarea activității organizației sindicale, se vor aplica dispozițiile de drept comun privind reorganizarea și încetarea persoanelor juridice.

@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Titlul II", "Capitolul I"]
+---
+
+# Articolul 2
+
+Organizațiile sindicale, definite conform art. 1 pct. 8, sunt independente față de autoritățile publice, de partidele politice și de angajator/organizațiile patronale.

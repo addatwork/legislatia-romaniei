@@ -1,0 +1,11 @@
+---
+articol: 65
+titlu: ""
+cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 65
+
+(1) Organizațiile patronale își desfășoară activitatea în baza statutelor și regulamentelor proprii, potrivit prevederilor prezentei legi.
+
+(2) Organizațiile patronale se pot afilia la organizații interne și internaționale conform statutului acestora.
