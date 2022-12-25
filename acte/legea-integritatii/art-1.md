@@ -84,7 +84,9 @@ cale: ["Partea I", "Titlul I", "Capitolul I"]
 
 38. prefecții și subprefecții;
 
-39. candidații pentru funcțiile de Președinte al României, deputat, senator, consilier județean, consilier local, președinte al consiliului județean sau primar.
+39. candidații pentru funcțiile de Președinte al României, deputat, senator, consilier județean, consilier local, președinte al consiliului județean sau primar;
+
+40. președinții, vicepreședinții, secretarii generali, directorii economici și/sau trezorierii federațiilor sportive naționale, ai Comitetului Olimpic și Sportiv Român și ai Comitetului Național Paralimpic.
 
 (2) Obligația privind declararea averii și a intereselor revine, în condițiile prezentei legi, și celorlalte categorii de persoane, care sunt numite în funcție de Președintele României, de Parlament, de Guvern sau de primul-ministru, cu excepția celor care ocupă funcții aparținând cultelor religioase.
 
