@@ -8,7 +8,7 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 3-a"]
 
 (1) În vederea stabilirii stării de fapt fiscale, contribuabilul/plătitorul are obligația să pună la dispoziție organului fiscal registre, evidențe, documente de afaceri și orice alte înscrisuri. În același scop, organul fiscal are dreptul să solicite înscrisuri și altor persoane cu care contribuabilul/plătitorul are sau a avut raporturi economice sau juridice.
 
-(2) Organul fiscal poate solicita punerea la dispoziție a înscrisurilor la sediul său ori la domiciliul fiscal al persoanei obligate să le prezinte.
+(2) Organul fiscal poate solicita punerea la dispoziție a înscrisurilor la sediul său ori la domiciliul fiscal al persoanei obligate să le prezinte. Punerea la dispoziție a înscrisurilor la sediul organului fiscal se poate realiza prin transmiterea acestora prin poștă, cu confirmare de primire, prin depunerea la registratura organului fiscal sau prin mijloacele electronice de transmitere la distanță în condițiile art. 79.
 
 (3) Organul fiscal are dreptul să rețină, în scopul protejării împotriva înstrăinării sau distrugerii, indiferent de mediul în care sunt stocate, documente, acte, înscrisuri, registre și documente financiar-contabile în original sau orice element material care face dovada stabilirii, înregistrării și achitării obligațiilor fiscale de către contribuabil/plătitor, pe o perioadă de cel mult 30 de zile. În cazuri excepționale, cu aprobarea conducătorului organului fiscal, perioada de reținere poate fi prelungită cu cel mult 90 de zile. Contribuabilul/plătitorul are dreptul să solicite copii ale documentelor reținute atât timp cât acestea sunt în posesia organului fiscal.
 

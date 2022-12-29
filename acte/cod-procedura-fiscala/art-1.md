@@ -64,6 +64,10 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 
 20. dobândă - obligația fiscală accesorie reprezentând echivalentul prejudiciului creat titularului creanței fiscale principale ca urmare a neachitării la scadență de către debitor a obligațiilor fiscale principale;
 
+20^1. dosarul administrativ al acțiunii de control fiscal - totalitatea documentelor și informațiilor care stau la baza constatărilor organului de control fiscal din punct de vedere faptic și legal, precum și cele emise în legătură cu administrarea mijloacelor de probă;
+
+20^2. dosarul fiscal - ansamblul documentelor și informațiilor primite sau elaborate, deținute de organul fiscal în legătură cu activitatea de administrare a creanțelor fiscale ale unui contribuabil/plătitor;
+
 21. drepturi vamale - drepturi de import și drepturi de export, astfel cum sunt definite de Legea nr. 86/2006 privind Codul vamal al României, cu modificările și completările ulterioare;
 
 22. executor fiscal - persoana din cadrul organului de executare cu atribuții de efectuare a executării silite;

@@ -14,6 +14,8 @@ cale: ["Titlul I", "Capitolul II"]
 
 (4) Organul fiscal decide asupra felului și volumului examinărilor, în funcție de circumstanțele fiecărui caz în parte și de limitele prevăzute de lege.
 
+(4^1) Organul fiscal are obligația ca, la cererea scrisă a contribuabilului/plătitorului supus unei acțiuni de control fiscal, să pună la dispoziția acestuia dosarul administrativ al acțiunii de control fiscal. Acolo unde este cazul, documentele/informațiile sunt anonimizate pentru a se asigura confidențialitatea datelor cu caracter personal și secretul fiscal.
+
 (5) În cazul creanțelor fiscale administrate de organul fiscal central, procedurile de administrare se realizează în funcție de clasa/subclasa de risc fiscal în care sunt încadrați contribuabilii ca urmare a analizei de risc efectuate de organul fiscal.
 
 (6) Contribuabilii se încadrează în 3 clase principale de risc, după cum urmează:
@@ -33,6 +35,8 @@ b) criterii cu privire la depunerea declarațiilor fiscale;
 c) criterii cu privire la nivelul de declarare;
 
 d) criterii cu privire la realizarea obligațiilor de plată către bugetul general consolidat și către alți creditori.
+
+(7^1) În cadrul criteriilor generale prevăzute la alin. (7) se vor avea în vedere inclusiv criteriile de natură economică.
 
 (8) Dezvoltarea claselor principale de risc în subclase de risc și dezvoltarea criteriilor generale în subcriterii, precum și procedurile de stabilire a subclaselor și subcriteriilor se aprobă prin ordin al președintelui A.N.A.F.
 

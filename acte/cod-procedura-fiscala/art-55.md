@@ -18,7 +18,7 @@ c) folosirea înscrisurilor;
 
 d) efectuarea de constatări la fața locului;
 
-e) efectuarea, în condițiile legii, de controale curente, operative și inopinate sau controale tematice, după caz.
+e) efectuarea, în condițiile legii, de controale inopinate sau controale antifraudă, după caz.
 
 (2^1) În cadrul căilor administrative și judiciare de atac, organul fiscal are obligația punerii la dispoziție a unei copii sau a unui link care să asigure accesul la varianta electronică a fișierului standard de control fiscal, cu respectarea prevederilor art. 11 alin. (3).
 

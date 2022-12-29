@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea 1"]
 
 # Articolul 56 - Dreptul organului fiscal de a solicita prezența contribuabilului/plătitorului la sediul său
 
-(1) Organul fiscal poate solicita prezența contribuabilului/plătitorului la sediul său pentru a da informații și lămuriri necesare stabilirii situației sale fiscale reale. Odată cu această solicitare, când este cazul, organul fiscal indică și documentele pe care contribuabilul/plătitorul este obligat să le prezinte.
+(1) Organul fiscal poate solicita prezența contribuabilului/ plătitorului la sediul său pentru a da informații și lămuriri necesare stabilirii situației sale fiscale reale. Odată cu această solicitare, când sunt necesare documente/informații pentru clarificarea situației fiscale, organul fiscal indică și documentele pe care contribuabilul/plătitorul este obligat să le prezinte, atunci când acestea nu sunt deținute de organul fiscal.
 
 (2) Solicitarea se face în scris și cuprinde în mod obligatoriu:
 
