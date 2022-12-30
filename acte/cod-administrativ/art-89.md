@@ -22,6 +22,10 @@ cale: ["Partea a III-a", "Titlul III"]
 
 (8) Unitățile administrativ-teritoriale pot încheia între ele acorduri și pot participa, inclusiv prin alocare de fonduri, la inițierea și la realizarea unor programe de dezvoltare zonală sau regională, în baza hotărârilor adoptate de autoritățile deliberative de la nivelul acestora, în condițiile legii.
 
+(8^1) Două sau mai multe unități administrativ-teritoriale învecinate au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze, în condițiile legii, în consorții administrative, în scopul îmbunătățirii eficienței serviciilor publice, creșterii eficacității implementării investițiilor sau pentru eficientizarea utilizării resurselor umane specializate pentru atingerea intereselor colectivităților locale.
+
+(8^2) Consorțiile administrative nu au personalitate juridică.
+
 (9) Unitățile administrativ-teritoriale limitrofe zonelor de frontieră pot încheia între ele acorduri de cooperare transfrontalieră cu structuri similare din statele vecine, în condițiile legii.
 
 (10) Inițiativa unităților administrativ-teritoriale de a coopera și de a se asocia cu unități administrativ-teritoriale din străinătate, precum și de a adera la o asociație internațională a unităților administrativ-teritoriale va fi comunicată, prin intermediul primarilor, respectiv al președinților consiliilor județene, ministerului cu atribuții în domeniul afacerilor externe și ministerului cu atribuții în domeniul administrației publice. Proiectele de acord de cooperare pe care unitățile administrativ-teritoriale intenționează să le încheie cu unitățile administrativ-teritoriale din alte țări trebuie transmise spre avizare conformă ministerului cu atribuții în domeniul afacerilor externe și ministerului cu atribuții în domeniul administrației publice înainte de supunerea lor spre adoptare de către autoritățile deliberative.

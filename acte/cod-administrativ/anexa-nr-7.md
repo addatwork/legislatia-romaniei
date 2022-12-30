@@ -78,6 +78,20 @@ Articolul 6
 
 (3) Comisia de disciplină prevăzută la alin. (1) își desfășoară activitatea la sediul Agenției Naționale a Funcționarilor Publici.
 
+Articolul 6^1
+
+(1) Prin excepție de la prevederile art. 1 alin. (3) din prezenta anexă, se înființează la nivelul consorțiului administrativ, constituit în condițiile art. 89 alin. (8^1) din prezentul cod, o comisie de disciplină pentru analizarea faptelor sesizate ca abateri disciplinare și propunerea modului de soluționare a sesizării privitoare la faptele sesizate ca abateri disciplinare ale personalului nominalizat să îndeplinească activități în cadrul consorțiului, în exercitarea atribuțiilor prevăzute la art. 91^1 alin. (2) din prezentul cod.
+
+(2) Comisia de disciplină prevăzută la alin. (1) se desemnează prin act administrativ comun al autorităților executive ale unităților administrativ-teritoriale, membre ale consorțiului, și este compusă dintr-un număr impar de membri, după cum urmează:
+
+a) câte un membru desemnat de fiecare unitate administrativ-teritorială, membră a consorțiului administrativ;
+
+b) unul sau, după caz, doi membri desemnați, de comun acord, de către organizațiile sindicale reprezentative din unitățile administrativ-teritoriale, membre ale consorțiului.
+
+(3) Prevederile art. 2 alin. (2)-(8) din prezenta anexă se aplică în mod corespunzător.
+
+(4) Comisia de disciplină prevăzută la alin. (1) își desfășoară activitatea la sediul unei unități administrativ-teritoriale, membră a consorțiului administrativ, potrivit acordului de asociere. Secretariatul comisiei de disciplină este asigurat de către unitatea administrativ-teritorială membră a consorțiului administrativ la sediul căreia aceasta își desfășoară activitatea.
+
 Secțiunea a 3-a Competența comisiilor de disciplină
 
 Articolul 7
