@@ -491,26 +491,26 @@ C. Personalul din conducerea cultelor și a unităților de cult, altul decât c
 
 | Nr. crt. | Funcția clericală, funcția de conducere din cadrul cultului sau asimilată | Numărul de posturi | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
-| 1. | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 56 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
-| 2. | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 42 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3. | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 948 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
-| 4. | Stareț, superioară, egumen | 472 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
+| 1. | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 59 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
+| 2. | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 45 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
+| 3. | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 1107 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 4. | Stareț, superioară, egumen | 532 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România
 
 | Nr. crt. | Funcția clericală | Numărul de posturi pentru care se asigură sprijin lunar la salarizare | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
-|  | Preot, diacon, pastor, vestitor, imam, rabin, cantor*), oficiant de cult | 15.322 |  |
-| 1. | Cu studii superioare: | 11.031 | Profesor cu studii superioare |
-|  | gradul I | 3.058 | gradul didactic I |
-|  | gradul II | 3.256 | gradul didactic II |
-|  | definitiv | 2.451 | definitiv |
-|  | debutant | 2.266 | debutant |
-| 2. | Cu studii medii: | 4.291 | învățător, educator, maistru-instructor, cu studii medii |
-|  | gradul I | 664 | gradul didactic I |
-|  | gradul II | 785 | gradul didactic II |
-|  | definitiv | 1.698 | definitiv |
-|  | debutant | 1144 | debutant |
+|  | Preot, diacon, pastor, vestitor, imam, rabin, cantor*), oficiant de cult | 16.890 |  |
+| 1. | Cu studii superioare: | 12.556 | Profesor cu studii superioare |
+|  | gradul I | 3.702 | gradul didactic I |
+|  | gradul II | 3.582 | gradul didactic II |
+|  | definitiv | 2.745 | definitiv |
+|  | debutant | 2.527 | debutant |
+| 2. | Cu studii medii: | 4.334 | Învățător, educator, maistru-instructor, cu studii medii |
+|  | gradul I | 667 | gradul didactic I |
+|  | gradul II | 790 | gradul didactic II |
+|  | definitiv | 1.708 | definitiv |
+|  | debutant | 1.169 | debutant |
 
 *) Se utilizează la cultul mozaic.
 
@@ -594,7 +594,7 @@ Articolul 9
 
 a) de la bugetele locale:
 
-(i) 19.959 de contribuții pentru personalul neclerical angajat în unitățile de cult din țară prevăzute la art. 8 din prezenta anexă. Cuantumul contribuției lunare se stabilește prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat și nu poate fi mai mic decât cuantumul stabilit, potrivit legii, pentru anul 2017;
+(i) 21.172 de contribuții pentru personalul neclerical angajat în unitățile de cult din țară prevăzute la art. 8 din prezenta anexă. Cuantumul contribuției lunare se stabilește prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat și nu poate fi mai mic decât cuantumul stabilit, potrivit legii, pentru anul 2017;
 
 (ii) sumele aferente, necesare pentru plata tuturor contribuțiilor prevăzute de lege;
 
@@ -602,11 +602,11 @@ b) de la bugetul de stat:
 
 (i) 300 de contribuții pentru personalul neclerical angajat în unitățile și instituțiile de învățământ teologic, respectiv în unitățile de formare a personalului clerical, prevăzute la art. 8 din prezenta anexă. Cuantumul contribuției lunare se stabilește prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat și nu poate fi mai mic decât cuantumul stabilit, potrivit legii, pentru anul 2017;
 
-(ii) 42 de contribuții pentru personalul neclerical trimis să deservească așezămintele din străinătate ale Bisericii Ortodoxe Române. Contribuția lunară reprezintă echivalentul în lei a 50% din drepturile în valută stabilite în cuantum net, prin asimilare cu funcțiile pe care este încadrat personalul român trimis să își desfășoare activitatea în cadrul misiunilor diplomatice, al oficiilor consulare și al altor forme de reprezentare a României în străinătate;
+(ii) 89 de contribuții pentru personalul neclerical trimis să deservească așezămintele din străinătate ale Bisericii Ortodoxe Române. Contribuția lunară reprezintă echivalentul în lei a 50% din drepturile în valută stabilite în cuantum net, prin asimilare cu funcțiile pe care este încadrat personalul român trimis să își desfășoare activitatea în cadrul misiunilor diplomatice, al oficiilor consulare și al altor forme de reprezentare a României în străinătate;
 
 (iii) sumele aferente, necesare pentru plata tuturor contribuțiilor stabilite de lege.
 
-(2) Numărul contribuțiilor prevăzute la alin. (1) poate fi modificat prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat.
+(2) Începând cu 1 ianuarie 2023, numărul contribuțiilor prevăzute la alin. (1) poate fi modificat doar prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat, la propunerea Secretariatului de Stat pentru Culte.
 
 (3) La stabilirea sumelor defalcate din unele venituri ale bugetului de stat în vederea echilibrării bugetelor locale se va avea în vedere și alocarea fondurilor pentru aplicarea prevederilor alin. (1) lit. a).
 

@@ -12,6 +12,10 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (2) Indemnizațiile lunare ale președinților și vicepreședinților consiliilor județene și primarilor și viceprimarilor unităților administrativ-teritoriale care implementează proiecte finanțate din fonduri europene nerambursabile se majorează cu până la 25%.
 
+(2^1) Prin excepție de la prevederile art. 11 alin. (4), pentru personalul din aparatul propriu al consiliilor județene, primării și consilii locale, din instituțiile și serviciile publice de interes local și județean din subordinea acestora, nominalizat în echipele de proiecte finanțate din fonduri europene nerambursabile, nivelul veniturilor salariale, majorate potrivit alin. (1), nu poate depăși nivelul indemnizației lunare a funcției de viceprimar sau, după caz, a indemnizației lunare a vicepreședintelui consiliului județean, a viceprimarului municipiului București, corespunzător nivelului de organizare: comună, oraș, municipiu, sectoarele municipiului București, Primăria Generală a Municipiului București, majorată potrivit alin. (2).
+
+(2^2) Sumele necesare majorării salariale prevăzute la alin. (2^1) se suportă din bugetul proiectului finanțat din fonduri europene nerambursabile.
+
 (3) Pentru fiecare proiect contractat în condițiile alin. (1), conducătorul instituției/autorității publice nominalizează, prin act administrativ, persoanele care fac parte din echipa de proiect.
 
 (4) Numărul maxim de persoane la nivelul unei instituții sau autorități dintre cele prevăzute la alin. (1) care pot fi nominalizate în echipele de proiect este cel stabilit de prevederile contractului/acordului/ordinului de finanțare semnat de către instituția beneficiară cu autoritatea finanțatoare.
