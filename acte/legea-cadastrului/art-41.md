@@ -56,7 +56,7 @@ e) pentru imobile cu privire la care a fost înscris provizoriu dreptul de propr
 
 (8^1) Pentru cazurile prevăzute la alin. (8), notarea posesiei se efectuează în baza următoarelor documente:
 
-a) documentația cadastrală recepționată de oficiul de cadastru și publicitate imobiliară;
+a) documentația cadastrală recepționată de oficiul de cadastru și publicitate imobiliară, cu excepția situațiilor prevăzute la alin. (8) lit. c)-e);
 
 b) adeverință eliberată de primăria în a cărei rază teritorială este situat imobilul, din care să rezulte că:
 
@@ -64,7 +64,7 @@ b) adeverință eliberată de primăria în a cărei rază teritorială este sit
 
 (ii) imobilul nu face parte din domeniul public al statului sau al unităților administrativ-teritoriale;
 
-c) proces-verbal de vecinătate, cu semnăturile tuturor proprietarilor imobilelor învecinate;
+c) proces-verbal de vecinătate, cu semnăturile tuturor proprietarilor imobilelor învecinate, cu excepția situațiilor prevăzute la alin. (8) lit. c)-e);
 
 d) declarația pe propria răspundere a posesorului, dată în formă autentică, prin care acesta declară că:
 
@@ -88,4 +88,4 @@ g) extrasul de carte funciară pentru informare, după caz.
 
 (9) În toate cazurile în care s-a notat posesia în cartea funciară potrivit prezentului articol, dreptul de proprietate va putea fi intabulat ulterior, în condițiile art. 13 alin. (7).
 
-(10) Terenurile aferente casei de locuit și anexelor gospodărești, precum și curtea și grădina din jurul acestora, determinate potrivit art. 8 din Decretul-lege nr. 42/1990 privind unele măsuri pentru stimularea țărănimii, se înscriu în cartea funciară, în lipsa actelor de proprietate, în baza certificatului prin care se atestă că imobilul este înregistrat în registrul agricol, eliberat de unitatea administrativ-teritorială în raza căreia este amplasat imobilul și a documentației cadastrale.
+(10) Terenurile aferente casei de locuit și anexelor gospodărești, precum și curtea și grădina din jurul acestora se înscriu în cartea funciară, conform dispozițiilor art. 8 din Decretul-lege nr. 42/1990 privind unele măsuri pentru stimularea țărănimii, cu modificările și completările ulterioare, în lipsa actelor de proprietate și se intabulează dreptul de proprietate asupra acestora în favoarea actualilor deținători ai construcțiilor, în baza certificatului prin care se atestă că imobilul este înregistrat în registrul agricol, eliberat de unitatea administrativ-teritorială în raza căreia este amplasat imobilul, și a documentației cadastrale.

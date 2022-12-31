@@ -88,6 +88,8 @@ d) alte sume încasate în condițiile legii.
 
 (23) Se instituie Programul național de cadastru și carte funciară în scopul înregistrării gratuite a imobilelor în sistemul integrat de cadastru și carte funciară, realizării planului cadastral al imobilelor și deschiderii cărților funciare la nivelul tuturor unităților administrativ-teritoriale.
 
+(23^1) Programul național de cadastru și carte funciară, finanțat în condițiile prezentei legi și gestionat de către Agenția Națională de Cadastru și Publicitate Imobiliară, se derulează pe perioada prevăzută la alin. (2^2).
+
 (24) Planul cadastral al imobilelor și cărțile funciare deschise potrivit alin. (23) reflectă situația tehnică și juridică actuală a imobilelor.
 
 (25) În aplicarea prevederilor alin. (23) și (24), ca urmare a sesizării camerei notarilor publici, potrivit dispozițiilor art. 11 alin. (2) lit. g) și ale art. 12 alin. (4), notarii publici eliberează certificatele de moștenitor pentru succesiunile nedezbătute.
@@ -114,13 +116,17 @@ g) alte activități ce decurg din derularea Programului național de cadastru �
 
 a) se organizează în cadrul Agenției Naționale și al unităților subordonate compartimente funcționale de înregistrare sistematică a proprietăților imobiliare, ale căror atribuții se stabilesc prin ordin al directorului general al Agenției Naționale și care urmăresc, în principal, coordonarea lucrărilor de înregistrare sistematică la nivelul unităților administrativ-teritoriale, precum și la nivel național;
 
-b) Agenția Națională poate angaja personal cu contract de muncă pe perioadă determinată, cu finanțare din venituri proprii. Salarizarea personalului angajat cu contract de muncă pe perioadă determinată se face la nivelul de salarizare în plată pentru funcțiile similare din Agenția Națională sau unitățile subordonate, după caz.
+b) Agenția Națională și instituțiile subordonate pot angaja personal cu contract de muncă pe perioadă determinată, cu finanțare din venituri proprii. Salarizarea personalului angajat cu contract de muncă pe perioadă determinată se face la nivelul de salarizare în plată pentru funcțiile similare din Agenția Națională sau unitățile subordonate, după caz;
+
+b^1) contractele individuale de muncă pe perioadă determinată ale personalului încadrat până la data intrării în vigoare a prezentei legi pot fi modificate în contracte individuale de muncă pe durată nedeterminată, prin încheierea unor acte adiționale, în condițiile Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare;
 
 c) prin fișa postului se stabilesc atribuțiile corespunzătoare nivelului de pregătire profesională a întregului personal angajat în cadrul Agenției Naționale și al unităților subordonate, în vederea îndeplinirii activităților specifice instituției, inclusiv activitățile de recepție și cele corespunzătoare Programului național de cadastru și carte funciară, indiferent de modul de finanțare;
 
 d) întreg personalul Agenției Naționale și instituțiilor subordonate, inclusiv personalul nou angajat în condițiile lit. b), beneficiază de toate drepturile, inclusiv drepturile de natură salarială dobândite anterior de personalul angajat pe perioadă nedeterminată.
 
 e) Plata serviciilor de înregistrare sistematică la nivelul unității administrativ-teritoriale se stabilește la un preț unitar pe hectar. În cazul imobilelor cu proprietari neidentificați se achită 10% din prețul unitar pe hectar.
+
+f) personalul de specialitate cadastru și carte funciară al oficiilor teritoriale care îndeplinește activități specifice, inclusiv activitățile de recepție și alte activități corespunzătoare Programului național de cadastru și carte funciară, beneficiază din partea angajatorului de decontarea cheltuielilor necesare asigurării asistenței juridice, în cazul în care împotriva sa au fost formulate sesizări de către organele de cercetare penală sau acțiuni în justiție cu privire la modul de exercitare a atribuțiilor de serviciu, dacă se constată nevinovăția sa. Condițiile și plafoanele de decontare a cheltuielilor necesare asigurării asistenței juridice se stabilesc prin ordin al directorului general al Agenției Naționale, în limita bugetului aprobat.
 
 (29) În cadrul Programului național de cadastru și carte funciară se cofinanțează lucrările de înregistrare sistematică, precum și lucrările de întocmire a planurilor parcelare, ce vor fi coordonate de către comisiile locale de restituire a proprietăților funciare, în conformitate cu art. 40 alin. (4)-(12), inițiate ca urmare a contractării acestora de către unitățile administrativ-teritoriale, valoarea cofinanțării fiind în cuantumul prevăzut la alin. (34^5).
 
@@ -132,7 +138,7 @@ e) Plata serviciilor de înregistrare sistematică la nivelul unității adminis
 
 (31) Abrogat.
 
-(32) Plata destinată cofinanțării prevăzute la alin. (29) se face de către Agenția Națională, în limita bugetului aprobat, ulterior finalizării înregistrării sistematice la nivelul sectorului cadastral sau lucrărilor de întocmire a planurilor parcelare la nivel de tarla, conform unei proceduri stabilite prin regulament aprobat prin ordin al directorului general al Agenției Naționale.
+(32) Plata destinată cofinanțării prevăzute la alin. (29) se face de către Agenția Națională, în limita bugetului aprobat, ulterior finalizării înregistrării sistematice la nivelul sectorului cadastral sau lucrărilor de întocmire a planurilor parcelare la nivel de tarla, conform unei proceduri stabilite prin regulament aprobat prin ordin al directorului general al Agenției Naționale, sumele decontate neputând depăși valoarea totală a contractelor de prestări servicii pentru lucrările de înregistrare sistematică, precum și pentru lucrările de întocmire a planurilor parcelare.
 
 (33) Plata prevăzută la alin. (29)-(32) se aprobă de Consiliul de administrație al Agenției Naționale, la solicitarea expresă a unității administrativ-teritoriale, cu menționarea sumei care se solicită a se deconta.
 

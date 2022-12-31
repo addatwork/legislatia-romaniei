@@ -8,6 +8,8 @@ cale: ["Titlul II", "Capitolul I"]
 
 (1) Activitatea de publicitate imobiliară în cadrul oficiilor teritoriale este îndeplinită de registratori de carte funciară, denumiți în continuare registratori, numiți prin ordin al directorului general al Agenției Naționale, în urma unui concurs organizat de aceasta. Asistenții-registratori efectuează înscrierile în cartea funciară în baza dispozițiilor date de registratori, eliberează extrasele de carte funciară și certificatele de sarcini și îndeplinesc alte atribuții stabilite prin reglementări specifice.
 
+(1^1) Salarizarea asistenților registratori încadrați la oficiile teritoriale, care și-au exercitat anterior anului 2004 activitatea la birourile de carte funciară din cadrul judecătoriilor, va fi efectuată corespunzător funcției de asistent registrator principal gradul IA, prevăzută la anexa nr. VIII, cap. II, lit. A, pct. I, subpct. 2.4, lit. b) la Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare.
+
 (2) Numărul registratorilor pentru fiecare oficiu teritorial se stabilește prin ordin al directorului general al Agenției Naționale.
 
 (2^1) La soluționarea cererilor de înscriere, recepție sau avizare depuse online prin intermediul sistemului informatic, competența personalului de specialitate este la nivel de oficiu de cadastru și publicitate imobiliară.
@@ -34,7 +36,9 @@ g) a îndeplinit timp de 5 ani funcția de asistent-registrator sau a exercitat 
 
 (6) Până la data organizării concursului, registratorii pot fi numiți din cadrul angajaților serviciilor de publicitate imobiliară care, deși nu îndeplinesc condițiile de studii, au cel puțin 5 ani de experiență în domeniul publicității imobiliare.
 
-(7) Registratorul răspunde pentru activitatea sa, în condițiile legii, fiind subordonat profesional registratorului-șef.
+(7) Registratorul răspunde pentru activitatea sa, în condițiile legii, și este subordonat profesional registratorului-șef. Registratorul de carte funciară are obligația să respecte reglementările speciale în materie de cadastru și publicitate imobiliară și practica unitară stabilită la nivel național și, după caz, la nivelul oficiului teritorial, precum și orice alte decizii cu caracter obligatoriu emise potrivit alin. (12).
+
+(7^1) În soluționarea unei încheieri de carte funciară, registratorul de carte funciară nu poate fi supus influențelor, presiunilor, constrângerilor sau intimidărilor din partea niciunei persoane fizice sau juridice.
 
 (8) Angajaților Agenției Naționale și ai unităților subordonate le este interzis să instrumenteze cauzele în care beneficiari sunt ei sau soțul/soția, rudele sau afinii până la gradul al treilea inclusiv, persoanele juridice la care ei ori una dintre persoanele menționate anterior dețin calitatea de acționari, asociați, directori sau administratori, precum și cauzele care au ca obiect documentații întocmite de ei anterior dobândirii calității de salariat al instituției, de persoanele fizice autorizate care sunt soț/soție, rudă sau afin până la gradul al treilea inclusiv cu aceștia ori de persoanele juridice autorizate la care ei sau una dintre persoanele menționate anterior dețin calitatea de acționari, asociați, directori sau administratori.
 

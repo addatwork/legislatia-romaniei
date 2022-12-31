@@ -74,7 +74,7 @@ s) Abrogată.
 
 (14) Rectificarea erorilor de identificare a limitelor este operațiunea tehnică prin care se realizează punerea în concordanță a coordonatelor limitelor existente în sistemul integrat de cadastru al Agenției Naționale cu limita legală și existentă în teren, stabilite inițial de comisia de delimitare pe bază de ortofotoplan.
 
-(15) Operațiunea de rectificare prevăzută la alin. (14) se realizează exclusiv prin efectuarea de măsurători la teren de către oficiul teritorial pentru a se identifica și constata aceste erori de integrare a limitelor și doar în situația în care tronsoanele de limită sunt clar identificate în teren. În situația în care tronsoanele nu sunt clar identificate, se procedează la actualizarea limitelor, conform procedurii reglementate la alin. (11)-(13).
+(15) Operațiunea de rectificare prevăzută la alin. (14) se realizează de către oficiul teritorial, pe baza măsurătorilor la teren pentru a se identifica și constata erorile de integrare a limitelor și doar în situația în care tronsoanele de limită sunt clar identificate în teren. În situația în care tronsoanele nu sunt clar identificate, se procedează la actualizarea limitelor, conform procedurii reglementate la alin. (11)-(13).
 
 (16) Limitele unităților administrativ-teritoriale sunt afișate pe geoportalul INSPIRE al României și sunt utilizate în activitatea autorităților și instituțiilor publice centrale și locale.
 
