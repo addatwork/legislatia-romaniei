@@ -18,8 +18,30 @@ cale: ["Titlul IV", "Capitolul V"]
 
 (6) În aplicarea prevederilor prezentului capitol se utilizează și norme aprobate prin instrucțiuni comune emise de președintele Autorității de Supraveghere Financiară și ministrul finanțelor publice.
 
-(7) Veniturile sub formă de dividende, inclusiv câștigul obținut ca urmare a deținerii de titluri de participare definite de legislația în materie la organisme de plasament colectiv se impun cu o cotă de 5% din suma acestora, impozitul fiind final. Obligația calculării și reținerii impozitului pe veniturile sub formă de dividende revine persoanelor juridice, odată cu plata dividendelor/sumelor reprezentând câștigul obținut ca urmare a deținerii de titluri de participare de către acționari/asociați/ investitori. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care se face plata. În cazul dividendelor/câștigurilor obținute ca urmare a deținerii de titluri de participare, distribuite, dar care nu au fost plătite acționarilor/asociaților/investitorilor până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende/câștig se plătește până la data de 25 ianuarie inclusiv a anului următor distribuirii. Impozitul datorat se virează integral la bugetul de stat.
+(7) Veniturile sub formă de dividende, inclusiv câștigul obținut ca urmare a deținerii de titluri de participare definite de legislația în materie la organisme de plasament colectiv se impozitează cu o cotă de 8% din suma acestora, impozitul fiind final. Obligația calculării și reținerii impozitului pe veniturile sub formă de dividende revine persoanelor juridice, odată cu plata dividendelor/sumelor reprezentând câștigul obținut ca urmare a deținerii de titluri de participare de către acționari/asociați/ investitori. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care se face plata. În cazul dividendelor/câștigurilor obținute ca urmare a deținerii de titluri de participare, distribuite, dar care nu au fost plătite acționarilor/asociaților/investitorilor până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende/câștig se plătește până la data de 25 ianuarie inclusiv a anului următor distribuirii. Impozitul datorat se virează integral la bugetul de stat.
 
 (8) În cazul dividendelor și/sau dobânzilor plătite de societatea emitentă a valorilor mobiliare împrumutate, pe parcursul perioadei de împrumut înaintea restituirii acestora, calculul și reținerea impozitului se efectuează de plătitorul de venit la data la care acestea sunt plătite. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care au fost plătite contribuabilului îndreptățit.
+
+(8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:
+
+a) în cazul titlurilor de valoare:
+
+(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
+
+(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
+
+b) în cazul operațiunilor cu instrumente financiare derivate:
+
+(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
+
+(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii. Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/ răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
+
+(8^2) Pentru calculul câștigului prevăzut la alin. (8^1), valoarea fiscală se determină prin aplicarea metodei prețului mediu ponderat, cuprinzând și costurile aferente transferului/ operațiunii, pe fiecare simbol, indiferent de perioada de deținere.
+
+(8^3) Obligația calculării și reținerii la sursă a impozitului pe venit rezultat din alin. (8^1) revine entităților prevăzute la art. 96^1 alin. (1), la fiecare transfer/operațiune.
+
+(8^4) Impozitul pe venit calculat și reținut la sursă se declară și se virează la bugetul de stat de către entitățile prevăzute la art. 96^1 alin. (1) până la data de 25 inclusiv a lunii următoare celei în care a fost reținut și este impozit final.
+
+(8^5) Pierderile obținute din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, efectuate prin entitățile prevăzute la art. 96^1 alin. (1), după caz, nu se reportează și nu se compensează, acestea reprezentând pierderi definitive ale contribuabilului.
 
 (9) Abrogat.

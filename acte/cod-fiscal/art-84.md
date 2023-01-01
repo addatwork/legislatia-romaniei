@@ -10,7 +10,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (2) În cazul veniturilor obținute din închirierea bunurilor mobile și imobile din patrimoniul personal, venitul brut se stabilește pe baza chiriei prevăzute în contractul încheiat între părți pentru fiecare an fiscal, indiferent de momentul încasării chiriei.
 
-(3) Venitul net din cedarea folosinței bunurilor se stabilește prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei de 40% asupra venitului brut.
+(3) În cazul veniturilor din cedarea folosinței bunurilor, altele decât veniturile din arendă și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, venitul brut reprezintă venitul impozabil.
 
 (3^1) În situația în care chiria reprezintă echivalentul în lei al unei valute, venitul brut anual se determină pe baza chiriei lunare evaluate la cursul de schimb mediu anual al pieței valutare, comunicat de Banca Națională a României, din anul de realizare a venitului.
 

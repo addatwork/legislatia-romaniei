@@ -1,16 +1,38 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2022-12-28",
+  "in_vigoare_din": "2023-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 650/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1262 din 28 decembrie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263219"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/262587",
-  "articole": 571,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 142/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 502 din 23 mai 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255605"
+    },
+    {
+      "titlu": "Legea nr. 252/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 742 din 22 iulie 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257769"
+    },
+    {
+      "titlu": "Legea nr. 370/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1228 din 20 decembrie 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/262918"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 168/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1186 din 9 decembrie 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/262353"
+    },
+    {
+      "titlu": "Ordonanța Guvernului nr. 16/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 716 din 15 iulie 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257589"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/262796",
+  "articole": 573,
   "anexe": 6,
   "cuprins": [
     {

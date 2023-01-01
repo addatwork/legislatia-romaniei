@@ -6,13 +6,7 @@ cale: ["Titlul III"]
 
 # Articolul 51 - Cotele de impozitare
 
-(1) Cotele de impozitare pe veniturile microîntreprinderilor sunt:
-
-a) 1% pentru microîntreprinderile care au unul sau mai mulți salariați;
-
-b) Abrogată.
-
-c) 3%, pentru microîntreprinderile care nu au salariați.
+(1) Cota de impozit pe veniturile microîntreprinderilor este de 1%.
 
 (2) Abrogat.
 
@@ -24,6 +18,6 @@ a) au persoane angajate cu contract individual de muncă cu timp parțial dacă 
 
 b) au încheiate contracte de administrare sau mandat, potrivit legii, în cazul în care remunerația acestora este cel puțin la nivelul salariului de bază minim brut pe țară garantat în plată.
 
-(5) În cazul în care, în cursul anului fiscal, numărul de salariați se modifică, cotele de impozitare prevăzute la alin. (1) se aplică în mod corespunzător, începând cu trimestrul în care s-a efectuat modificarea, potrivit legii. Pentru microîntreprinderile care au un salariat și care aplică cota de impozitare prevăzută la alin. (1) lit. a), al căror raport de muncă încetează, condiția referitoare la numărul de salariați se consideră îndeplinită dacă în cursul aceluiași trimestru este angajat un nou salariat cu respectarea condiției prevăzute la alin. (6).
+(5) Abrogat.
 
-(6) Pentru microîntreprinderile care nu au niciun salariat, în situația în care angajează un salariat, în scopul modificării cotelor de impozitare prevăzute la alin. (1), noul salariat trebuie angajat cu contract individual de muncă pe durată nedeterminată sau pe durată determinată pe o perioadă de cel puțin 12 luni.
+(6) Abrogat.

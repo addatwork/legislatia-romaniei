@@ -14,7 +14,7 @@ b) aplicarea metodei de amortizare accelerată și în cazul aparaturii și echi
 
 (2) Stimulentele fiscale se acordă, cu respectarea legislației în materia ajutorului de stat, pentru activitățile de cercetare-dezvoltare desfășurate în scopul obținerii de rezultate ale cercetării, valorificabile de către contribuabil, activități efectuate atât pe teritoriul național, cât și în statele membre ale Uniunii Europene sau în statele care aparțin Spațiului Economic European.
 
-(3) Activitățile de cercetare-dezvoltare eligibile pentru acordarea deducerii suplimentare la determinarea rezultatului fiscal trebuie să fie din categoriile activităților de cercetare aplicativă și/sau de dezvoltare tehnologică, relevante pentru activitatea desfășurată de către contribuabili.
+(3) Activitățile de cercetare-dezvoltare eligibile pentru acordarea deducerii suplimentare la determinarea rezultatului fiscal trebuie să fie din categoriile activităților de cercetare aplicativă și/sau de dezvoltare experimentală, relevante pentru activitatea desfășurată de către contribuabili.
 
 (4) Stimulentele fiscale se acordă separat pentru activitățile de cercetare-dezvoltare din fiecare proiect desfășurat.
 

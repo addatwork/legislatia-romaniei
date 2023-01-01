@@ -18,7 +18,7 @@ cale: ["Titlul III"]
 
 a) până la data de 25 ianuarie inclusiv a anului următor;
 
-b) până la data de 25 inclusiv a lunii următoare primului trimestru pentru care datorează impozit pe profit, în situațiile prevăzute la art. 48 alin. (3^1) și art. 52; microîntreprinderile care exercită opțiunea prevăzută la art. 48 alin. (3^1) sau depășesc limita veniturilor, conform art. 52, în primul trimestru al anului fiscal, nu au obligația depunerii declarației informative privind beneficiarii sponsorizărilor;
+b) până la data de 25 inclusiv a lunii următoare primului trimestru pentru care datorează impozit pe profit, în situațiile prevăzute la art. 52; microîntreprinderile care devin plătitoare de impozit pe profit, potrivit art. 52, în primul trimestru al anului fiscal, nu au obligația depunerii declarației informative privind beneficiarii sponsorizărilor;
 
 c) până la termenele prevăzute la alin. (3) și (4), după caz.
 
@@ -27,6 +27,16 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 (1^6) Microîntreprinderile care achiziționează aparate de marcat electronice fiscale, astfel cum sunt definite la art. 3 alin. (2) din Ordonanța de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare, scad costul de achiziție aferent lor din impozitul pe veniturile microîntreprinderilor în trimestrul în care au fost puse în funcțiune, în limita impozitului pe veniturile microîntreprinderilor datorat pentru trimestrul respectiv.
 
 (1^7) Sumele care nu sunt scăzute potrivit prevederilor alin. (1^6) din impozitul datorat pe veniturile microîntreprinderilor se reportează în trimestrele următoare, pe o perioadă de 28 de trimestre consecutive. Scăderea acestor sume din impozitul pe veniturile microîntreprinderilor datorat se efectuează în ordinea înregistrării acestora, în aceleași condiții, la fiecare termen de plată a impozitului pe veniturile microîntreprinderilor.
+
+(1^8) Microîntreprinderile care efectuează sponsorizări/ cheltuieli conform alin. (2^2) și pun în funcțiune aparate de marcat electronice fiscale scad aceste sume din impozitul pe veniturile microîntreprinderilor în următoarea ordine:
+
+a) sumele aferente sponsorizărilor efectuate conform alin. (1^1), alin. (1^5), cheltuieli efectuate conform alin. (2^2), precum și sumele reportate, după caz;
+
+b) costul de achiziție al aparatelor de marcat electronice fiscale, potrivit alin. (1^6), și sumele reportate, după caz.
+
+(1^9) Reducerea de impozit, conform prevederilor Ordonanței de urgență a Guvernului nr. 153/2020 pentru instituirea unor măsuri fiscale de stimulare a menținerii/creșterii capitalurilor proprii, precum și pentru completarea unor acte normative, se aplică la impozitul pe veniturile microîntreprinderilor după scăderea sumelor menționate la alin. (1^8).
+
+(1^10) Prin excepție de la prevederile alin. (1^4) lit. a), pe perioada aplicării prevederilor Ordonanței de urgență a Guvernului nr. 153/2020, declarația informativă prevăzută la alin. (1^3) se depune până la data de 25 iunie inclusiv a anului următor.
 
 (2) Microîntreprinderile au obligația de a depune, până la termenul de plată a impozitului, declarația de impozit pe veniturile microîntreprinderilor.
 

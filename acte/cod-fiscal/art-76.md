@@ -30,13 +30,15 @@ i) sumele primite de membrii comisiei de cenzori sau comitetului de audit, după
 
 j) sumele primite de reprezentanții în organisme tripartite, potrivit legii;
 
-k) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația specifică detașării transnaționale, prestațiile suplimentare primite de salariați în baza clauzei de mobilitate, precum și orice alte sume de aceeași natură, altele decât cele acordate pentru acoperirea cheltuielilor de transport și cazare, primite de salariați potrivit legislației în materie, pe perioada desfășurării activității în altă localitate, în țară sau în străinătate, în interesul serviciului, pentru partea care depășește plafonul neimpozabil stabilit astfel:
+k) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația specifică detașării transnaționale, prestațiile suplimentare primite de lucrătorii mobili prevăzuți în Hotărârea Guvernului nr. 38/2008 privind organizarea timpului de muncă al persoanelor care efectuează activități mobile de transport rutier, cu modificările ulterioare, precum și orice alte sume de aceeași natură, altele decât cele acordate pentru acoperirea cheltuielilor de transport și cazare, primite de salariați potrivit legislației în materie, pe perioada desfășurării activității în altă localitate, în țară sau în străinătate, în interesul serviciului, pentru partea care depășește plafonul neimpozabil stabilit astfel:
 
 (i) în țară, 2,5 ori nivelul legal stabilit pentru indemnizație, prin hotărâre a Guvernului, pentru personalul autorităților și instituțiilor publice, în limita a 3 salarii de bază corespunzătoare locului de muncă ocupat;
 
 (ii) în străinătate, 2,5 ori nivelul legal stabilit pentru diurnă, prin hotărâre a Guvernului, pentru personalul român trimis în străinătate pentru îndeplinirea unor misiuni cu caracter temporar, în limita a 3 salarii de bază corespunzătoare locului de muncă ocupat.
 
 Plafonul aferent valorii a 3 salarii de bază corespunzătoare locului de muncă ocupat se calculează prin raportarea celor 3 salarii la numărul de zile lucrătoare din luna respectivă, iar rezultatul se multiplică cu numărul de zile din perioada de delegare/detașare/desfășurare a activității în altă localitate, în țară sau în străinătate;
+
+k^1) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), pentru partea care depășește limitele prevăzute la alin. (4^1)lit. a);
 
 l) indemnizațiile și orice alte sume de aceeași natură, altele decât cele acordate pentru acoperirea cheltuielilor de transport și cazare, primite de salariații care au stabilite raporturi de muncă cu angajatori nerezidenți, pe perioada delegării/detașării, după caz, în România, în interesul serviciului, pentru partea care depășește plafonul neimpozabil stabilit la nivelul legal pentru diurna acordată personalului român trimis în străinătate pentru îndeplinirea unor misiuni cu caracter temporar, prin hotărâre a Guvernului, corespunzător țării de rezidență a angajatorului nerezident de care ar beneficia personalul din instituțiile publice din România dacă s-ar deplasa în țara respectivă;
 
@@ -66,7 +68,9 @@ s) orice alte sume sau avantaje în bani ori în natură.
 
 a) utilizarea oricărui bun, inclusiv a unui vehicul de orice tip, din patrimoniul afacerii sau închiriat de la o terță persoană, în scop personal, cu excepția deplasării pe distanță dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității;
 
-b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței;
+a^1) veniturile prevăzute la alin. (4^1) lit. d)-g), pentru partea care depășește limitele prevăzute la alin. (4^1);
+
+b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței, altele decât cele care se încadrează în limitele prevăzute la alin. (4^1) lit. b) și c);
 
 c) împrumuturi nerambursabile;
 
@@ -76,7 +80,7 @@ e) abonamentele și costul convorbirilor telefonice, inclusiv cartelele telefoni
 
 f) permise de călătorie pe orice mijloace de transport, folosite în scopul personal;
 
-g) primele de asigurare, precum și cu serviciile medicale furnizate sub formă de abonament plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății acestora, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4) lit. t);
+g) primele de asigurare, precum și serviciile medicale furnizate sub formă de abonament plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății acestora, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4^1) lit. f);
 
 h) bilete de valoare sub forma tichetelor cadou acordate potrivit legii, cu excepția destinațiilor și limitelor prevăzute la alin. (4) lit. a), tichetelor de masă, voucherelor de vacanță, tichetelor de creșă și tichetelor culturale, acordate potrivit legii.
 
@@ -84,7 +88,7 @@ i) indemnizația de hrană și indemnizația de vacanță acordate potrivit prev
 
 (4) Următoarele venituri nu sunt impozabile, în înțelesul impozitului pe venit:
 
-a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
+a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
 
 Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și/sau finanțate din buget, cu excepția indemnizațiilor de vacanță acordate potrivit legii.
 
@@ -95,8 +99,6 @@ Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate
 (ii) cadouri oferite angajatelor cu ocazia zilei de 8 martie;
 
 (iii) cadouri oferite angajaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie.
-
-Contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, este neimpozabilă, în măsura în care valoarea totală a acestora nu depășește într-un an fiscal, pentru fiecare angajat, nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
 
 b) drepturile de hrană acordate de angajatori angajaților, în conformitate cu legislația în vigoare;
 
@@ -110,7 +112,7 @@ f) contravaloarea echipamentelor tehnice, a echipamentului individual de protec�
 
 g) contravaloarea cheltuielilor de deplasare pentru transportul între localitatea în care angajații își au reședința și localitatea unde se află locul de muncă al acestora, pentru situațiile în care nu se asigură locuință sau nu se suportă contravaloarea chiriei, conform legii;
 
-h) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația specifică detașării transnaționale, prestațiile suplimentare primite de salariați în baza clauzei de mobilitate, precum și orice alte sume de aceeași natură, primite de salariați potrivit legislației în materie, pe perioada desfășurării activității în altă localitate, în țară sau în străinătate, în interesul serviciului, în limita plafonului neimpozabil stabilit la alin. (2) lit. k), precum și cele primite pentru acoperirea cheltuielilor de transport și cazare;
+h) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația specifică detașării transnaționale, prestațiile suplimentare primite de lucrătorii mobili prevăzuți în Hotărârea Guvernului nr. 38/2008, cu modificările ulterioare, precum și orice alte sume de aceeași natură, primite de salariați potrivit legislației în materie, pe perioada desfășurării activității în altă localitate, în țară sau în străinătate, în interesul serviciului, în limita plafonului neimpozabil stabilit la alin. (2) lit. k), precum și cele primite pentru acoperirea cheltuielilor de transport și cazare;
 
 i) indemnizațiile și orice alte sume de aceeași natură, primite de salariații care au stabilite raporturi de muncă cu angajatori nerezidenți, pe perioada delegării/detașării, după caz, în România, în interesul serviciului, în limita plafonului neimpozabil stabilit la alin. (2) lit. l), precum și cele primite pentru acoperirea cheltuielilor de transport și cazare;
 
@@ -136,9 +138,9 @@ r) avantajele sub forma dreptului la stock options plan, la momentul acordării 
 
 s) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite;
 
-ș) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
+ș) abrogată;
 
-t) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană.
+t) abrogată;
 
 ț) avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cota de 50% conform prevederilor art. 25 alin. (3) lit. l) și art. 68 alin. (7) lit. k).
 
@@ -146,13 +148,43 @@ t) primele de asigurare voluntară de sănătate, precum și serviciile medicale
 
 u) avantajele în natură acordate persoanelor fizice care realizează venituri din salarii și asimilate salariilor ca urmare a ocupării unor funcții considerate de către angajator/plătitor esențiale pentru desfășurarea activității și care se află în izolare preventivă la locul de muncă sau în zone special dedicate în care nu au acces persoane din exterior, pentru o perioadă stabilită de angajator/plătitor, în cazul instituirii stării de asediu, de urgență sau de alertă, potrivit legii.
 
-v) contravaloarea cheltuielilor suportate de angajator/plătitor cu efectuarea testelor medicale de diagnosticare a infecției COVID-19, din inițiativa acestuia, pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității în condiții de securitate și sănătate în muncă, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
+v) abrogată;
 
-w) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele vor fi acordate fără necesitatea de prezentare a documentelor justificative;
+w) abrogată;
 
 y) contravaloarea cheltuielilor suportate de angajator/plătitor cu acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul împiedicării răspândirii bolilor care pun în pericol sănătatea acestora și cea publică.
 
 x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
+
+(4^1) Următoarele venituri cumulate lunar nu reprezintă venit impozabil în înțelesul impozitului pe venit, în limita plafonului lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii:
+
+a) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), în limita a 2,5 ori nivelul legal stabilit pentru indemnizația de delegare/detașare, prin hotărâre a Guvernului, pentru personalul autorităților și instituțiilor publice;
+
+b) contravaloarea hranei acordate de către angajator pentru angajații proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, în alte situații decât cea prevăzută la alin. (4) lit. c), astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita valorii maxime, potrivit legii, a unui tichet de masă/persoană/zi, prevăzută la data acordării, în conformitate cu legislația în vigoare. La stabilirea plafonului lunar neimpozabil nu se iau în calcul numărul de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă sau muncă la domiciliu sau se află în concediu de odihnă/medical/delegare. Prin hrană se înțelege hrana preparată în unități proprii sau achiziționată de la unități specializate. Prevederile nu sunt aplicabile angajaților care beneficiază de tichete de masă, în conformitate cu legislația în vigoare;
+
+c) cazarea și contravaloarea chiriei pentru spațiile de cazare/de locuit puse de către angajatori la dispoziția angajaților proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita unui plafon neimpozabil de 20% din salariul de bază minim brut pe țară garantat în plată/lună/persoană, în următoarele condiții:
+
+(i) angajatul, soțul/soția acestuia nu dețin o locuință în proprietate personală sau în folosință în localitatea în care își desfășoară activitatea;
+
+(ii) spațiul de cazare/de locuit se află în unitățile proprii, inclusiv de tip hotelier sau într-un imobil închiriat în acest scop de la o terță persoană, de către angajator;
+
+(iii) contractul de închiriere dintre angajator și terță persoană este încheiat în condițiile legii;
+
+(iv) plafonul neimpozabil se acordă unuia dintre soți, în cazul în care ambii soți desfășoară activitate în aceeași localitate, la același angajator sau la angajatori diferiți, pe baza declarației pe propria răspundere a acestuia.
+
+La determinarea plafonului de 20% din salariul de bază minim brut pe țară garantat în plată se ia în calcul valoarea cea mai mică a salariului minim brut pe țară, în vigoare în luna pentru care se acordă avantajele.
+
+Verificarea îndeplinirii condițiilor se efectuează pe baza documentelor justificative și constituie responsabilitatea angajatorului;
+
+d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
+
+e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
+
+f) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană;
+
+g) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele sunt acordate fără necesitatea de prezentare a documentelor justificative.
+
+(4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 
