@@ -30,15 +30,11 @@ h) pentru energie electrică: A = Q x K, A = cuantumul accizei; Q = cantitatea d
 
 (2^1) Persoana care eliberează pentru consum ori importă țigarete în România are obligația, înainte de a depune declarația prevăzută la alin. (2), de a declara sortimentele de țigarete în vederea atribuirii codului de produs utilizat pentru completarea declarației privind prețurile de vânzare cu amănuntul pe sortimente de țigarete.
 
-(3) Declarația se întocmește în 3 exemplare, care se înregistrează la autoritatea fiscală centrală - direcția cu atribuții în elaborarea legislației în domeniul accizelor. După înregistrare, un exemplar rămâne la această autoritate, exemplarul al doilea rămâne la persoana care a întocmit declarația, iar exemplarul al treilea se transmite autorității vamale teritoriale care aprobă notele de comandă pentru timbre.
+(3) Abrogat.
 
-Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 8 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 5, alineatul (3) se abrogă.
+(4) Abrogat.
 
-(4) Declarația cuprinde în mod expres data de la care se vor practica prețurile de vânzare cu amănuntul și se depune la autoritatea fiscală centrală cu minimum două zile lucrătoare înainte de data practicării acestor prețuri.
-
-(5) Cu maximum 7 zile și minimum 24 de ore înainte de data efectivă a intrării în vigoare, lista cuprinzând prețurile de vânzare cu amănuntul, cu numărul de înregistrare atribuit de autoritatea fiscală centrală - direcția cu atribuții în elaborarea legislației în domeniul accizelor, se publică, prin grija persoanei care eliberează pentru consum ori importă țigaretele în România, în două cotidiene de mare tiraj. Câte un exemplar din cele două cotidiene se depune la autoritatea fiscală centrală în ziua publicării.
-
-Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 8 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 5, alineatul (5) se abrogă.
+(5) Abrogat.
 
 (6) Ori de câte ori se intenționează modificări ale prețurilor de vânzare cu amănuntul, persoana care eliberează pentru consum ori importă țigarete în România are obligația să redeclare prețurile pentru toate sortimentele de țigarete, indiferent dacă modificarea intervine la unul sau la mai multe sortimente. Redeclararea se face potrivit alin. (2).
 
