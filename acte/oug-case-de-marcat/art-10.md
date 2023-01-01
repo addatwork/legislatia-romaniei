@@ -77,3 +77,5 @@ ff) nerespectarea de către utilizatorii aparatelor de marcat electronice fiscal
 hh) abrogată;
 
 ii) abrogată;
+
+jj) nerespectarea de către operatorii economici a prevederilor art. 2^3.
