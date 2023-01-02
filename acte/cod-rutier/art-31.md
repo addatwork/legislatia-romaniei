@@ -12,7 +12,7 @@ a) semnalele, indicațiile și dispozițiile polițistului rutier;
 
 b) semnalele speciale de avertizare, luminoase sau sonore ale autovehiculelor, prevăzute la art. 32 alin. (2) lit. a) și b);
 
-c) semnalizarea temporară care modifică regimul normal de desfășurare a circulației;
+c) semnalizarea temporară și/sau indicatoarele electronice, care modifică regimul normal de desfășurare a circulației;
 
 d) semnalele luminoase sau sonore;
 
