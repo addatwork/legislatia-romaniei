@@ -58,9 +58,11 @@ c) Funcții publice de conducere
 | 5 | Șef serviciu, comisar șef divizie secție, șef secție | S | 10002 | 10880 | 4,00 | 4,35 |
 | 6 | Șef birou, șef oficiu | S | 8247 | 9125 | 3,30 | 3,65 |
 
-NOTĂ: Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
+NOTĂ:
 
-Salariul de bază de la nr. crt. 6 se aplică și funcției de șef birou - personal contractual din cadrul aparatului de lucru al Parlamentului.
+1. Salariile de bază prevăzute la gradul I și gradul II cuprind sporul de vechime în muncă la nivel maxim.
+
+2. Salariul de bază de la nr. crt. 6 se aplică și funcției de șef birou - personal contractual din cadrul aparatului de lucru al Parlamentului, precum și funcției de consilier care exercită atribuții de coordonator pe perioadă determinată, stabilită prin hotărâre a Biroului permanent al Senatului sau al Camerei Deputaților, după caz.
 
 d) Funcții publice generale de execuție
 
