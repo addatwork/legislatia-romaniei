@@ -8,6 +8,8 @@ cale: ["Capitolul II", "Secțiunea a 5-a"]
 
 (1) Persoanele cu handicap grav beneficiază de gratuitatea transportului interurban, la alegere, cu orice tip de tren, în limita costului unui bilet de tren interregio IR cu regim de rezervare la clasa a II-a, cu autobuzele sau cu navele de transport fluvial, pentru 24 de călătorii pe an calendaristic.
 
+(1^2) Modalitatea de acordare a bonurilor prevăzute la alin. (9) și (10) se stabilește de către Autoritatea Națională pentru Protecția Drepturilor Persoanelor cu Dizabilități, prin ordin al președintelui.
+
 (2) Beneficiază de prevederile alin. (1) și următoarele persoane:
 
 a) însoțitorii persoanelor cu handicap grav, numai în prezența acestora;
@@ -28,8 +30,8 @@ b) asistenții personali ai persoanelor cu handicap grav.
 
 (8) Modalitatea de acordare a drepturilor prevăzute la alin. (1)-(6) se stabilește prin hotărâre a Guvernului.
 
-(9) Persoanele cu handicap pot opta, la cerere, pentru acordarea gratuității la transportul interurban sau pentru decontarea carburantului necesar deplasării cu autoturismul aflat în proprietatea acestora, familiei, asistentului personal, însoțitorului sau furnizorului de servicii sociale, corespunzător costurilor drepturilor prevăzute la alin. (1) sau (3), după caz, fără a depăși suma de 1.500 lei, anual, pentru persoanele cu handicap grav, respectiv 750 lei, anual, pentru persoanele cu handicap accentuat; în această situație nu sunt aplicabile prevederile alin. (2) și (4); modalitatea de decontare și indexarea limitelor se stabilesc prin hotărâre a Guvernului, la propunerea Ministerului Muncii și Protecției Sociale.
+(9) Persoanele cu handicap grav sau accentuat pot opta, la cerere, pentru acordarea gratuității la transportul interurban sau pentru acordarea de bonuri de carburant și/sau de bonuri valorice pentru alimentarea mijloacelor de transport electrice ori pentru decontarea carburantului necesar deplasării cu autoturismul aflat în proprietatea acestora, familiei, asistentului personal sau însoțitorului, fără a depăși suma de 1.500 lei, anual, pentru persoanele cu handicap grav, respectiv 750 lei, anual, pentru persoanele cu handicap accentuat; în această situație nu sunt aplicabile prevederile alin. (2) și (4); modalitatea de decontare se stabilește prin ordin al președintelui Autorității Naționale pentru Protecția Drepturilor Persoanelor cu Dizabilități, care se publică în Monitorul Oficial al României, Partea I, iar indexarea limitelor se stabilește prin hotărâre a Guvernului, la propunerea Ministerului Muncii și Solidarității Sociale.
 
-(10) De prevederile alin. (9) beneficiază și părintele, tutorele sau persoana care se ocupă de creșterea și îngrijirea copilului cu handicap grav sau accentuat în baza unei măsuri de protecție specială, stabilită în condițiile legii.
+(10) De prevederile alin. (9) beneficiază și părintele, tutorele, asistentul maternal sau persoana care se ocupă de creșterea și îngrijirea copilului cu handicap grav sau accentuat în baza unei măsuri de protecție specială, stabilită în condițiile legii.
 
 (11) Sumele aferente drepturilor prevăzute la alin. (9) și (10) se asigură din bugetul de stat prin bugetul Autorității Naționale pentru Drepturile Persoanelor cu Dizabilități, Copii și Adopții.

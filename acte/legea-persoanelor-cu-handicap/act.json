@@ -1,16 +1,23 @@
 {
   "cod": "legea-persoanelor-cu-handicap",
   "titlu": "Legea persoanelor cu handicap (Legea nr. 448/2006)",
-  "in_vigoare_din": "2022-08-18",
+  "in_vigoare_din": "2023-01-09",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1 din 3 ianuarie 2008",
-  "act_modificator": {
-    "titlu": "Legea nr. 140/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 500 din 20 mai 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255575"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/255202",
-  "articole": 116,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 16/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 20 din 6 ianuarie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263750"
+    },
+    {
+      "titlu": "Legea nr. 7/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 19 din 6 ianuarie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263734"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263468",
+  "articole": 121,
   "cuprins": [
     {
       "nivel": 0,

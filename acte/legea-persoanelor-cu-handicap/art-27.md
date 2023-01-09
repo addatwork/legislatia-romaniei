@@ -10,6 +10,8 @@ cale: ["Capitolul II", "Secțiunea a 7-a"]
 
 (1^1) Persoanele care au contractat un credit în condițiile prevăzute la alin. (1) și cărora, în urma reevaluării, li s-a schimbat încadrarea în gradul de handicap beneficiază în continuare de aceleași condiții de rambursare până la achitarea creditului.
 
+(1^2) Persoanele adulte cu dizabilitate gravă sau accentuată, reprezentanții legali ai acestora, precum și reprezentanții legali ai copiilor cu dizabilitate gravă sau accentuată beneficiază de credit a cărui dobândă se suportă din bugetul de stat, prin transferuri de la bugetul Autorității Naționale pentru Protecția Drepturilor Persoanelor cu Dizabilități la bugetele direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București, în baza unui contract privind angajamentul de plată a dobânzii pentru tehnologii asistive și de acces, cu condiția ca valoarea creditului să nu depășească 10.000 de euro, iar returnarea creditului să nu depășească 10 ani.
+
 (2) Beneficiază de prevederile alin. (1) și familia sau persoana care are în îngrijire cel puțin un copil cu handicap grav ori accentuat.
 
 (3) Metodologia de preluare de către direcțiile generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București a contractelor privind angajamentul de plată a dobânzii încheiate de Autoritatea Națională pentru Persoanele cu Dizabilități și de asigurare a transferurilor financiare se aprobă prin ordin al președintelui Autorității Naționale pentru Persoanele cu Dizabilități.

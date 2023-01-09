@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 45
 
-(1) Adultul cu handicap grav sau accentuat care nu dispune de spațiu de locuit, nu realizează venituri ori realizează venituri de până la nivelul salariului mediu pe economie poate beneficia de îngrijirea și protecția unui asistent personal profesionist.
+(1) Adultul cu handicap grav sau accentuat care nu realizează venituri ori realizează venituri de până la nivelul salariului mediu pe economie poate beneficia de îngrijirea și protecția unui asistent personal profesionist, în baza evaluării nevoilor individuale.
 
 (1^1) Îngrijirea și protecția persoanei adulte cu handicap grav sau accentuat se asigură de către asistentul personal profesionist, altul decât soțul, soția sau rudele în linie dreaptă.
 

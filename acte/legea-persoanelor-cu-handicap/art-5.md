@@ -24,7 +24,7 @@ cale: ["Capitolul I"]
 
 8. asistență vie - include asistența animală, ca de exemplu, câinele-ghid;
 
-9. atelier protejat - spațiul adaptat nevoilor persoanelor cu handicap, unde acestea desfășoară activități de formare, dezvoltare și perfecționare a abilităților; poate funcționa în locații din comunitate, în centre de zi, în centre rezidențiale și în unități de învățământ speciale;
+9. atelier protejat - program în cadrul căruia se pot desfășura forme de pregătire pentru muncă adaptate nevoilor persoanelor cu handicap, activități de instruire, dezvoltare personală sau perfecționare a abilităților; poate funcționa în locații din comunitate, în centre de zi sau în centre rezidențiale;
 
 10. bugetul personal complementar - stabilește limitele cheltuielilor personale din cursul unei luni, în funcție de gradul de handicap, pentru plata taxei de abonament radio/TV, a abonamentului telefonic cu impulsuri incluse și a taxei pentru abonamentul la curentul electric;
 
@@ -54,7 +54,7 @@ cale: ["Capitolul I"]
 
 23. manager de caz - membrul echipei pluridisciplinare care coordonează, monitorizează și evaluează îndeplinirea planului individual de servicii, precum și măsurile luate în legătură cu adultul cu handicap;
 
-23^1. măsuri de protecție - măsuri stabilite de comisia de evaluare a persoanelor adulte cu handicap, cuprinse în programul individual de reabilitare și integrare socială, de tip: asistent personal, asistent personal profesionist, servicii sociale la domiciliu sau centre de zi sau rezidențiale.
+23^1. măsuri de protecție - măsuri stabilite de comisia de evaluare a persoanelor adulte cu handicap, cuprinse în programul individual de reabilitare și integrare socială, referitoare la servicii sociale de tip asistent personal, asistent personal profesionist, servicii de îngrijire la domiciliu, echipă mobilă, servicii de asistență și suport, servicii de recuperare neuromotorie de tip ambulatoriu, centre de zi și/sau centre rezidențiale;
 
 24. plan individual de servicii - documentul care fixează obiective pe termen scurt, mediu și lung, precizând modalitățile de intervenție și sprijin pentru adulții cu handicap, prin care se realizează activitățile și serviciile precizate în programul individual de reabilitare și integrare socială;
 
