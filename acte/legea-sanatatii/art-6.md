@@ -84,7 +84,7 @@ h) servicii de sănătate publică specifice:
 
 5. servicii de screening pentru depistarea precoce a bolilor;
 
-6. servicii prenatale și postnatale;
+6. servicii prenatale și postnatale, precum și servicii de consiliere psihologică, postnatală;
 
 7. servicii de consiliere în domeniul sănătății publice;
 
