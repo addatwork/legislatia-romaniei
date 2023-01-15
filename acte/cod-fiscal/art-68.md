@@ -104,6 +104,8 @@ p) cotizații plătite la asociațiile profesionale în limita a 4.000 euro anua
 
 q) cheltuielile reprezentând contribuțiile profesionale obligatorii datorate, potrivit legii, organizațiilor profesionale din care fac parte contribuabilii, în limita a 5% din venitul brut realizat.
 
+r) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
+
 (6) Baza de calcul se determină ca diferență între venitul brut și cheltuielile deductibile, altele decât cheltuielile de sponsorizare, mecenat, pentru acordarea de burse private, cheltuielile de protocol.
 
 (7) Nu sunt cheltuieli deductibile:
