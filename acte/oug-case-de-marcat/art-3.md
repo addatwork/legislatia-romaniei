@@ -28,7 +28,7 @@ e) blocarea automată a funcționării aparatului când sunt inactive oricare di
 
 f) asigurarea continuității funcționării și înregistrării datelor, coerenței structurii de date și a documentelor emise, precum și asigurarea procedurilor de recuperare din stări de eroare generate de manipulări greșite sau de erori de sistem, pentru aparatele de marcat electronice fiscale definite la alin. (1) și (2).
 
-(4) Memoria fiscală este un dispozitiv unic inscriptibil din modulul fiscal, care trebuie să permită obligatoriu acumulări progresive ale datelor, fără ca acestea să poată fi modificate sau șterse, precum și conservarea în timp a acestora pe o perioadă de 10 ani de la data înlocuirii acesteia.
+(4) Memoria fiscală este un dispozitiv unic inscriptibil din modulul fiscal, care trebuie să permită obligatoriu acumulări progresive ale datelor, fără ca acestea să poată fi modificate sau șterse, precum și conservarea în timp a acestora pe o perioadă de 5 ani.
 
 (5) În memoria fiscală a aparatelor de marcat electronice fiscale se vor stoca următoarele date: denumirea și codul de identificare fiscală a emitentului, adresa de la locul de instalare a aparatului, logotipul și seria fiscală ale aparatului, precum și datele prevăzute la alin. (3) lit. d). În cazul aparatelor de marcat electronice fiscale definite la alin. (2) memoria fiscală mai conține identificatorul jurnalului electronic, precum și datele provenite din securizarea jurnalului electronic.
 
