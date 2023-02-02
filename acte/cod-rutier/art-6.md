@@ -92,7 +92,7 @@ cale: ["Capitolul I"]
 
 33. trotuar - spațiul longitudinal situat în partea laterală a drumului, separat în mod vizibil de partea carosabilă prin diferență sau fără diferență de nivel, destinat circulației pietonilor;
 
-34. deținător mandatat - persoana fizică sau juridică care folosește un vehicul în baza unui contract de leasing sau contract de închiriere;
+34. deținător mandatat - persoană fizică sau juridică care folosește un vehicul în baza unui contract de leasing;
 
 35. vehicul - sistemul mecanic care se deplasează pe drum, cu sau fără mijloace de autopropulsare, utilizat în mod curent pentru transportul de persoane și/sau bunuri ori pentru efectuarea de servicii sau lucrări;
 

@@ -6,13 +6,13 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 17
 
-(1) Radierea din evidența a vehiculelor se face de către autoritatea care a efectuat înmatricularea sau înregistrarea doar în cazul scoaterii definitive din circulație a acestora, la cererea proprietarului, în următoarele cazuri:
+(1) Radierea din evidență a vehiculelor se face de către autoritatea care a efectuat înmatricularea sau înregistrarea, la cererea proprietarului, numai în următoarele cazuri:
 
-a) proprietarul dorește retragerea definitivă din circulație a vehiculului și face dovada depozitării acestuia într-un spațiu adecvat, deținut în condițiile legii;
+a) proprietarul dorește retragerea din circulație a vehiculului și face dovada depozitării acestuia într-un spațiu adecvat, deținut în condițiile legii;
 
-b) proprietarul face dovada dezmembrării, casării sau predării vehiculului la unități specializate în vederea dezmembrării;
+b) proprietarul face dovada dezmembrării, casării sau predării vehiculului la unități specializate în vederea dezmembrării, situație în care radierea este definitivă;
 
-c) la scoaterea definitivă din România a vehiculului respectiv;
+c) la scoaterea din România a unui vehicul, în vederea înmatriculării în alt stat;
 
 d) în cazul furtului vehiculului.
 
@@ -27,5 +27,9 @@ d) în cazul furtului vehiculului.
 a) în cazul notificării primite de la autorități competente sau operatori economici autorizați să emită certificatul de distrugere, care atestă faptul că vehiculul a fost definitiv scos din uz;
 
 b) în cazul notificării primite de la autorități competente, care atestă faptul că vehiculul a fost înmatriculat permanent în alt stat.
+
+c) la notificarea Ministerului Afacerilor Externe, în cazul autovehiculelor și remorcilor aparținând misiunilor diplomatice, oficiilor consulare și membrilor acestora, precum și altor organizații și persoane străine cu statut diplomatic sau consular;
+
+d) în baza unei hotărâri judecătorești rămase definitive.
 
 (6) În termen de 30 de zile de la data radierii vehiculului în condițiile prevăzute la alin. (5), autoritatea competentă îl informează pe titularul certificatului de înmatriculare cu privire la efectuarea acestei operațiuni.

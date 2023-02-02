@@ -12,7 +12,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (2) Abrogat.
 
-(3) Pentru vehiculele prevăzute la art. 13 alin. (2) și art. 14 alin. (1), autoritatea care le înregistrează eliberează proprietarilor acestora certificate și plăcuțe cu numere de înregistrare, conform categoriei din care fac parte vehiculele respective.
+(3) Pentru vehiculele prevăzute la art. 13 alin. (3) și art. 14, autoritatea care le înregistrează eliberează proprietarilor acestora certificate și plăcuțe cu numere de înregistrare, conform categoriei sau subcategoriei din care fac parte vehiculele respective.
 
 (4) Forma, dimensiunile și conținutul certificatului de înmatriculare și ale certificatului de înregistrare se stabilesc prin ordin al ministrului afacerilor interne, care se publică în Monitorul Oficial al României, Partea I.
 

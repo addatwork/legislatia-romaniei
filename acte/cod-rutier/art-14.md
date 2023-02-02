@@ -6,6 +6,4 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 14
 
-(1) Tramvaiele, troleibuzele, mopedele, tractoarele agricole sau forestiere, altele decât cele prevăzute la art. 13 alin. (2), inclusiv remorcile destinate a fi tractate de acestea, vehiculele lente, precum și vehiculele cu tracțiune animală se înregistrează la nivelul primarilor comunelor, ai orașelor, ai municipiilor și ai sectoarelor municipiului București, care, prin compartimentele de specialitate, țin și evidența acestora.
-
-(2) Abrogat.
+Tramvaiele, troleibuzele, mopedele, tractoarele agricole sau forestiere, altele decât cele prevăzute la art. 13 alin. (3), inclusiv remorcile destinate a fi tractate de acestea, vehiculele lente, precum și vehiculele cu tracțiune animală se înregistrează la nivelul primarilor comunelor, ai orașelor, ai municipiilor și ai sectoarelor municipiului București, care, prin compartimentele de specialitate, țin și evidența acestora.

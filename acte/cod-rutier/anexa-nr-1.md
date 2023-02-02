@@ -20,7 +20,7 @@ c) categoria A2: motociclete cu puterea maximă de 35 kW, cu un raport putere/gr
 
 d) categoria A: motociclete cu sau fără ataș și tricicluri cu motor cu puterea de peste 15 kW;
 
-e) categoria B1: cvadricicluri a căror masă proprie nu depășește 400 kg (550 kg pentru vehiculele destinate transportului de mărfuri), neincluzând masa bateriilor în cazul vehiculelor electrice și care sunt echipate cu motor cu ardere internă a cărui putere netă maximă nu depășește 15 kW sau cu motor electric a cărui putere nominală continuă maximă nu depășește 15 kW;
+e) categoria B1: cvadricicluri a căror masă în ordine de mers nu depășește 450 kg (600 kg pentru vehiculele destinate transportului de mărfuri) și care sunt echipate cu motor cu ardere internă a cărui putere netă continuă maximă nu depășește 15 kW sau cu motor electric a cărui putere nominală nu depășește 15 kW;
 
 f) categoria B:
 
