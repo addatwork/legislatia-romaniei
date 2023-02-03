@@ -32,6 +32,10 @@ k) finanțează, în limita bugetului alocat cu această destinație, activită�
 
 l) elaborează normele de organizare și funcționare a unităților care asigură asistența de sănătate publică, cu luarea în considerare și a prevederilor art. 7 lit. m), autorizează și controlează activitatea instituțiilor de sănătate publică și asigură funcționarea unităților din subordine.
 
+m) aprobă, prin ordin al ministrului, Regulamentul de organizare și funcționare a unităților de dializă.
+
+n) organizează, coordonează, implementează și monitorizează derularea de proiecte-pilot în colaborare cu autoritățile publice centrale sau locale, instituțiile și unitățile sanitare care asigură asistența de sănătate publică, precum și cu alți parteneri, inclusiv organizații neguvernamentale, în vederea eficientizării și creșterii calității serviciilor furnizate în domeniul sănătății publice în condițiile aprobate prin hotărâre a Guvernului.
+
 (1^1) Din bugetul Ministerului Sănătății nu se suportă contravaloarea medicamentelor, cu excepția:
 
 a) medicamentelor prevăzute la art. 20 alin. (2) și (3), art. 41, 42, 42^1, art. 100 alin. (5), (5^1), (7) și (8), art. 248 alin. (1) lit. n), art. 248 alin. (5) din prezenta lege;
