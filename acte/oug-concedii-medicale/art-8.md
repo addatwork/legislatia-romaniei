@@ -28,6 +28,8 @@ d) a beneficiat de indemnizație lunară pe perioada concediului de acomodare, p
 
 d^1) persoanele asigurate au realizat, în temeiul legislației interne a unui stat membru al Uniunii Europene, al Spațiului Economic European sau a Confederației Elvețiene pentru care sunt incidente prevederile legislației europene aplicabile în domeniul securității sociale, stagii de asigurare atestate prin intermediul formularului european privind totalizarea perioadelor de asigurare, eliberat de instituția competentă la care acestea au fost asigurate anterior;
 
+d^2) persoanele asigurate au realizat, în temeiul legislației unui stat cu care România a încheiat acorduri, înțelegeri, convenții sau protocoale internaționale cu prevederi în domeniul sănătății, stagii de asigurare atestate prin intermediul formularului privind totalizarea perioadelor de asigurare, eliberat de instituția competentă la care acestea au fost asigurate anterior.
+
 e) Eliminată.
 
 (3) Perioadele prevăzute la alin. (2) se asimilează stagiului de asigurare numai dacă în aceste perioade asiguratul nu a realizat stagii de asigurare în înțelesul prevederilor prezentei ordonanțe de urgență.

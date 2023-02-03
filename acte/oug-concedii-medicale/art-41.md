@@ -15,3 +15,5 @@ b) beneficiarul nu mai îndeplinește condițiile legale pentru acordarea indemn
 c) beneficiarul și-a stabilit domiciliul pe teritoriul altui stat cu care România nu are încheiată convenție de asigurări sociale;
 
 d) beneficiarul și-a stabilit domiciliul pe teritoriul unui stat cu care România a încheiat convenție de asigurări sociale, dacă în cadrul acesteia se prevede că indemnizațiile se plătesc de către celălalt stat.
+
+e) pacientul cu afecțiuni oncologice a decedat, beneficiarul fiind în acest caz asiguratul care îl îngrijește.
