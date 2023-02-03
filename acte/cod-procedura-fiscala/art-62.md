@@ -14,7 +14,7 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 2-a"]
 
 (4) Prin ordin al președintelui A.N.A.F. se aprobă formularul utilizat de instituțiile financiare raportoare în vederea îndeplinirii obligației prevăzute la alin. (1), respectiv a obligației prevăzute la art. 291 alin. (4).
 
-(5) Prin ordin al președintelui A.N.A.F. se elaborează proceduri administrative pentru verificarea respectării de către instituțiile financiare raportoare a procedurilor de raportare și de diligență fiscală prevăzute în anexele nr. 1 și 2 și a procedurilor de conformare prevăzute în anexa I la Acordul FATCA, precum și proceduri administrative pentru a monitoriza instituțiile financiare raportoare în cazul în care sunt raportate conturi nedocumentate.
+(5) În vederea verificării respectării de către instituțiile financiare raportoare a procedurilor de raportare și de diligență fiscală prevăzute în anexele nr. 1 și 2 și a procedurilor de conformare prevăzute în anexa nr. 1 la Acordul FATCA, precum și pentru a monitoriza instituțiile financiare raportoare în cazul în care sunt raportate conturi nedocumentate, Agenția Națională de Administrare Fiscală poate efectua verificări și controale în acest sens. Procedurile administrative și de punere în aplicare a prezentului alineat se aprobă prin ordin al președintelui A.N.A.F.
 
 (6) Prin ordin al președintelui A.N.A.F. se elaborează proceduri administrative pentru a se asigura că instituțiile financiare nonraportoare și, respectiv, conturile excluse, astfel cum sunt definite în anexele nr. 1 și 2, precum și în Acordul FATCA, prezintă, în continuare, un risc scăzut de a fi utilizate pentru evaziune fiscală.
 
@@ -28,7 +28,7 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 2-a"]
 
 (11) Instituțiile financiare raportoare au obligația de a păstra în format electronic și/sau letric toate înregistrările obținute prin aplicarea procedurilor de diligență fiscală și de raportare, a procedurilor speciale de diligență fiscală, a procedurilor suplimentare de raportare și de diligență fiscală pentru schimburile de informații referitoare la conturile financiare prevăzute în anexele nr. 1 și 2, precum și a oricăror probe pe care s-au bazat în vederea conformării cu prevederile stabilite în anexele nr. 1 și 2 pentru o perioadă de 10 ani de la împlinirea termenului prevăzut la alin. (7). Dispozițiile prezentului alineat se aplică în mod corespunzător și în cazul înregistrărilor obținute în temeiul Acordului FATCA.
 
-(12) Instituțiile financiare raportoare care intră sub incidența prezentului articol, art. 291 alin. (4) și a Acordului FATCA, furnizează la cererea A.N.A.F., în cadrul termenului de păstrare, prevăzut la alin. (11), informații și documente referitoare la:
+(12) Instituțiile financiare raportoare care intră sub incidența prezentului articol, art. 291 alin. (4) și a Acordului FATCA furnizează în termen de 45 de zile de la cererea A.N.A.F., în cadrul termenului de păstrare, prevăzut la alin. (11), informații și documente referitoare la:
 
 a) măsurile pe care s-au bazat pentru aplicarea procedurilor de diligență fiscală și de raportare, a procedurilor speciale de diligență fiscală, precum și a procedurilor suplimentare de raportare și de diligență fiscală pentru schimburile de informații referitoare la conturile financiare prevăzute în anexele nr. 1 și 2, precum și pentru conformarea cu normele prevăzute de Acordul FATCA;
 
