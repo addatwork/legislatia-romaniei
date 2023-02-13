@@ -1,16 +1,16 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2023-02-11",
+  "in_vigoare_din": "2023-02-13",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 650/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1262 din 28 decembrie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263219"
+    "titlu": "Ordonanța Guvernului nr. 4/2022",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 92 din 28 ianuarie 2022",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/251231"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263547",
-  "articole": 573,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/264969",
+  "articole": 599,
   "anexe": 6,
   "cuprins": [
     {
@@ -571,17 +571,42 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 15-a",
-      "denumire": "Restituiri de accize"
+      "denumire": "Restituirea și remiterea"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 16-a",
-      "denumire": "Deplasarea și primirea produselor accizabile aflate în regim suspensiv de accize"
+      "denumire": "Deplasarea produselor accizabile în regim suspensiv de accize"
     },
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 17-a",
-      "denumire": "Deplasarea intracomunitară și impozitarea produselor accizabile după eliberarea pentru consum"
+      "denumire": "Deplasarea și impozitarea produselor accizabile după eliberarea pentru consum"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea 1",
+      "denumire": "Achiziții realizate de persoane fizice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea a 2-a",
+      "denumire": "Procedura care trebuie urmată în cazul deplasărilor de produse accizabile care au fost eliberate pentru consum pe teritoriul unui stat membru și care sunt deplasate către teritoriul altui stat membru pentru a fi livrate acolo în scopuri comerciale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea a 3-a",
+      "denumire": "Vânzarea la distanță"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea a 4-a",
+      "denumire": "Distrugeri și pierderi"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Subsecțiunea a 5-a",
+      "denumire": "Nereguli apărute pe parcursul deplasării produselor accizabile"
     },
     {
       "nivel": 2,

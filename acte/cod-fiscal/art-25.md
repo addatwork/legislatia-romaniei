@@ -120,8 +120,6 @@ i) cheltuielile de sponsorizare și/sau mecenat, cheltuielile privind bursele pr
 
 În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit alin. (4^1).
 
-Sumele care nu sunt scăzute din impozitul pe profit, potrivit prevederilor prezentei litere, se reportează în următorii 7 ani consecutivi. Recuperarea acestor sume se va efectua în ordinea înregistrării acestora, în aceleași condiții, la fiecare termen de plată a impozitului pe profit.
-
 i^1) cheltuielile privind funcționarea unităților de educație timpurie aflate în administrarea contribuabilului sau sumele achitate de contribuabil pentru plasarea copiilor angajaților în unități de educație timpurie aflate în unități care oferă servicii de educație timpurie, conform legislației în vigoare;
 
 i^2) contribuabilii care efectuează cheltuieli cu educația timpurie scad din impozitul pe profit datorat cheltuielile cu educația timpurie conform lit. i^1), dar nu mai mult de 1.500 lei/lună pentru fiecare copil. În cazul în care suma depășește impozitul pe profit datorat, diferența va fi scăzută, în ordine, din impozitul pe salarii reținut de contribuabil pentru angajați, din taxa pe valoarea adăugată datorată sau din accizele datorate;
