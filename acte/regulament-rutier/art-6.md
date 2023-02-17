@@ -12,7 +12,7 @@ cale: ["Capitolul I"]
 
 (3) Pe drumurile din afara localităților administratorul drumului public este obligat să amenajeze alveole pentru stațiile mijloacelor de transport public de persoane.
 
-(4) Administratorul drumului public este obligat să delimiteze stațiile mijloacelor de transport public de persoane care nu sunt prevăzute cu alveole, prin aplicarea marcajului "Stație autobuz, troleibuz".
+(4) Administratorul drumului public este obligat să delimiteze stațiile mijloacelor de transport public de persoane care nu sunt prevăzute cu alveole/refugii, prin aplicarea marcajului «Stație autobuz, troleibuz, tramvai
 
 (5) Pe sectoarele de drum cu risc sporit de accidente, de pe drumurile cu o lățime mai mare de 7 m, administratorul drumului public este obligat să amenajeze în zona de separare a sensurilor de circulație, pe trecerile pentru pietoni, refugii pentru aceștia, semnalizate corespunzător.
 

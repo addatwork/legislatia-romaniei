@@ -1,16 +1,16 @@
 {
   "cod": "regulament-rutier",
   "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
-  "in_vigoare_din": "2021-10-06",
+  "in_vigoare_din": "2023-02-17",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 1.075/2021",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 954 din 6 octombrie 2021",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/247203"
+    "titlu": "Hotărârea Guvernului nr. 130/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 136 din 17 februarie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/265153"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/246914",
-  "articole": 233,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/264861",
+  "articole": 234,
   "anexe": 6,
   "cuprins": [
     {
@@ -271,7 +271,7 @@
     {
       "nivel": 2,
       "eticheta": "§3",
-      "denumire": "Anularea permisului de conducere"
+      "denumire": "Anularea permisului de conducere eliberat de autoritatea română sau interdicția de a conduce autovehicule pe teritoriul României pentru titularii permiselor de conducere eliberate de o autoritate străină"
     },
     {
       "nivel": 2,

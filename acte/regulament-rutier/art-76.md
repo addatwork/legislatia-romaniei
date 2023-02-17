@@ -34,7 +34,7 @@ d) diverse, care pot fi:
 
 3. pentru interzicerea staționării;
 
-4. pentru stații de autobuze, troleibuze, taximetre;
+4. pentru stații de autobuze, troleibuze, taximetre, precum și pentru stațiile de tramvaie care nu sunt prevăzute cu refugiu pentru pietoni;
 
 5. pentru locuri de parcare;
 
