@@ -34,9 +34,9 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (9) Examenul pentru obținerea permisului de conducere constă în susținerea unei probe teoretice de verificare a cunoștințelor și a unei probe practice de verificare a aptitudinilor și comportamentului, corespunzător categoriei de permis solicitat. Proba practică pentru categoria AM constă numai în verificarea aptitudinilor în poligoane special amenajate. Condițiile de obținere a permisului de conducere se stabilesc prin regulament.
 
-(9^1) Pentru asigurarea și verificarea legalității examenului de obținere a permisului de conducere, modul de desfășurare a probei teoretice se înregistrează video, iar în cazul probei practice atât video, cât și audio, cu sisteme tehnice de monitorizare. Pentru proba practică, sistemele tehnice de monitorizare se instalează pe autovehiculele folosite la susținerea probei practice.
+(9^1) Pentru asigurarea și verificarea legalității examenului de obținere a permisului de conducere, modul de desfășurare a probei teoretice se înregistrează video, iar în cazul probei practice atât video, cât și audio, cu sisteme tehnice de monitorizare. Pentru proba practică, sistemele tehnice de monitorizare se instalează pe autovehiculele folosite la susținerea probei practice, iar în cazul categoriilor A1, A2 și A, acestea se instalează pe autovehiculul în care se află examinatorul.
 
-(9^2) Prin excepție de la prevederile alin. (9^1), nu se înregistrează audio sau video proba practică susținută pentru categoriile AM, A1, A2 și A.
+(9^2) Prin excepție de la prevederile alin. (9^1), nu se înregistrează audio sau video proba practică susținută în poligon pentru categoriile AM, A1, A2 și A.
 
 (9^3) Sistemele tehnice de monitorizare prevăzute la alin. (1) se asigură de către serviciul public comunitar regim permise de conducere și înmatriculare a vehiculelor care organizează examenul de obținere a permisului de conducere.
 
