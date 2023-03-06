@@ -20,7 +20,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 15-a"]
 
 (7) În aplicarea art. 400 alin. (3) din Codul fiscal, în vederea restituirii accizelor plătite la bugetul de stat, operatorul economic depune o cerere la autoritatea fiscală teritorială unde este înregistrat ca plătitor de impozite și taxe, însoțită de următoarele documente:
 
-a) copiile exemplarelor 1 și 3 de pe documentul de însoțire prevăzut la art. 416 alin. (1) lit. d) din Codul fiscal;
+a) copia documentului administrativ simplificat electronic prevăzut la art. 416 din Codul fiscal;
 
 b) documentele care atestă proveniența produselor, precum și documentul care atestă plata accizelor la bugetul de stat pentru produsele respective, în copie;
 

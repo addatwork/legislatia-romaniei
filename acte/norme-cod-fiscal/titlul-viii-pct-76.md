@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 # Punctul 76 din titlul VIII
 
-(1) În cazul importului de produse accizabile dintr-o țară terță, regimul de scutire de accize prevăzut la art. 395 alin. (1) din Codul fiscal se acordă direct în baza certificatului de scutire prevăzut în anexa II din Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare.
+(1) În cazul importului de produse accizabile dintr-o țară terță, regimul de scutire de accize prevăzut la art. 395 alin. (1) din Codul fiscal se acordă direct în baza certificatului de scutire prevăzut în anexa II la Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, sau în anexa la Regulamentul de punere în aplicare (UE) 2022/1.637, după caz.
 
 (2) Certificatul de scutire se întocmește de beneficiar în două exemplare vizate de autoritatea vamală teritorială care deservește beneficiarul, pentru fiecare operațiune în parte.
 
@@ -14,7 +14,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 (4) După încheierea deplasării, beneficiarul păstrează documentele prevăzute la alin. (3). În cazul transportului produselor accizabile de la biroul vamal de intrare în România până la beneficiar, cel de-al doilea exemplar al certificatului de scutire se păstrează de biroul vamal de intrare în România.
 
-(5) În baza certificatului de scutire prevăzut în anexa II din Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, scutirea de la plata accizelor se acordă direct și în cazul în care beneficiarii scutirii achiziționează produsele accizabile de la un importator care a pus în liberă circulație respectivele produse, cu plata accizelor.
+(5) În baza certificatului de scutire prevăzut în anexa II la Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, sau în anexa la Regulamentul de punere în aplicare (UE) 2022/1.637, după caz, scutirea de la plata accizelor se acordă direct și în cazul în care beneficiarii scutirii achiziționează produsele accizabile de la un importator care a pus în liberă circulație respectivele produse, cu plata accizelor.
 
 (6) În situația de la alin. (5), un exemplar al certificatului de scutire însoțește transportul produselor accizabile de la importator către beneficiar și se păstrează de către acesta, iar al doilea exemplar se păstrează de către importator.
 

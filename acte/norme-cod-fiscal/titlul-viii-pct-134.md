@@ -8,7 +8,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 16-a"]
 
 (1) În aplicarea art. 412 din Codul fiscal, în cazul pierderilor intervenite pe parcursul transportului intracomunitar al produselor accizabile în regim suspensiv de accize, la sosirea produselor în România, pe baza documentelor justificative prezentate de persoana care a efectuat recepția produselor accizabile, autoritatea vamală teritorială stabilește natura pierderilor și regimul de admitere a acestora.
 
-(2) În aplicarea art. 412 alin. (8) din Codul fiscal, prin neregulă se înțelege pierderile sau distrugerile care intervin în cursul unei deplasări a produselor accizabile în regim suspensiv de accize, diferite de cele prevăzute la pct. 2 alin. (1) lit. a) și b), care au drept consecință încheierea cu lipsuri sau neîncheierea deplasării în regim suspensiv de la plata accizelor conform art. 401 alin. (7) din Codul fiscal.
+(2) În aplicarea art. 412 alin. (8) din Codul fiscal, prin neregulă se înțelege pierderile sau distrugerile care intervin în cursul unei deplasări a produselor accizabile în regim suspensiv de accize, diferite de cele prevăzute la pct. 2 alin. (1) lit. a) și b), care au drept consecință încheierea cu lipsuri sau neîncheierea deplasării în regim suspensiv de la plata accizelor conform art. 401 alin. (8) din Codul fiscal.
 
 (3) Pentru pierderile, altele decât cele admise de autoritatea vamală teritorială ca neimpozabile în România potrivit pct. 2 alin. (1) lit. a) și b), se datorează accize calculate pe baza nivelurilor accizelor în vigoare la momentul constatării acestora, cu respectarea prevederilor pct. 2 alin. (5) și (6).
 

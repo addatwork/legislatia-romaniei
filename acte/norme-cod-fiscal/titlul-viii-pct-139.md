@@ -44,7 +44,7 @@ b) contractul de reprezentare încheiat cu vânzătorul.
 
 (17) Modelul situației centralizatoare prevăzute la alin. (16) este prevăzut în anexa nr. 19.
 
-(18) Reprezintă o vânzare la distanță din România în alt stat membru livrarea de produsele accizabile deja eliberate pentru consum în România destinate vânzării unei persoane din alt stat membru care nu este antrepozitar autorizat sau destinatar înregistrat și nu desfășoară o activitate economică independentă. Vânzătorul din România sau reprezentantul său fiscal stabilit în acel alt stat membru trebuie să respecte legislația din statul membru respectiv.
+(18) Reprezintă o vânzare la distanță din România în alt stat membru al Uniunii Europene livrarea de produse accizabile deja eliberate pentru consum în România destinate vânzării unei persoane din alt stat membru al Uniunii Europene care nu este antrepozitar autorizat, destinatar înregistrat sau destinatar certificat și nu desfășoară o activitate economică independentă. Vânzătorul din România sau reprezentantul său fiscal stabilit în acel alt stat membru trebuie să respecte legislația din statul membru respectiv.
 
 (19) Persoanele menționate la alin. (16) trebuie să țină o evidență strictă a tuturor livrărilor de produse în cazul vânzării la distanță din România în alt stat membru, în care trebuie să înregistreze pentru fiecare livrare:
 

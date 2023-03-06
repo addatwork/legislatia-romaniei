@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 # Punctul 74 din titlul VIII
 
-(1) Scutirile de la plata accizelor prevăzute la art. 395 alin. (1) din Codul fiscal se acordă direct pe baza certificatului de scutire, al cărui model este prevăzut în anexa II din Regulamentul de punere în aplicare (UE) nr. 282/2011 al Consiliului din 15 martie 2011 de stabilire a măsurilor de punere în aplicare a Directivei 2006/112/CE privind sistemul comun al taxei pe valoarea adăugată (reformare), cu modificările și completările ulterioare, dacă beneficiarul achiziționează produsele accizabile de la un antrepozit fiscal sau de la un expeditor înregistrat, denumiți în continuare furnizori, cu excepția situațiilor prevăzute la pct. 75-77.
+(1) Scutirile de la plata accizelor prevăzute la art. 395 alin. (1) din Codul fiscal se acordă direct pe baza certificatului de scutire, al cărui model este prevăzut în anexa II la Regulamentul de punere în aplicare (UE) nr. 282/2011 al Consiliului din 15 martie 2011 de stabilire a măsurilor de punere în aplicare a Directivei 2006/112/CE privind sistemul comun al taxei pe valoarea adăugată (reformare), cu modificările și completările ulterioare, sau pe baza certificatului de scutire, al cărui model este prevăzut în anexa la Regulamentul de punere în aplicare (UE) 2022/1.637 al Comisiei din 5 iulie 2022 de stabilire a normelor de aplicare a Directivei (UE) 2020/262 a Consiliului în ceea ce privește utilizarea documentelor în contextul deplasării produselor accizabile în regim suspensiv de accize și al deplasării produselor accizabile după eliberarea pentru consum, precum și a formularului care trebuie utilizat pentru certificatul de scutire, după caz, dacă beneficiarul achiziționează produsele accizabile de la un antrepozit fiscal sau de la un expeditor înregistrat, denumiți în continuare furnizori, cu excepția situațiilor prevăzute la pct. 75-77.
 
 (2) Beneficiază de scutire și contractanții forțelor armate aparținând oricărui stat parte la Tratatul Atlanticului de Nord, așa cum sunt definiți în Acordul dintre părțile la Tratatul Atlanticului de Nord cu privire la statutul forțelor lor, încheiat la Londra la 19 iunie 1951, precum și Ministerul Apărării Naționale și structurile cu personalitate juridică aflate în subordinea acestuia când achiziționează produse accizabile pentru sau în numele forțelor NATO.
 
@@ -26,11 +26,13 @@ b) exemplarul al doilea însoțește transportul de la furnizor la beneficiar ș
 
 (8) După stabilirea cantităților de produse accizabile, Ministerul Afacerilor Externe, Ministerul Apărării Naționale sau structurile cu personalitate juridică aflate în subordinea acestuia, după caz, va/vor transmite autorității vamale teritoriale care deservește beneficiarul o situație centralizatoare cuprinzând cantitățile stabilite pentru fiecare beneficiar. Autoritatea vamală teritorială certifică, pe baza situației centralizatoare, certificatele de scutire pentru fiecare solicitant.
 
-(9) Modelul certificatului de scutire prevăzut în anexa II din Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, se utilizează și în cazul achizițiilor de produse accizabile în regim de scutire de la plata accizelor de pe teritoriul României.
+(9) Modelul certificatului de scutire prevăzut în anexa II la Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, sau în anexa la Regulamentul de punere în aplicare (UE) 2022/1.637, după caz, se utilizează și în cazul achizițiilor de produse accizabile în regim de scutire de la plata accizelor de pe teritoriul României.
 
-(10) În cazul situațiilor în care operațiunile sunt scutite de TVA și se utilizează certificatul de scutire de TVA, acesta asigură și aplicarea scutirii de la plata accizelor.
+(10) În cazul situațiilor în care operațiunile sunt scutite de TVA și se utilizează certificatul de scutire de TVA și/sau accize prevăzut în anexa II la Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, acesta asigură și aplicarea scutirii de la plata accizelor.
 
-(11) În situațiile prevăzute la alin. (9) și (10), certificatul de scutire reprezintă actul doveditor privind scutirea de la plata accizelor pentru antrepozitarul autorizat sau expeditorul înregistrat.
+(10^1) Certificatul de scutire prevăzut în anexa la Regulamentul de punere în aplicare (UE) 2022/1.637 se utilizează în cazul în care nu se utilizează certificatul de scutire de TVA.
+
+(11) În situațiile prevăzute la alin. (9), (10) și (10^1), certificatul de scutire reprezintă actul doveditor privind scutirea de la plata accizelor pentru antrepozitarul autorizat sau expeditorul înregistrat.
 
 (12) Antrepozitarul autorizat expeditor sau expeditorul înregistrat are obligația de a înregistra în evidențele sale certificatele de scutire, aferente fiecărei operațiuni în parte.
 

@@ -48,7 +48,7 @@ c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitate
 
 (11^1) În sensul alin. (11), prin 2 ani, 3 ani, respectiv 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor, se înțelege ultimele 24 de luni, 36 de luni, respectiv 48 de luni consecutive, după caz, anterioare momentului depunerii cererii de reducere a garanției.
 
-(12) Garanția se constituie sub formă de depozit în numerar și/sau de garanții personale, cu respectarea prevederilor pct. 8.
+(12) Garanția se constituie sub forma prevăzută la art. 348 alin. (1) din Codul fiscal, cu respectarea prevederilor pct. 8.
 
 (13) Garanția poate fi deblocată, total sau parțial, la solicitarea operatorului economic, cu viza autorității fiscale teritoriale, pe măsură ce operatorul economic face dovada utilizării produselor energetice în scopul pentru care acestea au fost achiziționate.
 

@@ -32,4 +32,4 @@ b) în baza declarației pe propria răspundere întocmită potrivit modelului p
 
 Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul produsului în stare vărsată, potrivit pct. 12 alin. (1).
 
-(9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul de însoțire prevăzut la art. 416 din Codul fiscal.
+(9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul administrativ simplificat electronic prevăzut la art. 416 din Codul fiscal.

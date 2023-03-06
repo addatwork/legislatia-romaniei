@@ -10,6 +10,6 @@ Contravaloarea marcajelor se asigură de la bugetul de stat, din valoarea accize
 
 a) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 5 alin. (1), antrepozitarii autorizați deduc lunar numai contravaloarea marcajelor aferente cantităților de produse efectiv eliberate pentru consum. Contravaloarea marcajelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA;
 
-b) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 5 alin. (1), destinatarii înregistrați deduc numai contravaloarea marcajelor aferente cantităților de produse efectiv marcate. Contravaloarea marcajelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA;
+b) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 5 alin. (1), destinatarii înregistrați și destinatarii certificați deduc numai contravaloarea marcajelor aferente cantităților de produse efectiv marcate. Contravaloarea marcajelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA.
 
 c) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 5 alin. (1), importatorul autorizat deduce cu ocazia fiecărei operațiuni de import de produse marcate numai contravaloarea marcajelor aferente cantităților de produse efectiv importate. Contravaloarea marcajelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA.

@@ -20,7 +20,7 @@ c) tipurile de produse accizabile ce urmează a fi recepționate în fiecare loc
 
 d) capacitatea operatorului economic de a asigura garanția financiară.
 
-(4) Operatorii economici prevăzuți la alin. (1) au obligația de a depune o garanție corespunzătoare unei cote de 3% din suma totală a accizelor aferente produselor achiziționate/importate/ produse în anul anterior. În cazul unui nou operator economic, garanția reprezintă 3% din accizele estimate, aferente produselor ce urmează a se achiziționa/importa/produce la nivelul unui an. Garanția poate fi sub formă de depozit în numerar și/sau de garanții personale, modul de constituire fiind cel prevăzut la pct. 8.
+(4) Operatorii economici prevăzuți la alin. (1) au obligația de a depune o garanție corespunzătoare unei cote de 3% din suma totală a accizelor aferente produselor achiziționate/importate/ produse în anul anterior. În cazul unui nou operator economic, garanția reprezintă 3% din accizele estimate, aferente produselor ce urmează a se achiziționa/importa/produce la nivelul unui an. Garanția se constituie sub forma prevăzută la art. 348 alin. (1) din Codul fiscal, modul de constituire fiind cel prevăzut la pct. 8.
 
 (5) Autorizația prevăzută la art. 444 alin. (3) din Codul fiscal are valabilitate 3 ani, cu începere de la data de 1 a lunii următoare celei în care operatorul economic face dovada constituirii garanției în cuantumul și în forma aprobate de autoritatea vamală teritorială.
 

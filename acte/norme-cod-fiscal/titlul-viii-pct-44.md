@@ -30,6 +30,6 @@ c) dacă modificările care intervin se referă la tipul produselor accizabile, 
 
 (9) Autorizația de destinatar înregistrat modificată ca urmare a prevederilor alin. (7) este valabilă de la data emiterii acesteia.
 
-(10) Produsele accizabile primite în regim suspensiv de accize de către destinatarul înregistrat sunt însoțite de exemplarul pe suport hârtie al documentului administrativ electronic, conform pct. 126 alin. (7).
+(10) Produsele accizabile primite în regim suspensiv de accize de către destinatarul înregistrat sunt însoțite de codul de referință administrativ unic, conform pct. 126 alin. (7).
 
 (11) În cazul pierderii autorizației de destinatar înregistrat, titularul autorizației anunță pierderea în Monitorul Oficial al României, Partea a III-a. În baza documentului care atestă că anunțul referitor la pierdere a fost înaintat spre publicare în Monitorul Oficial al României, Partea a III-a, autoritatea vamală teritorială competentă pentru autorizare eliberează, la cerere, un duplicat al acesteia.

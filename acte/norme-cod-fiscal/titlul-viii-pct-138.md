@@ -6,10 +6,10 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 17-a"]
 
 # Punctul 138 din titlul VIII
 
-(1) Deplasarea produselor accizabile eliberate pentru consum în România către un destinatar dintr-un stat membru, în vederea utilizării în scop comercial, este însoțită de documentul de însoțire prevăzut la art. 416 din Codul fiscal.
+(1) În aplicarea art. 416 alin. (1) din Codul fiscal, deplasarea produselor accizabile care au fost eliberate pentru consum în România de la un expeditor certificat către un destinatar certificat din alt stat membru al Uniunii Europene pentru a fi livrate în scopuri comerciale sau pentru a fi utilizate în acel stat membru se realizează numai dacă este acoperită de documentul administrativ simplificat electronic.
 
-(2) Documentul de însoțire se utilizează și în cazul circulației intracomunitare a alcoolului complet denaturat.
+(2) Documentul administrativ simplificat electronic se utilizează și în cazul circulației între România și alt stat membru al Uniunii Europene a alcoolului complet denaturat.
 
-(3) În aplicarea prevederilor art. 416 alin. (2) din Codul fiscal, modelul documentului de însoțire este prevăzut în anexa nr. 37, care face parte integrantă din prezentele norme metodologice.
+(3) Proiectul documentului administrativ simplificat electronic trebuie încărcat în sistemul computerizat de monitorizare a mișcărilor intracomunitare cu produse accizabile, denumit EMCS, cu cel mult 7 zile lucrătoare înainte de data înscrisă pe acest document ca dată de expediere a produselor accizabile în cauză.
 
-(4) Pentru produsele accizabile eliberate pentru consum într-un stat membru și care sunt destinate a fi utilizate în scop comercial în România, deplasarea produselor din statul membru în România este însoțită de documentul de însoțire sau de un document comercial stabilit de statul membru de expediție, care conține aceleași informații ca și documentul de însoțire.
+(4) Momentul emiterii codului de referință administrativ simplificat unic prevăzut la art. 416 alin. (2) lit. b) din Codul fiscal reprezintă momentul în care expeditorul certificat are dreptul de a iniția deplasarea produselor accizabile care au fost eliberate pentru consum în România către un destinatar certificat din alt stat membru al Uniunii Europene.

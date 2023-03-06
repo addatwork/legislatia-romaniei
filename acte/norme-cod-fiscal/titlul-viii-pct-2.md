@@ -28,6 +28,8 @@ b) în raportul de primire, în cazul produselor deplasate în regim suspensiv d
 
 În ambele situații responsabilitatea față de corectitudinea coeficienților maximi de pierderi revine persoanei care a întocmit studiile respective. Antrepozitarii autorizați, destinatarii înregistrați și expeditorii înregistrați depun o copie de pe studiile prevăzute la alin. (1) lit. b), înainte de stabilirea regimului pierderilor, la autoritatea vamală teritorială.
 
+(3^1) Pentru tutunul prelucrat prevăzut la art. 354 din Codul fiscal, pragul pierderii parțiale, apărute ca urmare a unor cauze care țin de natura produselor, este 0% potrivit art. 1 din Regulamentul delegat (UE) 2022/1.636 al Comisiei din 5 iulie 2022 de completare a Directivei (UE) 2020/262 a Consiliului prin stabilirea structurii și conținutului documentelor schimbate în contextul deplasării de mărfuri accizabile și prin stabilirea unui prag pentru pierderile cauzate de natura mărfurilor.
+
 (4) În cazul unui produs accizabil pentru care în anexa nr. 1 la titlul VIII din Codul fiscal se prevăd niveluri diferite ale accizelor, accizele datorate pentru pierderile care intervin în antrepozitul fiscal, care nu pot individualizate pe produs și care sunt impozabile, se determină prin utilizarea celui mai ridicat nivel al accizelor aplicabil pentru respectivul produs.
 
 (5) În cazul pierderilor de produse energetice care se regăsesc la art. 355 alin. (2) din Codul fiscal, dar nu se regăsesc și la alin. (3) de la același articol, aflate sub regim suspensiv de accize care sunt impozabile, se datorează accize după cum urmează:

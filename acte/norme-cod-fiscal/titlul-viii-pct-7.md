@@ -26,6 +26,6 @@ b) în cazul livrării de produse accizabile de către destinatarul înregistrat
 
 (6) În situațiile prevăzute la alin. (4) nu este obligatorie înscrierea accizelor în facturile întocmite ulterior către clienți, dar în acestea se înscrie mențiunea "accize percepute".
 
-(7) Deplasarea produselor accizabile în regim suspensiv de accize de la un loc de expediere aflat pe teritoriul României este însoțită de un exemplar tipărit al documentului administrativ electronic.
+(7) Deplasarea produselor accizabile în regim suspensiv de accize de la un loc de expediere aflat pe teritoriul României este însoțită de un exemplar tipărit al documentului administrativ electronic sau de codul de referință administrativ unic, după caz.
 
-(8) Deplasarea intracomunitară a produselor cu accize plătite, dintr-un stat membru în România, respectiv din România într-un stat membru, este însoțită de factură și documentul de însoțire reglementat la pct. 138 sau un alt document comercial care să conțină aceleași informații din documentul de însoțire.
+(8) Deplasarea de produse accizabile care au fost eliberate pentru consum pe teritoriul unui stat membru al Uniunii Europene și care sunt deplasate către teritoriul României pentru a fi livrate în România în scopuri comerciale sau pentru a fi utilizate în România, respectiv de pe teritoriul României către teritoriul unui stat membru al Uniunii Europene este însoțită de factură și documentul administrativ simplificat electronic prevăzut la pct. 138.

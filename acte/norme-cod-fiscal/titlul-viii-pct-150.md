@@ -6,11 +6,11 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 19-a"]
 
 # Punctul 150 din titlul VIII
 
-(1) În aplicarea prevederilor art. 424 alin. (5) din Codul fiscal, în vederea eliberării marcajelor, antrepozitarul autorizat, destinatarul înregistrat sau importatorul autorizat, după caz, depune o notă de comandă la autoritatea vamală teritorială. Modelul notei de comandă este prevăzut în anexa nr. 41, care face parte integrantă din prezentele norme metodologice.
+(1) În aplicarea prevederilor art. 424 alin. (5) din Codul fiscal, în vederea eliberării marcajelor, antrepozitarul autorizat, destinatarul înregistrat, destinatarul certificat sau importatorul autorizat, după caz, depune o notă de comandă la autoritatea vamală teritorială. Modelul notei de comandă este prevăzut în anexa nr. 41, care face parte integrantă din prezentele norme metodologice.
 
 (2) Nota de comandă se depune în trei exemplare și este însoțită de următoarele documente:
 
-a) contractul de achiziție a produselor accizabile supuse marcării, în copie, în cazul destinatarului înregistrat/importatorului autorizat;
+a) contractul de achiziție a produselor accizabile supuse marcării, în copie, în cazul destinatarului înregistrat/destinatarului certificat/importatorului autorizat;
 
 b) situația livrărilor de produse accizabile marcate pe ultimele șase luni, după caz.
 

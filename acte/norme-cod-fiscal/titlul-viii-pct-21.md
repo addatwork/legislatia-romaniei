@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 # Punctul 21 din titlul VIII
 
-(1) În sensul art. 362 alin. (1) din Codul fiscal, într-un antrepozit fiscal pot fi produse, transformate, deținute în regim suspensiv de accize numai produsele accizabile aparținând uneia dintre următoarele grupe de produse:
+(1) În sensul art. 362 alin. (1) din Codul fiscal, într-un antrepozit fiscal pot fi produse, transformate, deținute și depozitate în regim suspensiv de accize numai produsele accizabile aparținând uneia dintre următoarele grupe de produse:
 
 a) alcool și băuturi alcoolice;
 
@@ -14,9 +14,9 @@ b) tutun prelucrat;
 
 c) produse energetice.
 
-(2) În antrepozitul fiscal de producție sunt permise primirea și depozitarea în regim suspensiv de accize a produselor accizabile utilizate ca materie primă în procesul de producție de produse accizabile și a produselor accizabile rezultate din activitatea de producție pentru care a fost autorizat antrepozitul fiscal.
+(2) În antrepozitul fiscal de producție sunt permise primirea, deținerea și depozitarea în regim suspensiv de accize a produselor accizabile utilizate ca materie primă în procesul de producție de produse accizabile și a produselor accizabile rezultate din activitatea de producție pentru care a fost autorizat antrepozitul fiscal.
 
-(3) În antrepozitul fiscal de depozitare produse energetice este permisă deținerea în regim suspensiv de accize și a biocombustibililor și biocarburanților prevăzuți la pct. 113 alin. (2), precum și a aditivilor utilizați exclusiv pentru amestecul cu combustibilii pentru încălzire și combustibilii pentru motor tradiționali.
+(3) În antrepozitul fiscal de depozitare produse energetice sunt permise deținerea și depozitarea în regim suspensiv de accize și biocombustibililor și biocarburanților prevăzuți la pct. 113 alin. (2), precum și a aditivilor utilizați exclusiv pentru amestecul cu combustibilii pentru încălzire și combustibilii pentru motor tradiționali.
 
 (4) În sensul art. 362 alin. (1) din Codul fiscal, produsele accizabile pentru care accizele au fost plătite pot fi amestecate în afara antrepozitului fiscal, între ele sau cu produse neaccizabile, cu condiția ca accizele aferente produselor accizabile care fac obiectul amestecului să fi fost plătite anterior și suma plătită să nu fie mai mică decât contravaloarea accizei care ar putea fi aplicată asupra amestecului.
 
