@@ -16,6 +16,6 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (4^1) Inițiatorul actului normativ poate alege, în vederea consultărilor, una dintre următoarele modalități: sondaj online, mese rotunde, forumuri și consultări online.
 
-(4^2) Inițiatorul actului normativ ține cont de propunerile rezultate în urma consultărilor care au stat la baza aplicării Testului IMM, în vederea finalizării proiectului de act normativ.
+(4^2) Inițiatorul actului normativ preia propunerile rezultate în urma consultărilor care au stat la baza întocmirii raportului privind aplicarea Testului IMM, având ca scop finalizarea proiectului de act normativ. În cazul în care nu vor fi preluate toate propunerile formulate în cadrul consultărilor, inițiatorul actului normativ are obligația de a justifica acest lucru printr-o notă publicată pe site-ul propriu.
 
 (5) Este obligatorie consultarea organizațiilor reprezentative ale întreprinderilor mici și mijlocii privind conținutul proiectelor de acte normative, al analizelor de impact și a Testului IMM, cu valorificarea în mod corespunzător a propunerilor acestora sau motivarea nevalorificării poziției lor, documente ce vor însoți proiectul de act normativ până la adoptare.
