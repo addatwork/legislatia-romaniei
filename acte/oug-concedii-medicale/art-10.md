@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 (2) Pentru persoanele prevăzute la art. 1 alin. (1) lit. C, baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor brute lunare reprezentând indemnizație de șomaj, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 12 salarii minime brute pe țară lunar.
 
-(3) Pentru persoanele prevăzute la art. 1 alin. (2), baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor asigurate, înscrise în contractul de asigurare, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 3 salarii de bază minime brute pe țară garantate în plată, cu excepția persoanelor care optează pentru încheierea contractului de asigurare pentru a beneficia de concedii medicale și indemnizații pentru maternitate, pentru care baza de calcul al indemnizațiilor se determină ca medie a veniturilor asigurate, înscrise în contractul de asigurare, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 12 salarii minime brute pe țară lunar.
+(3) Pentru persoanele prevăzute la art. 1 alin. (2), baza de calcul al indemnizațiilor prevăzute la art. 2 se determină ca medie a veniturilor asigurate, înscrise în contractul de asigurare, din ultimele 6 luni din cele 12 luni din care se constituie stagiul de asigurare, până la limita a 3 salarii de bază minime brute pe țară garantate în plată.
 
 (4) În situația în care la stabilirea celor 6 luni din care, potrivit prevederilor alin. (1)-(3), se constituie baza de calcul al indemnizațiilor se utilizează perioadele asimilate stagiului de asigurare prevăzute la art. 8 alin. (2), veniturile care se iau în considerare sunt:
 
