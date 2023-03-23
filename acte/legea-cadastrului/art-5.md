@@ -8,7 +8,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 (1) Nomenclatura stradală se aprobă prin hotărâre a consiliului local, se organizează pe fiecare localitate și reprezintă evidența primară unitară care servește la atribuirea denumirii străzii și a numărului administrativ.
 
-(2) Registrul electronic național al nomenclaturilor stradale reprezintă sistemul unic de referință la nivel național, în care sunt înscrise nomenclaturile stradale de la nivelul comunelor, orașelor și al municipiilor. Registrul este obligatoriu de utilizat de instituțiile și autoritățile administrației publice centrale și locale în activitatea specifică. Agenția Națională asigură instituțiilor și autorităților publice, precum și notarilor publici accesul liber și gratuit la registru.
+(2) Registrul electronic național al nomenclaturilor stradale reprezintă sistemul unic de referință la nivel național, în care sunt înscrise nomenclaturile stradale de la nivelul comunelor, orașelor și al municipiilor. Registrul este obligatoriu de utilizat de instituțiile și autoritățile administrației publice centrale și locale în activitatea specifică. Agenția Națională asigură instituțiilor și autorităților publice, avocaților, precum și notarilor publici accesul liber și gratuit la registru.
 
 (3) Autoritățile administrației publice locale au obligația de a furniza și actualiza datele cu privire la nomenclatura stradală proprie din registrul electronic al nomenclaturilor stradale.
 
