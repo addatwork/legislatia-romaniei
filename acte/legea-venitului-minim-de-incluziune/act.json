@@ -1,0 +1,128 @@
+{
+  "cod": "legea-venitului-minim-de-incluziune",
+  "titlu": "Venitul minim de incluziune (Legea nr. 196/2016)",
+  "in_vigoare_din": "2023-04-01",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 882 din 3 noiembrie 2016",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 226/2021",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 891 din 16 septembrie 2021",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/246430"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 114/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 844 din 29 august 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/258691"
+    },
+    {
+      "titlu": "Legea nr. 56/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 188 din 6 martie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/265517"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/265018",
+  "articole": 114,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Stabilirea cuantumului venitului minim de incluziune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Condiții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Stabilirea cuantumului ajutorului de incluziune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Stabilirea cuantumului ajutorului pentru familia cu copii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Stabilirea cuantumului suplimentului pentru locuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Măsuri pentru situații de dificultate și pentru prevenirea sau reducerea riscului de sărăcie și excluziune socială"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Acordarea venitului minim de incluziune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Condiții generale de acordare și de stabilire a dreptului"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Modalități de facturare și plată a energiei termice furnizate în sistem centralizat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Condițiile speciale de acordare a suplimentului pentru locuire"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Obligațiile beneficiarilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Obligațiile autorităților administrației publice locale și ale altor instituții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Plata, suspendarea, modificarea și încetarea dreptului la venitul minim de incluziune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Suspendarea și încetarea dreptului"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Plata drepturilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Recuperarea sumelor încasate necuvenit"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Alte drepturi complementare venitului minim de incluziune"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Răspunderea juridică"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}
