@@ -1,0 +1,11 @@
+---
+articol: 75
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 75
+
+(1) În cadrul U.N.B.R. se organizează Departamentul de coordonare a asistenței judiciare, organ cu activitate permanentă, coordonat de un vicepreședinte al U.N.B.R. Structura organizatorică a acestui departament se stabilește prin decizie a Comisiei permanente a U.N.B.R.
+
+(2) Departamentul de coordonare a asistenței judiciare emite decizii și norme metodologice în limitele atribuțiilor conferite prin prezenta lege, în condițiile și cu procedura prevăzute de Statutul profesiei de avocat.

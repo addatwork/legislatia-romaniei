@@ -1,0 +1,21 @@
+---
+articol: 87
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 87
+
+(1) În cadrul fiecărui barou se organizează și funcționează o comisie de disciplină care judecă, în primă instanță și în complet de 3 membri, abaterile disciplinare săvârșite de avocații din acel barou.
+
+(2) În cadrul U.N.B.R. este organizată și funcționează Comisia centrală de disciplină, care judecă:
+
+a) ca instanță de fond, în complet de 3 membri, abaterile săvârșite de membrii Consiliului U.N.B.R. și de decanii barourilor;
+
+b) în contestație, în complet de 5 membri, potrivit prevederilor statutului profesiei.
+
+(3) Recursul declarat împotriva deciziei disciplinare a Comisiei centrale de disciplină, ca instanță de fond, este judecat de Consiliul U.N.B.R. constituit ca instanță disciplinară în plenul său, în afară de persoana implicată în cauză.
+
+(4) Împotriva hotărârilor pronunțate potrivit alin. (2) și (3) partea interesată poate formula contestație la Secția de contencios administrativ și fiscal a Curții de Apel București.
+
+(5) Procedura judecării abaterilor disciplinare este stabilită în statutul profesiei și se completează cu prevederile Codului de procedură civilă.

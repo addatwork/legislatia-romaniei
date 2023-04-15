@@ -1,0 +1,27 @@
+---
+articol: 60
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 60
+
+(1) Organele de conducere ale U.N.B.R. sunt:
+
+a) Congresul avocaților;
+
+b) Consiliul U.N.B.R.;
+
+c) Comisia permanentă a U.N.B.R.;
+
+d) președintele U.N.B.R.
+
+(2) În cadrul U.N.B.R. se constituie și funcționează:
+
+a) Comisia centrală de cenzori;
+
+b) Comisia centrală de disciplină;
+
+c) aparatul tehnic-administrativ.
+
+(3) Mandatele membrilor Consiliului U.N.B.R., Comisiei permanente a U.N.B.R., Comisiei centrale de cenzori și Comisiei centrale de disciplină încetează la data alegerii noilor membri.

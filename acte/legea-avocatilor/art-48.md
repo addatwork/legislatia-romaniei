@@ -1,0 +1,13 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 48
+
+(1) Profesia de avocat este organizată și funcționează în baza principiului autonomiei, în limitele competențelor prevăzute în prezenta lege.
+
+(2) Alegerea organelor de conducere ale profesiei de avocat se face numai prin vot secret.
+
+(3) Organele de conducere colegiale iau hotărâri numai prin vot deschis. Deliberările și votul constituie secret profesional.

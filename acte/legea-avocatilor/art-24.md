@@ -1,0 +1,13 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 24
+
+(1) Consiliul baroului emite decizii de trecere pe tabloul avocaților incompatibili, la cerere sau din oficiu, iar reînscrierea pe tabloul avocaților cu drept de exercitare a profesiei se face numai la cerere, după încetarea stării de incompatibilitate.
+
+(2) În cazurile în care există incompatibilitate, decizia de primire în profesie va produce efectele numai de la data încetării stării de incompatibilitate.
+
+(3) Până la încetarea stării de incompatibilitate, cel primit în profesie va fi înscris în tabloul avocaților incompatibili într-o secțiune, distinct.

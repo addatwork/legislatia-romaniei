@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 33
+
+Constituie vechime în profesia de avocat perioada în care avocatul a exercitat funcția de judecător, procuror, notar, a îndeplinit funcții de specialitate juridică în aparatul Parlamentului, Administrației Prezidențiale, Guvernului, Curții Constituționale, Avocatului Poporului, Curții de Conturi și Consiliului Legislativ, precum și perioada în care acesta a fost suspendat din profesie în vederea exercitării unei funcții de demnitate publică sau a unei funcții asimilate cu funcția de demnitate publică.

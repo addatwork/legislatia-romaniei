@@ -1,0 +1,35 @@
+---
+articol: 3
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 3
+
+(1) Activitatea avocatului se realizează prin:
+
+a) consultații și cereri cu caracter juridic;
+
+b) asistență și reprezentare juridică în fața instanțelor judecătorești, a organelor de urmărire penală, a autorităților cu atribuții jurisdicționale, a notarilor publici și a executorilor judecătorești, a organelor administrației publice și a instituțiilor, precum și a altor persoane juridice, în condițiile legii;
+
+c) redactarea de acte juridice, atestarea identității părților, a conținutului și a datei actelor prezentate spre autentificare;
+
+d) asistarea și reprezentarea persoanelor fizice sau juridice interesate în fața altor autorități publice cu posibilitatea atestării identității părților, a conținutului și a datei actelor încheiate;
+
+e) apărarea și reprezentarea cu mijloace juridice specifice a drepturilor și intereselor legitime ale persoanelor fizice și juridice în raporturile acestora cu autoritățile publice, cu instituțiile și cu orice persoană română sau străină;
+
+f) activități de mediere;
+
+g) activități fiduciare desfășurate în condițiile Codului civil;
+
+h) stabilirea temporară a sediului pentru societăți la sediul profesional al avocatului și înregistrarea acestora, în numele și pe seama clientului, a părților de interes, a părților sociale sau a acțiunilor societăților astfel înregistrate;
+
+i) activitățile prevăzute la lit. g) și h) se pot desfășura în temeiul unui nou contract de asistență juridică;
+
+j) activități de curatelă specială potrivit legii și Statutului profesiei de avocat;
+
+k) orice mijloace și căi proprii exercitării dreptului de apărare, în condițiile legii.
+
+(2) Activitățile prevăzute la alin. (1) se exercită numai de avocat, dacă legea nu prevede altfel.
+
+(3) Avocatul este obligat să țină evidența actelor întocmite conform alin. (1) lit. c) și d), cu excluderea actelor întocmite pentru asistare și reprezentare, și să le păstreze în arhiva sa profesională, în ordinea întocmirii lor. În termen de cel mult 3 zile de la data întocmirii actelor prevăzute la alin. (1), avocatul este obligat să înregistreze operațiunea în Registrul electronic al actelor întocmite de avocați potrivit alin. (1) lit. c) și d), conform procedurii prevăzute în Regulamentul de organizare și funcționare a registrului, aprobat de Consiliul U.N.B.R., sub sancțiunea inopozabilității față de terți.

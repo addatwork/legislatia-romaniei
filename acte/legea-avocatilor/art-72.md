@@ -1,0 +1,13 @@
+---
+articol: 72
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 72
+
+(1) Avocatul desemnat potrivit art. 71 alin. (2) să acorde ajutorul public judiciar nu poate refuza această sarcină profesională decât în caz de conflict de interese sau pentru alte motive justificate.
+
+(2) Refuzul nejustificat de a prelua cazul sau de a continua executarea constituie abatere disciplinară, în condițiile legii.
+
+(3) Refuzul nejustificat al beneficiarului sau renunțarea unilaterală și nejustificată a acestuia la asistența acordată de avocatul desemnat duce la încetarea ajutorului public sub forma asistenței prin avocat.

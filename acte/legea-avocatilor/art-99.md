@@ -1,0 +1,9 @@
+---
+articol: 99
+titlu: ""
+cale: ["Capitolul VII", "Secțiunea a 2-a"]
+---
+
+# Articolul 99
+
+Avocații înscriși în România sub titlul profesional din statul membru de origine pot profesa ca salariați în oricare dintre formele de organizare a profesiei, permise pentru avocații care profesează sub titlul profesional obținut în România.

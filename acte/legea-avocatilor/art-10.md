@@ -1,0 +1,13 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 10
+
+(1) Barourile și U.N.B.R. asigură exercitarea calificată a dreptului de apărare, competența și disciplina profesională, protecția demnității și onoarei avocaților membri.
+
+(2) În fiecare județ există și funcționează un singur barou membru al U.N.B.R., cu sediul în localitatea de reședință a județului.
+
+(3) Fiecare barou organizează și asigură funcționarea a câte unui serviciu de asistență judiciară pe lângă fiecare judecătorie. Consiliul baroului răspunde de organizarea și funcționarea acestui serviciu.

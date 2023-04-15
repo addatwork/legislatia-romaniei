@@ -1,0 +1,15 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 22
+
+(1) Avocatul stagiar poate pune concluzii numai la judecătorie și poate asista ori reprezenta partea la organele și instituțiile prevăzute la art. 3.
+
+(2) Avocații stagiari, după înscrierea în barou, au obligația să urmeze cursurile Institutului Național pentru Pregătirea și Perfecționarea Avocaților, în perioada de stagiu.
+
+(3) Avocatul definitiv are dreptul să pună concluzii la toate instanțele, cu excepția Înaltei Curți de Casație și Justiție și Curții Constituționale, unde va putea pune concluzii dacă are o vechime neîntreruptă în profesie de cel puțin 5 ani de la definitivare.
+
+(4) Avocatul definitiv este obligat să frecventeze formele de pregătire profesională continuă organizate de barou, Institutul Național pentru Pregătirea și Perfecționarea Avocaților sau de formele de exercitare a profesiei, în condițiile prevăzute de Statutul profesiei de avocat.

@@ -1,0 +1,13 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 62
+
+(1) Convocarea congresului se face cu cel puțin o lună înainte de data stabilită, prin înștiințarea în scris a barourilor și prin publicare într-un ziar central. Consiliile barourilor sunt obligate să afișeze data convocării și ordinea de zi la sediul baroului și la instanțele judecătorești din raza acestora.
+
+(2) Barourile sunt obligate să își aleagă delegații cu cel puțin 10 zile înainte de congres.
+
+(3) Congresul este legal constituit în prezența a două treimi din numărul membrilor săi și adoptă hotărâri cu votul majorității membrilor prezenți.

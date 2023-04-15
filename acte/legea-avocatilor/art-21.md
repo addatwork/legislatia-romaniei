@@ -1,0 +1,11 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 21
+
+(1) La înscrierea în barou avocatul depune în fața consiliului baroului, în cadru solemn, următorul jurământ: „Jur să respect și să apăr Constituția și legile țării, drepturile și libertățile omului și să exercit profesia de avocat cu cinste și demnitate. Așa să-mi ajute Dumnezeu!”
+
+(2) Jurământul poate fi depus și fără formula religioasă, în acest caz, jurământul va începe cu formula: „Jur pe onoare și conștiință!”

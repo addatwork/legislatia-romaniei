@@ -1,0 +1,11 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 43
+
+(1) Avocatul este obligat să țină evidențele cerute de lege și de statut cu privire la cauzele în care s-a angajat și să achite cu regularitate și la timp taxele și contribuțiile stabilite pentru formarea bugetului baroului și a fondurilor Casei de Asigurări a Avocaților din România și ale filialelor. Bugetul U.N.B.R. este format din contribuțiile barourilor, stabilite conform legii și statutului profesiei.
+
+(2) Actele întocmite de avocat pentru ținerea evidențelor profesionale cerute de lege, precum și pentru legitimarea față de terți a calității de reprezentant au forța probantă deplină până la înscrierea în fals.

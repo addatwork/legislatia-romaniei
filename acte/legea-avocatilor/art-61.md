@@ -1,0 +1,13 @@
+---
+articol: 61
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 61
+
+(1) Congresul avocaților este constituit din delegați ai fiecărui barou, potrivit normei de reprezentare stabilite de statutul profesiei, din membrii Consiliului U.N.B.R. și din președintele Consiliului de administrație al Casei de Asigurări a Avocaților.
+
+(2) Congresul avocaților se întrunește anual în sesiune ordinară, la convocarea Consiliului U.N.B.R.
+
+(3) La cererea a cel puțin unei treimi din numărul barourilor, Consiliul U.N.B.R. este obligat să convoace Congresul avocaților în sesiune extraordinară.

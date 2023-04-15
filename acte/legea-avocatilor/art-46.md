@@ -1,0 +1,13 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 46
+
+(1) Avocatul este obligat să poarte robă în fața instanțelor judecătorești.
+
+(2) Caracteristicile robei sunt cele stabilite prin statutul profesiei.
+
+(3) Purtarea robei în afara incintei instanței judecătorești este interzisă, cu excepția cazurilor în care avocatul este delegat de către organele profesiei să reprezinte baroul sau U.N.B.R. într-o ocazie care impune această ținută.

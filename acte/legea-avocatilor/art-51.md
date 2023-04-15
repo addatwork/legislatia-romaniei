@@ -1,0 +1,21 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 51
+
+(1) Adunarea generală este formată din toți avocații înscriși în tabloul baroului cu drept de exercitare a profesiei.
+
+(2) Adunarea generală are următoarele competențe:
+
+a) stabilește măsuri pentru exercitarea profesiei în baroul respectiv, în limitele legii și ale statutului;
+
+b) alege și revocă decanul, membrii consiliului, membrii comisiei de cenzori și pe cei ai comisiei de disciplină. Decanul este ales pentru un mandat de 4 ani și poate fi reales o singură dată. Decanul se alege dintre avocații cu o vechime de minimum 10 ani în profesie;
+
+c) alege delegații baroului la Congresul avocaților;
+
+d) propune candidații pentru Comisia centrală de disciplină;
+
+e) aprobă proiectul de buget al baroului și dă descărcare consiliului cu privire la activitatea și gestiunea sa.

@@ -1,0 +1,17 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 70
+
+(1) În cazurile prevăzute de lege, barourile asigură asistența judiciară în următoarele forme:
+
+a) în cauzele penale, în care apărarea este obligatorie potrivit dispozițiilor Codului de procedură penală;
+
+b) în orice alte cauze decât cele penale, ca modalitate de acordare a ajutorului public judiciar, în condițiile legii;
+
+c) asistența judiciară prin avocat, acordată la solicitarea organelor administrației publice locale.
+
+(2) În cazuri de excepție, dacă drepturile persoanei lipsite de mijloace materiale ar fi prejudiciate prin întârziere, decanul baroului poate aproba acordarea cu titlu gratuit a asistenței de specialitate juridică.

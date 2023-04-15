@@ -1,0 +1,15 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 25
+
+(1) Instanțele sunt obligate să verifice și să se pronunțe asupra calității de reprezentant al unei persoane care se prezintă ca avocat, exercitând acte specifice acestei profesii și folosind însemnele profesiei de avocat.
+
+(2) Exercitarea, fără drept, a oricărei activități specifice profesiei de avocat constituie infracțiune și se pedepsește potrivit legii penale.
+
+(3) Fapta unei persoane care exercită activități specifice profesiei de avocat în cadrul unor entități care nu fac parte din formele de organizare profesională recunoscute de prezenta lege constituie infracțiune și se pedepsește potrivit legii penale.
+
+(4) Actele specifice profesiei de avocat, efectuate în mod public de o persoană care nu a dobândit calitatea de avocat în condițiile prezentei legi, sunt nule.

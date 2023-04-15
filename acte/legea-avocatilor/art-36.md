@@ -1,0 +1,9 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 36
+
+Avocatul care profesează individual, cabinetele asociate, societatea civilă profesională și societatea profesională cu răspundere limitată au dreptul la sediu profesional în circumscripția baroului în care sunt înscriși și la sedii secundare în alt barou din țară sau din străinătate unde sunt luați în evidență.

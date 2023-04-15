@@ -1,0 +1,9 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 19
+
+Activitatea unui avocat stagiar poate fi îndrumată numai de avocați definitivi cu o vechime de cel puțin 6 ani în această calitate și care se bucură de o reputație profesională neștirbită.

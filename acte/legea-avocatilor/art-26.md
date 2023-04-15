@@ -1,0 +1,17 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 26
+
+Calitatea de avocat încetează:
+
+a) prin renunțarea scrisă la exercițiul profesiei;
+
+b) prin deces;
+
+c) dacă împotriva avocatului s-a luat măsura excluderii din profesie ca sancțiune disciplinară;
+
+d) dacă avocatul a fost condamnat definitiv pentru o faptă prevăzută de legea penală și care îl face nedemn de a fi avocat, conform legii.

@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 29
+
+(1) Avocatul are dreptul de a alege și de a fi ales în organele de conducere ale profesiei, în condițiile prevăzute în prezenta lege și în statut.
+
+(2) Nu pot face parte din organele de conducere ale profesiei avocații care au datorii scadente la taxele și contribuțiile stabilite pentru formarea bugetului U.N.B.R. și al baroului, precum și a fondurilor Casei de Asigurări a Avocaților din România și ale filialelor.

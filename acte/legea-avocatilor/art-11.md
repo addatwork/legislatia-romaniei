@@ -1,0 +1,9 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 11
+
+Avocatul este dator să păstreze secretul profesional privitor la orice aspect al cauzei care i-a fost încredințată, cu excepția cazurilor prevăzute expres de lege.

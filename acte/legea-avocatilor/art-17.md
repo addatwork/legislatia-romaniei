@@ -1,0 +1,17 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 17
+
+(1) Primirea în profesie se realizează numai în baza unui examen organizat de U.N.B.R., cel puțin anual și la nivel național, potrivit prezentei legi și Statutului profesiei de avocat.
+
+(2) Examenul pentru primirea în profesia de avocat se susține în cadrul Institutului Național pentru Pregătirea și Perfecționarea Avocaților și se desfășoară în mod unitar, în centrele teritoriale ale acestuia, având la bază o metodologie elaborată și aprobată de Consiliul U.N.B.R.
+
+(3) Tematica examenului este unică la nivelul U.N.B.R., iar selectarea subiectelor se face de comisia națională de examen.
+
+(4) Comisia națională de examen este formată cu precădere din avocați - cadre didactice universitare, care au minimum 10 ani vechime în profesia de avocat. Desemnarea acesteia se face de Comisia permanentă a U.N.B.R., la propunerea barourilor.
+
+(5) Dispozițiile art. 102 alin. (2) din Legea nr. 303/2004 privind statutul judecătorilor și procurorilor, republicată, cu modificările și completările ulterioare, se aplică în mod corespunzător, precum și judecătorilor de la instanțele internaționale.

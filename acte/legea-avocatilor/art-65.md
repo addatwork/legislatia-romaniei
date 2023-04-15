@@ -1,0 +1,57 @@
+---
+articol: 65
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 65
+
+Consiliul U.N.B.R. are următoarele atribuții:
+
+a) este organul reprezentativ și deliberativ al barourilor din România și asigură activitatea permanentă a U.N.B.R.;
+
+b) duce la îndeplinire hotărârile Congresului avocaților;
+
+c) rezolvă orice probleme interesând profesia de avocat între sesiunile Congresului avocaților, cu excepția acelora care sunt date în competența exclusivă a Congresului avocaților;
+
+d) exercită controlul asupra activității și asupra hotărârilor Comisiei permanente a U.N.B.R.;
+
+e) organizează examenul de verificare a cunoștințelor de drept românesc și de limba română ale avocaților străini;
+
+f) organizează și conduce activitatea Institutului Național de Pregătire și Perfecționare a Avocaților, constituit ca persoană juridică de drept privat nonprofit și care nu face parte din sistemul național de învățământ și nu este supus procedurilor de autorizare și acreditare;
+
+g) aprobă folosirea patrimoniului U.N.B.R. și C.A.A. în activități producătoare de venituri, potrivit legii;
+
+h) adoptă hotărâri în toate problemele privind pregătirea și perfecționarea profesională a avocaților, precum și recomandări privind relațiile dintre barouri;
+
+i) organizează examenul de primire în profesia de avocat și de dobândire a titlului profesional de avocat definitiv, în condițiile art. 17 și cu respectarea prevederilor Statutului profesiei de avocat;
+
+j) organizează și supraveghează serviciul statistic general al U.N.B.R.;
+
+k) organizează și editează publicațiile U.N.B.R. și sprijină publicațiile barourilor;
+
+l) întocmește proiectul de buget al U.N.B.R. și îl supune spre aprobare Congresului avocaților, precum și execuția bugetară anuală a bugetului U.N.B.R.;
+
+m) întocmește raportul anual de activitate și de gestiune a patrimoniului U.N.B.R. și le supune spre aprobare Congresului avocaților;
+
+n) stăruie pentru realizarea bugetului U.N.B.R. și executarea de către barouri a hotărârilor adoptate de Congresul avocaților și de Consiliul U.N.B.R.;
+
+o) alege și revocă președintele și vicepreședinții U.N.B.R. și membrii Comisiei permanente a U.N.B.R., dintre membrii săi, avocați cu o vechime mai mare de 10 ani în profesie, pentru un mandat de 4 ani;
+
+p) verifică legalitatea și temeinicia deciziilor de primire în profesie și de înscriere în tabloul avocaților, date de către consiliile barourilor, la cererea persoanelor interesate;
+
+q) anulează, pentru cauze de nelegalitate, hotărârile și deciziile adoptate de organele de conducere ale barourilor, cu excepția celor care vizează plângeri ale terților sau ale avocaților împotriva deciziilor adoptate în materia plângerilor îndreptate împotriva avocaților, care încalcă legea și Statutul profesiei de avocat, ca urmare a contestației formulate de membrii baroului respectiv sau a sesizării președintelui U.N.B.R.;
+
+r) înființează Casa Centrală de Credit și Ajutor a Avocaților și controlează activitatea acesteia;
+
+s) alege și revocă membrii Consiliului de administrație al C.A.A., coordonează activitatea acestuia și exercită controlul activității sale la sesizarea consiliului unui barou, a Comisiei permanente sau a Comisiei de cenzori a C.A.A.;
+
+ș) îndeplinește și alte atribuții prevăzute de lege și adoptă hotărâri în interesul profesiei, cu respectarea legii;
+
+t) acordă, la propunerea Comisiei permanente a U.N.B.R., titlul de membru de onoare, respectiv de președinte de onoare al U.N.B.R.;
+
+ț) emite hotărâri cu caracter interpretativ pentru aplicarea corectă și unitară a Statutului profesiei de avocat, a Statutului C.A.A. și a altor acte normative emise în baza acestora;
+
+u) aprobă bugetul anual al Institutului Național pentru Pregătirea și Perfecționarea Avocaților și execuția bugetară anuală a acestuia;
+
+v) adoptă, cu caracter de recomandare, tabloul onorariilor minimale pentru serviciile prestate potrivit legii de formele de exercitare a profesiei de avocat.

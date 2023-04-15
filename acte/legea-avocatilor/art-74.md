@@ -1,0 +1,9 @@
+---
+articol: 74
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 74
+
+Avocatul care acordă asistență judiciară potrivit prezentului capitol nu are dreptul să primească de la client sau de la cel apărat niciun fel de remunerație sau de alte mijloace de recompensă, nici chiar cu titlu de acoperire a cheltuielilor.

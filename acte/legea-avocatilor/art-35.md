@@ -1,0 +1,11 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 35
+
+(1) Contactul dintre avocat și clientul său nu poate fi stânjenit sau controlat, direct sau indirect, de niciun organ al statului.
+
+(2) În cazul în care clientul se află în stare de arest sau detenție, administrația locului de arest ori detenție are obligația de a lua măsurile necesare pentru respectarea drepturilor prevăzute la alin. (1).

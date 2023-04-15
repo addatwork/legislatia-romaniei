@@ -1,0 +1,11 @@
+---
+articol: 82
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 82
+
+(1) Plata onorariului pentru asistența judiciară acordată se face lunar prin virament bancar, pe baza documentelor pentru decontare prevăzute la art. 81 alin. (2), avizate de consiliul baroului.
+
+(2) Sumele necesare pentru plata onorariilor sau, după caz, a remunerațiilor pentru asistența judiciară se virează, lunar, în condițiile legii, într-un cont distinct, deschis de fiecare barou. Respectarea de către barouri a destinației fondurilor astfel virate face și obiect al controlului U.N.B.R., în condițiile stabilite de Statutul profesiei de avocat.

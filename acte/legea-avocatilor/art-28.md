@@ -1,0 +1,11 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 28
+
+(1) Avocatul înscris în tabloul baroului are dreptul să asiste și să reprezinte orice persoană fizică sau juridică, în temeiul unui contract încheiat în formă scrisă, care dobândește dată certă prin înregistrarea în registrul oficial de evidență.
+
+(2) Avocatul, precum și clientul au dreptul să renunțe la contractul de asistență juridică sau să îl modifice de comun acord, în condițiile prevăzute de statutul profesiei. Renunțarea unilaterală a clientului nu constituie cauză de exonerare pentru plata onorariului cuvenit, pentru serviciile avocațiale prestate, precum și pentru acoperirea cheltuielilor efectuate de avocat în interesul procesual al clientului.

@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 7
+
+Orice avocat, indiferent de forma de exercitare a profesiei, poate să încheie convenții de colaborare cu experți sau cu alți specialiști, în condițiile legii. Societățile civile profesionale și societățile profesionale cu răspundere limitată pot încheia astfel de convenții numai cu acordul tuturor asociaților.

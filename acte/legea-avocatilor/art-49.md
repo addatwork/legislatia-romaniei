@@ -1,0 +1,15 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 49
+
+(1) Baroul este constituit din toți avocații dintr-un județ sau din municipiul București. Sediul baroului este în orașul de reședință al județului, respectiv în municipiul București.
+
+(2) Baroul are personalitate juridică, patrimoniu și buget propriu.
+
+(3) Contribuția avocaților la realizarea bugetului este stabilită de consiliul baroului.
+
+(4) Patrimoniul baroului poate fi folosit în activități producătoare de venituri, în condițiile legii.

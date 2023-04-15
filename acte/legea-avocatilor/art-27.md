@@ -1,0 +1,17 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 27
+
+Calitatea de avocat este suspendată:
+
+a) în caz de incompatibilitate, pe durata existenței acestei stări;
+
+b) pe perioada interdicției de a profesa, dispusă prin hotărâre judecătorească sau disciplinară;
+
+c) în caz de neplată totală sau parțială a taxelor și a contribuțiilor profesionale către barou, către U.N.B.R. și către sistemul propriu de asigurări sociale, timp de 3 luni de la scadența acestora și până la lichidarea integrală a datoriilor;
+
+d) la cererea scrisă a avocatului.

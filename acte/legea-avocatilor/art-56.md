@@ -1,0 +1,11 @@
+---
+articol: 56
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 56
+
+(1) Ședințele consiliului baroului sunt convocate de decan sau de înlocuitorul acestuia. Consiliul poate fi convocat și de o treime din membrii acestuia.
+
+(2) Consiliul baroului lucrează legal în prezența a două treimi din numărul membrilor săi și ia hotărâri valabile cu votul majorității membrilor prezenți.

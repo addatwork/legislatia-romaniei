@@ -1,0 +1,33 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 67
+
+(1) Comisia permanentă a U.N.B.R. are următoarele atribuții:
+
+a) este organul executiv al Consiliului U.N.B.R., cu activitate permanentă și de legătură cu barourile U.N.B.R.;
+
+b) duce la îndeplinire hotărârile Congresului avocaților și ale Consiliului U.N.B.R. și supraveghează executarea acestor hotărâri de către barouri, adoptând decizii corespunzătoare;
+
+c) organizează serviciile Consiliului U.N.B.R. și serviciile proprii și angajează personalul acestora;
+
+d) aprobă organigramele și statele de funcții ale U.N.B.R., Casei de Asigurări a Avocaților și Institutului Național pentru Pregătirea și Perfecționarea Avocaților, la propunerea, după caz, a Comisiei permanente a U.N.B.R., Consiliului de administrație al C.A.A. și, respectiv, a Consiliului de conducere al INPPA;
+
+e) asigură execuția bugetară și urmărește realizarea resurselor bugetului U.N.B.R.;
+
+f) exercită atribuțiile prevăzute de lege cu privire la adunările generale ale acționarilor/asociaților societăților înființate pentru folosirea patrimoniului U.N.B.R. în activități producătoare de venituri;
+
+g) acceptă donațiile și legatele făcute U.N.B.R.;
+
+h) în realizarea atribuțiilor sale, emite decizii executorii;
+
+i) aprobă propunerile barourilor de desemnare a comisiilor teritoriale necesare pentru susținerea examenului de intrare și definitivare în profesia de avocat;
+
+j) are obligația să apere reputația profesională a avocatului, la cererea acestuia, pe baza cercetărilor și a propunerilor înaintate de consiliul baroului din care face parte.
+
+(2) Comisia permanentă a U.N.B.R. este condusă de președintele U.N.B.R. și lucrează valabil în prezența majorității membrilor săi și tot astfel adoptă deciziile.
+
+(3) Comisia permanentă a U.N.B.R. îndeplinește și alte atribuții stabilite de lege sau de organele ierarhice ale profesiei.

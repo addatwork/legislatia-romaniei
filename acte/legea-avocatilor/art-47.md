@@ -1,0 +1,11 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 47
+
+(1) Orice comunicare publică sau orice publicitate făcută de un avocat sau de o formă de exercitare a profesiei este permisă, cu condiția ca aceasta să respecte reglementările profesionale și cele privitoare la independența, demnitatea, integritatea profesiei, păstrarea secretului profesional, să fie obiectivă și să corespundă adevărului.
+
+(2) Statutul profesiei de avocat reglementează detaliat normele aplicabile publicității făcute de avocați sau de formele de exercitare a profesiei de avocat în scopul atragerii clientelei.

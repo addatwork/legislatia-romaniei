@@ -1,0 +1,19 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 16
+
+Exercitarea profesiei de avocat este compatibilă numai cu:
+
+a) calitatea de deputat sau senator, consilier în consiliile locale sau județene;
+
+b) activități și funcții didactice în învățământul superior, activități didactice cu conținut juridic în învățământul liceal și gimnazial;
+
+c) activități în domeniul cercetării științifice sau al creației intelectuale;
+
+d) calitatea de arbitru, mediator, conciliator sau negociator, consilier fiscal, consilier în proprietate industrială, traducător autorizat, practician în insolvență, responsabil cu protecția datelor cu caracter personal, expert în executarea contractelor cu finanțare europeană;
+
+e) alte activități prevăzute de lege.
