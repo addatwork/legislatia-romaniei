@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 15 - Solicitarea suspendării prin acțiunea principală
 
-(1) Suspendarea executării actului administrativ unilateral poate fi solicitată de reclamant, pentru motivele prevăzute la art. 14, și prin cererea adresată instanței competente pentru anularea, în tot sau în parte, a actului atacat. În acest caz, instanța poate dispune suspendarea actului administrativ atacat, până la soluționarea definitivă a cauzei. Cererea de suspendare se poate formula odată cu acțiunea principală sau printr-o acțiune separată, până la soluționarea acțiunii în fond.
+(1) Suspendarea executării actului administrativ unilateral poate fi solicitată de reclamant, pentru motivele prevăzute la art. 14, și prin cererea adresată instanței competente pentru anularea, în tot sau în parte, a actului atacat. În acest caz, instanța poate dispune suspendarea actului administrativ atacat, până la soluționarea definitivă a cauzei. Cererea de suspendare se poate formula odată cu acțiunea principală sau printr-o acțiune separată, în termen de maximum 60 de zile de la introducerea acțiunii principale.
 
 (2) Dispozițiile art. 14 alin. (2)-(7) se aplică în mod corespunzător.
 

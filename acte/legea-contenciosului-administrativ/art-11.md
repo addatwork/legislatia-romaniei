@@ -16,6 +16,8 @@ c) data expirării termenului de soluționare a plângerii prealabile, respectiv
 
 d) data expirării termenului prevăzut la art. 2 alin. (1) lit. h), calculat de la comunicarea actului administrativ emis în soluționarea favorabilă a cererii sau, după caz, a plângerii prealabile;
 
+d^1) data luării la cunoștință a conținutului actului, dacă plângerea prealabilă nu mai este obligatorie;
+
 e) Abrogată.
 
 (2) Pentru motive temeinice, în cazul actului administrativ individual, cererea poate fi introdusă și peste termenul prevăzut la alin. (1), dar nu mai târziu de un an de la data comunicării actului, data luării la cunoștință, data introducerii cererii sau data încheierii procesului-verbal de conciliere, după caz.
