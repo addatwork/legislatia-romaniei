@@ -6,4 +6,4 @@ cale: ["Capitolul III"]
 
 # Articolul 26 - Acțiunea în regres
 
-Persoana juridică, autoritatea sau instituția publică se poate îndrepta cu acțiune împotriva celor vinovați de neexecutarea hotărârii, potrivit dreptului comun. În cazul în care cei vinovați sunt demnitari sau funcționari publici, se aplică reglementările speciale.
+Persoana juridică, autoritatea sau instituția publică se îndreaptă cu acțiune împotriva celor vinovați de neexecutarea hotărârii, potrivit dreptului comun. În cazul în care cei vinovați sunt demnitari sau funcționari publici, se aplică reglementările speciale.
