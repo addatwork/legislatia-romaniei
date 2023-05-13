@@ -26,7 +26,9 @@ h) interzicerea oricărui contact, inclusiv telefonic, prin corespondență sau 
 
 i) obligarea agresorului de a preda poliției armele deținute;
 
-j) încredințarea copiilor minori sau stabilirea reședinței acestora.
+j) încredințarea copiilor minori sau stabilirea reședinței acestora;
+
+k) interdicția pentru agresor de a încasa alocația de stat pentru copii și încuviințarea încasării acesteia de către părintele/persoana căruia/căreia i s-a încredințat copilul spre creștere și educare sau la care s-a stabilit reședința acestuia. Interdicția se comunică, de îndată, agenției județene pentru plăți și inspecție socială sau a municipiului București, după caz. Alocația este încasată de părintele/persoana beneficiar/beneficiară al/a măsurii de protecție pe durata valabilității ordinului de protecție și atât timp cât i-a fost încredințat copilul sau în situația în care copilul are stabilită reședința la acesta/aceasta.
 
 (2) Măsura prevăzută la alin. (1) lit. g) se dispune dacă sunt îndeplinite următoarele condiții:
 
