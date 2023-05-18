@@ -22,4 +22,4 @@ f) să asigure posibilitatea practicării unui sport de către orice persoană c
 
 g) să asigure servicii educaționale de sprijin pentru persoanele cu handicap și familiile acestora, prin specialiști în domeniul psihopedagogiei speciale;
 
-h) să asigure accesul în unitățile și instituțiile de învățământ.
+h) să asigure accesul în unitățile și instituțiile de învățământ cu respectarea prevederilor art. 18 alin. (1) lit. f).

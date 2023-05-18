@@ -18,7 +18,7 @@ c) instruirea personalului care își desfășoară activitatea în cadrul servi
 
 d) informarea opiniei publice despre drepturile adulților cu handicap prin campanii de mediatizare;
 
-e) transcrierea sau traducerea materialelor informative și culturale în sistemele de acces la informație, specifice persoanelor încadrate în anumite categorii de handicap: alfabet Braille, înregistrări audio, scriere vizuală cu litere mărite, limbaj mimico-gestual, pictograme;
+e) transcrierea sau traducerea materialelor informative și culturale în sistemele de acces la informație: alfabetul Braille și/sau orice altă notație tactilografică, înregistrări audio, scriere vizuală cu litere mărite, limbaj mimico-gestual, pictograme;
 
 f) orice alte obiective corespunzătoare domeniului de activitate al Autorității Naționale pentru Persoanele cu Dizabilități;
 
