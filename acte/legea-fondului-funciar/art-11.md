@@ -15,3 +15,5 @@ cale: ["Capitolul II"]
 (3) Stabilirea dreptului de proprietate se face la cerere, pe baza situației terenurilor deținute de cooperativa agricolă de producție la 1 ianuarie 1990, înscrisă în sistemul de evidenta a cadastrului funciar general sau a registrului agricol, corectată cu înstrăinările legal efectuate de către cooperativa până la data intrării în vigoare a legii.
 
 (4) Cererea de stabilire a dreptului de proprietate se depune și se înregistrează la primărie în termen de 30 de zile de la data intrării în vigoare a prezentei legi.
+
+(5) Prevederile alin. (4) nu se aplică situațiilor prevăzute la art. 27 alin. (2^1).

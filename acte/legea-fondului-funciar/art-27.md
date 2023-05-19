@@ -12,7 +12,13 @@ cale: ["Capitolul II"]
 
 (2) În toate cazurile în care reconstituirea dreptului de proprietate se face pe vechile amplasamente, cu ocazia măsurătorilor comisia locala ia act de recunoașterea reciproca a limitelor proprietății de către vecini, le consemnează în documentele constatatoare, întocmind planurile parcelare și înaintează documentația comisiei județene sau prefectului pentru validare și, respectiv, eliberarea titlurilor de proprietate.
 
-(2^1) Proprietarii sau moștenitorii acestora care nu s-au înscris în cooperativa agricolă de producție, nu au predat sau nu li s-au preluat la stat terenurile prin acte translative de proprietate vor putea cere prefectului, prin comisiile de fond funciar, titluri de proprietate conform prezentei legi. Acestor categorii de proprietari și moștenitori le sunt aplicabile numai prevederile art. 64.
+(2^1) Deținătorii sau moștenitorii acestora care nu s-au înscris în cooperativa agricolă de producție, nu au predat sau nu li s-au preluat la stat terenurile prin acte translative de proprietate pot solicita, la cerere, comisiei județene emiterea titlului de proprietate în condițiile prezentei legi, astfel:
+
+a) dacă deținătorii sau moștenitorii acestora figurează cu terenul în registrele agricole sau registrele cadastrale și în evidențele fiscale;
+
+b) pentru terenul în cauză nu a fost deschisă carte funciară în baza Legii cadastrului și a publicității imobiliare nr. 7/1996, republicată, cu modificările și completările ulterioare;
+
+c) terenul nu face obiectul cererilor de reconstituire sau constituire a dreptului de proprietate de către alte persoane și nici nu s-a eliberat anterior titlu de proprietate cu privire la acesta.
 
 (2^2) În cazurile în care s-au emis titluri de proprietate în mod abuziv altor persoane decât foștii proprietari iar aceștia dețineau, la acel moment adeverințe de proprietate și aveau posesia terenului, comisiile de fond funciar vor revoca titlurile emise cu încălcarea legii, dacă acestea nu au intrat în circuitul civil. Dacă respectivele titluri de proprietate au intrat în circuitul civil prin acte de vânzare-cumpărare sau în alt mod, fostul proprietar se va adresa justiției pentru constatarea nulității absolute a titlului respectiv potrivit prevederilor art. III din Legea nr. 169/1997 pentru modificarea și completarea Legii fondului funciar nr. 18/1991.
 
