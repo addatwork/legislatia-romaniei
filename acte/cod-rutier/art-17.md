@@ -32,4 +32,6 @@ c) la notificarea Ministerului Afacerilor Externe, în cazul autovehiculelor și
 
 d) în baza unei hotărâri judecătorești rămase definitive.
 
+(5^1) Prin excepție de la prevederile alin. (1), radierea unui vehicul poate fi solicitată și de persoana înscrisă ca proprietar în ultimul certificat de înmatriculare, în condițiile stabilite prin ordinul ministrului afacerilor interne prevăzut la art. 19.
+
 (6) În termen de 30 de zile de la data radierii vehiculului în condițiile prevăzute la alin. (5), autoritatea competentă îl informează pe titularul certificatului de înmatriculare cu privire la efectuarea acestei operațiuni.

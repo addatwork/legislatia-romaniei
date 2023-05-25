@@ -14,7 +14,7 @@ a) înscrierea în evidențele autorităților competente, potrivit legii, a dob
 
 b) transcrierea în evidențele autorităților competente, potrivit legii, a tuturor transmiterilor ulterioare ale dreptului de proprietate asupra unui vehicul.
 
-(3) Operațiunile prevăzute la alin. (2) se realizează pe baza datelor de identificare ale vehiculului și ale proprietarului și condiționează eliberarea de către autoritățile competente, potrivit legii, a unui certificat de înmatriculare, precum și a plăcuțelor cu numărul de înmatriculare atribuit și transcrierile necesare în certificatul de înmatriculare și în cartea de identitate a vehiculului.
+(3) Operațiunile prevăzute la alin. (2) se realizează pe baza datelor de identificare ale vehiculului, ale proprietarului și, după caz, ale deținătorului mandatat și condiționează eliberarea de către autoritățile competente, potrivit legii, a unui certificat de înmatriculare, precum și a plăcuțelor cu numărul de înmatriculare atribuit și transcrierile necesare în certificatul de înmatriculare.
 
 (4) În cazul transmiterii dreptului de proprietate asupra unui vehicul, datele noului proprietar se înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate constituit de Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor simultan cu menționarea încetării calității de titular al înmatriculării a fostului proprietar. Pentru realizarea acestei operațiuni, noul proprietar este obligat să solicite autorității competente de înmatriculare transcrierea transmiterii dreptului de proprietate, în termen de 90 de zile de la data dobândirii dreptului de proprietate asupra vehiculului.
 
