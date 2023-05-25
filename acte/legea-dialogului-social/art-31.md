@@ -18,7 +18,7 @@ c) pentru a permite examinarea situației în mod adecvat, angajatorii vor trans
 
 (ii) informații detaliate privind efectivele unității, situația și politica socială;
 
-(iii) alte informații necesare solicitate de organizațiile sindicale și/sau de reprezentanții angajaților/lucrătorilor, precum și de experții care le asistă..
+(iii) alte informații necesare solicitate de organizațiile sindicale sau de reprezentanții angajaților/lucrătorilor, precum și de persoanele terțe care le asistă.
 
 (2) Informarea și consultarea angajaților/lucrătorilor reprezentați conform art. 102 alin. (1) lit. B, cu privire la deciziile care pot duce la modificări importante în organizarea muncii, în relațiile contractuale sau în raporturile de muncă, acestea incluzând, dar nelimitându-se la: situațiile de transfer de întreprindere, achiziții, fuziuni, concedieri colective, închideri de unități de producție etc., se fac după cum urmează:
 

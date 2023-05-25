@@ -12,14 +12,14 @@ cale: ["Titlul II", "Capitolul IV"]
 
 a) procesul-verbal al ședinței statutare a organului abilitat să hotărască modificarea statutului și/sau a componenței organelor de conducere;
 
-b) copie a hotărârii judecătorești de dobândire a personalității juridice și copie a ultimei hotărâri judecătorești de modificare a statutului sau a componenței organelor de conducere, după caz;
+b) copie a hotărârii judecătorești definitive de dobândire a personalității juridice și copie a ultimei hotărâri judecătorești definitive de modificare a statutului sau a componenței organelor de conducere, după caz;
 
 c) statutul în forma modificată, după caz;
 
-d) lista cu membrii organului de conducere, care va cuprinde: numele, prenumele, codul numeric personal, funcția sindicală și durata mandatului;
+d) lista cu membrii organului executiv de conducere, care va cuprinde: numele, prenumele, codul numeric personal, funcția sindicală a membrilor și durata mandatului;
 
 e) dovada noului sediu, dacă este cazul.
 
 (3) Pentru înscrierea modificărilor statutului și/sau a componenței organelor de conducere ale organizației sindicale prevăzută la alin. (1) sunt aplicabile în mod corespunzător dispozițiile art. 45-51.
 
-(4) Instanța este obligată să menționeze în registrul special modificările din statut, precum și schimbările din compunerea organului executiv de conducere al organizației sindicale.
+(4) Instanța este obligată să menționeze în registrul special prevăzut la art. 49 alin. (1) modificările din statut, precum și schimbările din componența organului executiv de conducere al organizației sindicale.

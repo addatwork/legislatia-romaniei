@@ -8,7 +8,7 @@ cale: ["Titlul III", "Capitolul I", "Secțiunea 1"]
 
 (1) Organizațiile patronale se constituie prin asocierea liberă, după cum urmează:
 
-a) patronii/angajatorii se pot asocia pentru constituirea unui patronat sau a unei federații a angajatorilor/lucrătorilor;
+a) patronii/angajatorii se pot asocia pentru constituirea unui patronat/federație patronală/a angajatorilor;
 
 b) societățile cooperative, persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale autorizate, care au calitatea de angajatori, potrivit legii, pot constitui și/sau adera la un patronat;
 
@@ -20,11 +20,11 @@ d) două sau mai multe federații patronale/ale angajatorilor pot constitui o co
 
 (3) Federațiile și confederațiile patronale pot constitui din organizațiile afiliate uniuni patronale teritoriale.
 
-(4) Uniunile patronale teritoriale, constituite potrivit alin. (3), dobândesc personalitate juridică la cererea federațiilor sau a confederațiilor patronale care au hotărât constituirea acestora. În acest scop, împuternicitul special al federațiilor sau confederațiilor patronale va depune o cerere de dobândire a personalității juridice la tribunalul în a cărui rază teritorială își are sediul uniunea patronală teritorială, însoțită de copii ale următoarelor acte, semnate pentru conformitate pe fiecare pagină de către împuternicitul special:
+(4) Uniunile patronale teritoriale, constituite potrivit alin. (3), dobândesc personalitate juridică la cererea federațiilor sau a confederațiilor patronale care au hotărât constituirea acestora. În acest scop, împuternicitul special al federațiilor sau confederațiilor patronale va depune o cerere de dobândire a personalității juridice la tribunalul în a cărui rază teritorială își are sediul uniunea patronală teritorială, la care se anexează două exemplare, semnate pentru conformitate cu originalul pe fiecare pagină de către împuternicitul special, ale următoarelor documente:
 
-a) hotărârea de constituire a uniunii, potrivit statutului;
+a) hotărârea definitivă a federației sau a confederației de constituire a uniunii, potrivit statutului;
 
-b) statutul federațiilor sau confederațiilor patronale care au hotărât constituirea uniunii, hotărârile judecătorești de dobândire a personalității juridice de către acestea, rămase definitive;
+b) statutul federațiilor sau confederațiilor patronale care au hotărât constituirea uniunii, hotărârile judecătorești definitive de dobândire a personalității juridice de către acestea, precum și ultimele hotărâri judecătorești privind modificarea statutului și/sau a organelor de conducere, după caz;
 
 c) statutul uniunii patronale teritoriale;
 
@@ -32,7 +32,7 @@ d) lista membrilor din organele de conducere, conținând numele, prenumele, cod
 
 e) dovada sediului uniunii.
 
-(5) Un patron poate fi afiliat la mai multe patronate, conform obiectelor de activitate înregistrate la Registrul Comerțului, pentru protejarea intereselor specifice fiecărui obiect de activitate.
+(5) Un patron/angajator poate fi afiliat la mai multe patronate, conform obiectelor de activitate înregistrate la registrul comerțului, pentru protejarea intereselor specifice fiecărui obiect de activitate. În scopul constatării reprezentativității la nivelul unui sector de negociere colectivă, un angajator poate fi reprezentat de un singur patronat sau de o singură federație patronală, respectiv de o singură confederație patronală.
 
 (6) O organizație patronală se poate afilia numai la o singură organizație patronală de rang imediat superior.
 

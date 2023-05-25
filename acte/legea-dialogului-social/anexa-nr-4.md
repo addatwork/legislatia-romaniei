@@ -19,7 +19,7 @@ Fișa grevei (pentru informarea operativă a ministerului responsabil cu dialogu
 | 1. | Unitatea la care s-a declanșat greva |  |
 | 2. | Numărul de înregistrare al conflictului colectiv de muncă |  |
 | 3. | Obiectul de activitate al unității, conform cod CAEN |  |
-| 4. | Sectorul de activitate, conform legii |  |
+| 4. | Sectorul de negociere colectivă, conform legii |  |
 | 5. | Tipul grevei (avertisment/propriu-zisă) |  |
 | 6. | Numele reprezentanților greviștilor și date de contact |  |
 | 7. | Numărul membrilor de sindicat care au declanșat greva |  |

@@ -18,7 +18,7 @@ d) soluționarea pe calea dialogului tripartit a diferendelor de natură social�
 
 e) negocierea și încheierea acordurilor și pactelor sociale, precum și a altor înțelegeri la nivel național și monitorizarea aplicării acestora;
 
-f) stabilirea sectoarelor de negociere colectivă în care partenerii sociali convin să negocieze colectiv, care se aprobă prin hotărâre a Guvernului;
+f) stabilirea sectoarelor de negociere colectivă în care partenerii sociali convin să negocieze colectiv se aprobă prin ordin al ministrului responsabil cu dialogul social, publicat în Monitorul Oficial al României, Partea I;
 
 g) analizarea și dezbaterea plângerilor sindicale și patronale înaintate la Biroul Internațional al Muncii, al Organizației Internaționale a Muncii, în conformitate cu prevederile din Constituția acesteia;
 

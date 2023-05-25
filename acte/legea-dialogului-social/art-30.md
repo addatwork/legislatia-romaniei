@@ -6,9 +6,9 @@ cale: ["Titlul II", "Capitolul II", "Secțiunea a 5-a"]
 
 # Articolul 30
 
-(1) Angajatorul invită sindicatul reprezentativ la nivel de unitate să participe la lucrările consiliului de administrație sau ale altui organ asimilat acestuia, numai la discutarea problemelor de interes profesional și social cu impact asupra angajaților/lucrătorilor, în condițiile Legii nr. 467/2006 privind stabilirea cadrului general de informare și consultare a angajaților, cu modificările și completările ulterioare.
+(1) Angajatorul invită organizațiile sindicale reprezentative la nivel de unitate să participe la lucrările consiliului de administrație sau ale altui organ asimilat acestuia, la discutarea problemelor de interes profesional, economic și social cu impact asupra angajaților/lucrătorilor, în condițiile Legii nr. 467/2006 privind stabilirea cadrului general de informare și consultare a angajaților, cu modificările și completările ulterioare.
 
-(2) În cazul în care nu există sindicat reprezentativ la nivel de unitate, organizațiile sindicale împreună cu angajații/lucrătorii își desemnează un reprezentant ales să participe potrivit prevederilor alin. (1).
+(2) În cazul în care nu există organizație sindicală reprezentativă la nivel de unitate, sindicatele din unitate își desemnează un reprezentant ales să participe potrivit prevederilor alin. (1).
 
 (3) În scopul apărării drepturilor și promovării intereselor profesionale, economice și sociale, angajații/lucrătorii, reprezentați conform prevederilor art. 102 alin. (1) lit. B, vor primi de la angajatori sau de la organizațiile acestora informațiile necesare pentru negocierea contractelor colective de muncă sau, după caz, pentru încheierea acordurilor colective de muncă privind raporturile de serviciu, în condițiile legii.
 

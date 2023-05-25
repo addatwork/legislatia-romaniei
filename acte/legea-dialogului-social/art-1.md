@@ -28,7 +28,7 @@ c) negociere colectivă - toate formele de negociere care au loc între angajato
 
 7. sindicat - formă de organizare voluntară a angajaților/lucrătorilor în scopul apărării, susținerii drepturilor și promovării intereselor lor profesionale, economice, cultural-artistice, sportive sau sociale în relația cu angajatorul;
 
-8. organizație sindicală - denumire generică pentru sindicat, federație sindicală și confederație sindicală. Se constituie pe baza dreptului de liberă asociere a angajaților/lucrătorilor, în scopul promovării intereselor lor profesionale, economice, sociale, cultural-artistice și sportive, precum și al apărării drepturilor individuale și colective ale acestora prevăzute în contractele colective și individuale de muncă, în acordurile colective de muncă și raporturile de serviciu, în convențiile colective de muncă, precum și în legislația națională, în pactele, tratatele și convențiile internaționale la care România este parte;
+8. organizație sindicală - denumire generică pentru sindicat, federație sindicală, confederație sindicală și uniune sindicală teritorială. Se constituie pe baza dreptului de liberă asociere a angajaților/lucrătorilor, în scopul promovării intereselor lor profesionale, economice, sociale, cultural-artistice și sportive, precum și al apărării drepturilor individuale și colective ale acestora prevăzute în contractele colective și individuale de muncă, în acordurile colective de muncă și raporturile de serviciu, în convențiile colective de muncă, precum și în legislația națională, în pactele, tratatele și convențiile internaționale la care România este parte;
 
 9. reprezentanți ai angajaților/lucrătorilor - persoanele alese conform procedurii stabilite prin prezenta lege și mandatate de către angajați/lucrători să îi reprezinte, potrivit legii;
 
@@ -52,13 +52,13 @@ c) negociere colectivă - toate formele de negociere care au loc între angajato
 
 19. acord - orice formă de înțelegere încheiată în formă scrisă între partenerii sociali și care produce efecte numai între părțile semnatare;
 
-20. depozitar al contractului colectiv de muncă - autoritatea publică ce are competența să înregistreze contractele colective de muncă;
+20. depozitar al contractului/acordului colectiv de muncă - autoritatea publică ce are competența să înregistreze contractele/acordurile colective de muncă;
 
 21. unitate - formă de organizare a unui angajator, care funcționează ca întreprindere, companie, organizație cooperatistă, societate, instituție/autoritate publică sau orice altă formă de organizare, potrivit legii, cu personalitate juridică, și în care angajații/lucrătorii prestează muncă într-un anumit domeniu de activitate;
 
 22. grup de unități - formă de organizare voluntară în vederea negocierii colective la acest nivel, cu sau fără personalitate juridică; se poate constitui din două sau mai multe unități, din același sector de negociere colectivă sau din sectoare de negociere colectivă diferite. Companiile naționale, regiile autonome, societățile cu unic acționar/asociat statul român sau autoritatea administrației publice locale, instituțiile sau autoritățile publice pot constitui grupuri de unități dacă au în componență, în subordine ori în coordonare alte persoane juridice care au calitatea de angajator;
 
-23. sectoare de negociere colectivă - sectoarele economiei naționale în care partenerii sociali convin să negocieze colectiv, care se stabilesc de către Consiliul Național Tripartit pentru Dialog Social și se aprobă prin hotărâre a Guvernului;
+23. sectoare de negociere colectivă - sectoarele economiei naționale în care partenerii sociali convin să negocieze colectiv se stabilesc de către Consiliul Național Tripartit pentru Dialog Social și se aprobă prin ordin al ministrului responsabil cu dialogul social, publicat în Monitorul Oficial al României, Partea I;
 
 24. conflict de muncă - conflictul dintre angajați/lucrători și angajatori privind interesele cu caracter economic, profesional, social ori alte drepturi rezultate din desfășurarea raporturilor de muncă sau de serviciu. Conflictele de muncă pot fi colective sau individuale;
 
@@ -66,7 +66,7 @@ c) negociere colectivă - toate formele de negociere care au loc între angajato
 
 a) începerea, desfășurarea sau încheierea negocierilor privind contractele ori acordurile colective de muncă;
 
-b) neacordarea, în mod colectiv, a unor drepturi individuale prevăzute de contractele colective de muncă aplicabile, în condițiile în care a fost început un litigiu în acest sens în instanță și nu s-a finalizat în termen de maximum 45 de zile, pentru:
+b) neacordarea, în mod colectiv, a unor drepturi individuale prevăzute de contractele colective de muncă/acordurile colective de muncă aplicabile, în condițiile în care a fost început un litigiu în acest sens în instanță și nu s-a finalizat în termen de maximum 45 de zile, calculat de la data primului termen de judecată, pentru:
 
 (i) cel puțin 10 angajați/lucrători, dacă angajatorul are încadrați mai mult de 20 de salariați și mai puțin de 100 de salariați;
 
@@ -82,7 +82,7 @@ b) neacordarea, în mod colectiv, a unor drepturi individuale prevăzute de cont
 
 29. grevă - încetarea voluntară și colectivă a lucrului de către angajați/lucrători;
 
-30. grevă împotriva politicii sociale și economice a Guvernului - încetarea voluntară și colectivă a lucrului de către angajați/lucrători ca urmare a efectelor politicilor sociale sau economice care au condus la diminuarea unor drepturi prevăzute de contractele/acordurile colective de muncă aplicabile la data adoptării politicilor respective;
+30. grevă împotriva politicii sociale și economice a Guvernului - încetarea voluntară și colectivă a lucrului de către angajați/lucrători ca urmare a efectelor politicilor sociale sau economice care conduc la diminuarea unor drepturi prevăzute de contractele/acordurile colective de muncă aplicabile la data adoptării politicilor respective;
 
 31. comitet de grevă - organism constituit din reprezentanți desemnați de către organizatorii grevei dintre angajații/lucrătorii greviști, care funcționează pe toată durata grevei, cu scopul de a participa în toate acțiunile administrative sau judiciare efectuate pentru rezolvarea conflictului colectiv de muncă, pentru ajungerea la un acord care să încheie greva cu aceleași efecte ca cele prevăzute în condițiile unui contract colectiv de muncă;
 

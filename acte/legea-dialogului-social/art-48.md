@@ -10,4 +10,4 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (2) Termenul de apel este de 15 zile și curge de la data comunicării hotărârii.
 
-(3) Apelul se judecă cu celeritate, în cel mult 45 de zile, cu citarea împuternicitului special. Instanța de apel redactează decizia în termen de 5 zile de la pronunțare.
+(3) Apelul se judecă cu citarea împuternicitului special în termen de 30 de zile. Instanța de apel redactează decizia și restituie dosarul tribunalului în termen de 5 zile de la pronunțare.

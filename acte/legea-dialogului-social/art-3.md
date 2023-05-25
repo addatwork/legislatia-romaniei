@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 (3) Pentru constituirea unui sindicat este necesar un număr de cel puțin 10 angajați/lucrători din aceeași unitate sau de cel puțin 20 de angajați/lucrători din unități diferite ale aceluiași sector de negociere colectivă.
 
-(4) Nicio persoană nu poate fi constrânsă să facă sau să nu facă parte, să se afilieze sau nu, ori să se retragă sau să nu se retragă dintr-o organizație sindicală constituită la nivelul unității sau într-o altă unitate.
+(4) Nicio persoană nu poate să fie constrânsă să facă sau să nu facă parte, să se afilieze sau nu ori să se retragă sau să nu se retragă dintr-o organizație sindicală.
 
 (5) O persoană poate face parte, în același timp, numai dintro singură organizație sindicală la același angajator.
 

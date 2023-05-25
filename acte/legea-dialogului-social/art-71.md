@@ -28,7 +28,7 @@ i) elaborează și implementează politici de ocupare și plasare a forței de m
 
 j) elaborează strategii și politici de dezvoltare economico-socială la nivel sectorial și național, în condițiile legii;
 
-k) înființează și administrează, în condițiile legii, în interesul membrilor lor, societăți mass-media, unități sociale, de cultură, de învățământ și cercetare în domeniul propriu de interes, societăți de asigurări, precum și bancă proprie;
+k) înființează și administrează, în condițiile legii, în interesul membrilor lor, societăți mass-media, unități sociale, societăți comerciale, de cultură, de învățământ și cercetare în domeniul propriu de interes, societăți de asigurări, precum și bancă proprie;
 
 l) organizează expoziții și conferințe cu profil profesional.
 

@@ -20,7 +20,7 @@ d) organizațiile sindicale membre cumulează un număr de membri de cel puțin 
 
 B. la nivel de sector de negociere colectivă sau grup de unități:
 
-a) au statut legal de sindicat sau de federație sindicală;
+a) au statut legal de federație sindicală;
 
 b) au independență organizatorică și patrimonială;
 
@@ -36,7 +36,7 @@ c) numărul de membri ai sindicatului sau, după caz, ai sindicatelor componente
 
 (2) Federațiile sindicale pot fi reprezentative concomitent în mai multe sectoare de negociere colectivă, la nivelul mai multor grupuri de unități sau la nivelul mai multor unități dacă îndeplinesc cumulativ condițiile prevăzute la alin. (1) lit. B sau C, după caz, la nivelul mai multor sectoare de negociere colectivă, la nivelul mai multor grupuri de unități sau la nivelul mai multor unități, după caz.
 
-(3) Îndeplinirea de către organizațiile sindicale a condițiilor de reprezentativitate se constată, la cererea acestora, de către instanța competentă în a cărei rază teritorială își au sediul, prin depunerea la instanță a documentației prevăzute la art. 55.
+(3) Îndeplinirea de către organizațiile sindicale a condițiilor de reprezentativitate prevăzute la alin. (1) lit. A și B se constată, la cererea acestora, prin hotărâre de către Tribunalul București, iar îndeplinirea de către organizațiile sindicale a condițiilor de reprezentativitate prevăzute la alin. (1) lit. C se constată la cererea acestora de către judecătoria în a cărei rază teritorială își au sediul, prin depunerea la instanță a documentației prevăzute la art. 55.
 
 (4) Hotărârea se motivează și se comunică în 5 zile de la pronunțare.
 

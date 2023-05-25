@@ -12,7 +12,7 @@ I. Componența comisiilor de dialog social Din cadrul comisiilor de dialog socia
 
 1. reprezentanți ai ministerelor - secretarii de stat, precum și conducătorii instituțiilor publice, autorități și agenții aflate în coordonarea sau subordonarea ministerelor, numiți prin ordin al ministrului;
 
-2. reprezentanți ai partenerilor sociali - reprezentanții confederațiilor sindicale și patronale reprezentative la nivel național conform copiilor hotărârilor judecătorești definitive depuse la secretariatul comisiei de dialog social. Organizațiile sindicale și patronale, membre ale comisiilor de dialog social, vor desemna prioritar din cadrul federațiilor sectoriale reprezentative afiliate câte un titular și câte un supleant pentru comisiile de dialog social de la nivelul ministerelor și al instituțiilor publice prevăzute la art. 89 alin. (1) din prezenta lege.
+2. reprezentanți ai partenerilor sociali - reprezentanții confederațiilor sindicale și patronale reprezentative la nivel național conform copiilor hotărârilor judecătorești depuse la secretariatul comisiei de dialog social. Organizațiile sindicale și patronale, membre ale comisiilor de dialog social, desemnează prioritar din cadrul federațiilor sectoriale reprezentative afiliate câte un titular și un supleant pentru comisiile de dialog social de la nivelul ministerelor și al instituțiilor publice prevăzute la art. 89 alin. (1).
 
 La ședințele comisiilor de dialog social la nivelul administrației publice centrale participă:
 

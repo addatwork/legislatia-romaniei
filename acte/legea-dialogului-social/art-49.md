@@ -12,4 +12,4 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (3) Certificatul de înscriere a federației, confederației sindicale și a uniunii sindicale teritoriale în registrul special al tribunalului se comunică acestora în termen de 5 zile de la înscriere.
 
-(4) Ministerul responsabil cu dialogul social are acces liber și gratuit la informațiile din baza de date conținute în registrul special.
+(4) Ministerul responsabil cu dialogul social are acces liber și gratuit la informațiile din baza de date conținute în registrul special prevăzut la alin. (1), cu respectarea prevederilor Regulamentului (UE) 2016/679.

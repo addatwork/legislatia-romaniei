@@ -8,7 +8,7 @@ cale: ["Titlul V"]
 
 (1) Președinția comisiilor de dialog social se asigură astfel:
 
-a) la nivelul fiecărui minister, de către un secretar de stat sau, în situații excepționale și cu acordul partenerilor de dialog social, de către un alt reprezentant al ministerului, împuternicit prin ordin al ministrului;
+a) la nivelul fiecărui minister, de către un secretar de stat sau, în situații excepționale și cu acordul partenerilor sociali, de către un alt reprezentant al ministerului, împuternicit prin ordin al ministrului;
 
 b) la nivelul celorlalte instituții/autorități publice prevăzute la art. 89 alin. (1), de către un reprezentant numit de conducătorul instituției/autorității publice;
 

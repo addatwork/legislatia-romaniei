@@ -6,11 +6,11 @@ cale: ["Titlul VI", "Capitolul I"]
 
 # Articolul 98
 
-(1) În termen de 5 zile calendaristice de la data declanșării procedurilor de negociere prevăzute de art. 97, angajatorul sau organizația patronală are obligația să convoace toate părțile îndreptățite în vederea negocierii contractului colectiv de muncă.
+(1) În termen de 15 zile calendaristice de la data declanșării procedurilor de negociere prevăzute de art. 97 alin. (3) la acel nivel, angajatorul are obligația să convoace toate părțile îndreptățite în vederea negocierii contractului colectiv de muncă și să organizeze prima ședința de negociere.
 
-(2) La prima reuniune a părților se stabilesc informațiile publice și cu caracter confidențial pe care angajatorul sau organizația patronală le va pune la dispoziția părții sindicale și/sau a reprezentanților angajaților/lucrătorilor și data până la care urmează a îndeplini această obligație.
+(2) La prima ședință a părților se stabilesc informațiile publice și cu caracter confidențial pe care angajatorul sau organizația patronală le va pune la dispoziția părții sindicale sau a reprezentanților angajaților/lucrătorilor și data până la care urmează a îndeplini această obligație.
 
-(3) Regimul informațiilor confidențiale puse la dispoziție de angajator este cel stabilit prin Legea nr. 467/2006, cu modificările și completările ulterioare.
+(3) Regimul informațiilor confidențiale puse la dispoziție de angajator este cel stabilit prin Legea nr. 467/2006 privind stabilirea cadrului general de informare și consultare a angajaților, cu modificările și completările ulterioare.
 
 (4) Informațiile pe care angajatorul le va pune la dispoziția părții sindicale și/sau a reprezentanților angajaților/lucrătorilor, trebuie să permită o analiză a situației economico-financiare și vor cuprinde cel puțin date referitoare la:
 
@@ -24,7 +24,7 @@ d) măsurile propuse privind protecția drepturilor angajaților/ lucrătorilor 
 
 e) măsuri propuse de angajator privind promovarea îmbunătățirii securității și sănătății în muncă a angajaților/ lucrătorilor pe următoarea perioadă contractuală.
 
-(5) Părțile vor consemna în procesul-verbal al primei reuniuni următoarele:
+(5) Părțile vor consemna în procesul-verbal al primei ședințe următoarele:
 
 a) componența nominală a echipelor de negociere pentru fiecare parte, în baza unei împuterniciri scrise;
 
@@ -32,15 +32,15 @@ b) nominalizarea persoanelor mandatate să semneze contractul colectiv de muncă
 
 c) durata maximă a negocierilor convenită de părți;
 
-d) locul și calendarul reuniunilor;
+d) locul și calendarul ședințelor;
 
-e) în cazul sindicatului/organizației sindicale, existența dovezii reprezentativității;
+e) în cazul sindicatelor afiliate, existența dovezii reprezentativității sindicatului, federației sau confederației, după caz, iar în cazul sindicatelor nereprezentative și neafiliate, numărul de membri de sindicat din unitate;
 
 f) în cazul în care nu există organizații sindicale, dovada alegerii reprezentanților angajaților/lucrătorilor, în conformitate cu dispozițiile art. 57 și 58;
 
 g) existența dovezii convocării tuturor părților îndreptățite să participe la negociere;
 
-h) pentru negocierile la nivel de unitate existența dovezii personalității juridice a sindicatelor;
+h) pentru negocierile la nivel de unitate existența dovezii personalității juridice a organizațiilor sindicale;
 
 i) alte detalii privind negocierea.
 

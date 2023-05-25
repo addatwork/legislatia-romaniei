@@ -14,11 +14,11 @@ cale: ["Titlul II", "Capitolul II", "Secțiunea a 3-a"]
 
 a) procesul-verbal al ședinței statutare a organului abilitat să hotărască modificarea statutului și/sau a componenței organelor de conducere;
 
-b) copie a hotărârii judecătorești de dobândire a personalității juridice și copie a ultimei hotărâri judecătorești de modificare a statutului sau a componenței organelor de conducere, după caz;
+b) copie a hotărârii judecătorești definitive de dobândire a personalității juridice și copie a ultimei hotărâri judecătorești definitive de modificare a statutului sau a componenței organelor de conducere, după caz;
 
 c) statutul, în forma modificată, după caz;
 
-d) lista cu membrii organului de conducere, care va cuprinde numele, prenumele, codul numeric personal și funcția sindicală;
+d) lista cu membrii organului executiv de conducere, care va cuprinde numele, prenumele, codul numeric personal și funcția sindicală a membrilor;
 
 e) dovada sediului, dacă este cazul.
 

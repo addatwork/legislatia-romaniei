@@ -12,7 +12,7 @@ cale: ["Titlul III", "Capitolul I", "Secțiunea a 3-a"]
 
 (3) Organizațiile patronale pot desfășura, în condițiile legii, și alte activități specifice generatoare de venituri, cum sunt:
 
-a) înființarea și administrarea de unități de pregătire, certificare profesională și consultanță în domeniile specifice sectoarelor de activitate din economia națională pe care le reprezintă, potrivit legii;
+a) înființarea și administrarea de unități de pregătire, certificare profesională și consultanță în domeniile specifice sectoarelor de negociere colectivă din economia națională pe care le reprezintă, potrivit legii;
 
 b) desfășurarea de activități de certificare profesională, perfecționare și reconversie profesională, potrivit legii;
 

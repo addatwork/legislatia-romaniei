@@ -10,7 +10,7 @@ cale: ["Titlul VI", "Capitolul I"]
 
 (2) Inițiativa negocierii colective aparține oricăruia dintre partenerii sociali.
 
-(3) Inițiatorul negocierii colective, potrivit alin. (2), poate face acest demers cu cel puțin 60 de zile calendaristice înaintea expirării contractelor colective de muncă sau a expirării perioadei de aplicabilitate a clauzelor stipulate în actele adiționale la contractele colective de muncă.
+(3) În cazul în care există încheiat un contract colectiv de muncă în vigoare, inițiatorul negocierii colective, potrivit alin. (2), poate iniția negocierea cu cel puțin 60 de zile calendaristice înaintea expirării contractelor colective de muncă sau a expirării perioadei de aplicabilitate a clauzelor stipulate în actele adiționale la contractele colective de muncă la nivel de unitate/grup de unități/sector de negociere colectivă.
 
 (4) Durata negocierii este de maximum 45 de zile. Durata maximă poate fi depășită doar prin acordul părților.
 

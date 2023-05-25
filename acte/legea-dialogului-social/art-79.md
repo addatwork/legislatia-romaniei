@@ -16,7 +16,7 @@ b) au independență organizatorică și patrimonială;
 
 c) au structuri teritoriale în cel puțin jumătate plus unu din județele României, inclusiv în municipiul București;
 
-d) au ca membri patroni ale căror unități cuprind cel puțin 7% din angajații/lucrătorii din economia națională, cu excepția angajaților/lucrătorilor din sectorul bugetar;
+d) au ca membri patroni ale căror unități cuprind cel puțin 7% din angajații/lucrătorii din economia națională, cu excepția angajaților/lucrătorilor din sistemul bugetar;
 
 B. la nivel de sector de negociere colectivă:
 
@@ -24,7 +24,7 @@ a) au statut legal de patronat/federație patronală;
 
 b) au independență organizatorică și patrimonială;
 
-c) au ca membri patroni ale căror unități cuprind cel puțin 10% din efectivul angajaților/lucrătorilor sectorului de negociere colectivă, cu excepția angajaților/lucrătorilor din sectorul bugetar;
+c) au ca membri patroni ale căror unități cuprind cel puțin 10% din efectivul angajaților/lucrătorilor sectorului de negociere colectivă, cu excepția angajaților/lucrătorilor din sistemul bugetar.
 
 C. la nivel de unitate, reprezentativ de drept este angajatorul.
 
