@@ -62,6 +62,8 @@ cale: ["Capitolul I"]
 
 26. reprezentant legal - părintele sau persoana desemnată, potrivit legii, să exercite drepturile și să îndeplinească obligațiile față de persoana cu handicap;
 
+26^1. sistem național de management privind dizabilitatea - sistem informatic implementat de Autoritatea Națională pentru Protecția Drepturilor Persoanelor cu Dizabilități destinat gestionării relațiilor dintre direcțiile generale de asistență socială și protecția copilului, ca instituții publice cu rol în administrarea și acordarea beneficiilor de asistență socială și a serviciilor sociale, persoanele cu dizabilități și/sau aparținătorii acestora. Sistemul național de management privind dizabilitatea permite colectarea, stocarea și diseminarea către autoritățile administrației publice centrale și locale, beneficiari individuali și parteneri instituționali a informațiilor referitoare la persoanele cu dizabilități, copii și adulți, încadrate în grad de handicap sau care solicită evaluarea în vederea încadrării în grad și tip de handicap ori pentru care Comisia superioară a dispus măsura reevaluării;
+
 27. șanse egale - rezultatul procesului de egalizare a șanselor, prin care diferitele structuri ale societății și mediului sunt accesibile tuturor, inclusiv persoanelor cu handicap;
 
 28. tehnologie asistivă și de acces - tehnologia care asigură accesul cu șanse egale al persoanelor cu handicap la mediul fizic, informațional și comunicațional;

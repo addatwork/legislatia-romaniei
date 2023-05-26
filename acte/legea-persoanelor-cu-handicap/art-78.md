@@ -14,6 +14,8 @@ cale: ["Capitolul V"]
 
 (2) Autoritățile și instituțiile publice, persoanele juridice, publice sau private, care au cel puțin 50 de angajați, au obligația de a angaja persoane cu handicap într-un procent de cel puțin 4% din numărul total de angajați.
 
+(2^1) La stabilirea procentului prevăzut la alin. (2) nu se iau în calcul asistenții personali ai persoanelor cu handicap grav angajați în condițiile legii.
+
 (3) Autoritățile și instituțiile publice, precum și persoanele juridice, publice sau private, care nu angajează persoane cu handicap în condițiile prevăzute la alin. (2), pot opta pentru una dintre următoarele obligații:
 
 a) să plătească, lunar, către bugetul de stat o sumă reprezentând salariul de bază minim brut pe țară garantat în plată înmulțit cu numărul de locuri de muncă în care nu au angajat persoane cu handicap;
