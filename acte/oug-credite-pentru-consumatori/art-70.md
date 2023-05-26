@@ -12,4 +12,4 @@ cale: ["Capitolul VI"]
 
 (3) Prin excepție de la prevederile alin. (2), creanțele rezultate din contractele de credit pot fi cesionate și către entități ce au drept obiect de activitate emiterea de instrumente financiare securitizate în baza unui portofoliu de creanțe, în conformitate cu prevederile Legii nr. 31/2006 privind securitizarea creanțelor.
 
-(4) Prin excepție de la prevederile alin. (2), creanțele rezultate din contractele de credit neperformante, pentru care creditorul a declarat scadența anticipată ori a inițiat procedura executării silite a consumatorului, pot fi cesionate către entități care desfășoară activitatea de recuperare creanțe, astfel cum sunt definite la art. 7 pct. 17.
+(4) Prin excepție de la prevederile alin. (2), creanțele rezultate din contractele de credit pentru care perioada de rambursare stabilită contractual a expirat sau pentru care creditorul a declarat scadența anticipată ori a inițiat procedura executării silite a consumatorului pot fi cesionate către entitățile definite la art. 7 pct. 17.

@@ -10,7 +10,7 @@ cale: ["Capitolul VI"]
 
 (2) Cesionarul contractului de credit, respectiv cesionarul creanței, este obligat să aibă sediul social, o sucursală sau un reprezentant în România pentru rezolvarea eventualelor litigii și pentru a răspunde contravențional și/sau penal în fața autorităților publice.
 
-(3) Cesiunea se notifică de către cedent consumatorului, în termen de 10 zile calendaristice de la încheierea contractului de cesiune, prin scrisoare recomandată cu confirmare de primire.
+(3) Cesiunea se notifică de către cedent consumatorului, în termen de 10 zile calendaristice de la transferul dreptului de proprietate asupra creanțelor către noul creditor, prin scrisoare recomandată.
 
 (4) Notificarea este redactată în scris, într-un limbaj clar, vizibil și ușor de citit, fontul utilizat fiind Times New Roman, mărimea de minimum 12, pe hârtie, și vor menționa cel puțin următoarele:
 
@@ -20,7 +20,7 @@ b) numele creditorului original de la care a fost preluată creanța;
 
 c) data la care s-a realizat cesiunea;
 
-d) cuantumul sumei datorate și documentele ce atestă această sumă;
+d) cuantumul sumei datorate și documentele care atestă elementele componente ale acestei sume;
 
 e) conturile în care se vor efectua plățile.
 
