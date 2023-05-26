@@ -16,6 +16,12 @@ cale: ["Titlul I", "Capitolul II"]
 
 (2^2) Activitățile prevăzute în cadrul Proiectului major „Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România” și care nu au fost finalizate în perioada de eligibilitate sunt incluse în Programul național de cadastru și carte funciară, care se derulează până la finalizarea înregistrării sistematice a imobilelor la nivelul întregii țări și vor fi finanțate din veniturile proprii ale Agenției Naționale.
 
+(2^3) Pentru asigurarea continuității lucrărilor de înregistrare sistematică contractate în cadrul Proiectului major „Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România”, Agenția Națională de Cadastru și Publicitate Imobiliară va putea încheia acte adiționale, cu respectarea prevederilor legale în vigoare, prin acordul părților, pentru prelungirea cu maximum 1 an a termenelor de prestare a serviciilor din contractele având ca obiect lucrări de înregistrare sistematică și din acordurile-cadru încheiate, în care s-a prevăzut o clauză de reziliere de drept, fără notificare prealabilă și fără intervenția instanței de judecată, cauzată de depășirea cuantumului penalităților de întârziere, chiar și în situațiile în care aceasta este determinată de neîndeplinirea/întârzierea/îndeplinirea necorespunzătoare a obligațiilor legale ce revin unor terți.
+
+(2^4) Modificările contractelor rezultate ca urmare a aplicării prezentului articol nu constituie o modificare substanțială a contractului, nefiind necesară organizarea unei noi proceduri de atribuire, fiind asimilate situațiilor prevăzute la art. 221 alin. (1) lit. e) coroborat cu art. 221 alin. (7) din Legea nr. 98/2016 privind achizițiile publice, cu modificările și completările ulterioare.
+
+(2^5) Modificărilor aduse contractelor de servicii le sunt aplicabile prevederile Ordonanței de urgență a Guvernului nr. 66/2011 privind prevenirea, constatarea și sancționarea neregulilor apărute în obținerea și utilizarea fondurilor europene și/sau a fondurilor publice naționale aferente acestora, aprobată cu modificări și completări prin Legea nr. 142/2012, cu modificările și completările ulterioare.
+
 (3) Veniturile proprii ale Agenției Naționale și instituțiilor subordonate se constituie din:
 
 a) tarife aferente serviciilor și produselor furnizate de Agenția Națională și instituțiile subordonate;
