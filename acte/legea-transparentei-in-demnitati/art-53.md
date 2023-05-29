@@ -1,0 +1,11 @@
+---
+articol: 53
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 53
+
+(1) Constatarea contravenției prevăzute la art. 52 și aplicarea sancțiunii se fac de către personalul împuternicit în acest scop de către ministrul pentru societatea informațională, precum și de către personalul special abilitat din cadrul Ministerului Afacerilor Interne.
+
+(2) Contravenției prevăzute la art. 52 ii sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările ulterioare.

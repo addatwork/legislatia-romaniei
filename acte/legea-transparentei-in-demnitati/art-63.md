@@ -1,0 +1,25 @@
+---
+articol: 63
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul V"]
+---
+
+# Articolul 63
+
+(1) În cadrul cooperării internaționale, autoritățile străine competente pot solicita Serviciului de combatere a criminalității informatice conservarea imediată a datelor informatice ori a datelor referitoare la traficul informațional, existente într-un sistem informatic de pe teritoriul României, cu privire la care autoritatea străină urmează să formuleze o cerere de asistență judiciară internațională în materie penală.
+
+(2) Cererea de conservare imediată prevăzută la alin. (1) cuprinde următoarele:
+
+a) autoritatea care solicită conservarea;
+
+b) o scurtă prezentare a faptelor care fac obiectul urmăririi penale și încadrarea juridică a acestora;
+
+c) datele informatice care se solicită a fi conservate;
+
+d) orice informație disponibilă, necesară pentru identificarea deținătorului de date informatice și a localizării sistemului informatic;
+
+e) utilitatea datelor informatice și necesitatea conservării lor;
+
+f) intenția autorității străine de a formula o cerere de asistență judiciară internațională în materie penală.
+
+(3) Cererea de conservare se execută potrivit art. 54 pentru o perioada care nu poate fi mai mică de 60 de zile și este valabilă până la luarea unei decizii de către autoritățile române competente cu privire la cererea de asistență judiciară internațională în materie penală.

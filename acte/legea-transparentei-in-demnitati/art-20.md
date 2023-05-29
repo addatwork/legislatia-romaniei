@@ -1,0 +1,17 @@
+---
+articol: 20
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 20
+
+(1) În scopul acoperirii costurilor de operare și utilizare a Sistemului Electronic Național, fiecare persoană juridică ce utilizează procedura electronică pentru obținerea de servicii trebuie să plătească, după caz, operatorilor Sistemului Electronic Național un tarif anual de utilizare.
+
+(2) Cuantumul tarifului de utilizare și categoriile de utilizatori exceptate de la plata acestuia se stabilesc prin hotărâre a Guvernului.
+
+(3) Obligația de plata a tarifului de utilizare prevăzut la alin. (1) se naște în momentul înregistrării în sistem.
+
+(4) Persoanele fizice și instituțiile publice nu datorează tarife de utilizare.
+
+(5) Tariful prevăzut la alin. (1) se constituie venit la bugetul operatorilor Sistemului Electronic Național.

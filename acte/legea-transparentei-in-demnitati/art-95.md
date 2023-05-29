@@ -1,0 +1,19 @@
+---
+articol: 95
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 95
+
+(1) Nu sunt permise raporturile ierarhice directe în cazul în care funcționarii publici respectivi sunt soți sau rude de gradul I.
+
+(2) Prevederile alin. (1) se aplică și în cazul în care șeful ierarhic direct are calitatea de demnitar.
+
+(3) Persoanele care se află în una dintre situațiile prevăzute la alin. (1) sau (2) vor opta, în termen de 60 de zile, pentru încetarea raporturilor ierarhice directe sau renunțarea la calitatea de demnitar.
+
+(4) Orice persoană poate sesiza existența situațiilor prevăzute la alin. (1) sau (2).
+
+(5) Situațiile prevăzute la alin. (1) și neîndeplinirea obligației prevăzute la alin. (3) se constată de către șeful ierarhic superior al funcționarilor publici respectivi, care dispune încetarea raporturilor ierarhice directe dintre funcționarii publici soți sau rude de gradul I.
+
+(6) Situațiile prevăzute la alin. (2) și neîndeplinirea obligației prevăzute la alin. (3) se constată, după caz, de către primul-ministru, ministru sau prefect, care dispune încetarea raporturilor ierarhice directe dintre demnitar și funcționarul public soț sau rudă de gradul I.

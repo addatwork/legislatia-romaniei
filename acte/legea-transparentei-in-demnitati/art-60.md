@@ -1,0 +1,11 @@
+---
+articol: 60
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul V"]
+---
+
+# Articolul 60
+
+(1) Autoritățile judiciare române cooperează în mod direct, în condițiile legii și cu respectarea obligațiilor decurgând din instrumentele juridice internaționale la care România este parte, cu instituțiile având atribuții similare din alte state, precum și cu organizațiile internaționale specializate în domeniu.
+
+(2) Cooperarea, care se organizează și se desfășoară potrivit alin. (1), poate avea ca obiect, după caz, asistența judiciară internațională în materie penală, extrădarea, identificarea, blocarea, sechestrarea și confiscarea produselor și instrumentelor infracțiunii, desfășurarea anchetelor comune, schimbul de informații, asistența tehnică sau de altă natură pentru culegerea și analiza informațiilor, formarea personalului de specialitate, precum și alte asemenea activități.

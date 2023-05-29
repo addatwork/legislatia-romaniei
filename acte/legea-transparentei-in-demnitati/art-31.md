@@ -1,0 +1,9 @@
+---
+articol: 31
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul V"]
+---
+
+# Articolul 31
+
+Ministerul Dezvoltării Regionale și Administrației Publice și Ministerul pentru Societatea Informațională pot adopta, acolo unde se impune, norme obligatorii pentru utilizarea Sistemului Electronic Național, în funcție de gradul de dezvoltare a tehnologiei și de cerințele de securitate necesare.

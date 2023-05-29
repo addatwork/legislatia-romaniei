@@ -1,0 +1,11 @@
+---
+articol: 28
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul IV"]
+---
+
+# Articolul 28
+
+(1) În termen de 60 de zile de la intrarea în vigoare a prezentului titlu, toate autoritățile administrației publice vor transmite Ministerului Dezvoltării Regionale și Administrației Publice, Ministerului pentru Societatea Informațională și Ministerului Informațiilor Publice date cu privire la existența unei pagini proprii de Internet, prin care informațiile publice și serviciile publice sunt oferite prin intermediul mijloacelor electronice.
+
+(2) În termen de 60 de zile de la intrarea în vigoare a prezentului titlu, toate autoritățile administrației publice vor transmite Ministerului Dezvoltării Regionale și Administrației Publice, Ministerului pentru Societatea Informațională și Ministerului Informațiilor Publice date cu privire la sistemele informatice existente în cadrul acestora și la serviciile publice oferite prin intermediul acestora, precum și la categoriile de utilizatori cărora li se adresează.

@@ -1,0 +1,45 @@
+---
+articol: 99
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul IV"]
+---
+
+# Articolul 99
+
+(1) Persoanelor care exercită următoarele demnități publice și funcții publice de autoritate din cadrul autorităților și instituțiilor aflate exclusiv sub control parlamentar:
+
+a) membrii Curții de Conturi;
+
+b) președintele Consiliului Legislativ și președinții de secție;
+
+c) Avocatul Poporului și adjuncții săi;
+
+d) membrii Consiliului Concurenței;
+
+e) membrii Comisiei Naționale a Valorilor Mobiliare;
+
+f) guvernatorul, prim-viceguvernatorul, viceguvernatorii, membrii consiliului de administrație și angajații cu funcții de conducere ai Băncii Naționale a României;
+
+g) directorul Serviciului Român de Informații, prim-adjunctul și adjuncții săi;
+
+h) directorul Serviciului de Informații Externe și adjuncții săi;
+
+i) membrii Consiliului Comisiei de Supraveghere a Asigurărilor;
+
+j) membrii Consiliului Național al Audiovizualului;
+
+k) membrii consiliilor de administrație și ai comitetelor directoare ale Societății Române de Radiodifuziune și Societății Române de Televiziune;
+
+l) membrii Colegiului Consiliului Național pentru Studierea Arhivelor Securității;
+
+m) directorul general și membrii consiliului director al Agenției Naționale de Presa ROMPRES li se aplică dispozițiile art. 72 și regimul incompatibilităților prevăzut în prezentul titlu pentru miniștri și, respectiv, secretari de stat, precum și incompatibilitățile prevăzute în legi speciale.
+
+(2) Persoanele prevăzute la alin. (1) pot exercita funcții sau activități în domeniul didactic, al cercetării științifice și al creației literar-artistice.
+
+(3) Dispozițiile art. 73 și 74 se aplică în mod corespunzător și persoanelor prevăzute la alin. (1) de către comisiile de specialitate ale Parlamentului.
+
+(4) Persoanele care ocupa demnitățile publice și funcțiile publice de autoritate din cadrul autorităților și instituțiilor prevăzute la alin. (1), dacă se află într-un caz de incompatibilitate, vor informa, în termen de 15 zile, Biroul permanent al Camerei Deputaților și, respectiv, Senatului.
+
+(5) În termen de 60 de zile de la expirarea termenului prevăzut la alin. (4), persoanele care exercita demnitățile publice și funcțiile publice prevăzute la alin. (1) vor opta între aceste funcții și cele care sunt incompatibile cu acestea, demisionând din funcția care a generat cazul de incompatibilitate.
+
+(6) După expirarea termenului prevăzut la alin. (5), dacă starea de incompatibilitate continuă să existe, persoana care ocupă funcția sau demnitatea publică este considerată demisionată din aceasta funcție. Demisia se aduce la cunoștința Camerei Deputaților și, respectiv, Senatului. Hotărârea Camerei prin care se constată demisia se publică în Monitorul Oficial al României, Partea I.

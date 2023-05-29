@@ -1,0 +1,9 @@
+---
+articol: 66
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul V"]
+---
+
+# Articolul 66
+
+Autoritățile române competente pot transmite, din oficiu, autorităților străine competente, cu respectarea prevederilor legale privind protecția datelor cu caracter personal, informațiile și datele deținute, necesare pentru descoperirea infracțiunilor săvârșite prin intermediul sistemelor informatice sau pentru soluționarea de către autoritățile străine competente a cauzelor referitoare la aceste infracțiuni.

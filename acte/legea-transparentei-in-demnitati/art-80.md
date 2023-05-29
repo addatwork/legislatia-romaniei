@@ -1,0 +1,9 @@
+---
+articol: 80
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 80
+
+Incompatibilitățile privind demnitățile publice și funcțiile publice sunt cele reglementate de Constituție, de legea aplicabilă autorității sau instituției publice în care persoanele ce exercită o demnitate publică sau o funcție publică își desfășoară activitatea, precum și de dispozițiile prezentului titlu.

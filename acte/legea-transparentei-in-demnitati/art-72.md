@@ -1,0 +1,11 @@
+---
+articol: 72
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 72
+
+(1) Persoana care exercită funcția de membru al Guvernului, secretar de stat, subsecretar de stat sau funcții asimilate acestora, prefect ori subprefect este obligată să nu emită un act administrativ sau să nu încheie un act juridic ori să nu ia sau să nu participe la luarea unei decizii în exercitarea funcției publice de autoritate, care produce un folos material pentru sine, pentru soțul sau ori rudele sale de gradul I.
+
+(2) Obligațiile prevăzute în alin. (1) nu privesc emiterea, aprobarea sau adoptarea actelor normative.

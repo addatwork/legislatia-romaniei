@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul V"]
+---
+
+# Articolul 67
+
+Art. 29 din Legea nr. 365/2002 privind comerțul electronic, publicată în Monitorul Oficial al României, Partea I, nr. 483 din 5 iulie 2002, se abrogă.

@@ -1,0 +1,21 @@
+---
+articol: 73
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 73
+
+(1) Încălcarea obligațiilor prevăzute în art. 72 alin. (1) constituie abatere administrativă, dacă nu este o fapta mai grava, potrivit legii.
+
+(2) Actele administrative emise sau actele juridice încheiate prin încălcarea obligațiilor prevăzute în art. 72 alin. (1) sunt lovite de nulitate absolută.
+
+(3) Abrogat.
+
+(4) Abrogat.
+
+(5) Abrogat.
+
+(6) Abrogat.
+
+(7) Abrogat.

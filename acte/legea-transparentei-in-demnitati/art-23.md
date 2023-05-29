@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 23
+
+Orice persoană fizică sau juridică are dreptul de a accesa prin procedură electronică, în condițiile Legii nr. 544/2001 și ale prezentului titlu, informațiile și serviciile publice.

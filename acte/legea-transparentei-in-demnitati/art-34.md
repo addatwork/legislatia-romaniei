@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul I"]
+---
+
+# Articolul 34
+
+Prezentul titlu reglementează prevenirea și combaterea criminalității informatice, prin măsuri specifice de prevenire, descoperire și sancționare a infracțiunilor săvârșite prin intermediul sistemelor informatice, asigurându-se respectarea drepturilor omului și protecția datelor personale.

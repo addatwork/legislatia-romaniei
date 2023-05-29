@@ -1,0 +1,9 @@
+---
+articol: 40
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul II"]
+---
+
+# Articolul 40
+
+Ministerul Justiției, Ministerul Afacerilor Interne, Ministerul pentru Societatea Informațională, Serviciul Român de Informații și Serviciul de Informații Externe desfășoară programe speciale de pregătire și perfecționare a personalului cu atribuții în prevenirea și combaterea criminalității informatice.

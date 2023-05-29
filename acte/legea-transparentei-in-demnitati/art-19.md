@@ -1,0 +1,41 @@
+---
+articol: 19
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 19
+
+(1) Grupul de Promovare a Tehnologiei Informației în România, înființat prin Hotărârea Guvernului nr. 271/2001, aprobă proiectele din domeniul guvernării electronice, propune Guvernului alocarea fondurilor necesare prin bugetele anuale ale autorităților administrației publice și supervizează implementarea serviciilor publice prin procedură electronică, ținând cont de:
+
+a) prioritățile stabilite prin strategiile sectoriale din domeniu;
+
+b) planificarea fondurilor și controlul investițiilor realizate în domeniul tehnologiei informației;
+
+c) securitatea informațiilor;
+
+d) protecția datelor cu caracter personal;
+
+e) accesibilitatea, diseminarea și modul de conservare a informațiilor publice;
+
+f) accesibilitatea tehnologiei informației pentru persoanele cu handicap;
+
+g) alte elemente legate de guvernare electronică.
+
+(2) Grupul de Promovare a Tehnologiei Informației în România exercită și următoarele atribuții:
+
+a) propune alocarea resurselor necesare dezvoltării și administrării efective a inițiativelor de guvernare electronică;
+
+b) recomanda adaptări ale strategiei și priorităților naționale cu privire la guvernarea electronică;
+
+c) promovează utilizarea inovației în domeniul tehnologiei informației de către autoritățile administrației publice, inițiative ce implica cooperarea între mai multe autorități publice, prin sprijinirea proiectelor pilot, a proiectelor de cercetare și a utilizării tehnologiei informației;
+
+d) monitorizează modul de implementare a proiectelor de tehnologia informației, prin intermediul Ministerului pentru Societatea Informațională și al Ministerului Dezvoltării Regionale și Administrației Publice;
+
+e) coordonează, prin intermediul Ministerului pentru Societatea Informațională, programele implementate la nivelul administrației publice centrale, în scopul furnizării de servicii de guvernare electronică, și va urmări eficientizarea utilizării tehnologiei informației de către instituțiile publice ale administrației publice centrale;
+
+f) coordonează, prin intermediul Ministerului Dezvoltării Regionale și Administrației Publice și Ministerului pentru Societatea Informațională, programele implementate la nivelul administrației publice locale, în scopul furnizării de servicii de administrație electronică, și va urmări eficientizarea utilizării tehnologiei informației de către instituțiile publice ale administrației publice locale;
+
+g) coordonează activitatea Ministerului pentru Societatea Informațională în stabilirea politicilor care vor contribui la adoptarea, la nivel național, a unui set de standarde și recomandări în domeniul tehnologiei informației privind eficiența și securitatea sistemelor de guvernare electronică;
+
+h) coordonează activitatea Ministerului pentru Societatea Informațională și Ministerului Dezvoltării Regionale și Administrației Publice în stabilirea politicilor care vor contribui la adaptarea, la nivel național, a unui set de standarde și recomandări în domeniul tehnologiei informației privind interconectivitatea și interoperabilitatea sistemelor de guvernare electronică și a bazelor de date aferente.

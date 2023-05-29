@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 77
+
+Conflictele de interese pentru președinții și vicepreședinții consiliilor județene sau consilierii locali și județeni sunt prevăzute la art. 46 din Legea administrației publice locale nr. 215/2001, republicată, cu modificările și completările ulterioare.

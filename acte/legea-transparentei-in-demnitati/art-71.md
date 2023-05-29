@@ -1,0 +1,9 @@
+---
+articol: 71
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 71
+
+Principiile care stau la baza prevenirii conflictului de interese în exercitarea demnităților publice și funcțiilor publice sunt: imparțialitatea, integritatea, transparența deciziei și supremația interesului public.

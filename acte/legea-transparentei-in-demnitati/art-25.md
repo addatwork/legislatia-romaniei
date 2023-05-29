@@ -1,0 +1,11 @@
+---
+articol: 25
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul IV"]
+---
+
+# Articolul 25
+
+(1) Prin hotărâre a Guvernului se stabilesc autoritățile administrației publice care au obligativitatea de a aplica prevederile prezentului titlu, precum și formularele administrative și serviciile publice, respectiv termenele de la care acestea vor participa la procedura electronică.
+
+(2) Înregistrarea în Sistemul Electronic Național a autorităților administrației publice interesate să participe la procedura electronică se realizează gradual, cu avizul operatorilor acestui sistem, prin hotărâre a Guvernului.

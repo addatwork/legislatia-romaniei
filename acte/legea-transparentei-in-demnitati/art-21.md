@@ -1,0 +1,9 @@
+---
+articol: 21
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 21
+
+Ministerul Dezvoltării Regionale și Administrației Publice și Ministerul pentru Societatea Informațională vor elabora strategii de dezvoltare a Sistemului Electronic Național, în conformitate cu prioritățile și direcțiile stabilite de Grupul de Promovare a Tehnologiei Informației în România.

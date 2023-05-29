@@ -1,0 +1,21 @@
+---
+articol: 9
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul I"]
+---
+
+# Articolul 9
+
+(1) Prin prezentul titlu se înființează Sistemul Electronic Național ca sistem informatic de utilitate publică, în scopul asigurării accesului la informații publice și furnizării de servicii publice către persoane fizice și juridice.
+
+(2) Operatorii Sistemului Electronic Național sunt:
+
+a) Inspectoratul General pentru Comunicații și Tehnologia Informației din subordinea Ministerului pentru Societatea Informațională, pentru "Sistemul e-guvernare";
+
+b) Ministerul Dezvoltării Regionale și Administrației Publice, pentru "Sistemul e-administrație";
+
+c) autoritatea stabilită de Consiliul Suprem de Apărare a Țării, în condițiile aprobate de acesta, pentru Sistemul de apărare și siguranță națională.
+
+(3) Operatorii vor lua măsurile necesare pentru dezvoltarea Sistemului Electronic Național și vor asigura acțiunile de promovare a acestuia.
+
+(4) Operatorii vor utiliza standarde și proceduri de securitate care să asigure un grad ridicat de fiabilitate și siguranță a operațiunilor desfășurate în cadrul Sistemului Electronic Național, în acord cu practicile internaționale în domeniu.

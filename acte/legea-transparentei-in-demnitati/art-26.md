@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul IV"]
+---
+
+# Articolul 26
+
+În termen de 60 de zile de la înregistrarea în Sistemul Electronic Național, fiecare autoritate a administrației publice va transmite Ministerului pentru Societatea Informațională și Ministerului Dezvoltării Regionale și Administrației Publice formularele administrative tipizate care se utilizează în raporturile cu persoanele fizice și juridice, care vor fi disponibile prin intermediul Sistemului Electronic Național.

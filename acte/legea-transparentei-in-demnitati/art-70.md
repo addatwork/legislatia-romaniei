@@ -1,0 +1,9 @@
+---
+articol: 70
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 70
+
+Prin conflict de interese se înțelege situația în care persoana ce exercită o demnitate publică sau o funcție publică are un interes personal de natură patrimonială, care ar putea influența îndeplinirea cu obiectivitate a atribuțiilor care îi revin potrivit Constituției și altor acte normative.

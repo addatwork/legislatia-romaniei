@@ -1,0 +1,9 @@
+---
+articol: 64
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul V"]
+---
+
+# Articolul 64
+
+Dacă în executarea cererii formulate potrivit art. 63 alin. (1) se constată că un furnizor de servicii al altui stat este în posesia unor date referitoare la traficul informațional, Serviciul de combatere a criminalității informatice va informa de îndată despre aceasta autoritatea străină solicitantă, comunicând totodată informațiile necesare identificării respectivului furnizor de servicii.

@@ -1,0 +1,21 @@
+---
+articol: 30
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul IV"]
+---
+
+# Articolul 30
+
+Realizarea paginilor de Internet ale autorităților administrației publice se face având în vedere următoarele criterii de performanță:
+
+a) viteza de regăsire a informațiilor;
+
+b) accesibilitatea și disponibilitatea informațiilor și serviciilor publice oferite;
+
+c) relevanța informației prezentate;
+
+d) structurarea informațiilor;
+
+e) existența unor măsuri pentru protecția datelor cu caracter personal;
+
+f) existența unor măsuri de securitate pentru protejarea informației.

@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul II"]
+---
+
+# Articolul 37
+
+Autoritățile și instituțiile publice cu competențe în domeniu, în cooperare cu furnizorii de servicii, organizațiile neguvernamentale și alți reprezentanți ai societății civile promovează politici, practici, măsuri, proceduri și standarde minime de securitate a sistemelor informatice.

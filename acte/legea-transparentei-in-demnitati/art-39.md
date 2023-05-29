@@ -1,0 +1,11 @@
+---
+articol: 39
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul II"]
+---
+
+# Articolul 39
+
+(1) Ministerul Justiției, Ministerul Afacerilor Interne, Ministerul pentru Societatea Informațională, Serviciul Român de Informații și Serviciul de Informații Externe constituie și actualizează continuu baze de date privind criminalitatea informatică.
+
+(2) Institutul Național de Criminologie din subordinea Ministerului Justiției efectuează studii periodice în scopul identificării cauzelor care determina și a condițiilor ce favorizează criminalitatea informatică.

@@ -1,0 +1,9 @@
+---
+articol: 17
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 17
+
+Ministerul pentru Societatea Informațională și Ministerul Dezvoltării Regionale și Administrației Publice stabilesc proceduri și norme, inclusiv cele legate de securitate, care să asigure gradul necesar de confidențialitate și siguranța în utilizare, în scopul bunei desfășurări a procedurii electronice.

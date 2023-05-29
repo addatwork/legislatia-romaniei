@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul II"]
+---
+
+# Articolul 41
+
+Proprietarii sau administratorii de sisteme informatice la care accesul este interzis sau restricționat pentru anumite categorii de utilizatori au obligația de a avertiza utilizatorii cu privire la condițiile legale de acces și utilizare, precum și cu privire la consecințele juridice ale accesului fără drept la aceste sisteme informatice. Avertizarea trebuie să fie accesibilă oricărui utilizator.

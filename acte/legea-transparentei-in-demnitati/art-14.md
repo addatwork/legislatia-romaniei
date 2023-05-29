@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 14
+
+Autoritățile administrației publice au obligația de a aplica procedura electronică prevăzută în prezentul capitol pentru furnizarea de informații și servicii publice prin mijloace electronice către persoane fizice sau juridice.

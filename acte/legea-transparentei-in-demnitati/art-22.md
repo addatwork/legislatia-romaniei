@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul II"]
+---
+
+# Articolul 22
+
+În fiecare an, până la data de 31 martie, Ministerul pentru Societatea Informațională, Ministerul Dezvoltării Regionale și Administrației Publice și Ministerul Informațiilor Publice vor înainta Guvernului, cu avizul Grupului de Promovare a Tehnologiei Informației în România, un raport cu privire la stadiul furnizării de servicii și informații publice prin intermediul procedurii electronice.

@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Cartea I", "Titlul III", "Capitolul II"]
+---
+
+# Articolul 38
+
+Autoritățile și instituțiile publice cu competențe în domeniu, în cooperare cu furnizorii de servicii, organizațiile neguvernamentale și alți reprezentanți ai societății civile organizează campanii de informare privind criminalitatea informatică și riscurile la care sunt expuși utilizatorii de sisteme informatice.

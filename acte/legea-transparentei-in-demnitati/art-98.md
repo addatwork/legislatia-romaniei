@@ -1,0 +1,13 @@
+---
+articol: 98
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 98
+
+(1) Funcționarii publici pot fi membri ai partidelor politice legal constituite.
+
+(2) Funcționarilor publici le este interzis să fie membri ai organelor de conducere ale partidelor politice și să exprime sau să apere în mod public pozițiile unui partid politic.
+
+(3) Funcționarii publici care, potrivit legii, fac parte din categoria înalților funcționari publici nu pot fi membri ai unui partid politic, sub sancțiunea destituirii din funcția publică.

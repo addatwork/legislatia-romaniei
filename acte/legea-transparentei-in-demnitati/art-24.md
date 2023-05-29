@@ -1,0 +1,15 @@
+---
+articol: 24
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul III"]
+---
+
+# Articolul 24
+
+(1) Participarea la procedura electronică se poate face numai după înregistrarea în Sistemul Electronic Național.
+
+(2) Condițiile și procedura de înregistrare se stabilesc prin hotărâre a Guvernului.
+
+(3) Orice persoană fizică sau juridică din România are dreptul să solicite înregistrarea în Sistemul Electronic Național.
+
+(4) Toate autoritățile administrației publice au obligația să se înregistreze și să utilizeze Sistemul Electronic Național.

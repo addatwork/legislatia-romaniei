@@ -1,0 +1,11 @@
+---
+articol: 32
+titlu: ""
+cale: ["Cartea I", "Titlul II", "Capitolul V"]
+---
+
+# Articolul 32
+
+(1) Ministerul Dezvoltării Regionale și Administrației Publice va înființa, până la data de 31 ianuarie 2004, prin hotărâre a Guvernului, Centrul Informatic Național al Ministerului Dezvoltării Regionale și Administrației Publice, care va întreține, dezvolta și promova "Sistemul e-administrație".
+
+(2) Începând cu data de 1 februarie 2004, operatorul "Sistemului e-administrație" este Centrul Informatic Național al Bazelor de Date Integrate ale Ministerului Dezvoltării Regionale și Administrației Publice.

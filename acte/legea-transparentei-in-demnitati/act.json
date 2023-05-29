@@ -1,0 +1,261 @@
+{
+  "cod": "legea-transparentei-in-demnitati",
+  "titlu": "Transparența în exercitarea demnităților publice (Legea nr. 161/2003)",
+  "in_vigoare_din": "2023-05-29",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 279 din 21 aprilie 2003",
+  "act_modificator": {
+    "titlu": "Legea nr. 140/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 461 din 26 mai 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/270741"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/267752",
+  "articole": 251,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Cartea I",
+      "denumire": "Reglementări generale pentru prevenirea și combaterea corupției"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Transparenta informațiilor referitoare la obligațiile bugetare restante"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Transparența în administrarea informațiilor și serviciilor publice prin mijloace electronice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Procedura electronică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Condiții de participare la procedura electronică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Implementarea Sistemului Electronic Național"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Dispoziții finale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Prevenirea și combaterea criminalității informatice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Prevenirea criminalității informatice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Infracțiuni și contravenții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Infracțiuni contra confidențialității și integrității datelor și sistemelor informatice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Infracțiuni informatice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Pornografia infantila prin sisteme informatice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Contravenții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dispoziții procedurale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Cooperare internațională"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Conflictul de interese și regimul incompatibilităților în exercitarea demnităților publice și funcțiilor publice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Conflictul de interese"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Definiție și principii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Conflictul de interese în exercitarea funcției de membru al Guvernului și a altor funcții publice de autoritate din administrația publică centrala și locală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Conflictul de interese privind alesii locali"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Conflictul de interese privind funcționarii publici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Incompatibilități"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Incompatibilități privind calitatea de parlamentar"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Incompatibilități privind funcția de membru al Guvernului și alte funcții publice de autoritate din administrația publică centrala și locală"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Incompatibilități privind alesii locali"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Incompatibilități privind funcționarii publici"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Alte conflicte de interese și incompatibilități"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Reglementări privind magistrații"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VI",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții finale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Grupurile de interes economic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Grupurile de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Constituirea grupului de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Înmatricularea grupului de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Efectele încălcării cerințelor legale de constituire a grupului de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Funcționarea grupurilor de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Modificarea actului constitutiv"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Încetarea calității de membru. Excluderea și retragerea membrilor grupului de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Dizolvarea, fuziunea și divizarea grupului de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Lichidarea grupului de interes economic. Insolvența grupului de interes economic"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Interdicții. Sancțiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Grupurile europene de interes economic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

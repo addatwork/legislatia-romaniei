@@ -1,0 +1,15 @@
+---
+articol: 86
+titlu: ""
+cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 86
+
+(1) Persoana care exercită una dintre funcțiile publice de autoritate prevăzute la art. 84 și 85 este obligată, la data depunerii jurământului sau, după caz, la data numirii în funcție, să declare că nu se află în unul dintre cazurile de incompatibilitate prevăzute de lege.
+
+(2) În cazul în care, în timpul exercitării funcției publice de autoritate prevăzute la art. 84 și 85, apare unul dintre cazurile de incompatibilitate prevăzute de lege, se procedează după cum urmează:
+
+a) pentru funcția de prim-ministru, ministru și ministru delegat, se aplică dispozițiile corespunzătoare din Legea nr. 90/2001 privind organizarea și funcționarea Guvernului României și a ministerelor;
+
+b) pentru funcția de secretar de stat, subsecretar de stat și funcțiile asimilate acestora, precum și pentru funcția de prefect și subprefect, constatarea cazului de incompatibilitate se face de ministrul administrației publice, care îl va informa pe primul-ministru, pentru a dispune măsurile necesare.
