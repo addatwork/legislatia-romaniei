@@ -16,13 +16,13 @@ A. Salarii de bază pentru funcțiile din învățământ
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei - Anul 2022 Grad I | Salariul de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Rector*) | S | 14705 | 17232 | 5,88 | 6,89 |
-| 2 | Prorector*) | S | 12582 | 15916 | 5,03 | 6,37 |
-| 3 | Director general administrativ al universității | S | 12003 | 15477 | 4,80 | 6,19 |
-| 4 | Decan*) | S | 12003 | 15477 | 4,80 | 6,19 |
-| 5 | Prodecan*) | S | 11037 | 13459 | 4,41 | 5,38 |
-| 6 | Director de departament*) | S | 11423 | 15037 | 4,57 | 6,01 |
-| 7 | Director general adjunct administrativ al universității/Director | S | 9493 | 11880 | 3,80 | 4,75 |
+| 1 | Rector*) | S | 15005 | 17532 | 6,00 | 7,01 |
+| 2 | Prorector*) | S | 12882 | 16216 | 5,15 | 6,49 |
+| 3 | Director general administrativ al universității | S | 12303 | 15777 | 4,92 | 6,31 |
+| 4 | Decan*) | S | 12303 | 15777 | 4,92 | 6,31 |
+| 5 | Prodecan*) | S | 11337 | 13759 | 4,53 | 5,50 |
+| 6 | Director de departament*) | S | 11723 | 15337 | 4,69 | 6,13 |
+| 7 | Director general adjunct administrativ al universității /Director | S | 9793 | 12180 | 3,92 | 4,87 |
 
 *) Salariile de bază cuprind și salariul de bază aferent unei norme didactice.
 
@@ -36,12 +36,12 @@ NOTE:
 
 | Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei - Anul 2022 Grad I | Salariul de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Inspector școlar general*) | S | 9375 | 10283 | 3,75 | 4,11 |
-| 2 | Inspector școlar general adjunct*) | S | 8871 | 9678 | 3,55 | 3,87 |
-| 3 | Director casa corpului didactic | S | 8871 | 9678 | 3,55 | 3,87 |
-| 4 | Inspector școlar de specialitate, inspector școlar*) | S | 8250 | 8871 | 3,30 | 3,55 |
-| 5 | Director unitate de învățământ*) **) | S | 8000 | 8382 | 3,20 | 3,35 |
-| 6 | Director adjunct unitate de învățământ*) **) | S | 7975 | 8100 | 3,19 | 3,24 |
+| 1 | Inspector școlar general*) | S | 9675 | 10583 | 3,87 | 4,23 |
+| 2 | Inspector școlar general adjunct*) | S | 9171 | 9978 | 3,67 | 3,99 |
+| 3 | Director casa corpului didactic | S | 9171 | 9978 | 3,67 | 3,99 |
+| 4 | Inspector școlar de specialitate, inspector școlar*) | S | 8550 | 9171 | 3,42 | 3,67 |
+| 5 | Director unitate de învățământ*) **) | S | 8300 | 8682 | 3,32 | 3,47 |
+| 6 | Director adjunct unitate de învățământ*) **) | S | 8275 | 8400 | 3,31 | 3,36 |
 
 *) Salariile de bază cuprind și salariul de bază aferent unei norme didactice.
 
@@ -58,17 +58,17 @@ NOTE:
 | Nr. crt. | Funcția | Nivelul studiilor | Salariul de bază - lei - Anul 2022 Grad I | Salariul de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Învățământ superior |  |  |  |  |  |
-| 1 | Director, contabil-șef | S | 8019 | 10125 | 3,21 | 4,05 |
-| 2 | Administrator șef facultate | S | 7580 | 8546 | 3,03 | 3,42 |
-| 3 | Secretar-șef universitate | S | 9493 | 11880 | 3,80 | 4,75 |
-| 4 | Secretar-șef facultate | S | 7520 | 8200 | 3,01 | 3,28 |
-| 5 | Șef serviciu | S | 7520 | 8200 | 3,01 | 3,28 |
-| 6 | Șef birou | S | 6950 | 7650 | 2,78 | 3,06 |
+| 1 | Director, contabil-șef | S | 8319 | 10425 | 3,33 | 4,17 |
+| 2 | Administrator șef facultate | S | 7880 | 8846 | 3,15 | 3,54 |
+| 3 | Secretar-șef universitate | S | 9793 | 12180 | 3,92 | 4,87 |
+| 4 | Secretar-șef facultate | S | 7820 | 8500 | 3,13 | 3,40 |
+| 5 | Șef serviciu | S | 7820 | 8500 | 3,13 | 3,40 |
+| 6 | Șef birou | S | 7250 | 7950 | 2,90 | 3,18 |
 |  | Învățământ preuniversitar**) |  |  |  |  |  |
-| 1 | Contabil-șef *) — nivel maxim | S | 6528 | 7229 | 2,61 | 2,89 |
-| 2 | Secretar-șef unitate de învățământ*) — nivel maxim | S | 6528 | 7229 | 2,61 | 2,89 |
-| 3 | Contabil-șef *) — nivel maxim | M | 5259 | 5388 | 2,10 | 2,16 |
-| 4 | Secretar-șef unitate de învățământ*) — nivel maxim | M | 5259 | 5388 | 2,10 | 2,16 |
+| 1 | Contabil-șef*) - nivel maxim | S | 6828 | 7529 | 2,73 | 3,01 |
+| 2 | Secretar-șef unitate de învățământ*) - nivel maxim | S | 6828 | 7529 | 2,73 | 3,01 |
+| 3 | Contabil-șef*) - nivel maxim | M | 5559 | 5688 | 2,22 | 2,28 |
+| 4 | Secretar-șef unitate de învățământ*) - nivel maxim | M | 5559 | 5688 | 2,22 | 2,28 |
 
 *) Salariile de bază cuprind și salariul de bază aferent funcției de execuție.
 
@@ -84,30 +84,30 @@ NOTE:
 
 | Nr. crt. | Funcția*) | Nivelul studiilor | Vechimea în învățământ An | Salariul de bază - lei - Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Profesor universitar | S | peste 25 de ani | 11880 | 4,75 |
-|  |  | S | 20—25 de ani | 10125 | 4,05 |
-|  |  | S | 15—20 de ani | 8250 | 3,30 |
-|  |  | S | 10—15 ani | 6950 | 2,78 |
-|  |  | S | 5—10 ani | 6625 | 2,65 |
-| 2 | Conferențiar universitar | S | peste 25 de ani | 8546 | 3,42 |
-|  |  | S | 20—25 de ani | 7580 | 3,03 |
-|  |  | S | 15—20 de ani | 6517 | 2,61 |
-|  |  | S | 10—15 ani | 6101 | 2,44 |
-|  |  | S | 5—10 ani | 5828 | 2,33 |
-|  |  | S | 3—5 ani | 5508 | 2,20 |
-| 3 | Sef lucrări (lector universitar) | S | peste 25 de ani | 6212 | 2,48 |
-|  |  | S | 20—25 de ani | 5828 | 2,33 |
-|  |  | S | 15—20 de ani | 5554 | 2,22 |
-|  |  | S | 10—15 ani | 5417 | 2,17 |
-|  |  | S | 5—10 ani | 5372 | 2,15 |
-|  |  | S | 3—5 ani | 5326 | 2,13 |
-| 4 | Asistent universitar | S | peste 25 de ani | 5554 | 2,22 |
-|  |  | S | 20—25 de ani | 5417 | 2,17 |
-|  |  | S | 15—20 de ani | 5326 | 2,13 |
-|  |  | S | 10—15 ani | 5259 | 2,10 |
-|  |  | S | 5—10 ani | 5216 | 2,09 |
-|  |  | S | 3—5 ani | 5173 | 2,07 |
-|  |  | S | până la 3 ani | 5130 | 2,05 |
+| 1 | Profesor universitar | S | peste 25 de ani | 12180 | 4,87 |
+|  |  | S | 20-25 de ani | 10425 | 4,17 |
+|  |  | S | 15-20 de ani | 8550 | 3,42 |
+|  |  | S | 10-15 ani | 7250 | 2,90 |
+|  |  | S | 5-10 ani | 6925 | 2,77 |
+| 2 | Conferențiar universitar | S | peste 25 de ani | 8846 | 3,54 |
+|  |  | S | 20-25 de ani | 7880 | 3,15 |
+|  |  | S | 15-20 de ani | 6817 | 2,73 |
+|  |  | S | 10-15 ani | 6401 | 2,56 |
+|  |  | S | 5-10 ani | 6128 | 2,45 |
+|  |  | S | 3-5 ani | 5808 | 2,32 |
+| 3 | Șef lucrări (lector universitar) | S | peste 25 de ani | 6512 | 2,60 |
+|  |  | S | 20-25 de ani | 6128 | 2,45 |
+|  |  | S | 15-20 de ani | 5854 | 2,34 |
+|  |  | S | 10-15 ani | 5717 | 2,29 |
+|  |  | S | 5-10 ani | 5672 | 2,27 |
+|  |  | S | 3-5 ani | 5626 | 2,25 |
+| 4 | Asistent universitar | S | peste 25 de ani | 5854 | 2,34 |
+|  |  | S | 20-25 de ani | 5717 | 2,29 |
+|  |  | S | 15-20 de ani | 5626 | 2,25 |
+|  |  | S | 10-15 ani | 5559 | 2,22 |
+|  |  | S | 5-10 ani | 5516 | 2,21 |
+|  |  | S | 3-5 ani | 5473 | 2,19 |
+|  |  | S | până la 3 ani | 5430 | 2,17 |
 
 *) Funcțiile se ocupă potrivit prevederilor Legii educației naționale nr. 1/2011, cu modificările și completările ulterioare.
 
@@ -121,104 +121,104 @@ NOTE:
 
 | Nr. crt. | Funcția didactică și gradul didactic*) | Nivelul studiilor | Vechimea în învățământ | Salariul de bază - lei - Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Profesor studii superioare de lungă durată, grad didactic I | S | peste 25 de ani | 6517 | 2,61 |
-|  |  | S | 20—25 de ani | 6101 | 2,44 |
-|  |  | S | 15—20 de ani | 5828 | 2,33 |
-|  |  | S | 10—15 ani | 5600 | 2,24 |
-|  |  | S | 5—10 ani | 5508 | 2,20 |
-|  |  | S | 1—5 ani | 5372 | 2,15 |
-| 2 | Profesor studii superioare de lungă durată, grad didactic II | S | peste 25 de ani | 5828 | 2,33 |
-|  |  | S | 20—25 de ani | 5554 | 2,22 |
-|  |  | S | 15—20 de ani | 5417 | 2,17 |
-|  |  | S | 10—15 ani | 5372 | 2,15 |
-|  |  | S | 5—10 ani | 5326 | 2,13 |
-|  |  | S | 1—5 ani | 5235 | 2,09 |
-| 3 | Profesor studii superioare de lungă durată, grad didactic definitiv | S | peste 25 de ani | 5554 | 2,22 |
-|  |  | S | 20—25 de ani | 5417 | 2,17 |
-|  |  | S | 15—20 de ani | 5326 | 2,13 |
-|  |  | S | 10—15 ani | 5235 | 2,09 |
-|  |  | S | 5—10 ani | 5189 | 2,08 |
-|  |  | S | 1—5 ani | 5144 | 2,06 |
-| 4 | Profesor studii superioare de lungă durată, debutant | S | până la 1 an | 5098 | 2,04 |
-| 5 | Profesor studii superioare de scurtă durată, grad didactic I | SSD | peste 25 de ani | 5600 | 2,24 |
-|  |  | SSD | 20—25 de ani | 5463 | 2,19 |
-|  |  | SSD | 15—20 de ani | 5372 | 2,15 |
-|  |  | SSD | 10—15 ani | 5326 | 2,13 |
-|  |  | SSD | 5—10 ani | 5235 | 2,09 |
-| 6 | Profesor studii superioare de scurtă durată, grad didactic II | SSD | peste 25 de ani | 5463 | 2,19 |
-|  |  | SSD | 20—25 de ani | 5280 | 2,11 |
-|  |  | SSD | 15—20 de ani | 5235 | 2,09 |
-|  |  | SSD | 10—15 ani | 5189 | 2,08 |
-|  |  | SSD | 5—10 ani | 5144 | 2,06 |
-|  |  | SSD | 1—5 ani | 5098 | 2,04 |
-| 7 | Profesor studii superioare de scurtă durată, grad didactic definitiv | SSD | peste 25 de ani | 5326 | 2,13 |
-|  |  | SSD | 20—25 de ani | 5235 | 2,09 |
-|  |  | SSD | 15—20 de ani | 5189 | 2,08 |
-|  |  | SSD | 10—15 ani | 5144 | 2,06 |
-|  |  | SSD | 5—10 ani | 5098 | 2,04 |
-|  |  | SSD | 1—5 ani | 5052 | 2,02 |
-| 8 | Profesor studii superioare de scurtă durată, debutant | SSD | până la 1 an | 5007 | 2,00 |
-| 9 | Institutor, maistru-instructor studii superioare lungă durată, grad didactic I | S | peste 25 de ani | 5600 | 2,24 |
-|  |  | S | 20—25 de ani | 5508 | 2,20 |
-|  |  | S | 15—20 de ani | 5417 | 2,17 |
-|  |  | S | 10—15 ani | 5372 | 2,15 |
-|  |  | S | 5—10 ani | 5280 | 2,11 |
-| 10 | Institutor, maistru-instructor studii superioare lungă durată, grad didactic II | S | peste 25 de ani | 5463 | 2,19 |
-|  |  | S | 20—25 de ani | 5372 | 2,15 |
-|  |  | S | 15—20 de ani | 5326 | 2,13 |
-|  |  | S | 10—15 ani | 5280 | 2,11 |
-|  |  | S | 5—10 ani | 5235 | 2,09 |
-|  |  | S | 1—5 ani | 5189 | 2,08 |
-| 11 | Institutor, maistru-instructor studii superioare lungă durată, grad didactic definitiv | S | peste 25 de ani | 5372 | 2,15 |
-|  |  | S | 20—25 de ani | 5326 | 2,13 |
-|  |  | S | 15—20 de ani | 5280 | 2,11 |
-|  |  | S | 10—15 ani | 5235 | 2,09 |
-|  |  | S | 5—10 ani | 5189 | 2,08 |
-|  |  | S | 1—5 ani | 5144 | 2,06 |
-| 12 | Institutor, maistru-instructor studii superioare lungă durată, debutant | S | până la 1 an | 5098 | 2,04 |
-| 13 | Institutor, maistru-instructor studii superioare scurtă durată, grad didactic I | SSD | peste 25 de ani | 5463 | 2,19 |
-|  |  | SSD | 20—25 de ani | 5326 | 2,13 |
-|  |  | SSD | 15—20 de ani | 5235 | 2,09 |
-|  |  | SSD | 10—15 ani | 5189 | 2,08 |
-|  |  | SSD | 5—10 ani | 5144 | 2,06 |
-| 14 | Institutor, maistru-instructor studii superioare scurtă durată, grad didactic II | SSD | peste 25 de ani | 5372 | 2,15 |
-| 15 |  |  | 20—25 de ani | 5280 | 2,11 |
-|  |  | SSD | 15—20 de ani | 5235 | 2,09 |
-|  |  | SSD | 10—15 ani | 5189 | 2,08 |
-|  |  | SSD | 5—10 ani | 5144 | 2,06 |
-|  |  | SSD | 1—5 ani | 5098 | 2,04 |
-| 15 | Institutor, maistru-instructor studii superioare scurtă durată, grad didactic definitiv | SSD | peste 25 de ani | 5280 | 2,11 |
-|  |  | SSD | 20—25 de ani | 5235 | 2,09 |
-|  |  | SSD | 15—20 de ani | 5189 | 2,08 |
-|  |  | SSD | 10—15 ani | 5144 | 2,06 |
-|  |  | SSD | 5—10 ani | 5098 | 2,04 |
-|  |  | SSD | 1—5 ani | 5052 | 2,02 |
-| 16 | Institutor, maistru-instructor studii superioare scurtă durată, debutant | SSD | până la 1 an | 5007 | 2,00 |
-| 17 | Învățător, educatoare, maistru-instructor; (cu studii de nivel liceal) grad didactic I | M | peste 25 de ani | 5372 | 2,15 |
-|  |  | M | 20—25 de ani | 5280 | 2,11 |
-|  |  | M | 15—20 de ani | 5189 | 2,08 |
-|  |  | M | 10—15 ani | 5144 | 2,06 |
-|  |  | M | 5—10 ani | 5098 | 2,04 |
-| 18 | Învățător, educatoare, maistru-instructor; (cu studii de nivel liceal) grad didactic II | M | peste 25 de ani | 5280 | 2,11 |
-|  |  | M | 20—25 de ani | 5235 | 2,09 |
-|  |  | M | 15—20 de ani | 5189 | 2,08 |
-|  |  | M | 10—15 ani | 5144 | 2,06 |
-|  |  | M | 5—10 ani | 5098 | 2,04 |
-|  |  | M | 1—5 ani | 5052 | 2,02 |
-| 19 | Învățător, educatoare, maistru-instructor; (cu studii de nivel liceal) grad didactic definitiv | M | peste 25 de ani | 5235 | 2,09 |
-|  |  | M | 20—25 de ani | 5189 | 2,08 |
-|  |  | M | 15—20 de ani | 5144 | 2,06 |
-|  |  | M | 10—15 ani | 5098 | 2,04 |
-|  |  | M | 5—10 ani | 5052 | 2,02 |
-|  |  | M | 1—5 ani | 5007 | 2,00 |
-| 20 | Învățător, educatoare, maistru-instructor; (cu studii de nivel liceal) debutant | M | până la 1 an | 4916 | 1,97 |
-| 21 | Profesor, învățător, educatoare, educator, maistru-instructor; (cu studii de nivel liceal, fără pregătire de specialitate) | M | peste 25 de ani | 5189 | 2,08 |
-|  |  | M | 20—25 de ani | 5144 | 2,06 |
-|  |  | M | 15—20 de ani | 5098 | 2,04 |
-|  |  | M | 10—15 ani | 5052 | 2,02 |
-|  |  | M | 5—10 ani | 5007 | 2,00 |
-|  |  | M | 1—5 ani | 4961 | 1,98 |
-|  |  | M | până la 1 an | 4916 | 1,97 |
+| 1 | Profesor studii superioare de lungă durată grad didactic I | S | peste 25 de ani | 6817 | 2,73 |
+|  |  | S | 20-25 de ani | 6401 | 2,56 |
+|  |  | S | 15-20 de ani | 6128 | 2,45 |
+|  |  | S | 10-15 ani | 5900 | 2,36 |
+|  |  | S | 5-10 ani | 5808 | 2,32 |
+|  |  | S | 1-5 ani | 5672 | 2,27 |
+| 2 | Profesor studii superioare de lungă durată grad didactic II | S | peste 25 de ani | 6128 | 2,45 |
+|  |  | S | 20-25 de ani | 5854 | 2,34 |
+|  |  | S | 15-20 de ani | 5717 | 2,29 |
+|  |  | S | 10-15 ani | 5672 | 2,27 |
+|  |  | S | 5-10 ani | 5626 | 2,25 |
+|  |  | S | 1-5 ani | 5535 | 2,21 |
+| 3 | Profesor studii superioare de lungă durată grad didactic definitiv | S | peste 25 de ani | 5854 | 2,34 |
+|  |  | S | 20-25 de ani | 5717 | 2,29 |
+|  |  | S | 15-20 de ani | 5626 | 2,25 |
+|  |  | S | 10-15 ani | 5535 | 2,21 |
+|  |  | S | 5-10 ani | 5489 | 2,20 |
+|  |  | S | 1-5 ani | 5444 | 2,18 |
+| 4 | Profesor studii superioare de lungă durată debutant | S | până la 1 an | 5398 | 2,16 |
+| 5 | Profesor studii superioare de scurtă durată grad didactic I | SSD | peste 25 de ani | 5900 | 2,36 |
+|  |  | SSD | 20-25 de ani | 5763 | 2,31 |
+|  |  | SSD | 15-20 de ani | 5672 | 2,27 |
+|  |  | SSD | 10-15 ani | 5626 | 2,25 |
+|  |  | SSD | 5-10 ani | 5535 | 2,21 |
+| 6 | Profesor studii superioare de scurtă durată grad didactic II | SSD | peste 25 de ani | 5763 | 2,31 |
+|  |  | SSD | 20-25 de ani | 5580 | 2,23 |
+|  |  | SSD | 15-20 de ani | 5535 | 2,21 |
+|  |  | SSD | 10-15 ani | 5489 | 2,20 |
+|  |  | SSD | 5-10 ani | 5444 | 2,18 |
+|  |  | SSD | 1-5 ani | 5398 | 2,16 |
+| 7 | Profesor studii superioare de scurtă durată grad didactic definitiv | SSD | peste 25 de ani | 5626 | 2,25 |
+|  |  | SSD | 20-25 de ani | 5535 | 2,21 |
+|  |  | SSD | 15-20 de ani | 5489 | 2,20 |
+|  |  | SSD | 10-15 ani | 5444 | 2,18 |
+|  |  | SSD | 5-10 ani | 5398 | 2,16 |
+|  |  | SSD | 1-5 ani | 5352 | 2,14 |
+| 8 | Profesor studii superioare de scurtă durată debutant | SSD | până la 1 an | 5307 | 2,12 |
+| 9 | Institutor, maistru-instructor studii superioare lungă durată grad didactic I | S | peste 25 de ani | 5900 | 2,36 |
+|  |  | S | 20-25 de ani | 5808 | 2,32 |
+|  |  | S | 15-20 de ani | 5717 | 2,29 |
+|  |  | S | 10-15 ani | 5672 | 2,27 |
+|  |  | S | 5-10 ani | 5580 | 2,23 |
+| 10 | Institutor, maistru-instructor studii superioare lungă durată grad didactic II | S | peste 25 de ani | 5763 | 2,31 |
+|  |  | S | 20-25 de ani | 5672 | 2,27 |
+|  |  | S | 15-20 de ani | 5626 | 2,25 |
+|  |  | S | 10-15 ani | 5580 | 2,23 |
+|  |  | S | 5-10 ani | 5535 | 2,21 |
+|  |  | S | 1-5 ani | 5489 | 2,20 |
+| 11 | Institutor, maistru-instructor studii superioare lungă durată grad didactic definitiv | S | peste 25 de ani | 5672 | 2,27 |
+|  |  | S | 20-25 de ani | 5626 | 2,25 |
+|  |  | S | 15-20 de ani | 5580 | 2,23 |
+|  |  | S | 10-15 ani | 5535 | 2,21 |
+|  |  | S | 5-10 ani | 5489 | 2,20 |
+|  |  | S | 1-5 ani | 5444 | 2,18 |
+| 12 | Institutor, maistru-instructor studii superioare lungă durată debutant | S | până la 1 an | 5398 | 2,16 |
+| 13 | Institutor, maistru-instructor studii superioare scurtă durată grad didactic I | SSD | peste 25 de ani | 5763 | 2,31 |
+|  |  | SSD | 20-25 de ani | 5626 | 2,25 |
+|  |  | SSD | 15-20 de ani | 5535 | 2,21 |
+|  |  | SSD | 10-15 ani | 5489 | 2,20 |
+|  |  | SSD | 5-10 ani | 5444 | 2,18 |
+| 14 | Institutor, maistru-instructor studii superioare scurtă durată grad didactic II | SSD | peste 25 de ani | 5672 | 2,27 |
+| 15 |  |  | 20-25 de ani | 5580 | 2,23 |
+|  |  | SSD | 15-20 de ani | 5535 | 2,21 |
+|  |  | SSD | 10-15 ani | 5489 | 2,20 |
+|  |  | SSD | 5-10 ani | 5444 | 2,18 |
+|  |  | SSD | 1-5 ani | 5398 | 2,16 |
+| 15 | Institutor, maistru-instructor studii superioare scurtă durată grad didactic definitiv | SSD | peste 25 de ani | 5580 | 2,23 |
+|  |  | SSD | 20-25 de ani | 5535 | 2,21 |
+|  |  | SSD | 15-20 de ani | 5489 | 2,20 |
+|  |  | SSD | 10-15 ani | 5444 | 2,18 |
+|  |  | SSD | 5-10 ani | 5398 | 2,16 |
+|  |  | SSD | 1-5 ani | 5352 | 2,14 |
+| 16 | Institutor, maistru-instructor studii superioare scurtă durată debutant | SSD | până la 1 an | 5307 | 2,12 |
+| 17 | Învățător, educatoare, maistru-instructor (cu studii de nivel liceal); grad didactic I | M | peste 25 de ani | 5672 | 2,27 |
+|  |  | M | 20-25 de ani | 5580 | 2,23 |
+|  |  | M | 15-20 de ani | 5489 | 2,20 |
+|  |  | M | 10-15 ani | 5444 | 2,18 |
+|  |  | M | 5-10 ani | 5398 | 2,16 |
+| 18 | Învățător, educatoare, maistru-instructor (cu studii de nivel liceal); grad didactic II | M | peste 25 de ani | 5580 | 2,23 |
+|  |  | M | 20-25 de ani | 5535 | 2,21 |
+|  |  | M | 15-20 de ani | 5489 | 2,20 |
+|  |  | M | 10-15 ani | 5444 | 2,18 |
+|  |  | M | 5-10 ani | 5398 | 2,16 |
+|  |  | M | 1-5 ani | 5352 | 2,14 |
+| 19 | Învățător, educatoare, maistru-instructor (cu studii de nivel liceal); grad didactic definitiv | M | peste 25 de ani | 5535 | 2,21 |
+|  |  | M | 20-25 de ani | 5489 | 2,20 |
+|  |  | M | 15-20 de ani | 5444 | 2,18 |
+|  |  | M | 10-15 ani | 5398 | 2,16 |
+|  |  | M | 5-10 ani | 5352 | 2,14 |
+|  |  | M | 1-5 ani | 5307 | 2,12 |
+| 20 | Învățător, educatoare, maistru-instructor (cu studii de nivel liceal); debutant | M | până la 1 an | 5216 | 2,09 |
+| 21 | Profesor, învățător, educatoare, educator, maistru-instructor; (cu studii de nivel liceal, fără pregătire de specialitate) | M | peste 25 de ani | 5489 | 2,20 |
+|  |  | M | 20-25 de ani | 5444 | 2,18 |
+|  |  | M | 15-20 de ani | 5398 | 2,16 |
+|  |  | M | 10-15 ani | 5352 | 2,14 |
+|  |  | M | 5-10 ani | 5307 | 2,12 |
+|  |  | M | 1-5 ani | 5261 | 2,10 |
+|  |  | M | până la 1 an | 5216 | 2,09 |
 
 *) Funcțiile se ocupă potrivit prevederilor Legii educației naționale nr. 1/2011.
 
@@ -231,90 +231,90 @@ Salariile de bază de la nr. crt. 1-8 și 17-21 se aplică și funcției didacti
 | Nr. crt. | Funcția, gradul sau treapta profesională | Nivelul studiilor | Salarii de bază - lei - Gradația 0 Anul 2022 | Coeficient Anul 2022 |
 | --- | --- | --- | --- | --- |
 |  | Funcții de execuție |  |  |  |
-| 1 | Administrator financiar, bibliotecar*) grad I | S | 5345 | 2,14 |
-|  | grad II | S | 5130 | 2,05 |
-|  | grad III | S | 5087 | 2,03 |
-|  | debutant | S | 4950 | 1,98 |
-| 2 | Informatician, analist programator; gradul I A | S | 5647 | 2,26 |
-|  | gradul I | S | 5302 | 2,12 |
-|  | gradul II | S | 5216 | 2,09 |
-|  | debutant | S | 4950 | 1,98 |
-| 3 | Secretar instituție/unitate de învățământ; grad I | S | 5259 | 2,10 |
-|  | grad II | S | 5130 | 2,05 |
-|  | grad III | S | 5087 | 2,03 |
-|  | debutant | S | 4950 | 1,98 |
-| 4 | Pedagog școlar, laborant, mediator școlar; grad I A | S | 5173 | 2,07 |
-|  | grad I | S | 5130 | 2,05 |
-|  | grad II | S | 5087 | 2,03 |
-|  | debutant | S | 4950 | 1,98 |
-| 5 | Instructor-animator, corepetitor; instructor de educație extrașcolară; gradul I | S | 5130 | 2,05 |
-|  | gradul II | S | 5087 | 2,03 |
-|  | debutant | S | 4950 | 1,98 |
-| 6 | Administrator patrimoniu; grad I | S | 5173 | 2,07 |
-|  | grad II | S | 5087 | 2,03 |
-|  | grad III | S | 5000 | 2,00 |
-|  | debutant | S | 4950 | 1,98 |
-| 7 | Administrator financiar, bibliotecar*); grad I | SSD | 5087 | 2,03 |
-|  | grad II | SSD | 4950 | 1,98 |
-|  | grad III | SSD | 4900 | 1,96 |
-|  | debutant | SSD | 4850 | 1,94 |
-| 8 | Informatician, analist programator; gradul I | SSD | 5087 | 2,03 |
-|  | gradul II | SSD | 4950 | 1,98 |
-|  | gradul III | SSD | 4900 | 1,96 |
-|  | debutant | SSD | 4850 | 1,94 |
-| 9 | Secretar instituție/unitate de învățământ; grad I | SSD | 5087 | 2,03 |
-|  | grad II | SSD | 4950 | 1,98 |
-|  | grad III | SSD | 4900 | 1,96 |
-|  | debutant | SSD | 4850 | 1,94 |
-| 10 | Pedagog școlar, laborant, mediator școlar; grad I | SSD | 5087 | 2,03 |
-|  | grad II | SSD | 4950 | 1,98 |
-|  | grad III | SSD | 4900 | 1,96 |
-|  | debutant | SSD | 4850 | 1,94 |
-| 11 | Instructor-animator, corepetitor, instructor de educație extrașcolară; gradul I | SSD | 4950 | 1,98 |
-|  | gradul II | SSD | 4900 | 1,96 |
-|  | debutant | SSD | 4850 | 1,94 |
-| 12 | Administrator patrimoniu; grad I | SSD | 5000 | 2,00 |
-|  | grad II | SSD | 4950 | 1,98 |
-|  | grad III | SSD | 4900 | 1,96 |
-|  | debutant | SSD | 4850 | 1,94 |
-| 13 | Administrator financiar, bibliotecar; treapta I | M | 4900 | 1,96 |
-|  | treapta II | M | 4850 | 1,94 |
-|  | treapta III | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 14 | Informatician, analist programator; treapta I A | PL/M | 4950 | 1,98 |
-|  | treapta I | PL/M | 4900 | 1,96 |
-|  | treapta II | PL/M | 4850 | 1,94 |
-|  | debutant | PL/M | 4750 | 1,90 |
-| 15 | Secretar instituție/unitate de învățământ; treapta I A | M | 4900 | 1,96 |
-|  | treapta I | M | 4850 | 1,94 |
-|  | treapta II | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 16 | Pedagog școlar; treapta I A | M | 4900 | 1,96 |
-|  | treapta I | M | 4850 | 1,94 |
-|  | treapta II | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 17 | Instructor-animator, instructor educație extrașcolară; treapta I A | M | 4900 | 1,96 |
-|  | treapta I | M | 4850 | 1,94 |
-|  | treapta II | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 18 | Corepetitor; treapta I | M | 4850 | 1,94 |
-|  | treapta II | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 19 | Șef atelier-școală, tehnician, administrator patrimoniu; treapta I | M | 4900 | 1,96 |
-|  | treapta II | M | 4850 | 1,94 |
-|  | treapta III | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 20 | Laborant; treapta I | PL/M | 4900 | 1,96 |
-|  | treapta II | PL/M | 4850 | 1,94 |
-|  | debutant | PL/M | 4750 | 1,90 |
-| 21 | Instructor, model; treapta I | M | 4850 | 1,94 |
-|  | treapta II | M | 4750 | 1,90 |
-|  | debutant | M | 4610 | 1,84 |
-| 22 | Mediator școlar; treapta I | M/G | 4300 | 1,72 |
-|  | treapta II | M/G | 4050 | 1,62 |
-|  | debutant | M/G | 3950 | 1,58 |
-| 23 | Supraveghetor noapte; treapta I | M/G | 3570 | 1,43 |
-|  | treapta II | M/G | 3500 | 1,40 |
+| 1 | Administrator financiar, bibliotecar*) grad I | S | 5645 | 2,26 |
+|  | grad II | S | 5430 | 2,17 |
+|  | grad III | S | 5387 | 2,15 |
+|  | debutant | S | 5250 | 2,10 |
+| 2 | Informatician, analist programator; gradul I A | S | 5947 | 2,38 |
+|  | gradul I | S | 5602 | 2,24 |
+|  | gradul II | S | 5516 | 2,21 |
+|  | debutant | S | 5250 | 2,10 |
+| 3 | Secretar instituție/unitate de învățământ; grad I | S | 5559 | 2,22 |
+|  | grad II | S | 5430 | 2,17 |
+|  | grad III | S | 5387 | 2,15 |
+|  | debutant | S | 5250 | 2,10 |
+| 4 | Pedagog școlar, laborant, mediator școlar; grad I A | S | 5473 | 2,19 |
+|  | grad I | S | 5430 | 2,17 |
+|  | grad II | S | 5387 | 2,15 |
+|  | debutant | S | 5250 | 2,10 |
+| 5 | Instructor-animator, corepetitor; instructor de educație extrașcolară; gradul I | S | 5430 | 2,17 |
+|  | gradul II | S | 5387 | 2,15 |
+|  | debutant | S | 5250 | 2,10 |
+| 6 | Administrator patrimoniu; grad I | S | 5473 | 2,19 |
+|  | grad II | S | 5387 | 2,15 |
+|  | grad III | S | 5300 | 2,12 |
+|  | debutant | S | 5250 | 2,10 |
+| 7 | Administrator financiar, bibliotecar*); grad I | SSD | 5387 | 2,15 |
+|  | grad II | SSD | 5250 | 2,10 |
+|  | grad III | SSD | 5200 | 2,08 |
+|  | debutant | SSD | 5150 | 2,06 |
+| 8 | Informatician, analist programator; gradul I | SSD | 5387 | 2,15 |
+|  | gradul II | SSD | 5250 | 2,10 |
+|  | gradul III | SSD | 5200 | 2,08 |
+|  | debutant | SSD | 5150 | 2,06 |
+| 9 | Secretar instituție/unitate de învățământ; grad I | SSD | 5387 | 2,15 |
+|  | grad II | SSD | 5250 | 2,10 |
+|  | grad III | SSD | 5200 | 2,08 |
+|  | debutant | SSD | 5150 | 2,06 |
+| 10 | Pedagog școlar, laborant, mediator școlar; grad I | SSD | 5387 | 2,15 |
+|  | grad II | SSD | 5250 | 2,10 |
+|  | grad III | SSD | 5200 | 2,08 |
+|  | debutant | SSD | 5150 | 2,06 |
+| 11 | Instructor-animator, corepetitor, instructor de educație extrașcolară; gradul I | SSD | 5250 | 2,10 |
+|  | gradul II | SSD | 5200 | 2,08 |
+|  | debutant | SSD | 5150 | 2,06 |
+| 12 | Administrator patrimoniu; grad I | SSD | 5300 | 2,12 |
+|  | grad II | SSD | 5250 | 2,10 |
+|  | grad III | SSD | 5200 | 2,08 |
+|  | debutant | SSD | 5150 | 2,06 |
+| 13 | Administrator financiar, bibliotecar; treapta I | M | 5200 | 2,08 |
+|  | treapta II | M | 5150 | 2,06 |
+|  | treapta III | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 14 | Informatician, analist programator; treapta I A | PL/M | 5250 | 2,10 |
+|  | treapta I | PL/M | 5200 | 2,08 |
+|  | treapta II | PL/M | 5150 | 2,06 |
+|  | debutant | PL/M | 5050 | 2,02 |
+| 15 | Secretar instituție/unitate de învățământ; treapta I A | M | 5200 | 2,08 |
+|  | treapta I | M | 5150 | 2,06 |
+|  | treapta II | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 16 | Pedagog școlar; treapta I A | M | 5200 | 2,08 |
+|  | treapta I | M | 5150 | 2,06 |
+|  | treapta II | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 17 | Instructor-animator, instructor educație extrașcolară; treapta I A | M | 5200 | 2,08 |
+|  | treapta I | M | 5150 | 2,06 |
+|  | treapta II | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 18 | Corepetitor; treapta I | M | 5150 | 2,06 |
+|  | treapta II | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 19 | Șef atelier-școală, tehnician, administrator patrimoniu; treapta I | M | 5200 | 2,08 |
+|  | treapta II | M | 5150 | 2,06 |
+|  | treapta III | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 20 | Laborant; treapta I | PL/M | 5200 | 2,08 |
+|  | treapta II | PL/M | 5150 | 2,06 |
+|  | debutant | PL/M | 5050 | 2,02 |
+| 21 | Instructor, model; treapta I | M | 5150 | 2,06 |
+|  | treapta II | M | 5050 | 2,02 |
+|  | debutant | M | 4910 | 1,96 |
+| 22 | Mediator școlar; treapta I | M/G | 4600 | 1,84 |
+|  | treapta II | M/G | 4350 | 1,74 |
+|  | debutant | M/G | 4250 | 1,70 |
+| 23 | Supraveghetor noapte; treapta I | M/G | 3870 | 1,55 |
+|  | treapta II | M/G | 3800 | 1,52 |
 
 *) Se utilizează doar în bibliotecile din unitățile de învățământ preuniversitar.
 
