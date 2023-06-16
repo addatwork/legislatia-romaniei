@@ -8,7 +8,7 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§2"]
 
 (1) În circulația pe drumurile publice conducătorii de vehicule pot folosi, în condițiile prevăzute de regulament, mijloacele de avertizare sonoră și luminoasă aflate în dotare și omologate.
 
-(2) În circulația pe autostrăzi, pe drumurile expres și pe cele naționale europene (E) conducătorii de autovehicule și tractoare agricole sau forestiere sunt obligați să folosească și în timpul zilei luminile de întâlnire sau luminile pentru circulația diurnă.
+(2) În circulația pe toate categoriile de drumuri publice conducătorii de autovehicule și tractoare agricole sau forestiere sunt obligați să folosească și în timpul zilei luminile de întâlnire sau luminile pentru circulația diurnă.
 
 (3) Conducătorii motocicletelor și mopedelor sunt obligați să folosească luminile de întâlnire pe toată durata deplasării acestora pe drumurile publice.
 
