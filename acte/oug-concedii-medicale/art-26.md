@@ -6,7 +6,7 @@ cale: ["Capitolul V"]
 
 # Articolul 26
 
-(1) Asigurații au dreptul la concediu și indemnizație pentru îngrijirea copilului bolnav în vârstă de până la 7 ani, iar în cazul copilului cu handicap, pentru afecțiunile intercurente, până la împlinirea vârstei de 18 ani.
+(1) Asigurații au dreptul la concediu și indemnizație pentru îngrijirea copilului bolnav în vârstă de până la 12 ani, iar în cazul copilului cu handicap, pentru afecțiunile intercurente, până la împlinirea vârstei de 18 ani.
 
 (1^1) În cazul copilului cu afecțiuni grave, asigurații au dreptul la concediu și indemnizație pentru îngrijirea copilului bolnav în vârstă de până la 18 ani.
 
