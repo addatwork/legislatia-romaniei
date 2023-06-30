@@ -579,6 +579,22 @@ Articolul 3
 
 (6) Medicii care sunt nominalizați să asigure asistența medicală de urgență, prin chemări de la domiciliu, sunt salarizați pentru perioada în care asigură garda la domiciliu cu 40% din tariful orar aferent salariului de bază pentru numărul de ore în care asigură garda la domiciliu.
 
+Articolul 3^1
+
+(1) Începând cu data de 1 august 2023, personalul de specialitate medico-sanitar care efectuează gărzi în baza unui contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă și personalul de specialitate medico-sanitar și auxiliar-sanitar care asigură asistența medicală beneficiază și de o indemnizație lunară stabilită în cuantum brut după cum urmează:
+
+a) 500 lei pentru medicii specialiști și primari care efectuează lunar o gardă în afara normei legale de bază;
+
+b) 1.000 lei pentru medicii specialiști și primari care efectuează lunar cel puțin 2 gărzi în afara normei legale de bază;
+
+c) 500 lei pentru biologii, chimiștii și biochimiștii care efectuează lunar cel puțin 2 gărzi;
+
+d) 500 lei pentru asistenții medicali, tehnicienii de radiologie și imagistică licențiați, asistenții medicali de laborator clinic licențiați, licențiați în balneofiziokinetoterapie și recuperare, asistenții medicali dentari licențiați, asistenții medicali de profilaxie dentară licențiați, asistenții medicali licențiați în nutriție și dietetică, moașe, surori medicale, indiferent de nivelul studiilor;
+
+e) 100 lei pentru fiecare zi lucrată în zilele de repaus săptămânal, sărbători legale și în celelalte zile în care, în conformitate cu reglementările legale în vigoare, nu se lucrează, dar nu mai mult de 300 lei lunar pentru toate categoriile de personal, cu excepția celor prevăzute la lit. a-c).
+
+(2) Pentru personalul prevăzut la alin. (1) din unitățile sanitare publice, inclusiv cele care au ca asociat unic unitățile administrativ-teritoriale, aflate în relație contractuală cu casele de asigurări de sănătate, influențele financiare determinate de drepturile salariale prevăzute la alin. (1) se asigură prin transferuri din bugetul Fondului național unic de asigurări sociale de sănătate, de la titlul VI «Transferuri între unități ale administrației publice».
+
 Articolul 4
 
 Personalul sanitar cu pregătire superioară cu funcție de conducere care efectuează gărzi pentru asigurarea continuității asistenței medicale în afara normei legale de muncă și a programului normal de lucru de la funcția de bază va beneficia de drepturile aferente activității prestate în linia de gardă, stabilite conform prevederilor art. 3 din prezenta anexă; pentru determinarea tarifului orar se utilizează salariul de bază al funcției de execuție stabilit pentru funcția și gradul profesional în care acesta este confirmat prin ordin al ministrului sănătății, corespunzător vechimii în muncă.
