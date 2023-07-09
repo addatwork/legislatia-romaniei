@@ -14,4 +14,4 @@ cale: ["Partea generală", "Titlul I"]
 
 (4) Atunci când se constată că o măsură privativă sau restrictivă de libertate a fost dispusă în mod nelegal, organele judiciare competente au obligația de a dispune revocarea măsurii și, după caz, punerea în libertate a celui reținut sau arestat.
 
-(5) Orice persoană față de care s-a dispus în mod nelegal, în cursul procesului penal, o măsură privativă de libertate are dreptul la repararea pagubei suferite, în condițiile prevăzute de lege.
+(5) Orice persoană față de care s-a dispus în mod nelegal sau injust, în cursul procesului penal, o măsură privativă de libertate are dreptul la repararea pagubei suferite, în condițiile prevăzute de lege.

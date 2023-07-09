@@ -6,7 +6,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 5-a"]
 
 # Articolul 63 - Dispoziții comune
 
-(1) Dispozițiile prevăzute la art. 41-46 și 48 se aplică în mod corespunzător și în cursul urmăririi penale.
+(1) Dispozițiile prevăzute la art. 41-46, 48 și art. 50 alin. (2) și (3) se aplică în mod corespunzător și în cursul urmăririi penale.
 
 (2) Prevederile art. 44 alin. (2) nu se aplică în faza de urmărire penală.
 
