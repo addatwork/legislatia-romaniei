@@ -6,19 +6,17 @@ cale: ["Titlul III", "Capitolul V"]
 
 # Articolul 69 - Dreptul la vizită intimă
 
-(1) Pot beneficia de vizită intimă persoanele condamnate care îndeplinesc, cumulativ, următoarele condiții:
+(1) Pot beneficia de vizită intimă persoanele care îndeplinesc, cumulativ, următoarele condiții:
 
-a) sunt condamnate definitiv și sunt repartizate într-un regim de executare a pedepselor privative de libertate;
+a) sunt condamnate definitiv și sunt repartizate într-un regim de executare a pedepselor privative de libertate, respectiv sunt arestate preventiv în cursul judecății;
 
-b) nu sunt în curs de judecată în calitate de inculpat;
+b) există o relație de căsătorie, dovedită prin copie legalizată a certificatului de căsătorie, sau, după caz, o relație de parteneriat similară relațiilor stabilite între soți;
 
-c) există o relație de căsătorie, dovedită prin copie legalizată a certificatului de căsătorie sau, după caz, o relație de parteneriat similară relațiilor stabilite între soți;
+c) nu au beneficiat de permisiunea de ieșire din penitenciar în ultimele 3 luni anterioare solicitării vizitei intime, în cazul persoanelor condamnate;
 
-d) nu au beneficiat, în ultimele 3 luni anterioare solicitării vizitei intime, de permisiunea de ieșire din penitenciar;
+d) nu au fost sancționate disciplinar pe o perioadă de 6 luni, anterioară solicitării vizitei intime, sau sancțiunea a fost ridicată în cazul persoanelor condamnate, iar în cazul persoanelor arestate preventiv în cursul judecății, în ultimele 30 de zile anterioare solicitării;
 
-e) nu au fost sancționate disciplinar pe o perioadă de 6 luni, anterioară solicitării vizitei intime, sau sancțiunea a fost ridicată;
-
-f) participă activ la programe educaționale, de asistență psihologică și asistență socială ori la muncă.
+e) participă activ la activități și programe educaționale, de asistență psihologică și asistență socială ori la muncă.
 
 (2) Persoana condamnată căsătorită poate beneficia de vizită intimă numai cu soțul sau soția.
 
@@ -26,8 +24,8 @@ f) participă activ la programe educaționale, de asistență psihologică și a
 
 (4) Dovada existenței relației de parteneriat se face prin declarație pe propria răspundere, autentificată de notar.
 
+(4^1) În cazul în care între momentul aprobării cererii și cel al acordării dreptului persoana condamnată nu mai îndeplinește condițiile prevăzute de alin. (1), vizita intimă nu se acordă.
+
 (5) Directorul penitenciarului poate aproba vizite intime între persoane condamnate, în condițiile prezentului articol.
 
 (6) Numărul, periodicitatea și procedura desfășurării vizitelor intime se stabilesc prin regulamentul de aplicare a prezentei legi.
-
-> Alin. (1) lit. b) nu mai produce efecte din 17 iulie 2015: declarat neconstituțional prin Decizia Curții Constituționale nr. 222/2015 (Monitorul Oficial nr. 380 din 2 iunie 2015).
