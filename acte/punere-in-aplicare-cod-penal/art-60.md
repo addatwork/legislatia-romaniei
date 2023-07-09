@@ -10,17 +10,19 @@ Legea apelor nr. 107/1996, publicată în Monitorul Oficial al României, Partea
 
 1. La articolul 87, după punctul 64) se introduc două noi puncte, punctele 65) și 66), cu următorul cuprins:
 
-"65) restrângerea utilizării apei potabile pentru populație în folosul altor activități sau depășirea cantității de apă alocate, dacă are un caracter sistematic ori a produs o perturbare în activitatea unei unități de ocrotire socială sau a cauzat neajunsuri în alimentarea cu apă a populației;
+65) restrângerea utilizării apei potabile pentru populație în folosul altor activități sau depășirea cantității de apă alocate, dacă are un caracter sistematic ori a produs o perturbare în activitatea unei unități de ocrotire socială sau a cauzat neajunsuri în alimentarea cu apă a populației;
 
-66) continuarea activității după pierderea drepturilor obținute în baza legii."
+66) continuarea activității după pierderea drepturilor obținute în baza legii.
 
 2. La articolul 88 alineatul (1), litera a) se modifică și va avea următorul cuprins:
 
-"a) cu amendă de la 75.000 lei la 80.000 lei, pentru persoane juridice, și cu amendă de la 25.000 lei la 30.000 lei, pentru persoane fizice, faptele prevăzute la art. 87 pct. 5), 6), 9), 11)-18), 21)-23), 28), 30), 34), 35), 52), 54), 56) și 58)-66);"
+a) cu amendă de la 75.000 lei la 80.000 lei, pentru persoane juridice, și cu amendă de la 25.000 lei la 30.000 lei, pentru persoane fizice, faptele prevăzute la art. 87 pct. 5), 6), 9), 11)-18), 21)-23), 28), 30), 34), 35), 52), 54), 56) și 58)-66);
 
 3. Articolul 92 se modifică și va avea următorul cuprins:
 
-"Art. 92. - (1) Evacuarea, aruncarea sau injectarea în apele de suprafață și subterane, în apele maritime interioare ori în apele mării teritoriale de ape uzate, deșeuri, reziduuri sau produse de orice fel, care conțin substanțe, bacterii ori microbi în cantitate sau concentrație care poate schimba caracteristicile apei, punând în pericol viața, sănătatea și integritatea corporală a persoanelor, viața animalelor, mediul, producția agricolă ori industrială sau fondul piscicol, constituie infracțiune și se pedepsește cu închisoare de la un an la 5 ani.
+Articolul 92
+
+(1) Evacuarea, aruncarea sau injectarea în apele de suprafață și subterane, în apele maritime interioare ori în apele mării teritoriale de ape uzate, deșeuri, reziduuri sau produse de orice fel, care conțin substanțe, bacterii ori microbi în cantitate sau concentrație care poate schimba caracteristicile apei, punând în pericol viața, sănătatea și integritatea corporală a persoanelor, viața animalelor, mediul, producția agricolă ori industrială sau fondul piscicol, constituie infracțiune și se pedepsește cu închisoare de la un an la 5 ani.
 
 (2) Cu pedeapsa prevăzută la alin. (1) se sancționează și următoarele fapte:
 
@@ -34,11 +36,13 @@ c) punerea în pericol a digurilor de contur ale lacurilor de acumulare prin exp
 
 (4) Dacă faptele prevăzute la alin. (1) și (2) au fost săvârșite din culpă, limitele speciale ale pedepselor se reduc la jumătate.
 
-(5) Tentativa la infracțiunile prevăzute la alin. (1)-(3) se pedepsește."
+(5) Tentativa la infracțiunile prevăzute la alin. (1)-(3) se pedepsește.
 
 4. Articolul 93 se modifică și va avea următorul cuprins:
 
-"Art. 93. - (1) Executarea, modificarea sau extinderea de lucrări, construcții ori instalații pe ape sau care au legătură cu apele, fără avizul legal ori fără notificarea unei astfel de lucrări, precum și darea în exploatare de unități fără punerea concomitentă în funcțiune a rețelelor de canalizare, a stațiilor și instalațiilor de epurare a apei uzate, potrivit autorizației de gospodărire a apelor, constituie infracțiune și se pedepsește cu închisoare de la o lună la un an sau cu amendă.
+Articolul 93
+
+(1) Executarea, modificarea sau extinderea de lucrări, construcții ori instalații pe ape sau care au legătură cu apele, fără avizul legal ori fără notificarea unei astfel de lucrări, precum și darea în exploatare de unități fără punerea concomitentă în funcțiune a rețelelor de canalizare, a stațiilor și instalațiilor de epurare a apei uzate, potrivit autorizației de gospodărire a apelor, constituie infracțiune și se pedepsește cu închisoare de la o lună la un an sau cu amendă.
 
 (2) Cu pedeapsa prevăzută la alin. (1) se sancționează și următoarele fapte:
 
@@ -50,16 +54,18 @@ c) exploatarea de agregate minerale în zonele de protecție sanitară a surselo
 
 d) utilizarea albiilor minore fără autorizația de gospodărire a apelor, precum și a plajei și țărmului mării în alte scopuri decât îmbăierea sau plimbarea.
 
-(3) Dacă faptele prevăzute la alin. (1) și (2) au fost săvârșite din culpă, limitele speciale ale pedepselor se reduc la jumătate."
+(3) Dacă faptele prevăzute la alin. (1) și (2) au fost săvârșite din culpă, limitele speciale ale pedepselor se reduc la jumătate.
 
 5. Articolul 94 se abrogă.
 
 6. Articolul 95 se modifică și va avea următorul cuprins:
 
-"Art. 95. - (1) Manevrarea de către persoanele neautorizate a stăvilarelor, grătarelor, vanelor, barierelor sau a altor construcții ori instalații hidrotehnice, circulația vehiculelor pe coronamentul digurilor și barajelor neamenajate în acest scop, tăierea la ras a perdelelor forestiere de protecție a digurilor și lacurilor de acumulare, blocarea golirilor de fund ale barajelor constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 3 ani sau cu amendă.
+Articolul 95
+
+(1) Manevrarea de către persoanele neautorizate a stăvilarelor, grătarelor, vanelor, barierelor sau a altor construcții ori instalații hidrotehnice, circulația vehiculelor pe coronamentul digurilor și barajelor neamenajate în acest scop, tăierea la ras a perdelelor forestiere de protecție a digurilor și lacurilor de acumulare, blocarea golirilor de fund ale barajelor constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 3 ani sau cu amendă.
 
 (2) Cu pedeapsa prevăzută la alin. (1) se sancționează efectuarea de săpături, gropi sau șanțuri în baraje, diguri ori în zonele de protecție a acestor lucrări, precum și extragerea pământului sau a altor materiale din lucrările de apărare, fără avizul de gospodărire a apelor ori cu nerespectarea acestuia.
 
 (3) Dacă faptele prevăzute la alin. (1) și (2) au fost săvârșite din culpă, limitele speciale ale pedepselor se reduc la jumătate.
 
-(4) Tentativa la infracțiunile prevăzute la alin. (1) și (2) se pedepsește."
+(4) Tentativa la infracțiunile prevăzute la alin. (1) și (2) se pedepsește.

@@ -10,7 +10,9 @@ Legea nr. 59/1934 asupra cecului, publicată în Monitorul Oficial al României,
 
 1. Articolul 84 va avea următorul cuprins:
 
-"Art. 84. - Constituie infracțiune și se pedepsește cu închisoare de la 6 luni până la un an sau cu amendă, dacă fapta nu constituie o infracțiune mai gravă, săvârșirea uneia dintre următoarele fapte:
+Articolul 84
+
+Constituie infracțiune și se pedepsește cu închisoare de la 6 luni până la un an sau cu amendă, dacă fapta nu constituie o infracțiune mai gravă, săvârșirea uneia dintre următoarele fapte:
 
 1. emiterea unui cec fără a fi avut autorizarea trasului;
 
@@ -28,12 +30,14 @@ d) data emiterii cecului;
 
 e) semnătura prevăzută la art. 11;
 
-4. emiterea unui cec cu încălcarea prevederilor art. 6 alin. 3."
+4. emiterea unui cec cu încălcarea prevederilor art. 6 alin. 3.
 
 2. Articolul 85 va avea următorul cuprins:
 
-"Art. 85. - Emiterea fără drept de cecuri circulare constituie contravenție și se sancționează cu amendă de la 30.000 lei la 100.000 lei.
+Articolul 85
+
+Emiterea fără drept de cecuri circulare constituie contravenție și se sancționează cu amendă de la 30.000 lei la 100.000 lei.
 
 Constatarea și sancționarea contravenției prevăzute la alin. 1 se fac de către organele de poliție.
 
-Contravenției prevăzute la alin. 1 îi sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare."
+Contravenției prevăzute la alin. 1 îi sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

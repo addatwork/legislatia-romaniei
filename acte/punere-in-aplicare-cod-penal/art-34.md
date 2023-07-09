@@ -8,7 +8,9 @@ cale: ["Titlul II"]
 
 Articolul 5 din Legea nr. 11/1991 privind combaterea concurenței neloiale, publicată în Monitorul Oficial al României, Partea I, nr. 24 din 30 ianuarie 1991, cu modificările și completările ulterioare, se modifică și va avea următorul cuprins:
 
-"Art. 5. - Constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă:
+Articolul 5
+
+Constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă:
 
 a) folosirea unei firme, embleme sau a unui ambalaj de natură să producă confuzie cu cele folosite legitim de alt comerciant;
 
@@ -22,4 +24,4 @@ e) folosirea de către o persoană dintre cele prevăzute la art. 175 alin. (1) 
 
 f) producerea în orice mod, importul, exportul, depozitarea, oferirea spre vânzare ori vânzarea unor mărfuri sau servicii purtând mențiuni false privind brevetele de invenții, brevetele pentru soiuri de plante, mărcile, indicațiile geografice, desenele ori modelele industriale, topografiile de produse semiconductoare, alte tipuri de proprietate intelectuală, cum ar fi aspectul exterior al firmei, designul vitrinelor sau cel vestimentar al personalului, mijloacele publicitare și altele asemenea, originea și caracteristicile mărfurilor, precum și cu privire la numele producătorului sau al comerciantului, în scopul de a-i induce în eroare pe ceilalți comercianți și pe beneficiari.
 
-Prin mențiuni false privind originea mărfurilor, în sensul alin. 1 lit. f), se înțelege orice indicații de natură a face să se creadă că mărfurile au fost produse într-o anumită localitate, într-un anumit teritoriu sau într-un anumit stat. Nu se socotește mențiune falsă privind originea mărfurilor denumirea unui produs al cărui nume a devenit generic și indică în comerț numai natura lui, în afară de cazul în care denumirea este însoțită de o mențiune care ar putea face să se creadă că are acea origine."
+Prin mențiuni false privind originea mărfurilor, în sensul alin. 1 lit. f), se înțelege orice indicații de natură a face să se creadă că mărfurile au fost produse într-o anumită localitate, într-un anumit teritoriu sau într-un anumit stat. Nu se socotește mențiune falsă privind originea mărfurilor denumirea unui produs al cărui nume a devenit generic și indică în comerț numai natura lui, în afară de cazul în care denumirea este însoțită de o mențiune care ar putea face să se creadă că are acea origine.

@@ -10,12 +10,16 @@ Legea nr. 129/1992 privind protecția desenelor și modelelor, republicată în 
 
 1. Articolul 50 va avea următorul cuprins:
 
-"Art. 50. - (1) Însușirea fără drept, în orice mod, a calității de autor al desenului ori modelului constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
+Articolul 50
 
-(2) Împăcarea înlătură răspunderea penală."
+(1) Însușirea fără drept, în orice mod, a calității de autor al desenului ori modelului constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 2 ani sau cu amendă.
+
+(2) Împăcarea înlătură răspunderea penală.
 
 2. Articolul 52 va avea următorul cuprins:
 
-"Art. 52. - (1) Săvârșirea fără drept a oricărui act prevăzut la art. 30, după data înregistrării desenului sau modelului, constituie infracțiunea de contrafacere și se pedepsește cu închisoare de la 3 luni la 2 ani ori cu amendă.
+Articolul 52
 
-(2) Împăcarea înlătură răspunderea penală."
+(1) Săvârșirea fără drept a oricărui act prevăzut la art. 30, după data înregistrării desenului sau modelului, constituie infracțiunea de contrafacere și se pedepsește cu închisoare de la 3 luni la 2 ani ori cu amendă.
+
+(2) Împăcarea înlătură răspunderea penală.

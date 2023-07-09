@@ -12,4 +12,6 @@ Legea nr. 82/1992 privind rezervele de stat, republicată în Monitorul Oficial 
 
 2. La articolul 10, alineatul 1 va avea următorul cuprins:
 
-"Art. 10. - Operatorii economici prevăzuți la art. 4 sunt obligați să reîntregească, în termen de 30 de zile de la data constatării diminuării, cantitățile de produse rezervă de stat."
+Articolul 10
+
+Operatorii economici prevăzuți la art. 4 sunt obligați să reîntregească, în termen de 30 de zile de la data constatării diminuării, cantitățile de produse rezervă de stat.

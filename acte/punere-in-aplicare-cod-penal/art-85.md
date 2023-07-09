@@ -12,4 +12,4 @@ Ordonanța de urgență a Guvernului nr. 59/2000 privind Statutul personalului s
 
 2. La articolul 48, alineatul (5) va avea următorul cuprins:
 
-"(5) Persoana sancționată cu desfacerea disciplinară a contractului individual de muncă pierde calitatea de membru al Corpului silvic și dreptul de a-și exercita profesiunea de silvicultor în cadrul structurilor prevăzute la art. 2."
+(5) Persoana sancționată cu desfacerea disciplinară a contractului individual de muncă pierde calitatea de membru al Corpului silvic și dreptul de a-și exercita profesiunea de silvicultor în cadrul structurilor prevăzute la art. 2.

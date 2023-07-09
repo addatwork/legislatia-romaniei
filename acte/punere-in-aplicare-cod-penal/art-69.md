@@ -12,7 +12,7 @@ Legea nr. 255/1998 privind protecția noilor soiuri de plante, republicată în 
 
 2. Articolul 43 va avea următorul cuprins:
 
-"ARTICOLUL 43
+Articolul 43
 
 Infracțiuni de contrafacere
 
@@ -26,4 +26,4 @@ b) folosirea denumirii înregistrate a unui nou soi pentru materialul de înmul�
 
 c) atribuirea, pentru materialul de înmulțire produs și vândut, a unei denumiri foarte apropiate de cea a soiului protejat, astfel încât să poată produce confuzii;
 
-d) vânzarea de material de înmulțire cu mențiunea falsă că aparține soiului pentru care s-a acordat brevet pentru soi, inducând astfel în eroare cumpărătorul."
+d) vânzarea de material de înmulțire cu mențiunea falsă că aparține soiului pentru care s-a acordat brevet pentru soi, inducând astfel în eroare cumpărătorul.

@@ -10,11 +10,15 @@ Legea nr. 22/1969 privind angajarea gestionarilor, constituirea de garanții și
 
 1. La articolul 1, alineatul 1 va avea următorul cuprins:
 
-"Art. 1. - Gestionar, în înțelesul prezentei legi, este acel angajat al unei persoane juridice prevăzute la art. 176 din Codul penal care are ca atribuții principale de serviciu primirea, păstrarea și eliberarea de bunuri aflate în administrarea, folosința sau deținerea, chiar temporară, a acesteia."
+Articolul 1
+
+Gestionar, în înțelesul prezentei legi, este acel angajat al unei persoane juridice prevăzute la art. 176 din Codul penal care are ca atribuții principale de serviciu primirea, păstrarea și eliberarea de bunuri aflate în administrarea, folosința sau deținerea, chiar temporară, a acesteia.
 
 2. Articolul 4 va avea următorul cuprins:
 
-"Art. 4. - Nu poate fi gestionar cel condamnat pentru săvârșirea vreuneia dintre următoarele infracțiuni:
+Articolul 4
+
+Nu poate fi gestionar cel condamnat pentru săvârșirea vreuneia dintre următoarele infracțiuni:
 
 a) infracțiuni intenționate contra patrimoniului;
 
@@ -32,14 +36,18 @@ g) infracțiunile prevăzute de prezenta lege.
 
 Nu poate fi angajat sau trecut în funcția de gestionar cel împotriva căruia a fost pusă în mișcare acțiunea penală pentru săvârșirea vreuneia dintre infracțiunile prevăzute la alin. 1.
 
-Punerea în mișcare a acțiunii penale pentru una dintre infracțiunile prevăzute la alin. 1 atrage suspendarea calității de gestionar."
+Punerea în mișcare a acțiunii penale pentru una dintre infracțiunile prevăzute la alin. 1 atrage suspendarea calității de gestionar.
 
 3. Articolul 35 va avea următorul cuprins:
 
-"Art. 35. - Crearea de plusuri în gestiune prin mijloace frauduloase constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 2 ani sau cu amendă. Dacă mijlocul fraudulos constituie prin el însuși o infracțiune, se aplică regulile privind concursul de infracțiuni."
+Articolul 35
+
+Crearea de plusuri în gestiune prin mijloace frauduloase constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 2 ani sau cu amendă. Dacă mijlocul fraudulos constituie prin el însuși o infracțiune, se aplică regulile privind concursul de infracțiuni.
 
 4. Articolul 37 va avea următorul cuprins:
 
-"Art. 37. - Înstrăinarea bunurilor mobile constituite garanție potrivit art. 10, fără acordul prealabil al persoanei juridice prevăzute la art. 176 din Codul penal, constituie infracțiune și se pedepsește cu închisoare de la o lună la un an sau cu amendă."
+Articolul 37
+
+Înstrăinarea bunurilor mobile constituite garanție potrivit art. 10, fără acordul prealabil al persoanei juridice prevăzute la art. 176 din Codul penal, constituie infracțiune și se pedepsește cu închisoare de la o lună la un an sau cu amendă.
 
 5. Anexa se abrogă.
