@@ -1,17 +1,24 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2023-06-11",
+  "in_vigoare_din": "2023-07-14",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": {
-    "titlu": "Legea nr. 88/2023",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 310 din 12 aprilie 2023",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/266789"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268057",
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 216/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 633 din 11 iulie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/272034"
+    },
+    {
+      "titlu": "Rectificarea Legii nr. 216/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 643 din 13 iulie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/272116"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268188",
   "articole": 599,
-  "anexe": 6,
+  "anexe": 8,
   "cuprins": [
     {
       "nivel": 0,
