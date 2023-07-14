@@ -1,16 +1,16 @@
 {
   "cod": "cod-procedura-penala",
   "titlu": "Codul de procedură penală (Legea nr. 135/2010)",
-  "in_vigoare_din": "2023-07-09",
+  "in_vigoare_din": "2023-07-14",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 486 din 15 iulie 2010",
   "act_modificator": {
-    "titlu": "Legea nr. 201/2023",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 618 din 6 iulie 2023",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/271920"
+    "titlu": "Legea nr. 214/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 634 din 11 iulie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/272049"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268153",
-  "articole": 638,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268195",
+  "articole": 639,
   "cuprins": [
     {
       "nivel": 0,
@@ -286,6 +286,11 @@
       "nivel": 3,
       "eticheta": "Secțiunea a 2-a",
       "denumire": "Internarea medicală provizorie"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dispoziții privind expertizele medico-legale psihiatrice"
     },
     {
       "nivel": 2,
