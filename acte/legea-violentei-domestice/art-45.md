@@ -10,6 +10,6 @@ cale: ["Capitolul V"]
 
 (2) Instanța de apel poate suspenda executarea până la judecarea apelului, dar numai cu plata unei cauțiuni al cărei cuantum se va stabili de către aceasta.
 
-(3) Apelul se judecă cu citarea părților. Dispozițiile art. 42 alin. (1), (3), (4), (6) și (8) sunt aplicabile în mod corespunzător.
+(3) Apelul se judecă cu citarea părților. Dispozițiile art. 42 alin. (1)-(4), (6) și (8) sunt aplicabile în mod corespunzător.
 
 (4) Participarea procurorului este obligatorie.
