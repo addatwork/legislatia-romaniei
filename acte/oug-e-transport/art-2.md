@@ -50,4 +50,4 @@ j) transportul pe teritoriul național al bunurilor în cadrul unor operațiuni 
 
 11. cod UIT - codul unic generat de Sistemul RO eTransport prin intermediul căruia se identifică datele aferente unei partide de bunuri;
 
-12. identificarea prin cod UIT - deținerea și prezentarea codului UIT pe timpul transportului de către operatorul de transport rutier, în format fizic sau electronic, împreună cu documentul care însoțește transportul bunurilor cu risc fiscal ridicat.
+12. identificarea prin cod UIT - deținerea și prezentarea codului UIT pe timpul transportului de către operatorul de transport rutier sau operatorul economic care transportă cu vehicule care îi aparțin bunuri în nume propriu, în format fizic sau electronic, împreună cu documentul care însoțește transportul bunurilor cu risc fiscal ridicat.
