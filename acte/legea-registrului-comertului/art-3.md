@@ -10,7 +10,9 @@ cale: ["Capitolul I", "Secțiunea 1"]
 
 a) constituire - întregul proces de înființare a unei persoane juridice, potrivit legii, inclusiv încheierea actului constitutiv și toate etapele necesare pentru înregistrarea acesteia în registrul comerțului;
 
-b) înregistrare - orice operațiune de înscriere în registrul comerțului, cuprinzând: 1. înmatricularea în registrul comerțului a persoanelor juridice supuse, potrivit legii, acestei obligații;
+b) înregistrare - orice operațiune de înscriere în registrul comerțului, cuprinzând:
+
+1. înmatricularea în registrul comerțului a persoanelor juridice supuse, potrivit legii, acestei obligații;
 
 2. înregistrarea în registrul comerțului, înainte de începerea activității economice, a persoanelor fizice autorizate, a întreprinderilor individuale și a întreprinderilor familiale;
 
@@ -51,5 +53,7 @@ p) sigiliu electronic calificat - sigiliul electronic avansat, în sensul art. 3
 q) mijloace electronice - echipamente electronice utilizate pentru prelucrarea, inclusiv compresia digitală, și stocarea datelor, prin care informația este trimisă la origine, direcționată și primită la destinație, respectiv, poștă electronică și portalul de servicii online al ONRC;
 
 r) fondul de comerț - ansamblul bunurilor mobile și imobile, corporale și necorporale - mărci, firme, embleme, brevete de invenții, vad comercial -, utilizate de un operator economic în vederea desfășurării activității sale și a atragerii și menținerii clientelei.
+
+s) stat membru - stat membru al Uniunii Europene sau stat participant la Asociația Europeană a Liberului Schimb.
 
 (2) În cadrul prezentei legi, sintagmele mijloc de identificare electronică și sistem de identificare electronică au înțelesul prevăzut la art. 3 pct. 2 și 4 din Regulamentul (UE) nr. 910/2014.

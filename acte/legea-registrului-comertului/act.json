@@ -1,12 +1,16 @@
 {
   "cod": "legea-registrului-comertului",
   "titlu": "Legea registrului comerțului (Legea nr. 265/2022)",
-  "in_vigoare_din": "2022-11-26",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2023-07-23",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 750 din 26 iulie 2022",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257835",
-  "articole": 142,
+  "act_modificator": {
+    "titlu": "Legea nr. 222/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 667 din 20 iulie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/272291"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268266",
+  "articole": 143,
   "anexe": 2,
   "cuprins": [
     {

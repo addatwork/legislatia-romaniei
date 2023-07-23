@@ -6,7 +6,7 @@ cale: ["Capitolul II"]
 
 # Articolul 24
 
-ONRC are următoarele atribuții:
+(1) ONRC are următoarele atribuții:
 
 a) ținerea registrului comerțului, în sistem informatic, prin centralizarea tuturor înregistrărilor efectuate de oficiile registrului comerțului;
 
@@ -41,3 +41,5 @@ o) formularea de propuneri și participarea la elaborarea proiectelor de acte no
 p) arhivarea dosarelor profesioniștilor înregistrați în registrul comerțului și a altor documente prevăzute de lege;
 
 q) alte atribuții prevăzute de lege.
+
+(2) Documentele și informațiile transmise ca parte a constituirii unei societăți, a înregistrării unei sucursale sau a înregistrării oricăror mențiuni în registrul comerțului sunt păstrate de Oficiul Național al Registrului Comerțului într-un format care permite citirea și căutarea pe calculator sau sub formă de date structurate.
