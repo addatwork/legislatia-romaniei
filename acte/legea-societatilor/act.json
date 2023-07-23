@@ -1,16 +1,16 @@
 {
   "cod": "legea-societatilor",
   "titlu": "Legea societăților (Legea nr. 31/1990)",
-  "in_vigoare_din": "2022-11-26",
+  "in_vigoare_din": "2023-07-23",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.066 din 17 noiembrie 2004",
   "act_modificator": {
-    "titlu": "Legea nr. 265/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 750 din 26 iulie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/257835"
+    "titlu": "Legea nr. 222/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 667 din 20 iulie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/272291"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/261157",
-  "articole": 401,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268265",
+  "articole": 462,
   "cuprins": [
     {
       "nivel": 0,
@@ -181,6 +181,51 @@
       "nivel": 2,
       "eticheta": "Secțiunea 1",
       "denumire": "Domeniul de aplicare. Competența jurisdicțională"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Etape. Efecte. Nulitate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Fuziunea transfrontalieră"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Domeniul de aplicare. Definiție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Etape. Efecte. Nulitate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Transformarea transfrontalieră"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Domeniul de aplicare. Definiție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Etape. Efecte. Nulitate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Divizarea transfrontalieră"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Domeniul de aplicare. Definiție"
     },
     {
       "nivel": 2,
