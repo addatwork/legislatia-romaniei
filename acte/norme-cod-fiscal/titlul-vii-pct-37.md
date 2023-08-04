@@ -6,9 +6,9 @@ cale: ["Titlul VII", "Capitolul VIII"]
 
 # Punctul 37 din titlul VII
 
-(1) Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. a) din Codul fiscal se aplică pentru protezele medicale și accesoriile acestora, exclusiv protezele dentare care sunt scutite de taxa pe valoarea adăugată, în condițiile prevăzute la art. 292 alin. (1) lit. b) din Codul fiscal. Proteza medicală este un dispozitiv medical destinat utilizării personale exclusive care amplifică, restabilește sau înlocuiește zone din țesuturile moi ori dure, precum și funcții ale organismului uman; acest dispozitiv poate fi intern, extern sau atât intern, cât și extern. Accesoriul unei proteze este un articol care este prevăzut în mod special de către producător pentru a fi utilizat împreună cu proteza medicală.
+(1) Abrogat.
 
-(2) Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. b) din Codul fiscal se aplică pentru produsele ortopedice. Sunt produse ortopedice protezele utilizate pentru amplificarea, restabilirea sau înlocuirea țesuturilor moi ori dure, precum și a unor funcții ale sistemului osteoarticular, ortezele utilizate pentru modificarea caracteristicilor structurale și funcționale ale sistemului neuromuscular și scheletic, precum și încălțămintea ortopedică realizată la recomandarea medicului de specialitate, mijloacele și dispozitivele de mers ortopedice, precum fotolii rulante și/sau alte vehicule similare pentru invalizi, părți și/sau accesorii de fotolii rulante ori de vehicule similare pentru invalizi.
+(2) Abrogat.
 
 (3) Abrogat.
 
@@ -56,7 +56,7 @@ s) preparate din legume, din fructe sau din alte părți de plante, care se înc
 
 t) preparate alimentare diverse care se încadrează la codurile NC 2101-2106, cu excepția preparatelor ce conțin alcool de la codul 2106 90 20;
 
-ț) băuturi, oțet comestibil și înlocuitori de oțet comestibil obținuți din acid acetic, care se încadrează la codurile NC 2201, 2202 și 2209 00;
+ț) băuturi, oțet comestibil și înlocuitori de oțet comestibil obținuți din acid acetic, care se încadrează la codurile NC 2201, 2202 și 2209 00, cu excepția celor care se încadrează la codurile NC 2202 10 00 și 2202 99;
 
 u) reziduuri și deșeuri ale industriei alimentare, alimente preparate pentru animale, care se încadrează la codurile NC 2301, 2302, 2304 00 00-2306, 2308 00 și 2309;
 
@@ -105,3 +105,7 @@ b) fie că va livra ulterior achiziției intracomunitare bunurile către persoan
 (12) Abrogat.
 
 (13) În aplicarea art. 291 alin. (2) lit. g) din Codul fiscal, se aplică cota redusă de TVA de 9% de orice persoană care livrează apă de irigații care este transportată prin infrastructura principală și/sau secundară de irigații. În categoria persoanelor care livrează apă destinată irigațiilor se cuprind inclusiv furnizorii de apă din Dunăre, din râuri interioare, izvoare, lacuri de acumulare sau alte surse de apă, care alimentează sistemele de irigații.
+
+(14) În sensul art. 291 alin. (2) lit. j) din Codul fiscal, prin cazare în cadrul sectorului hotelier sau al sectoarelor cu funcție similară se înțelege cazarea în structurile de primire turistică cu funcțiuni de cazare turistică prevăzute la art. 2 lit. d) din Ordonanța Guvernului nr. 58/1998 privind organizarea și desfășurarea activității de turism în România, aprobată cu modificări și completări prin Legea nr. 755/2001, cu modificările și completările ulterioare. Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. j) din Codul fiscal se aplică pentru tipurile de cazare în structurile de primire turistică cu funcțiune de cazare, prevăzute la art. 2^1 din Ordonanța Guvernului nr. 58/1998, aprobată cu modificări și completări prin Legea nr. 755/2001, cu modificările și completările ulterioare. În cazul cazării cu mic dejun, cu demipensiune, cu pensiune completă sau cu «all inclusive», astfel cum sunt definite la art. 2^1 din Ordonanța Guvernului nr. 58/1998, aprobată cu modificări și completări prin Legea nr. 755/2001, cu modificările și completările ulterioare, cota redusă de TVA se aplică asupra prețului total al cazării, care poate include și băuturi alcoolice, precum și băuturi nealcoolice care se încadrează la codurile NC 2202 10 00 și 2202 99. Orice persoană care acționează în condițiile prevăzute la pct. 8 alin. (2) sau care intermediază astfel de operațiuni în nume propriu, dar în contul altei persoane, potrivit art. 271 alin. (2) din Codul fiscal, aplică cota de 9% a taxei, cu excepția situațiilor în care este obligatorie aplicarea regimului special de taxă pentru agenții de turism, prevăzut la art. 311 din Codul fiscal.
+
+(15) În aplicarea art. 291 alin. (2) lit. k) din Codul fiscal, prin servicii de restaurant și de catering se înțelege serviciile prevăzute la pct. 18. Orice combinație de băuturi alcoolice și nealcoolice, indiferent de concentrația alcoolică, este considerată băutură alcoolică. Pentru băuturile alcoolice, precum și pentru băuturile nealcoolice care se încadrează la codurile NC 2202 10 00 și 2202 99, servite la restaurant sau oferite în cazul serviciilor de catering, se aplică cota standard de TVA, fără a se considera că are loc o livrare separată de bunuri, oferirea de băuturi făcând parte din serviciile de restaurant sau de catering.
