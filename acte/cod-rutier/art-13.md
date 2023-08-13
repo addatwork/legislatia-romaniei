@@ -8,6 +8,8 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (1) Autovehiculele și remorcile se înmatriculează permanent sau temporar la autoritatea competentă în a cărei rază teritorială proprietarii sau deținătorii mandatați își au domiciliul, reședința ori sediul, în condițiile stabilite prin reglementările în vigoare.
 
+(1^1) Prin excepție de la prevederile alin. (1), proprietarii care nu au domiciliul, reședința sau, după caz, sediul în România pot solicita înmatricularea temporară a autovehiculelor și remorcilor ce urmează a fi scoase din România în vederea înmatriculării în alt stat, la oricare autoritate competentă să realizeze operațiuni de înmatriculare.
+
 (2) Sunt exceptate de la prevederile alin. (1) mopedele, troleibuzele, remorcile destinate a fi tractate de tractoarele agricole sau forestiere și vehiculele lente.
 
 (3) Autovehiculele, remorcile și tractoarele agricole sau forestiere din dotarea Ministerului Apărării Naționale, a Ministerului Afacerilor Interne, a Serviciului de Protecție și Pază, precum și cele ale Serviciului Român de Informații se înregistrează la aceste instituții.

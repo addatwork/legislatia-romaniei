@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (1) Proprietarii de vehicule sau deținătorii mandatați ai acestora sunt obligați să le înmatriculeze sau să le înregistreze, după caz, înainte de a le pune în circulație, conform prevederilor legale.
 
-(2) Înmatricularea vehiculelor este continuă, de la admiterea în circulație până la scoaterea definitivă din circulație a unui vehicul din categoria celor supuse acestei condiții, potrivit prevederilor prezentei ordonanțe de urgență, și presupune următoarele operațiuni:
+(2) Înmatricularea vehiculelor este continuă, de la admiterea în circulație până la scoaterea din circulație a unui vehicul din categoria celor supuse acestei condiții, potrivit prevederilor prezentei ordonanțe de urgență, și presupune următoarele operațiuni:
 
 a) înscrierea în evidențele autorităților competente, potrivit legii, a dobândirii dreptului de proprietate asupra unui vehicul de către primul proprietar;
 
@@ -44,7 +44,7 @@ b) transcrierea în evidențele autorităților competente, potrivit legii, a tu
 
 (8) Abrogat.
 
-(9) Societățile abilitate să comercializeze vehicule noi și societățile de leasing din România pot solicita, pe cale informatică, înmatricularea sau autorizarea provizorie pentru circulație a vehiculelor, prin intermediul unei aplicații informatice puse la dispoziție, în condițiile stabilite prin protocol, de către autoritatea competentă din subordinea Ministerului Afacerilor Interne cu atribuții de organizare și coordonare a activității de evidență și eliberare a certificatelor de înmatriculare și a plăcuțelor cu numere de înmatriculare.
+(9) Societățile abilitate să comercializeze vehicule noi și societățile de leasing din România pot solicita, prin intermediul platformei informatice prevăzute la art. 11^2 alin. (1), înmatricularea sau autorizarea provizorie pentru circulație a vehiculelor comercializate de acestea sau care fac obiectul contractului de leasing, în baza mandatului dobânditorului sau consimțământului deținătorului mandatat, în formă scrisă, în condițiile stabilite prin protocol încheiat cu autoritatea competentă din subordinea Ministerului Afacerilor Interne cu atribuții de organizare și coordonare a activității de evidență și eliberare a certificatelor de înmatriculare și a plăcuțelor cu numere de înmatriculare. Prevederile art. 11^3-11^7 se aplică în mod corespunzător.
 
 (10) Proprietarul sau deținătorul mandatat al unui vehicul este obligat să solicite autorității competente înscrierea în certificatul de înmatriculare sau de înregistrare a oricărei modificări a datelor de identificare a vehiculului respectiv sau, după caz, ale proprietarului, în termen de 30 de zile de la data la care a intervenit modificarea.
 
