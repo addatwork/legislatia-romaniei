@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea a 7-a"]
+---
+
+# Articolul 43
+
+Certificatele de absolvire și competențele profesionale dau dreptul deținătorilor legali, după trecerea în rezervă, în condițiile legii, să ocupe funcții echivalente cu cele ale absolvenților instituțiilor civile de învățământ cu profil apropiat și de același nivel.

@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Titlul I", "Capitolul IV", "Secțiunea a 7-a"]
+---
+
+# Articolul 42
+
+Finanțarea de bază și complementară, precum și cheltuielile de instruire și întreținere a elevilor din învățământul preuniversitar din sistemul de apărare, ordine publică și securitate națională sunt asigurate de Ministerul Apărării Naționale, Ministerul Afacerilor Interne, Ministerul Justiției și alte instituții cu atribuții în domeniile apărării, informațiilor, ordinii publice și securității naționale, din fondurile alocate din bugetul de stat.

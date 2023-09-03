@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 7
+
+Cultele recunoscute oficial de statul român au dreptul de a organiza învățământ confesional, prin înființarea și administrarea propriilor unități de învățământ particular, conform procedurilor legale de autorizare provizorie/acreditare.

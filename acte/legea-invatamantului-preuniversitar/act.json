@@ -1,0 +1,477 @@
+{
+  "cod": "legea-invatamantului-preuniversitar",
+  "titlu": "Legea învățământului preuniversitar (Legea nr. 198/2023)",
+  "in_vigoare_din": "2023-09-03",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 613 din 5 iulie 2023",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 72/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 792 din 1 septembrie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/274190"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/271896",
+  "articole": 251,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Organizarea sistemului de învățământ preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale. Principii și valori"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Formele de organizare a învățământului preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Rețeaua școlară din învățământul preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Organizarea rețelei școlare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Constituirea formațiunilor de studiu/grupelor/claselor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Pilotarea în învățământul preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Rețeaua de școli verzi"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Alternativele educaționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Învățământul particular și confesional"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Educație extrașcolară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Organizarea unităților de învățământ preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Educația timpurie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Învățământul primar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Învățământul gimnazial"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Învățământul liceal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Învățământul preuniversitar tehnologic în sistem dual"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Învățământul preuniversitar cu profil agricol și silvic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Învățământul preuniversitar din sistemul de apărare, ordine publică și securitate națională"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Învățământul de artă și învățământul sportiv"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Învățământul liceal vocațional teologic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Învățământul liceal vocațional pedagogic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Învățământul din penitenciare, centrele educative și de detenție"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 12-a",
+      "denumire": "Învățământul postliceal"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 13-a",
+      "denumire": "Învățământul pentru persoanele aparținând minorităților naționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 14-a",
+      "denumire": "Învățământul pentru beneficiarii primari români din afara granițelor țării și românii reîntorși în țară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 15-a",
+      "denumire": "Asigurarea siguranței în unitățile de învățământ preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Educația incluzivă de calitate pentru toți beneficiarii primari ai educației"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Prevederi generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Educația specială"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Școala din spital"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Susținerea participării în învățământul preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Reducerea abandonului școlar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Zone de investiții prioritare în educație"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Desegregarea școlară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Asigurarea serviciilor de medicină școlară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Dreptul la transport și alte facilități"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Curriculumul național"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Scopul, structura și caracteristicile evaluărilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Aspecte generale privind evaluarea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Evaluarea în parcursul școlar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Examenul național de bacalaureat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Drepturile și obligațiile beneficiarilor sistemului de învățământ"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Drepturile și obligațiile beneficiarilor sistemului de învățământ"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Sancțiuni aplicabile elevilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Bursele elevilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Reprezentarea elevilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Elevii capabili de performanțe înalte"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Conducerea sistemului național de învățământ"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Conducerea și coordonarea la nivel central și local"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Conducerea și coordonarea la nivelul unității de învățământ preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Participarea în programe ale Uniunii Europene în domeniul educației"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Transformări digitale în învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Finanțarea și baza materială a învățământului preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Finanțarea unităților de învățământ preuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Finanțarea unităților de educație extrașcolară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Baza materială a învățământului preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Răspunderea contravențională"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Învățarea pe tot parcursul vieții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Statutul și cariera personalului didactic"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Personalul și funcțiile din învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Profilul profesional și rolurile personalului didactic de predare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Formarea inițială a personalului didactic de predare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Licențierea în cariera didactică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Condițiile de ocupare a funcțiilor didactice în învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Angajarea personalului didactic de predare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Formarea continuă a personalului didactic din învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Mobilitatea personalului didactic de predare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Personalul didactic auxiliar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Personalul de conducere, de îndrumare și control"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XII",
+      "denumire": "Personalul din cadrul unităților de învățământ militar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIII",
+      "denumire": "Norma didactică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIV",
+      "denumire": "Răspunderea disciplinară și patrimonială a personalului didactic, de conducere, de îndrumare și control"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Răspunderea disciplinară a personalului didactic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Răspunderea disciplinară a personalului de conducere, de îndrumare și control"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Răspunderea patrimonială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XV",
+      "denumire": "Distincții și premii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XVI",
+      "denumire": "Drepturi și obligații ale personalului din învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XVII",
+      "denumire": "Pensionarea personalului din învățământul preuniversitar"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Asigurarea calității în învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Metodologia privind asigurarea calității educației"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Asigurarea internă a calității"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Evaluarea externă a calității"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Obținerea autorizării de funcționare provizorie"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Acreditarea furnizorului de educație"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Organizațiile furnizoare de educație care școlarizează în baza unui curriculum al altui stat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Unitățile de educație extrașcolară"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+articol: 81
+titlu: ""
+cale: ["Titlul I", "Capitolul V", "Secțiunea a 7-a"]
+---
+
+# Articolul 81
+
+La propunerea CNDS, Ministerul Educației încheie protocoale de colaborare cu autoritățile și instituțiile publice, precum și cu organizațiile cetățenilor aparținând minorităților naționale, cu care CNDS are obligația de a colabora, în conformitate cu prevederile regulamentului de organizare și funcționare.
