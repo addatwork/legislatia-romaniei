@@ -1,0 +1,13 @@
+---
+articol: 57
+titlu: ""
+cale: ["Titlul I", "Capitolul V", "Secțiunea a 11-a", "A"]
+---
+
+# Articolul 57
+
+(1) Programele de studii universitare de masterat reprezintă al II-lea ciclu de studii universitare și se finalizează prin nivelul 7 din Cadrul european al calificărilor, denumit în continuare EQF/CEC, și din CNC. Acestea au, de regulă, durata de 1-2 ani și corespund unui număr minim de credite de studii transferabile, cuprins între 60 și 120.
+
+(2) Diploma de absolvire sau de licență a absolvenților învățământului superior de lungă durată din perioada anterioară aplicării celor trei cicluri tip Bologna este echivalentă cu diploma de studii universitare de master în specialitate.
+
+(3) Un program de studiu universitar de masterat poate viza obținerea unei calificări existente în RNC sau a unei calificări noi, care se înscrie și se înregistrează în RNC, potrivit metodologiei stabilite prin ordin al ministrului educației.

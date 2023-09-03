@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: ""
+cale: ["Titlul I", "Capitolul V", "Secțiunea a 7-a"]
+---
+
+# Articolul 41
+
+Instituțiile de învățământ superior pot efectua și emite, la cerere, gratuit sau contra cost, traduceri oficiale ale documentelor și ale altor înscrisuri universitare proprii, cu respectarea prevederilor legale.

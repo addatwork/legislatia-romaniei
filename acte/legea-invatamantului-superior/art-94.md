@@ -1,0 +1,9 @@
+---
+articol: 94
+titlu: ""
+cale: ["Titlul I", "Capitolul X"]
+---
+
+# Articolul 94
+
+Prevederile din prezenta lege referitoare la organizarea, asigurarea calității, admiterea, evaluarea pe parcurs, finalizarea, întocmirea și eliberarea actelor de studii se aplică în mod similar și pentru învățământul superior dual.

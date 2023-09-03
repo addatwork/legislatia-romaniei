@@ -1,0 +1,11 @@
+---
+articol: 68
+titlu: ""
+cale: ["Titlul I", "Capitolul V", "Secțiunea a 12-a", "C"]
+---
+
+# Articolul 68
+
+(1) Perioada desfășurării studiilor universitare de doctorat este asimilată, conform legislației domeniului pensiilor, pentru stabilirea stagiului de cotizare.
+
+(2) După susținerea tezei de doctorat, IOSUD eliberează o adeverință care atestă perioada în care studentul-doctorand a urmat studiile universitare de doctorat.

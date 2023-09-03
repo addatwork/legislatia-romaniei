@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 2
+
+Idealul educațional al învățământului superior constă în dezvoltarea liberă, integrală și armonioasă a individualității umane, în formarea personalității autonome și în asumarea unui sistem de valori care sunt necesare pentru împlinirea și dezvoltarea personală, pentru dezvoltarea spiritului antreprenorial, pentru participarea cetățenească activă în societate, pentru incluziune socială și pentru angajare pe piața muncii.

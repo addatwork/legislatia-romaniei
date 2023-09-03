@@ -1,0 +1,11 @@
+---
+articol: 46
+titlu: ""
+cale: ["Titlul I", "Capitolul V", "Secțiunea a 7-a"]
+---
+
+# Articolul 46
+
+(1) Pentru profesiile reglementate, unde ciclul I și ciclul II de studii universitare sunt oferite comasat într-un program de studii universitare cu o durată cuprinsă între 5 și 6 ani, se acordă diploma de licență și masterat.
+
+(2) Pe diplomele de studii obținute se menționează toate informațiile necesare pentru a descrie programul de studii absolvit, inclusiv forma de învățământ urmată și titlul obținut.

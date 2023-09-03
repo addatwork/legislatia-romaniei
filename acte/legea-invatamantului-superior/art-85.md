@@ -1,0 +1,9 @@
+---
+articol: 85
+titlu: ""
+cale: ["Titlul I", "Capitolul VIII", "Secțiunea a 3-a"]
+---
+
+# Articolul 85
+
+Viața universitară din instituțiile de învățământ superior militar, de informații, de ordine publică și de securitate națională se desfășoară în conformitate cu reglementările legale pentru instituțiile civile de învățământ superior, precum și cu regulamentele militare de ordine interioară.

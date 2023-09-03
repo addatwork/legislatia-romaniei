@@ -1,0 +1,9 @@
+---
+articol: 66
+titlu: ""
+cale: ["Titlul I", "Capitolul V", "Secțiunea a 12-a", "B"]
+---
+
+# Articolul 66
+
+Au dreptul să participe la concursul de admitere la studii universitare de doctorat numai absolvenții cu diplomă de masterat sau echivalentă acesteia, iar numărul cumulat de credite de studii transferabile dobândite, pentru ciclul de studii universitare de licență și de masterat, să fie de cel puțin 300.

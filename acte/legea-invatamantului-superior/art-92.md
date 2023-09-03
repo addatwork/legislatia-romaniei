@@ -1,0 +1,11 @@
+---
+articol: 92
+titlu: ""
+cale: ["Titlul I", "Capitolul X"]
+---
+
+# Articolul 92
+
+(1) Pentru derularea activităților învățământului superior dual, în cazul instituțiilor de învățământ superior de stat, finanțarea se realizează conform unei metodologii aprobate prin ordin al ministrului educației.
+
+(2) Operatorii economici și/sau autoritățile locale pot acorda burse cel puțin la nivelul celor acordate din fonduri publice pentru învățământul universitar, precum și din alte fonduri, pentru învățarea în condiții de calitate.

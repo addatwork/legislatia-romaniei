@@ -1,0 +1,432 @@
+{
+  "cod": "legea-invatamantului-superior",
+  "titlu": "Legea învățământului superior (Legea nr. 199/2023)",
+  "in_vigoare_din": "2023-09-03",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 614 din 5 iulie 2023",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 72/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 792 din 1 septembrie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/274190"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/271898",
+  "articole": 266,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Învățământul superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Sistemul de învățământ superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Autonomia universitară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Organizarea instituțiilor de învățământ superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Organizarea studiilor universitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Structura învățământului superior"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Programele de studii universitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Forme de organizare a programelor de studii și contracte de studii universitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Admiterea la programe de studii universitare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Examene de finalizare a studiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Examenele de evaluare pe parcurs a studenților"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Diplome"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Credite de studii transferabile"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Studii universitare de scurtă durată"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "A",
+      "denumire": "Organizarea studiilor universitare de scurtă durată"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "B",
+      "denumire": "Admiterea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Studii universitare de licență"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "A",
+      "denumire": "Organizarea"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "B",
+      "denumire": "Admiterea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Studii universitare de masterat"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "A",
+      "denumire": "Organizarea"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "B",
+      "denumire": "Admiterea"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 12-a",
+      "denumire": "Studii universitare de doctorat"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "A",
+      "denumire": "Organizarea"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "B",
+      "denumire": "Admiterea"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "C",
+      "denumire": "Studentul-doctorand"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "D",
+      "denumire": "Conducătorul de doctorat"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "E",
+      "denumire": "Teza de doctorat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Organizarea învățământului postuniversitar"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Programele de studii postuniversitare și programele de studii postdoctorale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Programele postuniversitare de formare profesională a adulților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Învățământul superior medical"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Organizarea și funcționarea învățământului superior medical. Învățământul superior din domeniile sănătate și medicină veterinară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Reglementarea altor aspecte specifice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Școala din spital"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Învățământul superior militar și învățământul superior de informații, de ordine publică și de securitate națională"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Organizare și funcționare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Managementul și finanțarea instituțiilor de învățământ superior militar, de informații, de ordine publică și de securitate națională"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Resurse umane în instituțiile de învățământ superior militar, de informații, de ordine publică și de securitate națională"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Învățământul superior artistic și sportiv"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Învățământul superior dual"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Învățământul superior particular și confesional particular"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XII",
+      "denumire": "Formarea inițială pentru cariera didactică în învățământul preuniversitar"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIII",
+      "denumire": "Activitatea de cercetare, dezvoltare, inovare și creație artistică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIV",
+      "denumire": "Promovarea calității și excelenței în învățământul superior și în cercetarea științifică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Sprijinirea excelenței individuale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XV",
+      "denumire": "Internaționalizarea sistemului de învățământ superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XVI",
+      "denumire": "Promovarea instituției de învățământ superior centrate pe student"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Înmatricularea studenților. Gestiunea integrată a diplomelor prin Registrul unic național integrat al diplomelor și actelor de studii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Principiile care reglementează activitatea studenților"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XVII",
+      "denumire": "Conducerea instituțiilor de învățământ superior"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Atribuțiile senatului universitar, ale rectorului, ale consiliului de administrație, ale decanului și ale directorului de departament"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XVIII",
+      "denumire": "Finanțarea și patrimoniul instituțiilor de învățământ superior de stat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIX",
+      "denumire": "Comisiile consultative ale Ministerului Educației"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XX",
+      "denumire": "Etica și deontologia universitară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Abaterile de la normele de etică și deontologie universitară"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Sancțiuni pentru încălcarea normelor de etică și deontologie universitară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XXI",
+      "denumire": "Răspunderea disciplinară a personalului didactic și de cercetare, a personalului didactic și de cercetare auxiliar, precum și a personalului de conducere din învățământul superior"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Învățarea pe tot parcursul vieții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Responsabilități referitoare la învățarea pe tot parcursul vieții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Statutul personalului din învățământul superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Personalul din învățământul superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Funcțiile didactice și de cercetare și ocuparea posturilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Promovarea în carieră"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Statele de funcții și norma universitară"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Evaluarea calității activităților cadrelor didactice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Drepturi și obligații ale personalului didactic din învățământul superior. Distincții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Pensionarea"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Asigurarea calității în învățământul superior"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Metodologia asigurării calității educației"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Asigurarea internă a calității educației"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Procesele de evaluare externă a calității educației și de auditare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Etapele și rezultatele evaluării externe a calității"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Autorități responsabile cu evaluarea externă a calității educației"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Răspunderea juridică"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

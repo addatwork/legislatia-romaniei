@@ -1,0 +1,9 @@
+---
+articol: 77
+titlu: ""
+cale: ["Titlul I", "Capitolul VII", "Secțiunea a 2-a"]
+---
+
+# Articolul 77
+
+Funcția de șef de secție, șef de laborator și șef de serviciu medical, așa cum este prevăzută de Legea nr. 95/2006, republicată, cu modificările și completările ulterioare, este compatibilă cu funcția de cadru didactic universitar și cu funcțiile de conducere în domeniul didactic, așa cum sunt prevăzute la art. 131 alin. (2).
