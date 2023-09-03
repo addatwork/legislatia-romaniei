@@ -581,19 +581,25 @@ Articolul 3
 
 Articolul 3^1
 
-(1) Începând cu data de 1 august 2023, personalul de specialitate medico-sanitar care efectuează gărzi în baza unui contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă și personalul de specialitate medico-sanitar și auxiliar-sanitar care asigură asistența medicală beneficiază și de o indemnizație lunară stabilită în cuantum brut după cum urmează:
+(1) Începând cu luna august 2023, personalul de specialitate medico-sanitar și auxiliar sanitar salarizat potrivit prezentei anexe beneficiază de o singură indemnizație lunară stabilită în cuantum brut după cum urmează:
 
-a) 500 lei pentru medicii specialiști și primari care efectuează lunar o gardă în afara normei legale de bază;
+a) 500 de lei pentru medicii specialiști și primari care efectuează lunar o gardă în baza unui contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă;
 
-b) 1.000 lei pentru medicii specialiști și primari care efectuează lunar cel puțin 2 gărzi în afara normei legale de bază;
+b) 1.000 de lei pentru medicii specialiști și primari care efectuează lunar cel puțin 2 gărzi în baza unui contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă;
 
-c) 500 lei pentru biologii, chimiștii și biochimiștii care efectuează lunar cel puțin 2 gărzi;
+c) 250 de lei pentru medicii rezidenți care efectuează lunar o gardă în baza unui contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă;
 
-d) 500 lei pentru asistenții medicali, tehnicienii de radiologie și imagistică licențiați, asistenții medicali de laborator clinic licențiați, licențiați în balneofiziokinetoterapie și recuperare, asistenții medicali dentari licențiați, asistenții medicali de profilaxie dentară licențiați, asistenții medicali licențiați în nutriție și dietetică, moașe, surori medicale, indiferent de nivelul studiilor;
+d) 500 de lei pentru medicii rezidenți care efectuează lunar cel puțin 2 gărzi în baza unui contract individual de muncă cu timp parțial pentru activitatea prestată în linia de gardă;
 
-e) 100 lei pentru fiecare zi lucrată în zilele de repaus săptămânal, sărbători legale și în celelalte zile în care, în conformitate cu reglementările legale în vigoare, nu se lucrează, dar nu mai mult de 300 lei lunar pentru toate categoriile de personal, cu excepția celor prevăzute la lit. a-c).
+e) 500 de lei pentru biologii, chimiștii și biochimiștii care efectuează lunar cel puțin 2 gărzi;
+
+f) 500 de lei pentru tehnicienii de radiologie și imagistică licențiați, asistenții medicali de laborator clinic licențiați, asistenții medicali licențiați în balneofiziokinetoterapie și recuperare, asistenții medicali dentari licențiați, asistenții medicali de profilaxie dentară licențiați, asistenții medicali licențiați în nutriție și dietetică, asistenții medicali, moașe, surori medicale, indiferent de nivelul studiilor, precum și cei asimilați acestora;
+
+g) 100 de lei pentru fiecare zi lucrată în zilele de repaus săptămânal, sărbători legale și în celelalte zile în care, în conformitate cu reglementările legale în vigoare, nu se lucrează, dar nu mai mult de 300 de lei lunar pentru toate categoriile de personal, cu excepția celor prevăzute la lit. a-e).
 
 (2) Pentru personalul prevăzut la alin. (1) din unitățile sanitare publice, inclusiv cele care au ca asociat unic unitățile administrativ-teritoriale, aflate în relație contractuală cu casele de asigurări de sănătate, influențele financiare determinate de drepturile salariale prevăzute la alin. (1) se asigură prin transferuri din bugetul Fondului național unic de asigurări sociale de sănătate, de la titlul VI «Transferuri între unități ale administrației publice».
+
+(3) Indemnizațiile lunare prevăzute la alin. (1) nu se iau în calcul la determinarea limitei prevăzute la art. 25 alin. (2).
 
 Articolul 4
 
