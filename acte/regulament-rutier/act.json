@@ -1,16 +1,16 @@
 {
   "cod": "regulament-rutier",
   "titlu": "Regulamentul Codului rutier (HG nr. 1.391/2006)",
-  "in_vigoare_din": "2023-02-17",
+  "in_vigoare_din": "2023-09-12",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 876 din 26 octombrie 2006",
   "act_modificator": {
-    "titlu": "Hotărârea Guvernului nr. 130/2023",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 136 din 17 februarie 2023",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/265153"
+    "titlu": "Hotărârea Guvernului nr. 815/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 822 din 12 septembrie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/274418"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/264861",
-  "articole": 234,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/268632",
+  "articole": 237,
   "anexe": 6,
   "cuprins": [
     {
@@ -62,6 +62,11 @@
       "nivel": 0,
       "eticheta": "Capitolul III",
       "denumire": "Permisul de conducere"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III^1",
+      "denumire": "Eliberarea permisului de conducere internațional de către Direcția generală permise de conducere și înmatriculări din cadrul Ministerului Afacerilor Interne"
     },
     {
       "nivel": 0,
