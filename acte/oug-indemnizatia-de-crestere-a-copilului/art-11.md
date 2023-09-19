@@ -6,9 +6,11 @@ cale: []
 
 # Articolul 11
 
-(1) Dreptul la concediul pentru creșterea copilului stabilit potrivit prevederilor art. 2 alin. (1) se acordă pe bază netransferabilă persoanelor ai căror copii se nasc începând cu data de 1 martie 2012, precum și celor aflate în situațiile prevăzute la art. 8 alin. (2), începând cu această dată, în situația în care ambele persoane din familia respectivă îndeplinesc condițiile de acordare a acestuia, după cum urmează:
+(1) Dacă ambii părinți dintre persoanele prevăzute la art. 8 alin. (1) îndeplinesc cerințele de acordare a concediului pentru creșterea copilului, prevăzute în prezenta ordonanță de urgență, acesta se acordă astfel încât:
 
-b) în situația în care persoana prevăzută la lit. a) nu solicită dreptul la concediul care îi revine, celălalt părinte nu poate beneficia de dreptul la concediu în locul acesteia.
+a) cel puțin 2 luni de concediu pentru creșterea copilului să se efectueze de părintele care nu a solicitat inițial acordarea acestui drept;
+
+b) în situația în care părintele prevăzut la lit. a) nu solicită acordarea concediului pentru creșterea copilului pentru cel puțin 2 luni, deși îndeplinește cerințele prevăzute în prezenta ordonanță de urgență, celălalt părinte nu poate beneficia de dreptul la concediu în locul acestuia.
 
 (2) În situația prevăzută la alin. (1) lit. b), persoana care a solicitat inițial concediul și indemnizația pentru creșterea copilului poate opta pentru concediu fără plată sau, după caz, pentru realizarea de venituri supuse impozitului.
 

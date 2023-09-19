@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 25
 
-(1) Angajatorul are obligația de a aproba concediul pentru creșterea copilului prevăzut la art. 2 alin. (1) și la art. 11 alin. (1) lit. a). Perioada de acordare se stabilește de comun acord cu angajatul.
+(1) Angajatorul are obligația de a aproba concediul pentru creșterea copilului prevăzut la art. 2 alin. (1) și art. 11 alin. (1) lit. a).
 
 (2) Este interzis angajatorului să dispună încetarea raporturilor de muncă sau de serviciu în cazul:
 
@@ -18,6 +18,10 @@ c) salariatei/salariatului care se află în concediul pentru creșterea copilul
 
 (3) Prevederile alin. (2) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare sau a falimentului angajatorului, în condițiile legii, și nici în situațiile prevăzute la art. 90 alin. 2 din Legea nr. 80/1995 privind statutul cadrelor militare, cu modificările și completările ulterioare.
 
-(4) În cazul persoanei îndreptățite care are calitatea de salariat și care se întoarce la activitatea profesională pentru a obține stimulentul de inserție acordat în condițiile art. 7, aceasta are obligația de a anunța, în scris, angajatorul cu cel puțin 30 de zile înainte intenția de reluare a raportului de muncă sau de serviciu.
+(4) În cazul persoanei îndreptățite care are calitatea de salariat și care se întoarce la activitatea profesională, aceasta are obligația de a anunța, în scris, angajatorul cu cel puțin 30 de zile înainte intenția de reluare a raportului de muncă sau de serviciu.
+
+(4^1) În situația prevăzută la alin. (4), precum și la încetarea concediului pentru creșterea copilului, persoanei îndreptățite i se aplică prevederile art. 10 alin. (8) din Legea nr. 202/2002 privind egalitatea de șanse și de tratament între femei și bărbați, republicată, cu modificările și completările ulterioare, beneficiind de condiții care nu îi sunt mai puțin favorabile, precum și de orice îmbunătățire a condițiilor de muncă la care ar fi avut dreptul dacă nu ar fi efectuat concediul.
+
+(4^2) Drepturile în legătură cu locul de muncă dobândite de persoana îndreptățită la data aprobării concediului pentru creșterea copilului sau care sunt în curs de a fi dobândite la data la care începe concediul se mențin pe toată durata concediului și se aplică și după încetarea acestuia, în condițiile prevăzute de legislația în baza căreia aceste drepturi au fost acordate, de contractul colectiv de muncă sau contractul individual de muncă.
 
 (5) Este interzis angajatorului să restricționeze accesul salariatei/salariatului la acordarea stimulentului de inserție, dacă aceasta/acesta și-a îndeplinit obligația prevăzută la alin. (4).

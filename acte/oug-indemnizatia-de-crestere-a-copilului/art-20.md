@@ -6,10 +6,8 @@ cale: []
 
 # Articolul 20
 
-(1) Drepturile prevăzute de prezenta ordonanță de urgență nu pot fi urmărite silit decât în vederea recuperării, conform legii, a sumelor încasate necuvenit cu acest titlu.
+(1) Indemnizația pentru creșterea copilului prevăzută la art. 2 alin. (1) poate fi urmărită și executată silit indiferent de natura creanțelor datorate de debitor, în limitele prevăzute de cadrul legal în materie. Celelalte drepturi, prevăzute la art. 5, 7, 9, art. 31 alin. (2) și art. 32 alin. (1) lit. c) și d), alin. (2) și (5), nu pot fi urmărite silit decât în vederea recuperării, conform legii, a sumelor încasate necuvenit cu acest titlu.
 
 (2) Asupra drepturilor prevăzute de prezenta ordonanță de urgență nu se datorează impozit și nici contribuțiile sociale obligatorii stabilite de lege.
 
 (3) Abrogat.
-
-> Alin. (1) nu mai produce efecte din 11 iulie 2021, cu referire la indemnizația lunară prevăzută la art. 2 alin. (1): declarat neconstituțional prin Decizia Curții Constituționale nr. 232/2021 (Monitorul Oficial nr. 549 din 27 mai 2021).
