@@ -12,4 +12,4 @@ cale: ["Titlul I", "Capitolul II"]
 
 (3) În situația în care modificările și/sau completările se adoptă prin ordonanțe, se pot prevedea termene mai scurte de intrare în vigoare, dar nu mai puțin de 15 zile de la data publicării, cu excepția situațiilor prevăzute la alin. (2).
 
-(4) Fac excepție de la prevederile alin. (1) și (2) modificările care decurg din angajamentele internaționale ale României.
+(4) Fac excepție de la prevederile alin. (1) și (2) modificările care decurg din angajamentele internaționale ale României, precum și modificările și/sau completările prin care se introduc impozite, taxe sau contribuții obligatorii noi, se majorează cele existente, se elimină sau se reduc facilități existente, exclusiv în situații extraordinare de procedură de deficit bugetar excesiv constatate potrivit tratatelor Uniunii Europene și regulamentelor subsidiare agreate la nivel european.
