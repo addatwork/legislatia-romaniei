@@ -19,3 +19,5 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 (6) Se exceptează de la respectarea regulilor stabilite pentru pietoni polițistul rutier și persoanele care se află pe platforma drumului public și sunt autorizate, în exercitarea atribuțiilor de serviciu, să îndrume sau să dirijeze circulația rutieră, în condițiile stabilite prin regulament.
 
 (7) Este interzisă ocuparea trotuarelor cu vehicule imobilizate, iar când aceasta este permisă, conform indicatoarelor sau marcajelor, lățimea minimă a trotuarului lăsat la dispoziția pietonilor trebuie să fie de cel puțin un metru.
+
+(8) Administratorul drumului are obligația să asigure iluminarea corespunzătoare a trecerilor nesemaforizate marcate și semnalizate corespunzător, cu sisteme inteligente de iluminat tip led cu lumină asimetrică pentru crearea unui contrast puternic între trecerea de pietoni și suprafața carosabilului, de pe sectoarele de drumuri internaționale «E», drumuri naționale și drumuri de interes județean situate în intravilanul localităților.
