@@ -264,6 +264,14 @@ a) drepturile prevăzute la art. 1 alin. (1) lit. a);
 
 b) indemnizațiile în valută pentru soția/soțul și copiii rămași în întreținere permanentă în străinătate, în condițiile prezentei legi.
 
+Articolul 8^1
+
+(1) În situații deosebite, determinate de apariția unor riscuri de securitate, care impun chemarea de urgență în țară, pe o durată stabilită de către ministrul afacerilor externe, a personalului misiunilor diplomatice, oficiilor consulare, institutelor culturale românești din străinătate și a membrilor de familie ai acestuia care se află în întreținere permanentă în străinătate, cheltuielile pentru transportul internațional al acestora sunt suportate de către unitatea trimițătoare.
+
+(2) Pe durata situațiilor prevăzute la alin. (1) se mențin drepturile lunare în valută și în lei de care beneficiază personalul trimis în misiune permanentă în străinătate, prevăzute în prezentul capitol.
+
+(3) Prevederile alin. (1) și (2) se aplică și în cazul în care se impune chemarea de urgență în țară doar a membrilor de familie ai titularului postului, aflați în întreținere permanentă în străinătate.
+
 Articolul 9
 
 (1) Personalul trimis în misiune permanentă în străinătate, precum și persoanele prevăzute la art. 5 alin. (1), în măsura în care prin contractele încheiate cu acestea s-a prevăzut acest lucru, beneficiază, pentru deplasările efectuate în interesul serviciului în țara de reședință sau în altă țară străină, pe lângă drepturile în valută și în lei prevăzute de prezenta lege, și de:
