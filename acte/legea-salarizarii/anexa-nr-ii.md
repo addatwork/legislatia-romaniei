@@ -597,7 +597,7 @@ f) 500 de lei pentru tehnicienii de radiologie și imagistică licențiați, asi
 
 g) 100 de lei pentru fiecare zi lucrată în zilele de repaus săptămânal, sărbători legale și în celelalte zile în care, în conformitate cu reglementările legale în vigoare, nu se lucrează, dar nu mai mult de 300 de lei lunar pentru toate categoriile de personal, cu excepția celor prevăzute la lit. a-e).
 
-(2) Pentru personalul prevăzut la alin. (1) din unitățile sanitare publice, inclusiv cele care au ca asociat unic unitățile administrativ-teritoriale, aflate în relație contractuală cu casele de asigurări de sănătate, influențele financiare determinate de drepturile salariale prevăzute la alin. (1) se asigură prin transferuri din bugetul Fondului național unic de asigurări sociale de sănătate, de la titlul VI «Transferuri între unități ale administrației publice».
+(2) Pentru personalul prevăzut la alin. (1) din unitățile sanitare publice, inclusiv cele care au ca asociat unic unitățile administrativ-teritoriale, aflate în relație contractuală cu casele de asigurări de sănătate, influențele financiare determinate de drepturile salariale prevăzute la alin. (1) se asigură prin transferuri din bugetul Fondului național unic de asigurări sociale de sănătate, de la titlul VI «Transferuri între unități ale administrației publice», iar pentru persoanele prevăzute la alin. (1) din unitățile care nu se află în relație contractuală cu casele de asigurări de sănătate, drepturile salariale prevăzute la alin. (1) se asigură de la bugetul de stat.
 
 (3) Indemnizațiile lunare prevăzute la alin. (1) nu se iau în calcul la determinarea limitei prevăzute la art. 25 alin. (2).
 
