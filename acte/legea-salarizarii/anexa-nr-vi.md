@@ -239,7 +239,7 @@ Articolul 12
 
 (2) Personalul militar, polițiștii, funcționarii publici cu statut special din sistemul administrației penitenciare și personalul civil beneficiază de următoarele sporuri, în funcție de condițiile de muncă:
 
-a) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din solda de funcție/salariul de funcție/salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
+a) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din solda de funcție/salariul de funcție/salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
 
 b) pentru condiții grele de muncă, un spor de până la 15% din solda de funcție/salariul de funcție/salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
 

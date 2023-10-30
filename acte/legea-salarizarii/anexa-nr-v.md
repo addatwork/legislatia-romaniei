@@ -411,7 +411,7 @@ Articolul 3
 
 Articolul 4
 
-(1) Pentru condiții de muncă grele, vătămătoare sau periculoase, personalul prevăzut la art. 1 beneficiază de un spor de până la 15% din salariul de bază sau, după caz, din indemnizația de încadrare, corespunzător timpului lucrat.
+(1) Pentru condiții de muncă grele, vătămătoare sau periculoase, personalul prevăzut la art. 1 beneficiază de un spor de până la 15% din salariul de bază sau, după caz, din indemnizația de încadrare, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat.
 
 (2) Condițiile de acordare a sporului prevăzut la alin. (1) se aprobă de ordonatorul principal de credite în limita prevederilor din regulamentul elaborat potrivit prezentei legi, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
 

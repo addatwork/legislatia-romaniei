@@ -353,7 +353,7 @@ Articolul 1
 
 Articolul 2
 
-(1) Pentru condiții de muncă grele, vătămătoare sau periculoase, se acordă un spor de până la 15% din salariul de bază corespunzător funcției de încadrare, proporțional cu timpul efectiv lucrat în aceste condiții.
+(1) Pentru condiții de muncă grele, vătămătoare sau periculoase se acordă un spor de până la 15% din salariul de bază corespunzător funcției de încadrare, dar nu mai mult de 1.500 lei brut lunar, proporțional cu timpul efectiv lucrat în aceste condiții.
 
 (2) Locurile de muncă, categoriile de personal, condițiile de acordare a sporului prevăzut la alin. (1) se aprobă de ordonatorul principal de credite, în limita prevederilor din regulamentul elaborat potrivit prezentei legi, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
 
