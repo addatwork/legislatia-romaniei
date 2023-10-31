@@ -28,4 +28,4 @@ cale: ["Titlul III", "Capitolul II"]
 
 (11) În situația în care, în urma soluționării contestațiilor la barem, se apreciază că răspunsul corect la una dintre întrebări este în mod evident altul decât cel indicat în barem, fără a fi incidente dispozițiile alin. (10), se corectează baremul și se va acorda punctajul corespunzător întrebării respective numai candidaților care au indicat răspunsul corect stabilit prin baremul definitiv.
 
-(12) Nota finală obținută de candidat este media aritmetică a notelor acordate la cele două probe. Sunt declarați admiși la concurs candidații care au obținut minimum 70 de puncte.
+(12) Nota finală obținută de candidat este suma punctajelor acordate la cele două probe. Sunt declarați admiși la concurs candidații care au obținut minimum 70 de puncte.
