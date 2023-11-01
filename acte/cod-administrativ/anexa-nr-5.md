@@ -40,7 +40,7 @@ B. Funcții publice de conducere
 
 7. șef serviciu;
 
-8. șef birou.
+8. Abrogat.
 
 C. Funcții publice de execuție
 
