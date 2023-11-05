@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul III", "Secțiunea 1"]
 
 # Punctul 171 din titlul VIII
 
-(1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 5.000 lei următoarele fapte:
+(1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 10.000 lei următoarele fapte:
 
 a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (12), pct. 81 alin. (2);
 
