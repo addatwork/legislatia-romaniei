@@ -10,7 +10,7 @@ cale: ["Capitolul II"]
 
 (2) Se interzic producerea, importul și comercializarea produselor falsificate sau contrafăcute.
 
-(3) Se interzice comercializarea de produse sau prestarea de servicii, după caz, care nu îndeplinesc condițiile stabilite prin lege sau de bunuri a căror proveniență nu este dovedită, în condițiile legii. Prin documente de proveniență se înțelege, după caz, factura fiscală, factura, avizul de însoțire a mărfii, documentele vamale, factura externă sau orice alte documente stabilite prin lege.
+(3) Abrogat.
 
 (4) În perioadele de stare de mobilizare parțială sau totală a forțelor armate și stare de război, stare de asediu și stare de urgență, stare de alertă sau alte situații de criză stabilite explicit prin acte normative, pentru produsele, categoriile de produse sau serviciile stabilite ca fiind în situație de risc speculativ prin hotărâre a Guvernului, sunt interzise faptele unor întreprinderi față de consumatorul persoană fizică care constau în:
 
