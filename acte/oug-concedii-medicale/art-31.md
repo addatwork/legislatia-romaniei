@@ -12,4 +12,6 @@ cale: ["Capitolul VI"]
 
 (3) Concediul și indemnizația de risc maternal se acordă fără condiție de stagiu de asigurare.
 
+(3^1) Prin derogare de la prevederile art. 1 din Ordonanța de urgență a Guvernului nr. 96/2003 privind protecția maternității la locurile de muncă, aprobată cu modificări și completări prin Legea nr. 25/2004, cu modificările și completările ulterioare, de drepturile prevăzute la alin. (1) și (2) beneficiază și persoanele prevăzute la art. 1 alin. (2), dispozițiile alin. (3) aplicându-se în mod corespunzător.
+
 (4) Cuantumul indemnizației prevăzute la alin. (2) reprezintă 75% din baza de calcul stabilită conform prevederilor art. 10.

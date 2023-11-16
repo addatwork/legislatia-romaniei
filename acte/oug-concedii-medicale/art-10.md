@@ -30,6 +30,8 @@ d) Eliminată.
 
 (7) Pentru persoanele prevăzute la art. 1 alin. (2), în cazul în care stagiul de asigurare este mai mic de 6 luni, pentru situațiile prevăzute la art. 9, baza de calcul al indemnizațiilor de asigurări sociale o constituie media veniturilor lunare asigurate, înscrise în contractul de asigurare, sau, după caz, venitul lunar din prima lună de asigurare cu respectarea prevederilor alin. (4).
 
+(7^1) Pentru persoanele prevăzute la art. 1 alin. (2), pentru acordarea concediului de risc maternal potrivit art. 31, baza de calcul al indemnizațiilor de asigurări sociale o constituie media veniturilor lunare asigurate, înscrise în contractul de asigurare, încheiat potrivit art. 6 alin. (6).
+
 (8) Din duratele de acordare a concediilor medicale, exprimate în zile calendaristice, se plătesc zilele lucrătoare.
 
 (9) La stabilirea numărului de zile ce urmează a fi plătite se au în vedere prevederile legale cu privire la zilele de sărbătoare declarate nelucrătoare, precum și cele referitoare la stabilirea programului de lucru, prevăzute prin contractele colective de muncă.
