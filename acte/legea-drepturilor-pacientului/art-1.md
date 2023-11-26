@@ -14,6 +14,8 @@ b) prin discriminare se înțelege distincția care se face între persoane afla
 
 c) prin îngrijiri de sănătate se înțelege serviciile medicale, serviciile comunitare și serviciile conexe actului medical;
 
+c^1) prin medicină personalizată se înțelege îngrijirile de sănătate acordate pe baza unui model medical care folosește caracterizarea fenotipurilor și genotipurilor persoanelor, care constau în oferirea de servicii medicale preventive, de diagnostic, curative, de reabilitare, respectiv îngrijiri terminale specifice fiecărui pacient;
+
 d) prin intervenție medicală se înțelege orice examinare, tratament sau alt act medical în scop de diagnostic preventiv, terapeutic ori de reabilitare;
 
 e) prin îngrijiri terminale se înțelege îngrijirile acordate unui pacient cu mijloacele de tratament disponibile, atunci când nu mai este posibilă îmbunătățirea prognozei fatale a stării de boală, precum și îngrijirile acordate în apropierea decesului.
