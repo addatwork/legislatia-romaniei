@@ -8,7 +8,7 @@ cale: ["Titlul VI", "Capitolul I"]
 
 (1) În termen de 15 zile calendaristice de la data declanșării procedurilor de negociere prevăzute de art. 97 alin. (3) la acel nivel, angajatorul are obligația să convoace toate părțile îndreptățite în vederea negocierii contractului colectiv de muncă și să organizeze prima ședința de negociere.
 
-(2) La prima ședință a părților se stabilesc informațiile publice și cu caracter confidențial pe care angajatorul sau organizația patronală le va pune la dispoziția părții sindicale sau a reprezentanților angajaților/lucrătorilor și data până la care urmează a îndeplini această obligație.
+(2) La prima ședință a părților se stabilesc informațiile publice și cu caracter confidențial pe care angajatorul sau organizația patronală le va pune la dispoziția părții sindicale și/sau a reprezentanților angajaților/lucrătorilor, precum și data până la care urmează să îndeplinească această obligație.
 
 (3) Regimul informațiilor confidențiale puse la dispoziție de angajator este cel stabilit prin Legea nr. 467/2006 privind stabilirea cadrului general de informare și consultare a angajaților, cu modificările și completările ulterioare.
 
