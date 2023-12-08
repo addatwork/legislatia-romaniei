@@ -20,6 +20,6 @@ e) constată cazurile de încetare a mandatului judecătorilor, prevăzute în p
 
 f) îndeplinește alte atribuții prevăzute de lege sau de Regulamentul de organizare și funcționare a Curții Constituționale.
 
-(2) Președintele supraveghează activitatea de ordonator de credite a secretarului general al Curții Constituționale.
+(2) Abrogat.
 
 (3) În exercitarea atribuțiilor de conducere administrativă, președintele emite ordine.
