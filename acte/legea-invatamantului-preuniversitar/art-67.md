@@ -61,3 +61,5 @@ b) să exploateze drepturi de proprietate intelectuală.
 (11) Unitatea de învățământ preuniversitar are obligația să comunice autorităților abilitate suspiciunile de rele tratamente aplicate minorilor, în conformitate cu prevederile metodologiei aprobate prin ordin al ministrului educației.
 
 (12) Personalul unităților de învățământ este obligat să păstreze confidențialitatea informațiilor privind situația economică, socială, familială, legală și de sănătate a preșcolarilor/elevilor, cu excepția contextelor în care acestea sunt necesare personalului sau autorităților abilitate pentru luarea de decizii și intervenții în beneficiul superior al copilului.
+
+> Aplicarea alin. (4) și (6)-(8) este amânată până la începutul anului școlar 2025-2026: Ordonanța de urgență a Guvernului nr. 115/2023 (Monitorul Oficial nr. 1.139 din 15 decembrie 2023).
