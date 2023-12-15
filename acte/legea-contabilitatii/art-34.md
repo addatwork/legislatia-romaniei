@@ -14,6 +14,8 @@ cale: ["Capitolul IV"]
 
 (3) Sunt auditate și situațiile financiare întocmite de entitățile care au această obligație conform legislației specifice acestora.
 
+(3^1) Persoanele juridice fără scop patrimonial care, în exercițiul financiar de raportare, au primit sume reprezentând subvenții, sponsorizări, sume redirecționate, conform legii, din impozitul pe profit, impozitul pe venitul microîntreprinderilor, respectiv din impozitul pe venitul datorat de persoanele fizice, precum și alte forme similare de finanțare, indiferent de valoarea cumulată a acestora, întocmesc o declarație care însoțește situațiile financiare anuale și evidențiază sumele astfel primite, respectiv utilizate.
+
 (4) Sunt supuse, de asemenea, auditului statutar situațiile financiare întocmite în vederea efectuării operațiunilor de fuziune, divizare sau transformare ori a operațiunilor de lichidare, dacă persoanele respective au obligația auditării situațiilor financiare anuale.
 
 (5) Prin ordin al ministrului finanțelor publice pot fi stabilite și alte cazuri în care situațiile financiare anuale sunt supuse auditului statutar.

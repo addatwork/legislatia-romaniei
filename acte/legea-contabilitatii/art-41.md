@@ -30,6 +30,8 @@ g) depunerea declarației din care să rezulte că persoanele prevăzute la art.
 
 4. nerespectarea prevederilor referitoare la întocmirea declarațiilor prevăzute la art. 30 și 31;
 
+4^1. nerespectarea prevederilor referitoare la întocmirea declarației prevăzute la art. 34 alin. (3^1);
+
 5. nerespectarea prevederilor referitoare la obligația membrilor organelor de administrație, conducere și supraveghere de a întocmi și de a publica situațiile financiare anuale;
 
 6. nerespectarea prevederilor referitoare la obligația membrilor organelor de administrație, conducere și supraveghere ale societății-mamă de a întocmi și de a publica situațiile financiare anuale consolidate;
