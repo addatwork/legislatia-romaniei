@@ -6,7 +6,7 @@ cale: []
 
 # Articolul 11
 
-(1) Pentru generarea codului UIT, utilizatorii prevăzuți la art. 8 alin. (1) pot declara în Sistemul RO eTransport datele referitoare la transporturile de bunuri cu risc fiscal ridicat, cu maximum 3 zile calendaristice înainte de data declarată pentru începerea transportului, dar până la prezentarea în punctul rutier de trecere a frontierei la intrarea în România sau la locul de import, respectiv punerea efectivă în mișcare a vehiculului, după caz.
+(1) Pentru generarea codului UIT, utilizatorii prevăzuți la art. 8 alin. (1) și la art. 8^1 pot declara în Sistemul RO e-Transport datele referitoare la transporturile de bunuri, cu maximum 3 zile calendaristice înainte de data declarată pentru începerea transportului, dar până la prezentarea în punctul rutier de trecere a frontierei la intrarea în România sau la locul de import, respectiv punerea efectivă în mișcare a vehiculului, după caz.
 
 (2) Termenul de valabilitate a codului UIT este de 5 zile calendaristice, respectiv de 15 zile calendaristice în cazul achizițiilor intracomunitare de bunuri, precum și în cazul operațiunilor comerciale prevăzute la art. 2 pct. 9 lit. g) și j), începând cu data declarată pentru începerea transportului. Utilizarea de către operatorul de transport rutier a codului UIT peste termenul de valabilitate a acestuia este interzisă.
 

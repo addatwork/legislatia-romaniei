@@ -10,7 +10,11 @@ cale: []
 
 a) module informatice de gestiune a transporturilor de bunuri prin care sunt înregistrate datele referitoare la expeditor și beneficiar, denumirea, caracteristicile, cantitățile și contravaloarea bunurilor transportate, locurile de încărcare și descărcare, detalii cu privire la mijlocul de transport utilizat, precum și codul UIT generat;
 
+a^1) module informatice puse gratuit la dispoziția operatorului de transport de către Centrul Național pentru Informații Financiare din cadrul Ministerului Finanțelor, pentru a furniza informații cu privire la poziționarea vehiculului de transport prin utilizarea dispozitivelor de tip terminal de telecomunicații;
+
 b) elemente de interconectare cu alte sisteme de monitorizare deținute și/sau utilizate de instituțiile sau autoritățile publice, direct sau prin intermediul structurilor sau entităților subordonate sau coordonate: camere de luat vederi, instrumente sau dispozitive pentru determinarea cantităților de produse transportate, precum și orice alte dispozitive specifice de monitorizare a traficului rutier;
+
+b^1) dispozitive care transmit date de poziționare a vehiculului de transport și dispozitive de tip terminal de telecomunicații care utilizează tehnologii de poziționare și transmisie de date prin satelit, pe care sunt instalate modulele informatice prevăzute la art. 4 lit. a) și a^1) utilizate pentru monitorizarea traseului de transport al bunurilor;
 
 c) componente software pentru analiza integrată a datelor.
 

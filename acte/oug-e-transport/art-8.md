@@ -28,7 +28,7 @@ i) furnizorului din România în cazul unor operațiuni comerciale ce se subscri
 
 (1^1) Prin excepție de la prevederile art. 11 alin. (3), organizatorul transportului sau operatorul de transport, după caz, are obligația să actualizeze, în perioada de valabilitate a codului UIT, informațiile privind identificarea vehiculului de transport rutier ori de câte ori acestea se modifică, înainte de repunerea în mișcare.
 
-(1^2) În situația în care, la punerea în mișcare a mijlocului de transport încărcat cu bunuri cu risc fiscal ridicat sau pe parcursul desfășurării transportului, Sistemul RO e-Transport nu este funcțional, obligația de declarare prevăzută la alin. (1), respectiv de actualizare prevăzută la alin. (1^1) se suspendă până la repunerea în funcțiune a sistemului.
+(1^2) În situația în care, la prezentarea în punctul rutier de trecere a frontierei la intrarea în România, la locul de import, la punerea în mișcare a vehiculului de transport încărcat cu bunuri cu risc fiscal ridicat sau pe parcursul desfășurării transportului, Sistemul RO e-Transport nu este funcțional, obligația de declarare prevăzută la alin. (1), respectiv de actualizare prevăzută la alin. (1^1) se suspendă până la repunerea în funcțiune a sistemului.
 
 (1^3) Pentru situațiile prevăzute la alin. (1^2), obligațiile prevăzute la alin. (1) și/sau la alin. (1^1) se îndeplinesc până la sfârșitul următoarei zile lucrătoare repunerii în funcțiune a sistemului, inclusiv pentru transporturile încheiate.
 
