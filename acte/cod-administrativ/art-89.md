@@ -22,9 +22,37 @@ cale: ["Partea a III-a", "Titlul III"]
 
 (8) Unitățile administrativ-teritoriale pot încheia între ele acorduri și pot participa, inclusiv prin alocare de fonduri, la inițierea și la realizarea unor programe de dezvoltare zonală sau regională, în baza hotărârilor adoptate de autoritățile deliberative de la nivelul acestora, în condițiile legii.
 
-(8^1) Două sau mai multe unități administrativ-teritoriale învecinate au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze, în condițiile legii, în consorții administrative, în scopul îmbunătățirii eficienței serviciilor publice, creșterii eficacității implementării investițiilor sau pentru eficientizarea utilizării resurselor umane specializate pentru atingerea intereselor colectivităților locale.
+(8^1) Consorțiile administrative sunt asociații de dezvoltare intercomunitară constituite din două sau mai multe unități administrativ-teritoriale învecinate în scopul integrării furnizării de politici și servicii la nivelul acestora, reducerii diferențelor de dezvoltare și creșterii funcționalității la nivel local, precum și asigurării posibilității persoanelor care locuiesc în zone rurale, inclusiv celor din comunități marginale/periferice, să aibă acces sporit la servicii de calitate, precum mobilitatea, locuințele și alte servicii publice furnizate la nivel local.
 
-(8^2) Consorțiile administrative nu au personalitate juridică.
+(8^2) Consorțiile administrative au personalitate juridică și sunt de utilitate publică, prin efectul legii.
+
+(8^3) Consorțiile administrative se constituie din unități administrativ-teritoriale învecinate care acoperă zone geografice rurale care prezintă potențial de integrare din punct de vedere agricol, economic, social, cultural, tradițional, de mediu, de infrastructură, de digitalizare sau de acces la servicii publice și/sau care se confruntă cu provocări și oportunități similare pentru dezvoltarea lor.
+
+(8^4) Consorțiile administrative se pot constitui pentru următoarele obiective:
+
+a) îmbunătățirea eficienței serviciilor publice, în special a serviciilor publice sociale, educaționale și de sănătate;
+
+b) creșterea eficacității implementării investițiilor la nivel local;
+
+c) eficientizarea utilizării resurselor umane specializate pentru atingerea intereselor colectivităților locale;
+
+d) furnizarea în comun a unor servicii publice de interes local;
+
+e) integrarea digitală a serviciilor publice furnizate de unitățile administrativ-teritoriale, membre ale consorțiilor administrative;
+
+f) dezvoltarea infrastructurilor și a obiectivelor de dezvoltare de interes comun;
+
+g) dezvoltarea economică integrată și creșterea competitivității economice;
+
+h) dezvoltarea integrată și durabilă a teritoriului tuturor unităților administrativ-teritoriale, membre ale consorțiului administrativ;
+
+i) salvgardarea patrimoniului natural și cultural;
+
+j) sprijinirea persoanelor care desfășoară activități independente în agricultură prin facilitarea accesului la piețe și cooperare sporită;
+
+k) alte obiective care contribuie la reducerea diferențelor de dezvoltare.
+
+(8^5) Fiecare unitate administrativ-teritorială, membră a unui consorțiu administrativ, are în componență o localitate rurală.
 
 (9) Unitățile administrativ-teritoriale limitrofe zonelor de frontieră pot încheia între ele acorduri de cooperare transfrontalieră cu structuri similare din statele vecine, în condițiile legii.
 
