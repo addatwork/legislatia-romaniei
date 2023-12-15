@@ -36,7 +36,7 @@ k) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația
 
 (ii) în străinătate, 2,5 ori nivelul legal stabilit pentru diurnă, prin hotărâre a Guvernului, pentru personalul român trimis în străinătate pentru îndeplinirea unor misiuni cu caracter temporar, în limita a 3 salarii de bază corespunzătoare locului de muncă ocupat.
 
-Plafonul aferent valorii a 3 salarii de bază corespunzătoare locului de muncă ocupat se calculează prin raportarea celor 3 salarii la numărul de zile lucrătoare din luna respectivă, iar rezultatul se multiplică cu numărul de zile din perioada de delegare/detașare/desfășurare a activității în altă localitate, în țară sau în străinătate;
+Plafonul aferent valorii a 3 salarii de bază corespunzătoare locului de muncă ocupat se calculează distinct pentru fiecare lună în parte, prin raportarea celor 3 salarii la numărul de zile lucrătoare din luna respectivă, iar rezultatul se multiplică cu numărul de zile corespunzător fiecărei luni din perioada de delegare/detașare/desfășurare a activității în altă localitate, în țară sau în străinătate.
 
 k^1) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), pentru partea care depășește limitele prevăzute la alin. (4^1)lit. a);
 
@@ -48,7 +48,7 @@ m) indemnizațiile și orice alte sume de aceeași natură, altele decât cele a
 
 (ii) în străinătate, 2,5 ori nivelul legal stabilit pentru diurnă, prin hotărâre a Guvernului, pentru personalul român trimis în străinătate pentru îndeplinirea unor misiuni cu caracter temporar, în limita a 3 remunerații prevăzute în raportul juridic.
 
-Plafonul aferent valorii a 3 remunerații prevăzute în raportul juridic se calculează prin raportarea celor 3 remunerații la numărul de zile lucrătoare din luna respectivă, iar rezultatul se multiplică cu numărul de zile din perioada deplasării;
+Plafonul aferent valorii a 3 remunerații prevăzute în raportul juridic se calculează distinct pentru fiecare lună în parte, prin raportarea celor 3 remunerații la numărul de zile lucrătoare din luna respectivă, iar rezultatul se multiplică cu numărul de zile corespunzător fiecărei luni din perioada deplasării.
 
 n) indemnizațiile și orice alte sume de aceeași natură, altele decât cele acordate pentru acoperirea cheltuielilor de transport și cazare, primite pe perioada deplasării în România, în interesul desfășurării activității, de către administratori sau directori, care au raporturi juridice stabilite cu entități nerezidente, astfel cum este prevăzut în raporturile juridice respective, pentru partea care depășește plafonul neimpozabil stabilit la nivelul legal pentru diurna acordată personalului român trimis în străinătate pentru îndeplinirea unor misiuni cu caracter temporar, prin hotărâre a Guvernului, corespunzător țării de rezidență a entității nerezidente de care ar beneficia personalul din instituțiile publice din România dacă s-ar deplasa în țara respectivă;
 
@@ -190,6 +190,6 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 
-(6) Indemnizațiile și orice alte sume de aceeași natură, impozabile, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+(6) Indemnizațiile și orice alte sume de aceeași natură, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 
 (7) Pentru indemnizații și orice alte sume de aceeași natură, impozabile, primite pe perioada detașării/deplasării, potrivit prevederilor alin. (2) lit. k)-n), impozitul se calculează și se reține la fiecare plată, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
