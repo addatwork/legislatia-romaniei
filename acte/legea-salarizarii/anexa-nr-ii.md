@@ -708,3 +708,9 @@ Articolul 15
 (1) În situațiile de risc epidemiologic și biologic prevăzute la art. 6 din Legea nr. 136/2020 privind instituirea unor măsuri în domeniul sănătății publice în situații de risc epidemiologic și biologic, republicată, cu modificările și completările ulterioare, personalul care ocupă funcții de conducere din cadrul Institutului Național de Sănătate Publică beneficiază de un spor de 30% din salariul de bază.
 
 (2) Cuantumul sporului prevăzut la alin. (1) nu se ia în calcul la determinarea limitei prevăzute la art. 25 din prezenta lege.
+
+Articolul 16
+
+(1) Munca prestată de către personalul Centrului operativ pentru situații de urgență din cadrul Ministerului Sănătății, în vederea asigurării permanenței activității operaționale în regim 24/7, în zilele de repaus săptămânal, de sărbători legale și în celelalte zile în care, în conformitate cu reglementările în vigoare, nu se lucrează, în cadrul programului normal de lucru, se plătește cu un spor de până la 100% din salariul de bază al funcției îndeplinite, aflat în plată.
+
+(2) Munca astfel prestată și plătită nu se compensează și cu timp liber corespunzător.

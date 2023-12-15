@@ -6,7 +6,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 14 - Drepturi salariale pentru deținerea titlului științific de doctor
 
-(1) Personalul care deține titlul științific de doctor beneficiază de o indemnizație lunară pentru titlul științific de doctor în cuantum de 50% din nivelul salariului de bază minim brut pe țară garantat în plată, dacă își desfășoară activitatea în domeniul pentru care deține titlul. Cuantumul salarial al acestei indemnizații nu se ia în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzută la art. 25.
+(1) Personalul care deține titlul științific de doctor beneficiază de o indemnizație pentru titlul științific de doctor în cuantum de 50% din nivelul salariului de bază minim brut pe țară garantat în plată, care se acordă lunar numai dacă își desfășoară activitatea în domeniul pentru care deține titlul și dacă are prevăzute în fișa postului un set de atribuții obiective și cuantificabile care să permită verificarea lunară a modului în care activitatea acestuia este valorificată în mod suplimentar. Cuantumul salarial al acestei indemnizații nu se ia în calcul la determinarea limitei sporurilor, compensațiilor, primelor, premiilor și indemnizațiilor prevăzută la art. 25.
 
 (2) În situația cumulului de funcții, indemnizația prevăzută la alin. (1) se acordă, la cerere, numai de către angajatorul unde beneficiarul are funcția de bază declarată.
 
