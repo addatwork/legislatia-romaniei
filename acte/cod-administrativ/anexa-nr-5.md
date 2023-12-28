@@ -116,6 +116,8 @@ A. Funcții publice de conducere
 
 31. șef sector.
 
+32. șef secție.
+
 B. Funcții publice de execuție
 
 1. agent ecolog;
@@ -173,6 +175,8 @@ B. Funcții publice de execuție
 27. inspector de monitorizare.
 
 28. expert dezvoltare durabilă.
+
+29. specialist.
 
 NOTĂ:
 

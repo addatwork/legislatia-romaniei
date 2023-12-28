@@ -1,24 +1,17 @@
 {
   "cod": "cod-administrativ",
   "titlu": "Codul administrativ (OUG nr. 57/2019)",
-  "in_vigoare_din": "2023-12-15",
+  "in_vigoare_din": "2023-12-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 387/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1.120 din 12 decembrie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277236"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 115/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1.139 din 15 decembrie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277404"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269480",
-  "articole": 656,
-  "anexe": 10,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 121/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.184 din 28 decembrie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277767"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269709",
+  "articole": 659,
+  "anexe": 11,
   "cuprins": [
     {
       "nivel": 0,
