@@ -394,6 +394,8 @@ b.4. Unități sanitare, cu excepția celor cuprinse în unități clinice, și 
 | 13 | Psiholog practicant | S | 4800 | 1,92 |
 | 14 | Psiholog stagiar | S | 4543 | 1,82 |
 
+NOTĂ: Salariile de bază prevăzute la pozițiile 11-14 din tabel se aplică în mod corespunzător și funcțiilor de preot gradul I, gradul II, definitiv și debutant, cu studii superioare, din unitățile sanitare cu paturi, prevăzute în anexa nr. I cap. III - Culte lit. A - Salarii de bază pentru personalul clerical încadrat în unitățile bugetare.
+
 c) Salarii de bază pentru personalul auxiliar sanitar
 
 c.1. Unități clinice

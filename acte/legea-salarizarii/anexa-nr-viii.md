@@ -137,7 +137,7 @@ f) Funcții publice specifice de manager public
 |  | grad profesional principal | S | 8000 | 3,20 |
 |  | grad profesional asistent | S | 7500 | 3,00 |
 
-*) Funcții publice de stat, stabilite și avizate potrivit legii în cadrul aparatului Administrației Prezidențiale, al Parlamentului, al Guvernului, al ministerelor, al Academiei Române, al Avocatului Poporului, al Înaltei Curți de Casație și Justiție, al Consiliului Concurenței, al Curții de Conturi, al Consiliului Național pentru Studierea Arhivelor Securității, al Consiliului Național al Audiovizualului, al Consiliului Legislativ, al Casei Naționale de Pensii Publice, al Casei Naționale de Asigurări de Sănătate, al Agenției Naționale pentru Ocuparea Forței de Muncă, al Inspecției Muncii, al Agenției Naționale pentru Plăți și Inspecție Socială, al Autorității Naționale Sanitare Veterinare și pentru Siguranța Alimentelor și structurilor subordonate, al Autorității Naționale pentru Protecția Consumatorului și structurilor subordonate, al Autorității pentru Reformă Feroviară, al Agenției Naționale de Administrare Fiscală și unităților subordonate, al celorlalte organe de specialitate ale administrației publice centrale, organismele intermediare pentru programe operaționale, precum și pentru funcțiile publice corespunzătoare înalților funcționari publici din cadrul instituției prefectului.
+*) Funcții publice de stat, stabilite și avizate potrivit legii în cadrul aparatului Administrației Prezidențiale, al Parlamentului, al Guvernului, al ministerelor, al Academiei Române, al Avocatului Poporului, al Înaltei Curți de Casație și Justiție, al Consiliului Concurenței, al Curții de Conturi, al Consiliului Național pentru Studierea Arhivelor Securității, al Consiliului Național al Audiovizualului, al Consiliului Legislativ, al Casei Naționale de Pensii Publice și structurilor subordonate, al Casei Naționale de Asigurări de Sănătate, al Agenției Naționale pentru Ocuparea Forței de Muncă și structurilor subordonate, al Inspecției Muncii și structurilor subordonate, al Agenției Naționale pentru Plăți și Inspecție Socială și structurilor subordonate, al Agenției de Plăți și Intervenție pentru Agricultură și structurilor subordonate, al Institutului Național de Statistică și structurilor subordonate, al Ministerului Sănătății și direcțiilor de sănătate publică județene și a municipiului București, al Ministerului Culturii și direcțiilor pentru cultură județene și a municipiului București, al Autorității Naționale Sanitare Veterinare și pentru Siguranța Alimentelor și structurilor subordonate, al Autorității Naționale pentru Protecția Consumatorilor și structurilor subordonate, al Autorității pentru Reformă Feroviară, al Agenției Naționale pentru Administrare Fiscală și unităților subordonate, al celorlalte organe de specialitate ale administrației publice centrale, al organismelor intermediare pentru programe operaționale, precum și pentru funcțiile publice corespunzătoare înalților funcționari publici din cadrul instituției prefectului.
 
 NOTĂ:
 
@@ -597,7 +597,7 @@ NOTĂ: Salariile de bază sunt pentru gradația 0. Salariile de bază pentru gra
 | 8 | Șef cabinet, referent, stenodactilograf | M | 3950 | 1,58 |
 | 9 | Secretar cabinet, secretar dactilograf, curier personal (șofer) | M | 3850 | 1,54 |
 
-*) Aparatul de lucru al: Administrației Prezidențiale, al Parlamentului, al Guvernului, al ministerelor, al Academiei Române, al Înaltei Curți de Casație și Justiție, Parchetului de pe lângă Înalta Curte de Casație și Justiție, Curții Constituționale, al Consiliului Concurenței, al Curții de Conturi, al Consiliului Național pentru Studierea Arhivelor Securității, al Consiliului Național al Audiovizualului, al Consiliului Legislativ, al Casei Naționale de Pensii Publice, al Casei Naționale de Asigurări de Sănătate, al Agenției Naționale pentru Ocuparea Forței de Muncă, al Inspecției Muncii, al Agenției Naționale pentru Plăți și Inspecție Socială, al Autorității Naționale pentru Protecția Consumatorilor și structurilor subordonate, al Autorității pentru Reformă Feroviară, al Agenției Naționale de Administrare Fiscală și unităților subordonate, Avocatului Poporului, Autorității Naționale de Supraveghere a Prelucrării Datelor cu Caracter Personal, Consiliului Național al Audiovizualului, Agenției Naționale de Presă AGERPRES, Consiliului Economic și Social, Autorității Electorale Permanente, organismelor intermediare pentru programe operaționale, altor organe centrale de specialitate.
+*) Aparatul de lucru al: Administrației Prezidențiale, al Parlamentului, al Guvernului, al ministerelor, al Academiei Române, al Înaltei Curți de Casație și Justiție, al Parchetului de pe lângă Înalta Curte de Casație și Justiție, al Curții Constituționale, al Consiliului Concurenței, al Curții de Conturi, al Consiliului Național pentru Studierea Arhivelor Securității, al Consiliului Național al Audiovizualului, al Consiliului Legislativ, al Casei Naționale de Pensii Publice și structurilor subordonate, al Casei Naționale de Asigurări de Sănătate, al Agenției Naționale pentru Ocuparea Forței de Muncă și structurilor subordonate, al Inspecției Muncii și structurilor subordonate, al Agenției Naționale pentru Plăți și Inspecție Socială și structurilor subordonate, al Agenției de Plăți și Intervenție pentru Agricultură și structurilor subordonate, al Institutului Național de Statistică și structurilor subordonate, al Ministerului Sănătății și direcțiilor de sănătate publică județene și a municipiului București, al Ministerului Culturii și direcțiilor pentru cultură județene și a municipiului București, al Autorității Naționale pentru Protecția Consumatorilor și structurilor subordonate, al Autorității pentru Reformă Feroviară, al Agenției Naționale de Administrare Fiscală și unităților subordonate, al Avocatului Poporului, al Autorității Naționale de Supraveghere a Prelucrării Datelor cu Caracter Personal, al Agenției Naționale de Presă AGERPRES, al Consiliului Economic și Social, al Autorității Electorale Permanente, al organismelor intermediare pentru programe operaționale, altor organe centrale de specialitate.
 
 NOTĂ:
 
@@ -620,6 +620,24 @@ NOTĂ:
 | 5 | Curier personal (șofer) | M, G |
 
 ^1) Nivelul minim și maxim al salariilor de bază se stabilesc și se aprobă prin hotărâre a Birourilor permanente reunite ale Camerei Deputaților și Senatului, având ca limită minimă salariul minim brut pe țară garantat în plată, iar ca limită maximă salariul de bază al funcției echivalente utilizate în cabinetul demnitarului.
+
+NOTĂ:
+
+1. Pentru personalul de specialitate din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
+
+2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, Consiliului Economic și Social se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
+
+3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Protecției Sociale, Ministerului Mediului, Apelor și Pădurilor, Ministerului Lucrărilor Publice, Dezvoltării și Administrației, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerul Educației și Cercetării, Casei Naționale de Asigurări de Sănătate, Consiliul Economic și Social și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celui prevăzut la pct. 1 și 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
+
+4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
+
+5. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Autorității Naționale pentru Restituirea Proprietăților.
+
+6. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Agenției Naționale pentru Achiziții Publice.
+
+7. Personalul contractual din cadrul Cancelariei Prim-Ministrului beneficiază de aceleași drepturi salariale de care beneficiază personalul contractual din cadrul Secretariatului General al Guvernului, prevăzute la pct. 1-3.
+
+8. În cazul reorganizării instituțiilor și transferului personalului cu menținerea drepturilor salariale, potrivit legii, majorările salariale se aplică numai dacă personalul contractual din instituția la care se transferă beneficiază de acestea.
 
 2.10. Funcții specifice din aparatul propriu și din structurile teritoriale ale Directoratului Național de Securitate Cibernetică
 
@@ -654,24 +672,6 @@ NOTĂ:
 2. Personalul prevăzut la lit. a) și b) beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
 
 3. Premiile de excelență prevăzute de art. 26 din prezenta lege se acordă strict pe baza unor criterii măsurabile și măsurate obiectiv, stabilite prin Regulamentul intern de organizare și funcționare, aduse la cunoștința fiecărui angajat cu cel puțin 6 luni înaintea acordării acestora, precum și pe baza rapoartelor individuale de evaluare a activității profesionale.
-
-NOTĂ:
-
-1. Pentru personalul de specialitate din cadrul Administrației Prezidențiale și al Secretariatului General al Guvernului, care desfășoară activități de reprezentare a interesului instituțiilor statului în relația cu terții, se acordă o majorare de 15% a salariului de bază.
-
-2. Pentru personalul de specialitate implicat în procesul legislativ din cadrul Secretariatului General al Guvernului, serviciilor Parlamentului, Consiliului Legislativ și Administrației Prezidențiale, se acordă o majorare de 15% a salariului de bază. Stabilirea personalului de specialitate implicat în procesul legislativ se face prin decizie a ordonatorului principal de credite, respectiv prin hotărâre a Biroului permanent al fiecărei Camere, în cazul Parlamentului. Majorarea nu se acordă personalului asimilat din punct de vedere al salarizării cu aceste categorii de personal.
-
-3. Personalul contractual din cadrul aparatului Ministerului Finanțelor Publice, Ministerului Muncii și Protecției Sociale, Ministerului Mediului, Apelor și Pădurilor, Ministerului Lucrărilor Publice, Dezvoltării și Administrației, Ministerului Fondurilor Europene, Ministerului Sănătății, Ministerul Educației și Cercetării, Casei Naționale de Asigurări de Sănătate și din instituțiile aflate în subordinea, coordonarea sau sub autoritatea acestora, din cadrul aparatului Administrației Prezidențiale, Secretariatului General al Guvernului și Ministerului Justiției, precum și din serviciile Parlamentului, cu excepția celui prevăzut la pct. 1 și 2, precum și cu excepția personalului prevăzut la cap. II lit. A pct. I subpct. 2.4 din prezenta anexă, beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 15%.
-
-4. Majorările prevăzute la pct. 1-3, precum și cele prevăzute la art. 16 și 17 din prezenta lege nu se pot acorda cumulat aceleiași persoane.
-
-5. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Autorității Naționale pentru Restituirea Proprietăților.
-
-6. Prevederile pct. 3 și 4 se aplică în mod corespunzător și personalului contractual din cadrul Agenției Naționale pentru Achiziții Publice.
-
-7. Personalul contractual din cadrul Cancelariei Prim-Ministrului beneficiază de aceleași drepturi salariale de care beneficiază personalul contractual din cadrul Secretariatului General al Guvernului, prevăzute la pct. 1-3.
-
-8. În cazul reorganizării instituțiilor și transferului personalului cu menținerea drepturilor salariale, potrivit legii, majorările salariale se aplică numai dacă personalul contractual din instituția la care se transferă beneficiază de acestea.
 
 II. Salarizarea personalului din autorități publice și agenții
 
