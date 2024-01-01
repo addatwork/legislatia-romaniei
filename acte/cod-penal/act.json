@@ -1,16 +1,23 @@
 {
   "cod": "cod-penal",
   "titlu": "Codul penal (Legea nr. 286/2009)",
-  "in_vigoare_din": "2023-12-17",
+  "in_vigoare_din": "2024-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 24 iulie 2009",
-  "act_modificator": {
-    "titlu": "Legea nr. 401/2023",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1132 din 14 decembrie 2023",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277353"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269510",
-  "articole": 454,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 217/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 634 din 11 iulie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/272051"
+    },
+    {
+      "titlu": "Legea nr. 424/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1.194 din 29 decembrie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277846"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269772",
+  "articole": 457,
   "cuprins": [
     {
       "nivel": 0,
