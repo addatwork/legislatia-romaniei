@@ -70,7 +70,7 @@ k) în cazul activelor neamortizabile prevăzute la art. 28 alin. (4), cheltuiel
 
 (5) Următoarele cheltuieli sunt deductibile limitat:
 
-a) cheltuielile de sponsorizare, mecenat, precum și pentru acordarea de burse private, efectuate conform legii, în limita unei cote de 5% din baza de calcul determinată conform alin. (6);
+a) cheltuielile pentru acordarea de burse private, efectuate conform legii, în limita unei cote de 5% din baza de calcul determinată conform alin. (6);
 
 b) cheltuielile de protocol, în limita unei cote de 2% din baza de calcul determinată conform alin. (6);
 
@@ -104,9 +104,9 @@ p) cotizații plătite la asociațiile profesionale în limita a 4.000 euro anua
 
 q) cheltuielile reprezentând contribuțiile profesionale obligatorii datorate, potrivit legii, organizațiilor profesionale din care fac parte contribuabilii, în limita a 5% din venitul brut realizat.
 
-r) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
+r) contravaloarea abonamentelor, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 100 euro anual pentru fiecare persoană, oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, care acționează în nume propriu în cazul abonamentelor care includ dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, ori în calitate de intermediari pentru serviciile medicale, în cazul în care abonamentele respective includ și servicii medicale;
 
-(6) Baza de calcul se determină ca diferență între venitul brut și cheltuielile deductibile, altele decât cheltuielile de sponsorizare, mecenat, pentru acordarea de burse private, cheltuielile de protocol.
+(6) Baza de calcul se determină ca diferență între venitul brut și cheltuielile deductibile, altele decât cheltuielile pentru acordarea de burse private și cheltuielile de protocol.
 
 (7) Nu sunt cheltuieli deductibile:
 
@@ -150,7 +150,11 @@ Modalitatea de aplicare a acestor prevederi se stabilește prin normele metodolo
 
 k^1) cheltuielile cu amortizarea bunurilor din patrimoniul personal afectate exercitării activității, potrivit legii;
 
-k^2) cheltuielile cu costul de achiziție al aparatelor de marcat electronice fiscale, astfel cum sunt definite la art. 3 alin. (2) din Ordonanța de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare, puse în funcțiune în anul respectiv, potrivit legii.
+k^2) abrogată;
+
+k^3) cheltuielile de sponsorizare și/sau mecenat, efectuate potrivit legii;
+
+k^4) cheltuielile înregistrate în evidența contabilă, indiferent de natura lor, dovedite ulterior ca fiind legate de fapte de corupție, potrivit legii;
 
 l) alte sume prevăzute prin legislația în vigoare.
 

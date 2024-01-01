@@ -34,4 +34,16 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 
 (12) Persoanele juridice prevăzute la art. 41 alin. (16) și (17) care intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 nu aplică prevederile art. I alin. (13) lit. a) ale acestei ordonanțe și au obligația să depună declarația anuală de impozit pe profit și să plătească impozitul pe profit până la termenele prevăzute în cadrul acestor alineate.
 
+(13) În cazul burselor private, prevederile art. 25 alin. (12) se aplică pentru cele acordate până la data de 31 decembrie 2023 inclusiv, respectiv până la sfârșitul anului fiscal modificat care se încheie în anul 2024.
+
 (14) Prevederile art. 26 alin. (1) lit. f) se aplică și pentru determinarea rezultatului fiscal și a impozitului pe profit aferent anului fiscal 2023.
+
+(15) Depunerea formularului/formularelor de redirecționare a impozitului pe profit aferent anului 2023/anului fiscal modificat care se încheie în anul 2024 se efectuează până la termenele prevăzute la art. 42 alin. (4).
+
+(16) Ultimul an fiscal în care sumele reprezentând burse/aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, se scad din impozitul pe profit este anul fiscal 2023, respectiv anul fiscal modificat care se încheie în anul 2024.
+
+(17) Sumele reprezentând aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, după scăderea din impozitul pe profit aferent anului fiscal 2023/anului fiscal modificat care se încheie în anul 2024, reprezintă elemente similare cheltuielilor începând cu anul 2024, respectiv începând cu anul fiscal modificat care începe în anul 2024. În acest caz, cheltuielile reprezentând amortizarea fiscală a aparatelor de marcat electronice fiscale sunt cheltuieli nedeductibile la calculul rezultatului fiscal.
+
+(18) Începând cu 1 ianuarie 2024/anul fiscal modificat care începe în anul 2024, sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, nu mai cuprind bursele private și costul de achiziție a aparatelor de marcat electronice fiscale.
+
+(19) Costurile excedentare ale îndatorării reportate la 31 decembrie 2023 potrivit prevederilor art. 40^2 se alocă, pentru aplicarea alin. (4) al acestui articol în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.

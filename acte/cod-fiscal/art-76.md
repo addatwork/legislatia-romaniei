@@ -68,7 +68,7 @@ s) orice alte sume sau avantaje în bani ori în natură.
 
 a) utilizarea oricărui bun, inclusiv a unui vehicul de orice tip, din patrimoniul afacerii sau închiriat de la o terță persoană, în scop personal, cu excepția deplasării pe distanță dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității;
 
-a^1) veniturile prevăzute la alin. (4^1) lit. d)-g), pentru partea care depășește limitele prevăzute la alin. (4^1);
+a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-j), pentru partea care depășește limitele prevăzute la alin. (4^1);
 
 b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței, altele decât cele care se încadrează în limitele prevăzute la alin. (4^1) lit. b) și c);
 
@@ -136,7 +136,7 @@ q) costul abonamentelor telefonice și al convorbirilor telefonice, inclusiv car
 
 r) avantajele sub forma dreptului la stock options plan, la momentul acordării și la momentul exercitării acestora;
 
-s) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite;
+s) abrogată;
 
 ș) abrogată;
 
@@ -154,7 +154,7 @@ w) abrogată;
 
 y) contravaloarea cheltuielilor suportate de angajator/plătitor cu acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul împiedicării răspândirii bolilor care pun în pericol sănătatea acestora și cea publică.
 
-x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
+x) abrogată.
 
 (4^1) Următoarele venituri cumulate lunar nu reprezintă venit impozabil în înțelesul impozitului pe venit, în limita plafonului lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii:
 
@@ -176,15 +176,21 @@ La determinarea plafonului de 20% din salariul de bază minim brut pe țară gar
 
 Verificarea îndeplinirii condițiilor se efectuează pe baza documentelor justificative și constituie responsabilitatea angajatorului;
 
-d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
+d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul individual de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate. Prevederile nu sunt aplicabile angajaților care beneficiază de vouchere de vacanță, în conformitate cu legislația în vigoare;
 
 e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 
 f) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană;
 
-g) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele sunt acordate fără necesitatea de prezentare a documentelor justificative.
+g) abrogată;
 
-h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, suportate de angajator pentru angajații proprii, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
+h) contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în limita echivalentului în lei a 100 euro anual pentru fiecare persoană, oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, care acționează în nume propriu în cazul abonamentelor care includ dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, ori în calitate de intermediari pentru serviciile medicale, în cazul în care abonamentele respective includ și servicii medicale;
+
+i) sumele suportate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în limita stabilită de acesta, dar nu mai mult de 1.500 lei/lună pentru fiecare copil. În cazul sumelor plătite direct de către angajat, acestea se acordă de către angajator, în limita aceluiași plafon, pe baza documentelor justificative prezentate de angajat.
+
+Suma se acordă unui singur părinte, astfel cum este definit la art. 77 alin. (11), la un singur angajator, prin prezentarea unei declarații pe propria răspundere din partea părintelui. În situația în care desfășoară activitate la mai mulți angajatori, angajatul are obligația să declare că nu beneficiază de astfel de plăți de la un alt angajator;
+
+j) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite.
 
 (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 
@@ -193,3 +199,17 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 (6) Indemnizațiile și orice alte sume de aceeași natură, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 
 (7) Pentru indemnizații și orice alte sume de aceeași natură, impozabile, primite pe perioada detașării/deplasării, potrivit prevederilor alin. (2) lit. k)-n), impozitul se calculează și se reține la fiecare plată, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+
+(8) Sumele reprezentând contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, în condițiile alin. (4^1) lit. d), se consideră venituri aferente lunii în care se aprobă decontul, respectiv venituri aferente lunii în care sunt acordate, în situația în care nu există obligația prezentării unor documente justificative.
+
+(9) Sumele reprezentând contribuțiile la un fond de pensii facultative suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. e), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+
+(10) Sumele reprezentând primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. f), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+
+(11) Sumele reprezentând contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. h) se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+
+(12) Sumele suportate/acordate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în condițiile alin. (4^1) lit. i), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+
+(13) Sumele reprezentând diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite, se consideră venituri aferente fiecăreia dintre lunile în care este scadent creditul, respectiv luna în care se înregistrează în cont dobânda aferentă depozitului.
+
+(14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.

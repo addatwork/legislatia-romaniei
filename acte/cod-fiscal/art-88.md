@@ -1,9 +1,9 @@
 ---
 articol: 88
-titlu: "Impozitarea venitului net anual din cedarea folosinței bunurilor determinat în sistem real"
+titlu: ""
 cale: ["Titlul IV", "Capitolul IV"]
 ---
 
-# Articolul 88 - Impozitarea venitului net anual din cedarea folosinței bunurilor determinat în sistem real
+# Articolul 88
 
-Venitul net anual din cedarea folosinței bunurilor, determinat în sistem real pe baza datelor din contabilitate potrivit prevederilor art. 68, se impozitează potrivit prevederilor cap. XI - Venitul net anual impozabil.
+Abrogat.

@@ -1,17 +1,34 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2023-12-15",
+  "in_vigoare_din": "2024-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 115/2023",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1139 din 15 decembrie 2023",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277404"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269535",
-  "articole": 600,
-  "anexe": 8,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 282/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 950 din 20 octombrie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/275498"
+    },
+    {
+      "titlu": "Legea nr. 296/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 977 din 27 octombrie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/275745"
+    },
+    {
+      "titlu": "Legea nr. 309/2022",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1109 din 17 noiembrie 2022",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/261437"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 115/2023",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1139 din 15 decembrie 2023",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277404"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269648",
+  "articole": 613,
+  "anexe": 9,
   "cuprins": [
     {
       "nivel": 0,
@@ -271,7 +288,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 10-a",
-      "denumire": "Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care estimează venituri anuale cumulate sub plafonul prevăzut la art. 170 alin. (2) sau care nu realizează venituri, precum și de alte persoane fizice care optează pentru plata contribuției"
+      "denumire": "Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care estimează venituri anuale cumulate sub plafonul prevăzut la art. 170 alin. (3) sau care nu realizează venituri, precum și de alte persoane fizice care optează pentru plata contribuției"
     },
     {
       "nivel": 1,
@@ -717,6 +734,11 @@
       "nivel": 0,
       "eticheta": "Titlul X",
       "denumire": "Impozitul pe construcții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul X^1",
+      "denumire": "Impozitul special pe bunurile imobile și mobile de valoare mare"
     },
     {
       "nivel": 0,

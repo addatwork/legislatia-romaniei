@@ -8,7 +8,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 
 (1) Veniturile din cedarea folosinței bunurilor sunt veniturile, în bani și/sau în natură, provenind din cedarea folosinței bunurilor mobile și imobile, obținute de către proprietar, uzufructuar sau alt deținător legal, altele decât veniturile din activități independente.
 
-(2) Persoanele fizice care realizează venituri din cedarea folosinței bunurilor din derularea unui număr mai mare de 5 contracte de închiriere la sfârșitul anului fiscal, începând cu anul fiscal următor, califică aceste venituri în categoria venituri din activități independente și le supun regulilor de stabilire a venitului net pentru această categorie. În aplicarea acestei reglementări se emite ordin al președintelui A.N.A.F.
+(2) Abrogat.
 
 (2^1) Sunt considerate venituri din cedarea folosinței bunurilor și veniturile obținute de către proprietar din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, indiferent de numărul de locuințe în care sunt situate acestea.
 

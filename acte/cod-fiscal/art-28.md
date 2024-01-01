@@ -108,6 +108,8 @@ h) mijloacele de transport pot fi amortizate și în funcție de numărul de kil
 
 i) pentru locuințele de serviciu, amortizarea este deductibilă fiscal până la nivelul corespunzător suprafeței construite prevăzute de Legea nr. 114/1996, republicată, cu modificările și completările ulterioare;
 
+i^1) pentru un sediu social care nu este utilizat exclusiv în scopul activității economice, situat în clădiri de locuințe sau în clădiri individuale de locuit, din ansambluri rezidențiale definite potrivit prevederilor legale, înregistrate în patrimoniul contribuabilului, amortizarea este deductibilă la nivelul de 50%. În cazul utilizării sediilor sociale, aflate în patrimoniul contribuabilului, în scop personal de către acționari sau asociați, amortizarea fiscală aferentă sediului social nu se deduce la calculul rezultatului fiscal;
+
 j) numai pentru autoturismele folosite în condițiile prevăzute la art. 25 alin. (3) lit. m);
 
 k) în cazul în care mijloacele fixe amortizabile sunt trecute în regim de conservare, în funcție de politica contabilă adoptată, valoarea fiscală rămasă neamortizată la momentul trecerii în conservare se recuperează pe durata normală de utilizare rămasă, începând cu luna următoare ieșirii din conservare a acestora, prin recalcularea cotei de amortizare fiscală;

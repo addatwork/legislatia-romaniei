@@ -20,7 +20,7 @@ cale: ["Titlul IV", "Capitolul II^1"]
 
 (7) Contribuabilii nu au obligația de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
 
-(8) Contribuabilii pot dispune asupra destinației unei sume reprezentând până la 3,5% din impozitul stabilit la alin. (4), pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, potrivit legii, în conformitate cu reglementările art. 123^1.
+(8) Abrogat.
 
 (9) Abrogat.
 

@@ -26,6 +26,8 @@ h) impozitele și taxele locale;
 
 i) impozitul pe construcții.
 
+j) impozitul special pe bunurile imobile și mobile de valoare mare.
+
 (2) Contribuțiile sociale obligatorii reglementate prin prezentul cod sunt următoarele:
 
 a) contribuțiile de asigurări sociale, datorate bugetului asigurărilor sociale de stat;

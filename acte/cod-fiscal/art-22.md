@@ -36,6 +36,6 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 
 (10) Contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) aplică prevederile prezentului articol în mod corespunzător pentru anul fiscal modificat.
 
-(10^1) Contribuabilii care aplică prevederile Legii nr. 153/2020 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, precum și pentru completarea Legii nr. 170/2016 privind impozitul specific unor activități, pentru achizițiile reprezentând aparate de marcat electronice fiscale, definite potrivit legii, nu aplică prevederile prezentului articol.
+(10^1) Abrogat.
 
 (11) Abrogat.
