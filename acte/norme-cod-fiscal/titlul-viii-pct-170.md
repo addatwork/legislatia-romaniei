@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 # Punctul 170 din titlul VIII
 
-(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
+(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. a)-c) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
 
 (2) Pentru obținerea autorizației prevăzute la alin. (1), operatorul economic depune o cerere, potrivit modelului din anexa nr. 45, care face parte integrantă din prezentele norme metodologice, însoțită de documentele prevăzute în aceasta.
 
@@ -48,4 +48,8 @@ c) dacă modificările intervenite se referă la tipul produselor supuse accizel
 
 (14) În cazul în care operatorul economic dorește să renunțe la autorizație, acesta are obligația să anunțe în scris acest fapt autorității vamale emitente cu cel puțin 60 de zile înainte de data de la care renunțarea la autorizație produce efecte.
 
-(15) Nu intră sub incidența prevederilor alin. (1) antrepozitarii autorizați, destinatarii înregistrați și importatorii autorizați pentru produsele prevăzute la pct. 165 alin. (2).
+(15) Nu intră sub incidența prevederilor alin. (1) antrepozitarii autorizați, destinatarii înregistrați și importatorii autorizați pentru produsele prevăzute la pct. 165 alin. (7).
+
+(16) În aplicarea art. 444 alin. (3^1) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. d) și e) din Codul fiscal trebuie să notifice autoritatea vamală teritorială. Notificarea se întocmește potrivit modelului prevăzut în anexa nr. 45^1 care face parte integrantă din prezentele norme metodologice.
+
+(17) În termen de 5 zile lucrătoare de la transmiterea notificării, autoritatea vamală teritorială înregistrează notificarea în registrul special creat în acest scop la nivelul autorității vamale competente.
