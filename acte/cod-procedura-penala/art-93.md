@@ -12,6 +12,6 @@ cale: ["Partea generală", "Titlul III", "Capitolul VII"]
 
 (3) În cursul judecății, avocatul persoanei vătămate, al părții civile sau al părții responsabile civilmente exercită drepturile persoanei asistate, cu excepția celor pe care aceasta le exercită personal, și dreptul de a consulta actele dosarului.
 
-(4) Asistența juridică este obligatorie când persoana vătămată sau partea civilă este o persoană lipsită de capacitate de exercițiu ori cu capacitate de exercițiu restrânsă.
+(4) Asistența juridică este obligatorie când persoana vătămată sau partea civilă este o persoană lipsită de capacitate de exercițiu ori cu capacitate de exercițiu restrânsă sau când persoana vătămată sau partea civilă este victima uneia dintre infracțiunile prevăzute de art. 197, 199, 209-216^1, 218, 218^1, 219, 219^1, 221, 222 și 223 din Codul penal.
 
 (5) Când organul judiciar apreciază că din anumite motive persoana vătămată, partea civilă sau partea responsabilă civilmente nu și-ar putea face singură apărarea, dispune luarea măsurilor pentru desemnarea unui avocat din oficiu.

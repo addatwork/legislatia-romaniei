@@ -10,6 +10,8 @@ cale: ["Partea generală", "Titlul III", "Capitolul III"]
 
 a) dreptul de a fi informată cu privire la drepturile sale;
 
+a^1) dreptul de a fi informată cu celeritate despre împrejurarea că persoana aflată în arest, urmărită penal sau condamnată pentru infracțiunea care o afectează este eliberată sau a evadat din detenție, precum și cu privire la orice măsuri relevante adoptate pentru protecția sa în caz de eliberare sau evadare a autorului infracțiunii;
+
 b) dreptul de a propune administrarea de probe de către organele judiciare, de a ridica excepții și de a pune concluzii;
 
 c) dreptul de a formula orice alte cereri ce țin de soluționarea laturii penale a cauzei;
