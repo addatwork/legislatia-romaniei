@@ -1,14 +1,10 @@
 {
   "cod": "legea-achizitiilor-publice",
   "titlu": "Legea achizițiilor publice (Legea nr. 98/2016)",
-  "in_vigoare_din": "2022-10-06",
+  "in_vigoare_din": "2024-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 390 din 23 mai 2016",
-  "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 136/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 975 din 6 octombrie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/260219"
-  },
+  "act_modificator": null,
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/259943",
   "articole": 246,
   "anexe": 2,
