@@ -1,11 +1,15 @@
 {
   "cod": "statutul-judecatorilor-si-procurorilor",
   "titlu": "Statutul judecătorilor și procurorilor (Legea nr. 303/2022)",
-  "in_vigoare_din": "2022-12-16",
-  "forma": "forma inițială",
+  "in_vigoare_din": "2024-01-01",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.102 din 16 noiembrie 2022",
-  "act_modificator": null,
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/261399",
+  "act_modificator": {
+    "titlu": "Legea nr. 282/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 950 din 20 octombrie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/275498"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269781",
   "articole": 294,
   "anexe": 2,
   "cuprins": [
