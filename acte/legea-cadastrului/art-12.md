@@ -84,7 +84,7 @@ b) se afișează pe pagina de internet special creată în acest scop de către 
 
 (15) Contrasemnarea documentelor tehnice de către primar sau de persoana desemnată se poate efectua și prin emiterea unei adeverințe care să confirme însușirea de către reprezentantul autorității publice locale a informațiilor cuprinse în documentele tehnice ale cadastrului.
 
-(16) Construcțiile se vor înscrie în cartea funciară fie în baza actelor de proprietate, fie a situației tehnico-juridice reflectate de documentele tehnice întocmite ca urmare a identificării realizate conform art. 11 alin. (2) lit. f) și necontestate în perioada de afișare publică sau cu privire la care cererea de rectificare a fost respinsă. Situația reflectată de documentele tehnice se prezumă a fi în concordanță cu situația tehnică și juridică reală, până la proba contrară.
+(16) În cazul în care documentele tehnice nu au fost contrasemnate în termenul prevăzut la alin. (18), situația reflectată de acestea se prezumă a fi în concordanță cu situația tehnică și juridică reală, până la proba contrară, iar terenurile și construcțiile se vor înscrie în cartea funciară fie în baza actelor de proprietate, fie a situației tehnico-juridice reflectate de documentele tehnice întocmite ca urmare a identificării realizate conform art. 11 alin. (2) lit. f) și necontestate în perioada de afișare publică sau cu privire la care cererea de rectificare a fost respinsă.
 
 (17) Înscrierea construcțiilor în cartea funciară, în procesul de înregistrare sistematică potrivit prezentei legi, nu împiedică autoritățile competente să aplice sancțiunile prevăzute de lege în ceea ce privește disciplina în construcții și servește ca bază de stabilire și calculare a taxelor și impozitelor datorate conform legii.
 

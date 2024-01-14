@@ -36,7 +36,7 @@ g) a îndeplinit timp de 5 ani funcția de asistent-registrator sau a exercitat 
 
 (6) Până la data organizării concursului, registratorii pot fi numiți din cadrul angajaților serviciilor de publicitate imobiliară care, deși nu îndeplinesc condițiile de studii, au cel puțin 5 ani de experiență în domeniul publicității imobiliare.
 
-(7) Registratorul răspunde pentru activitatea sa, în condițiile legii, și este subordonat profesional registratorului-șef. Registratorul de carte funciară are obligația să respecte reglementările speciale în materie de cadastru și publicitate imobiliară și practica unitară stabilită la nivel național și, după caz, la nivelul oficiului teritorial, precum și orice alte decizii cu caracter obligatoriu emise potrivit alin. (12).
+(7) Registratorul răspunde pentru activitatea sa în condițiile legii și este subordonat profesional registratorului-șef. Registratorul de carte funciară are obligația să respecte reglementările speciale în materie de cadastru și publicitate imobiliară și practica unitară stabilită la nivel național prin deciziile cu caracter obligatoriu emise potrivit alin. (12).
 
 (7^1) În soluționarea unei încheieri de carte funciară, registratorul de carte funciară nu poate fi supus influențelor, presiunilor, constrângerilor sau intimidărilor din partea niciunei persoane fizice sau juridice.
 

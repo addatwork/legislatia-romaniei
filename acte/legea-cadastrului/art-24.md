@@ -22,13 +22,11 @@ c) hotărâri judecătorești.
 
 (5) Intabularea în cartea funciară a transmisiunii drepturilor reale imobiliare ce operează prin efectul fuziunii/divizării se efectuează pe baza unei documentații cuprinzând:
 
-a) hotărârea instanței de judecată care se pronunță asupra legalității fuziunii/divizării;
+a) încheierea registratorului de la registrul comerțului, prin care se dispune înregistrarea operațiunii în registrul comerțului;
 
-b) dovada de înregistrare în registrul comerțului;
+b) certificatul de înmatriculare în registrul comerțului;
 
-c) certificatul de înmatriculare în registrul comerțului;
-
-d) proiectul de fuziune/divizare încheiat în formă autentică.
+c) proiectul de fuziune/divizare încheiat în formă autentică.
 
 (6) Pentru autentificarea proiectului de fuziune/divizare, notarul public va solicita extras de carte funciară pentru autentificare.
 
