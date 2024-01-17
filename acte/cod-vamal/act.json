@@ -1,16 +1,16 @@
 {
   "cod": "cod-vamal",
   "titlu": "Codul vamal (Legea nr. 86/2006)",
-  "in_vigoare_din": "2022-06-17",
+  "in_vigoare_din": "2024-01-17",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 350 din 19 aprilie 2006",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 85/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 594 din 17 iunie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/256523"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 118/2023",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.142 din 18 decembrie 2023",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277434"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/256182",
-  "articole": 288,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269540",
+  "articole": 299,
   "cuprins": [
     {
       "nivel": 0,
@@ -46,6 +46,11 @@
       "nivel": 2,
       "eticheta": "Secțiunea a 4-a",
       "denumire": "Personalul vamal. Drepturi și obligații"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II^1",
+      "denumire": "Dispoziții privind suspendarea executării actului administrativ fiscal care are ca efect aplicarea de taxe la import sau la export corespunzător datoriei vamale și a altor taxe"
     },
     {
       "nivel": 1,
