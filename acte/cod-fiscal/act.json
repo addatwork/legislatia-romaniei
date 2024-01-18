@@ -1,32 +1,22 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2024-01-01",
+  "in_vigoare_din": "2024-01-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
   "act_modificator": [
     {
-      "titlu": "Legea nr. 282/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 950 din 20 octombrie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/275498"
-    },
-    {
-      "titlu": "Legea nr. 296/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 977 din 27 octombrie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/275745"
-    },
-    {
-      "titlu": "Legea nr. 309/2022",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1109 din 17 noiembrie 2022",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/261437"
-    },
-    {
       "titlu": "Ordonanța de urgență a Guvernului nr. 115/2023",
       "publicare": "Monitorul Oficial al României, Partea I, nr. 1139 din 15 decembrie 2023",
       "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277404"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 2/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 48 din 18 ianuarie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/278259"
     }
   ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269648",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269877",
   "articole": 613,
   "anexe": 9,
   "cuprins": [
