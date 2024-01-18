@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§11"]
 
 # Articolul 66
 
-(1) Atestatul profesional este obligatoriu pentru conducătorul autovehiculului care efectuează transport de mărfuri periculoase, transport public de persoane, transport în cont propriu de persoane cu microbuze și autobuze, transporturi agabaritice, precum și pentru autovehiculele de transport marfă cu masa maximă autorizată mai mare de 3,5 tone, care circulă în trafic intern și internațional.
+(1) Atestatul profesional este obligatoriu pentru conducătorul autovehiculului care efectuează transport de mărfuri periculoase, transport public de persoane, transport în cont propriu de persoane cu microbuze și autobuze, precum și pentru autovehiculele de transport marfă cu masa maximă autorizată mai mare de 3,5 tone, care circulă în trafic intern și internațional.
 
 (2) Prevederile alin. (1) nu se aplică conducătorilor de autovehicule aparținând Ministerului Afacerilor Interne, Ministerului Apărării Naționale, Serviciului Român de Informații, Serviciului de Protecție și Pază și Administrației Naționale a Penitenciarelor.
 

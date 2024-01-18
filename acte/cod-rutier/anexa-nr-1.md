@@ -62,6 +62,8 @@ o) categoria DE: ansamblul de vehicule constând dintr-un autovehicul trăgător
 
 p) categoria Tr: tractoare agricole sau forestiere.
 
+p^1) categoria Tr1: tractoare agricole sau forestiere a căror viteză maximă constructivă este mai mică sau egală cu 40 de km/h;
+
 r) categoria Tb: troleibuz;
 
 s) categoria Tv: tramvai.

@@ -8,7 +8,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (1) Examinarea pentru obținerea permisului de conducere și eliberarea acestuia se realizează de către autoritatea competentă pe raza căreia solicitanții își au domiciliul ori reședința în sensul art. 23^1 alin. (2) sau, în cazul celor aflați la studii în România de cel puțin 6 luni, de către autoritatea competentă pe raza căreia se află adresa unde locuiesc.
 
-(1^1) Prin excepție de la prevederile alin. (1), candidații care solicită obținerea categoriilor Tr, Tb sau Tv, precum și candidații cu dizabilități fizice pot fi examinați de autoritatea competentă pe raza căreia se află școala de conducători auto autorizată unde aceștia au absolvit cursurile de pregătire teoretică și practică.
+(1^1) Prin excepție de la prevederile alin. (1), candidații care solicită obținerea categoriilor Tr, Tr1, Tb sau Tv, precum și candidații cu dizabilități fizice pot fi examinați de autoritatea competentă pe raza căreia se află școala de conducători auto autorizată unde aceștia au absolvit cursurile de pregătire teoretică și practică.
 
 (2) Forma și conținutul permisului de conducere se stabilesc prin ordin al ministrului afacerilor interne, care se publică în Monitorul Oficial al României, Partea I.
 
@@ -20,7 +20,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 a) 5 ani pentru permisele de conducere eliberate pentru vehiculele din categoriile C1, C1E, C, CE, D1, D1E, D, DE, Tr, Tb și Tv;
 
-b) 10 ani pentru permisele de conducere eliberate pentru vehiculele din categoriile AM, A1, A2, A, B, Bl și BE.
+b) 10 ani pentru permisele de conducere eliberate pentru vehiculele din categoriile AM, A1, A2, A, B, B1, BE și Tr1.
 
 (5^1) În cazul pierderii, furtului sau al deteriorării permiselor de conducere ori al schimbării numelui titularului, autoritățile competente eliberează, după caz, un duplicat a cărui valabilitate nu poate depăși valabilitatea administrativă a documentului înlocuit sau alt permis de conducere.
 
