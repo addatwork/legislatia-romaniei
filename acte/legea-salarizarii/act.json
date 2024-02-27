@@ -1,22 +1,15 @@
 {
   "cod": "legea-salarizarii",
   "titlu": "Legea salarizării bugetarilor (Legea-cadru nr. 153/2017)",
-  "in_vigoare_din": "2024-01-01",
+  "in_vigoare_din": "2024-02-27",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 492 din 28 iunie 2017",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 177/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 567 din 23 iunie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/271585"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 128/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1.197 din 29 decembrie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/277865"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/269752",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 10/2024",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 160 din 27 februarie 2024",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/279473"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/279177",
   "articole": 46,
   "anexe": 9,
   "cuprins": [

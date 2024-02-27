@@ -10,6 +10,8 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (1^1) Prevederile alin. (1) sunt aplicabile și personalului Agenției Naționale de Cadastru și Publicitate Imobiliară și instituțiilor sale subordonate, care beneficiază în continuare de drepturi de hrană, în conformitate cu dispozițiile art. 36 din Ordonanța de urgență a Guvernului nr. 90/2017 privind unele măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene, aprobată cu completări prin Legea nr. 80/2018, cu modificările și completările ulterioare.
 
+(1^2) Pentru personalul din sistemul de învățământ acordarea indemnizației de hrană prevăzute la alin. (1) se stabilește prin raportare la salariul net cuvenit funcției de bază.
+
 (2) Indemnizațiile de hrană prevăzute la alin. (1) se acordă proporțional cu timpul efectiv lucrat în luna anterioară, cu încadrarea în prevederile art. 25 alin. (1).
 
 (3) Personalul care, la data intrării în vigoare a prezentei legi, beneficiază de drepturi de hrană potrivit Ordonanței Guvernului nr. 26/1994, republicată, cu modificările și completările ulterioare, și nu este angajat/încadrat în instituțiile și autoritățile publice prevăzute la art. 1 din Ordonanța Guvernului nr. 26/1994, republicată, cu modificările și completările ulterioare, respectiv în cadrul poliției locale, beneficiază exclusiv de indemnizația de hrană prevăzută la alin. (1).
