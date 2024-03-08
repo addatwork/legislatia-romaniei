@@ -482,33 +482,34 @@ B. Indemnizațiile personalului din conducerea cultelor recunoscute și a unită
 | 1 | Patriarhul Bisericii Ortodoxe Române | 1 | Președintele Senatului și Președintele Camerei Deputaților |
 | 2 | Arhiepiscop major, mitropolit Biserica Ortodoxă Română și Biserica Romano-Catolică | 11 | Secretarii și Chestorii Senatului și ai Camerei Deputaților |
 | 3 | Arhiepiscop, șef de cult (mitropolit, episcop, muftiu, șef rabin, președinte uniune, președinte) | 22 | Ministru |
-| 4 | Episcop, episcop-vicar patriarhal | 35 | Vicepreședinții comisiilor permanente ale Senatului și Camerei Deputaților |
-| 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 29 | Senatori, deputați |
+| 4 | Episcop, episcop-vicar patriarhal | 39 | Vicepreședinții comisiilor permanente ale Senatului și Camerei Deputaților |
+| 5 | Episcop-vicar, episcop coajutor, episcop auxiliar, arhiereu-vicar | 28 | Senatori, deputați |
 
 C. Personalul din conducerea cultelor și a unităților de cult, altul decât cel asimilat funcțiilor de demnitate publică
 
 | Nr. crt. | Funcția clericală, funcția de conducere din cadrul cultului sau asimilată | Numărul de posturi | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
-| 1. | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 59 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
+| 1. | Vicepreședinte uniune, vicar administrativ patriarhal, vicar general, secretar general, consilier patriarhal, prim-rabin | 64 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ peste 25 ani |
 | 2. | Secretar patriarhal, inspector general bisericesc, vicar administrativ eparhial, vicar episcopal | 45 | Profesor cu studii superioare, cu grad didactic I și vechime în învățământ între 20 și 25 ani |
-| 3. | Secretar Cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 1107 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
-| 4. | Stareț, superioară, egumen | 532 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
+| 3. | Secretar cancelaria patriarhală, consilier eparhial, secretar eparhial, inspector eparhial, exarh, protopop | 1.403 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 10 și 15 ani |
+| 4. | Stareț, superioară, egumen | 582 | Profesor cu studii superioare, cu grad didactic II și vechime în învățământ între 1 și 5 ani |
+| 5. | Personal didactic care își desfășoară activitatea în unitățile și instituțiile de învățământ teologic, respectiv în unitățile de formare a personalului clerical, neintegrate în învățământul de stat | 100 | Profesor cu studii superioare, cu gradul definitiv și vechime în învățământ între 1 și 5 ani |
 
 D. Personal clerical angajat în unitățile cultelor recunoscute din România
 
 | Nr. crt. | Funcția clericală | Numărul de posturi pentru care se asigură sprijin lunar la salarizare | Funcția didactică cu care se asimilează |
 | --- | --- | --- | --- |
-|  | Preot, diacon, pastor, vestitor, imam, rabin, cantor*), oficiant de cult | 16.890 |  |
-| 1. | Cu studii superioare: | 12.556 | Profesor cu studii superioare |
-|  | gradul I | 3.702 | gradul didactic I |
-|  | gradul II | 3.582 | gradul didactic II |
-|  | definitiv | 2.745 | definitiv |
-|  | debutant | 2.527 | debutant |
-| 2. | Cu studii medii: | 4.334 | Învățător, educator, maistru-instructor, cu studii medii |
-|  | gradul I | 667 | gradul didactic I |
-|  | gradul II | 790 | gradul didactic II |
-|  | definitiv | 1.708 | definitiv |
-|  | debutant | 1.169 | debutant |
+|  | Preot, diacon, pastor, vestitor, imam, rabin, cantor*), oficiant de cult | 16.386 |  |
+| 1. | Cu studii superioare: | 12.042 | Profesor cu studii superioare |
+|  | gradul I | 3.746 | gradul didactic I |
+|  | gradul II | 3.607 | gradul didactic II |
+|  | definitiv | 2.491 | definitiv |
+|  | debutant | 2.198 | debutant |
+| 2. | Cu studii medii: | 4.344 | Învățător, educator, maistru-instructor, cu studii medii |
+|  | gradul I | 666 | gradul didactic I |
+|  | gradul II | 791 | gradul didactic II |
+|  | definitiv | 1.700 | definitiv |
+|  | debutant | 1.187 | debutant |
 
 *) Se utilizează la cultul mozaic.
 
@@ -558,7 +559,7 @@ De la bugetul de stat se asigură, prin bugetul Secretariatului General al Guver
 
 Articolul 5
 
-(1) Pentru sprijinirea așezămintelor religioase românești din afara granițelor, care desfășoară activități deosebite în vederea menținerii identității lingvistice, culturale și religioase a românilor din afara granițelor, se alocă de la bugetul de stat, prin unitatea centrală de cult din România, o sumă stabilită prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat, care nu poate fi mai mică decât suma stabilită, potrivit legii, pentru anul 2017.
+(1) Pentru sprijinirea așezămintelor religioase românești din afara granițelor, care desfășoară activități deosebite în vederea menținerii identității lingvistice, culturale și religioase a românilor din afara granițelor, se alocă de la bugetul de stat, prin unitatea centrală de cult din România, suma de 834.200 euro/lună.
 
 (2) Suma prevăzută la alin. (1) se alocă unităților centrale ale cultelor recunoscute de către Secretariatul de Stat pentru Culte, prin bugetul Secretariatului General al Guvernului.
 
@@ -576,7 +577,7 @@ Articolul 7
 
 (2) Numărul de posturi pentru personalul clerical se poate majora anual prin legea bugetului de stat.
 
-(3) Prin excepție de la prevederile alin. (2), Secretariatul de Stat pentru Culte poate modifica numărul de posturi prevăzut la lit. D, prin transformarea unor posturi cu studii medii în studii superioare, în funcție de necesități, respectiv diminuarea posturilor de la nr. crt. 2 și majorarea cu același număr la nr. crt. 1, cu încadrarea în numărul total de posturi aprobate.
+(3) Prin excepție de la prevederile alin. (2), Secretariatul de Stat pentru Culte poate modifica numărul de posturi, la solicitarea cultelor, prevăzut la lit. D, prin transformarea unor posturi cu studii medii în studii superioare, în funcție de necesități, respectiv diminuarea posturilor de la nr. crt. 2 și majorarea cu același număr la nr. crt. 1, cu încadrarea în numărul total de posturi aprobate, precum și prin transformarea posturilor între gradele profesionale în cadrul nr. crt. 1 și 2, în funcție de nevoile reale ale cultelor, în limitele numărului de posturi aprobate.
 
 Secțiunea a 3-a - Sprijinul statului pentru salarizarea personalului neclerical al cultelor recunoscute
 
@@ -592,17 +593,15 @@ Articolul 9
 
 a) de la bugetele locale:
 
-(i) 21.172 de contribuții pentru personalul neclerical angajat în unitățile de cult din țară prevăzute la art. 8 din prezenta anexă. Cuantumul contribuției lunare se stabilește prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat și nu poate fi mai mic decât cuantumul stabilit, potrivit legii, pentru anul 2017;
+(i) 21.452 de contribuții pentru personalul neclerical angajat în unitățile de cult din țară prevăzute la art. 8. Cuantumul contribuției lunare se stabilește la nivelul salariului minim brut pe economie;
 
 (ii) sumele aferente, necesare pentru plata tuturor contribuțiilor prevăzute de lege;
 
 b) de la bugetul de stat:
 
-(i) 300 de contribuții pentru personalul neclerical angajat în unitățile și instituțiile de învățământ teologic, respectiv în unitățile de formare a personalului clerical, prevăzute la art. 8 din prezenta anexă. Cuantumul contribuției lunare se stabilește prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat și nu poate fi mai mic decât cuantumul stabilit, potrivit legii, pentru anul 2017;
+(i) 200 de contribuții pentru personalul neclerical angajat în unitățile și instituțiile de învățământ teologic, respectiv în unitățile de formare a personalului clerical, prevăzute la art. 8. Cuantumul contribuției lunare se stabilește la nivelul salariului minim brut pe economie;
 
-(ii) 89 de contribuții pentru personalul neclerical trimis să deservească așezămintele din străinătate ale Bisericii Ortodoxe Române. Contribuția lunară reprezintă echivalentul în lei a 50% din drepturile în valută stabilite în cuantum net, prin asimilare cu funcțiile pe care este încadrat personalul român trimis să își desfășoare activitatea în cadrul misiunilor diplomatice, al oficiilor consulare și al altor forme de reprezentare a României în străinătate;
-
-(iii) sumele aferente, necesare pentru plata tuturor contribuțiilor stabilite de lege.
+(ii) 189 de contribuții pentru personalul neclerical trimis să deservească așezămintele din străinătate ale Bisericii Ortodoxe Române. Contribuția lunară reprezintă echivalentul în lei a 50% din drepturile în valută stabilite în cuantum net, prin asimilare cu funcțiile pe care este încadrat personalul român trimis să își desfășoare activitatea în cadrul misiunilor diplomatice, al oficiilor consulare și al altor forme de reprezentare a României în străinătate.
 
 (2) Începând cu 1 ianuarie 2023, numărul contribuțiilor prevăzute la alin. (1) poate fi modificat doar prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat, la propunerea Secretariatului de Stat pentru Culte.
 
