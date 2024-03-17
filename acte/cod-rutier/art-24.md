@@ -6,7 +6,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 24
 
-(1) Examinarea pentru obținerea permisului de conducere și eliberarea acestuia se realizează de către autoritatea competentă pe raza căreia solicitanții își au domiciliul ori reședința în sensul art. 23^1 alin. (2) sau, în cazul celor aflați la studii în România de cel puțin 6 luni, de către autoritatea competentă pe raza căreia se află adresa unde locuiesc.
+(1) Proba teoretică de verificare a cunoștințelor pentru obținerea permisului de conducere se poate susține la orice autoritate competentă de pe teritoriul României, cu respectarea condițiilor de vârstă, potrivit legii. Proba practică pentru obținerea permisului de conducere și eliberarea acestuia se realizează de către autoritatea competentă pe raza căreia solicitanții își au domiciliul ori reședința în sensul art. 23^1 alin. (2) sau, în cazul celor aflați la studii în România de cel puțin 6 luni, de către autoritatea competentă pe raza căreia se află adresa unde locuiesc.
 
 (1^1) Prin excepție de la prevederile alin. (1), candidații care solicită obținerea categoriilor Tr, Tr1, Tb sau Tv, precum și candidații cu dizabilități fizice pot fi examinați de autoritatea competentă pe raza căreia se află școala de conducători auto autorizată unde aceștia au absolvit cursurile de pregătire teoretică și practică.
 

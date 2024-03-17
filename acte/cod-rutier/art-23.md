@@ -22,7 +22,9 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (3^5) Lista laboratoarelor de specialitate autorizate se stabilește și se actualizează prin ordin al ministrului transporturilor care se publică în Monitorul Oficial al României, Partea I.
 
-(4) Persoanele care solicită prezentarea la examen pentru obținerea permisului de conducere sau a unor noi categorii ale acestuia trebuie să îndeplinească, potrivit legii, condițiile de vârstă, să fie apte din punct de vedere medical și să facă dovada pregătirii teoretice și practice prin cursuri organizate de unități autorizate, potrivit legii.
+(4) Persoanele care solicită participarea la examen pentru proba teoretică în vederea obținerii permisului de conducere sau a unor noi categorii ori subcategorii ale acestuia trebuie să îndeplinească, potrivit legii, condițiile de vârstă și să facă dovada pregătirii teoretice prin cursuri organizate de unități autorizate, potrivit legii.
+
+(4^1) Persoanele care solicită participarea la examen pentru proba practică în vederea obținerii permisului de conducere sau a unor noi categorii trebuie să fie apte din punct de vedere medical, potrivit legii, să facă dovada pregătirii practice prin cursuri organizate de unități autorizate și să fi fost declarate «admise» de către autoritatea competentă la proba teoretică de verificare a cunoștințelor, potrivit legii.
 
 (5) Abrogat.
 
@@ -41,5 +43,7 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 (9^3) Sistemele tehnice de monitorizare prevăzute la alin. (1) se asigură de către serviciul public comunitar regim permise de conducere și înmatriculare a vehiculelor care organizează examenul de obținere a permisului de conducere.
 
 (9^4) Procedura și condițiile tehnice în care se realizează și stochează înregistrările prevăzute la alin. (9^1), precum și măsurile pentru protejarea acestora și a datelor cu caracter personal se stabilesc, în condițiile legii, prin ordin al ministrului afacerilor interne.
+
+(9^5) Pregătirea teoretică și practică în vederea obținerii permisului de conducere va fi organizată pe module și va fi recunoscută reciproc de unitățile autorizate cu atribuții în domeniu.
 
 (10) Procedura de examinare pentru obținerea permisului de conducere se stabilește prin ordin al ministrului afacerilor interne, care se publică în Monitorul Oficial al României, Partea I.
