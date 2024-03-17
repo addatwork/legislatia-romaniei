@@ -6,7 +6,7 @@ cale: ["Capitolul X"]
 
 # Articolul 86
 
-(1) Încălcarea prevederilor art. 8, 9, 11-20, art. 22-28 și art. 29 alin. (2), art. 31 și art. 32 alin. (1) și (2), art. 33, 34, art. 46-58 și art. 59 alin (3), art. 60-63, 65-78, 84, 95 și 95^1 constituie contravenție și se sancționează cu amendă de la 10.000 lei la 80.000 lei.
+(1) Încălcarea prevederilor art. 8, 9, 11-20, 22-28, art. 29 alin. (2), art. 30 alin. (7), art. 31, art. 32 alin. (1) și (2), art. 33, 34, 46-58, art. 59 alin. (3), art. 60-63, 65-78, 84, 84^1, 84^2, 95 și 95^1 constituie contravenție și se sancționează cu amendă de la 10.000 lei la 80.000 lei.
 
 (2) Încălcarea prevederilor art. 35-44 constituie contravenție și se sancționează cu amendă de la 20.000 lei la 100.000 lei.
 

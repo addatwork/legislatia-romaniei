@@ -15,3 +15,7 @@ cale: ["Capitolul III"]
 (4) Prin creștere semnificativă se înțelege o creștere de peste 15% din valoarea totală inițială a creditului.
 
 (5) Prevederile alin. (1)-(4) se aplică creditorilor nonfinanciari înscriși în Registrul de evidență prevăzut la art. 5 lit. g) din Legea nr. 93/2009 privind instituțiile financiare nebancare, cu modificările și completările ulterioare.
+
+(6) În perioada derulării raporturilor contractuale, consumatorul informează banca în cazul în care situația sa financiară se modifică.
+
+(7) În situația prevăzută la alin. (6), creditorul este obligat să renegocieze condițiile și să recalculeze, cu acordul consumatorului, ratele în funcție de gradul de îndatorare al acestuia de la momentul informării.
