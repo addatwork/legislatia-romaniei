@@ -118,6 +118,14 @@ A. Funcții publice de conducere
 
 32. șef secție.
 
+33. inspector general antifraudă;
+
+34. inspector general adjunct antifraudă;
+
+35. inspector șef direcție antifraudă;
+
+36. inspector șef serviciu antifraudă.
+
 B. Funcții publice de execuție
 
 1. agent ecolog;
@@ -177,6 +185,8 @@ B. Funcții publice de execuție
 28. expert dezvoltare durabilă.
 
 29. specialist.
+
+30. inspector antifraudă.
 
 NOTĂ:
 
