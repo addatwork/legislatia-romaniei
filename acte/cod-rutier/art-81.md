@@ -10,4 +10,12 @@ cale: ["Capitolul V", "Secțiunea a 5-a"]
 
 (2) La solicitarea Comisiei de Supraveghere a Asigurărilor sau a societăților din domeniul asigurărilor, poliția rutieră comunică acestora copii ale documentelor de constatare a evenimentelor.
 
+(2^1) În cazul accidentelor de circulație din care a rezultat decesul sau, după caz, vătămarea corporală a uneia sau mai multor persoane, polițistul învestit cu cercetarea la locul faptei este obligat:
+
+a) să menționeze în actele de constatare existența ori inexistența modului de semnalizare rutieră și calitatea acesteia;
+
+b) să înregistreze prin foto și video existența sau inexistența semnalizării rutiere ori vicii ale acesteia.
+
+(2^2) În cazul accidentelor din care au rezultat numai pagube materiale, aceste obligații se îndeplinesc de polițistul învestit cu soluționarea acestora, numai dacă cel puțin una dintre persoanele implicate solicită constatarea inexistenței semnalizării ori vicii ale acesteia.
+
 (3) La solicitarea poliției rutiere, societățile din domeniul asigurărilor comunică în termenul stabilit de aceasta copii ale documentelor referitoare la constatările amiabile de accidente înregistrate în evidența acestora sau alte date expres cerute, în condițiile legii.

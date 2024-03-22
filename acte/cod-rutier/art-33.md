@@ -10,4 +10,4 @@ cale: ["Capitolul IV"]
 
 (2) Semnalizarea lucrărilor care se execută pe drumurile publice este obligatorie. Aceasta este însoțită pe timpul nopții de lămpi cu lumină galbenă intermitentă sau în cascadă și se efectuează de către executantul lucrărilor, cu avizul poliției rutiere, astfel încât să asigure deplasarea în siguranță a tuturor participanților la trafic, conform reglementărilor în vigoare.
 
-(3) Semnalizarea și amenajările rutiere se definesc și se realizează în condițiile stabilite prin regulament, în conformitate cu reglementările tehnice în vigoare.
+(3) Semnalizarea și amenajările rutiere se definesc și se realizează în conformitate cu standardele și reglementările tehnice specifice în vigoare.
