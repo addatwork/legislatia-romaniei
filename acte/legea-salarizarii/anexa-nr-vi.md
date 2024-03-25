@@ -283,7 +283,9 @@ Articolul 15^1
 
 Articolul 16
 
-Personalul militar, polițiștii, funcționarii publici cu statut special din sistemul administrației penitenciare și personalul civil, trimiși în interesul serviciului în delegare sau detașați la aplicații, trageri, instrucție în tabără sau în alte misiuni în alte localități decât cele în care se află sediul unității din care fac parte, au dreptul la indemnizația de delegare sau de detașare, precum și la decontarea cheltuielilor de cazare, potrivit reglementărilor în vigoare aplicabile personalului din sectorul bugetar.
+(1) Personalul militar, polițiștii, polițiștii de penitenciare și personalul civil, trimiși în interesul serviciului în delegare sau detașați la aplicații, trageri, instrucție în tabără sau în alte misiuni în alte localități decât cele în care se află sediul unității din care fac parte, au dreptul la indemnizația de delegare sau de detașare, precum și la decontarea cheltuielilor de cazare, potrivit reglementărilor în vigoare aplicabile personalului din sectorul bugetar.
+
+(2) Prin excepție de la prevederile alin. (1), pentru personalul din instituțiile publice de apărare, ordine publică și securitate națională, indemnizația de delegare sau de detașare se acordă în cuantum dublu față de cel stabilit potrivit Hotărârii Guvernului nr. 714/2018 privind drepturile și obligațiile personalului autorităților și instituțiilor publice pe perioada delegării și detașării în altă localitate, precum și în cazul deplasării în interesul serviciului, pe durata participării la misiuni de instrucție, exerciții militare și aplicații, în tabere sau în poligoane, cu participare internațională, cu o durată mai mare de 48 de ore, iar pe teritoriul României, la o distanță mai mare de 5 km de localitatea în care își au locul permanent de muncă, pentru care specificul activităților nu permite înapoierea la sfârșitul zilei de lucru în localitatea în care își au locul permanent de muncă.
 
 Articolul 17
 
@@ -487,7 +489,7 @@ a) prima de aterizare se acordă lunar personalului tehnic-ingineresc de aviați
 
 b) pentru aterizările executate în cadrul starturilor de noapte, prima de aterizare prevăzută la lit. a) se majorează cu 50%;
 
-c) pentru personalul tehnic-ingineresc de aviație care operează tehnica de avioane fără pilot, prima de aterizare (lansare) reprezintă un cuantum în limitele a 5-40% din solda de funcție, pentru fiecare lansare, diferențiat pe categorii și tipuri de avioane fără pilot;
+c) pentru personalul tehnic-ingineresc de aviație care execută activități de pregătire pentru zbor, exploatează la sol și în zbor sisteme de aeronave fără pilot la bord, exploatează și întrețin mijloace tehnice de aerodrom, echipamente de altitudine și de prevenire a evenimentelor de zbor prin mijloace tehnice de control obiectiv, operatorii de aeronave fără pilot la bord și operatorii la distanță, prima de aterizare/lansare reprezintă un cuantum în limitele a 5-40% din solda de funcție, pentru fiecare lansare, diferențiat pe categorii și tipuri de aeronave fără pilot la bord;
 
 d) personalul aeronautic care execută activități de exploatare a simulatoarelor de zbor beneficiază de o primă pentru asigurare tehnică, în cuantum de 0,10-0,50% din solda de funcție, pentru fiecare oră de funcționare a simulatorului în procesul de instruire a personalului navigant, diferențiat pe categorii și tipuri de simulatoare;
 
@@ -502,6 +504,10 @@ h) prima de reparații se acordă lunar personalului tehnic-ingineresc de aviaț
 i) prima de start se acordă lunar meteorologilor, personalului tehnic de transmisiuni aeronautice și protecția navigației aeriene și personalului tehnic auto care execută, organizează sau conduc activități specifice asigurării starturilor de zbor cu aeronave militare, în funcție de numărul de starturi de zbor executate/misiuni independente, în limitele a 1-2% din solda de funcție, pentru fiecare start, diferențiat pe categorii de personal și aeronave;
 
 j) prima de dirijare se acordă lunar navigatorilor de sol pentru conducerea, dirijarea și coordonarea activității de zbor a aeronavelor militare, în funcție de numărul de aeronave conduse, dirijate sau coordonate, în limitele a 0,02-2% din solda de funcție, diferențiat pe categorii de personal, tehnică aeronautică și activități.
+
+k) prima orară de zbor se acordă pilotului la distanță, diferențiat în funcție de categoria de aeronave și de condițiile de zbor, în procente cuprinse între 2 și 10% din 1/4 a soldei de funcție prevăzute în statul de organizare pentru comandantul de escadrilă/similar;
+
+l) pentru operatorii sarcină utilă aeronave fără pilot la bord cu masa maximă la decolare mai mare sau egală cu 150 kg, se acordă prima orară de zbor calculată în limitele a 50-85% din prima orară de zbor a pilotului la distanță, în raport cu categoriile și tipurile de aeronave fără pilot la bord, iar pentru operatorii sarcină utilă aeronave fără pilot la bord cu masa maximă la decolare mai mică de 150 kg, se acordă prima de aterizare/lansare calculată în limitele a 50-85% din prima de aterizare/lansare a operatorului de aeronave fără pilot la bord/operatorului la distanță, în raport cu categoriile și tipurile de aeronave fără pilot la bord.
 
 (2) Prin start executat se înțelege startul îndeplinit în proporție de cel puțin 50% din durata planificată, la care specialistul respectiv a desfășurat activități specifice de asigurare a zborului.
 
@@ -666,7 +672,7 @@ Secțiunea a 6-a - Drepturile salariale cuvenite pe timpul studiilor și în alt
 
 Articolul 57
 
-(1) Cadrele militare în activitate, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare, pe timpul cât urmează cursuri de zi în cadrul instituțiilor de învățământ superior, cu acordul și în interesul autorităților sau instituțiilor publice de apărare, ordine publică și securitate națională, beneficiază de solda de funcție/salariul de funcție avută/avut la data începerii cursurilor, de solda de grad/salariul gradului profesional deținut și de gradații, precum și de celelalte drepturi aplicabile personalului din instituția de învățământ, cu excepția soldei de comandă/salariului de comandă, în condițiile stabilite prin ordin al ordonatorului principal de credite.
+(1) Cadrele militare în activitate, polițiștii și polițiștii de penitenciare, pe timpul cât urmează cursuri de zi în cadrul instituțiilor de învățământ superior, cu acordul și în interesul autorităților sau instituțiilor publice de apărare, ordine publică și securitate națională, beneficiază de solda de funcție/salariul de funcție și, după caz, solda de comandă/salariul de comandă, avută/avut la data începerii cursurilor, de solda de grad/salariul gradului profesional deținut și de gradații, precum și de celelalte drepturi aplicabile personalului din instituția de învățământ, în condițiile stabilite prin ordin al ordonatorului principal de credite.
 
 (2) Personalul militar, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare care urmează cursuri de carieră și nivel, precum și alte activități de perfecționare sau formare continuă beneficiază de solda de funcție/salariul de funcție și, după caz, solda de comandă/salariul de comandă avute la data începerii cursurilor, de solda de grad/salariul gradului profesional deținut, de gradații și de celelalte drepturi salariale avute, în condițiile prevăzute prin ordin al ordonatorului principal de credite..
 
