@@ -169,7 +169,7 @@ NOTĂ:
 
 8. Personalul din cadrul Administrației Rezervației Biosferei «Delta Dunării» și comisariatul Rezervației Biosferei «Delta Dunării» din cadrul Gărzii Naționale de Mediu, care își desfășoară activitatea în teritoriul rezervației, beneficiază de un spor de izolare de până la 20% din salariul de bază, care nu se ia în calcul la limita sporurilor prevăzută la art. 25. Sporul se acordă proporțional cu timpul lucrat în rezervație.
 
-9. Salarizarea funcționarilor publici din cadrul Secretariatului de Stat pentru Culte se realizează la nivelul prevăzut pentru funcțiile publice din cadrul Secretariatului General al Guvernului.
+9. Salarizarea funcționarilor publici și personalului contractual din cadrul Secretariatului de Stat pentru Culte se realizează la nivelul prevăzut pentru funcțiile publice și contractuale din cadrul Secretariatului General al Guvernului.
 
 II. Salarii pentru personalul din unitățile teritoriale
 
