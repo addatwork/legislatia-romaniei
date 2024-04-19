@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 9
 
-(1) În instituțiile de învățământ superior de stat învățământul este gratuit, pentru cifra de școlarizare aprobată anual prin hotărâre a Guvernului, și cu taxă. Cuantumul taxei este propus de consiliul de administrație și aprobat de senatul universitar.
+(1) În instituțiile de învățământ superior de stat învățământul este gratuit, pentru cifra de școlarizare aprobată anual prin hotărâre a Guvernului, și cu taxă. Cuantumul taxei de școlarizare este propus de consiliul de administrație, aprobat de senatul universitar și se aduce la cunoștința candidaților la data publicării ofertei educaționale, conform metodologiei-cadru privind organizarea admiterii în ciclurile de studii universitare de licență, de master și de doctorat.
 
 (2) Pentru domeniile prioritare de dezvoltare a României și, în funcție de nevoi, pentru formarea cadrelor didactice din învățământul preuniversitar, Ministerul Educației alocă locuri din cifra de școlarizare aprobată anual prin hotărâre a Guvernului pentru studii universitare de scurtă durată, licență, masterat și doctorat.
 
