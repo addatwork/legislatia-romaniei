@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 19-a"]
 
 # Punctul 152 din titlul VIII
 
-(1) Antrepozitarii autorizați cu drept de marcare au obligația utilizării marcajelor aprobate prin nota de comandă în termen de 6 luni de la eliberarea acestora de către Compania Națională "Imprimeria Națională" - S.A. La expirarea acestui termen, marcajele neutilizate se restituie Companiei Naționale "Imprimeria Națională" - S.A., în vederea distrugerii. Termenul de restituire nu poate depăși 6 luni de la expirarea termenului de utilizare a marcajelor. Distrugerea marcajelor neutilizate se desfășoară sub supraveghere fiscală.
+(1) Antrepozitarii autorizați cu drept de marcare au obligația utilizării marcajelor aprobate prin nota de comandă în termen de 6 luni de la eliberarea acestora de către Compania Națională «Imprimeria Națională» - S.A. La expirarea acestui termen, marcajele neutilizate și marcajele deteriorate în procesul de marcare se restituie Companiei Naționale «Imprimeria Națională» - S.A., în vederea distrugerii. Termenul de restituire nu poate depăși 6 luni de la expirarea termenului de utilizare a marcajelor.
 
 (2) Operatorii economici cu drept de marcare sunt obligați să transmită lunar, până la data de 15 inclusiv a fiecărei luni, autorității vamale teritoriale, evidența achiziționării, utilizării și returnării marcajelor pentru luna anterioară celei în care se face raportarea, potrivit modelului prevăzut în anexa nr. 42, care face parte integrantă din prezentele norme metodologice. În cazul banderolelor, această evidență se întocmește pe fiecare tip de banderolă, potrivit dimensiunilor și caracteristicilor inscripționate pe acestea.
 
@@ -18,10 +18,10 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 19-a"]
 
 (6) Pentru marcajele distruse în procesul de marcare peste limita maximă admisă prevăzută la alin. (4), precum și pentru marcajele pierdute sau furate, operatorii economici datorează contravaloarea accizelor aferente cantităților de produse accizabile care ar fi putut fi marcate. În acest caz obligația de plată a contravalorii accizelor intervine în ultima zi a lunii în care s-a înregistrat distrugerea, pierderea sau furtul, iar termenul de plată al acesteia este până la data de 25 inclusiv a lunii imediat următoare.
 
-(7) Semestrial, până la data de 25 inclusiv a lunii următoare semestrului, marcajele deteriorate în procesul de marcare, se distrug, sub supraveghere fiscală, de către operatorii economici cu drept de marcare, în condițiile prevăzute de legislația în domeniu.
+(7) Abrogat.
 
 (8) Marcajele neutilizate în termenul prevăzut la alin. (1) sau deteriorate, expediate unui antrepozit fiscal de producție sau unui alt antrepozit fiscal desemnat de acesta, situat în alt stat membru, pot fi supuse operațiunii de distrugere în cadrul acestui antrepozit, în condițiile stabilite de autoritățile competente din statul membru respectiv. În acest caz dovada distrugerii marcajelor este reprezentată de o scrisoare de confirmare din partea antrepozitului fiscal respectiv transmisă operatorului economic cu drept de marcare din România și care poartă viza autorității competente din statul membru în care a avut loc operațiunea de distrugere.
 
 (9) Distrugerea într-un antrepozit fiscal de producție din România, atunci când se impune, a marcajelor achiziționate de clienți prin autoritățile competente din țările lor de rezidență, este permisă dacă este admisă de acele autorități. În acest caz, antrepozitul fiscal înștiințează autoritatea vamală teritorială în vederea desemnării unui reprezentant care să asigure supravegherea fiscală și semnarea procesului-verbal întocmit după încheierea operațiunii respective.
 
-(10) Distrugerea marcajelor neutilizate și a celor deteriorate se face cu aprobarea și sub supravegherea autorității vamale teritoriale, conform procedurii stabilite prin ordin al președintelui Autorității Vamale Române.
+(10) Distrugerea marcajelor neutilizate și a celor deteriorate în procesul de marcare se face cu aprobarea autorității vamale teritoriale și sub supraveghere vamală, conform procedurii aprobate prin ordin al președintelui Autorității Vamale Române, care se publică în Monitorul Oficial al României, Partea I.

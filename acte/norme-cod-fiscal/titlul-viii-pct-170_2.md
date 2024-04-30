@@ -12,6 +12,8 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 (3) Documentul prevăzut la alin. (2) cuprinde următoarele informații: cantitățile de produse accizabile care fac obiectul exportului, data eliberării pentru consum, valoarea accizelor nearmonizate aferente produselor exportate și dovada care atestă că acestea au fost virate la bugetul de stat.
 
+(3^1) În cazul în care produsele accizabile sunt marcate cu timbre, autoritatea vamală teritorială desemnează un reprezentant care vizează procesul-verbal de dezlipire a marcajelor, ce cuprinde seria și numărul de identificare ale timbrelor dezlipite.
+
 (4) Exportatorul transmite la autoritatea vamală teritorială, în ziua lucrătoare imediat următoare celei în care produsele accizabile au părăsit teritoriul Uniunii Europene, o copie a declarației vamale de export certificată în acest sens.
 
 (5) În termen de 5 zile lucrătoare de la data primirii documentului care certifică faptul că produsele accizabile au părăsit teritoriul Uniunii Europene, autoritatea vamală teritorială întocmește un proces-verbal prin care se stabilește cuantumul accizelor aprobate la restituire în urma depunerii cererii de restituire pentru produsele exportate. Procesul-verbal prin care se stabilește cuantumul accizelor aprobate la restituire întocmit de autoritatea vamală teritorială se comunică autorității care are în competență soluționarea cererii de restituire a accizelor.
@@ -22,6 +24,10 @@ a) copia declarației vamale de export prin care se certifică faptul că produs
 
 b) documentele care atestă proveniența produselor, precum și documentul care atestă virarea accizelor la bugetul de stat pentru produsele respective, în copie.
 
+c) procesul-verbal de dezlipire a marcajelor, prevăzut la alin. (3^1), în cazul produselor marcate prin timbre.
+
 (7) Autoritatea competentă analizează documentația depusă de operatorul economic și, în termen de 30 de zile de la depunerea cererii, decide asupra dreptului de restituire a accizelor prin emiterea unei decizii de admitere, în totalitate sau în parte, ori de respingere a cererii de restituire.
 
 (8) În cazul în care decizia este de admitere în totalitate sau în parte, autoritatea competentă procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
+
+(9) O copie a procesului-verbal prevăzut la alin. (3^1) însoțește timbrele care se expediază pentru distrugere Companiei Naționale «Imprimeria Națională» - S.A.

@@ -72,6 +72,8 @@ s) pentru producția de produse energetice, exceptând producția de GPL, peste 
 
 t) pentru producția exclusivă de biocombustibili și biocarburanți - 23.690 lei.
 
+(9^1) În aplicarea alin. (9), pentru antrepozitarii autorizați care produc bioetanol în cadrul antrepozitului de producție de produse energetice garanția minimă se determină prin însumarea garanției minime prevăzută pentru fiecare grupă de produse în parte.
+
 (10) În aplicarea alin. (9), antrepozitarii autorizați care produc mai multe tipuri de produse accizabile au obligația de a constitui garanția minimă corespunzătoare acelui tip de produs accizabil pentru care, potrivit alin. (9), este prevăzut, respectiv calculat cuantumul cel mai mare.
 
 (11) Cuantumul garanției constituite de antrepozitarii autorizați pentru depozitarea produselor accizabile nu poate fi mai mic de 6% din contravaloarea accizelor aferente limitelor trimestriale prevăzute la pct. 30 alin. (8), raportate la nivelul unui an.
@@ -90,7 +92,7 @@ c) pentru produse energetice - 71.070.206 lei.
 
 (15) În cazul antrepozitarului autorizat pentru producție de biodiesel, destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru motorină.
 
-(16) În cazul antrepozitarului autorizat exclusiv pentru producție de bioetanol, destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru benzina fără plumb, cu condiția denaturării acestui produs potrivit pct. 78 alin. (3) lit. b), în caz contrar fiind aplicabil nivelul accizelor prevăzut pentru alcoolul etilic.
+(16) În cazul antrepozitarului autorizat pentru producția de bioetanol destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru benzina fără plumb, cu condiția denaturării acestui produs potrivit pct. 78 alin. (3) lit. b), în caz contrar fiind aplicabil nivelul accizelor prevăzut pentru alcoolul etilic.
 
 (17) Expeditorul înregistrat are obligația de a constitui o garanție al cărei nivel corespunde unei cote de 6% din contravaloarea accizelor aferente produselor accizabile expediate în regim suspensiv de accize, estimate la nivelul unui an.
 

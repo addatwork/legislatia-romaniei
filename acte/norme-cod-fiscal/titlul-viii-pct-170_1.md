@@ -10,6 +10,8 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 (2) Antrepozitarul anunță în scris autoritatea vamală teritorială despre intenția de a expedia produsele accizabile într-un alt stat membru, cu cel puțin 2 zile lucrătoare înainte de expediere.
 
+(2^1) În cazul în care produsele accizabile sunt marcate cu timbre, autoritatea vamală teritorială desemnează un reprezentant care vizează procesul-verbal de dezlipire a marcajelor, ce cuprinde seria și numărul de identificare ale timbrelor dezlipite.
+
 (3) Documentul prevăzut la alin. (1) se întocmește de către antrepozitar în 3 exemplare și se utilizează după cum urmează:
 
 a) primul exemplar rămâne la antrepozitar;
@@ -30,6 +32,10 @@ b) documentele care atestă proveniența produselor, precum și documentul care 
 
 c) documentul emis de autoritatea competentă din statul membru de destinație care atestă tratamentul fiscal din punctul de vedere al accizelor, aplicat respectivelor produse.
 
+d) procesul-verbal de dezlipire a marcajelor, prevăzut la alin. (2^1), în cazul produselor marcate prin timbre.
+
 (6) Autoritatea competentă analizează documentația depusă de operatorul economic și, în termen de 30 de zile de la depunerea cererii, decide asupra dreptului de restituire a accizelor prin emiterea unei decizii de admitere, în totalitate sau în parte, ori de respingere a cererii de restituire.
 
 (7) În cazul în care decizia este de admitere în totalitate sau în parte, autoritatea competentă procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
+
+(8) O copie a procesului-verbal prevăzut la alin. (2^1) însoțește timbrele care se expediază pentru distrugere Companiei Naționale «Imprimeria Națională» - S.A.

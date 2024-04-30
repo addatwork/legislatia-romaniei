@@ -66,15 +66,17 @@ c) produse energetice.
 
 (27) Antrepozitele fiscale autorizate pentru producția de produse energetice, inclusiv pentru producția de bio-ETBE (bio etil terț butil eter), bio-TAEE (bio terț amil etil eter) și/sau alte produse de aceeași natură realizate pe bază de bioetanol, pot primi în regim suspensiv de accize bioetanol pentru prelucrare în vederea obținerii de bio-ETBE, bio-TAEE și/sau alte produse de aceeași natură realizate pe bază de bioetanol ori în vederea amestecului cu benzină.
 
-(28) Bioetanolul reprezintă alcoolul etilic realizat în antrepozitele fiscale de producție a alcoolului etilic și care este destinat utilizării în producția de produse energetice și în alte industrii, cu excepția industriei alimentare.
+(28) Prin excepție de la prevederile alin. (1), bioetanolul reprezintă alcoolul etilic care poate fi realizat atât în antrepozitele fiscale de producție a alcoolului etilic, cât și în antrepozitele fiscale de producție a produselor energetice autorizate să producă bioetanol și care este destinat utilizării în producția de produse energetice și în alte industrii, cu excepția industriei alimentare.
 
 (29) În aplicarea prevederilor alin. (27) și (28), la solicitarea antrepozitarului autorizat, autorizația de antrepozit fiscal se completează în mod corespunzător, după cum urmează:
 
 a) pentru producția de alcool etilic, cu producție de bioetanol;
 
-b) pentru producția de produse energetice, cu: (i) producție de bio-ETBE, bio-TAEE și/sau alte produse de aceeași natură realizate pe bază de bioetanol; și/sau
+b) pentru producția de produse energetice, cu: (i) producție de bio-ETBE, bio-TAEE și/sau alte produse de aceeași natură realizate pe bază de bioetanol;
 
 (ii) depozitare de bioetanol denaturat potrivit pct. 78 alin. (3) lit. b) și bioetanol nedenaturat, în vederea prelucrării sau a amestecului cu benzină.
+
+(iii) producție de bioetanol.
 
 (30) În afara antrepozitului fiscal pot fi deținute numai produsele accizabile pentru care acciza a fost înregistrată ca obligație de plată, iar prin circuitul economic se poate stabili de către autoritățile competente cu atribuții de control că produsele provin de la un antrepozitar autorizat, de la un destinatar înregistrat, de la un importator sau un importator autorizat, după caz.
 

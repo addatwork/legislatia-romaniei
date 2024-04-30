@@ -16,13 +16,13 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 3-a"]
 
 a) în cazul deplasării produselor accizabile de la antrepozitul fiscal către alte locuri proprii de depozitare și/sau comercializare;
 
-b) în cazul deplasării produselor accizabile de la antrepozitul fiscal către clienți, dacă la momentul expedierii nu se emite factura, sau dacă expedierea se face direct către clienții cumpărătorului revânzător.
+b) în cazul deplasării produselor accizabile de la antrepozitul fiscal către clienți sau direct către clienții cumpărătorului revânzător.
 
 (5) Avizul de însoțire, în care se înscrie mențiunea "accize percepute", se utilizează în următoarele situații:
 
 a) în cazul deplasării produselor accizabile de la locul de recepție al destinatarului înregistrat către alte locuri proprii de depozitare;
 
-b) în cazul livrării de produse accizabile de către destinatarul înregistrat către clienți, atunci când acesta nu emite factura la momentul expedierii sau dacă expedierea se face direct către clienții cumpărătorului revânzător.
+b) în cazul livrării de produse accizabile de către destinatarul înregistrat către clienți sau direct către clienții cumpărătorului revânzător.
 
 (6) În situațiile prevăzute la alin. (4) nu este obligatorie înscrierea accizelor în facturile întocmite ulterior către clienți, dar în acestea se înscrie mențiunea "accize percepute".
 

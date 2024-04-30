@@ -58,4 +58,6 @@ d) dacă timpul de remediere a contoarelor depășește 24 de ore, se întrerupe
 
 (17) În cazul antrepozitelor fiscale autorizate pentru producția de alcool etilic și distilate, sistemul computerizat trebuie să asigure și evidența materiilor prime introduse în fabricație, precum și a semifabricatelor aflate pe linia de fabricație. Cantitățile de alcool și de distilate obținute se evidențiază în hectolitri de alcool pur, conform definiției de la art. 336 pct. 12 din Codul fiscal.
 
+(17^1) Antrepozitarii autorizați să producă bioetanol trebuie să respecte condițiile prevăzute la alin. (2), (3), (5)-(17).
+
 (18) Nu intră sub incidența prevederilor alin. (17) antrepozitele fiscale, mici distilerii, care utilizează pentru realizarea producției instalații tip alambic.

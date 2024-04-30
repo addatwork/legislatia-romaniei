@@ -12,6 +12,8 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 2-a"]
 
 (3) Pentru a beneficia de restituirea accizelor, operatorul economic transmite la autoritatea vamală teritorială documentul prevăzut la alin. (1) prin care se certifică faptul că produsele accizabile au fost recepționate într-un alt stat membru.
 
+(3^1) În cazul în care produsele accizabile sunt marcate cu timbre, autoritatea vamală teritorială desemnează un reprezentant care vizează procesul-verbal de dezlipire a marcajelor, ce cuprinde seria și numărul de identificare ale timbrelor dezlipite.
+
 (4) În termen de 5 zile lucrătoare de la data primirii documentelor prevăzute la alin. (3), autoritatea vamală teritorială întocmește un punct de vedere cu privire la sumele reprezentând accize care pot fi restituite în urma depunerii unei cereri de restituire pentru produsele livrate intracomunitar. Documentul care cuprinde punctul de vedere al autorității vamale teritoriale se comunică autorității fiscale teritoriale care are în competență soluționarea cererii de restituire a accizelor.
 
 (5) În vederea restituirii accizelor plătite la bugetul de stat, operatorul economic depune o cerere la autoritatea fiscală teritorială unde este înregistrat ca plătitor de impozite și taxe, însoțită de următoarele documente:
@@ -20,6 +22,10 @@ a) copia documentului prevăzut la alin. (1) prin care se certifică faptul că 
 
 b) documentele care atestă proveniența produselor, precum și documentul care atestă plata accizelor la bugetul de stat pentru produsele respective, în copie.
 
+c) procesul-verbal de dezlipire a marcajelor, prevăzut la alin. (3^1), în cazul produselor marcate prin timbre.
+
 (6) Autoritatea fiscală teritorială analizează documentația depusă de operatorul economic și, în termen de 30 de zile lucrătoare de la depunerea cererii, decide asupra dreptului de restituire a accizelor prin emiterea unei decizii de admitere, în totalitate sau în parte, ori de respingere a cererii de restituire.
 
 (7) În cazul emiterii unei decizii de admitere în totalitate sau în parte, autoritatea fiscală teritorială procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
+
+(8) O copie a procesului-verbal prevăzut la alin. (3^1) însoțește timbrele care se expediază pentru distrugere Companiei Naționale «Imprimeria Națională» - S.A.
