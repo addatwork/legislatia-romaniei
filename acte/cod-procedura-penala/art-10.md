@@ -17,3 +17,5 @@ cale: ["Partea generală", "Titlul I"]
 (5) Organele judiciare au obligația de a asigura exercitarea deplină și efectivă a dreptului la apărare de către părți și subiecții procesuali principali în tot cursul procesului penal.
 
 (6) Dreptul la apărare trebuie exercitat cu bună-credință, potrivit scopului pentru care a fost recunoscut de lege.
+
+(7) Orice neexercitare a dreptului de a fi asistat de un avocat ales pe parcursul procesului penal trebuie să fie voluntară și neechivocă și nu împiedică exercitarea ulterioară, oricând pe parcursul procesului penal, a acestui drept. În cazul neexercitării dreptului de a fi asistat de un avocat ales, suspectul sau inculpatul este informat de către organele judiciare, într-un limbaj simplu și accesibil acestuia, cu privire la conținutul dreptului și la posibilele consecințe ale neexercitării acestuia.
