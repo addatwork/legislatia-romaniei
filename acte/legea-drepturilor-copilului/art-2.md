@@ -22,7 +22,7 @@ a) nevoile de dezvoltare fizică, psihologică, de educație și sănătate, de 
 
 b) opinia copilului, în funcție de vârsta și gradul de maturitate;
 
-c) istoricul copilului, având în vedere, în mod special, situațiile de abuz, neglijare, exploatare sau orice altă formă de violență asupra copilului, precum și potențialele situații de risc care pot interveni în viitor;
+c) istoricul copilului, având în vedere, în mod special, situațiile de abuz, neglijare, exploatare, înstrăinare părintească sau orice altă formă de violență asupra copilului, precum și potențialele situații de risc care pot interveni în viitor;
 
 d) capacitatea părinților sau a persoanelor care urmează să se ocupe de creșterea și îngrijirea copilului de a răspunde nevoilor concrete ale acestuia;
 

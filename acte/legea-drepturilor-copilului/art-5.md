@@ -6,7 +6,7 @@ cale: ["Capitolul I"]
 
 # Articolul 5
 
-(1) Copiii au dreptul la protecție și asistență în realizarea și exercitarea deplină a drepturilor lor, în condițiile prezentei legi.
+(1) Copiii au dreptul la protecție și asistență în realizarea și exercitarea deplină a drepturilor lor, în condițiile prezentei legi. Sesizarea sau constatarea că minorului nu îi este respectat unul sau mai multe drepturi obligă persoanele responsabile potrivit prevederilor art. 1 alin. (2) să acționeze conform competențelor prevăzute de lege.
 
 (2) Răspunderea pentru creșterea și asigurarea dezvoltării copilului revine în primul rând părinților, aceștia având obligația de a-și exercita drepturile și de a-și îndeplini obligațiile față de copil ținând seama cu prioritate de interesul superior al acestuia.
 

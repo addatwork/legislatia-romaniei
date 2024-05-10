@@ -21,3 +21,9 @@ e) plan individualizat de protecție - documentul prin care se realizează plani
 f) plan de servicii - documentul prin care se realizează planificarea acordării serviciilor și a prestațiilor, pe baza evaluării psihosociale a copilului și a familiei, în vederea prevenirii abuzului, neglijării, exploatării, a oricăror forme de violență asupra copilului, precum și a separării copilului de familia sa;
 
 g) reprezentant legal al copilului - părintele sau persoana desemnată, potrivit legii, să exercite drepturile și să îndeplinească obligațiile părintești față de copil.
+
+h) înstrăinare părintească - formă a violenței psihologice prin care unul dintre părinți sau persoanele prevăzute la lit. c) și d), în mod intenționat, urmărit sau asumat și apropriat, generează, acceptă sau folosește o situație în care copilul ajunge să manifeste reținere sau ostilitate, nejustificată sau disproporționată față de oricare dintre părinți;
+
+i) părinte/persoană care înstrăinează - părintele/persoana care se face responsabil/responsabilă de existența unei situații de înstrăinare părintească;
+
+j) părinte înstrăinat - părintele față de care copilul manifestă reținere sau ostilitate, nejustificată sau disproporționată.

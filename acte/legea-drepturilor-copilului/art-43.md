@@ -15,3 +15,5 @@ b) modalitățile în care se exercită drepturile și se îndeplinesc obligați
 c) decăderea totală sau parțială din exercițiul drepturilor părintești;
 
 d) redarea exercițiului drepturilor părintești.
+
+e) constatarea existenței înstrăinării părintești.

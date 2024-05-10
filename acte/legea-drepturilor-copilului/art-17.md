@@ -10,9 +10,9 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (2) Copilul are dreptul de a-și cunoaște rudele și de a întreține relații personale cu acestea, precum și cu alte persoane alături de care copilul s-a bucurat de viața de familie, în măsura în care acest lucru nu contravine interesului său superior.
 
-(3) Părinții sau un alt reprezentant legal al copilului nu pot împiedica relațiile personale ale acestuia cu bunicii, frații și surorile ori cu alte persoane alături de care copilul s-a bucurat de viața de familie decât în cazurile în care instanța decide în acest sens, apreciind că există motive temeinice de natură a primejdui dezvoltarea fizică, psihică, intelectuală sau morală a copilului.
+(3) Nicio persoană nu poate împiedica relațiile personale ale acestuia cu bunicii, frații și surorile ori cu alte persoane alături de care copilul s-a bucurat de viața de familie decât în cazurile în care instanța decide în acest sens, apreciind că există motive temeinice de natură a primejdui dezvoltarea fizică, psihică, intelectuală sau morală a copilului.
 
-(4) În caz de neînțelegere între părinți cu privire la modalitățile de exercitare a dreptului de a avea legături personale cu copilul, instanța va stabili un program în funcție de vârsta copilului, de nevoile de îngrijire și educare ale acestuia, de intensitatea legăturii afective dintre copil și părintele la care nu locuiește, de comportamentul acestuia din urmă, precum și de alte aspecte relevante în fiecare caz în parte.
+(4) În caz de neînțelegere între părinți cu privire la modalitățile de exercitare a dreptului de a avea legături personale cu copilul, instanța va stabili un program în funcție de vârsta copilului, de nevoile de îngrijire și educare ale acestuia, de intensitatea legăturii afective dintre copil și părintele la care nu locuiește, de comportamentul acestuia din urmă, de existența unei situații de înstrăinare părintească, precum și de alte aspecte relevante în fiecare caz în parte.
 
 (5) Criteriile prevăzute la alin. (4) vor fi avute în vedere și la stabilirea programului de relații personale și cu celelalte persoane alături de care copilul s-a bucurat de viața de familie.
 

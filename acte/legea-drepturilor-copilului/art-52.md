@@ -26,7 +26,7 @@ h) prevenirea și combaterea comportamentelor agresive, de excludere, de luare �
 
 i) prevenirea abandonului școlar la nivelul comunității, din motive precum mariajul timpuriu, respectiv sarcina la minore.
 
-(2) În cadrul procesului instructiv-educativ, copilul are dreptul de a fi tratat cu respect de către cadrele didactice, personalul didactic auxiliar și cel administrativ și de a fi informat asupra drepturilor sale, precum și asupra modalităților de exercitare a acestora. Pedepsele corporale sau alte tratamente degradante în cadrul procesului instructiv-educativ sunt interzise.
+(2) În cadrul procesului instructiv-educativ, copilul are dreptul de a fi tratat cu respect de către cadrele didactice, personalul didactic auxiliar și cel administrativ și de a fi sprijinit și informat asupra drepturilor sale, precum și asupra modalităților de exercitare și realizare a acestora. Pedepsele corporale sau alte tratamente degradante în cadrul procesului instructiv-educativ sunt interzise.
 
 (2^1) Copiii, părinții, cadrele didactice, personalul didactic auxiliar și cel administrativ au obligația de a menține un climat pozitiv și incluziv în orice unitate de învățământ, care să permită tuturor copiilor să fie respectați și acceptați.
 
