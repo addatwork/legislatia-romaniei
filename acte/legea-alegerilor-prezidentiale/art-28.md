@@ -1,0 +1,11 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 28
+
+(1) Nu pot candida persoanele care, la data depunerii candidaturii, nu îndeplinesc condițiile prevăzute la art. 37 din Constituția României, republicată, pentru a fi alese sau care au fost alese anterior, de două ori, ca Președinte al României.
+
+(2) Nu pot candida persoanele care, la data depunerii candidaturii, au fost condamnate definitiv la pedepse privative de libertate pentru infracțiuni săvârșite cu intenție, dacă nu a intervenit reabilitarea, amnistia postcondamnatorie sau dezincriminarea.

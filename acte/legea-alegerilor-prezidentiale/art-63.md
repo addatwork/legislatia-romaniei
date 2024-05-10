@@ -1,0 +1,9 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 63
+
+Tentativa la infracțiunile prevăzute în art. 57 și art. 59-62 se pedepsește.

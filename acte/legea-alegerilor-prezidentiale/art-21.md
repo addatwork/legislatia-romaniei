@@ -1,0 +1,13 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 21
+
+(1) Birourile electorale ale secțiilor de votare din țară sunt alcătuite din cel mult 9 membri, din care un președinte, un locțiitor al acestuia și cel mult 7 membri propuși de formațiunile politice care participă la alegeri. Birourile electorale ale secțiilor de votare din țară nu pot funcționa cu mai puțin de 5 membri.
+
+(2) Președinții birourilor electorale ale secțiilor de votare din țară și locțiitorii acestora sunt desemnați cu aplicarea corespunzătoare a prevederilor art. 15 din Legea nr. 208/2015, cu modificările și completările ulterioare, până cel mai târziu cu 15 zile înaintea zilei votării.
+
+(3) În cazul în care președinții birourilor electorale ale secțiilor de votare, locțiitorii acestora și membrii acestora, respectiv operatorii de calculator nu își îndeplinesc atribuțiile ce le revin sau săvârșesc contravenții prevăzute de prezenta lege, sunt înlocuiți de îndată, la solicitarea biroul electoral ierarhic superior, de către organismele sau persoanele care le-au desemnat, după caz, cu alte persoane desemnate potrivit procedurilor prevăzute de prezenta lege.

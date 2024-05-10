@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 26
+
+Birourile electorale județene, birourile electorale ale sectoarelor municipiului București, biroul electoral pentru secțiile de votare din străinătate și birourile electorale ale secțiilor de votare își încetează activitatea la data validării rezultatului alegerilor pentru președintele ales.

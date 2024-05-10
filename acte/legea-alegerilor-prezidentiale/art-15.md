@@ -1,0 +1,13 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 15
+
+(1) Reprezentanții formațiunilor politice în birourile electorale nu pot primi și nu pot exercita alte însărcinări în afara celor prevăzute de prezenta lege.
+
+(2) Reprezentanții formațiunilor politice în birourile electorale pot fi înlocuiți, la cererea celor care i-au propus, cu aprobarea biroului electoral ierarhic superior, până în preziua votării, iar în caz de deces, îmbolnăviri sau accidente, chiar și în ziua votării, cu respectarea condițiilor prevăzute de art. 16-23.
+
+(3) Calitatea de membru al unui birou electoral încetează de drept în cazul în care s-a dispus trimiterea în judecată pentru săvârșirea unei infracțiuni prevăzute la art. 385-391 din Codul penal sau în condițiile prevăzute la art. 56 alin. (5). Constatarea încetării de drept a calității de membru al unui birou electoral se face, în termen de 48 de ore de la intervenirea cazului, de către președintele biroului electoral ierarhic superior, iar în cazul Biroului Electoral Central, de către președintele Înaltei Curți de Casație și Justiție.

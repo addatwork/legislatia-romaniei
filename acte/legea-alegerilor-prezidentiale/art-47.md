@@ -1,0 +1,11 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 7-a"]
+---
+
+# Articolul 47
+
+(1) La toate operațiunile efectuate de birourile electorale ale secțiilor de votare pot asista, în afara membrilor acestora, a operatorilor de calculator și a persoanelor însărcinate cu menținerea ordinii, candidații, persoanele acreditate, reprezentanții Autorității Electorale Permanente și membrii birourilor electorale ierarhic superioare.
+
+(2) Dispozițiile art. 89 din Legea nr. 208/2015, cu modificările și completările ulterioare, se aplică în mod corespunzător.

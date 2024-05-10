@@ -1,0 +1,13 @@
+---
+articol: 68
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 68
+
+(1) Judecarea de către instanțe a cererilor prevăzute de prezenta lege se face potrivit regulilor stabilite de lege pentru ordonanța președințială, cu participarea obligatorie a procurorului.
+
+(2) Împotriva hotărârilor definitive pronunțate de instanțele judecătorești
+
+(3) Hotărârile definitive ale instanțelor judecătorești pronunțate ca urmare a cererilor prevăzute de prezenta lege se comunică de îndată Autorității Electorale Permanente și birourilor electorale interesate.

@@ -1,0 +1,77 @@
+{
+  "cod": "legea-alegerilor-prezidentiale",
+  "titlu": "Legea alegerilor prezidențiale (Legea nr. 370/2004)",
+  "in_vigoare_din": "2024-05-10",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 650 din 12 septembrie 2011",
+  "act_modificator": {
+    "titlu": "Legea nr. 125/2024",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 414 din 7 mai 2024",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/282464"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/282136",
+  "articole": 76,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Organizarea și desfășurarea alegerilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Listele electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Secțiile de votare"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Birourile electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Candidaturile"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Buletinele de vot și ștampilele electorale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Campania electorală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Votarea"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Stabilirea rezultatului alegerilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Contravenții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

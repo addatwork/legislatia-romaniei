@@ -1,0 +1,9 @@
+---
+articol: 73
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 73
+
+La data intrării în vigoare a prezentei legi Legea nr. 69/1992 pentru alegerea Președintelui României, publicată în Monitorul Oficial al României, Partea I, nr. 164 din 16 iulie 1992, cu modificările și completările ulterioare, se abrogă.

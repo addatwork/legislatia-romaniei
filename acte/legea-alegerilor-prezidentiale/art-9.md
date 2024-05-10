@@ -1,0 +1,33 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 9
+
+(1) Listele electorale suplimentare se întocmesc pe durata votării de către președintele biroului electoral al secției de votare și/sau de către membrii biroului electoral al secției de votare desemnați de către acesta, pentru a consemna prezența la vot a următoarelor categorii de alegători:
+
+a) alegătorii care se prezintă la vot și fac dovada că au domiciliul pe raza secției de votare respective, însă au fost omiși din lista electorală permanentă a secției de votare respective;
+
+b) membrii biroului electoral al secției de votare, persoanele însărcinate cu menținerea ordinii și operatorii de calculator, dacă aceștia nu sunt înscriși în lista electorală permanentă a secției de votare respective;
+
+c) alegătorii care își au domiciliul în altă localitate;
+
+d) alegătorii cu mobilitate redusă care nu sunt înscriși în lista electorală permanentă a secției de votare respective;
+
+e) alegătorii care votează în străinătate la altă secție de votare decât cea unde au fost arondați;
+
+f) alegătorii care votează în străinătate fără a fi formulat o cerere conform art. 8 alin. (1).
+
+(2) Listele electorale suplimentare cuprind rubrici pentru numele, codul numeric personal, domiciliul, seria și numărul actului de identitate, numărul secției de votare și semnătura alegătorului.
+
+(3) Modelul listei electorale suplimentare este stabilit prin hotărâre a Autorității Electorale Permanente.
+
+(4) Întâmpinările formulate cu privire la înscrierea alegătorilor în listele electorale suplimentare se soluționează pe loc de către biroul electoral al secției de votare, prin decizie.
+
+(5) Alegătorii care își exercită dreptul de vot prin intermediul urnei speciale sunt înscriși într-un extras din listele electorale.
+
+(6) Listele electorale suplimentare din străinătate sunt generate în format electronic, în mod automat, pe baza datelor înregistrate în Sistemul informatic de monitorizare a prezenței la vot și de prevenire a votului ilegal.
+
+(7) În situația disfuncționalității Sistemului informatic de monitorizare a prezenței la vot și de prevenire a votului ilegal, listele electorale suplimentare din străinătate se întocmesc pe suport hârtie și cuprind rubrici pentru numele și prenumele, codul numeric personal și semnătura alegătorului.

@@ -1,0 +1,15 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 29
+
+(1) Biroul Electoral Central verifică îndeplinirea condițiilor de fond și de formă prevăzute de prezenta lege pentru candidaturi, înregistrează candidaturile care îndeplinesc aceste condiții și respinge înregistrarea candidaturilor care nu îndeplinesc condițiile legale.
+
+(2) Înregistrarea și respingerea înregistrării candidaturilor de către Biroul Electoral Central se fac prin decizie, în termen de cel mult 48 de ore de la depunerea acestora.
+
+(3) Biroul Electoral Central întocmește procese-verbale din care rezultă data și ora afișării deciziilor de înregistrare sau, după caz, de respingere a înregistrării candidaturilor.
+
+(4) Candidații pot renunța la candidaturi până la data rămânerii definitive a candidaturilor. În acest scop, aceștia declară în scris pe propria răspundere că renunță la candidatură. Declarația se depune la Biroul Electoral Central.

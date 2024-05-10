@@ -1,0 +1,61 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 24
+
+(1) În ziua premergătoare zilei votării, birourile electorale ale secțiilor de votare din țară primesc, pe bază de proces-verbal, următoarele:
+
+a) un exemplar al listei electorale permanente;
+
+b) buletinele de vot;
+
+c) ștampila de control;
+
+d) ștampilele cu mențiunea „VOTAT”;
+
+e) formularele pentru încheierea proceselor-verbale pentru consemnarea rezultatelor votării;
+
+f) formularele listei electorale suplimentare și ale extrasului din listele electorale;
+
+g) formularele necesare pentru consemnarea situațiilor semnalate de Sistemul informatic pentru monitorizarea prezenței la vot și prevenirea votului ilegal;
+
+h) alte materiale stabilite prin hotărâre a Autorității Electorale Permanente;
+
+i) un buletin de vot anulat de către președintele biroului electoral județean, al sectorului municipiului București sau al biroului electoral pentru secțiile de votare din străinătate, după caz, pe care îl vor afișa la sediul secției de votare.
+
+(2) Predarea materialelor prevăzute la alin. (1) se asigură de către primari.
+
+(3) În ziua premergătoare primei zile a votării, birourile electorale ale secțiilor de votare din străinătate primesc materialele prevăzute la alin. (1), cu excepția celor de la lit. a) și f), prin intermediul Ministerului Afacerilor Externe.
+
+(4) Birourile electorale ale secțiilor de votare îndeplinesc următoarele atribuții:
+
+a) asigură buna organizare a votării;
+
+b) verifică, prin mijloace electronice, îndeplinirea condițiilor prevăzute de lege pentru exercitarea dreptului de vot conform metodologiei stabilite prin hotărâre a Autorității Electorale Permanente;
+
+c) numără voturile și consemnează rezultatele votării în procesele-verbale prevăzute la art. 49 alin. (1); pot decide renumărarea voturilor, la solicitarea oricărui membru, înainte de consemnarea rezultatului numărătorii în procesul-verbal prevăzut la art. 49 alin. (1);
+
+d) verifică, prin mijloace electronice, corelațiile din procesele-verbale de consemnare a rezultatelor votării, conform metodologiei stabilite prin hotărâre a Autorității Electorale Permanente;
+
+e) rezolvă întâmpinările referitoare la propria lor activitate;
+
+f) îndeplinesc orice alte atribuții stabilite potrivit prezentei legi.
+
+(5) Președintele biroului electoral al secției de votare ia toate măsurile de ordine în localul de vot și în jurul acestuia.
+
+(6) Membrii birourilor electorale ale secțiilor de votare efectuează sub coordonarea președintelui biroului electoral al secției de votare operațiunile necesare pentru exercitarea dreptului de vot de către alegătorii care se prezintă la urne, precum și pentru consemnarea și centralizarea rezultatelor votării.
+
+(7) Birourile electorale ale secțiilor de votare predau, pe bază de proces-verbal, birourilor electorale județene sau, după caz, birourilor electorale ale sectoarelor municipiului București procesele-verbale cuprinzând rezultatele votării, buletinele de vot nule și cele contestate, împreună cu întâmpinările, contestațiile și materialele la care acestea se referă, precum și dosarele cuprinzând listele electorale utilizate în cadrul secției de votare, îndosariate pe tipuri de liste; birourile electorale ale secțiilor de votare din străinătate predau procesele-verbale cuprinzând rezultatele votării, buletinele de vot nule și cele contestate, împreună cu întâmpinările, contestațiile și materialele la care acestea se referă, Ministerului Afacerilor Externe.
+
+(8) Birourile electorale ale secțiilor de votare predau separat, pe bază de proces-verbal, birourilor electorale județene sau, după caz, birourilor electorale ale sectoarelor municipiului București buletinele de vot întrebuințate și necontestate, buletinele de vot anulate, ștampilele și celelalte materiale utilizate în desfășurarea votării. Birourile electorale ale secțiilor de votare din străinătate predau aceste materiale reprezentanțelor diplomatice, care, în termen de 3 luni de la publicarea rezultatului alegerilor în Monitorul Oficial al României, Partea I, le predau în vederea topirii de către operatorii economici specializați.
+
+(9) Birourile electorale ale secțiilor de votare îndeplinesc orice alte atribuții care le revin potrivit legii.
+
+(10) Prefecții iau măsurile necesare pentru a asigura transportul materialelor prevăzute la alin. (1) până în interiorul localului de vot, precum și transportul materialelor prevăzute la alin. (7) și (8) din interiorul localului de vot până în sediul biroului electoral județean sau al biroului electoral al sectorului municipiului București, după caz.
+
+(11) În cazul secțiilor de votare din străinătate, după primire, materialele prevăzute la alin. (3) se sigilează de către președinții birourilor electorale ale secțiilor de votare și se păstrează, până la transportul lor în localurile de vot, într-un singur spațiu pus la dispoziție de șeful reprezentanței diplomatice din statul respectiv.
+
+(12) Birourile electorale județene și birourile electorale ale sectoarelor municipiului București au obligația de a stabili, cu consultarea prefecților, calendarul operațiunilor prevăzute la alin. (1), (7) și (8), astfel încât să asigure realizarea optimă a acestora. În cazul secțiilor de votare din străinătate, calendarul operațiunilor prevăzute la alin. (1), (7) și (8) este stabilit de biroul electoral pentru secțiile de votare din străinătate cu consultarea Ministerului Afacerilor Externe.
