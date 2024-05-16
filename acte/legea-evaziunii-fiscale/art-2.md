@@ -12,7 +12,7 @@ a) buget general consolidat - ansamblul tuturor bugetelor publice, componente al
 
 b) contribuabil - orice persoana fizica ori juridică sau orice alta entitate fără personalitate juridică care datorează impozite, taxe, contribuții și alte sume bugetului general consolidat;
 
-c) documente legale - documentele prevăzute de Codul fiscal, Codul de procedura fiscală, Codul vamal, Legea contabilității nr. 82/1991, republicată, și de reglementările elaborate pentru punerea în aplicare a acestora;
+c) documente legale - documentele emise pe suport hârtie sau electronic prevăzute de Codul fiscal, Codul de procedură fiscală, Codul vamal, Legea contabilității nr. 82/1991, republicată, cu modificările și completările ulterioare, și de reglementările elaborate pentru punerea în aplicare a acestora, precum și factura electronică emisă, transmisă și primită, potrivit legii, utilizând sistemul național privind factura electronică RO e-Factura;
 
 d) formulare tipizate cu regim special utilizate în domeniul fiscal - documente legale ale căror tipărire, înseriere și numerotare se realizează în condițiile actelor normative în vigoare;
 
