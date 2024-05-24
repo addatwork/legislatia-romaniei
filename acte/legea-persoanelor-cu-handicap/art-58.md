@@ -16,7 +16,7 @@ cale: ["Capitolul III", "Secțiunea a 5-a"]
 
 a) indemnizație lunară, indiferent de venituri:
 
-(i) 70% din indicatorul social de referință, prevăzut de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, pentru adultul cu handicap grav;
+(i) 80% din indicatorul social de referință, prevăzut de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, pentru adultul cu handicap grav;
 
 (ii) 53% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, pentru adultul cu handicap accentuat;
 
@@ -30,7 +30,7 @@ b) buget personal complementar lunar, indiferent de venituri:
 
 (5) Părintele, tutorele sau persoana care se ocupă de creșterea și îngrijirea copilului cu handicap în baza unei măsuri de protecție specială, stabilită în condițiile legii, beneficiază de prestații sociale, pe perioada în care îl are în îngrijire, supraveghere și întreținere, astfel:
 
-a) 60% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap grav;
+a) 70% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap grav;
 
 b) 35% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap accentuat;
 
