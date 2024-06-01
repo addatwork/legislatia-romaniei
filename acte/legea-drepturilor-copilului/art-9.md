@@ -10,6 +10,8 @@ cale: ["Capitolul II", "Secțiunea 1"]
 
 (2) Copilul este înregistrat imediat după naștere și are de la această dată dreptul la un nume, dreptul de a dobândi o cetățenie și, dacă este posibil, de a-și cunoaște părinții și de a fi îngrijit, crescut și educat de aceștia.
 
+(2^1) Mamele minore, care au împlinit vârsta de 16 ani, au dreptul să decidă cu privire la copilul lor, putând să semneze documente cu caracter medical și/sau administrativ care au legătură cu îngrijirea, creșterea și dezvoltarea copilului.
+
 (3) Părinții aleg numele și prenumele copilului, în condițiile legii.
 
 (4) Copilul are dreptul de a-și păstra cetățenia, numele și relațiile de familie, în condițiile prevăzute de lege, fără nicio ingerință.

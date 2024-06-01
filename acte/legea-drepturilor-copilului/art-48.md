@@ -12,4 +12,6 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 (3) Părinții au obligația să solicite autorităților competente acordarea alocațiilor, indemnizațiilor, prestațiilor în bani sau în natură și a altor facilități prevăzute de lege pentru copii sau pentru familiile cu copii.
 
+(3^1) În cazul mamelor minore care au împlinit vârsta de 16 ani, indemnizația pentru creșterea și îngrijirea copilului, alocația de stat pentru copil, atât a mamelor, cât și a copilului/copiilor lor, precum și orice alte drepturi legale financiare de care beneficiază copilul/copiii acestora se acordă mamelor, la solicitarea acestora.
+
 (4) Autoritățile administrației publice locale au obligația de a informa părinții și copiii în legătură cu drepturile pe care le au, precum și asupra modalității de acordare a drepturilor de asistență socială și de asigurări sociale.
