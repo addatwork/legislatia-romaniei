@@ -14,3 +14,4 @@ cale: ["Titlul VIII"]
 | 3 | Produse destinate inhalării fără ardere, care conțin înlocuitori de tutun, cu sau fără nicotină | kg | 1.094,93 | 1.146,62 | 1.198,28 |
 | 4 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este cuprins între 5 g-8 g/100 ml | hl | 40 | 40 | 40 |
 | 5 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este peste 8 g/100 ml | hl | 60 | 60 | 60 |
+| 6 | Produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală | kg | 115 | 120,5 | 126 |
