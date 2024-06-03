@@ -18,6 +18,8 @@ d) în raport de persoana infractorului, de conduita avută anterior săvârșir
 
 (2) Nu se poate dispune amânarea aplicării pedepsei dacă pedeapsa prevăzută de lege pentru infracțiunea săvârșită este de 7 ani sau mai mare sau dacă infractorul s-a sustras de la urmărire penală ori judecată sau a încercat zădărnicirea aflării adevărului ori a identificării și tragerii la răspundere penală a autorului sau a participanților.
 
+(2^1) Nu se poate dispune amânarea pedepsei în cazul infracțiunilor prevăzute la art. 335 și 336.
+
 (3) Amânarea aplicării pedepsei închisorii atrage și amânarea aplicării amenzii care însoțește pedeapsa închisorii în condițiile art. 62.
 
 (4) Sunt obligatorii prezentarea motivelor care au determinat amânarea aplicării pedepsei și atenționarea infractorului asupra conduitei sale viitoare și a consecințelor la care se expune dacă va mai comite infracțiuni sau nu va respecta măsurile de supraveghere ori nu va executa obligațiile ce îi revin pe durata termenului de supraveghere.

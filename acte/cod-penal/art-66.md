@@ -6,7 +6,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul III", "Secțiunea a 2-a"]
 
 # Articolul 66 - Conținutul pedepsei complementare a interzicerii exercitării unor drepturi
 
-(1) Pedeapsa complementară a interzicerii exercitării unor drepturi constă în interzicerea exercitării, pe o perioadă de la unu la 5 ani, a unuia sau mai multora dintre următoarele drepturi:
+(1) Pedeapsa complementară a interzicerii exercitării unor drepturi constă în interzicerea exercitării unuia sau a mai multora dintre următoarele drepturi:
 
 a) dreptul de a fi ales în autoritățile publice sau în orice alte funcții publice;
 
@@ -37,6 +37,12 @@ m) dreptul de a se afla în anumite locuri sau la anumite manifestări sportive,
 n) dreptul de a comunica cu victima sau cu membri de familie ai acesteia, cu persoanele cu care a comis infracțiunea sau cu alte persoane, stabilite de instanță, ori de a se apropia de acestea;
 
 o) dreptul de a se apropia de locuința, locul de muncă, școala sau alte locuri unde victima desfășoară activități sociale, în condițiile stabilite de instanța de judecată.
+
+(1^1) Interzicerea exercitării drepturilor prevăzute la alin. (1) se dispune de către instanță după cum urmează:
+
+a) pe o perioadă de la 1 la 5 ani, în cazul interzicerii exercitării drepturilor prevăzute la lit. a)-h) și j)-o);
+
+b) pe o perioadă de la 1 la 10 ani, în cazul interzicerii exercitării dreptului prevăzut la lit. i).
 
 (2) Când legea prevede interzicerea exercitării dreptului de a ocupa o funcție publică, instanța dispune interzicerea exercitării drepturilor prevăzute în alin. (1) lit. a) și lit. b).
 
