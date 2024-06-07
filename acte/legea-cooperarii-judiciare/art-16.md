@@ -27,3 +27,9 @@ f) alte cheltuieli considerate drept extraordinare de statul solicitat în func�
 (4) Cheltuielile care revin statului român se suportă de la bugetul de stat și sunt cuprinse, după caz, în bugetul Ministerului Justiției, Ministerului Public și Ministerului Afacerilor Interne.
 
 (5) Cheltuielile ocazionate de acordarea asistenței juridice de către un avocat în situațiile reglementate de art. 91 alin. (3), art. 106 alin. (3) și (4) sunt suportate de către persoana solicitată.
+
+(6) Cheltuielile care revin statului român, în cazul în care persoana solicitată, persoana extrădată sau persoana extrădabilă, după caz, s-a sustras de la urmărirea penală sau de la judecată, vor fi avute în vedere la stabilirea cheltuielilor judiciare, de către instanța de executare, conform prevederilor Codului de procedură penală.
+
+(7) Pentru recuperarea cheltuielilor ocazionate de aducerea în țară a persoanei solicitate, a persoanei extrădate sau extrădabile, după caz, care s-a sustras de la executarea pedepsei, autoritățile române au drept de regres, la instanța civilă competentă. Această cauză se judecă cu celeritate și este scutită de taxă de timbru.
+
+(8) Categoriile cheltuielilor prevăzute la alin. (7) se stabilesc prin hotărâre a Guvernului, la propunerea Ministerului Justiției și a Ministerului Afacerilor Interne.
