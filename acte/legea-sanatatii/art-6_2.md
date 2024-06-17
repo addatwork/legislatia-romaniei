@@ -1,0 +1,9 @@
+---
+articol: 6^2
+titlu: ""
+cale: ["Titlul I", "Capitolul I"]
+---
+
+# Articolul 6^2
+
+Prin excepție de la prevederile art. 6^1, Registrul unic de evidență al unităților sanitare, precum și condițiile de organizare și funcționare ale acestuia se aprobă prin ordin al ministrului sănătății.
