@@ -18,7 +18,7 @@ d) nerespectarea de către utilizatori a obligației prevăzute la art. 4 alin. 
 
 e) neîndeplinirea obligației operatorilor economici de a se dota cu aparate de marcat electronice fiscale, achiziționate numai de la distribuitori autorizați sau unități acreditate pentru comercializare, conform prevederilor prezentei ordonanțe de urgență;
 
-f) emiterea bonului fiscal conținând date eronate, altele decât cele prevăzute la lit. c), sau fără ca acesta să conțină toate datele prevăzute la art. 4 alin. (1) sau alin. (2), după caz;
+f) emiterea bonului fiscal conținând date eronate, altele decât cele prevăzute la lit. c), sau fără ca acesta să conțină toate datele prevăzute la art. 4 alin. (1), (2) și (2^1);
 
 g) neînmânarea bonului fiscal clientului de către operatorul aparatului de marcat electronic fiscal și/sau neeliberarea facturii la solicitarea clientului;
 
