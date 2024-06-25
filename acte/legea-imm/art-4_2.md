@@ -16,6 +16,6 @@ a) societăți publice de investiții, societăți de capital de risc, persoane 
 
 b) universități sau centre de cercetare fără scop lucrativ;
 
-c) investitori instituționali, inclusiv fonduri de dezvoltare regională;
+c) investitori instituționali, inclusiv fonduri de dezvoltare regională și categoriile de clienți profesionali prevăzute la art. 2 alin. (1) lit. a) din anexa nr. 2 la Legea nr. 126/2018 privind piețele de instrumente financiare, cu modificările și completările ulterioare.
 
 d) autorități ale administrației publice locale, respectiv consilii locale ale unităților administrativ-teritoriale cu un buget anual mai mic de echivalentul în lei a 10 milioane euro și cu o populație mai mică de 5.000 de locuitori.
