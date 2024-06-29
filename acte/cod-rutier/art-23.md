@@ -18,9 +18,9 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (3^3) Evaluarea psihologică se efectuează în condițiile stabilite prin ordin al ministrului transporturilor în condițiile legii, care se publică în Monitorul Oficial al României, Partea I.
 
-(3^4) Evaluarea psihologică se realizează în laboratoare de specialitate autorizate din cadrul instituțiilor abilitate.
+(3^4) Prin unitate psihologică se înțelege oricare dintre formele de exercitare a profesiei de psiholog cu drept de liberă practică prevăzute de Legea nr. 213/2004 privind exercitarea profesiei de psiholog cu drept de liberă practică, înființarea, organizarea și funcționarea Colegiului Psihologilor din România, cu modificările și completările ulterioare, precum și laboratoarele psihologice organizate ca societăți în baza Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare.
 
-(3^5) Lista laboratoarelor de specialitate autorizate se stabilește și se actualizează prin ordin al ministrului transporturilor care se publică în Monitorul Oficial al României, Partea I.
+(3^5) Lista unităților psihologice autorizate se stabilește și se actualizează prin ordin al ministrului transporturilor și infrastructurii, care se publică în Monitorul Oficial al României, Partea I. Lista se publică și pe pagina de internet a Ministerului Transporturilor și Infrastructurii.
 
 (4) Persoanele care solicită participarea la examen pentru proba teoretică în vederea obținerii permisului de conducere sau a unor noi categorii ori subcategorii ale acestuia trebuie să îndeplinească, potrivit legii, condițiile de vârstă și să facă dovada pregătirii teoretice prin cursuri organizate de unități autorizate, potrivit legii.
 

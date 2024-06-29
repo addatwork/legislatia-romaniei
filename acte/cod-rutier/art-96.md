@@ -16,7 +16,7 @@ b) suspendarea exercitării dreptului de a conduce, pe timp limitat;
 
 c) confiscarea bunurilor destinate săvârșirii contravențiilor prevăzute în prezenta ordonanță de urgență ori folosite în acest scop;
 
-d) imobilizarea vehiculului;
+d) abrogată;
 
 e) radierea din oficiu a înmatriculării sau înregistrării vehiculului, în cazurile prevăzute la art. 17 alin. (4);
 
@@ -24,7 +24,7 @@ f) abrogată;
 
 (3) Pentru încălcarea unor norme la regimul circulației, pe lângă sancțiunea principală sau, după caz, una dintre sancțiunile contravenționale complementare prevăzute la alin. (2) lit. c), d) și f), în cazurile prevăzute la art. 108 alin. (1) se aplică și un număr de 2, 3, 4 sau 6 puncte de penalizare.
 
-(4) În cazul cumulului de 15 puncte de penalizare suspendarea exercitării dreptului de a conduce se dispune de către șeful poliției rutiere din județul sau municipiul București care îl are în evidență pe titularul permisului de conducere.
+(4) Abrogat.
 
 (5) Confiscarea se dispune de către poliția rutieră prin procesul-verbal de constatare a contravenției, odată cu aplicarea sancțiunii amenzii.
 
@@ -38,8 +38,8 @@ c) plăcuțele cu numărul de înmatriculare sau de înregistrare care nu coresp
 
 d) vehiculele cu tracțiune animală, când circulă pe drumurile publice pe care le este interzis accesul ori pe alte trasee decât cele stabilite de autoritățile publice locale.
 
-(7) Imobilizarea unui vehicul constă în scoaterea acestuia în afara părții carosabile, pe acostament sau cât mai aproape de marginea drumului, și punerea lui în imposibilitate de mișcare prin folosirea unor dispozitive tehnice sau a altor mijloace de blocare.
+(7) Abrogat.
 
-(8) Imobilizarea unui vehicul se dispune de către polițistul rutier, ca urmare a săvârșirii de către conducătorul acestuia a uneia dintre faptele prevăzute la art. 117 alin. (1).
+(8) Abrogat.
 
 > Alin. (6) lit. d) nu mai produce efecte din 17 septembrie 2007: declarat neconstituțional prin Decizia Curții Constituționale nr. 661/2007 (Monitorul Oficial nr. 525 din 2 august 2007).

@@ -8,6 +8,8 @@ cale: ["Capitolul VII"]
 
 (1) Încălcarea dispozițiilor prezentei ordonanțe de urgență, altele decât cele care întrunesc elementele constitutive ale unei infracțiuni, constituie contravenție și se sancționează cu avertisment ori cu amendă ca sancțiune principală și, după caz, cu una dintre sancțiunile contravenționale complementare prevăzute la art. 96 alin. (2).
 
+(1^1) Prin derogare de la prevederile art. 7 alin. (3) din Ordonanța Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, pentru contravențiile prevăzute la art. 100 alin. (3), art. 101 alin. (3), art. 102 alin. (3) și (4) și art. 105 nu se aplică sancțiunea avertismentului.
+
 (2) Avertismentul constă în atenționarea verbală sau scrisă a contravenientului, însoțită de recomandarea de a respecta dispozițiile legale.
 
 (3) Abrogat.

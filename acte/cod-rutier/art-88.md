@@ -18,16 +18,20 @@ c) în interiorul unităților medico-legale.
 
 (1^2) Recoltarea mostrelor biologice se face cu respectarea normelor stabilite potrivit art. 125 lit. c).
 
-(1^3) Transportul mostrelor biologice, recoltate în condițiile alin. (1^1), la unitatea medico-legală în vederea realizării analizei toxicologice, va fi efectuat de către polițistul rutier.
+(1^3) În vederea realizării analizei toxicologice, transportul mostrelor biologice recoltate în condițiile alin. (1^1) se efectuează de către polițistul rutier.
 
-(2) Stabilirea concentrației de alcool sau a prezenței în organism de substanțe psihoactive se face în instituțiile medico-legale autorizate, în conformitate cu normele metodologice elaborate de Ministerul Sănătății.
+(2) Stabilirea concentrației de alcool se face în instituțiile medico-legale autorizate, în conformitate cu normele metodologice elaborate de Ministerul Sănătății.
+
+(2^1) Stabilirea prezenței în organism de substanțe psihoactive se face în instituțiile medico-legale prevăzute la alin. (2), în laboratoarele de specialitate din cadrul Inspectoratului General al Poliției Române acreditate în acest sens sau în unitățile sanitare publice acreditate pentru astfel de determinări și autorizate în conformitate cu normele metodologice elaborate de Ministerul Sănătății.
 
 (3) Stabilirea prezenței alcoolului în aerul expirat sau testarea preliminară a prezenței în organism a unor substanțe psihoactive se face de către poliția rutieră, cu ajutorul unor mijloace tehnice certificate.
 
 (4) Stabilirea concentrației de alcool în aerul expirat se face de către poliția rutieră, cu ajutorul unui mijloc tehnic omologat și verificat metrologic.
 
-(5) Persoana care conduce pe drumurile publice un vehicul pentru care legea prevede obligativitatea deținerii permisului de conducere, testată de polițistul rutier cu un mijloc tehnic omologat și verificat metrologic și depistată ca având o concentrație de până la 0,40 mg/l alcool pur în aerul expirat, îi poate solicita acestuia să i se recolteze mostre biologice în cadrul unităților sau instituțiilor medicale prevăzute la alin. (1), în vederea stabilirii îmbibației de alcool în sânge.
+(5) Persoana care conduce pe drumurile publice un vehicul pentru care legea prevede obligativitatea deținerii permisului de conducere, testată de polițistul rutier cu un mijloc tehnic omologat și verificat metrologic și depistată ca având o concentrație cuprinsă între 0,11-0,40 mg/l alcool pur în aerul expirat inclusiv, îi poate solicita acestuia să i se recolteze mostre biologice în cadrul unităților sau instituțiilor medicale prevăzute la alin. (1), în vederea stabilirii îmbibației de alcool în sânge.
 
-(6) Persoana care conduce pe drumurile publice un vehicul pentru care legea prevede obligativitatea deținerii permisului de conducere, testată cu un mijloc tehnic omologat și verificat metrologic și depistată ca având o concentrație de peste 0,40 mg/l alcool pur în aerul expirat, este obligată să se supună recoltării mostrelor biologice, în vederea stabilirii îmbibației de alcool în sânge.
+(5^1) În cazul în care concentrația alcoolică este de până la 0,10 mg/l alcool pur în aerul expirat inclusiv, persoana prevăzută la alin. (5) îi poate solicita polițistului rutier să îi efectueze o a doua testare după 15 minute, dar nu mai mult de 20 de minute de la primul test. În această situație, prezintă valoare juridică rezultatul celei mai mici concentrații de alcool pur în aerul expirat.
 
-(7) Conducătorilor de vehicule pentru care legea prevede obligativitatea deținerii permisului de conducere, testați în trafic cu un mijloc certificat care indică prezența în organism a unor substanțe psihoactive, li se recoltează obligatoriu mostre biologice.
+(6) Abrogat.
+
+(7) Abrogat.

@@ -22,7 +22,7 @@ a) 5 ani pentru permisele de conducere eliberate pentru vehiculele din categorii
 
 b) 10 ani pentru permisele de conducere eliberate pentru vehiculele din categoriile AM, A1, A2, A, B, B1, BE și Tr1.
 
-(5^1) În cazul pierderii, furtului sau al deteriorării permiselor de conducere ori al schimbării numelui titularului, autoritățile competente eliberează, după caz, un duplicat a cărui valabilitate nu poate depăși valabilitatea administrativă a documentului înlocuit sau alt permis de conducere.
+(5^1) În cazul pierderii, furtului sau al deteriorării permisului de conducere ori al modificării oricăror date înscrise în acesta, autoritățile competente eliberează, după caz, un duplicat a cărui valabilitate nu poate depăși valabilitatea administrativă a documentului înlocuit sau alt permis de conducere.
 
 (5^2) Eliberarea unui nou permis de conducere cu o nouă valabilitate administrativă se realizează numai după efectuarea examinării medicale prevăzute la art. 22.
 
@@ -30,7 +30,7 @@ b) 10 ani pentru permisele de conducere eliberate pentru vehiculele din categori
 
 (5^4) La cererea titularului permisului de conducere, autoritatea competentă eliberează, pentru situațiile prevăzute la alin. (5^1) și (5^2), o dovadă înlocuitoare a acestuia, valabilă până la emiterea permisului de conducere, dar nu mai mult de 30 de zile.
 
-(6) Persoana care nu deține permis de conducere și a fost condamnată, prin hotărâre judecătorească rămasă definitivă, pentru oricare dintre infracțiunile prevăzute la art. 334, art. 335 alin. (1), art. 336, art. 337, art. 338 alin. (1) și art. 339 alin. (2)-(4) din Codul penal sau pentru o infracțiune care a avut ca rezultat uciderea sau vătămarea corporală a unei persoane, săvârșită ca urmare a nerespectării regulilor de circulație, precum și persoana al cărei permis de conducere a fost anulat în condițiile art. 114 alin. (1) lit. a)-d) sau ale art. 115 alin. (1) au dreptul de a se prezenta la examen pentru obținerea permisului de conducere, respectiv pentru obținerea unui nou permis de conducere, după caz, dacă a intervenit una dintre situațiile următoare:
+(6) Persoana care nu deține permis de conducere și a fost condamnată, prin hotărâre judecătorească rămasă definitivă, pentru oricare dintre infracțiunile prevăzute la art. 334, art. 335 alin. (1), art. 336, 336^1, 337, art. 338 alin. (1) și art. 339 alin. (2)-(4) din Legea nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare, sau pentru o infracțiune care a avut ca rezultat uciderea sau vătămarea corporală a unei persoane, săvârșită ca urmare a nerespectării regulilor de circulație, precum și persoana al cărei permis de conducere a fost anulat în condițiile art. 114 alin. (1) lit. a)-d) sau ale art. 115 alin. (1) au dreptul de a se prezenta la examen pentru obținerea permisului de conducere, respectiv pentru obținerea unui nou permis de conducere, după caz, dacă a intervenit una dintre situațiile următoare:
 
 a) au trecut 6 luni de la data executării pedepsei amenzii sau a pedepsei în regim de privare de libertate;
 
@@ -60,6 +60,6 @@ d) datele de identificare a permisului de conducere.
 
 e) codurile naționale valabile doar pentru conducere pe teritoriul României.
 
-(8) Permisele de conducere românești care au fost preschimbate cu documente similare în alte state își pierd valabilitatea. Notificările de preschimbare transmise de statele emitente se înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate de către Direcția Regim Permise de Conducere și Înmatriculare a Vehiculelor sau de către serviciile publice comunitare regim permise de conducere și înmatriculare a vehiculelor.
+(8) Permisele de conducere românești care au fost preschimbate cu documente similare în statele prevăzute la art. 83 alin. (1) își pierd valabilitatea. Notificările de preschimbare transmise de statele emitente se înscriu în Registrul național de evidență a permiselor de conducere și a vehiculelor înmatriculate de către Direcția Generală Permise de Conducere și Înmatriculări sau de către serviciile publice comunitare regim permise de conducere și înmatriculare a vehiculelor.
 
 (9) Datele prevăzute la alin. (7) se șterg după 10 ani de la data încetării valabilității permisului de conducere.
