@@ -106,7 +106,7 @@ cale: []
 
 50. Programele de studii concretizează oferta educațională a unei instituții de învățământ superior/organizații furnizoare de educație.
 
-51. Programele de studii în domeniile învățării științelor exacte, ingineriei și matematicii (STIM) sunt programe de studii din ramurile de știință: matematică, fizică, chimie și inginerie chimică, biologie, biochimie și științe inginerești.
+51. Programele de studii în domeniile învățării științelor exacte, ingineriei și matematicii, denumite STIM, sunt programe de studii din ramurile de știință: matematică, fizică, chimie și inginerie chimică, informatică, arhitectură și urbanism, știința mediului, biologie, biochimie și științe inginerești.
 
 52. Programele de studii integrate sunt programe de învățământ superior elaborate în comun, puse în aplicare și recunoscute pe deplin de două sau mai multe instituții de învățământ superior din Spațiul european al învățământului superior. Programele comune pot fi puse în aplicare la orice nivel din învățământul superior, și anume, licență, masterat sau doctorat, sau chiar pentru un ciclu scurt. Programele comune pot fi naționale, atunci când toate instituțiile de învățământ superior implicate sunt din aceeași țară, sau transnaționale/ internaționale, atunci când cel puțin două țări diferite sunt reprezentate în rândul instituțiilor de învățământ superior implicate.
 

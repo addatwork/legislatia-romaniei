@@ -20,6 +20,8 @@ c) pentru învățământul postliceal, colegii terțiare nonuniversitare, făr�
 
 (4) Unitățile de învățământ preuniversitar înființate în structura instituțiilor de învățământ superior de stat sunt componente organizatorice, fără personalitate juridică, care se includ, de drept, în rețeaua școlară de la nivelul învățământului preuniversitar, pe baza deciziei rectorului și a ordinului ministrului educației de autorizare de funcționare provizorie/acreditare, comunicate autorităților administrației publice locale și direcției județene de învățământ preuniversitar ori a municipiului București.
 
+(4^1) Prin contractul complementar de finanțare se alocă din bugetul Ministerului Educației fondurile aferente pentru plata finanțării de bază, pe baza costurilor standard stabilite de Consiliul Național pentru Finanțarea Învățământului Preuniversitar, și a burselor pentru elevii înmatriculați în unitățile de învățământ preuniversitar din structura și/sau subordinea instituțiilor de învățământ superior de stat, în condițiile legii.
+
 (5) Instituțiile de învățământ superior care înființează componente organizatorice, de tipul unităților de învățământ preuniversitar, au următoarele drepturi:
 
 a) de a participa la asigurarea finanțării cheltuielilor aferente procesului de organizare, funcționare și de învățământ;
