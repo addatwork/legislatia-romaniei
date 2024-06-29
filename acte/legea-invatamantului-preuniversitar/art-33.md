@@ -24,17 +24,17 @@ c) filiera tehnologică, cu profilurile tehnic, servicii, resurse naturale și p
 
 (6) Filiera tehnologică și filiera vocațională au o orientare practică și activitățile de predare/învățare/evaluare se pot derula, parțial, la potențiali angajatori sau instituții relevante cu care unitățile de învățământ au încheiate contracte de pregătire practică. În cadrul acestor filiere se organizează programe menite să dezvolte competențele necesare integrării profesionale ulterioare.
 
-(7) Transferul între filierele, profilurile și specializările din învățământul liceal se face începând cu anul școlar următor, în baza unor evaluări, în funcție de numărul de locuri existente, înainte de atingerea capacității maxime de școlarizare, în conformitate cu prevederile metodologiei aprobate prin ordin al ministrului educației.
+(7) Transferul între filierele, profilurile și specializările din învățământul liceal se face, de regulă, începând cu anul școlar următor, în baza unor evaluări, în funcție de numărul de locuri existente, înainte de atingerea capacității maxime de școlarizare, în conformitate cu prevederile metodologiei aprobate prin ordin al ministrului educației, care se publică în Monitorul Oficial al României, Partea I.
 
 (8) Prin excepție de la prevederile alin. (7), unitățile de învățământ liceal militar pot efectua transferuri la clasa a IX-a, în primele 30 de zile de la începerea anului școlar, în condițiile prevăzute prin reglementări emise de Ministerul Apărării Naționale.
 
-(9) Finalizarea a cel puțin 3 ani în filiera tehnologică sau a 4 ani în cea vocațională sau teoretică sau în învățământul tehnologic special conferă elevului o calificare de nivel 3, conform Cadrului național al calificărilor, și acces direct pe piața muncii, în baza unor probe profesionale specifice sau a unui examen de certificare a calificării profesionale.
+(9) Finalizarea a cel puțin 3 ani în filiera tehnologică sau în cea vocațională sau a 4 ani în învățământul tehnologic special conferă elevului o calificare de nivel 3, conform Cadrului național al calificărilor, și acces direct pe piața muncii, în baza unor probe profesionale specifice sau a unui examen de certificare a calificării profesionale.
 
 (10) Elevii din filiera tehnologică pot continua studiile în cadrul aceluiași liceu, în vederea participării la examenul de bacalaureat. Promovarea examenului de bacalaureat le conferă o calificare de nivel 4, conform Cadrului național al calificărilor.
 
 (11) Ministerul Educației este abilitat să evalueze periodic și să stabilească prin planurile-cadru de învățământ, în funcție de dinamica socială, economică și educațională, specializări diferite în cadrul profilurilor prevăzute la alin. (2).
 
-(12) Durata studiilor în învățământul liceal este de 4 ani, în conformitate cu planurile-cadru aprobate prin ordin al ministrului educației. Pentru formele de învățământ liceal cu frecvență seral și cu frecvență redusă, durata studiilor se prelungește cu un an. Organizarea și funcționarea învățământului liceal cu frecvență seral și cu frecvență redusă sunt reglementate prin metodologii specifice, aprobate prin ordin al ministrului educației.
+(12) Durata studiilor în învățământul liceal cu frecvență zi este, de regulă, de 4 ani, în conformitate cu prevederile art. 15 alin. (1) lit. d) și cu planurile-cadru aprobate prin ordin al ministrului educației. Pentru formele de învățământ liceal cu frecvență seral și cu frecvență redusă, durata studiilor se prelungește cu un an. Organizarea și funcționarea învățământului liceal cu frecvență seral și cu frecvență redusă sunt reglementate prin metodologii specifice, aprobate prin ordin al ministrului educației, care se publică în Monitorul Oficial al României, Partea I.
 
 (13) Absolvenții nivelurilor 3 și 4 de calificare dobândesc certificat de calificare și suplimentul descriptiv al certificatului în format Europass.
 

@@ -32,6 +32,8 @@ c) elevilor care sunt cazați la internat sau în gazdă în localitatea unde st
 
 (8) În cazul în care elevii nu sunt școlarizați în satul, comuna, orașul sau municipiul de domiciliu și nu beneficiază de existența serviciilor de transport public, aceștia beneficiază, pe durata cursurilor școlare, de o sumă forfetară lunară al cărei cuantum se stabilește anual, cu avizul conform al ANRSC, prin hotărâre a consiliului județean, în funcție de distanța dintre unitatea de învățământ și domiciliu. În toate cazurile, DJIP/DMBIP realizează analize semestriale cu privire la aceste situații și le prezintă Ministerului Educației și autorităților locale competente în vederea extinderii serviciilor publice de transport de persoane.
 
+(8^1) Prin excepție de la prevederile alin. (8), de suma forfetară pot beneficia și elevii din unitățile de învățământ special, care nu se pot deplasa cu mijloacele de transport în comun din cadrul serviciilor publice de transport, cu aprobarea consiliului de administrație al unității de învățământ special.
+
 (9) Pentru identificarea situațiilor prevăzute la alin. (8) consiliile județene și asociațiile de dezvoltare intercomunitară cu competențe pe transport transmit către DJIP, cu 30 de zile înainte de începerea anului școlar, lista rutelor pentru care se asigură transport public.
 
 (10) Finanțarea facilităților prevăzute la alin. (8) se face de la bugetul de stat, prin bugetul Ministerului Educației.

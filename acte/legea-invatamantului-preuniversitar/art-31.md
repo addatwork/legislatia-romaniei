@@ -18,6 +18,6 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea a 2-a"]
 
 (6) La solicitarea scrisă a părinților/reprezentanților legali pot fi înscriși în învățământul de masă în clasa pregătitoare și copiii cu CES cu vârste cuprinse între 6 și 8 ani până la data de 31 august a anului în care se face înscrierea.
 
-(7) În clasa pregătitoare din învățământul special sunt înscriși copiii cu CES care împlinesc vârsta de 8 ani până la data de 31 august a anului în care se face înscrierea.
+(7) La solicitarea scrisă a părinților/reprezentanților legali, pot fi înscriși în învățământul special în clasa pregătitoare copiii cu CES, cu vârste cuprinse între 6 și 8 ani împliniți până la data de 31 decembrie a anului în care se face înscrierea.
 
 (8) Pentru încurajarea finalizării învățământului obligatoriu, elevii pot participa în programul de tip „Școala după școală“ dedicat învățământului primar.

@@ -8,7 +8,9 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea a 14-a"]
 
 (1) Se înființează Centrul Național Românesc pentru Învățământ la Distanță, denumit în continuare CNRID, instituție publică, de interes național, în subordinea Ministerului Educației, cu personalitate juridică, cu buget propriu de venituri și cheltuieli, finanțată din venituri proprii și din subvenții de la bugetul de stat, cu scopul de a promova identitatea culturală românească și dialogul intercultural, în baza acordurilor bilaterale semnate în acest sens, prin oferta de programe de limbă, cultură și civilizație românească în străinătate.
 
-(2) Statul român, prin intermediul CNRID, oferă programe de limbă, cultură și civilizație românească ca parte a învățământului antepreșcolar, preșcolar, primar, gimnazial și liceal, conform metodologiei și programelor stabilite prin ordin al ministrului educației.
+(2) Metodologiile și programele de limbă, cultură și civilizație românească, ca parte a învățământului antepreșcolar, preșcolar, primar, gimnazial și liceal, se aprobă prin ordin al ministrului educației, care se publică în Monitorul Oficial al României, Partea I.
+
+(2^1) Programele prevăzute la alin. (2) sunt organizate de CNRID sau Institutul Limbii Române, după caz, potrivit ordinului ministrului educației.
 
 (3) CNRID oferă programe de limbă, cultură și civilizație românească, precum și alte programe educaționale de interes general, ca parte a învățării pe tot parcursul vieții, cetățenilor români și străini, conform metodologiei aprobate prin ordin al ministrului educației și unei oferte proprii.
 

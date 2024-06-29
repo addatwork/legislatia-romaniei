@@ -34,7 +34,7 @@ h) prioritate la înscrierea copilului în cadrul unităților de învățămân
 
 i) prioritate la accesarea serviciilor complementare de educație timpurie;
 
-j) prin excepție de la prevederile art. 33 alin. (9), prioritate la transfer în cadrul unei unități de învățământ care are în structură nivelul antepreșcolar pentru înscrierea copilului;
+j) prin excepție de la prevederile art. 33 alin. (7), prioritate la transfer în cadrul unei unități de învățământ care are în structură nivelul antepreșcolar pentru înscrierea copilului;
 
 k) posibilitatea de a amâna examenele în cazul în care acestea coincid cu perioada de naștere sau cu perioada de îngrijire a copilului.
 
