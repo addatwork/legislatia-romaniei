@@ -11,3 +11,5 @@ cale: ["Capitolul II"]
 (2) Nu poate avea calitatea de martor un alt agent constatator.
 
 (3) În lipsa unui martor agentul constatator va preciza motivele care au condus la încheierea procesului-verbal în acest mod.
+
+(4) În cazul în care contravenientul refuză sau nu poate să semneze procesul-verbal și aceste împrejurări sunt înregistrate cu mijloace audio-video ale organului din care face parte agentul constatator, acesta va menționa împrejurările în procesul-verbal fără a mai fi necesară confirmarea lor de către un martor.
