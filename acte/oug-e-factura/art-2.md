@@ -36,6 +36,8 @@ m) relația dintre un operator economic și autorități contractante, respectiv
 
 n) relația comercială dintre doi operatori economici - B2B - tranzacția având ca obiect execuția de lucrări, livrarea de bunuri/produse și/sau prestarea de servicii dintre doi operatori economici;
 
+n^1) relația B2C - tranzacția având ca obiect execuția de lucrări, livrarea de bunuri/produse și/sau prestarea de servicii dintre un operator economic - persoană impozabilă stabilită în România conform art. 266 alin. (2) din Legea nr. 227/2015, cu modificările și completările ulterioare, și o persoană neimpozabilă, alta decât cea pentru care se aplică prevederile lit. m) și ale art. 9^1;
+
 o) emitentul unei facturi electronice în relația B2G - operatorul economic aflat într-o relație definită la lit. m) care emite, în baza unui angajament legal, factura electronică și o transmite în sistemul național privind factura electronică RO eFactura;
 
 p) destinatarul unei facturi electronice emise în relația B2G - autoritatea contractantă, entitatea contractantă sau unitatea de achiziții centralizate cu atribuții în acest sens potrivit legii care primește factura electronică însoțită de sigiliul electronic al Ministerului Finanțelor în sistemul național privind factura electronică RO e-Factura.
