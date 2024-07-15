@@ -22,7 +22,7 @@ c) în interiorul unităților medico-legale.
 
 (2) Stabilirea concentrației de alcool se face în instituțiile medico-legale autorizate, în conformitate cu normele metodologice elaborate de Ministerul Sănătății.
 
-(2^1) Stabilirea prezenței în organism de substanțe psihoactive se face în instituțiile medico-legale prevăzute la alin. (2), în laboratoarele de specialitate din cadrul Inspectoratului General al Poliției Române acreditate în acest sens sau în unitățile sanitare publice acreditate pentru astfel de determinări și autorizate în conformitate cu normele metodologice elaborate de Ministerul Sănătății.
+(2^1) Stabilirea prezenței în organism de substanțe psihoactive se face în instituțiile medico-legale autorizate, în conformitate cu normele metodologice elaborate de Ministerul Sănătății.
 
 (3) Stabilirea prezenței alcoolului în aerul expirat sau testarea preliminară a prezenței în organism a unor substanțe psihoactive se face de către poliția rutieră, cu ajutorul unor mijloace tehnice certificate.
 
