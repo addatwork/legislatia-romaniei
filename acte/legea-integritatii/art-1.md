@@ -74,7 +74,7 @@ cale: ["Partea I", "Titlul I", "Capitolul I"]
 
 33. personalul încadrat la cabinetul demnitarului în administrația publică centrală, precum și personalul încadrat la cancelaria prefectului;
 
-34. membrii consiliilor de administrație, ai consiliilor de conducere sau ai consiliilor de supraveghere, precum și persoanele care dețin funcții de conducere în cadrul regiilor autonome de interes național sau local, companiilor și societăților naționale sau, după caz, societăților comerciale la care statul sau o autoritate a administrației publice locale este acționar majoritar sau semnificativ;
+34. membrii consiliilor de administrație, ai consiliilor de conducere sau ai consiliilor de supraveghere, precum și persoanele care dețin funcții de conducere în cadrul regiilor autonome de interes național sau local, companiilor și societăților naționale sau, după caz, societăților reglementate de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, la care statul sau o autoritate a administrației publice locale este acționar majoritar sau semnificativ, direct sau indirect, inclusiv în filiale sau alte dezmembrăminte și unități ale entităților enumerate anterior, precum și în societățile reglementate de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, la care una dintre entitățile enumerate anterior este acționar majoritar sau semnificativ;
 
 35. guvernatorul, prim-viceguvernatorul, viceguvernatorii, membrii consiliului de administrație, angajații cu funcții de conducere ai Băncii Naționale a României, precum și personalul din conducerea băncilor la care statul este acționar majoritar sau semnificativ;
 
