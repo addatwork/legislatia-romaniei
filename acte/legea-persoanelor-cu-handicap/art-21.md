@@ -30,6 +30,8 @@ e) să asigure, atât în interiorul clădirilor aferente obiectivelor de patrim
 
 f) să asigure, în interiorul clădirilor aferente obiectivelor de patrimoniu, turistice, sportive și de petrecere a timpului liber sau, după caz, în zonele exterioare aferente acestora, cel puțin o toaletă accesibilizată pentru persoanele cu handicap.
 
+(2^1) Instituțiile publice de spectacole sau concerte, indiferent de nivelul de subordonare și de finanțare, singure sau în parteneriat, asigură persoanelor cu handicap accesibilizarea producțiilor artistice, pentru minimum o producție artistică anual, la alegere: dedicată, adaptată din repertoriul propriu sau găzduită, începând cu data de 1 ianuarie 2025.
+
 (3) Copilul cu handicap, precum și persoana care îl însoțește beneficiază de gratuitate la bilete de intrare la spectacole, muzee, manifestări artistice și sportive.
 
 (4) Adulții cu handicap beneficiază de bilete de intrare la spectacole, muzee, manifestări artistice și sportive, astfel:
