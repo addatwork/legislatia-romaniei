@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 23
+
+Disponibilitățile bănești ale bugetului asigurărilor sociale de stat sunt purtătoare de dobânzi, nivelul dobânzilor stabilindu-se prin convenții încheiate de CNPP cu Trezoreria Statului.

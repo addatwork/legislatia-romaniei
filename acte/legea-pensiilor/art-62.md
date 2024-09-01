@@ -1,0 +1,17 @@
+---
+articol: 62
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 62
+
+(1) În raport cu gradul de diminuare a capacității de muncă, invaliditatea este:
+
+a) de gradul I, caracterizată de deficiența funcțională gravă, capacitate de autoservire pierdută;
+
+b) de gradul II, caracterizată de deficiența funcțională accentuată și capacitate de autoservire păstrată parțial;
+
+c) de gradul III, caracterizată de deficiența funcțională medie și capacitatea de autoservire păstrată.
+
+(2) Pentru oricare dintre gradele de invaliditate prevăzute la alin. (1), în funcție de diminuarea capacității de muncă și tipul raportului de muncă, capacitatea de muncă poate fi considerată păstrată pentru anumite activități profesionale, în condițiile art. 64.

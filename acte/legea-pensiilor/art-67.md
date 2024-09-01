@@ -1,0 +1,15 @@
+---
+articol: 67
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 67
+
+(1) Pensionarii de invaliditate încadrați în gradul I de invaliditate au dreptul, în afara pensiei, la o indemnizație pentru însoțitor.
+
+(2) Cuantumul indemnizației pentru însoțitor reprezintă 50% din salariul de bază minim brut pe țară garantat în plată, aferent lunii pentru care se face plata.
+
+(3) Indemnizația pentru însoțitor se suportă de la bugetul de stat.
+
+(4) În cazul pensionarilor încadrați în gradul I de invaliditate care beneficiază de pensie de invaliditate în mai multe sisteme de asigurări sociale, indemnizația pentru însoțitor se acordă numai de către ultimul sistem în care aceștia au fost asigurați. În cazul sistemelor de pensii neintegrate sistemului public de pensii, indemnizația acordată se compensează lunar din bugetul de stat.

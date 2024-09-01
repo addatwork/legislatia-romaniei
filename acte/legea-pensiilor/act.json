@@ -1,0 +1,108 @@
+{
+  "cod": "legea-pensiilor",
+  "titlu": "Legea pensiilor (Legea nr. 360/2023)",
+  "in_vigoare_din": "2024-09-01",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 1.089 din 4 decembrie 2023",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/276927",
+  "articole": 170,
+  "anexe": 15,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Bugetul asigurărilor sociale de stat"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul III",
+      "denumire": "Contribuția de asigurări sociale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul IV",
+      "denumire": "Prestații de asigurări sociale în sistemul public de pensii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Pensii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Pensia pentru limită de vârstă"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Pensia anticipată"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Pensia de invaliditate"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Pensia de urmaș"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Calculul pensiilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Stabilirea și plata pensiilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Alte prestații de asigurări sociale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul V",
+      "denumire": "Casa Națională de Pensii Publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Organizarea Casei Naționale de Pensii Publice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Atribuțiile CNPP și ale caselor teritoriale de pensii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Jurisdicția asigurărilor sociale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul VI",
+      "denumire": "Dispoziții tranzitorii și finale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții tranzitorii"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Dispoziții finale"
+    }
+  ]
+}

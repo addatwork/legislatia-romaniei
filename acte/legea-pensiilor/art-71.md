@@ -1,0 +1,13 @@
+---
+articol: 71
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 71
+
+(1) Pensionarii de invaliditate, cu excepția celor prevăzuți la art. 69 alin. (1), sunt obligați să urmeze programele recuperatorii, în vederea reintegrării socioprofesionale.
+
+(2) Programele recuperatorii se recomandă de medicul expert al asigurărilor sociale care a emis decizia medicală asupra capacității de muncă și sunt completate de medicul curant.
+
+(3) Medicii experți ai asigurărilor sociale verifică respectarea programelor recuperatorii.

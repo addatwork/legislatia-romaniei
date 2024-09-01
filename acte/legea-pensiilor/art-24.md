@@ -1,0 +1,9 @@
+---
+articol: 24
+titlu: ""
+cale: ["Titlul II"]
+---
+
+# Articolul 24
+
+În mod excepțional, în situații motivate, pentru acoperirea deficitului bugetului asigurărilor sociale de stat, după epuizarea fondului de rezervă, veniturile bugetului asigurărilor sociale de stat se completează cu sume care se alocă de la bugetul de stat.

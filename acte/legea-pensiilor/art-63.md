@@ -1,0 +1,11 @@
+---
+articol: 63
+titlu: ""
+cale: ["Titlul IV", "Capitolul I", "Secțiunea a 3-a"]
+---
+
+# Articolul 63
+
+(1) Criteriile și normele pe baza cărora se face încadrarea în gradele I, II și III de invaliditate se stabilesc prin hotărâre a Guvernului, la propunerea Ministerului Muncii și Solidarității Sociale, în termen de 90 de zile de la data intrării în vigoare a prezentei legi, cu avizul Ministerului Sănătății.
+
+(2) CNPP, prin intermediul Institutului Național de Expertiză Medicală și Recuperare a Capacității de Muncă, denumit în continuare INEMRCM, organizează, îndrumă și controlează activitatea de expertiză medicală și recuperare a capacității de muncă.

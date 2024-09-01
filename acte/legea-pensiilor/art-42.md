@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: ""
+cale: ["Titlul III"]
+---
+
+# Articolul 42
+
+În sistemul public de pensii stagiul de cotizare realizat de asigurați, precum și perioadele asimilate se determină în ani, luni și zile calendaristice.

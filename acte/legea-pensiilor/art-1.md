@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Titlul I"]
+---
+
+# Articolul 1
+
+Dreptul la asigurări sociale este garantat de stat și se exercită, în condițiile prezentei legi, prin sistemul public de pensii și alte drepturi de asigurări sociale, denumit în continuare sistemul public de pensii.

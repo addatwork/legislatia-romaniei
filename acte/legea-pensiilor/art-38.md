@@ -1,0 +1,9 @@
+---
+articol: 38
+titlu: ""
+cale: ["Titlul III"]
+---
+
+# Articolul 38
+
+Pentru persoanele prevăzute la art. 6 alin. (2) și (3) activitatea de colectare a contribuțiilor de asigurări sociale se realizează de CNPP, prin casele teritoriale de pensii.
