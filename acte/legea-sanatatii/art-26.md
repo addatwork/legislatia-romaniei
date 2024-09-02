@@ -14,6 +14,6 @@ a) calitatea serviciilor de asistență medicală;
 
 b) sănătate publică;
 
-c) farmaceutic;
+c) abrogată;
 
-d) dispozitive medicale, tehnologii și dispozitive asistive.
+d) abrogată.

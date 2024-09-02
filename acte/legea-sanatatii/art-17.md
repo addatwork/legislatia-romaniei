@@ -6,11 +6,11 @@ cale: ["Titlul I", "Capitolul III"]
 
 # Articolul 17
 
-(1) Direcțiile de sănătate publică județene și a municipiului București sunt servicii publice deconcentrate, cu personalitate juridică, subordonate Ministerului Sănătății, care pun în aplicare politica și programele naționale de sănătate publică pe plan local, identifică problemele locale prioritare de sănătate publică, elaborează și implementează acțiuni locale de sănătate publică.
+(1) Direcțiile de sănătate publică județene și a municipiului București sunt servicii publice subordonate Ministerului Sănătății care pun în aplicare politica și programele naționale de sănătate publică pe plan local, identifică problemele locale prioritare de sănătate publică, elaborează și implementează acțiuni locale de sănătate publică.
 
 (2) În scopul îndeplinirii acestor obiective, direcțiile de sănătate publică județene și a municipiului București au, în principal, următoarele atribuții:
 
-a) controlează și evaluează modul de asigurare a asistenței medicale curative și profilactice;
+a) controlează și evaluează modul de asigurare a asistenței medicale curative și preventive;
 
 b) controlează aplicarea normelor de funcționare a unităților medicale și farmaceutice, indiferent de forma de organizare, și aplică măsuri în caz de neconformitate;
 
