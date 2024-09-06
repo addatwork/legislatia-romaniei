@@ -20,6 +20,10 @@ d) furnizori privați de medicamente și dispozitive medicale, tehnologii și di
 
 e) furnizori de servicii conexe actului medical pentru persoane cu tulburări din spectrul autist potrivit art. 3 alin. (4) din Legea nr. 151/2010, cu modificările și completările ulterioare.
 
+f) cabinete de medicină de familie, organizate conform prevederilor legale în vigoare, inclusiv cabinete medicale care funcționează în structura sau în coordonarea unor unități sanitare aparținând ministerelor și instituțiilor centrale cu rețea sanitară proprie, care desfășoară activități de îngrijiri paliative de bază, definite prin normele tehnice de realizare a programelor naționale de sănătate curative;
+
+g) furnizori privați de servicii de îngrijiri paliative specializate pentru serviciile de îngrijiri paliative specializate, care excedează capacității furnizorilor publici de servicii medicale care acordă și servicii de îngrijiri paliative specializate.
+
 (2^1) Încetat efectele juridice.
 
 (3) Unitățile de specialitate prevăzute la alin. (2) pot angaja personal pentru implementarea programelor naționale de sănătate ca acțiuni multianuale pe toată perioada de implementare a acestora, cu respectarea prevederilor legale în domeniu.

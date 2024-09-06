@@ -26,6 +26,10 @@ h) servicii conexe actului medical pentru persoanele cu tulburări din spectrul 
 
 i) evaluarea furnizorilor de servicii conexe actului medical acordate în cadrul programelor naționale de sănătate curative - procesul extern care certifică faptul că aceștia pot furniza servicii conexe actului medical pentru persoanele cu tulburări din spectrul autist.
 
+j) servicii de îngrijiri paliative de bază - acele servicii furnizate, în condițiile prezentului titlu, de către unitățile de specialitate care au personal medical cu instruire de bază în domeniul îngrijirilor paliative, potrivit Regulamentului de organizare, funcționare și autorizare a serviciilor de îngrijiri paliative, aprobat prin ordin al ministrului sănătății;
+
+k) servicii de îngrijiri paliative specializate - acele servicii furnizate, în condițiile prezentului titlu, de către unitățile de specialitate autorizate pentru acordarea îngrijirilor paliative specializate, care au personal sanitar cu studii aprofundate în domeniul paliației, potrivit Regulamentului de organizare, funcționare și autorizare a serviciilor de îngrijiri paliative, aprobat prin ordin al ministrului sănătății.
+
 (2) Programele naționale de sănătate se adresează domeniilor de intervenție în sănătatea publică după cum urmează:
 
 a) programe naționale de sănătate publică, care au drept scop:
@@ -44,4 +48,6 @@ a) programe naționale de sănătate publică, care au drept scop:
 
 (vii) realizarea procedurilor de transplant de organe, țesuturi sau celule;
 
-b) programe naționale de sănătate curative care au drept scop asigurarea tratamentului specific în cazul bolilor cu impact major asupra sănătății publice, altele decât TBC și HIV/SIDA și transplant de organe, țesuturi și celule, precum și acordarea de servicii medicale și servicii conexe pentru persoanele diagnosticate cu tulburări din spectrul autist, potrivit structurii și obiectivelor stabilite conform art. 51 alin. (4).
+b) programe naționale de sănătate curative care au drept scop asigurarea tratamentului specific în cazul bolilor cu impact major asupra sănătății publice, altele decât TBC și HIV/SIDA și transplant de organe, țesuturi și celule, precum și acordarea de servicii medicale, servicii de îngrijiri paliative și servicii conexe actului medical pentru persoanele diagnosticate cu tulburări din spectrul autist, potrivit structurii și obiectivelor stabilite conform art. 51 alin. (4).
+
+(3) Coordonarea tehnică și metodologică pentru implementarea și derularea programelor naționale de sănătate curative se asigură de către Casa Națională de Asigurări de Sănătate sau casele de asigurări de sănătate, după caz, cu participarea experților coordonatori de program/subprogram/ activitate, după caz, la nivel național, desemnați de președintele Casei Naționale de Asigurări de Sănătate, iar la nivelul unităților de specialitate sunt desemnați responsabili de program/ subprogram/activitate de către conducătorul respectivei unități de specialitate. Atribuțiile coordonatorilor, respectiv ale responsabililor de program/subprogram/activitate se stabilesc prin ordin comun al ministrului sănătății și al președintelui Casei Naționale de Asigurări de Sănătate.
