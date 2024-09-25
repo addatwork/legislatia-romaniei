@@ -16,9 +16,9 @@ cale: ["Titlul I", "Capitolul V", "Secțiunea a 3-a"]
 
 (5) Prin excepție de la prevederile alin. (3) și (10), programele de studii universitare de masterat se pot organiza și la forma de învățământ la distanță, în domeniile și conform condițiilor stabilite prin hotărâre a Guvernului, inițiată de Ministerul Educației, în urma consultării ARACIS.
 
-(6) Programele de studii universitare de doctorat se pot organiza, de regulă, la forma de învățământ cu frecvență.
+(6) Programele de studii universitare de doctorat se pot organiza la următoarele forme de învățământ: cu frecvență și cu frecvență redusă.
 
-(7) Prin excepție de la prevederile alin. (6), programele de studii universitare de doctorat se pot organiza și la forma de învățământ cu frecvență redusă.
+(7) Programele de studii universitare de doctorat organizate la forma de învățământ cu frecvență sunt cu bursă. Programele de studii universitare de doctorat organizate la forma de învățământ cu frecvență redusă sunt fără bursă.
 
 (8) Pentru programele de studii universitare de doctorat, obligațiile referitoare la frecvență și frecvență redusă sunt stabilite de către senatul instituției de învățământ superior, la propunerea Consiliului pentru Studiile Universitare Doctorale, denumit în continuare CSUD.
 
