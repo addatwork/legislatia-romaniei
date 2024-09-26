@@ -47,3 +47,5 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 (18) Începând cu 1 ianuarie 2024/anul fiscal modificat care începe în anul 2024, sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, nu mai cuprind bursele private și costul de achiziție a aparatelor de marcat electronice fiscale.
 
 (19) Costurile excedentare ale îndatorării reportate la 31 decembrie 2023 potrivit prevederilor art. 40^2 se alocă, pentru aplicarea alin. (4) al acestui articol în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
+
+(20) Prevederile art. 18^1 alin. (11^1) se aplică și pentru determinarea impozitului minim pe cifra de afaceri aferent anului fiscal 2024/anului fiscal modificat care începe în anul 2024.
