@@ -1,0 +1,43 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 6
+
+(1) În vederea dobândirii personalității juridice, membrii asociați încheie statutul asociației, prin act sub semnătură privată.
+
+(2) Statutul cuprinde, sub sancțiunea nulității absolute:
+
+a) datele de identificare ale membrilor asociați: numele, prenumele, codul numeric personal, seria și numărul actului de identitate pentru persoanele fizice, denumirea și codul de identificare fiscală ale persoanei juridice asociate și, după caz, domiciliul sau reședința ori adresa sediului social;
+
+b) exprimarea voinței de asociere și precizarea scopului și a obiectivelor asociației;
+
+c) denumirea asociației;
+
+d) sediul asociației;
+
+e) durata de funcționare a asociației - pe termen determinat, cu indicarea expresă a termenului, sau, după caz, pe termen nedeterminat;
+
+f) patrimoniul inițial al asociației; activul patrimonial este alcătuit din aportul în natură și/sau în bani al asociaților, în cazul aportului în natură, constând în bunuri imobile, forma autentică a statutului este obligatorie;
+
+g) componența nominală a celor dintâi organe de conducere, administrare și control ale asociației;
+
+h) persoana sau, după caz, persoanele împuternicite să desfășoare procedura de dobândire a personalității juridice;
+
+i) modul de dobândire și de pierdere a calității de asociat;
+
+j) drepturile și obligațiile asociaților;
+
+k) categoriile de resurse patrimoniale ale asociației;
+
+l) atribuțiile organelor de conducere, administrare și control ale asociației;
+
+m) destinația bunurilor, în cazul dizolvării asociației, cu respectarea dispozițiilor art. 60;
+
+n) semnăturile membrilor asociați.
+
+(3) În cazul în care din asociație fac parte persoane ale căror nume sau ale căror denumiri sunt redactate într-o altă grafie decât cea latină, numele sau denumirile sunt transliterate în grafia latină, conform actelor de identitate, respectiv actelor de înființare emise de autoritățile statului de apartenență ori statului român și sunt folosite în forma astfel transliterată ori de câte ori aceste persoane sunt prevăzute în documentele oficiale ale asociației.
+
+(4) Prin excepție de la prevederile alin. (2) lit. c), organizațiile legal constituite ale cetățenilor aparținând unei minorități naționale reprezentate în Consiliul Minorităților Naționale, care participă în procesul electoral, își pot păstra denumirea sub care sunt reprezentate în Consiliul Minorităților Naționale.

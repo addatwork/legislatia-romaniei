@@ -1,0 +1,15 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 52
+
+(1) După constituirea lor, asociațiile, fundațiile și federațiile interesate vor solicita autorităților administrative autonome, ministerelor, celorlalte organe de specialitate ale administrației publice centrale și autorităților administrației publice locale să fie luate în evidența acestora, în funcție de domeniul în care activează.
+
+(2) Autoritățile publice prevăzute la alin. (1) sunt obligate să țină evidența asociațiilor și fundațiilor care li s-au adresat în acest scop.
+
+(3) Conflictele de competență apărute între autoritățile publice prevăzute la alin. (1) privind luarea în evidență se soluționează, la cererea oricăreia dintre părți, de către Secretariatul General al Guvernului în termen de 5 zile de la data sesizării. Dispozițiile art. 39 alin. (3) se aplica în mod corespunzător.
+
+(4) În toate cazurile, Ministerul Justiției va comunica, spre informare, autorităților publice competente prevăzute la alin. (1) copii de pe hotărârile judecătorești rămase irevocabile, precum și de pe înscrisurile doveditoare, în termen de 5 zile de la primirea documentelor prevăzute la art. 74.

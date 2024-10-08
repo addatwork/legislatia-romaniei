@@ -1,0 +1,21 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Prezenta ordonanța are ca scop crearea cadrului pentru:
+
+a) exercitarea dreptului la libera asociere;
+
+b) promovarea valorilor civice, ale democrației și statului de drept;
+
+c) urmărirea realizării unui interes general, local sau de grup;
+
+d) facilitarea accesului asociațiilor și fundațiilor la resurse private și publice;
+
+e) parteneriatul dintre autoritățile publice și persoanele juridice de drept privat fără scop patrimonial;
+
+f) respectarea ordinii publice.

@@ -1,0 +1,9 @@
+---
+articol: 81
+titlu: ""
+cale: ["Capitolul XII"]
+---
+
+# Articolul 81
+
+În privința asociațiilor și fundațiilor care au calitatea de persoane juridice străine sunt și rămân aplicabile dispozițiile art. 43 și următoarele din Legea nr. 105/1992 cu privire la reglementarea raporturilor de drept internațional privat.

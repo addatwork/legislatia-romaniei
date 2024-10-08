@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 26
+
+Consiliul director poate împuternici una sau mai multe persoane cu funcții executive, inclusiv persoane care nu au calitatea de asociat ori sunt străine de asociație, pentru a exercita atribuțiile prevăzute la art. 24 alin. (2) lit. b) și d).

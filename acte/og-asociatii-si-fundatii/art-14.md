@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 14
+
+Dacă asociația, prin natura scopului sau obiectivelor propuse, urmează să desfășoare activități pentru care, potrivit legii, sunt necesare autorizații administrative prealabile, aceste activități nu vor putea fi inițiate, sub sancțiunea dizolvării pe cale judecătorească, decât după obținerea autorizațiilor respective.

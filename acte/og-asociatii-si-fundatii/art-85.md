@@ -1,0 +1,9 @@
+---
+articol: 85
+titlu: ""
+cale: ["Capitolul XII"]
+---
+
+# Articolul 85
+
+Persoanele juridice de utilitate publică - asociații, fundații sau alte organizații de acest fel înființate prin legi, ordonanțe, decrete-lege, hotărâri ale Guvernului sau prin orice alte acte de drept public nu intră sub incidența prevederilor prezentei ordonanțe, ci rămân supuse reglementărilor speciale care stau la baza înființării și funcționarii lor.

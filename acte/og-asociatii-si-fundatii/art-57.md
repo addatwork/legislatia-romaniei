@@ -1,0 +1,9 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea 1"]
+---
+
+# Articolul 57
+
+Asociația se poate dizolvă și prin hotărârea adunării generale. În termen de 15 zile de la data ședinței de dizolvare, hotărârea adunării generale se depune la judecătoria în a cărei circumscripție își are sediul, pentru a fi înscrisă în Registrul asociațiilor și fundațiilor.

@@ -1,0 +1,19 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea 1"]
+---
+
+# Articolul 55
+
+(1) Asociația se dizolvă de drept prin:
+
+a) împlinirea duratei pentru care a fost constituită;
+
+b) realizarea sau, după caz, imposibilitatea realizării scopului pentru care a fost constituită, dacă în termen de 3 luni de la constatarea unui astfel de fapt nu se produce schimbarea acestui scop;
+
+c) imposibilitatea constituirii adunării generale sau a consiliului director în conformitate cu statutul asociației, dacă această situație durează mai mult de un an de la data la care, potrivit statutului, adunarea generală sau, după caz, consiliul director trebuia să se constituie;
+
+d) reducerea numărului de asociați sub limita fixată de lege, dacă acesta nu a fost complinit timp de 3 luni.
+
+(2) Constatarea dizolvării se realizează prin hotărârea judecătoriei în a cărei circumscripție se află sediul asociației, la cererea oricărei persoane interesate.

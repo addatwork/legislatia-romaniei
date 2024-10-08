@@ -1,0 +1,11 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 40
+
+(1) Autoritatea administrativă competentă este obligată ca, în termen de 60 de zile, să examineze cererea și îndeplinirea condițiilor prevăzute de lege. În cazul în care constată îndeplinirea acestor condiții, autoritatea administrativă competentă va propune Guvernului României recunoașterea. În caz contrar aceasta va transmite persoanelor juridice solicitante un răspuns motivat, în termen de 30 de zile de la data luării deciziei.
+
+(2) În cel mult 90 de zile de la data depunerii cererii prevăzute la alin. (1), precum și a tuturor documentelor necesare luării deciziei, Guvernul României decide asupra propunerii de recunoaștere. Dacă propunerea se respinge, soluția va fi comunicată asociației sau fundației de către autoritatea administrativă la care s-a înregistrat cererea de recunoaștere, în termen de 120 de zile de la data depunerii cererii și a documentelor necesare luării deciziei.

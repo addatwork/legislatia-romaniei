@@ -1,0 +1,11 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 45
+
+(1) Dispozițiile prezentului capitol referitoare la condițiile recunoașterii statutului de utilitate publică, precum și la drepturile și obligațiile asociațiilor sau fundațiilor recunoscute ca fiind de utilitate publică se aplică în mod corespunzător și federațiilor.
+
+(2) O federație poate fi recunoscută de Guvernul României ca fiind de utilitate publică dacă cel puțin două treimi din numărul asociațiilor și fundațiilor care o alcătuiesc sunt recunoscute ca fiind de utilitate publică.

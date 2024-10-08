@@ -1,0 +1,11 @@
+---
+articol: 71
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea a 2-a"]
+---
+
+# Articolul 71
+
+(1) Asociația sau fundația încetează a ființa la data radierii din Registrul asociațiilor și fundațiilor.
+
+(2) Radierea se face în baza actului constatator eliberat lichidatorilor, în condițiile prevăzute la art. 69, prin care se atesta descărcarea acestora de obligațiile asumate.

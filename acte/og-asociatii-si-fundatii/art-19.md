@@ -1,0 +1,13 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 19
+
+(1) Moștenitorii și creditorii personali ai fondatorilor au față de fundație aceleași drepturi ca și în cazul oricărei alte liberalități făcute de fondator.
+
+(2) După înscrierea fundației în Registrul asociațiilor și fundațiilor, nici fondatorii și nici moștenitorii lor nu pot revoca statutul. De asemenea, după înscriere, statutul nu mai poate fi atacat nici de către creditorii personali ai fondatorilor.
+
+(3) Dacă fundația dobândește personalitate juridică după decesul fondatorului, efectele liberalităților făcute în favoarea fundației anterior constituirii ei se vor produce de la data statutului, pentru fundațiile înființate prin acte între vii, iar pentru fundațiile înființate prin testament, de la data morții testatorului.

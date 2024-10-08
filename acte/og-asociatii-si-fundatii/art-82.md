@@ -1,0 +1,9 @@
+---
+articol: 82
+titlu: ""
+cale: ["Capitolul XII"]
+---
+
+# Articolul 82
+
+Cererile de autorizare a înființării asociațiilor, fundațiilor, federațiilor sau uniunilor de persoane, aflate în curs de soluționare pe rolul instanțelor de judecata legal investite la data intrării în vigoare a prezentei ordonanțe, vor continua să fie soluționate de acele instanțe.

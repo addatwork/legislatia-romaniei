@@ -1,0 +1,11 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 30
+
+(1) Consiliul director se compune din cel puțin 3 membri desemnați de fondator sau, după caz, de fondatori, la momentul constituirii fundației.
+
+(2) În cazul în care, pe parcursul funcționarii fundației, componenta consiliului director nu se poate modifica în condițiile stabilite de statut, instanța prevăzută la art. 17 va desemna, pe cale de ordonanța președințială, la cererea oricărei persoane interesate, persoanele care vor intra în componenta consiliului director.

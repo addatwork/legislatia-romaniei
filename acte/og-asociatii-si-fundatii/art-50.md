@@ -1,0 +1,9 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 50
+
+Autoritățile publice sunt obligate să pună la dispoziția asociațiilor, fundațiilor și federațiilor informațiile de interes public, în condițiile legii.

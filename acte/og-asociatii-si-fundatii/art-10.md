@@ -1,0 +1,13 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 10
+
+(1) În situația în care, la termenul fixat, neregularitățile sunt înlăturate, judecătorul, ascultând și concluziile procurorului, dacă este cazul, va lua act despre aceasta prin încheiere, dispunând înscrierea asociației în Registrul asociațiilor și fundațiilor.
+
+(2) În cazul în care neregularitățile nu au fost înlăturate sau, deși legal citat, reprezentantul asociației lipsește în mod nejustificat, judecătorul va respinge cererea de înscriere prin încheiere motivată.
+
+(3) Încheierile prevăzute în acest articol se vor pronunța în cel mult 24 de ore de la închiderea dezbaterilor și se vor redacta în termen de cel mult 48 de ore de la pronunțare.

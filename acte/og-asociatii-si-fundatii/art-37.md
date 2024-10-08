@@ -1,0 +1,13 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 37
+
+(1) În cazul dizolvării federațiilor, dacă nu se prevede altfel în lege sau în statut, bunurile rămase în urma lichidării se transmit, în cote egale, către persoanele juridice constituente.
+
+(2) Dispozițiile alin. (1) se aplică prin asemănare și în cazul retragerii din federație a unei asociații sau fundații.
+
+(3) Retragerea din federație se poate face numai în urma aprobării de către cenzori sau experți independenți a unui raport cu privire la exercițiul financiar.

@@ -1,0 +1,11 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 51
+
+(1) În cadrul Camerelor Parlamentului, Administrației Prezidențiale, aparatului de lucru al Guvernului, instituției Avocatul Poporului, autorităților administrative autonome, ministerelor, al celorlalte organe de specialitate ale administrației publice centrale și autorităților administrației publice locale funcționează structuri pentru relația cu mediul asociativ. Acolo unde asemenea structuri lipsesc, ele se vor constitui.
+
+(2) Autoritățile publice menționate la alin. (1) se vor consulta cu reprezentanții asociațiilor și fundațiilor care își desfășoară activitatea în sfera lor de competență, în vederea stabilirii unor programe sau activități comune.

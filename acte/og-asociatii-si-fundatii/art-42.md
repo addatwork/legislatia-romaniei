@@ -1,0 +1,15 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 42
+
+(1) Recunoașterea utilității publice se face pe durata nedeterminată.
+
+(2) În cazul în care asociația sau fundația nu mai îndeplinește una ori mai multe dintre condițiile prevăzute la art. 38 care au stat la baza recunoașterii utilității publice, Guvernul va retrage, prin hotărâre, statutul de recunoaștere a utilității publice, la propunerea autorității administrative competente sau a Ministerului Justiției.
+
+(3) Retragerea va interveni și în situația neîndeplinirii obligațiilor prevăzute la art. 41 alin. (2).
+
+(4) Împrejurările prevăzute la alin. (2) și (3) pot fi sesizate autorității administrative competente, Ministerului Justiției sau Guvernului de către orice persoană fizică sau persoană juridică interesată.

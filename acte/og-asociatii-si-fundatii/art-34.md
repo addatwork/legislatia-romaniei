@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 34
+
+Dispozițiile art. 33 se aplică în mod corespunzător în cazul modificării statutului fundației.

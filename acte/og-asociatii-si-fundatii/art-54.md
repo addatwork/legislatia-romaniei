@@ -1,0 +1,21 @@
+---
+articol: 54
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea 1"]
+---
+
+# Articolul 54
+
+(1) Asociațiile și federațiile se dizolvă:
+
+a) de drept;
+
+b) prin hotărârea judecătoriei sau a tribunalului, după caz;
+
+c) prin hotărârea adunării generale.
+
+(2) Fundațiile se dizolvă:
+
+a) de drept;
+
+b) prin hotărârea judecătoriei.

@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 48
+
+Asociațiile, fundațiile și federațiile pot desfășura orice alte activități economice directe dacă acestea au caracter accesoriu și sunt în strânsă legătură cu scopul principal al persoanei juridice.

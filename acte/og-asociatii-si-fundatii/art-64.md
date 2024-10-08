@@ -1,0 +1,11 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea a 2-a"]
+---
+
+# Articolul 64
+
+(1) Suma cuvenită creditorului cunoscut care refuza să primească plata creanței sale se va consemna în contul sau.
+
+(2) Dacă plata creanței nu se poate face imediat sau atunci când creanța este contestată, lichidarea nu se va declara terminată înainte de a se garanta creditorii.

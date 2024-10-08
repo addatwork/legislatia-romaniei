@@ -1,0 +1,17 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 4
+
+(1) Asociația este subiectul de drept privat constituit de trei sau mai multe persoane care, pe baza unei înțelegeri, pun în comun și fără drept de restituire contribuția materială, cunoștințele sau aportul lor în muncă pentru realizarea unor activități în interes general, al unor colectivități sau, după caz, în interesul lor personal nepatrimonial.
+
+(2) Un caz distinct de asociație îl reprezintă acea organizație a cetățenilor aparținând minorităților naționale al cărei scop îl reprezintă:
+
+a) apărarea, păstrarea, dezvoltarea și promovarea identității unei minorități naționale;
+
+b) reprezentarea publică a cetățenilor aparținând unei minorități naționale cu rolul de a îndeplini o misiune publică constituțională.
+
+(3) Prin minoritate națională se înțelege acea etnie reprezentată în Consiliul Minorităților Naționale.

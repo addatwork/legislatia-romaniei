@@ -1,0 +1,11 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea a 2-a"]
+---
+
+# Articolul 63
+
+(1) Lichidatorii sunt obligați să continue operațiunile juridice în curs, să încaseze creanțele, să plătească creditorii și, dacă numerarul este insuficient, să transforme și restul activului în bani, procedând la vânzarea prin licitație publică a bunurilor mobile și imobile.
+
+(2) Lichidatorii pot realiza numai acele operațiuni noi care sunt necesare finalizării celor aflate în curs.

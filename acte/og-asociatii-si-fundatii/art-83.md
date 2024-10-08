@@ -1,0 +1,11 @@
+---
+articol: 83
+titlu: ""
+cale: ["Capitolul XII"]
+---
+
+# Articolul 83
+
+(1) Asociațiile și fundațiile constituite, până la data intrării în vigoare a prezentei ordonanțe, în condițiile Legii nr. 21/1924 pentru persoanele juridice (Asociații și Fundații) își păstrează personalitatea juridică legal dobândită. Acestor asociații și fundații li se aplica, de la data intrării în vigoare a prezentei ordonanțe, regimul juridic prevăzut de aceasta.
+
+(2) Uniunile, federațiile sau grupările de persoane juridice, astfel cum sunt reglementate de Legea nr. 21/1924, își păstrează personalitatea juridică și, de la data intrării în vigoare a prezentei ordonanțe, li se va aplica regimul juridic al federațiilor prevăzut de aceasta din urma.

@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul IX", "Secțiunea 1"]
+---
+
+# Articolul 58
+
+Fundația se dizolvă de drept în cazurile prevăzute la art. 55 alin. (1) lit. a) și b), precum și în situația imposibilității constituirii consiliului director în conformitate cu statutul fundației, dacă aceasta situație durează mai mult de un an de la data la care, potrivit statutului, consiliul director trebuia constituit. Dispozițiile art. 55 alin. (2) se aplica în mod corespunzător.

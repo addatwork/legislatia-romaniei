@@ -1,0 +1,9 @@
+---
+articol: 78
+titlu: ""
+cale: ["Capitolul XII"]
+---
+
+# Articolul 78
+
+Prezenta ordonanța intră în vigoare în termen de 3 luni de la data publicării în Monitorul Oficial al României, Partea I.

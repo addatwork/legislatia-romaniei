@@ -1,0 +1,9 @@
+---
+articol: 32
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 32
+
+În cazul în care statutul nu cuprinde componenta nominală a celor dintâi organe ale fundației, ci numai regulile stabilite de fondatori pentru desemnarea membrilor acestora și dacă niciunul dintre fondatori nu mai este în viață la data constituirii fundației, dispozițiile art. 30 alin. (2) se aplică în mod corespunzător.

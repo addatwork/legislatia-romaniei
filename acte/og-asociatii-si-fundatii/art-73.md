@@ -1,0 +1,19 @@
+---
+articol: 73
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 73
+
+(1) Se constituie Registrul național al persoanelor juridice fără scop patrimonial - asociații, fundații și federații -, denumit în continuare Registrul național, în scopul evidenței centralizate a acestora.
+
+(2) Registrul național al persoanelor juridice fără scop patrimonial are patru secțiuni distincte pentru:
+
+a) asociații;
+
+b) organizațiile cetățenilor aparținând minorităților naționale;
+
+c) fundații;
+
+d) federații.

@@ -1,0 +1,13 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Persoanele fizice și persoanele juridice care urmăresc desfășurarea unor activități de interes general sau în interesul unor colectivități ori, după caz, în interesul lor personal nepatrimonial pot constitui asociații ori fundații în condițiile prezentei ordonanțe.
+
+(2) Asociațiile și fundațiile constituite potrivit prezentei ordonanțe sunt persoane juridice de drept privat fără scop patrimonial.
+
+(3) Partidele politice, sindicatele și cultele religioase nu intră sub incidența prezentei ordonanțe.

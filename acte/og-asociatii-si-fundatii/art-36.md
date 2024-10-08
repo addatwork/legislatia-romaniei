@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 36
+
+(1) Federația devine persoană juridică din momentul înscrierii sale în Registrul federațiilor aflat la grefa tribunalului prevăzut la art. 35 alin. (3).
+
+(2) Asociațiile sau fundațiile care constituie o federație își păstrează propria personalitate juridică, inclusiv propriul patrimoniu.

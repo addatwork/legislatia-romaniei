@@ -1,0 +1,11 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 43
+
+(1) În evidențele contabile ale asociației sau fundației se vor înregistra separat bunurile achiziționate sau edificate din bani publici. În cazul dizolvării asociației sau fundației recunoscute ca fiind de utilitate publică, bunurile provenite din resurse bugetare și rămase în urma lichidării se vor repartiza, prin hotărâre a Guvernului, către alte asociații ori fundații cu scop similar sau către instituții publice cu același obiect de activitate.
+
+(2) În cazul dizolvării, celelalte bunuri rămase în patrimoniul asociației sau fundației vor fi repartizate conform dispozițiilor art. 60.

@@ -1,0 +1,15 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 18
+
+(1) Fundația își poate constitui filiale, ca structuri teritoriale, pe baza hotărârii consiliului director, prin care le este alocat patrimoniul.
+
+(2) Filiala este condusă de un consiliu director propriu, alcătuit din cel puțin 3 membri.
+
+(3) Dispozițiile art. 13 alin. (2) și (4) se aplica în mod corespunzător.
+
+(4) Filialele fundațiilor care desfășoară și activități religioase și personalul desemnat pentru oficierea slujbelor religioase se comunică, spre evidență, Secretariatului de Stat pentru Culte.

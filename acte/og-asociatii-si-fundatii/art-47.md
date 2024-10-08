@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 47
+
+Asociațiile, fundațiile și federațiile pot înființa societăți comerciale. Dividendele obținute de asociații, fundații și federații din activitățile acestor societăți comerciale, dacă nu se reinvestesc în aceleași societăți comerciale, se folosesc în mod obligatoriu pentru realizarea scopului asociației, fundației sau federației.

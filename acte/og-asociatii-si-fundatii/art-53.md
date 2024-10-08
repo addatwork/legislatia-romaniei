@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 53
+
+Litigiile născute în legătură cu aplicarea dispozițiilor prezentului capitol se soluționează în conformitate cu Legea nr. 554/2004.

@@ -1,0 +1,15 @@
+---
+articol: 75
+titlu: ""
+cale: ["Capitolul X"]
+---
+
+# Articolul 75
+
+(1) Registrul național al persoanelor juridice fără scop patrimonial este public, cu excepția datelor care se supun reglementărilor privind protecția datelor cu caracter personal și a datelor din evidența privind beneficiarii reali ai asociațiilor și fundațiilor.
+
+(2) Ministerul Justiției eliberează, pe cheltuiala persoanei solicitante, copii certificate de pe înregistrările efectuate în Registrul național și de pe înscrisurile doveditoare, cu excepția datelor care se supun reglementărilor privind protecția datelor cu caracter personal.
+
+(3) Înscrisurile prevăzute la alin. (2) pot fi cerute și eliberate și prin corespondență.
+
+(4) Datele din Registrul național pot fi redate și arhivate și sub forma de înregistrări pe microfilme și pe suporturi accesibile echipamentelor de prelucrare automată a datelor.
