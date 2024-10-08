@@ -10,4 +10,4 @@ cale: ["Titlul I", "Capitolul III"]
 
 (2) Hotărârile judecătorești pot fi desființate sau modificate numai în căile de atac prevăzute de lege și exercitate conform dispozițiilor legale.
 
-(3) Hotărârile judecătorești pot fi semnate și cu semnătură electronică calificată.
+(3) Hotărârile judecătorești pot fi semnate și cu semnătură electronică calificată sau cu semnătură electronică avansată bazată pe un certificat emis de o autoritate sau o instituție publică din România.
