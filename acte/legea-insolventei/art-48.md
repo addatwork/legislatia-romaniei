@@ -12,7 +12,7 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 2-a", "§3"]
 
 (3) Creditorii pot fi reprezentați în adunare prin împuterniciți cu procură specială sau, în cazul creditorilor bugetari și al celorlalte persoane juridice, cu delegație semnată de conducătorul unității.
 
-(4) Dacă prin lege nu se interzice în mod expres, creditorii vor putea vota și prin corespondență. Scrisoarea prin care își exprimă votul, semnată de creditor, sau înscrisul în format electronic căruia i s-a încorporat, atașat ori asociat semnătura electronică extinsă, bazată pe un certificat valabil, pot fi comunicate prin orice mijloace, până în ziua și la ora fixată pentru exprimarea votului, administratorului judiciar sau lichidatorului judiciar.
+(4) Dacă prin lege nu se interzice în mod expres, creditorii vor putea vota și prin corespondență. Scrisoarea prin care își exprimă votul, semnată de creditor, sau înscrisul în format electronic semnat cu o semnătură electronică calificată sau, după caz, cu o semnătură electronică avansată creată cu un certificat pentru semnătură electronică emis de o autoritate sau o instituție publică din România poate fi comunicat prin orice mijloace, până în ziua și la ora fixată pentru exprimarea votului, administratorului judiciar sau lichidatorului judiciar.
 
 (5) La ședințele adunării creditorilor, salariații debitorului vor putea fi reprezentați de un delegat din rândul acestora, care va vota pentru întreaga valoare a creanțelor reprezentând salariile și alte drepturi bănești ce li se cuvin.
 
