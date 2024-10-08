@@ -6,7 +6,7 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea 1"]
 
 # Articolul 28
 
-(1) Accesul unei persoane autorizate în Registrul electoral se face prin utilizarea datelor de autentificare furnizate de Autoritatea Electorală Permanentă sau prin utilizarea unei semnături electronice extinse bazate pe un certificat calificat eliberat de un furnizor de servicii de certificare acreditat, generată prin intermediul unui dispozitiv securizat de creare a semnăturii și care permite identificarea certă a persoanei autorizate.
+(1) Accesul unei persoane autorizate în Registrul electoral se face prin utilizarea datelor de autentificare furnizate de Autoritatea Electorală Permanentă sau prin utilizarea unei semnături electronice calificate ori a unei semnături electronice avansate create cu un certificat pentru semnătură electronică emis de o autoritate sau o instituție publică din România.
 
 (2) Primarii și Ministerul Afacerilor Externe transmit lista persoanelor desemnate în vederea autorizării Autorității Electorale Permanente, în termen de 45 de zile de la data intrării în vigoare a prezentei legi.
 
