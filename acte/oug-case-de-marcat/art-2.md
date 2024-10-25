@@ -43,3 +43,5 @@ p) Abrogată.
 q) comerțul de tip cash and carry desfășurat de comercianții care vând mărfuri prin sistemul de autoservire către persoane fizice înregistrate în baza de date a vânzătorului, în scopul utilizării acestora ca produse consumabile;
 
 r) transportul rutier internațional contra cost de persoane.
+
+s) serviciile de încărcare a vehiculelor electrice a căror contravaloare se încasează prin intermediul automatelor comerciale exclusiv prin utilizarea cardurilor de credit/debit și/sau a aplicațiilor de tip portofel electronic.
