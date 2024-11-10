@@ -16,4 +16,4 @@ b) scutirea de la plata chiriei pentru suprafețele locative cu destinație de l
 
 (3) Beneficiază de prevederile alin. (2) și familia sau reprezentantul legal pe perioada în care are în îngrijire un copil ori un adult cu handicap grav.
 
-(4) Beneficiază de prevederile alin. (2) lit. b) și adultul cu handicap accentuat.
+(4) Beneficiază de prevederile alin. (2) lit. b) și adultul cu handicap accentuat și familia sau reprezentantul legal pe perioada în care are în îngrijire un minor ori un adult cu handicap accentuat.
