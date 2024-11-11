@@ -13,3 +13,7 @@ cale: []
 (3) Este interzisă modificarea datelor înregistrate în Sistemul RO e-Transport referitoare la transporturile de bunuri după prezentarea în punctul rutier de trecere a frontierei la intrarea în România sau la locul de import, respectiv după punerea efectivă în mișcare a vehiculului pe drumurile publice, după caz.
 
 (4) Este interzisă descărcarea pe teritoriul României a bunurilor care fac obiectul tranzacțiilor intracomunitare aflate în tranzit, cu excepția celor care fac obiectul depozitării sau formării unui nou transport din una sau mai multe partide de bunuri.
+
+(5) Prin excepție de la prevederile alin. (3), denumirea, caracteristicile, cantitățile și contravaloarea bunurilor transportate pot fi modificate după expirarea termenului de valabilitate a codului UIT, până cel mai târziu la data de 25 a lunii următoare celei în care s-a finalizat transportul de bunuri.
+
+(6) Operațiunea de modificare a datelor prevăzute la alin. (5) reprezintă informație referitoare la profilele de risc specifice contribuabililor persoane fizice și juridice, conform prevederilor Ordonanței de urgență a Guvernului nr. 116/2023 privind unele măsuri pentru gestionarea și evidențierea veniturilor curente ale bugetului public prin implementarea unor proiecte de digitalizare, cu modificările ulterioare.
