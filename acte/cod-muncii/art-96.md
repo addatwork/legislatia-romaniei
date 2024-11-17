@@ -8,7 +8,7 @@ cale: ["Titlul II", "Capitolul VII"]
 
 (1) Pe toată durata misiunii salariatul temporar beneficiază de salariul plătit de agentul de muncă temporară.
 
-(2) Salariul primit de salariatul temporar pentru fiecare misiune se stabilește prin negociere directă cu agentul de muncă temporară și nu poate fi mai mic decât salariul minim brut pe țară garantat în plată.
+(2) Salariul primit de salariatul temporar pentru fiecare misiune se stabilește prin negociere directă cu agentul de muncă temporară și nu poate fi mai mic decât salariul de bază minim brut prevăzut la art. 160 alin. (3).
 
 (3) Agentul de muncă temporară este cel care reține și virează toate contribuțiile și impozitele datorate de salariatul temporar către bugetele statului și plătește pentru acesta toate contribuțiile datorate în condițiile legii.
 
