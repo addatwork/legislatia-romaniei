@@ -22,7 +22,9 @@ A. Funcții publice corespunzătoare categoriei înalților funcționari publici
 
 5. inspector guvernamental.
 
-6. secretar general al instituției prefectului.
+6. secretar general al instituției prefectului;
+
+7. inspector general de stat.
 
 B. Funcții publice de conducere
 
@@ -74,7 +76,7 @@ A. Funcții publice de conducere
 
 10. controlor financiar șef adjunct;
 
-11. inspector general de stat;
+11. abrogat;
 
 12. inspector general de stat adjunct;
 
