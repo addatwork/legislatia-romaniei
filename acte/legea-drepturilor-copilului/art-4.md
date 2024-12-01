@@ -27,3 +27,7 @@ h) înstrăinare părintească - formă a violenței psihologice prin care unul 
 i) părinte/persoană care înstrăinează - părintele/persoana care se face responsabil/responsabilă de existența unei situații de înstrăinare părintească;
 
 j) părinte înstrăinat - părintele față de care copilul manifestă reținere sau ostilitate, nejustificată sau disproporționată.
+
+k) proces decizional - procesul deliberativ desfășurat de autoritățile publice centrale și locale;
+
+l) consultare - colaborarea și comunicarea transparentă în procesul de luare a deciziilor între reprezentanții copiilor și reprezentanții autorităților publice centrale și locale, în ceea ce privește politicile publice cu efect direct asupra lor.

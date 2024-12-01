@@ -1,16 +1,16 @@
 {
   "cod": "legea-drepturilor-copilului",
   "titlu": "Legea drepturilor copilului (Legea nr. 272/2004)",
-  "in_vigoare_din": "2024-08-12",
+  "in_vigoare_din": "2024-12-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 159 din 5 martie 2014",
   "act_modificator": {
-    "titlu": "Ordonanța Guvernului nr. 27/2024",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 789 din 9 august 2024",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/286772"
+    "titlu": "Legea nr. 295/2024",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.187 din 28 noiembrie 2024",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/291475"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/286109",
-  "articole": 162,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/290837",
+  "articole": 165,
   "cuprins": [
     {
       "nivel": 0,
@@ -151,6 +151,11 @@
       "nivel": 0,
       "eticheta": "Capitolul XI",
       "denumire": "Răspunderi și sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul XI^1",
+      "denumire": "Participarea copiilor în procesul decizional"
     },
     {
       "nivel": 0,
