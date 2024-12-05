@@ -20,9 +20,11 @@ c) întocmirea și utilizarea documentelor justificative și contabile pentru to
 
 d) efectuarea inventarierii;
 
-e^1) întocmirea și depunerea în termenul legal la unitățile teritoriale ale Ministerului Finanțelor a rapoartelor prevăzute de art. 28 alin. (7) și art. 29 alin. (2^1);
+e) întocmirea, semnarea și depunerea în termenul legal la Agenția Națională de Administrare Fiscală a situațiilor financiare anuale și, după caz, a situațiilor financiare anuale consolidate, a situațiilor financiare interimare, precum și a raportărilor contabile;
 
-f) întocmirea, semnarea și depunerea la Ministerul Finanțelor Publice și la unitățile teritoriale ale acestuia, precum și la instituțiile publice ierarhic superioare a situațiilor financiare trimestriale și anuale ale instituțiilor publice, potrivit legii;
+e^1) întocmirea și depunerea în termenul legal la Agenția Națională de Administrare Fiscală a rapoartelor prevăzute de art. 28 alin. (7) și art. 29 alin. (2^1);
+
+f) întocmirea, semnarea și depunerea la Ministerul Finanțelor Publice și la Agenția Națională de Administrare Fiscală, precum și la instituțiile publice ierarhic superioare a situațiilor financiare trimestriale și anuale ale instituțiilor publice, potrivit legii;
 
 g) depunerea declarației din care să rezulte că persoanele prevăzute la art. 1 alin. (1)-(3) nu au desfășurat activitate, respectiv a înștiințării prevăzute la art. 27 alin. (6) lit. b);
 

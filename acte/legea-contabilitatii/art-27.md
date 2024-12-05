@@ -18,7 +18,7 @@ cale: ["Capitolul IV"]
 
 (6) Persoanele care optează pentru un exercițiu financiar diferit de anul calendaristic, potrivit alin. (3) și (5), au următoarele obligații:
 
-a) să întocmească și să depună raportări contabile anuale la unitățile teritoriale ale Ministerului Finanțelor Publice, în condițiile prevăzute la art. 37;
+a) să întocmească și să depună raportări contabile anuale la Agenția Națională de Administrare Fiscală, în condițiile prevăzute la art. 37;
 
 b) să înștiințeze în scris unitatea teritorială a Ministerului Finanțelor Publice despre exercițiul financiar ales, cu cel puțin 30 de zile calendaristice înainte de începutul exercițiului financiar ales. Persoanele nou-înființate depun înștiințarea respectivă în termen de 30 de zile calendaristice de la data înființării.
 

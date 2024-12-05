@@ -6,19 +6,27 @@ cale: ["Capitolul IV"]
 
 # Articolul 36
 
-(1) Persoanele prevăzute la art. 1 alin. (1)-(3) depun un exemplar al situațiilor financiare anuale la unitățile teritoriale ale Ministerului Finanțelor Publice, după cum urmează:
+(1) Persoanele prevăzute la art. 1 alin. (1)-(3) depun un exemplar al situațiilor financiare anuale la organul fiscal competent din subordinea Agenției Naționale de Administrare Fiscală, după cum urmează:
 
-a) societățile comerciale, societățile/companiile naționale, regiile autonome, institutele naționale de cercetare-dezvoltare, subunitățile fără personalitate juridică din România care aparțin unor persoane juridice cu sediul în străinătate, cu excepția subunităților deschise în România de societăți rezidente în state aparținând Spațiului Economic European, în termen de 150 de zile de la încheierea exercițiului financiar;
+a) societățile reglementate de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, societățile/companiile naționale, regiile autonome, institutele naționale de cercetare-dezvoltare, subunitățile fără personalitate juridică din România care aparțin unor persoane juridice cu sediul în străinătate, cu excepția subunităților deschise în România de societăți rezidente în state aparținând Spațiului Economic European, până la data de 31 mai inclusiv a exercițiului financiar următor celui de raportare;
 
-b) celelalte persoane juridice, în termen de 120 de zile de la încheierea exercițiului financiar.
+b) celelalte persoane juridice, până la data de 30 aprilie inclusiv a exercițiului financiar următor celui de raportare.
 
-(2) Persoanele juridice care de la constituire nu au desfășurat activitate, precum și subunitățile fără personalitate juridică din România care aparțin unor persoane juridice cu sediul în străinătate, care de la constituire nu au desfășurat activitate, depun o declarație în acest sens, în termen de 60 de zile de la încheierea exercițiului financiar, la unitățile teritoriale ale Ministerului Finanțelor Publice.
+(1^1) În cazul în care datele prevăzute la alin. (1) sunt zile nelucrătoare, ultima zi de raportare este prima zi lucrătoare următoare acestora.
 
-(3) Pe perioada lichidării, persoanele juridice aflate în lichidare, potrivit legii, depun, în termen de 90 de zile de la încheierea fiecărui an calendaristic, la unitățile teritoriale ale Ministerului Finanțelor Publice o raportare contabilă anuală, al cărei conținut se stabilește prin ordin al ministrului finanțelor publice.
+(1^2) Entitățile care au optat pentru un exercițiu financiar diferit de anul calendaristic depun situațiile financiare anuale în termen de 150 de zile calendaristice de la încheierea exercițiului financiar astfel ales, calculate începând cu data ulterioară celei la care se referă respectivele situații financiare anuale.
 
-(4) Situațiile financiare anuale întocmite în vederea efectuării operațiunilor de fuziune, divizare ori transformare sau a lichidării persoanelor respective se depun la unitățile teritoriale ale Ministerului Finanțelor în condițiile prevăzute de reglementările contabile emise în acest sens.
+(1^3) Fac excepție de la prevederile alin. (1^2) entitățile prevăzute la art. 36 alin. (1) lit. b), care au optat pentru un exercițiu financiar diferit de anul calendaristic. Acestea depun situațiile financiare anuale în termen de 120 de zile calendaristice de la încheierea exercițiului financiar astfel ales, calculate începând cu data ulterioară celei la care se referă respectivele situații financiare anuale.
 
-(5) Consiliul de administrație, respectiv directoratul societății-mamă, definită astfel de reglementările contabile aplicabile, este obligat să depună la unitățile teritoriale ale Ministerului Finanțelor Publice situațiile financiare anuale consolidate, potrivit prevederilor legale în vigoare, în termen de 15 zile de la aprobarea acestora, dar nu mai târziu de 8 luni de la încheierea exercițiului financiar al societății-mamă.
+(1^4) În cazul în care termenele prevăzute la alin. (1^2) și (1^3) corespund unor zile nelucrătoare, ultima zi de raportare este prima zi lucrătoare următoare acestora.
+
+(2) Persoanele juridice care de la constituire nu au desfășurat activitate, precum și subunitățile fără personalitate juridică din România care aparțin unor persoane juridice cu sediul în străinătate, care de la constituire nu au desfășurat activitate, depun o declarație în acest sens, în termen de 60 de zile de la încheierea exercițiului financiar, la Agenția Națională de Administrare Fiscală.
+
+(3) Pe perioada lichidării, persoanele juridice aflate în lichidare, potrivit legii, depun, în termen de 90 de zile de la încheierea fiecărui an calendaristic, la Agenția Națională de Administrare Fiscală o raportare contabilă anuală, al cărei conținut se stabilește prin ordin al ministrului finanțelor publice.
+
+(4) Situațiile financiare anuale întocmite în vederea efectuării operațiunilor de fuziune, divizare ori transformare sau a lichidării persoanelor respective se depun la Agenția Națională de Administrare Fiscală în condițiile prevăzute de reglementările contabile emise în acest sens.
+
+(5) Consiliul de administrație, respectiv directoratul societății-mamă, definită astfel de reglementările contabile aplicabile, este obligat să depună la Agenția Națională de Administrare Fiscală situațiile financiare anuale consolidate, potrivit prevederilor legale în vigoare, în termen de 15 zile de la aprobarea acestora, dar nu mai târziu de 8 luni de la încheierea exercițiului financiar al societății-mamă.
 
 (6) Instituțiile publice ai căror conducători au calitatea de ordonatori de credite, precum și direcțiile generale ale finanțelor publice județene și a municipiului București depun un exemplar al situațiilor financiare trimestriale și anuale la instituțiile ierarhic superioare la termenele prevăzute la alin. (7)-(10).
 
@@ -45,3 +53,5 @@ b) în termen de 20 de zile de la încheierea trimestrului de referință.
 a) în termen de 40 de zile de la încheierea exercițiului financiar;
 
 b) în termen de 30 de zile de la încheierea trimestrului de referință.
+
+(11) Începând cu data de 1 ianuarie 2026, formularele din sfera raportării situațiilor financiare, rapoartele de situații financiare, notele, precum și alte documente care însoțesc situațiile financiare la instituțiile publice se transmit exclusiv în format electronic.

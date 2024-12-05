@@ -10,7 +10,7 @@ cale: ["Capitolul IV"]
 
 (1^1) Prevederile alin. (1) se aplică și în cazul fuziunii, divizării și transformării, precum și în situația lichidării, în condițiile legii, caz în care situațiile financiare au aceleași componente cu situațiile financiare anuale.
 
-(2) Ministerul Finanțelor Publice poate stabili întocmirea și depunerea la unitățile teritoriale ale Ministerului Finanțelor Publice a situațiilor financiare sau a unor raportări contabile și la alte perioade decât anual, în cadrul exercițiului financiar, doar de către persoanele care au realizat o cifră de afaceri mai mare decât echivalentul în lei a 1.000.000 euro la sfârșitul exercițiului financiar precedent.
+(2) Ministerul Finanțelor Publice poate stabili întocmirea și depunerea la Agenția Națională de Administrare Fiscală a situațiilor financiare sau a unor raportări contabile și la alte perioade decât anual, în cadrul exercițiului financiar, doar de către persoanele care au realizat o cifră de afaceri mai mare decât echivalentul în lei a 1.000.000 euro la sfârșitul exercițiului financiar precedent.
 
 (2^1) Situațiile financiare și raportările contabile prevăzute la alin. (2) se păstrează timp de 10 ani.
 
@@ -28,9 +28,9 @@ cale: ["Capitolul IV"]
 
 (8^1) Persoanele prevăzute la art. 1 alin. (1) care optează pentru repartizarea trimestrială de dividende au obligația să întocmească situații financiare interimare.
 
-(9) Instituțiile publice întocmesc situații financiare trimestriale și anuale, conform normelor elaborate de Ministerul Finanțelor Publice.
+(9) Instituțiile publice întocmesc situații financiare trimestriale și anuale, conform normelor elaborate de Ministerul Finanțelor, și se păstrează timp de 10 ani.
 
-(10) Situațiile financiare anuale și raportările contabile se semnează de către directorul economic, contabilul-șef sau altă persoană împuternicită să îndeplinească această funcție.
+(10) Situațiile financiare anuale și raportările contabile se semnează de către reprezentantul legal, precum și de către directorul economic, contabilul-șef sau altă persoană împuternicită să îndeplinească această funcție, angajată potrivit legii.
 
 (11) Situațiile financiare anuale și raportările contabile pot fi întocmite și semnate de persoane fizice sau juridice, autorizate potrivit legii, membre ale Corpului Experților Contabili și Contabililor Autorizați din România.
 

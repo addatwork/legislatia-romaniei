@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 35
 
-(1) Situațiile financiare anuale și, după caz, situațiile financiare anuale consolidate se depun la unitățile teritoriale ale Ministerului Finanțelor Publice, în conformitate cu prevederile legale în vigoare.
+(1) Situațiile financiare anuale și, după caz, situațiile financiare anuale consolidate se depun la Agenția Națională de Administrare Fiscală, în conformitate cu prevederile legale în vigoare.
 
 (2) Acționarii și angajații unei societăți au dreptul să se informeze în legătură cu situațiile financiare anuale la sediul social al societății sau al societății-mamă, fără nicio discriminare.
 
