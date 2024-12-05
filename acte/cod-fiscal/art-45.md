@@ -49,3 +49,9 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 (19) Costurile excedentare ale îndatorării reportate la 31 decembrie 2023 potrivit prevederilor art. 40^2 se alocă, pentru aplicarea alin. (4) al acestui articol în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
 
 (20) Prevederile art. 18^1 alin. (11^1) se aplică și pentru determinarea impozitului minim pe cifra de afaceri aferent anului fiscal 2024/anului fiscal modificat care începe în anul 2024.
+
+(21) Contribuabilii care intră sub incidența art. 46^1 și art. 46^2 din titlul II^1, pe perioada aplicării acestor prevederi, sunt exceptați de la aplicarea prevederilor art. 18^1.
+
+(22) În cazul grupului fiscal, prevederile art. 46^1 și 46^2 din titlul II^1 se aplică în mod corespunzător de către membri, în funcție de situația individuală.
+
+(23) Începând cu anul fiscal 2025, respectiv anul fiscal modificat care începe în anul 2025, trimiterea la prevederile art. 18^3 alin. (2) și (9) din cadrul art. 40^2 se consideră efectuată la prevederile art. 46^2 alin. (2) și (7).
