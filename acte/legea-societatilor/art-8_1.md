@@ -6,7 +6,7 @@ cale: ["Titlul II", "Capitolul I"]
 
 # Articolul 8^1
 
-Datele de identificare prevăzute la art. 7 lit. a), e), e^1) și f^1), respectiv la art. 8 lit. a), g), h) și k^1) includ:
+Datele de identificare prevăzute la art. 7 lit. a), e) și e^1), respectiv la art. 8 lit. a), g) și h) includ:
 
 a) pentru persoanele fizice: numele, prenumele, codul numeric personal și, dacă este cazul, echivalentul acestuia, potrivit legislației naționale aplicabile, locul și data nașterii, domiciliul/reședința și cetățenia, actul de identitate/pașaportul, seria, numărul, emitentul, data eliberării, perioada de valabilitate;
 

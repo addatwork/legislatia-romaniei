@@ -38,7 +38,7 @@ j) durata societății;
 
 k) modul de distribuire a beneficiilor și de suportare a pierderilor;
 
-k^1) după caz, datele de identificare a beneficiarilor reali și a modalităților în care se exercită controlul asupra societății;
+k^1) abrogată;
 
 l) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
 

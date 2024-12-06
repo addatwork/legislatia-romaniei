@@ -24,7 +24,7 @@ e^1) în cazul societăților cu răspundere limitată, dacă sunt numiți cenzo
 
 f) partea fiecărui asociat la beneficii și la pierderi;
 
-f^1) după caz, acolo unde legea prevede, datele de identificare a beneficiarilor reali și a modalităților în care se exercită controlul asupra societății;
+f^1) abrogată;
 
 g) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
 
