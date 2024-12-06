@@ -1,0 +1,9 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 43
+
+Suspendarea și încetarea suspendării se dispun prin ordin de ministrul justiției, la propunerea Biroului executiv al Consiliului Uniunii, la cererea notarului public sau din oficiu.

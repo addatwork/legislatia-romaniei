@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 36
+
+(1) Notarul public este numit de ministrul justiției, la propunerea Biroului Executiv al Consiliului Uniunii, în baza cererii celui interesat și după ce face dovada îndeplinirii condițiilor prevăzute la art. 22.
+
+(2) În ordinul de numire în funcție se menționează circumscripția judecătoriei și localitatea în care este numit notarul public.

@@ -1,0 +1,23 @@
+---
+articol: 77
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 77
+
+(1) Sancțiunile disciplinare se aplică în raport cu gravitatea abaterii disciplinare săvârșite și sunt următoarele:
+
+a) avertisment scris;
+
+b) amendă de la 5.000 lei la 40.000 lei;
+
+c) suspendarea notarului public din exercițiul funcției pe o durată de cel mult 6 luni;
+
+d) excluderea notarului public din profesie.
+
+(2) În cazul abaterilor prevăzute la art. 74 lit. a), d), e), k), n), r) și s), Consiliul de disciplină poate dispune și obligarea notarului public sancționat să urmeze, în termen de 3 luni de la rămânerea definitivă a hotărârii prin care acesta a fost sancționat, una dintre formele de pregătire profesională în cadrul INR.
+
+(3) Hotărârea definitivă constituie titlu executoriu.
+
+(4) Amenda prevăzută la alin. (1) lit. b) se face venit la bugetul Uniunii.

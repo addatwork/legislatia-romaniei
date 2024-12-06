@@ -1,0 +1,13 @@
+---
+articol: 81
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 81
+
+(1) Organele de ordine publică vor acorda sprijin notarilor publici, în cazul în care aceștia sunt împiedicați să își exercite atribuțiile. De asemenea, autoritățile administrației publice locale au obligația ca în cadrul atribuțiilor lor să acorde notarilor publici concursul solicitat pentru îndeplinirea actelor notariale.
+
+(2) Instituțiile publice și private au obligația să furnizeze, în condițiile legii, informațiile pe care le solicită notarii publici în cadrul procedurilor succesorale notariale.
+
+(3) În toate celelalte cazuri, instituțiile prevăzute la alin. (2) vor furniza informații în baza protocoalelor încheiate cu Uniunea.

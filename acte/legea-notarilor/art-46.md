@@ -1,0 +1,9 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 46
+
+Până la data de 31 martie a fiecărui an, Consiliul Uniunii are obligația să întocmească tabloul anual al notarilor publici și să îl publice în Monitorul Oficial al României, Partea I. Tabloul anual al notarilor publici se actualizează permanent, pe baza datelor furnizate de către Camere, se comunică Ministerului Justiției și se postează pe pagina de internet a Uniunii.

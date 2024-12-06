@@ -1,0 +1,29 @@
+---
+articol: 85
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 85
+
+(1) Părțile participante la actul notarial pot fi identificate de notarul public prin mențiunea în încheiere că ele sunt cunoscute personal de acesta. În cazul în care notarul public nu cunoaște părțile, este obligat să procedeze la verificarea identității acestora, în vederea încheierii unui act sau îndeplinirii unei proceduri notariale, după caz, prin:
+
+a) acte de identitate prevăzute de lege;
+
+b) pașapoarte, în condițiile legii;
+
+c) atestarea avocatului care asistă partea, identificarea acestuia făcându-se în condițiile lit. a) sau b).
+
+(2) În situația în care notarul public are suspiciuni cu privire la identitatea părților, iar actul de identitate este eliberat de autoritățile române, va verifica actul de identitate prezentat. În vederea verificării, notarul public are acces la Registrul național de evidență a persoanelor.
+
+(3) Elementele obligatorii de identificare a persoanelor sunt:
+
+a) pentru persoana fizică română sau rezidentă în România: numele, prenumele, codul numeric personal, domiciliul sau reședința obișnuită;
+
+b) pentru străini persoane fizice, nerezidenți în România: numele, prenumele, cetățenia și reședința obișnuită declarată, dacă nu reiese din actul în baza căruia s-a stabilit identitatea;
+
+c) pentru persoana juridică de naționalitate română: denumirea, sediul social și codul unic de identificare sau numărul de înregistrare în registrele speciale pentru asociații și fundații, după caz;
+
+d) pentru persoana juridică străină: denumirea, sediul social, naționalitatea și numărul de înregistrare emis de autoritatea competentă din țara de origine;
+
+e) pentru persoana fizică autorizată: numele, prenumele, codul unic de înregistrare fiscală, domiciliul sau reședința profesională cu specificarea activității desfășurate.

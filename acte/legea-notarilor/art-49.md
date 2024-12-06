@@ -1,0 +1,27 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 6-a"]
+---
+
+# Articolul 49
+
+Președintele Colegiului director al Camerei are următoarele atribuții:
+
+a) reprezintă Camera în raporturile cu terții;
+
+b) desemnează notarul public care va elibera, în condițiile legii, certificatul european de moștenitor, în situația în care arhiva succesorală a notarului public care a emis actul se află în administrarea Camerei;
+
+c) desemnează, la cerere sau din oficiu, în cazuri excepționale, un notar public care să asigure funcționarea unui alt birou de notar public;
+
+d) angajează personalul de specialitate și auxiliar, în numărul și în structura stabilite de Colegiul director al Camerei;
+
+e) coordonează și conduce compartimentele prevăzute în structura organizatorică a Camerei;
+
+f) convoacă și conduce ședințele Colegiului director al Camerei și ale Adunării generale a Camerei;
+
+g) ordonanțează cheltuielile bugetare ale Camerei;
+
+h) aprobă, la cererea părților, transferul dosarului succesoral;
+
+i) îndeplinește orice alte atribuții prevăzute de lege, regulament, statut și de actele normative cu caracter intern.

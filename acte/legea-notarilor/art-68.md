@@ -1,0 +1,9 @@
+---
+articol: 68
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 68
+
+Notarul public are dreptul la concediu de odihnă de 30 de zile lucrătoare, în condițiile stabilite prin statut. Notarul public are obligația de a înștiința Camera în circumscripția căreia își desfășoară activitatea în legătură cu perioada în care va efectua concediul de odihnă.

@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Activitatea notarială se realizează de notarii publici prin acte notariale și consultații juridice notariale, în condițiile prezentei legi.

@@ -1,0 +1,15 @@
+---
+articol: 98
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 98
+
+(1) Actele autentice notariale se întocmesc într-un singur exemplar original, care se păstrează în arhiva notarului public.
+
+(2) Exemplarul original al înscrisului autentificat, împreună cu anexele care fac parte integrantă din acest înscris, se semnează în fața notarului public de către părți sau de către reprezentanții lor și, după caz, de cei chemați a încuviința actele pe care părțile le întocmesc, de martorii-asistenți, atunci când este cerută prezența lor, și, după caz, de cel care a redactat înscrisul, în condițiile prezentei legi.
+
+(3) Prin anexa care face parte integrantă din înscris se înțelege orice înscris atașat înscrisului principal, care detaliază sau completează conținutul acestuia din urmă și a fost declarat ca atare de către părți. Înscrisurile care constituie documentația necesară autentificării se rețin la dosarul actului și nu se consideră anexe.
+
+(4) Părțile vor primi un duplicat de pe actul original. Duplicatul actului notarial are forța probantă prevăzută de lege ca și originalul actului.

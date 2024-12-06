@@ -1,0 +1,9 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 13
+
+Notarii publici pot da și alte consultații juridice în materie notarială decât cele privind conținutul actelor pe care le îndeplinesc și pot participa, în calitate de specialiști desemnați de părți, la pregătirea și întocmirea unor acte juridice cu caracter notarial.

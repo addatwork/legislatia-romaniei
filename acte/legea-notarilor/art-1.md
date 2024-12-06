@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Activitatea notarială asigură persoanelor fizice și juridice constatarea raporturilor juridice civile sau comerciale nelitigioase, precum și exercițiul drepturilor și ocrotirea intereselor, în conformitate cu legea.

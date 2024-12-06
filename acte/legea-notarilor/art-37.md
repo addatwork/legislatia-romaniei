@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 37
+
+După împlinirea vârstei de 75 de ani, notarul public își poate exercita funcția numai dacă prezintă anual un certificat medical privind îndeplinirea condiției prevăzute la art. 22 alin. (1) lit. g).

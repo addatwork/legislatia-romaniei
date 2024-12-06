@@ -1,0 +1,23 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 7-a"]
+---
+
+# Articolul 62
+
+(1) În vederea administrării registrelor prevăzute la art. 164, în cadrul și sub autoritatea Uniunii se înființează, se organizează și funcționează CNARNN, ca entitate cu personalitate juridică, în condițiile stabilite prin regulamentul propriu, aprobat de Biroul executiv al Consiliului Uniunii.
+
+(2) CNARNN asigură administrarea, organizarea și funcționarea registrelor naționale notariale prevăzute la art. 164, precum și a altor activități stabilite prin regulamentul propriu.
+
+(3) CNARNN are sediul în municipiul București. CNARNN are sigiliu propriu, care cuprinde denumirea sa și stema României, și siglă proprie și se înființează, se organizează și funcționează, fără îndeplinirea altor formalități, în baza prevederilor prezentei legi.
+
+(4) Costurile privind verificările și înscrierile în registrele prevăzute la art. 164 vor fi suportate de părțile interesate, iar tarifele privind înscrierea și verificarea în registre se vor stabili de către Biroul executiv al Consiliul Uniunii.
+
+(5) În cazul în care înscrierile și verificările în registrele prevăzute la art. 164 se solicită de către instituțiile publice, acestea se vor efectua cu scutire de tarif.
+
+(6) Tarifele pentru înscriere sau verificare în registre se vor putea încasa de către notarii publici de la părți și se vor vira CNARNN în baza facturilor emise de către acesta.
+
+(7) Fondurile acumulate de CNARNN vor fi utilizate pentru dezvoltarea instituției notarului public, pentru securizarea actului notarial și pentru perfecționarea profesională a corpului de notari publici.
+
+(8) Regulamentul de organizare și funcționare a CNARNN, precum și orice alte măsuri necesare organizării și funcționării acestuia se aprobă prin decizie a Biroului executiv al Consiliului Uniunii, care se publică în Monitorul Oficial al României, Partea I.

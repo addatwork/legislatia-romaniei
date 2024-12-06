@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 10
+
+Activitatea notarială se înfăptuiește în mod egal pentru toate persoanele, fără deosebire de rasă, de naționalitate, de origine etnică, de limbă, de religie, de sex, de opinie, de apartenență politică, de avere sau de origine socială.

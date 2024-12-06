@@ -1,0 +1,11 @@
+---
+articol: 71
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 71
+
+(1) Notarul public nu poate absenta de la birou mai mult de 5 zile lucrătoare consecutive, fără a informa Camera din care face parte și fără a asigura funcționarea arhivei biroului, în condițiile legii.
+
+(2) În cazul nerespectării dispozițiilor alin. (1), Camera Notarilor Publici poate delega, după caz, un alt notar public pentru îndeplinirea atribuțiilor notarului public absent, în condițiile prevăzute de Statutul Uniunii.

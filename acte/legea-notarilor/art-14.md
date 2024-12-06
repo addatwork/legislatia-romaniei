@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 14
+
+Notarul public poate desfășura, în condițiile legii, activități de agent al Arhivei Electronice de Garanții Reale Mobiliare, precum și alte activități decât cele prevăzute de prezenta lege, date în competența sa.

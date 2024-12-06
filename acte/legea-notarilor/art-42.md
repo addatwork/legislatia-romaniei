@@ -1,0 +1,41 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 42
+
+(1) Notarul public este suspendat din funcție:
+
+a) în caz de incompatibilitate;
+
+b) pe perioada interdicției de a-și exercita funcția, dispusă în condițiile legii sau ca măsură disciplinară;
+
+c) în caz de nedepunere a situației statistice lunare la termenul stabilit prin hotărârea Consiliului Uniunii, timp de două luni consecutiv;
+
+d) pentru neachitarea integrală, în termen de două luni de la scadență, a obligațiilor bănești profesionale, până la achitarea debitului și, după caz, a penalităților aferente acestuia; prin obligații bănești profesionale se înțeleg următoarele: cota de contribuție profesională datorată Uniunii Naționale a Notarilor Publici și Camerei Notarilor Publici, contribuția la sistemul propriu de pensii datorată Casei de Pensii a Notarilor Publici, contribuția de răspundere civilă datorată Casei de Răspundere Civilă a Notarilor Publici, tariful datorat pentru serviciile furnizate de Centrul Național de Administrare a Registrelor Naționale Notariale și alte obligații bănești profesionale;
+
+d^1) pentru neachitarea integrală, la scadență, a impozitelor, tarifelor și a oricăror alte obligații bănești datorate bugetului de stat sau bugetului local, în legătură cu exercitarea profesiei, până la achitarea integrală a debitului și, după caz, a penalităților aferente acestuia;
+
+e) în caz de incapacitate temporară de muncă;
+
+f) în cazul concediului pentru creșterea și îngrijirea copilului, în condițiile legii;
+
+g) în cazul în care împotriva notarului public s-a luat măsura arestării preventive sau a arestului la domiciliu, până la încetarea măsurii;
+
+h) la cererea formulată în scris;
+
+i) când suferă de o boală psihică, ce îl împiedică să își exercite funcția în mod corespunzător, în condițiile stabilite de regulament;
+
+j) în cazul prevăzut la art. 40 alin. (7).
+
+(2) În cazul prevăzut la alin. (1) lit. g), instanța de judecată comunică de îndată compartimentului de specialitate din cadrul Ministerului Justiției și Uniunii copia certificată a hotărârii judecătorești definitive prin care s-a dispus măsura arestării preventive a notarului public.
+
+(3) După expirarea perioadei prevăzute la alin. (1) lit. i), Camera, pe baza unei noi expertize, poate hotărî încetarea suspendării și repunerea în funcție a notarului, prelungirea acesteia sau, dacă boala este ireversibilă, propune încetarea din funcție, potrivit legii.
+
+(4) La suspendarea din exercițiul funcției, notarului public îi revine obligația predării de îndată Camerei a sigiliilor, registrelor și, după caz, a arhivei, în vederea păstrării pe perioada suspendării.
+
+(5) Suspendarea încetează dacă au dispărut împrejurările care au determinat-o.
+
+(6) În cazul suspendării din funcția de notar, termenul de suspendare începe să curgă de la data încheierii procesului-verbal de preluare a sigiliilor și închidere a registrelor.

@@ -1,0 +1,9 @@
+---
+articol: 44
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 44
+
+Pentru motive justificate, Camera va desemna, în condițiile prevăzute de regulamentul de aplicare a prezentei legi, un notar public pentru îndeplinirea atribuțiilor notarului public absent sau, după caz, a notarului public aflat în situațiile prevăzute la art. 89.

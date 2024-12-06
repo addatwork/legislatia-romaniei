@@ -1,0 +1,9 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 29
+
+Concursul de admitere în funcția de notar public pentru persoanele care au cel puțin 6 ani vechime într-o funcție de specialitate juridică se organizează de către INR, la solicitarea Consiliului Uniunii, ori de câte ori este necesar, dar cel puțin o dată la 2 ani.

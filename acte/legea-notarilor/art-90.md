@@ -1,0 +1,17 @@
+---
+articol: 90
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 90
+
+(1) Înscrisul autentic notarial este cel întocmit sau, după caz, primit și autentificat de către notarul public ori de către personalul misiunilor diplomatice și al oficiilor consulare, în forma și în condițiile stabilite prin prezenta lege.
+
+(2) Autentificarea înscrisului se face cu respectarea următoarei proceduri:
+
+a) stabilirea identității părților în condițiile art. 85;
+
+b) exprimarea consimțământului acestora cu privire la conținutul actului;
+
+c) semnătura acestora și data înscrisului.

@@ -1,0 +1,13 @@
+---
+articol: 83
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 83
+
+(1) Actele notariale se îndeplinesc, de regulă, în timpul programului de serviciu cu publicul, afișat în mod corespunzător.
+
+(2) Un act notarial se poate îndeplini și în afara sediului biroului notarului public, la cererea părții interesate, cu respectarea dispozițiilor legale privind competența.
+
+(3) În cazul în care întocmirea unui act notarial nu suferă amânare, din motive temeinic justificate, acesta va putea fi îndeplinit și în afara programului de lucru, la cererea părții interesate.

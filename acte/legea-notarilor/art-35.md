@@ -1,0 +1,9 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 35
+
+După numirea prin ordin al ministrului justiției, notarii publici care au obținut această calitate în condițiile art. 33 au obligația de a urma cursuri de pregătire practică pentru desfășurarea profesiei de notar, precum și pentru organizarea activității unui birou notarial, cursuri organizate de INR pe o perioadă stabilită de către Consiliul Uniunii, cu plata taxelor aferente.

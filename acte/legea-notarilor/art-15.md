@@ -1,0 +1,25 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 15
+
+În îndeplinirea atribuțiilor ce îi revin, notarul public are competență generală, cu excepțiile prevăzute în situațiile următoare:
+
+a) procedura succesorală notarială este de competența notarului public din biroul notarial situat în circumscripția teritorială a tribunalului în care defunctul și-a avut ultimul domiciliu și se soluționează numai la sediul biroului notarial;
+
+b) în cazul moștenirilor succesive, moștenitorii pot alege competența oricăruia dintre notarii publici care își desfășoară activitatea într-un birou notarial din circumscripția teritorială a tribunalului în care și-a avut ultimul domiciliu acela dintre autori care a decedat cel din urmă;
+
+c) actele de protest al cambiilor, al biletelor la ordin și al cecurilor se fac de notarul public din circumscripția teritorială a judecătoriei în care urmează a se face plata;
+
+d) eliberarea duplicatelor de pe actele notariale, îndreptarea erorilor materiale sau completarea omisiunilor vădite se face de notarul public în a cărui arhivă se află originalul actelor notariale;
+
+e) procedura divorțului este de competența notarului public cu sediul biroului în circumscripția judecătoriei în a cărei rază teritorială se află locul încheierii căsătoriei sau ultima locuință comună a soților;
+
+f) procedura eliberării încheierii cu privire la rezultatul verificărilor efectuate în Registrul de evidență a procedurilor succesorale al Camerelor și în registrele naționale notariale ale Uniunii se îndeplinește de notarul public competent, în condițiile legii, să efectueze procedura succesorală;
+
+f^1) procedura numirii asistentului pentru încheierea actelor juridice este de competența notarului public din biroul notarial situat în circumscripția judecătoriei în care majorul are domiciliul sau reședința;
+
+g) orice alte situații prevăzute de lege.

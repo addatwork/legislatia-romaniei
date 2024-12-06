@@ -1,0 +1,11 @@
+---
+articol: 87
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 87
+
+(1) Încălcarea cerințelor prevăzute la art. 84 se sancționează cu anularea, dacă nu pot fi îndreptate și au produs părții o vătămare care nu poate fi înlăturată în alt mod decât prin desființarea actului.
+
+(2) Îndreptarea erorilor și completarea omisiunilor se fac în condițiile art. 88, numai dacă acestea rezultă din lucrările actului, precum și din registrele notariale sau din alte evidențe ale biroului notarial.

@@ -1,0 +1,17 @@
+---
+articol: 78
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 78
+
+(1) Toate actele notariale se îndeplinesc la cerere.
+
+(2) Înscrisurile redactate de părți, de reprezentanții lor legali sau convenționali ori, după caz, acordurile de mediere vor fi verificate cu privire la îndeplinirea condițiilor de fond și formă, notarul public putându-le aduce modificările și completările corespunzătoare, cu acordul părților.
+
+(3) Pentru autentificarea unui acord de mediere, părțile din acord se prezintă personal sau prin reprezentant legal ori prin reprezentant convențional în baza unei procuri autentice, în vederea semnării în fața notarului public și îndeplinirii tuturor condițiilor de fond și de formă prevăzute de lege.
+
+(4) Înscrisurile referitoare la actele notariale se redactează potrivit voinței părților și în condițiile prevăzute de lege.
+
+(5) În cadrul lucrărilor de îndeplinire a actelor notariale, notarul public stabilește identitatea, domiciliul și capacitatea părților, în afara cazurilor în care se solicită dare de dată certă, întocmirea de copii legalizate sau acordarea de consultații juridice notariale.

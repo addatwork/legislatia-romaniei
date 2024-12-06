@@ -1,0 +1,9 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 8
+
+Actele notariale pot fi efectuate și de misiunile diplomatice și oficiile consulare ale României, precum și de alte instituții, în condițiile și limitele prevăzute de lege.

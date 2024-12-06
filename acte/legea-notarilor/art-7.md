@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 7
+
+Actul îndeplinit de notarul public, purtând sigiliul și semnătura acestuia, este de autoritate publică și are forța probantă și, după caz, forța executorie prevăzute de lege.

@@ -1,0 +1,9 @@
+---
+articol: 88
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 88
+
+Actele notariale care prezintă erori materiale sau omisiuni vădite pot fi îndreptate sau completate prin încheiere de către notarul public, la cerere sau din oficiu, cu acordul părților, dacă lucrările cuprind date care fac posibilă îndreptarea greșelilor sau completarea omisiunilor. Acordul părților se prezumă dacă, fiind legal citate, nu își manifestă opunerea. Despre îndreptarea sau completarea efectuată se face mențiune pe toate exemplarele actului.

@@ -1,0 +1,11 @@
+---
+articol: 91
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 91
+
+(1) Pentru autentificarea unui înscris, notarul public verifică și stabilește, în prealabil, identitatea părților, în condițiile art. 85.
+
+(2) Părțile pot fi reprezentate la autentificare printr-un mandatar cu procură specială autentică, cu excepțiile prevăzute de lege. În această situație, notarul public este obligat să verifice în Registrul național notarial de evidență a procurilor și revocărilor acestora, iar în cazul constatării revocării acesteia va respinge cererea de autentificare.

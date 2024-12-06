@@ -1,0 +1,11 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 6
+
+(1) Notarul public este liber să opteze și să își schimbe în orice moment opțiunea pentru una dintre formele de exercitare a funcției prevăzute de lege.
+
+(2) Cu respectarea prevederilor prezentei legi și ale statutului profesiei, o formă de exercitare a funcției de notar public se poate transforma în alta fără a intra în lichidare.

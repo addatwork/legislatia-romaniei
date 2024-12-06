@@ -1,0 +1,11 @@
+---
+articol: 79
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 79
+
+(1) Actele juridice pentru care legea prevede forma autentică ad validitatem vor fi redactate numai de notarii publici.
+
+(2) Consultațiile date de notarul public în domeniul juridic notarial sunt scrise sau verbale și se dau persoanelor fizice sau juridice, la solicitare sau pe bază de contract cu durată determinată.

@@ -1,0 +1,13 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 64
+
+(1) Notarii publici își exercită funcția și se bucură de stabilitate în funcție, neputând fi mutați în altă localitate fără acordul lor.
+
+(2) Pentru asigurarea secretului profesional, actele și lucrările cu caracter profesional aflate asupra notarului public sau în biroul său sunt inviolabile, acestea putând fi verificate sau ridicate numai în condițiile legii și în conformitate cu prevederile Codului de procedură penală, cu modificările și completările ulterioare.
+
+(3) Contactul profesional dintre notarul public și clientul său nu poate fi interzis sau restrâns.

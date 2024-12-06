@@ -1,0 +1,27 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 22
+
+(1) Notar public poate fi cel care îndeplinește următoarele condiții:
+
+a) este cetățean român, cetățean al unui stat membru al Uniunii Europene, cetățean al unui stat aparținând Spațiului Economic European sau cetățean al Confederației Elvețiene și are domiciliul sau reședința în România;
+
+b) are capacitate deplină de exercițiu;
+
+c) este licențiat în drept;
+
+d) nu are antecedente penale rezultate ca urmare a săvârșirii unei infracțiuni de serviciu sau în legătură cu serviciul ori a săvârșirii cu intenție a unei alte infracțiuni;
+
+e) se bucură de o bună reputație, constatată în condițiile stabilite prin statut;
+
+f) cunoaște limba română;
+
+g) este apt din punct de vedere medical și psihologic pentru exercitarea funcției;
+
+h) a deținut timp de 2 ani calitatea de notar stagiar, a absolvit Institutul Notarial Român și a promovat examenul de definitivat sau a exercitat timp de cel puțin 6 ani o funcție de specialitate juridică și a promovat concursul de admitere în funcția de notar public.
+
+(2) Dovada îndeplinirii condiției prevăzute la alin. (1) lit. g) se face în baza unui certificat medical și a unui aviz psihologic emise de către unități sanitare și cabinete psihologice acreditate potrivit legii și cu care Uniunea sau Camerele au încheiat protocoale de colaborare.

@@ -1,0 +1,33 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 7-a"]
+---
+
+# Articolul 55
+
+(1) În cadrul Uniunii se constituie și funcționează:
+
+a) Institutul Notarial Român;
+
+b) Casa de răspundere civilă a notarilor publici;
+
+c) Casa de Pensii a Notarilor Publici;
+
+d) Centrul Național de Administrare a Registrelor Naționale Notariale;
+
+e) Comisia de cenzori;
+
+f) Consiliul de disciplină;
+
+g) Corpul de control;
+
+h) Redacția Buletinului Notarilor Publici;
+
+i) comisiile de specialitate ale Consiliului Uniunii;
+
+j) aparatul de specialitate și administrativ;
+
+k) Registrul național de evidență a notarilor publici, în care se înregistrează notarii publici și formele în care aceștia își exercită profesia.
+
+(2) La nivelul Uniunii se pot înființa și alte organisme potrivit legii, statutului profesiei sau actelor normative cu caracter intern.

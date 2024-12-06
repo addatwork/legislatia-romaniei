@@ -1,0 +1,9 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 30
+
+În termen de 15 zile de la data validării rezultatelor, candidații care au promovat concursul de admitere își exprimă opțiunile pentru ocuparea locurilor de notar public, în ordinea mediilor obținute pe locurile din cadrul Camerei în care s-au înscris la concurs și în limita locurilor cuprinse în ordinul de actualizare prevăzut la art. 21 alin. (3) lit. c).

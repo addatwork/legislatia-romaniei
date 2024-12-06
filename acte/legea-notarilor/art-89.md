@@ -1,0 +1,13 @@
+---
+articol: 89
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 89
+
+Notarul public nu poate îndeplini acte notariale, sub sancțiunea nulității, dacă:
+
+a) în cauză sunt părți sau interesați în orice calitate, el, soțul, ascendenții și descendenții lor;
+
+b) este reprezentantul legal ori împuternicitul unei părți care participă la procedura notarială.

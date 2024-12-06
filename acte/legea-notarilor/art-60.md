@@ -1,0 +1,15 @@
+---
+articol: 60
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 7-a"]
+---
+
+# Articolul 60
+
+(1) În cadrul Uniunii funcționează Casa de răspundere civilă a notarilor publici, cu personalitate juridică, în condițiile stabilite prin statutul acesteia, aprobat de Consiliul Uniunii.
+
+(2) Contractul de răspundere civilă a notarilor publici este obligatorie și se realizează prin casa de asigurări constituită în acest scop.
+
+(3) Notarii publici au obligația să încheie contractul de răspundere civilă înainte de începerea activității.
+
+(4) Limita minimă a valorii garantate de răspundere civilă și nivelul cuantumului contribuției se stabilesc anual de către Consiliul Uniunii.

@@ -1,0 +1,43 @@
+---
+articol: 41
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 5-a"]
+---
+
+# Articolul 41
+
+(1) Calitatea de notar public încetează:
+
+a) prin renunțarea scrisă la calitatea de notar public;
+
+b) în cazul constatării incapacității de muncă, în condițiile legii;
+
+c) în caz de neexercitare a funcției, fără justificare, o perioadă neîntreruptă de cel puțin 6 luni;
+
+d) prin excluderea din profesie, dispusă ca sancțiune disciplinară, în condițiile prezentei legi;
+
+e) în cazul văditei incapacități profesionale, constatată în urma controlului exercitat în condițiile prezentei legi;
+
+f) când prin hotărâre judecătorească definitivă s-a dispus condamnarea sau amânarea aplicării pedepsei pentru săvârșirea unei infracțiuni de serviciu sau în legătură cu serviciul ori pentru săvârșirea cu intenție a unei alte infracțiuni;
+
+g) în cazul în care notarul public nu mai îndeplinește condițiile prevăzute la art. 22 alin. (1) lit. a)-g);
+
+h) în cazul constatării, în condițiile prevăzute la art. 42 alin. (3), a unei boli psihice ireversibile;
+
+i) prin deces.
+
+(2) În cazul prevăzut la alin. (1) lit. f), instanța de judecată comunică de îndată compartimentului de specialitate din cadrul Ministerului Justiției și Uniunii copia certificată a hotărârii judecătorești definitive de condamnare.
+
+(3) Notarul public poate fi menținut în activitate în cazul în care, pentru o infracțiune săvârșită din culpă, s-a dispus amânarea aplicării pedepsei, suspendarea executării pedepsei, s-a aplicat pedeapsa amenzii sau acesta a beneficiat de amnistie ori grațiere înainte de începerea executării pedepsei și se apreciază că fapta săvârșită nu a adus atingere prestigiului profesiei.
+
+(4) Încetarea funcției de notar public se constată sau se dispune, după caz, de ministrul justiției, la propunerea Biroului executiv al Consiliului Uniunii, la cererea notarului public sau din oficiu.
+
+(5) La încetarea calității de notar public, Camera are obligația de a ridica de îndată sigiliile, registrele și arhiva. Registrele și arhiva se vor prelua, în următoarea ordine, de către:
+
+a) notarul public asociat;
+
+b) un alt notar public din circumscripția aceleiași judecătorii sau, în lipsă, din circumscripția aceleiași Camere, în cazul în care notarul public a cărui funcție a încetat își desfășura activitatea într-un birou notarial individual;
+
+c) Cameră, în cazul în care arhiva nu poate fi preluată de un notar public.
+
+(6) În cazul în care Camera este împiedicată să își exercite atribuțiile prevăzute la alin. (1)-(5), aceasta poate solicita sprijinul organelor de ordine publică.

@@ -1,0 +1,11 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea 1"]
+---
+
+# Articolul 67
+
+(1) Notarii publici au dreptul la onorariu pentru fiecare act sau procedură notarială îndeplinită, în conformitate cu art. 57 alin. (1) lit. d).
+
+(2) Prin excepție de la dispozițiile art. 57 alin. (1) lit. d), la propunerea Consiliului Uniunii, ministrul justiției poate stabili acte și proceduri notariale pentru care onorariul se stabilește liber, între notarul public și solicitant.

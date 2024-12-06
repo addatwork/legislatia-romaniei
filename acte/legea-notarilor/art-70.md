@@ -1,0 +1,9 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul IV", "Secțiunea a 2-a"]
+---
+
+# Articolul 70
+
+Notarul public și personalul biroului notarial au obligația să păstreze secretul profesional cu privire la actele și faptele despre care au luat cunoștință în cadrul activității lor, chiar și după încetarea funcției, respectiv după încetarea raporturilor de muncă, cu excepția cazurilor în care legea sau părțile interesate îi eliberează de această obligație.

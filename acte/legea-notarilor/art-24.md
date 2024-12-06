@@ -1,0 +1,15 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 24
+
+(1) Pentru a deveni notar stagiar, o persoană trebuie să îndeplinească cumulativ condițiile prevăzute la art. 22 alin. (1) lit. a)-g) și să promoveze examenul sau concursul de dobândire a calității de notar stagiar, organizat de Institutul Notarial Român.
+
+(2) Institutul Notarial Român organizează, pe posturile aprobate de Consiliul Uniunii, într-o zi lucrătoare, la o dată stabilită de președintele Uniunii, examenul sau concursul de dobândire a calității de notar stagiar.
+
+(3) Examenul sau concursul de admitere ca notar stagiar constă într-o probă scrisă, cu caracter teoretic, din tematica aprobată de Consiliul Uniunii. Nota minimă de promovare este 7,00. Candidații declarați admiși vor ocupa locurile în limita posturilor aprobate de Consiliul Uniunii pentru Camera la care șiau depus cererea de înscriere la examen sau concurs. Un candidat poate depune cererea de înscriere la examen sau concurs la o singură Cameră.
+
+(4) Locurile destinate dobândirii calității de notar stagiar se aprobă de către Consiliul Uniunii, după consultarea Colegiilor directoare.

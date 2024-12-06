@@ -1,0 +1,207 @@
+{
+  "cod": "legea-notarilor",
+  "titlu": "Legea notarilor publici (Legea nr. 36/1995)",
+  "in_vigoare_din": "2024-12-06",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 237 din 19 martie 2018",
+  "act_modificator": {
+    "titlu": "Legea nr. 301/2024",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.212 din 3 decembrie 2024",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/291963"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/159087",
+  "articole": 181,
+  "anexe": 1,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Competența notarilor publici"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Organizarea activității notarilor publici"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Organizarea, funcționarea și evidența biroului individual notarial și a societății profesionale notariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Actualizarea numărului de notari publici"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dobândirea calității de notar public"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Numirea în funcția de notar public"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Încetarea și suspendarea din funcția de notar public"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Camera Notarilor Publici"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Uniunea Națională a Notarilor Publici"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Drepturile și îndatoririle notarilor publici"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Drepturile notarilor publici"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Îndatoririle și răspunderile notarilor publici"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Procedura actelor notariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții comune"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Autentificarea înscrisurilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Procedura succesorală"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Procedura lichidării pasivului succesoral"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Procedura medierii și arbitrajului pentru soluționarea litigiilor interprofesionale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Procedura organizării licitațiilor și a certificării rezultatului acestora"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Procedura divorțului pe cale notarială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 7^1-a",
+      "denumire": "Procedura numirii asistentului pentru încheierea actelor juridice"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Procedura apostilei și supralegalizării actelor notariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Respingerea unui act sau a unei proceduri notariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Procedura citării, comunicării și notificării în materie notarială"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Alte proceduri notariale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "A.",
+      "denumire": "Legalizarea semnăturilor și a sigiliilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "B.",
+      "denumire": "Dare de dată certă înscrisurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "C.",
+      "denumire": "Certificarea unor fapte"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "D.",
+      "denumire": "Legalizarea copiilor după înscrisuri"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "E.",
+      "denumire": "Efectuarea și legalizarea traducerilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "F.",
+      "denumire": "Primirea în depozit de înscrisuri și documente"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "G.",
+      "denumire": "Acte de protest al cambiilor, cecurilor și al altor titluri la ordin"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "H.",
+      "denumire": "Eliberarea de duplicate ale înscrisurilor notariale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Controlul activității notariale, arhiva și evidența activității"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Controlul activității notariale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Arhiva și evidența activității"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

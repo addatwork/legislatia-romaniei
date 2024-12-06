@@ -1,0 +1,15 @@
+---
+articol: 99
+titlu: ""
+cale: ["Capitolul V", "Secțiunea a 2-a"]
+---
+
+# Articolul 99
+
+Încheierea care constată autentificarea unui înscris va cuprinde, sub sancțiunea anulării, pe lângă datele prevăzute la art. 84, și următoarele mențiuni:
+
+a) constatarea că s-a luat consimțământul părților;
+
+b) constatarea că înscrisul a fost semnat în fața notarului de toți cei ținuți să îl semneze. Mențiunea notarului public că una dintre părți nu a putut semna ține loc de semnătură pentru aceasta;
+
+c) dispoziția de învestire cu formă autentică, care se exprimă prin cuvintele: „Se declară autentic prezentul înscris”.

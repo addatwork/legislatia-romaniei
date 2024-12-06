@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 23
+
+În toate cazurile în care, potrivit legii, există obligația îndeplinirii condiției prevăzute la art. 22 alin. (1) lit. g), dispozițiile art. 22 alin. (2) sunt aplicabile.

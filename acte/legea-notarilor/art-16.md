@@ -1,0 +1,13 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 16
+
+(1) Conflictele de competență între notarii publici din circumscripția aceleiași curți de apel se soluționează de către Colegiul director al Camerei, la sesizarea notarului public sau a părții interesate.
+
+(2) Conflictele de competență dintre notarii publici din circumscripția unor curți de apel diferite se soluționează de către Biroul executiv al Consiliului Uniunii.
+
+(3) Decizia Colegiului director al Camerei sau, după caz, a Biroului executiv al Consiliului Uniunii poate fi contestată, în termen de 15 zile de la comunicare, la judecătoria în a cărei circumscripție își desfășoară activitatea notarul public cel din urmă sesizat. Hotărârea judecătoriei este definitivă.

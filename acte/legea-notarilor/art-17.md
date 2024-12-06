@@ -1,0 +1,9 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 17
+
+Secretarii consiliilor locale ale comunelor și orașelor unde nu funcționează birouri ale notarilor publici îndeplinesc, la cererea părților, legalizarea copiilor de pe înscrisuri, cu excepția înscrisurilor sub semnătură privată.

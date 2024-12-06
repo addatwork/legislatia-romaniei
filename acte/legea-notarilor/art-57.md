@@ -1,0 +1,63 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 7-a"]
+---
+
+# Articolul 57
+
+(1) Consiliul Uniunii are, în principal, următoarele atribuții:
+
+a) propune ministrului justiției actualizarea numărului de posturi de notar public și posturile destinate concursului de schimbări de sedii;
+
+b) aprobă numărul de locuri destinate dobândirii calității de notar stagiar, cu consultarea Colegiilor directoare;
+
+c) propune ministrului justiției aprobarea regulamentului privind condițiile de desfășurare a examenelor de dobândire a calității de notar public;
+
+d) propune ministrului justiției onorariile minimale pentru actele și procedurile notariale îndeplinite în exercitarea funcției de către notarii publici, având în vedere următoarele criterii:
+
+1. timpul și volumul de muncă solicitată pentru îndeplinirea actului sau procedurii;
+
+2. natura, noutatea și dificultatea actului sau procedurii;
+
+3. obținerea de date și informații suplimentare sau conlucrarea cu experți ori cu alți specialiști impusă de natura, obiectul, complexitatea și dificultatea actului;
+
+4. constrângerile de timp în care notarul este obligat de împrejurările actului sau procedurii să acționeze pentru a asigura servicii legale performante;
+
+5. termenele de arhivare a actelor și procedurilor notariale;
+
+6. locul îndeplinirii actului sau procedurii;
+
+7. răspunderea notarului public, prin raportare și la valoarea actului sau procedurii;
+
+e) stabilește cotele de contribuție ale birourilor notarilor publici la Cameră, precum și cele ale Camerelor la Uniune, potrivit statutului acesteia;
+
+f) reprezintă Uniunea, prin președintele Consiliului Uniunii, în raporturile cu terții, pe plan intern și internațional;
+
+g) adoptă modificările sau completările la Statutul Casei de răspundere civilă a notarilor publici și al Casei de Pensii a Notarilor Publici;
+
+h) aprobă modificările și completările Statutului Uniunii între congrese, după consultarea Adunărilor generale ale Camerelor;
+
+i) soluționează contestațiile împotriva hotărârilor Consiliului de disciplină;
+
+j) adoptă, modifică și completează Regulamentul Consiliului de disciplină;
+
+k) adoptă, modifică și completează Regulamentul de organizare și funcționare al INR;
+
+l) organizează, la nivel național, programe care vizează alinierea practicilor notariale la exigențele internaționale;
+
+m) adoptă uzanțele profesionale potrivit Codului civil, republicat, cu modificările ulterioare;
+
+n) aprobă bugetul de venituri și cheltuieli, execuția bugetară și descărcarea anuală de gestiune a președintelui;
+
+o) stabilește, prin hotărâre, indemnizațiile reprezentanților Camerelor în Consiliul Uniunii, a președintelui, primvicepreședintelui și vicepreședinților Consiliului Uniunii, precum și ale membrilor Comisiei de cenzori, Consiliului de disciplină, Consiliului de administrație al Casei de răspundere civilă a notarilor publici, organelor de conducere ale INR și indemnizațiile membrilor altor organisme constituite la nivelul Uniunii;
+
+p) acordă ordine, medalii și titluri, în condițiile stabilite prin statut;
+
+q) aprobă sponsorizările și mecenatele;
+
+r) acordă ajutoare notarilor publici, în limita sumelor aprobate în acest scop prin bugetul de venituri și cheltuieli;
+
+s) îndeplinește alte atribuții prevăzute de legislația în vigoare, statutul profesiei sau de actele normative cu caracter intern.
+
+(2) Consiliul Uniunii poate să delege Biroului executiv unele atribuții ale sale, în condițiile prevăzute de statut.

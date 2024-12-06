@@ -1,0 +1,17 @@
+---
+articol: 86
+titlu: ""
+cale: ["Capitolul V", "Secțiunea 1"]
+---
+
+# Articolul 86
+
+(1) În situația în care se refuză îndeplinirea actului notarial, încheierea de respingere se va da numai dacă părțile stăruie în cerere. Încheierea va cuprinde motivarea refuzului, calea de atac, instanța competentă și termenul de exercitare.
+
+(2) Îndeplinirea actului notarial poate fi respinsă și pentru următoarele motive:
+
+a) neprezentarea documentației necesare sau prezentarea incompletă a acesteia;
+
+b) neplata tarifelor, a impozitului și a onorariului stabilit;
+
+c) imposibilitatea identificării părții sau lipsa de discernământ a acesteia, dacă această stare rezultă din comportamentul părții.

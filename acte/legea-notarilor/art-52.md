@@ -1,0 +1,9 @@
+---
+articol: 52
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 6-a"]
+---
+
+# Articolul 52
+
+Mandatul organelor alese la nivelul Camerelor începe la data de 1 ianuarie a anului calendaristic următor celui în care s-au organizat alegerile.

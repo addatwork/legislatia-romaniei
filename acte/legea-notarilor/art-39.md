@@ -1,0 +1,17 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 4-a"]
+---
+
+# Articolul 39
+
+(1) După emiterea ordinului de numire în funcție în condițiile art. 36, notarul public va depune jurământul.
+
+(2) Jurământul va fi depus, într-un cadru solemn, de către notarul public în fața ministrului justiției și a președintelui Uniunii sau a reprezentanților acestora.
+
+(3) Jurământul are următorul conținut: „Jur să respect Constituția și legile țării, să-mi îndeplinesc cu onoare și credibilitate publică, cu conștiință și fără părtinire atribuțiile cemi revin și să păstrez secretul profesional. Așa să-mi ajute Dumnezeu!”
+
+(4) Referirea la divinitate din formula jurământului se schimbă potrivit credinței religioase a notarului public.
+
+(5) Notarul public fără confesiune va depune jurământul fără formulă religioasă, pe conștiință și onoare.
