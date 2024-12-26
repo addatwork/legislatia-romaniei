@@ -10,6 +10,8 @@ cale: []
 
 (2) Operatorii economici prevăzuți la alin. (1), denumiți în continuare utilizatori, cu excepția celor care utilizează aparate de marcat electronice fiscale care potrivit prevederilor art. 3 alin. (2^1) nu înglobează constructiv dispozitivul de imprimare, au obligația să emită bonuri fiscale cu aparate de marcat electronice fiscale și să le înmâneze clienților. La solicitarea clienților, utilizatorii vor elibera acestora și factură.
 
+(2^1) Prin excepție de la prevederile alin. (2), pentru încasările realizate prin utilizarea cardurilor de credit/debit, utilizatorii nu au obligația să imprime/să înmâneze bonuri fiscale cu aparate de marcat electronice fiscale clienților. La solicitarea clienților, utilizatorii pot imprima și înmâna acestora bonul fiscal. Lipsa bonului fiscal tipărit nu afectează drepturile consumatorilor prevăzute de Ordonanța Guvernului nr. 21/1992 privind protecția consumatorilor, republicată, cu modificările și completările ulterioare, extrasul de cont bancar ținând locul bonului fiscal drept mijloc de probă al achiziției.
+
 (3) Aparatele de marcat electronice fiscale sunt livrate prin distribuitori autorizați. În sensul prezentei ordonanțe de urgență, prin distribuitor autorizat se înțelege operatorul economic pe numele căruia a fost eliberată autorizația prevăzută la art. 5 alin. (2).
 
 (4) În baza autorizației de distribuție, distribuitorul are dreptul de a comercializa, direct sau prin intermediul operatorilor economici prevăzuți în autorizație, denumiți în continuare unități acreditate pentru comercializare, aparatele de marcat electronice fiscale, inclusiv produsele complementare acestora, pentru care a obținut autorizația prevăzută de prezenta ordonanță de urgență.
@@ -26,7 +28,7 @@ cale: []
 
 (9) Se interzice operatorilor economici care, potrivit legii, au obligația de a utiliza aparate de marcat electronice fiscale și de a emite bonuri fiscale cu acestea, să înmâneze clienților documente care atestă plata contravalorii bunurilor achiziționate sau serviciilor prestate, altele decât bonurile fiscale, cu excepția situației prevăzute la alin. (8).
 
-(10) În cazul în care operatorii economici prevăzuți la alin. (1) nu înmânează clientului bonul fiscal sau înmânează un alt document decât bonul fiscal, cu excepția situației prevăzute la alin. (8), clientul este obligat să solicite operatorului economic înmânarea bonului fiscal.
+(10) În cazul în care operatorii economici prevăzuți la alin. (1) nu înmânează clientului bonul fiscal sau înmânează un alt document decât bonul fiscal, cu excepția situațiilor prevăzute la alin. (2^1) și (8), clientul este obligat să solicite operatorului economic înmânarea bonului fiscal.
 
 (10^1) În cazul în care operatorii economici prevăzuți la alin. (1) refuză emiterea și înmânarea bonului fiscal clientului, cu excepția situației prevăzute la alin. (8), acesta din urmă are dreptul de a beneficia de bunul achiziționat sau de serviciul prestat fără plata contravalorii acestuia.
 

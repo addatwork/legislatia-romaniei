@@ -14,6 +14,8 @@ cale: []
 
 (2^2) Configurația, precum și caracteristicile tehnice și funcționale ale aparatelor de marcat electronice fiscale integrate în echipamente nesupravegheate se stabilesc prin normele metodologice de aplicare a prezentei ordonanțe de urgență.
 
+(2^3) Prin excepție de la dispozițiile alin. (2), în cazul echipamentelor nesupravegheate de tipul automatelor comerciale ce funcționează exclusiv pe bază de plăți cu cardul, aparatul de marcat electronic fiscal nu este obligatoriu.
+
 (3) Aparatele de marcat electronice fiscale trebuie să îndeplinească cumulativ următoarele funcții esențiale:
 
 a) conservarea datelor prin acumulări progresive, pentru aparatele de marcat electronice fiscale definite la alin. (1) și (2);
