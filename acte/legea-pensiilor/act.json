@@ -1,10 +1,14 @@
 {
   "cod": "legea-pensiilor",
   "titlu": "Legea pensiilor (Legea nr. 360/2023)",
-  "in_vigoare_din": "2024-09-01",
-  "forma": "consolidată, prima din istoric",
+  "in_vigoare_din": "2024-12-31",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.089 din 4 decembrie 2023",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 156/2024",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.334 din 31 decembrie 2024",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/293109"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/276927",
   "articole": 170,
   "anexe": 15,

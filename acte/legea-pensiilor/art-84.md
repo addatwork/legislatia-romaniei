@@ -27,3 +27,5 @@ cale: ["Titlul IV", "Capitolul II"]
 (10) Începând cu anul 2027 și periodic, din 3 în 3 ani, Consiliul Fiscal întocmește un raport privind evoluția cheltuielilor cu pensiile publice în funcție de proiecțiile Ageing Working Group (AWG). Raportul se publică pe site-ul Consiliului Fiscal.
 
 (11) În situația constatării depășirii cheltuielilor cu pensiile publice comparativ cu raportul la care face referire alin. (10), luate în considerare la momentul adoptării prezentei legi, autoritățile competente vor lua măsurile necesare pentru revenirea la referința stabilită, exprimată ca procent din PIB, inclusiv de creștere a contribuțiilor de asigurări sociale de stat.
+
+> Aplicarea alin. (3)-(5), (7) și (8) este amânată până la 1 ianuarie 2026: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).
