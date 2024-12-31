@@ -23,3 +23,5 @@ b) asistență socială completă, constând în asigurarea alocației zilnice d
 (6) Procedura de acordare a voucherelor educaționale pentru servicii de sprijin, intervenții psihopedagogice și materiale de suport se aprobă prin hotărâre a Guvernului, inițiată de Ministerul Educației.
 
 (7) Unitățile de învățământ preuniversitar care școlarizează beneficiari primari cu CES pot beneficia și de sprijinul instituțiilor de protecție socială, al altor organisme private autorizate, al persoanelor fizice sau juridice din țară și din străinătate, pentru stimulare, compensare și recuperare.
+
+> Aplicarea alin. (5) lit. a) este suspendată până la începutul anului școlar 2026-2027: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).

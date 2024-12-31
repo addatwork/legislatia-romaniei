@@ -70,4 +70,4 @@ c) organizarea, reorganizarea sau desființarea oricărei formațiuni de studiu,
 
 (11) În unitățile administrativ-teritoriale izolate geografic sau lingvistic ori în unitățile administrativ-teritoriale în care efectivele de elevi corespunzătoare unui anumit nivel de clasă din învățământul primar sau gimnazial sunt mai mici decât efectivele minime prevăzute de lege și nu există posibilitatea asigurării transportului școlar, se organizează clase în regim simultan, în conformitate cu prevederile metodologiei aprobate prin ordin al ministrului educației. Clasa a VIII-a se organizează în clasă separată, indiferent de numărul de elevi.
 
-> Aplicarea alin. (1) lit. f) este amânată până la începutul anului școlar 2025-2026: Ordonanța de urgență a Guvernului nr. 115/2023 (Monitorul Oficial nr. 1.139 din 15 decembrie 2023).
+> Aplicarea alin. (1) lit. f) este amânată până la începutul anului școlar 2026-2027: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).

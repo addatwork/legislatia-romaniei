@@ -22,4 +22,4 @@ cale: ["Titlul I", "Capitolul V", "Secțiunea a 6-a"]
 
 (8) Zonele de investiții prioritare în educație beneficiază de măsuri de finanțare de bază suplimentare care să satisfacă nevoile specifice identificate. Personalul didactic încadrat în unitățile de învățământ din zonele de investiții prioritare în educație beneficiază de stimulente financiare lunare, corespunzătoare nivelului de intervenție, în conformitate cu prevederile hotărârii de Guvern inițiate de Ministerul Educației.
 
-> Aplicarea alin. (8) este suspendată până la începutul anului școlar 2025-2026: Ordonanța de urgență a Guvernului nr. 115/2023 (Monitorul Oficial nr. 1.139 din 15 decembrie 2023).
+> Aplicarea alin. (8) este suspendată până la începutul anului școlar 2026-2027: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).

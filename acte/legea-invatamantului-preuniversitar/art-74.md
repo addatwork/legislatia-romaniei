@@ -17,3 +17,5 @@ cale: ["Titlul I", "Capitolul V", "Secțiunea a 4-a"]
 (5) Finanțarea programului „Școala după școală“ poate fi făcută inclusiv prin fonduri externe nerambursabile ori din bugetele autorităților administrației publice centrale și locale sau de către universități, în conformitate cu dispozițiile legale aplicabile.
 
 (6) Activitățile derulate în cadrul programelor de tip „Școala după școală“ pot fi realizate inclusiv în regim de plata cu ora de personal didactic de predare și, în regim de voluntariat, de către persoane cu pregătire în domeniul pedagogic, în situația în care unitatea de învățământ desfășoară programul în parteneriat cu o organizație neguvernamentală sau cu un cult religios recunoscut în România.
+
+> Aplicarea alin. (4) este suspendată până la începutul anului școlar 2026-2027: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).

@@ -16,4 +16,4 @@ cale: ["Titlul I", "Capitolul IV", "Secțiunea a 15-a"]
 
 (5) Autoritățile prevăzute la alin. (1) analizează semestrial modul în care este asigurată protecția unităților de învățământ, elaborând și derulând programe sau proiecte de prevenire a violenței în mediul școlar. Biroul de siguranță școlară din cadrul inspectoratului județean de poliție/Inspectoratului de Poliție al Municipiului București întocmește un raport semestrial privind siguranța în școli, care este adus la cunoștința consiliului de administrație, a consiliului profesoral și a instituțiilor prevăzute la alin. (1).
 
-> Aplicarea alin. (4) este suspendată până la începutul anului școlar 2025-2026: Ordonanța de urgență a Guvernului nr. 115/2023 (Monitorul Oficial nr. 1.139 din 15 decembrie 2023).
+> Aplicarea alin. (4) este suspendată până la începutul anului școlar 2026-2027: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).
