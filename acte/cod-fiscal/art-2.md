@@ -10,6 +10,8 @@ cale: ["Titlul I", "Capitolul I"]
 
 a) impozitul pe profit;
 
+a^1) impozitul suplimentar;
+
 b) impozitul pe veniturile microîntreprinderilor;
 
 c) impozitul pe venit;

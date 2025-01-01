@@ -86,15 +86,15 @@ g) venitul anual corespunzător perioadei de închiriere în scop turistic, pent
 
 (4^8) Modelul, conținutul, precum și modalitatea de gestionare a formularului tipizat „Fișa capacității de cazare“ se aprobă prin ordin al președintelui A.N.A.F.
 
-(4^9) Contribuabilii au obligația să completeze și să depună la organul fiscal competent, pentru fiecare an fiscal, până la data de 25 mai, inclusiv a anului următor celui de realizare a veniturilor, declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - cap. I - Date privind veniturile realizate, prevăzută la art. 122.
+(4^9) Contribuabilii au obligația să completeze și să depună, la organul fiscal competent, pentru fiecare an fiscal, Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, până la termenul legal de depunere prevăzut la art. 122 alin. (3).
 
 (5) Abrogat.
 
-(6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz, impozitul fiind final.
+(6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz.
 
 (7) Impozitul anual datorat se plătește integral la bugetul de stat.
 
-(8) Plata impozitului se efectuează la bugetul de stat până la data de 25 mai, inclusiv a anului fiscal următor celui de realizare a venitului.
+(8) Plata impozitului se efectuează la bugetul de stat până la termenul legal de depunere a Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prevăzut la art. 122 alin. (3).
 
 (8^1) Abrogat.
 

@@ -17,3 +17,7 @@ cale: ["Titlul IV", "Capitolul IV"]
 (4) Veniturile realizate din închirierea în scop turistic a unui număr de camere cuprins între unu și 5 camere inclusiv, în cursul unui an fiscal, se determină pe baza normei anuale de venit. În cazul depășirii numărului de 5 camere de închiriat în cursul aceluiași an fiscal, determinarea venitului se efectuează pe baza normei anuale de venit pentru întregul an fiscal.
 
 (5) În cazul depășirii numărului de 5 camere de închiriat în cursul anului fiscal, începând cu anul fiscal următor determinarea venitului net se realizează în sistem real și se supune impunerii potrivit prevederilor cap. II - Venituri din activități independente.
+
+(6) Contribuabilii care obțin venituri din cedarea folosinței bunurilor din patrimoniul personal, altele decât veniturile din arendare și cele din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, au obligația înregistrării contractului încheiat între părți, precum și a modificărilor survenite ulterior, în termen de cel mult 30 de zile de la încheierea/producerea modificării acestuia, la organul fiscal competent. În situația în care bunul este deținut în comun, prin contractul de închiriere sau, după caz, prin actul de modificare a acestuia, se desemnează proprietarul, uzufructuarul sau alt deținător legal care îndeplinește obligația înregistrării contractului încheiat între părți.
+
+(7) Procedura de aplicare a prevederilor alin. (6) se stabilește prin ordin al președintelui Agenției Naționale de Administrare Fiscală.

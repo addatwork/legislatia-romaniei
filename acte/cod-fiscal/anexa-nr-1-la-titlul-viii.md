@@ -10,21 +10,21 @@ cale: ["Titlul VIII"]
 | --- | --- | --- | --- | --- | --- |
 | 0 | 1 | 2 | 3 | 4 | 5 |
 | Alcool și băuturi alcoolice | | | | | |
-| 1 | Bere, din care: | hl/1 grad Plato | 4,62 | 4,62 | 4,62 |
-| 1 | 1.1. bere produsă de producătorii independenți a căror producție anuală nu depășește 200 mii hl | hl/1 grad Plato | 2,54 | 2,54 | 2,54 |
+| 1 | Bere, din care: | hl/1 grad Plato | 4,62 | 4,82 | 5,06 |
+| 1 | 1.1. Bere produsă de producătorii independenți a căror producție anuală nu depășește 200 mii hl | hl/1 grad Plato | 2,54 | 2,65 | 2,78 |
 | 2 | Vinuri | hl de produs | | | |
 | 2 | 2.1. vinuri liniștite | hl de produs | 0,00 | 0,00 | 0,00 |
-| 2 | 2.2. vinuri spumoase | hl de produs | 66,34 | 66,34 | 66,34 |
+| 2 | 2.2. vinuri spumoase | hl de produs | 66,34 | 69,26 | 72,72 |
 | 3 | Băuturi fermentate, altele decât bere și vinuri | hl de produs | | | |
-| 3 | 3.1. liniștite, din care: | hl de produs | 555,58 | 555,58 | 555,58 |
+| 3 | 3.1. liniștite, din care: | hl de produs | 555,58 | 580,03 | 609,03 |
 | 3 | 3.1.1. cidru de mere și de pere | hl de produs | 0,00 | 0,00 | 0,00 |
 | 3 | 3.1.2. hidromel obținut prin fermentarea unei soluții de miere în apă | hl de produs | 0,00 | 0,00 | 0,00 |
 | 3 | 3.1.3. obținute din fructe de pădure, fără alte adaosuri de arome sau alcool | hl de produs | 0,00 | 0,00 | 0,00 |
-| 3 | 3.2. spumoase | | 66,34 | 66,34 | 66,34 |
-| 3 | 3.2.1. cidru de mere și de pere | | 0,00 | 0,00 | 0,00 |
-| 4 | Produse intermediare | hl de produs | 555,58 | 555,58 | 555,58 |
-| 5 | Alcool etilic, din care: | hl de alcool pur | 4.629,75 | 4.629,75 | 4.629,75 |
-| 5 | 5.1. alcool etilic produs de micile distilerii | hl de alcool pur | 2.314,87 | 2.314,87 | 2.314,87 |
+| 3 | 3.2. spumoase | hl de produs | 66,34 | 69,26 | 72,72 |
+| 3 | 3.2.1. cidru de mere și de pere | hl de produs | 0,00 | 0,00 | 0,00 |
+| 4 | Produse intermediare | hl de produs | 555,58 | 580,03 | 609,03 |
+| 5 | Alcool etilic, din care: | hl de alcool pur | 4.629,75 | 4.833,46 | 5.075,13 |
+| 5 | 5.1. alcool etilic produs de micile distilerii | hl de alcool pur | 2.314,87 | 2.416,72 | 2.537,56 |
 | Tutun prelucrat | | | | | |
 | 6 | Țigarete | 1.000 țigarete | 672,92 | 687,97 | 718,97 |
 | 7 | Țigări și țigări de foi | 1.000 bucăți | 591,25 | 606 | 634 |

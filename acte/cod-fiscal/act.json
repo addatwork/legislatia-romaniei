@@ -1,16 +1,53 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2024-12-26",
+  "in_vigoare_din": "2025-01-01",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": {
-    "titlu": "Legea nr. 317/2024",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1308 din 23 decembrie 2024",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/292952"
-  },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/292547",
-  "articole": 618,
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 192/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 576 din 20 iunie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/284180"
+    },
+    {
+      "titlu": "Legea nr. 254/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1006 din 8 octombrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/289218"
+    },
+    {
+      "titlu": "Legea nr. 290/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1163 din 21 noiembrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/291237"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 123/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1070 din 24 octombrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/289991"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 128/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1125 din 11 noiembrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/290536"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 132/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1169 din 22 noiembrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/291306"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 138/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1222 din 5 decembrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/292029"
+    },
+    {
+      "titlu": "Ordonanța de urgență a Guvernului nr. 156/2024",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 1334 din 31 decembrie 2024",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/293109"
+    }
+  ],
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/292576",
+  "articole": 621,
   "anexe": 9,
   "cuprins": [
     {
@@ -82,6 +119,11 @@
       "nivel": 1,
       "eticheta": "Capitolul VI",
       "denumire": "Dispoziții tranzitorii"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II^1",
+      "denumire": "Impozit suplimentar"
     },
     {
       "nivel": 0,
@@ -271,7 +313,7 @@
     {
       "nivel": 2,
       "eticheta": "Secțiunea a 10-a",
-      "denumire": "Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care estimează venituri anuale cumulate sub plafonul prevăzut la art. 170 alin. (3) sau care nu realizează venituri, precum și de alte persoane fizice care optează pentru plata contribuției"
+      "denumire": "Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care optează pentru plata contribuției în anul curent"
     },
     {
       "nivel": 1,
@@ -372,6 +414,11 @@
       "nivel": 1,
       "eticheta": "Capitolul IX",
       "denumire": "Contribuția asiguratorie pentru muncă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Dispoziții tranzitorii"
     },
     {
       "nivel": 0,

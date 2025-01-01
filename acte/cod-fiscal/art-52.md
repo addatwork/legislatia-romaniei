@@ -6,7 +6,7 @@ cale: ["Titlul III"]
 
 # Articolul 52 - Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderilor în cursul anului
 
-(1) Dacă în cursul unui an fiscal o microîntreprindere realizează venituri mai mari de 500.000 euro sau ponderea veniturilor realizate din consultanță și/sau management, cu excepția veniturilor din consultanță fiscală, corespunzătoare codului CAEN: 6920 - «Activități de contabilitate și audit financiar; consultanță în domeniul fiscal», în veniturile totale este de peste 20% inclusiv, aceasta datorează impozit pe profit începând cu trimestrul în care s-a depășit oricare dintre aceste limite, fără posibilitatea de a mai opta pentru perioada următoare să aplice prevederile prezentului titlu.
+(1) Dacă în cursul unui an fiscal o microîntreprindere realizează venituri mai mari de 250.000 euro, respectiv 100.000 euro începând cu 1 ianuarie 2026, aceasta datorează impozit pe profit începând cu trimestrul în care s-a depășit această limită, fără posibilitatea de a mai opta pentru perioada următoare să aplice prevederile prezentului titlu.
 
 (2) În cazul în care, în cursul unui an fiscal, o microîntreprindere nu mai îndeplinește condiția prevăzută la art. 47 alin. (1) lit. g) și/sau nu a depus în termen situațiile financiare anuale pentru exercițiul financiar precedent anului fiscal respectiv, dacă avea această obligație potrivit legii, microîntreprinderea datorează impozit pe profit începând cu trimestrul în care nu mai este îndeplinită oricare dintre aceste condiții.
 
@@ -16,7 +16,7 @@ cale: ["Titlul III"]
 
 (5) Limitele fiscale prevăzute la art. 51 alin. (1), (4^1) și (4^2), precum și alin. (1) al prezentului articol se verifică pe baza veniturilor înregistrate cumulat de la începutul anului fiscal. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar precedent.
 
-(5^1) În cazul microîntreprinderii care, în cursul anului, se găsește în situația prevăzută la art. 47 alin. (1^1), suplimentar față de regulile prevăzute la alin. (5), limita fiscală privitoare la plafonul de 500.000 euro, prevăzută la alin. (1), se verifică luând în calcul veniturile acesteia cumulate cu veniturile întreprinderilor legate.
+(5^1) În cazul microîntreprinderii care, în cursul anului, se găsește în situația prevăzută la art. 47 alin. (1^1), suplimentar față de regulile prevăzute la alin. (5), limita fiscală privitoare la plafonul de 250.000 euro, respectiv 100.000 euro începând cu 1 ianuarie 2026, prevăzută la alin. (1), se verifică luând în calcul veniturile acesteia cumulate cu veniturile întreprinderilor legate.
 
 (5^2) În aplicarea prevederilor alin. (5^1), împreună cu veniturile întreprinderilor legate cu microîntreprinderea care se găsește în situația prevăzută la art. 47 alin. (1^1) lit. d) se cumulează și o pătrime din norma anuală de venit stabilită/ajustată/redusă pentru anul fiscal curent a persoanelor fizice autorizate/întreprinderilor individuale/întreprinderilor familiale/altor forme de organizare a unei activități economice fără personalitate juridică, autorizate potrivit legilor în vigoare, care datorează impozit pe baza normei anuale de venit, potrivit prevederilor titlului IV.
 

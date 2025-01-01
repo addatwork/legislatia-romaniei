@@ -12,13 +12,13 @@ a) Abrogată.
 
 b) Abrogată.
 
-c) a realizat venituri care nu au depășit echivalentul în lei a 500.000 euro. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
+c) a realizat venituri care nu au depășit echivalentul în lei a 250.000 euro, respectiv 100.000 euro începând cu 1 ianuarie 2026. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
 
 d) capitalul social al acesteia este deținut de persoane, altele decât statul și unitățile administrativ-teritoriale;
 
 e) nu se află în dizolvare, urmată de lichidare, înregistrată în registrul comerțului sau la instanțele judecătorești, potrivit legii.
 
-f) a realizat venituri, altele decât cele din consultanță și/sau management, cu excepția veniturilor din consultanță fiscală, corespunzătoare codului CAEN: 6920 - «Activități de contabilitate și audit financiar; consultanță în domeniul fiscal», în proporție de peste 80% din veniturile totale;
+f) abrogată;
 
 g) are cel puțin un salariat, cu excepția situației prevăzute la art. 48 alin. (3);
 
