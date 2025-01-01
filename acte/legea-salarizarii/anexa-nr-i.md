@@ -589,26 +589,14 @@ Articolul 8
 
 Articolul 9
 
-(1) Sprijinul financiar pentru personalul neclerical angajat în unitățile ce aparțin cultelor religioase din România se asigură, la cerere, în limita prevederilor bugetare anuale, după cum urmează:
+(1) Sprijinul financiar pentru personalul neclerical angajat în unitățile ce aparțin cultelor religioase din România se asigură, la cerere, în limita prevederilor bugetare anuale, de la bugetul de stat, prin Secretariatul de Stat pentru Culte:
 
-a) de la bugetele locale:
+a) 21.452 de contribuții pentru personalul neclerical angajat în unitățile de cult din țară prevăzute la art. 8. Cuantumul sprijinului financiar pentru personalul neclerical angajat în unitățile de cult care aparțin cultelor religioase se stabilește la nivelul salariului minim brut pe economie;
 
-(i) 21.452 de contribuții pentru personalul neclerical angajat în unitățile de cult din țară prevăzute la art. 8. Cuantumul contribuției lunare se stabilește la nivelul salariului minim brut pe economie;
+b) 200 de contribuții pentru personalul neclerical angajat în unitățile și instituțiile de învățământ teologic, respectiv în unitățile de formare a personalului clerical. Cuantumul sprijinului financiar pentru personalul neclerical angajat în unitățile de cult care aparțin cultelor religioase se stabilește la nivelul salariului minim brut pe economie;
 
-(ii) sumele aferente, necesare pentru plata tuturor contribuțiilor prevăzute de lege;
+c) 189 de contribuții pentru personalul neclerical trimis să deservească așezămintele din străinătate ale Bisericii Ortodoxe Române. Contribuția lunară reprezintă echivalentul în lei a 50% din drepturile în valută stabilite în cuantum net, prin asimilare cu funcțiile pe care este încadrat personalul român trimis să își desfășoare activitatea în cadrul misiunilor diplomatice, al oficiilor consulare și al altor forme de reprezentare a României în străinătate;
 
-b) de la bugetul de stat:
+d) sumele aferente, necesare pentru plata tuturor contribuțiilor stabilite de lege.
 
-(i) 200 de contribuții pentru personalul neclerical angajat în unitățile și instituțiile de învățământ teologic, respectiv în unitățile de formare a personalului clerical, prevăzute la art. 8. Cuantumul contribuției lunare se stabilește la nivelul salariului minim brut pe economie;
-
-(ii) 189 de contribuții pentru personalul neclerical trimis să deservească așezămintele din străinătate ale Bisericii Ortodoxe Române. Contribuția lunară reprezintă echivalentul în lei a 50% din drepturile în valută stabilite în cuantum net, prin asimilare cu funcțiile pe care este încadrat personalul român trimis să își desfășoare activitatea în cadrul misiunilor diplomatice, al oficiilor consulare și al altor forme de reprezentare a României în străinătate.
-
-(2) Începând cu 1 ianuarie 2023, numărul contribuțiilor prevăzute la alin. (1) poate fi modificat doar prin legile bugetare anuale sau prin legile de rectificare a bugetului de stat, la propunerea Secretariatului de Stat pentru Culte.
-
-(3) La stabilirea sumelor defalcate din unele venituri ale bugetului de stat în vederea echilibrării bugetelor locale se va avea în vedere și alocarea fondurilor pentru aplicarea prevederilor alin. (1) lit. a).
-
-(4) Aprobarea suplimentării numărului de posturi pentru personalul neclerical angajat în unitățile ce aparțin cultelor religioase recunoscute din România, al cărui sprijin financiar se asigură potrivit prevederilor alin. (1) lit. a), se face de către autoritățile administrației publice locale, ținându-se seama de numărul de adepți ai fiecărui cult religios, și se comunică Secretariatului de Stat pentru Culte.
-
-(5) Aprobarea suplimentării numărului de posturi pentru personalul neclerical angajat în unitățile ce aparțin cultelor religioase recunoscute din România, al cărui sprijin financiar se asigură potrivit prevederilor alin. (1) lit. b), se face de către Secretariatul de Stat pentru Culte.
-
-(6) Autoritățile administrației publice locale pot aproba suplimentarea numărului de posturi pentru personalul neclerical angajat în unitățile ce aparțin cultelor religioase recunoscute din România, ținând seama de numărul de adepți ai fiecărui cult religios, sprijinul financiar urmând a se asigura din veniturile proprii ale bugetelor locale.
+(2) Autoritățile administrației publice locale pot aproba suplimentarea numărului de posturi pentru personalul neclerical angajat în unitățile ce aparțin cultelor religioase recunoscute din România, ținând seama de numărul de adepți ai fiecărui cult religios, sprijinul financiar urmând a se asigura din veniturile proprii ale bugetelor locale.
