@@ -1,0 +1,263 @@
+{
+  "cod": "cod-silvic",
+  "titlu": "Codul silvic (Legea nr. 331/2024)",
+  "in_vigoare_din": "2025-01-12",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 7 din 9 ianuarie 2025",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/293218",
+  "articole": 168,
+  "anexe": 3,
+  "cuprins": [
+    {
+      "nivel": 1,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Obiectul de reglementare și domeniul de aplicare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Formele de proprietate"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul II",
+      "denumire": "Guvernanța sectorului silvic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Cadrul instituțional"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Autoritatea publică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Structuri de administrare a terenurilor din FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Planificare strategică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Educație și cercetare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Monitorizarea unitară a sectorului silvic"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul III",
+      "denumire": "Reglementări privind regimul silvic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Norme generale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Administrarea FFN și prestarea serviciilor silvice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Norme generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Administrarea terenurilor din FFN proprietate a statului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Administrarea/Serviciile silvice pentru terenurile din FFN ale altor titulari"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Servicii silvice pentru vegetația forestieră din afara FFN"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Integritatea FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Sistemul integrat de cadastru și carte funciară"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Ocupații ale terenurilor din FFN. Ocuparea temporară a terenurilor din FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Scoaterea terenurilor din FFN și includerea terenurilor în FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Aprobarea scoaterilor definitive din FFN și a ocupărilor temporare a terenurilor din FFN și obligații ce decurg din aceasta"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Schimbarea categoriei de folosință a terenurilor cu destinație forestieră"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Transmiterea terenurilor din FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Accesul pe terenurile din FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Reprezentarea juridică în litigii privind terenurile din FFN"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV",
+      "denumire": "Amenajamentul silvic"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul V",
+      "denumire": "Gestionarea durabilă a terenurilor din FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Norme și ghiduri tehnice și monitorizarea pădurilor prin indicatori de stare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Lucrările de îngrijire și conducere a arboretelor și tratamentele silviculturale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Regenerarea și reconstrucția ecologică a pădurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Protecția pădurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Limitarea efectelor schimbărilor climatice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Conservarea biodiversității"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Paza FFN"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 8-a",
+      "denumire": "Prevenirea și stingerea incendiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 9-a",
+      "denumire": "Produsele pădurii"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 10-a",
+      "denumire": "Exploatarea lemnului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 11-a",
+      "denumire": "Proveniența și circulația lemnului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 12-a",
+      "denumire": "Introducerea pe piață a lemnului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 13-a",
+      "denumire": "Accesibilitatea FFN"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IV",
+      "denumire": "Dezvoltarea FFN și a vegetației forestiere din afara FFN"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul V",
+      "denumire": "Scheme de sprijin"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul I",
+      "denumire": "Sprijinirea furnizării serviciilor ecosistemice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul II",
+      "denumire": "Fonduri speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Alocări de la bugetul de stat"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VI",
+      "denumire": "Controlul aplicării și respectării regimului silvic"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VII",
+      "denumire": "Răspunderi și sancțiuni"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul VIII",
+      "denumire": "Evaluarea pagubei și a prejudiciului forestier"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Titlul IX",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}
