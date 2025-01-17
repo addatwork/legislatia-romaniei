@@ -26,7 +26,15 @@ h) să suporte, din bugetul local, în cazurile de violență domestică constat
 
 i) să suporte, din bugetul local, în cazurile de violență domestică constatate în urma luării în evidență a victimei de către serviciile publice de asistență socială, cheltuielile cu asistența medicală a victimelor violenței domestice care nu sunt asigurate medical;
 
-j) să colaboreze la implementarea unui sistem de înregistrare, raportare și management al cazurilor de violență domestică.
+j) să colaboreze la implementarea unui sistem de înregistrare, raportare și management al cazurilor de violență domestică;
+
+k) să afișeze la sediul acestora și să publice pe paginile web informații cu privire la modalitățile de accesare a serviciilor sociale pentru prevenirea și combaterea violenței domestice și despre programele pe care le implementează în acest domeniu;
+
+l) să efectueze anual și să publice pe pagina web un raport care să rezume măsurile dispuse și programele implementate pentru prevenirea și combaterea fenomenului violenței domestice și ce cheltuieli au fost suportate din bugetul local pentru îndeplinirea obligațiilor de la lit. g), h) și i);
+
+m) să afișeze în stațiile de transport public în comun numărul liniei telefonice de urgență - helpline și orice alte informații despre accesarea serviciilor sociale pentru prevenirea și combaterea violenței domestice sau programele derulate;
+
+n) să includă în contractele cu furnizorii de servicii de transport public în comun obligația acestora de a afișa în mijloacele de transport numărul liniei telefonice de urgență - helpline.
 
 (2) Autoritățile administrației publice locale desemnează personalul specializat să implementeze sistemul de înregistrare, raportare și management al cazurilor de violență domestică.
 
