@@ -1,51 +1,14 @@
 {
   "cod": "cod-fiscal",
   "titlu": "Codul fiscal (Legea nr. 227/2015)",
-  "in_vigoare_din": "2025-01-01",
+  "in_vigoare_din": "2025-01-31",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 192/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 576 din 20 iunie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/284180"
-    },
-    {
-      "titlu": "Legea nr. 254/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1006 din 8 octombrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/289218"
-    },
-    {
-      "titlu": "Legea nr. 290/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1163 din 21 noiembrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/291237"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 123/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1070 din 24 octombrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/289991"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 128/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1125 din 11 noiembrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/290536"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 132/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1169 din 22 noiembrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/291306"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 138/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1222 din 5 decembrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/292029"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 156/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 1334 din 31 decembrie 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/293109"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 724/2024",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 91 din 31 ianuarie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/294171"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/292576",
   "articole": 621,
   "anexe": 9,
