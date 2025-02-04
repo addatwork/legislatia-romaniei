@@ -1,9 +1,9 @@
 ---
 articol: 4^2
-titlu: "Verificarea încadrării angajamentelor în bugetele aprobate"
+titlu: ""
 cale: ["Capitolul I"]
 ---
 
-# Articolul 4^2 - Verificarea încadrării angajamentelor în bugetele aprobate
+# Articolul 4^2
 
-Proiectele angajamentelor legale din care rezultă cheltuieli pentru investiții publice, inițiate de unitățile/subdiviziunile administrativ-teritoriale și instituțiile publice din subordinea acestora, indiferent de sistemul de finanțare, se transmit unităților teritoriale ale Trezoreriei Statului în vederea avizării din punctul de vedere al încadrării sumelor în creditele de angajament și bugetare rămase disponibile. Unitățile/Subdiviziunile administrativ-teritoriale pot încheia angajamente legale noi numai pentru proiectele avizate de către unitățile teritoriale ale Trezoreriei Statului.
+Abrogat.
