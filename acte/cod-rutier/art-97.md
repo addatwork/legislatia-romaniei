@@ -26,7 +26,7 @@ g) imobilizarea vehiculului.
 
 (3) Perioada în care titularul permisului de conducere nu are dreptul de a conduce un autovehicul, tractor agricol sau forestier ori tramvai se consideră perioadă de suspendare a exercitării dreptului de a conduce.
 
-(4) Retragerea permisului de conducere se dispune de către poliția rutieră în cazurile prevăzute la art. 22 alin. (6^2), (6^4), (8^4) sau (8^6), art. 38 alin. (5) și art. 113 alin. (1^4).
+(4) Retragerea permisului de conducere se dispune de către poliția rutieră în cazurile prevăzute la art. 22 alin. (6^2), (6^4), (8^4) sau (8^6), art. 22^3 alin. (4), art. 38 alin. (5) și art. 113 alin. (1^4).
 
 (5) Anularea permisului de conducere eliberat de autoritățile române se dispune de către poliția rutieră pe a cărei rază de competență s-a produs una dintre faptele prevăzute la art. 114 alin. (1) și (2).
 
