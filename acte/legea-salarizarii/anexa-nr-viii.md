@@ -20,7 +20,7 @@ a) Funcții corespunzătoare categoriei înalților funcționari publici
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază - lei - Grad I | Salariile de bază - lei - Grad II | Coeficient Grad I | Coeficient Grad II |
 | 1 | Secretar general | S | 12722 | 13512 | 5,09 | 5,40 |
-| 2 | Secretar general adjunct/ comisar general | S | 11933 | 12985 | 4,77 | 5,19 |
+| 2 | Secretar general adjunct/ comisar general, inspector general de stat | S | 11933 | 12985 | 4,77 | 5,19 |
 | 3 | Șef departament | S | 10880 | 12459 | 4,35 | 4.98 |
 | 4 | Inspector guvernamental | S | 7282 | 9651 | 2,91 | 3,86 |
 
@@ -51,7 +51,7 @@ c) Funcții publice de conducere
 | Nr. crt. | Funcția | Nivelul studiilor | Funcții publice de stat*) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Salariile de bază - lei - Anul 2022 Grad I | Salariile de bază - lei - Anul 2022 Grad II | Coeficient Anul 2022 Grad I | Coeficient Anul 2022 Grad II |
-| 1 | Director general, inspector de stat șef, inspector general de stat, controlor financiar șef, comisar general prim-adjunct | S | 11406 | 12459 | 4,56 | 4,98 |
+| 1 | Director general, inspector de stat șef, controlor financiar șef, comisar general prim-adjunct | S | 11406 | 12459 | 4,56 | 4,98 |
 | 2 | Director general adjunct, inspector de stat șef adjunct, inspector general de stat adjunct, controlor financiar șef adjunct, comisar general adjunct | S | 10880 | 11933 | 4,35 | 4,77 |
 | 3 | Director, șef compartiment, inspector șef, comisar șef divizie, șef sector la Consiliul Legislativ, comisar șef secție, director executiv, trezorier șef, șef administrație financiară | S | 10880 | 11933 | 4,35 | 4,77 |
 | 4 | Director adjunct, contabil șef, inginer șef, inspector șef adjunct, șef sector, comisar șef adjunct, comisar șef secție divizie, director executiv adjunct, trezorier șef adjunct, șef administrație financiară adjunct, comisar șef secție adjunct, șef birou vamal | S | 10178 | 11055 | 4,07 | 4,42 |
