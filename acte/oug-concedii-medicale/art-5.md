@@ -8,7 +8,7 @@ cale: ["Capitolul I"]
 
 (1) Cota de contribuție prevăzută la art. 3 alin. (3) se datorează și se achită de către persoanele prevăzute la art. 1 alin. (2), pentru un venit stabilit potrivit alin. (1^1).
 
-(1^1) Venitul prevăzut la alin. (1) este venitul lunar sau, după caz, media lunară a venitului înscris în declarația fiscală depusă în vederea plății contribuției de asigurări sociale de sănătate, potrivit art. 170 alin. (1), art. 174 alin. (5) și (6) și art. 180 alin. (2) și (3) din Codul fiscal, care nu poate fi mai mic decât valoarea unui salariu de bază minim brut pe țară garantat în plată, stabilit potrivit legii, și nu poate depăși valoarea a de 3 ori a acestuia.
+(1^1) Venitul prevăzut la alin. (1) este venitul lunar sau, după caz, media lunară a venitului înscris în declarația fiscală depusă în vederea plății contribuției de asigurări sociale de sănătate, potrivit art. 147 alin. (1), art. 174 alin. (3) și art. 180 alin. (3) din Codul fiscal, care nu poate fi mai mic decât valoarea unui salariu de bază minim brut pe țară garantat în plată, stabilit potrivit legii, și nu poate depăși valoarea a de 3 ori a acestuia.
 
 (1^2) Metodologia de calcul privind determinarea mediei lunare a venitului înscris în declarația fiscală depusă în vederea plății contribuției de asigurări sociale de sănătate se stabilește prin normele de aplicare a prezentei ordonanțe de urgență.
 
