@@ -34,4 +34,6 @@ g^5) proiect-pilot - un proiect experimental, limitat în timp și spațiu, prin
 
 h) eliminată.
 
+i) inspecția sanitară de stat - activitatea de exercitare a controlului oficial, control în sănătate publică și în domeniul calității serviciilor de asistență medicală, în vederea respectării reglementărilor legale în domeniul sănătății publice și a aplicării unitare a acestora de către operatorii economici din sectorul public și privat, precum și de către autoritățile și instituțiile publice.
+
 (2) În sensul prevederilor prezentei legi, prin ministere și instituții cu rețele sanitare proprii se înțelege autoritățile și instituțiile care au în subordine unități sanitare, altele decât Ministerul Sănătății, respectiv Ministerul Apărării Naționale, Ministerul Afacerilor Interne, Ministerul Justiției, Ministerul Transporturilor și Infrastructurii, Serviciul Român de Informații, Serviciul de Informații Externe, Serviciul de Telecomunicații Speciale, Academia Română, autoritățile administrației publice locale și instituțiile de învățământ superior de drept public acreditate care au în structură facultăți de medicină sau stomatologie.
