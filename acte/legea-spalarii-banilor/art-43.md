@@ -8,7 +8,7 @@ cale: ["Capitolul X"]
 
 (1) Constituie contravenție următoarele fapte, dacă nu au fost săvârșite în astfel de condiții încât să constituie infracțiuni:
 
-a) nerespectarea obligațiilor prevăzute la art. 6 alin. (1) și (3), art. 8 alin. (1), (3), (4) și (14), art. 9 alin. (1) și (2), art. 10, art. 11 alin. (1), (4)-(7), (8), (8^1) și (9), art. 13 alin. (1)-(7), art. 14-16, art. 17 alin. (1)-(3) și (6)-(14), art. 17^1, art. 18 alin. (2), (6) și (8), art. 19 alin. (1)-(4) și (11), art. 21 alin. (1)-(3), art. 23 alin. (1)-(3), (5) și (6), art. 24 alin. (1)-(7) și (9), art. 26 alin. (5).
+a) nerespectarea obligațiilor prevăzute la art. 6 alin. (1) și (3), art. 8 alin. (1), (3), (4) și (14), art. 9 alin. (1) și (2), art. 10, art. 11 alin. (1), (4)-(7), (8), (8^1) și (9), art. 13 alin. (1)-(7), art. 14-16, art. 17 alin. (1)-(3) și (6)-(14), art. 17^1, 17^2, art. 18 alin. (2), (6) și (8), art. 19 alin. (1)-(4) și (11), art. 21 alin. (1)-(3), art. 23 alin. (1)-(3), (5) și (6), art. 24 alin. (1)-(7) și (9) și art. 26 alin. (5);
 
 b) nerespectarea obligațiilor prevăzute la art. 25;
 
@@ -22,7 +22,7 @@ f) neîndeplinirea obligației prevăzute la art. 37 alin. (2) și (3);
 
 g) inițierea sau continuarea relației de afaceri sau executarea unor tranzacții cu încălcarea prevederilor prezentei legi.
 
-h) încălcările prevăzute la art. 18 din Regulamentul (UE) 2015/847;
+h) încălcările prevăzute la art. 29 din Regulamentul (UE) 2023/1.113;
 
 i) nerespectarea prevederilor art. 30^2 alin. (1).
 

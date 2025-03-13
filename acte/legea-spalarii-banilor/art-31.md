@@ -6,7 +6,7 @@ cale: ["Capitolul VII"]
 
 # Articolul 31
 
-(1) Este interzisă desfășurarea activităților fără autorizare sau înregistrare de către următoarele entități: case de schimb valutar și entități care dețin în administrare structuri de primire turistice cu funcțiuni de cazare turistică prevăzute la art. 30 alin. (1), furnizori de servicii de jocuri de noroc, furnizori de servicii pentru fiducii, societăți și alte entități sau construcții juridice, furnizorii de servicii de schimb între monede virtuale și monede fiduciare, precum și furnizorii de portofele digitale.
+(1) Este interzisă desfășurarea activităților fără autorizare sau înregistrare de către următoarele entități: case de schimb valutar și entități care dețin în administrare structuri de primire turistice cu funcțiuni de cazare turistică prevăzute la art. 30 alin. (1), furnizori de servicii de jocuri de noroc, precum și furnizori de servicii pentru fiducii, societăți și alte entități sau construcții juridice.
 
 (2) Autoritățile competente prevăzute la art. 26 alin. (1) au obligația de a verifica dacă persoanele care dețin o funcție de conducere în cadrul entităților prevăzute la alin. (1) și persoanele care sunt beneficiarii reali ai acestor entități sunt persoane potrivite și competente, care pot proteja entitățile respective împotriva utilizării lor abuzive în scopuri infracționale.
 

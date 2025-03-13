@@ -22,4 +22,4 @@ c) nu publică decizia de impunere a măsurii sau a sancțiunii contravențional
 
 2. proporționalitatea publicării deciziei în cazurile în care măsurile respective sunt considerate a fi de natură minoră.
 
-(4) Prevederile alin. (1)-(3) sunt aplicabile și în cazul sancțiunilor contravenționale/administrative aplicate pentru încălcarea Regulamentului (UE) 2015/847.
+(4) Prevederile alin. (1)-(3) sunt aplicabile și în cazul sancțiunilor contravenționale/administrative aplicate pentru încălcarea Regulamentului (UE) 2023/1.113.

@@ -6,7 +6,11 @@ cale: ["Capitolul VII"]
 
 # Articolul 28
 
-(1) Autoritatea de Supraveghere Financiară are atribuții exclusive de reglementare, supraveghere și control în ceea ce privește respectarea dispozițiilor prezentei legi și ale reglementărilor emise în aplicarea acesteia, de către instituțiile financiare aflate sub supravegherea sa, potrivit competențelor stabilite prin legislația specifică, inclusiv de către sucursalele instituțiilor financiare străine ce desfășoară activitate și au prezență fizică pe teritoriul României.
+(1) Autoritatea de Supraveghere Financiară are atribuții exclusive de reglementare, supraveghere și control în ceea ce privește respectarea dispozițiilor prezentei legi și ale reglementărilor emise în aplicarea acesteia de către:
+
+a) instituțiile financiare aflate sub supravegherea sa, potrivit competențelor stabilite prin legislația specifică, inclusiv de către sucursalele instituțiilor financiare străine ce desfășoară activitate și au prezență fizică pe teritoriul României;
+
+b) furnizorii de servicii de criptoactive: depozitarii centrali de titluri de valoare, firmele de investiții, operatorii de piață, societățile de administrare a organismelor de plasament colectiv în valori mobiliare sau administratorii de fonduri de investiții alternative care solicită autorizare pentru furnizarea de servicii de criptoactive, conform art. 60 din Regulamentul (UE) 2023/1.114.
 
 (2) Entitățile prevăzute la alin. (1) transmit Autorității de Supraveghere Financiară orice informații solicitate în scopul supravegherii și controlului respectării dispozițiilor prezentei legi sau îndeplinirii altor atribuții legale.
 

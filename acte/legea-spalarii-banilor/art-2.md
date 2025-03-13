@@ -16,9 +16,9 @@ c) bunuri înseamnă activele de orice fel, corporale sau necorporale, mobile or
 
 d) relație de corespondent reprezintă:
 
-1. furnizarea de servicii bancare de către o instituție de credit în calitate de corespondent pentru o altă instituție de credit în calitate de respondent, inclusiv servicii de cont curent sau de depozit și servicii conexe, precum gestionarea numerarului, transferuri transfrontaliere de fonduri, compensarea cecurilor, servicii de conturi de corespondent accesibile direct clienților și servicii de schimb valutar;
+1. furnizarea de servicii bancare de către o instituție de credit în calitate de corespondent către o altă instituție de credit în calitate de respondent, inclusiv furnizarea unui cont curent sau a unui alt cont de pasiv și a serviciilor conexe, precum gestionarea numerarului, transferuri internaționale de fonduri, compensarea cecurilor, conturi accesibile direct și servicii de schimb valutar;
 
-2. relația dintre o instituție de credit și o instituție financiară ori dintre două instituții financiare, în vederea prestării de servicii similare celor de la pct. 1 de către instituția corespondentă pentru instituția respondentă, inclusiv relațiile stabilite pentru tranzacții cu titluri de valoare sau transferuri de fonduri;
+2. relațiile între și dintre instituțiile de credit și instituțiile financiare, inclusiv atunci când se furnizează servicii similare de către o instituție corespondentă către o instituție respondentă, și inclusiv relațiile stabilite pentru tranzacțiile cu titluri de valoare sau transferurile de fonduri ori relațiile stabilite pentru tranzacțiile cu criptoactive sau transferurile de criptoactive;
 
 e) transferuri externe în și din conturi bancare înseamnă transferurile transfrontaliere, precum și operațiunile de plăți și încasări efectuate pe teritoriul României de către un client nerezident;
 
@@ -43,6 +43,8 @@ g) instituție financiară înseamnă:
 6. o întreprindere de investiții astfel cum este definită în legislația națională privind piețele de instrumente financiare;
 
 7. un organism de plasament colectiv care își comercializează unitățile sau acțiunile;
+
+8. furnizori de servicii de criptoactive;
 
 h) prin sucursală a unei instituții de credit sau financiare se înțelege un punct de lucru care reprezintă o parte dependentă din punct de vedere juridic de o instituție de credit sau de o instituție financiară și care desfășoară direct toate sau unele dintre activitățile specifice acestora;
 
@@ -80,12 +82,16 @@ s) termenii: prestator de servicii de plată, instituție de plată, agent, remi
 
 t) termenii: emitent de monedă electronică, instituție emitentă de monedă electronică, distribuitor au semnificația prevăzută la art. 2 alin. (1), art. 4 alin. (1) lit. d) și e) din Legea nr. 210/2019;
 
-t^1) monede virtuale înseamnă o reprezentare digitală a valorii care nu este emisă sau garantată de o bancă centrală sau de o autoritate publică, nu este în mod obligatoriu legată de o monedă instituită legal și nu deține statutul legal de monedă sau de bani, dar este acceptată de către persoane fizice sau juridice ca mijloc de schimb și poate fi transferată, stocată și tranzacționată electronic;
+t^1) criptoactiv înseamnă un criptoactiv astfel cum este definit la art. 3 alin. (1) pct. 5 din Regulamentul (UE) 2023/1.114 al Parlamentului European și al Consiliului din 31 mai 2023 privind piețele criptoactivelor și de modificare a Regulamentelor (UE) nr. 1.093/2010 și (UE) nr. 1.095/2010 și a Directivelor 2013/36/UE și (UE) 2019/1.937, cu excepția cazului în care se încadrează în categoriile enumerate la art. 2 alin. (2), (3) și (4) din același regulament sau se califică în alt mod drept fonduri;
 
-t^2) furnizor de portofel digital înseamnă o entitate care oferă servicii de păstrare în siguranță a unor chei criptografice private în numele clienților săi, pentru deținerea, stocarea și transferul de monedă virtuală;
+t^2) furnizor de servicii de criptoactive înseamnă un furnizor în sensul definiției de la art. 3 alin. (1) pct. 15 din Regulamentul (UE) 2023/1.114, dacă furnizează unul sau mai multe servicii de criptoactive, în sensul definiției de la art. 3 alin. (1) pct. 16 din același regulament, cu excepția oferirii de consultanță cu privire la criptoactive, în sensul definiției de la art. 3 alin. (1) pct. 16 lit. (h) din același regulament;
+
+t^3) adresă negăzduită înseamnă o adresă în sensul definiției de la art. 3 pct. 20 din Regulamentul (UE) 2023/1.113 al Parlamentului European și al Consiliului din 31 mai 2023 privind informațiile care însoțesc transferurile de fonduri și de anumite criptoactive și de modificare a Directivei (UE) 2015/849;
 
 u) sediu real - sediul definit la art. 14 alin. (1) din Ordonanța de urgență a Guvernului nr. 99/2006, aprobată cu modificări și completări prin Legea nr. 227/2007, cu modificările și completările ulterioare;
 
-v) stat membru reprezintă un stat membru al Spațiului Economic European.
+v) stat membru reprezintă un stat membru al Spațiului Economic European;
 
-w) operațiuni care au o legătură între ele reprezintă operațiuni a căror valoare este fragmentată în tranșe mai mici decât echivalentul în lei al sumelor prevăzute la art. 5 alin. (1) lit. h), i)-k), art. 7 și art. 13, care au elemente comune cum ar fi: părțile tranzacțiilor, inclusiv beneficiarii reali, natura sau categoria în care se încadrează tranzacțiile și sumele implicate.
+w) operațiuni care au o legătură între ele reprezintă operațiuni a căror valoare este fragmentată în tranșe mai mici decât echivalentul în lei al sumelor prevăzute la art. 5 alin. (1) lit. h), i)-k), art. 7 și art. 13, care au elemente comune cum ar fi: părțile tranzacțiilor, inclusiv beneficiarii reali, natura sau categoria în care se încadrează tranzacțiile și sumele implicate;
+
+x) sancțiuni financiare specifice înseamnă sancțiunile adoptate în baza art. 29 din Tratatul privind Uniunea Europeană și a art. 215 din Tratatul privind funcționarea Uniunii Europene, care stabilesc înghețarea activelor persoanelor și entităților desemnate și interdicțiile de a pune la dispoziție, direct sau indirect, fonduri sau alte active în beneficiul persoanelor și entităților desemnate.

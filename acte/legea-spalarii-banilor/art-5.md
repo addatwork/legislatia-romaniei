@@ -22,9 +22,9 @@ f) notarii publici, avocații, executorii judecătorești și alte persoane care
 
 g) furnizorii de servicii pentru societăți sau fiducii, alții decât cei prevăzuți la lit. e) și f);
 
-g^1) furnizorii de servicii de schimb între monede virtuale și monede fiduciare;
+g^1) abrogată;
 
-g^2) furnizorii de portofele digitale.
+g^2) abrogată;
 
 h) agenții și dezvoltatorii imobiliari, inclusiv atunci când acționează în calitate de intermediari în închirierea de bunuri imobile, dar numai în ceea ce privește tranzacțiile pentru care valoarea chiriei lunare reprezintă echivalentul în lei a 10.000 euro sau mai mult;
 
