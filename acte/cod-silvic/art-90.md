@@ -6,7 +6,7 @@ cale: ["Titlul III", "Capitolul V", "Secțiunea a 6-a"]
 
 # Articolul 90
 
-(1) Pentru pădurile de pe raza teritorială a unității administrativ-teritoriale Ilfov sunt permise doar lucrări în scop de reconstrucție ecologică, lucrări de împăduriri, reîmpăduriri și completare a regenerării naturale, lucrări de îngrijire a culturilor și semințișurilor până la realizarea stării de masiv și lucrări de îngrijire și conducere a arboretelor din categoria degajărilor, depresajului, curățirilor și răriturilor. În cazuri strict justificate se poate proceda la doborârea arborilor care creează o stare de pericol pentru siguranța utilizatorilor pădurii.
+(1) Pentru pădurile de pe raza teritorială a unității administrativ-teritoriale Ilfov sunt permise doar lucrări în scop de reconstrucție ecologică, lucrări de împăduriri, reîmpăduriri și completare a regenerării naturale, lucrări de îngrijire a culturilor și semințișurilor până la realizarea stării de masiv și lucrări de îngrijire și conducere a arboretelor din categoria degajărilor, depresajului, curățirilor și răriturilor și extragerea produselor extraordinare de pe terenurile pentru care este aprobată scoaterea definitivă/ocuparea temporară, necesare realizării obiectivelor de utilitate publică, de interes național și a produselor accidentale, așa cum sunt prevăzute la art. 99 alin. (2) lit. c). În cazuri strict justificate, se poate proceda la doborârea arborilor care creează o stare de pericol pentru siguranța utilizatorilor pădurii.
 
 (2) Lucrările de rărituri prevăzute la alin. (1) ce implică tăieri de arbori se execută în perioada 1 noiembrie-31 martie a anului.
 

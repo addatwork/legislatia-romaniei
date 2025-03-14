@@ -24,6 +24,8 @@ d) principiul economic.
 
 (5) Începând cu anul 2025, amenajamentele silvice se elaborează pentru o perioadă de 20 de ani, cu excepția celor întocmite pentru pădurile de plop, salcie și alte specii repede crescătoare, care se elaborează pentru o perioadă de 5 sau de 10 ani.
 
+(5^1) Amenajamentele silvice pentru care conferința I de amenajare a pădurilor a fost organizată anterior datei de 31 decembrie 2024 se aprobă pentru o perioadă de 10 ani, cu excepția celor întocmite pentru pădurile de plop și salcie, care se elaborează pentru o perioadă de 5 ani.
+
 (6) Pe perioada de valabilitate a unui amenajament silvic este interzisă aprobarea elaborării altui amenajament silvic pentru terenul respectiv sau pentru o parte din acesta, cu excepția următoarelor cazuri:
 
 a) atunci când volumul recoltat din produse principale, inclusiv din produse accidentale I, pentru care există aprobările legale, depășește posibilitatea stabilită prin amenajamentul silvic;
