@@ -1,0 +1,17 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 5
+
+(1) Copiii născuți pe teritoriul României, din părinți cetățeni români, sunt cetățeni români.
+
+(2) Sunt, de asemenea, cetățeni români cei care:
+
+a) s-au născut pe teritoriul statului român, chiar dacă numai unul dintre părinți este cetățean român;
+
+b) s-au născut în străinătate și ambii părinți sau numai unul dintre ei are cetățenia română.
+
+(3) Copilul găsit pe teritoriul statului român este considerat cetățean român, până la proba contrarie, dacă niciunul dintre părinți nu este cunoscut.

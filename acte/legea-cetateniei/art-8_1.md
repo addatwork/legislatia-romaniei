@@ -1,0 +1,17 @@
+---
+articol: 8^1
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 8^1
+
+(1) Cetățenia română se poate acorda, la cerere, cu posibilitatea stabilirii domiciliului în țară sau cu menținerea acestuia în străinătate, persoanei fără cetățenie sau cetățeanului străin care, prin activități desfășurate în mod regulat pe o perioadă de cel puțin 3 ani înainte de data cererii, a contribuit în mod deosebit la protejarea și promovarea culturii, civilizației și spiritualității românești, dacă îndeplinește în mod corespunzător condițiile prevăzute la art. 8 alin. (1) lit. b)-g).
+
+(2) Contribuția la protejarea și promovarea culturii, civilizației și spiritualității românești se dovedește de către solicitant prin:
+
+a) activități prin care se asigură promovarea imaginii României în străinătate sau a drepturilor românilor din străinătate ori care au drept scop susținerea mediului asociativ românesc din străinătate;
+
+b) activitate didactică și științifică de promovare a limbii și culturii române sau activitate publicistică în limba română;
+
+c) activități prin care se asigură menținerea și afirmarea identității etnice, culturale, lingvistice și religioase a românilor din străinătate.

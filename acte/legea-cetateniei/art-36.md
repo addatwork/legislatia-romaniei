@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 36
+
+(1) Cetățenia română cu titlu de "cetățenie de onoare" se poate acorda unor străini pentru servicii deosebite aduse țării și națiunii române, la propunerea Guvernului, fără nicio altă formalitate, de către Parlamentul României.
+
+(2) Persoanele care au dobândit cetățenia de onoare se bucură de toate drepturile civile și politice recunoscute cetățenilor români, cu excepția dreptului de a alege și de a fi ales și de a ocupa o funcție publică.

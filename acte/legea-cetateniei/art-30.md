@@ -1,0 +1,13 @@
+---
+articol: 30
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 30
+
+(1) În situația prevăzută la art. 5 alin. (3) copilul găsit pierde cetățenia română, dacă până la împlinirea vârstei de 18 ani i s-a stabilit filiația față de ambii părinți, iar aceștia sunt cetățeni străini.
+
+(2) Cetățenia română se pierde și în cazul în care filiația s-a stabilit numai față de un părinte cetățean străin, celălalt părinte rămânând necunoscut.
+
+(3) Data pierderii cetățeniei române în condițiile alin. (1) și (2) este data stabilirii filiației copilului.

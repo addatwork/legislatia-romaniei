@@ -1,0 +1,9 @@
+---
+articol: 37
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 37
+
+Pentru situațiile în care se cere consimțământul celuilalt părinte ori adoptator sau al minorului care a împlinit vârsta de 14 ani sau în situațiile în care părinții ori adoptatorii hotărăsc de comun acord cu privire la cetățenia copilului minor, consimțământul se exprimă sub forma unei declarații autentice date în fața notarului public sau, în străinătate, la misiunile diplomatice ori oficiile consulare ale României.

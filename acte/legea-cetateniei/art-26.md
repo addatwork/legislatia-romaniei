@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 26
+
+Retragerea cetățeniei române nu produce efecte asupra cetățeniei soțului sau copiilor persoanei căreia i s-a retras cetățenia.

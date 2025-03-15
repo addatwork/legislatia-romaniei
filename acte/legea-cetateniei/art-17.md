@@ -1,0 +1,11 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 17
+
+(1) În cazul în care nu sunt îndeplinite condițiile cerute de lege pentru acordarea ori redobândirea cetățeniei, precum și în cazul nepromovării interviului prevăzut la art. 15 alin. (7) ori al neprezentării, în mod nejustificat, la susținerea acestuia, Comisia, printr-un raport motivat, propune președintelui Autorității Naționale pentru Cetățenie respingerea cererii.
+
+(2) O nouă cerere de acordare sau de redobândire a cetățeniei române se poate depune după 6 luni de la respingerea cererii anterioare.

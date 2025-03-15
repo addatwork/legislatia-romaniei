@@ -1,0 +1,9 @@
+---
+articol: 2
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 2
+
+Modurile de dobândire și de pierdere a cetățeniei române sunt cele prevăzute în prezenta lege.

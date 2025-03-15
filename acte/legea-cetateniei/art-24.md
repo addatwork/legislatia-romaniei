@@ -1,0 +1,15 @@
+---
+articol: 24
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 24
+
+Cetățenia română se pierde prin:
+
+a) retragerea cetățeniei române;
+
+b) aprobarea renunțării la cetățenia română;
+
+c) în alte cazuri prevăzute de lege.

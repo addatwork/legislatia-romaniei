@@ -1,0 +1,17 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 28
+
+(1) Pierderea cetățeniei române prin aprobarea renunțării nu produce niciun efect asupra cetățeniei soțului sau copiilor minori.
+
+(2) Cu toate acestea, în cazul în care ambii părinți obțin aprobarea renunțării la cetățenia română, iar copilul minor se află împreună cu ei în străinătate ori părăsește împreună cu ei țara, minorul pierde cetățenia română odată cu părinții săi, iar dacă aceștia au pierdut cetățenia română la date diferite, pe ultima dintre aceste date. Copilul minor care, pentru a domicilia în străinătate, părăsește țara după ce ambii părinți au pierdut cetățenia română pierde cetățenia română pe data plecării sale din țară.
+
+(3) Dispozițiile alin. (2) se aplică în mod corespunzător și în cazul în care numai unul dintre părinți este cunoscut sau este în viață.
+
+(4) Copilul minor, încredințat prin hotărâre judecătorească părintelui care are domiciliul în străinătate și care renunță la cetățenie, pierde cetățenia română pe aceeași dată cu părintele căruia i-a fost încredințat și la care locuiește, cu condiția obținerii acordului celuilalt părinte, cetățean român.
+
+(5) În situațiile prevăzute la alin. (2)-(4) copilului care a împlinit vârsta de 14 ani i se cere consimțământul.

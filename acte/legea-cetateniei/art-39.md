@@ -1,0 +1,9 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 39
+
+Pe data intrării în vigoare a prezentei legi se abrogă Legea nr. 24/1971 - Legea cetățeniei române, Decretul-lege nr. 137/1990 privind unele dispoziții referitoare la cetățenia română, prevederile art. 3 și ale art. 8 din Decretul-lege nr. 7/1989 privind repatrierea cetățenilor români și a foștilor cetățeni români, precum și orice alte dispoziții contrare prevederilor prezentei legi.

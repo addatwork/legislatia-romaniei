@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 33
+
+Sunt și rămân cetățeni români persoanele care au dobândit și au păstrat această cetățenie potrivit legislației anterioare.

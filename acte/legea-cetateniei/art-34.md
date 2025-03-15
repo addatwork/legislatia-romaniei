@@ -1,0 +1,9 @@
+---
+articol: 34
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 34
+
+Cererile privind aprobarea renunțării la cetățenia română sunt supuse unei taxe prevăzute de lege.

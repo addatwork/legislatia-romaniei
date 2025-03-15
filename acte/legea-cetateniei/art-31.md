@@ -1,0 +1,27 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 31
+
+(1) Cererea de renunțare la cetățenia română, însoțită de actele doveditoare prevăzute la art. 27, se depune la secretariatul tehnic al Comisiei sau la misiunile diplomatice ori oficiile consulare ale României din țara în care solicitantul își are domiciliul sau reședința.
+
+(2) În cazul în care constată lipsa documentelor necesare soluționării cererii, președintele Comisiei solicită, prin rezoluție, completarea dosarului. În cazul în care, în termen de cel mult 6 luni de la comunicare, nu sunt transmise actele necesare, cererea va fi respinsă ca nesusținută.
+
+(3) În cazul în care dosarul cuprinde toate documentele necesare soluționării cererii de renunțare la cetățenia română, președintele Comisiei, prin rezoluție, dispune solicitarea de relații de la orice autorități cu privire la îndeplinirea condiției prevăzute, după caz, la art. 27 lit. a) și b).
+
+(4) Președintele Autorității Naționale pentru Cetățenie dispune, prin ordin, aprobarea sau, după caz, respingerea cererii de renunțare la cetățenia română, pe baza raportului Comisiei, prin care aceasta constată îndeplinirea sau neîndeplinirea condițiilor prevăzute la art. 27.
+
+(5) Ordinul președintelui Autorității Naționale pentru Cetățenie de aprobare sau, după caz, de respingere a cererii de renunțare la cetățenia română se comunică solicitantului, prin scrisoare recomandată cu confirmare de primire.
+
+(6) Ordinul de respingere a cererii de renunțare la cetățenia română poate fi atacat, în termen de 15 zile de la data comunicării, la Tribunalul București. Hotărârea tribunalului poate fi atacată cu recurs la Secția de contencios administrativ și fiscal a Curții de Apel București.
+
+(7) Pierderea cetățeniei române prin renunțare are loc la data eliberării adeverinței de renunțare la cetățenia română.
+
+(8) Dovada renunțării la cetățenia română se face cu adeverință eliberată de secretariatul Comisiei, pentru persoanele cu domiciliul în România, ori de misiunile diplomatice sau oficiile consulare ale României, pentru persoanele cu domiciliul sau reședința în străinătate, în baza ordinului președintelui Autorității Naționale pentru Cetățenie.
+
+(9) Neprezentarea în vederea eliberării adeverinței de renunțare la cetățenia română, în termen de 6 luni de la data comunicării ordinului președintelui Autorității Naționale pentru Cetățenie de aprobare a cererii de renunțare la cetățenia română, atrage încetarea efectelor ordinului față de persoana în cauză.
+
+(10) Constatarea încetării efectelor ordinului de aprobare a renunțării la cetățenia română față de persoanele care nu s-au prezentat în vederea eliberării adeverinței de renunțare la cetățenia română în termenul prevăzut la alin. (9) se face de către președintele Autorității Naționale pentru Cetățenie, la sesizarea direcției de specialitate din cadrul autorității sau, după caz, de șeful misiunii diplomatice ori al oficiului consular.

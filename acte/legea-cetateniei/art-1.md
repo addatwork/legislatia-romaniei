@@ -1,0 +1,13 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+(1) Cetățenia română este legătura și apartenența unei persoane fizice la statul român.
+
+(2) Cetățenii români sunt egali în fața legii; numai ei vor fi admiși în funcțiile publice civile și militare.
+
+(3) Cetățenii României se bucură de protecția statului român.

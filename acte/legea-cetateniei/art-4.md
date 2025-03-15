@@ -1,0 +1,17 @@
+---
+articol: 4
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 4
+
+(1) Cetățenia română se dobândește prin:
+
+a) naștere;
+
+b) adopție;
+
+c) acordare la cerere.
+
+(2) Dispozițiile prezentei legi nu conferă cetățenilor străini sau persoanelor fără cetățenie un drept la dobândirea cetățeniei române prin acordare la cerere.

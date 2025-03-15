@@ -1,0 +1,9 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 35
+
+Persoanele cărora li s-a acordat cetățenia română, potrivit legii, au toate drepturile și libertățile, precum și obligațiile prevăzute prin Constituție și prin legile țării pentru cetățenii români.

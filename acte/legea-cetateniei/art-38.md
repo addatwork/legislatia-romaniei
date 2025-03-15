@@ -1,0 +1,11 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 38
+
+(1) Prezenta lege intră în vigoare la 30 de zile de la publicarea în Monitorul Oficial al României.
+
+(2) Cererile aflate în curs de soluționare la data intrării în vigoare a prezentei legi se vor rezolva în conformitate cu prevederile acesteia. Condițiile de dobândire a cetățeniei române rămân supuse reglementărilor în vigoare la data depunerii cererii.

@@ -1,0 +1,9 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 23
+
+În caz de nevoie urgentă misiunile diplomatice sau oficiile consulare ale României eliberează, la cerere, o dovadă de cetățenie pentru cetățenii români aflați în străinătate. Dovada de cetățenie se eliberează cu valabilitatea de 30 de zile și va cuprinde, în mod obligatoriu, scopul eliberării.

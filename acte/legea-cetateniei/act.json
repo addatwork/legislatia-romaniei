@@ -1,0 +1,51 @@
+{
+  "cod": "legea-cetateniei",
+  "titlu": "Legea cetățeniei (Legea nr. 21/1991)",
+  "in_vigoare_din": "2025-03-15",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 576 din 13 august 2010",
+  "act_modificator": {
+    "titlu": "Legea nr. 14/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 218 din 12 martie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/295342"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/294550",
+  "articole": 53,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Dobândirea cetățeniei române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Procedura acordării cetățeniei române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Dovada cetățeniei române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Pierderea cetățeniei române"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Procedura retragerii cetățeniei române și aprobării renunțării la cetățenia română"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții finale și tranzitorii"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 18
+
+(1) După examinarea cererii, Comisia va întocmi un raport în care va menționa întrunirea condițiilor legale pentru acordarea sau, după caz, redobândirea cetățeniei.
+
+(2) În cazul cererilor de acordare a cetățeniei române formulate potrivit art. 8^1, raportul Comisiei este întocmit cu luarea în considerare a punctului de vedere prevăzut la art. 13 alin. (4).
+
+(3) Raportul, însoțit de cererea de acordare ori de redobândire a cetățeniei, va fi înaintat președintelui Autorității Naționale pentru Cetățenie.
