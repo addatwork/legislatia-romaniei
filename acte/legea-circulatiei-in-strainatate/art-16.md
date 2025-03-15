@@ -1,0 +1,13 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 16
+
+(1) Cetățenii români nu pot deține în același timp decât câte un singur pașaport simplu valabil, cu excepția cazurilor care justifică deținerea simultană a două sau mai multe pașapoarte, stabilite prin ordin al ministrului administrației și internelor.
+
+(2) Cetățenii români care sunt titulari ai mai multor pașapoarte valabile, în condițiile prezentei legi, au obligația ca, în termen de 15 zile de la încetarea cazurilor prevăzute la alin. (1), să predea autorităților competente pașapoartele deținute suplimentar.
+
+(3) Ordinul ministrului administrației și internelor prevăzut la alin. (1) se publică în Monitorul Oficial al României, Partea I.

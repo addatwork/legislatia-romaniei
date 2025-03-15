@@ -1,0 +1,11 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 42
+
+(1) În situația prevăzută la art. 40 lit. d), măsura se dispune, la solicitarea instituției cu competențe în domeniul apărării, ordinii publice sau siguranței naționale, prevăzută la art. 39 alin. (2), de către tribunalul în a cărui rază teritorială se află domiciliul persoanei împotriva căreia a fost instituită măsura suspendării exercitării dreptului la liberă circulație în străinătate, iar când aceasta are domiciliul în străinătate, de către Tribunalul București, pentru o perioadă care nu poate depăși 3 ani. Prevederile art. 39 alin. (3)-(7) se aplică în mod corespunzător.
+
+(2) Abrogat.

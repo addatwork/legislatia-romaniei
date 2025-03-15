@@ -1,0 +1,13 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 25
+
+(1) Pierderea sau distrugerea pașaportului simplu electronic sau a pașaportului simplu temporar se declară de către titular sau, după caz, de către persoanele prevăzute la art. 20 alin. (2), în țară, la orice serviciu public comunitar de pașapoarte sau la Direcția Generală de Pașapoarte, iar în străinătate, la misiunile diplomatice sau oficiile consulare ale României.
+
+(2) În cazul furtului documentelor de călătorie stabilite la art. 6 alin. (1), titularul sau, după caz, persoanele prevăzute la art. 20 alin. (2) sesizează, de îndată, cea mai apropiată unitate de poliție din țară sau, după caz, de pe teritoriul statului în care s-a produs evenimentul, solicitând eliberarea unei adeverințe care să ateste declararea evenimentului respectiv. Organele de poliție române sesizate au obligația de a elibera adeverința solicitată.
+
+(3) În cazul pierderii, distrugerii sau furtului pașapoartelor diplomatice electronice sau al pașapoartelor de serviciu electronice, titularul are obligația de a informa, de îndată, Ministerul Afacerilor Externe și, după caz, instituția din care face parte.

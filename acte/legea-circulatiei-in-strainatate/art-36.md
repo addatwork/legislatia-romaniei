@@ -1,0 +1,11 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 36
+
+(1) Cetățeanului român care își schimbă domiciliul din străinătate în România i se anulează pașaportul simplu electronic/pașaportul simplu temporar în care este menționat domiciliul în străinătate și i se eliberează act de identitate, în condițiile legii.
+
+(2) Cetățeanul român cu domiciliul în străinătate, returnat în baza unui acord de readmisie sau, după caz, expulzat de pe teritoriul statului de domiciliu, are obligația, în cazul în care nu și-a stabilit/nu își stabilește domiciliul/reședința în România, în condițiile legii, să declare la cel mai apropiat serviciu public comunitar de pașapoarte ori la Direcția Generală de Pașapoarte, în termen de 30 de zile de la data intrării în țară, locul unde și-a stabilit locuința.

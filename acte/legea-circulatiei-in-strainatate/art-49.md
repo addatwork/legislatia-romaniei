@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 49
+
+Contravențiilor prevăzute la art. 46 le sunt aplicabile dispozițiile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările ulterioare.

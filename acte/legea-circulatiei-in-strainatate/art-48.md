@@ -1,0 +1,9 @@
+---
+articol: 48
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 48
+
+Constatarea contravențiilor și aplicarea sancțiunilor se fac de către lucrători anume desemnați din cadrul Ministerului Administrației și Internelor ori, după caz, de către agenți constatatori anume desemnați ai altor instituții sau autorități, potrivit competențelor.

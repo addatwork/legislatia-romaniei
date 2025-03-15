@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 26
+
+Documentele de călătorie stabilite la art. 6 alin. (1), găsite de alte persoane decât titularul sau persoanele prevăzute la art. 20 alin. (2), precum și cele care au aparținut persoanelor decedate se predau autorității emitente sau celei mai apropiate unități de poliție/misiuni diplomatice sau oficiu consular al României în străinătate, care are obligația de a le transmite autorității emitente.

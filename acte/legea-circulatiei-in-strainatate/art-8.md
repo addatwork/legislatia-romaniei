@@ -1,0 +1,61 @@
+---
+articol: 8
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 8
+
+(1) Pașaportul diplomatic electronic este documentul de călătorie care se eliberează de Ministerul Afacerilor Externe, în condițiile prezentei legi, următoarelor categorii de persoane, în scopul facilitării reprezentării de către acestea a intereselor statului român în străinătate:
+
+a) președintele României;
+
+b) președintele Senatului și președintele Camerei Deputaților;
+
+c) membrii Senatului, membrii Camerei Deputaților și membrii Parlamentului European;
+
+d) primul-ministru, membrii Guvernului și persoanele asimilate miniștrilor;
+
+e) președintele și judecătorii Curții Constituționale;
+
+f) avocatul poporului și adjuncții acestuia;
+
+g) președintele și vicepreședinții Înaltei Curți de Casație și Justiție;
+
+h) membrii Consiliului Superior al Magistraturii și judecătorii Înaltei Curți de Casație și Justiție;
+
+i) președintele și vicepreședinții Curții de Conturi;
+
+j) procurorul general al Parchetului de pe lângă Înalta Curte de Casație și Justiție, adjuncții acestuia și persoanele asimilate acestora;
+
+k) președintele și președinții de secție ai Consiliului Legislativ;
+
+l) guvernatorul și viceguvernatorii Băncii Naționale a României;
+
+m) președintele, vicepreședinții, secretarul general, membri ai Prezidiului Academiei Române, precum și cei ai academiilor de ramură, înființate în baza unor legi speciale;
+
+n) patriarhul, cardinalul, mitropoliții și șefii cultelor din România, recunoscute de stat;
+
+o) secretarii de stat și persoanele asimilate acestora;
+
+p) membrii corpului diplomatic și consular și persoanele care își desfășoară activitatea în Ministerul Afacerilor Externe, prin detașare de la alte instituții, pe funcții corespunzătoare membrilor corpului diplomatic și consular;
+
+q) abrogată;
+
+r) atașații militari și atașații de afaceri interne, atașații pe probleme de muncă, judecătorii sau procurorii de legătură, adjuncții acestora, funcționarii superiori din organizațiile internaționale și interguvernamentale, personalul militar trimis în misiune în cadrul structurilor NATO, la Reprezentanța Militară a României la NATO și UE, având funcții echivalente membrilor corpului diplomatic și consular, precum și ofițerii cu grad superior, începând cu gradul de maior, trimiși în misiune în cadrul structurilor NATO, la Reprezentanța Militară a României la NATO și UE;
+
+s) curierii diplomatici, atașații de telecomunicații și persoanele asimilate acestora;
+
+t) soțul, soția și copiii minori ai persoanelor prevăzute la lit. a)-p), r) și s);
+
+t^1) copiii aflați în întreținerea persoanelor prevăzute la lit. p), r) și s) trimise în misiune oficială în străinătate, precum și a soțului ori soției acestora, atunci când îi însoțesc în cursul misiunii;
+
+u) persoanele trimise în misiune oficială în străinătate, pentru susținerea unor interese naționale, pe bază de mandat și pe durata acestuia, cu aprobarea ministrului afacerilor externe;
+
+v) foștii șefi ai statului român, foștii președinți ai Senatului și Camerei Deputaților, foștii prim-miniștri și foștii miniștri ai afacerilor externe.
+
+(2) Pașapoartele diplomatice electronice se eliberează persoanelor prevăzute la alin. (1), după cum urmează:
+
+a) la începutul mandatului cu care au fost investiți, în cazul celor prevăzute la alin. (1) lit. a), b), d), e), g), i), j), l) și m);
+
+b) înaintea primei deplasări care necesită utilizarea pașaportului diplomatic electronic, în cazul celorlalte persoane prevăzute la alin. (1).

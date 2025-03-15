@@ -1,0 +1,9 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 53
+
+Normele metodologice de aplicare a prezentei legi se aprobă prin hotărâre a Guvernului, la propunerea Ministerului Administrației și Internelor și a Ministerului Afacerilor Externe, în termen de 6 luni de la data publicării prezentei legi în Monitorul Oficial al României, Partea I.

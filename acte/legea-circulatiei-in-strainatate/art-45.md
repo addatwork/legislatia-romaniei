@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 45
+
+Încălcarea prevederilor prezentei legi atrage, după caz, răspunderea penală, civilă, contravențională sau administrativă a persoanei vinovate.

@@ -1,0 +1,21 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 15
+
+(1) Pașaportul simplu electronic se eliberează, la cerere, cetățenilor români care îndeplinesc condițiile prevăzute de prezenta lege și nu se află în una dintre situațiile de suspendare a dreptului de a călători în străinătate.
+
+(2) Cererile pentru eliberarea pașapoartelor simple electronice se depun personal de către solicitanți, în țară, la serviciile publice comunitare pentru eliberarea și evidența pașapoartelor simple în a căror rază de competență au domiciliul sau, după caz, reședința, iar în străinătate, la misiunile diplomatice și oficiile consulare ale României.
+
+(3) În cazul în care solicitantul pașaportului simplu electronic nu se poate prezenta la serviciul public comunitar pentru eliberarea și evidența pașapoartelor simple de la domiciliu sau reședință, cererile pentru eliberarea pașapoartelor simple electronice pot fi depuse la cel mai apropiat serviciu public comunitar pentru eliberarea și evidența pașapoartelor simple.
+
+(3^1) Pentru sprijinirea activității specifice a structurilor cu atribuții în domeniul ordinii publice și siguranței naționale și a altor autorități și instituții publice și în vederea coordonării procesului de eliberare și evidență a pașapoartelor, cererile pentru eliberarea pașapoartelor simple electronice pot fi depuse și soluționate și la nivelul Direcției Generale de Pașapoarte.
+
+(4) Cererile pentru eliberarea pașapoartelor simple electronice, în cazul persoanelor lipsite temporar de capacitatea de exercițiu, pot fi depuse în numele titularului de către reprezentantul legal sau de către autoritățile medicale române sau străine, prezența titularului fiind obligatorie.
+
+(5) Abrogat.
+
+(6) În situația în care titularul sau reprezentantul legal al acestuia constată faptul că datele înscrise în pașaportul simplu electronic sunt incomplete sau inexacte, trebuie să sesizeze, după caz, cel mai apropiat serviciu public comunitar pentru eliberarea și evidența pașapoartelor simple sau cea mai apropiată misiune diplomatică sau oficiu consular al României în străinătate ori, în situația prevăzută la alin. (3^1), Direcția Generală de Pașapoarte, urmând ca eliberarea noului document de călătorie să se facă fără plata contravalorii pașaportului.

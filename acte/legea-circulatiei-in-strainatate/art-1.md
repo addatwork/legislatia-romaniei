@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 1
+
+Prezenta lege stabilește condițiile în care cetățenii români își pot exercita dreptul la liberă circulație în străinătate, precum și limitele exercitării acestui drept.

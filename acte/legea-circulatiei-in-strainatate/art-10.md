@@ -1,0 +1,15 @@
+---
+articol: 10
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 10
+
+(1) Abrogat.
+
+(2) Abrogat.
+
+(3) Pașapoartele diplomatice electronice se eliberează cu o valabilitate de 5 ani, respectiv de 3 ani pentru minorii sub vârsta de 12 ani.
+
+(4) Valabilitatea pașapoartelor diplomatice electronice încetează de drept la data la care autoritățile competente constată că sunt deteriorate ori distruse sau că, în conținutul acestora, există ștersături ori modificări operate fără drept.

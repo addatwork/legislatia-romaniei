@@ -1,0 +1,21 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 18
+
+(1) Abrogat.
+
+(2) Valabilitatea pașapoartelor simple electronice este stabilită după cum urmează:
+
+a) 3 ani pentru persoanele care nu au împlinit 12 ani;
+
+b) 5 ani pentru persoanele cu vârsta cuprinsă între 12 și 18 ani;
+
+c) 10 ani pentru persoanele care au împlinit vârsta de 18 ani.
+
+(3) Valabilitatea pașapoartelor simple temporare este de 12 luni.
+
+(4) Valabilitatea pașapoartelor prevăzute la alin. (2) și (3) încetează de drept la data la care autoritățile competente constată că sunt deteriorate ori distruse sau că, în conținutul acestora, există ștersături ori modificări operate fără drept.

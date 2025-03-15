@@ -1,0 +1,19 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul I"]
+---
+
+# Articolul 5
+
+Pe perioada șederii lor în străinătate, cetățenii români au următoarele obligații:
+
+a) să respecte legislația României și să nu desfășoare activități de natură să compromită imaginea României ori care să contravină obligațiilor asumate de România prin documente internaționale;
+
+b) să respecte legislația statului în care se află, precum și scopul pentru care li s-a acordat dreptul de a intra și, după caz, de a rămâne pe teritoriul statului respectiv, în condițiile stabilite prin legislația acestuia sau prin documentele internaționale încheiate cu România;
+
+c) să depună toate diligențele în vederea acordării de ajutor cetățenilor români aflați în dificultate pe teritoriul statului pe care se află, informând cu privire la astfel de situații misiunile diplomatice și oficiile consulare ale României din statul respectiv;
+
+d) în cazul stabilirii reședinței sau a domiciliului în străinătate, să informeze cea mai apropiată misiune diplomatică sau oficiu consular al României;
+
+e) să informeze cea mai apropiată misiune diplomatică sau oficiu consular al României cu privire la orice schimbare intervenită în starea lor civilă.

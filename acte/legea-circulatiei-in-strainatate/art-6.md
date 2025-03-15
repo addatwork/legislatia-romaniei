@@ -1,0 +1,35 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 6
+
+(1) Tipurile de documente de călătorie pe baza cărora cetățenii români pot călători în străinătate sunt următoarele:
+
+a) abrogată;
+
+b) abrogată;
+
+c) pașaport diplomatic electronic;
+
+d) pașaport de serviciu electronic;
+
+e) abrogată;
+
+f) pașaport simplu electronic;
+
+g) pașaport simplu temporar;
+
+h) titlu de călătorie.
+
+(2) Forma și conținutul documentelor de călătorie prevăzute la alin. (1) se stabilesc prin hotărâre a Guvernului, la propunerea Ministerului Administrației și Internelor și a Ministerului Afacerilor Externe.
+
+(3) Abrogat.
+
+(4) Documentele de călătorie prevăzute la alin. (1) sunt proprietatea statului român și fac dovada identității, cetățeniei, calității, precum și a dreptului titularului de a călători în străinătate.
+
+(5) Cetățenii români pot călători în străinătate și în baza altor documente stabilite prin acordurile internaționale la care România sau, după caz, Guvernul României este parte.
+
+(6) Procedura depunerii și soluționării cererilor pentru eliberarea documentelor de călătorie în străinătate, actele care trebuie prezentate de solicitanți la depunerea cererilor, precum și termenele în care se soluționează acestea se stabilesc prin normele metodologice de aplicare a prezentei legi.

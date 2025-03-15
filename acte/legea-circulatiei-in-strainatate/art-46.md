@@ -1,0 +1,45 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 46
+
+Următoarele fapte constituie contravenții:
+
+a) nerespectarea obligației de predare a pașapoartelor diplomatice electronice, în condițiile prevăzute la art. 11 alin. (1);
+
+b) nerespectarea de către titularii pașapoartelor diplomatice electronice a obligației prevăzute la art. 11 alin. (2);
+
+c) folosirea pașapoartelor de serviciu electronice în alte situații decât cele prevăzute la art. 14 alin. (1);
+
+d) nerespectarea de către titularii pașapoartelor de serviciu electronice a obligației prevăzute la art. 14 alin. (2);
+
+e) nerespectarea de către titulari sau, după caz, de către persoanele prevăzute la art. 20 alin. (2) a obligației de a preda unul dintre cele două pașapoarte valabile deținute, conform art. 17^2 alin. (3) și (4);
+
+e^1) folosirea de către titular sau, după caz, de către persoanele prevăzute la art. 20 alin. (2) a pașapoartelor care au încetat să mai fie valabile conform art. 18 alin. (4);
+
+f) nerespectarea de către titularii pașapoartelor simple electronice sau ai pașapoartelor simple temporare a obligației prevăzute la art. 20 alin. (1);
+
+g) nerespectarea condiției privind păstrarea pașapoartelor simple electronice sau a pașapoartelor simple temporare ale minorilor care nu au împlinit vârsta de 14 ani de către părinți, reprezentanți legali sau însoțitori, prevăzută la art. 20 alin. (2);
+
+h) reținerea pașaportului aparținând unei persoane, de către alte persoane decât cele autorizate, în condițiile art. 20 alin. (3);
+
+i) nerespectarea de către persoanele prevăzute la art. 20 alin. (1) și (2) a obligației prevăzute la alin. (4);
+
+j) nerespectarea de către persoanele prevăzute la art. 25^1 alin. (2) a obligației de a nu folosi documentul de călătorie găsit ulterior declarării pierderii ori furtului;
+
+k) abrogată;
+
+k^1) nerespectarea de către titular sau, după caz, de către persoanele prevăzute la art. 20 alin. (2) a obligației prevăzute la art. 20 alin. (7);
+
+k^2) nerespectarea de către persoanele prevăzute la art. 20 alin. (5) a obligației de predare a pașaportului simplu electronic sau a pașaportului simplu temporar în termen de 5 zile;
+
+k^3) nerespectarea de către persoanele prevăzute la art. 20 alin. (6) a obligației de a preda pașaportul simplu electronic sau pașaportul simplu temporar autorităților prevăzute la art. 20 alin. (3);
+
+l) abrogată;
+
+m) nerespectarea termenului prevăzut la art. 36 alin. (2) de către persoana returnată/expulzată de pe teritoriul statului de domiciliu;
+
+n) pierderea, deteriorarea sau distrugerea documentelor de călătorie valabile prevăzute la art. 6 alin. (1), în mod repetat, într-un interval de 3 ani.

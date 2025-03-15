@@ -1,0 +1,11 @@
+---
+articol: 6^1
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 6^1
+
+(1) Pentru scopurile prezentei legi, cartea de identitate și cartea electronică de identitate valabile constituie documente de călătorie pe baza cărora cetățenii români își pot exercita dreptul la liberă circulație, în condițiile legii, în statele membre ale Uniunii Europene, precum și în statele terțe care le recunosc ca documente de călătorie.
+
+(2) Regimul juridic al cărții de identitate și al cărții electronice de identitate este cel prevăzut de Ordonanța de urgență a Guvernului nr. 97/2005 privind evidența, domiciliul, reședința și actele de identitate ale cetățenilor români, republicată, cu modificările și completările ulterioare, cu excepția situațiilor în care prezenta lege dispune altfel.

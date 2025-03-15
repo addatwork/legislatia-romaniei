@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 6-a"]
+---
+
+# Articolul 27
+
+Autoritățile competente pot elibera, la cerere, noi documente de călătorie în locul celor declarate pierdute, distruse sau furate, numai dacă evenimentul a fost declarat în condițiile prevăzute la art. 25.

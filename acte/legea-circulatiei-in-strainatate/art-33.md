@@ -1,0 +1,9 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 33
+
+Minorul care călătorește în străinătate însoțit de cel puțin unul dintre părinți sau de reprezentantul său legal nu poate fi încredințat de către acesta unei persoane de pe teritoriul altui stat, atunci când față de minor s-a dispus măsura educativă a libertății supravegheate, în condițiile legii penale.

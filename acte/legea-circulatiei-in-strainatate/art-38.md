@@ -1,0 +1,13 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 38
+
+Restrângerea exercitării dreptului la liberă circulație în străinătate a cetățenilor români poate fi dispusă pentru o perioadă de cel mult 3 ani numai în condițiile și cu privire la următoarele categorii de persoane:
+
+a) abrogată;
+
+b) cu privire la persoana a cărei prezență pe teritoriul unui stat, prin activitatea pe care o desfășoară sau ar urma să o desfășoare, ar aduce atingere gravă intereselor României sau, după caz, relațiilor bilaterale dintre România și acel stat.

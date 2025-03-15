@@ -1,0 +1,13 @@
+---
+articol: 21
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 4-a"]
+---
+
+# Articolul 21
+
+(1) Dacă în urma depunerii cererii pentru eliberarea pașaportului simplu electronic ori a pașaportului simplu temporar se constată faptul că nu sunt îndeplinite condițiile prevăzute de lege în acest sens, solicitantului i se respinge cererea.
+
+(2) Decizia de respingere a cererii, precum și motivele care au stat la baza acesteia se comunică solicitantului în scris, în termenul stabilit pentru soluționarea cererii.
+
+(3) Decizia de respingere a cererii este supusă controlului judecătoresc, potrivit Legii contenciosului administrativ nr. 554/2004.

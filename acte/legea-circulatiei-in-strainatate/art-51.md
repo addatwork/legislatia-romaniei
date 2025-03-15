@@ -1,0 +1,9 @@
+---
+articol: 51
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 51
+
+Fapta persoanei prevăzute la art. 30 alin. (1) lit. d) de a fi lăsat minorul într-un alt stat, cu încălcarea obligațiilor prevăzute la art. 32 alin. (1) lit. c), e) și g), constituie infracțiune și se pedepsește cu închisoare de la 6 luni la 3 ani sau cu amendă.

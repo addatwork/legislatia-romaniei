@@ -1,0 +1,15 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 5-a"]
+---
+
+# Articolul 22
+
+(1) Titlul de călătorie este documentul care se eliberează în formă tipărită sau în formă electronică de către misiunile diplomatice și oficiile consulare ale României cetățenilor români aflați în străinătate, care nu mai posedă un document de călătorie valabil și nu se află în una dintre situațiile de suspendare a exercițiului dreptului la liberă circulație în străinătate, pentru ca titularul să se întoarcă în România.
+
+(2) Titlul de călătorie eliberat în formă electronică este semnat cu semnătură electronică calificată și este asimilat înscrisurilor autentice.
+
+(3) Minorilor aflați în străinătate neînsoțiți de părinți li se poate elibera un titlu de călătorie fără acordul acestora, în vederea întoarcerii în România.
+
+(4) Prin excepție de la prevederile alin. (1), titlul de călătorie se eliberează de către misiunile diplomatice și oficiile consulare ale României cetățenilor români aflați în străinătate, care nu mai posedă un document de călătorie valabil, nu se află în una dintre situațiile de suspendare a exercițiului dreptului la liberă circulație în străinătate și cărora le este necesar, după caz, în vederea identificării în cadrul procedurilor consulare.

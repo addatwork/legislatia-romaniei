@@ -1,0 +1,11 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 9
+
+(1) Pașapoartele diplomatice electronice se eliberează de Ministerul Afacerilor Externe, prin structura sa specializată, la solicitarea instituțiilor sau a autorităților publice interesate, care achită contravaloarea pașaportului și precizează scopul și calitatea în care titularii urmează să se deplaseze în străinătate pe baza acestor documente de călătorie.
+
+(2) În cazul în care structura specializată din cadrul Ministerului Afacerilor Externe constată că nu sunt îndeplinite condițiile prevăzute la art. 8, poate refuza eliberarea pașaportului diplomatic electronic, informând în acest sens instituția solicitantă.
