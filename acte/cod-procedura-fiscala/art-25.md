@@ -45,3 +45,5 @@ a) control - majoritatea drepturilor de vot, fie în adunarea generală a asocia
 b) control indirect - activitatea prin care o persoană exercită controlul prin una sau mai multe persoane.
 
 (5) Răspunderea persoanelor prevăzute de prezentul articol privește obligațiile fiscale principale și accesorii ale perioadei pentru care au avut calitatea ce a stat la baza atragerii răspunderii solidare.
+
+> Alin. (3) este suspendat din 18 martie 2025, doar pentru lit. b) și c), care nu precizează criteriile răspunderii solidare: declarat neconstituțional prin Decizia Curții Constituționale nr. 49/2025 (Monitorul Oficial nr. 237 din 18 martie 2025).
