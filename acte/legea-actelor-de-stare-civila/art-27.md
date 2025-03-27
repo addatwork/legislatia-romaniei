@@ -1,0 +1,13 @@
+---
+articol: 27
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 27
+
+(1) Căsătoria se încheie începând cu a 11-a zi de la depunerea declarației de căsătorie, dar nu mai târziu de a 30-a zi.
+
+(2) Încheierea căsătoriei înainte de împlinirea termenului prevăzut la alin. (1) poate fi încuviințată, pentru motive temeinice, dovedite cu documente justificative, de către primarul unității administrativ-teritoriale/șeful misiunii diplomatice sau oficiului consular de carieră al României unde urmează a se încheia căsătoria.
+
+(3) Dacă de la data depunerii declarației de căsătorie au trecut 30 de zile și căsătoria nu a fost încheiată ori dacă viitorii soți doresc să modifice declarația inițială, cu privire la numele de familie și/sau regimul matrimonial, aceștia vor face o nouă declarație de căsătorie. Dispozițiile art. 26 se aplică în mod corespunzător.

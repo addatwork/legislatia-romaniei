@@ -1,0 +1,9 @@
+---
+articol: 26
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 26
+
+Ofițerul de stare civilă are obligația publicării declarației de căsătorie în ziua primirii acesteia, prin afișarea în extras într-un loc special amenajat la sediul serviciului public comunitar local de evidență a persoanelor sau al primăriei, respectiv al misiunii diplomatice sau al oficiului consular de carieră unde urmează să se încheie căsătoria, precum și pe pagina de internet a acestuia/acesteia. După caz, declarația de căsătorie se transmite pentru afișare și la sediul serviciului public comunitar local de evidență a persoanelor sau al primăriei unde celălalt soț își are domiciliul sau reședința.

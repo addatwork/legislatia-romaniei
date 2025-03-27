@@ -1,0 +1,11 @@
+---
+articol: 13
+titlu: ""
+cale: ["Capitolul I", "Secțiunea a 2-a"]
+---
+
+# Articolul 13
+
+(1) În cazul prevăzut la art. 9, starea civilă se poate dovedi prin orice mijloace de probă în fața instanței judecătorești, în situațiile prevăzute la art. 103 din Legea nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare.
+
+(2) Prevederile art. 103 din Legea nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare, cu privire la dovada stării civile sunt aplicabile și în cazul în care se solicită serviciilor publice comunitare locale de evidență a persoanelor sau primăriei unității administrativ-teritoriale competente reconstituirea sau întocmirea ulterioară a actelor de stare civilă.

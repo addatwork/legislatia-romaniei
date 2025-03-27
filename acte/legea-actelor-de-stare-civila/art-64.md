@@ -1,0 +1,11 @@
+---
+articol: 64
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 64
+
+(1) Contravențiile prevăzute la art. 63 alin. (1) lit. a), b), e), f), i), j), k), o), p) și r) se constată și se sancționează de către ofițerii de stare civilă, cu excepția celor prevăzuți la art. 3 alin. (3); contravențiile prevăzute la literele a), b), o) și p) se constată și se sancționează și de către ofițeri sau agenți de poliție din cadrul Poliției Române.
+
+(2) Contravențiile prevăzute la art. 63 alin. (1)lit. a^1), c), d), d^1), g), h), l), m), n), q) și s) se constată și se sancționează de către funcționarii cu atribuții de stare civilă din cadrul serviciilor publice comunitare județene de evidență a persoanelor/ D.G.E.P.M.B., desemnați prin dispoziție a șefului serviciului public comunitar județean de evidență a persoanelor/ D.G.E.P.M.B., precum și de specialiștii din cadrul D.G.E.P. anume desemnați prin dispoziția directorului general al D.G.E.P.

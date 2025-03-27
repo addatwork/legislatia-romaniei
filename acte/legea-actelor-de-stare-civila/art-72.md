@@ -1,0 +1,13 @@
+---
+articol: 72
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 72
+
+(1) Serviciile publice comunitare locale de evidență a persoanelor, primăriile și misiunile diplomatice și oficiile consulare de carieră ale României, prin ofițerii de stare civilă, întocmesc buletine statistice de naștere, de căsătorie, de divorț și de deces.
+
+(2) Institutul Național de Statistică, cu avizul Ministerului Administrației și Internelor și al Ministerului Sănătății, stabilește conținutul și forma buletinelor statistice de naștere, de căsătorie și de deces, iar cu avizul Ministerului Justiției, ale buletinelor statistice de divorț; asigură tipărirea lor și emite norme referitoare la modul de completare și transmitere a acestora.
+
+(3) Începând cu data prevăzută la art. 2 alin. (4), datele aferente buletinelor statistice de naștere, de căsătorie, de divorț și de deces întocmite de ofițerii de stare civilă se transmit Institutului Național de Statistică în format electronic.

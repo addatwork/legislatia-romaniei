@@ -1,0 +1,35 @@
+---
+articol: 43
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 43
+
+În actele de naștere și, atunci când este cazul, în cele de căsătorie sau de deces se înscriu mențiuni cu privire la modificările intervenite în starea civilă a persoanei, în următoarele cazuri:
+
+a) stabilirea filiației prin recunoaștere sau hotărâre judecătorească definitivă și încuviințarea purtării numelui;
+
+b) contestarea recunoașterii sau tăgăduirea paternității;
+
+c) căsătorie, desfacerea, încetarea sau anularea căsătoriei;
+
+d) adopție, desfacerea, încetarea sau anularea adopției;
+
+e) pierderea sau dobândirea cetățeniei române;
+
+f) schimbarea numelui;
+
+g) deces;
+
+h) rectificare, modificare, completare sau anulare a actelor de stare civilă ori a mențiunilor înscrise pe ele;
+
+i) schimbarea sexului, după rămânerea definitivă a hotărârii judecătorești;
+
+i^1) instituirea, prelungirea, înlocuirea sau încetarea consilierii judiciare ori a tutelei speciale;
+
+j) punerea sub interdicție judecătorească;
+
+j^1) ridicarea interdicției judecătorești;
+
+k) ortografierea sau traducerea numelui.

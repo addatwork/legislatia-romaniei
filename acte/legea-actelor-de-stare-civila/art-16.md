@@ -1,0 +1,9 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 16
+
+Au obligația de a face declarația de naștere oricare dintre părinți, iar dacă, din diferite motive, nu o pot face, obligația declarării revine medicului, persoanelor care au fost de față la naștere, asistentului social sau, după caz, persoanei cu atribuții de asistență socială din unitatea sanitară în care a avut loc nașterea sau oricărei persoane care a luat cunoștință despre nașterea copilului.

@@ -1,0 +1,23 @@
+---
+articol: 25
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 25
+
+(1) Declarația de căsătorie se face personal de către viitorii soți, în scris, la serviciul public comunitar local de evidență a persoanelor sau, după caz, la primăria competentă, misiunea diplomatică ori oficiul consular de carieră unde urmează a se încheia căsătoria. În declarația de căsătorie, viitorii soți vor arăta că nu există niciun impediment legal la căsătorie și vor menționa numele de familie pe care îl vor purta în timpul căsătoriei potrivit legii, legea aplicabilă regimului matrimonial, precum și, în cazul aplicării legii române, regimul matrimonial ales.
+
+(2) Pentru motive temeinice, dacă unul dintre viitorii soți se află în imposibilitatea de a se deplasa la sediul serviciului public comunitar local de evidență a persoanelor sau, după caz, al primăriei competente, declarația de căsătorie se poate face și în afara sediului acestuia/acesteia, în fața ofițerului de stare civilă, cu aprobarea primarului.
+
+(3) Ofițerul de stare civilă care primește declarația de căsătorie solicită viitorilor soți să prezinte actele de identitate, certificatele de naștere sau, pentru cetățeanul străin, după caz, extrasul de naștere/extrasul multilingv, certificatele medicale privind starea sănătății acestora, dovada desfacerii/încetării unei căsătorii anterioare, după caz, precum și:
+
+a) autorizarea instanței de tutelă în a cărei circumscripție își are domiciliul cel care cere încuviințarea pentru încheierea căsătoriei, în cazul existenței unor impedimente rezultate din condițiile de rudenie firească sau adopție, în condițiile prevăzute de lege;
+
+b) avizul medical, dovada încuviințării părinților/tutorelui și autorizarea, prin sentință definitivă, pentru încheierea căsătoriei, dată de instanța de tutelă în a cărei circumscripție are domiciliul minorul, în cazul existenței unor impedimente legate de vârsta matrimonială; dispozițiile art. 272 alin. (2) ultima teză și alin. (3)-(5) din Legea nr. 287/2009, republicată, cu modificările ulterioare, se aplică în mod corespunzător.
+
+c) dovada înștiințării tutorelui sub a cărui ocrotire se află despre formularea declarației de căsătorie, atunci când viitorul soț beneficiază de consiliere judiciară sau tutelă specială.
+
+(3^1) Pentru cetățeanul străin, certificatul de naștere/extrasul de naștere/extrasul multilingv al actului de naștere se prezintă după caz, raportat la statutul acestuia în România.
+
+(4) Dacă unul dintre viitorii soți, părinții sau tutorele nu se află în unitatea administrativ-teritorială unde urmează a se încheia căsătoria, ei pot face declarația de căsătorie, respectiv pot depune dovada încuviințării prevăzute la alin. (3) lit. b) la serviciul public comunitar local de evidență a persoanelor sau, după caz, la primăria unității administrativ-teritoriale unde au domiciliul sau reședința, care o transmite în termen de 48 de ore serviciului public comunitar local de evidență a persoanelor sau, după caz, primăriei unde urmează a se încheia căsătoria.

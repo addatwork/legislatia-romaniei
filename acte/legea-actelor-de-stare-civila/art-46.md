@@ -1,0 +1,11 @@
+---
+articol: 46
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 46
+
+(1) Înscrierea mențiunii de stabilire a filiației pe actul de naștere și, după caz, de căsătorie și de deces se face din oficiu sau la cererea celui interesat, pe baza actului de recunoaștere întocmit potrivit legii sau a hotărârii judecătorești definitive.
+
+(2) În situația în care ulterior s-a încuviințat purtarea numelui de familie al părintelui față de care s-a stabilit filiația, mențiunea se înscrie și pe actele de naștere ale copiilor minori, iar în cazul copiilor majori, numai la cererea acestora, depusă personal sau prin împuternicit cu procură specială.

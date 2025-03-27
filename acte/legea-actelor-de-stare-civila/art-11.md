@@ -1,0 +1,11 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 11
+
+(1) Este interzisă reținerea certificatelor de stare civilă de către orice persoană, cu excepția cazurilor prevăzute de lege.
+
+(2) În cazul în care autoritățile învestite cu atribuții de stare civilă și evidență a persoanelor constată că unele date din cuprinsul unui certificat de stare civilă nu corespund cu cele din actul pe baza căruia a fost eliberat, certificatul se reține și se trimite serviciului public comunitar local de evidență a persoanelor sau, după caz, primăriei unității administrativ-teritoriale care a înregistrat actul, în vederea anulării și eliberării unui nou certificat.

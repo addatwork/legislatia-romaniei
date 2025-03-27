@@ -1,0 +1,9 @@
+---
+articol: 71
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 71
+
+Ministerul Sănătății, cu avizul Ministerului Administrației și Internelor, va stabili, potrivit legii, conținutul și forma certificatelor medicale de constatare a nașterii, a decesului, precum și a celor privind starea sănătății viitorilor soți și va asigura tipărirea acestora.

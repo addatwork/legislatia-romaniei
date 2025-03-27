@@ -1,0 +1,9 @@
+---
+articol: 14
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 14
+
+Întocmirea actului de naștere se face, ca urmare a unei declarații verbale a persoanelor prevăzute la art. 16 sau din oficiu, de către ofițerul de stare civilă din cadrul serviciului public comunitar local de evidență a persoanelor/primăriei unității administrativ-teritoriale în a cărui/cărei rază s-a produs evenimentul ori, după caz, ca urmare a unei declarații verbale a persoanelor prevăzute la art. 16, de către ofițerul de stare civilă din cadrul misiunii diplomatice sau al oficiului consular de carieră a/al României acreditate/acreditat să exercite funcții consulare în statul pe teritoriul căruia s-a produs evenimentul.

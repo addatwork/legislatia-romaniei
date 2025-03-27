@@ -1,0 +1,13 @@
+---
+articol: 5
+titlu: ""
+cale: ["Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 5
+
+(1) Înregistrarea actelor și faptelor de stare civilă și înscrierea mențiunilor se fac la cerere, pe baza declarației solicitantului, sau din oficiu, în condițiile prevăzute de prezenta lege.
+
+(2) Numele de familie și prenumele se scriu așa cum rezultă din actele de identitate, din certificatele de stare civilă și din alte înscrisuri prezentate de solicitant sau primite de la autoritățile prevăzute de lege.
+
+(3) Întocmirea actelor de stare civilă, precum și înscrierea mențiunilor se fac în limba română, folosindu-se alfabetul latin extins.

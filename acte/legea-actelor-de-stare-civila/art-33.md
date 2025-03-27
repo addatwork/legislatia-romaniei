@@ -1,0 +1,15 @@
+---
+articol: 33
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 33
+
+(1) Declararea decesului se face în termen de 3 zile de la data încetării din viață a persoanei.
+
+(2) Când decesul se datorează unei sinucideri, unui accident sau altor cauze violente, precum și în cazul găsirii unui cadavru, pentru întocmirea actului de deces este necesară și dovada eliberată de poliție sau de parchet, din care să rezulte că una dintre aceste autorități a fost sesizată despre deces.
+
+(3) În situațiile prevăzute la alin. (2), prin excepție de la prevederile alin. (1), termenul de 3 zile de declarare a decesului se calculează de la data eliberării certificatului medical constatator al decesului.
+
+(4) În cazul în care decesul nu a fost declarat în termenul prevăzut la alin. (1) sau, după caz, alin. (3), întocmirea actului de deces se face, în România, cu aprobarea parchetului și, în străinătate, dacă autoritățile competente din statul unde s-a produs decesul confirmă că nu au obiecții cu privire la înregistrarea decesului cetățeanului român la misiunea diplomatică sau oficiul consular de carieră al României.

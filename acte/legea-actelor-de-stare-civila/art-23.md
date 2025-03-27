@@ -1,0 +1,13 @@
+---
+articol: 23
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 23
+
+(1) În cazul adopției se întocmește un nou act de naștere de către ofițerul de stare civilă din cadrul serviciului public comunitar local de evidență a persoanelor sau, după caz, al primăriei unității administrativ-teritoriale în raza căruia/căreia se află domiciliul adoptatorilor/adoptatorului.
+
+(2) În situația în care adoptatorii sunt cetățeni străini ori cetățeni români cu domiciliul sau cu reședința în străinătate, noul act de naștere se va întocmi de serviciul public comunitar local de evidență a persoanelor sau, după caz, de ofițerul de stare civilă din cadrul primăriei unității administrativ-teritoriale în raza căreia s-a aflat domiciliul celui adoptat până la momentul încuviințării adopției ori sediul instituției de ocrotire, în cazul copiilor care s-au aflat în îngrijirea acesteia anterior încuviințării adopției.
+
+(3) În noul act de naștere întocmit, rubrica „Locul nașterii” se va completa cu datele înscrise în actul de naștere inițial.

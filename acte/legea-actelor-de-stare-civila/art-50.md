@@ -1,0 +1,9 @@
+---
+articol: 50
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 50
+
+Mențiunile privind acordarea sau pierderea cetățeniei române se înscriu pe actul de naștere și, dacă este cazul, pe cel de căsătorie, pe baza comunicării transmise de D.G.E.P.

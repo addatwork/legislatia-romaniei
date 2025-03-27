@@ -1,0 +1,11 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 62
+
+(1) Serviciile publice comunitare județene de evidență a persoanelor/D.G.E.P.M.B. și serviciile publice comunitare locale de evidență a persoanelor/primăria unității administrativ-teritoriale care au în păstrare registre de stare civilă sunt obligate să asigure conservarea și securitatea acestora, cu respectarea legislației arhivistice în vigoare și a normelor interne de evidență și păstrare a arhivelor.
+
+(2) Predarea-preluarea documentelor și gestiunii de stare civilă de către ofițerii de stare civilă se face în prezența unui reprezentant al serviciului public comunitar județean de evidență a persoanelor/D.G.E.P.M.B.

@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 47
+
+Desfacerea, anularea sau constatarea nulității adopției, dispusă prin hotărâre judecătorească definitivă, se înscrie, prin mențiune, pe actul de naștere inițial, pe cel întocmit în urma adopției și, după caz, pe actul de căsătorie și pe actele de naștere ale copiilor minori ai celui adoptat, iar în cazul copiilor majori, numai la cererea acestora. Mențiunea se înscrie, din oficiu sau la cererea persoanei interesate, personal sau prin împuternicit cu procură specială, pe baza hotărârii judecătorești definitive.

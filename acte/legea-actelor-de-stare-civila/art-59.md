@@ -1,0 +1,9 @@
+---
+articol: 59
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 59
+
+Anularea, completarea și modificarea unui act de stare civilă sau ale unei mențiuni înscrise pe acesta, dispuse prin hotărâre judecătorească definitivă, precum și rectificarea unui act de stare civilă ori a mențiunilor înscrise pe acesta, aprobate prin dispoziție a primarului, se înscriu numai prin mențiune pe actul de stare civilă corespunzător.

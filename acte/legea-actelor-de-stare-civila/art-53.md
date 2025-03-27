@@ -1,0 +1,13 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 53
+
+Întocmirea ulterioară a actelor de stare civilă se poate cere dacă:
+
+a) întocmirea actului de naștere sau de deces a fost omisă ori refuzată, deși au fost depuse actele necesare întocmirii acestuia;
+
+b) întocmirea actului de căsătorie a fost omisă sau refuzată, deși a fost luat consimțământul soților de către ofițerul de stare civilă.

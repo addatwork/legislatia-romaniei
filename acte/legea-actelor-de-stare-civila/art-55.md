@@ -1,0 +1,9 @@
+---
+articol: 55
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 55
+
+Dispozițiile art. 52-54 se aplică, în mod corespunzător, persoanelor fără cetățenie, care au domiciliul în România.

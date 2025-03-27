@@ -1,0 +1,9 @@
+---
+articol: 45
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 45
+
+Începând cu data prevăzută la art. 2 alin. (4), comunicările privind faptele de stare civilă, precum și cele referitoare la înscrierea mențiunilor în actele de stare civilă se realizează în sistem informatic.

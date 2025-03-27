@@ -1,0 +1,9 @@
+---
+articol: 75
+titlu: ""
+cale: ["Capitolul VIII"]
+---
+
+# Articolul 75
+
+Dispozițiile prezentei legi, referitoare la întocmirea actelor de stare civilă, eliberarea certificatelor, înscrierea și comunicarea mențiunilor, în raporturile cu alte state, sunt aplicabile în măsura în care nu se prevede altfel prin acorduri, tratate și convenții la care România este parte.

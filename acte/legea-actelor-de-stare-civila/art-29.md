@@ -1,0 +1,11 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 2-a"]
+---
+
+# Articolul 29
+
+(1) La încheierea căsătoriei, ofițerul de stare civilă ia consimțământul viitorilor soți, liber și deplin exprimat, în prezența a 2 martori, după care îi declară căsătoriți, le citește dispozițiile privind drepturile și îndatoririle soților din Legea nr. 287/2009, republicată, cu modificările ulterioare, și întocmește, de îndată, actul de căsătorie.
+
+(2) Actul de căsătorie se semnează de către soți, cu numele de familie pe care au convenit să îl poarte în timpul căsătoriei, de cei 2 martori și de către ofițerul de stare civilă.

@@ -1,0 +1,9 @@
+---
+articol: 39
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 39
+
+Întocmirea actului de deces, în baza unei hotărâri judecătorești definitive declarative de moarte, se face din oficiu sau la cererea persoanei interesate, după caz, de către ofițerul de stare civilă din cadrul serviciului public comunitar local de evidență a persoanelor sau primăriei unității administrativ-teritoriale de la ultimul domiciliu cunoscut al celui declarat mort.

@@ -1,0 +1,9 @@
+---
+articol: 49
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 49
+
+Mențiunea privitoare la schimbarea numelui se înscrie pe actele de stare civilă ale persoanei în cauză, respectiv pe actul de naștere al soțului/soției acestuia și pe actele de naștere ale copiilor minori, iar pe actele de naștere ale copiilor majori mențiunea se înscrie la cerere.

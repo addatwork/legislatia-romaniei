@@ -1,0 +1,13 @@
+---
+articol: 35
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 35
+
+(1) Certificatul medical constatator al decesului, în care se consemnează cauza decesului și data decesului în format an, lună, zi, se întocmește și se semnează de către medicul care a făcut constatarea.
+
+(2) Dacă decesul s-a produs pe o navă sau pe o aeronavă și nu există medic la bord, constatarea decesului se va face în primul port sau aeroport de escală, de către un medic.
+
+(3) În situația când durata călătoriei navei până la primul port de escală este mai mare de 24 de ore, constatarea decesului se face de către comandant, împreună cu consiliul de bord, și se consemnează în jurnalul de bord. În caz de moarte violentă, comandantul navei va efectua cercetări, potrivit legii.

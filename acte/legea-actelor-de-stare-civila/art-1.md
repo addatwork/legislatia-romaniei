@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: ["Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 1
+
+Actele de stare civilă sunt înscrisuri autentice prin care se dovedește nașterea, căsătoria sau decesul unei persoane. Acestea se întocmesc în interesul statului și al persoanei de către ofițerii de stare civilă și servesc la cunoașterea numărului și structurii populației, a situației demografice, la apărarea drepturilor și libertăților fundamentale ale cetățenilor.

@@ -1,0 +1,9 @@
+---
+articol: 9
+titlu: ""
+cale: ["Capitolul I", "Secțiunea 1"]
+---
+
+# Articolul 9
+
+În cazul în care ofițerul de stare civilă sau funcționarul cu atribuții de stare civilă refuză să întocmească un act sau să înscrie o mențiune ce intră în atribuțiile sale, persoana nemulțumită poate sesiza instanța competentă, potrivit legii.

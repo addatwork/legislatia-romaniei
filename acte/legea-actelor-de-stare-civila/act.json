@@ -1,0 +1,92 @@
+{
+  "cod": "legea-actelor-de-stare-civila",
+  "titlu": "Actele de stare civilă (Legea nr. 119/1996)",
+  "in_vigoare_din": "2025-03-27",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 339 din 18 mai 2012",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 17/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 272 din 27 martie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/295935"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/295516",
+  "articole": 108,
+  "anexe_lipsa": 12,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Actele de stare civilă și persoanele care desfășoară activități în materie de stare civilă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dovada stării civile"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Întocmirea actelor de stare civilă"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Întocmirea actului de naștere"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Întocmirea actului de căsătorie"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Întocmirea actului de deces"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Întocmirea actelor de stare civilă prin transcrierea certificatelor/extraselor de stare civilă eliberate de autoritățile străine cetățenilor români"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II^1",
+      "denumire": "Schimbarea pe cale administrativă a numelor persoanelor fizice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Înscrierea mențiunilor în actele de stare civilă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Reconstituirea și întocmirea ulterioară a actelor de stare civilă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Anularea, modificarea, rectificarea sau completarea actelor de stare civilă și a mențiunilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Conținutul și forma actelor de stare civilă. Păstrarea registrelor de stare civilă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Contravenții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Dispoziții finale și tranzitorii"
+    }
+  ]
+}

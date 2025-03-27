@@ -1,0 +1,21 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul II", "Secțiunea a 3-a"]
+---
+
+# Articolul 38
+
+(1) După întocmirea actului de deces, ofițerul de stare civilă poate elibera declarantului, la cerere scrisă, o adeverință de înhumare sau de incinerare a cadavrului.
+
+(2) Înhumarea sau incinerarea unui cetățean român sau de origine română al cărui deces s-a produs și s-a înregistrat în străinătate se face pe baza adeverinței de înhumare sau de incinerare a cadavrului eliberată de ofițerul de stare civilă din cadrul serviciului public comunitar local de evidență a persoanelor/primăriei unității administrativ-teritoriale în a cărei rază urmează să se facă înhumarea ori incinerarea.
+
+(2^1) În situația prevăzută la alin. (2) adeverința se întocmește pe baza:
+
+a) certificatului/extrasului de deces eliberat de autoritățile străine, precum și a traducerii legalizate a acestuia sau a extrasului multilingv;
+
+b) certificatului de deces eliberat de misiunea diplomatică sau de oficiul consular de carieră al României.
+
+(3) Adeverința prevăzută la alin. (1) și (2) se eliberează întrun singur exemplar. În cazul în care declarantul decesului nu mai deține adeverința de înhumare sau de incinerare, la solicitarea scrisă a acestuia sau a altei persoane care justifică un interes legitim se eliberează o altă adeverință.
+
+(4) Dacă decesul unui cetățean român s-a produs pe o aeronavă aflată în afara teritoriului României sau pe o navă aflată în afara apelor teritoriale române, iar cadavrul este transportat în țară, înhumarea sau incinerarea se face pe baza dovezii eliberate de comandantul navei sau al aeronavei, potrivit art. 7 alin. (6).

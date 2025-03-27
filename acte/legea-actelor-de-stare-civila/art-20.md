@@ -1,0 +1,13 @@
+---
+articol: 20
+titlu: ""
+cale: ["Capitolul II", "Secțiunea 1"]
+---
+
+# Articolul 20
+
+(1) Întocmirea actului de naștere, în cazul copilului părăsit de mamă în unități sanitare, se face imediat după împlinirea termenului de 30 de zile de la întocmirea procesului-verbal de constatare a părăsirii copilului, semnat de reprezentantul direcției generale de asistență socială și protecția copilului, de reprezentantul poliției și de cel al unității sanitare.
+
+(2) Abrogat.
+
+(3) Întocmirea actului de naștere se face pe baza procesului-verbal prevăzut la alin. (1), a certificatului medical constatator al nașterii, a dispoziției privind plasamentul în regim de urgență sau, după caz, a sentinței privind plasamentul, a răspunsului poliției cu privire la rezultatul verificărilor privind identitatea mamei, a dispoziției de stabilire a numelui de familie și prenumelui copilului și a declarației de înregistrare a nașterii.
