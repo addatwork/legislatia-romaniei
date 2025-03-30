@@ -12,7 +12,7 @@ a) stabilește încadrarea în grad și tip de handicap și perioada de valabili
 
 b) stabilește măsurile de protecție a adultului cu handicap, în condițiile legii;
 
-c) Abrogată;
+c) abrogată;
 
 d) revocă sau înlocuiește măsura de protecție stabilită, în condițiile legii, dacă împrejurările care au determinat stabilirea acesteia s-au modificat;
 
