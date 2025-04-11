@@ -6,7 +6,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 # Articolul 85
 
-(1) Angajatorii care încadrează în muncă, pe perioadă nedeterminată, șomeri în vârstă de peste 45 de ani, șomeri care sunt părinți unici susținători ai familiilor monoparentale, șomeri de lungă durată sau tineri NEET primesc lunar, pe o perioadă de 12 luni, pentru fiecare persoană angajată din aceste categorii, o sumă în cuantum de 2.250 lei, cu obligația menținerii raporturilor de muncă sau de serviciu cel puțin 18 luni.
+(1) Angajatorii care încadrează în muncă, pe perioadă nedeterminată, șomeri în vârstă de peste 45 de ani, șomeri care sunt părinți unici susținători ai familiilor monoparentale, șomeri de lungă durată, tineri NEET sau persoane aflate în una dintre situațiile prevăzute la art. 16 lit. g) primesc lunar, pe o perioadă de 12 luni, pentru fiecare persoană angajată din aceste categorii, o sumă în cuantum de 2.250 lei, cu obligația menținerii raporturilor de muncă sau de serviciu cel puțin 18 luni.
 
 (2) De facilitățile prevăzute la alin. (1) beneficiază și angajatorii care, în raport cu numărul de angajați, și-au îndeplinit obligația, potrivit legii, de a încadra în muncă persoane cu handicap, precum și angajatorii care nu au această obligație legală, dacă încadrează în muncă pe durată nedeterminată persoane cu handicap și le mențin raporturile de muncă sau de serviciu cel puțin 18 luni.
 
@@ -28,4 +28,4 @@ d) angajatorii la care calitatea de administrator/asociat este deținută de una
 
 (7) Facilitățile prevăzute la alin. (1), (2) și (5) se acordă proporțional cu timpul efectiv lucrat de persoanele angajate din categoriile prevăzute la aceste alineate, precum și pentru perioadele în care persoana se află în concediu de odihnă.
 
-(8) Facilitățile prevăzute la alin. (1), (2) și (5) se acordă angajatorilor în situația în care tinerii NEET și persoanele din categoriile menționate sunt înregistrați ca șomeri în evidența agențiilor pentru ocuparea forței de muncă județene, respectiv a municipiului București.
+(8) Facilitățile prevăzute la alin. (1), (2) și (5) se acordă angajatorilor în situația în care persoanele din categoriile prevăzute la aceste alineate sunt înregistrate ca șomeri în evidența agențiilor pentru ocuparea forței de muncă județene, respectiv a municipiului București.
