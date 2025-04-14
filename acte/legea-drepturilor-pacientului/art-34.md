@@ -8,4 +8,4 @@ cale: ["Capitolul VI"]
 
 (1) Personalul medical sau nemedical din unitățile sanitare nu are dreptul să supună pacientul nici unei forme de presiune pentru a-l determina pe acesta să îl recompenseze altfel decât prevăd reglementările de plată legale din cadrul unității respective.
 
-(2) Pacientul poate oferi angajaților sau unității unde a fost îngrijit plăți suplimentare sau donații, cu respectarea legii.
+(2) Pacientul poate face donații unității sanitare unde a fost îngrijit, cu respectarea dispozițiilor legale în materie.
