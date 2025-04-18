@@ -1,16 +1,16 @@
 {
   "cod": "cod-administrativ",
   "titlu": "Codul administrativ (OUG nr. 57/2019)",
-  "in_vigoare_din": "2025-04-01",
+  "in_vigoare_din": "2025-04-18",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
   "act_modificator": {
-    "titlu": "Ordonanța de urgență a Guvernului nr. 191/2022",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.280 din 30 decembrie 2022",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/263375"
+    "titlu": "Legea nr. 49/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 336 din 15 aprilie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/296660"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/306995",
-  "articole": 660,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/296160",
+  "articole": 674,
   "anexe": 11,
   "cuprins": [
     {
@@ -92,6 +92,21 @@
       "nivel": 2,
       "eticheta": "Capitolul IV",
       "denumire": "Exercitarea mandatului de membru al Guvernului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul IV^1",
+      "denumire": "Norme de etică și conduită pentru membrii Guvernului și pentru alte persoane care ocupă funcții de demnitate publică la nivelul administrației publice centrale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Norme de etică și conduită privind cadourile"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Transparența intereselor în exercitarea atribuțiilor"
     },
     {
       "nivel": 2,
