@@ -1,0 +1,53 @@
+{
+  "cod": "oug-regimul-deseurilor",
+  "titlu": "Regimul deșeurilor (OUG nr. 92/2021)",
+  "in_vigoare_din": "2025-05-15",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 820 din 26 august 2021",
+  "act_modificator": {
+    "titlu": "Legea nr. 56/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 433 din 12 mai 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/297923"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/297183",
+  "articole": 71,
+  "anexe": 7,
+  "anexe_lipsa": 2,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Obiectul, domeniul de aplicare și definiții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Cerințe generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Gestionarea deșeurilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Autorizare și înregistrare"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Planuri și programe"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Atribuții și răspunderi ale autorităților competente ale administrației publice centrale și locale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Controalele și evidența"
+    }
+  ]
+}

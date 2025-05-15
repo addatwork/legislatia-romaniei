@@ -1,0 +1,9 @@
+---
+articol: 69
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 69
+
+Accesul publicului la fundamentarea deciziilor privind realizarea unor proiecte de investiții, precum și a planurilor naționale, județene și sectoriale privind gestionarea deșeurilor se face în condițiile legii.

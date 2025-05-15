@@ -1,0 +1,47 @@
+---
+articol: 40
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 40
+
+(1) Planurile de gestionare a deșeurilor cuprind o analiză a situației actuale în domeniul gestionării deșeurilor de pe teritoriul geografic în cauză, măsurile care trebuie luate pentru îmbunătățirea condițiilor de mediu în cazul pregătirii pentru reutilizare, reciclare, valorificare și eliminare, precum și o evaluare a modului în care planurile vor ajuta la punerea în aplicare a obiectivelor și dispozițiilor prezentei ordonanțe de urgență.
+
+(2) Planurile de gestionare a deșeurilor prevăzute la alin. (1) conțin, după caz și luând în considerare nivelul geografic și acoperirea zonei de planificare, următoarele, fără a se rezuma la:
+
+a) tipul, cantitatea și sursa deșeurilor generate pe teritoriu, deșeurile care ar putea fi expediate de pe sau pe teritoriul național, precum și o evaluare a evoluției viitoare a fluxurilor de deșeuri, luând în considerare impactul preconizat al măsurilor stabilite în programul de prevenire a deșeurilor elaborat potrivit art. 41 și 42;
+
+b) principalele instalații de eliminare și valorificare existente, inclusiv orice dispoziții speciale pentru uleiurile uzate, deșeurile periculoase, deșeurile care conțin cantități semnificative de materii prime critice sau fluxurile de deșeuri care fac obiectul legislației specifice a Uniunii Europene;
+
+c) o evaluare a necesarului de închidere a instalațiilor de deșeuri existente și de infrastructură suplimentară pentru instalațiile de deșeuri în conformitate cu art. 25;
+
+d) o evaluare a investițiilor și a altor mijloace financiare, inclusiv pentru autoritățile locale, necesare pentru a face față nevoilor respective;
+
+e) informații privind măsurile pentru îndeplinirea obiectivelor stabilite de prevederile art. 7 alin. (1) din Ordonanța Guvernului nr. 2/2021 privind depozitarea deșeurilor sau în alte documente strategice care acoperă întreg teritoriul național;
+
+f) o evaluare a schemelor existente de colectare a deșeurilor, inclusiv a acoperirii materiale și teritoriale a colectării separate, precum și măsuri de îmbunătățire a funcționării sale, a tuturor derogărilor acordate în conformitate cu art. 16 alin. (4), precum și a necesarului de noi scheme de colectare;
+
+g) informații suficiente cu privire la criteriile de identificare a amplasamentului și la capacitatea viitoare de eliminare sau de operare a instalațiilor majore de valorificare, dacă este cazul;
+
+h) politici generale de gestionare a deșeurilor, inclusiv tehnologii și metode planificate de gestionare a deșeurilor sau politici privind deșeurile care ridică probleme specifice de gestionare;
+
+i) măsuri de combatere și de prevenire a tuturor formelor de aruncare a deșeurilor și de curățare a tuturor tipurilor de deșeuri;
+
+j) indicatori și obiective calitative sau cantitative corespunzătoare, în special în ceea ce privește cantitatea de deșeuri generate și tratarea acestora și deșeurile municipale care sunt eliminate sau supuse valorificării energetice;
+
+k) măsurile luate pentru a pune în aplicare norma națională de transpunere a Directivei (UE) 2019/904/UE a Parlamentului European și a Consiliului din 5 iunie 2019 privind reducerea impactului anumitor produse din plastic asupra mediului.
+
+(3) Luând în considerare nivelul geografic și acoperirea zonei de planificare, planurile prevăzute la alin. (1) pot conține:
+
+a) aspectele organizaționale legate de gestionarea deșeurilor, inclusiv o descriere a alocării responsabilităților între actorii publici și privați care se ocupă cu gestionarea deșeurilor;
+
+b) o analiză a utilității și a adecvării utilizării instrumentelor economice și de altă natură pentru rezolvarea diverselor probleme legate de deșeuri, luând în considerare necesitatea menținerii unei bune funcționări a pieței interne;
+
+c) utilizarea unor campanii de sensibilizare și de informare adresate publicului larg sau unor categorii speciale de consumatori;
+
+d) depozite de deșeuri istorice și măsuri pentru reabilitarea acestora.
+
+(4) Planurile de gestionare a deșeurilor respectă dispozițiile art. 23 din Legea nr. 249/2015 privind modalitatea de gestionare a ambalajelor și a deșeurilor de ambalaje, cu modificările și completările ulterioare, în materie de planificare a deșeurilor de ambalaje, obiectivele prevăzute la art. 17 și art. 18 alin. (1) și (2) din prezenta ordonanță de urgență și cerințele de la art. 5-9 din Ordonanța Guvernului nr. 2/2021 și, în scopul prevenirii aruncării de deșeuri, cerințele prevăzute de Ordonanța de urgență a Guvernului nr. 71/2010 privind stabilirea strategiei pentru mediul marin, aprobată cu modificări prin Legea nr. 6/2011, cu modificările ulterioare, și anexa nr. 3 la Legea apelor nr. 107/1996, cu modificările și completările ulterioare.
+
+(5) PJGD și PMGD, în plus de cele prevăzute la alin. (1)-(3), conțin și o evaluare a deficitului de investiții care să justifice necesitatea unor infrastructuri de gestionare a deșeurilor suplimentare sau modernizarea celor existente, cu informații privind sursele de venituri disponibile pentru a acoperi costurile de exploatare și de întreținere.

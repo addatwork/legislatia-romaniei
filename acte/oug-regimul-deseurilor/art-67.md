@@ -1,0 +1,9 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 67
+
+Administrațiile zonelor libere sunt obligate să aplice prevederile prezentei ordonanțe de urgență în zonele pe care le administrează.

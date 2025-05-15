@@ -1,0 +1,25 @@
+---
+articol: 20
+titlu: "Eliminarea"
+cale: ["Capitolul II"]
+---
+
+# Articolul 20 - Eliminarea
+
+(1) Producătorii de deșeuri și deținătorii de deșeuri au obligația să supună deșeurile care nu au fost valorificate potrivit art. 15 unei operațiuni de eliminare în condiții de siguranță, care îndeplinesc cerințele art. 21.
+
+(2) Operatorii economici autorizați din punctul de vedere al protecției mediului pentru activitatea de eliminare a deșeurilor au următoarele obligații:
+
+a) să asigure eliminarea în totalitate a deșeurilor care le sunt încredințate;
+
+b) să folosească cele mai bune tehnici disponibile și care nu implică costuri excesive pentru eliminarea deșeurilor;
+
+c) să introducă în instalația de eliminare numai deșeurile menționate în autorizația emisă de agenția județeană pentru protecția mediului, ANPM, după caz, și să respecte tehnologia de eliminare aprobată de acestea.
+
+(3) Abandonarea, aruncarea, precum și ascunderea deșeurilor sunt interzise.
+
+(4) Eliminarea, deținerea, păstrarea deșeurilor în afara spațiilor autorizate în acest scop sunt interzise.
+
+(5) Se interzice incendierea oricărui tip de deșeu și/sau substanță sau obiect.
+
+(6) Îngroparea deșeurilor de orice fel este interzisă.

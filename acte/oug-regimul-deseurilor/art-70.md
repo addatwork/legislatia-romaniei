@@ -1,0 +1,11 @@
+---
+articol: 70
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 70
+
+(1) Anexele nr. 1-8 fac parte integrantă din prezenta ordonanță de urgență.
+
+(2) Anexele nr. 1-4, 6-8 se actualizează prin ordin al conducătorului autorității publice centrale pentru protecția mediului.

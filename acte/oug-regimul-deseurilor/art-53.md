@@ -1,0 +1,15 @@
+---
+articol: 53
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 53
+
+Ministerul Transporturilor și Infrastructurii are următoarele atribuții:
+
+a) participă, în coordonarea autorității publice centrale pentru protecția mediului, la elaborarea planurilor sectoriale de gestionare a deșeurilor provenite din activitățile de transport și auxiliare și urmărește realizarea acestora de către unitățile/operatorii economici aflate/aflați în subordinea sau sub autoritatea ministerului;
+
+b) participă, în coordonarea autorității publice centrale pentru protecția mediului, la elaborarea reglementărilor specifice privind gestionarea deșeurilor provenite din activitățile de transport și auxiliare;
+
+c) participă, în coordonarea autorității publice centrale pentru protecția mediului, la elaborarea de reglementări specifice pentru controlarea activității de transport al deșeurilor.
