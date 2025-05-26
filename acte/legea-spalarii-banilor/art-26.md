@@ -14,7 +14,7 @@ b) Agenția Națională de Administrare Fiscală și alte autorități de contro
 
 c) Oficiul Național pentru Jocuri de Noroc pentru entitățile raportoare prevăzute la art. 5 alin. (1) lit. d);
 
-d) Oficiul, pentru toate entitățile raportoare care nu sunt supuse supravegherii autorităților prevăzute la lit. a);
+d) Oficiul, pentru toate entitățile raportoare care nu sunt supuse supravegherii autorităților prevăzute la lit. a) și c);
 
 e) organismele de autoreglementare, pentru entitățile raportoare pe care le reprezintă și coordonează.
 

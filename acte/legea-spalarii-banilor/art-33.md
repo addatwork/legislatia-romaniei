@@ -12,7 +12,7 @@ cale: ["Capitolul VIII"]
 
 (3) În cazul solicitărilor de informații efectuate de Oficiu sau de alte autorități și instituții competente, prin care se verifică dacă entitățile raportoare au sau au avut în cursul unei perioade precedente de 5 ani o relație de afaceri cu anumite persoane și care este natura relației respective, entitățile raportoare sunt obligate să instituie sisteme care să le permită să răspundă în mod complet și rapid direct împuterniciților Oficiului sau ai altor autorități competente conform legii, prin canale sigure, care să garanteze confidențialitatea deplină a cererilor de informații.
 
-(4) Secretul profesional și secretul bancar la care sunt ținute entitățile raportoare, inclusiv cele prevăzute prin legi speciale, nu sunt opozabile Oficiului, cu excepția entităților prevăzute la alin. (5).
+(4) Secretul profesional și secretul bancar la care sunt ținute entitățile raportoare, inclusiv cele prevăzute prin legi speciale, nu sunt opozabile Oficiului nici în ceea ce privește activitatea de analiză, nici în ceea ce privește schimbul de informații la nivel internațional, cu excepția entităților prevăzute la alin. (5).
 
 (5) Avocații vor aduce la îndeplinire dispozițiile prevăzute de prezenta lege, cu respectarea dispozițiilor prevăzute de Legea nr. 51/1995 pentru organizarea și exercitarea profesiei de avocat, republicată, cu modificările ulterioare, privind păstrarea secretului profesional.
 

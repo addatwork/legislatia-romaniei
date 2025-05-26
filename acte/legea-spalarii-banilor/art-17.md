@@ -72,6 +72,8 @@ a) informează conducerea de rang superior înainte de plata veniturilor corespu
 
 b) efectuează o examinare sporită a întregii relații de afaceri cu asiguratul.
 
+c) transmit un raport de tranzacții suspecte ori de câte ori o persoană expusă public este beneficiarul unei polițe de asigurare de viață și sunt identificate motive de suspiciune.
+
 (14) La evaluarea riscurilor de spălare de bani și de finanțare a terorismului se vor lua în considerare și următorii factori caracteristici situațiilor cu risc potențial mărit:
 
 1. factori de risc privind clienții:

@@ -48,7 +48,7 @@ a) autorităților care au competențe de supraveghere și control, organelor ju
 
 b) entităților raportoare atunci când aplică măsurile de cunoaștere a clientelei;
 
-c) oricărei persoane fizice sau juridice.
+c) oricărei persoane sau organizații care poate demonstra un interes legitim.
 
 (8^1) Accesul la registrul prevăzut la alin. (5) lit. c) este asigurat, în conformitate cu normele privind protecția datelor cu caracter personal:
 
@@ -56,13 +56,13 @@ a) autorităților care au competențe de supraveghere și control, organelor ju
 
 b) entităților raportoare atunci când aplică măsurile de cunoaștere a clientelei;
 
-c) oricărei persoane fizice sau juridice care poate demonstra un interes legitim;
+c) oricărei persoane fizice sau juridice care poate demonstra un interes legitim de a accesa informațiile privind beneficiarul real;
 
-d) oricărei persoane fizice sau juridice care înaintează o cerere scrisă în ceea ce privește o fiducie sau o construcție juridică similară care deține o participație ce îi asigură controlul în orice persoană juridică de drept privat, altele decât cele prevăzute la alin. (1), în mod direct sau indirect, inclusiv prin acțiuni la purtător sau prin control exercitat prin alte mijloace.
+d) abrogată.
 
-(8^2) Accesul la registrele prevăzute la alin. (5) este asigurat, în conformitate cu normele privind protecția datelor cu caracter personal, persoanelor fizice sau juridice îndreptățite conform alin. (8) lit. c) și alin. (8^1) lit. c) și d), după caz, cu condiția înregistrării online și plății unei taxe/unui tarif administrativ(e) stabilit(e) de autoritățile prevăzute la alin. (5), care nu trebuie să depășească costurile administrative asociate punerii la dispoziție a informațiilor, inclusiv costurile de întreținere și dezvoltare a registrului. Procedura privind înregistrarea online și cuantumul taxei/tarifului se aprobă prin ordin al ministrului justiției sau prin ordin al președintelui Agenției Naționale de Administrare Fiscală, după caz.
+(8^2) Accesul la registrele prevăzute la alin. (5) este asigurat, în conformitate cu normele privind protecția datelor cu caracter personal, persoanelor fizice sau juridice îndreptățite conform alin. (8) lit. c) și alin. (8^1) lit. c), după caz, cu condiția înregistrării online și plății unei taxe/unui tarif administrativ(e) stabilit(e) de autoritățile prevăzute la alin. (5), care nu trebuie să depășească costurile administrative asociate punerii la dispoziție a informațiilor, inclusiv costurile de întreținere și dezvoltare a registrului. Procedura privind înregistrarea online și cuantumul taxei/tarifului se aprobă prin ordin al ministrului justiției sau prin ordin al președintelui Agenției Naționale de Administrare Fiscală, după caz.
 
-(9) Persoanele fizice și juridice prevăzute la alin. (8) și (8^1) au drept de acces la numele și prenumele, luna și anul nașterii, naționalitatea și țara de reședință ale beneficiarului real, precum și la informațiile privind natura și amploarea interesului generator de beneficii deținut, în cazul persoanelor fizice și juridice prevăzute la alin. (8) lit. c) nefiind necesară justificarea unui interes în obținerea datelor.
+(9) Persoanele fizice și juridice prevăzute la alin. (8) lit. c) și la alin. (8^1) lit. c) au drept de acces la numele și prenumele, luna și anul nașterii, cetățenia și țara de reședință ale beneficiarului real, precum și la informațiile privind natura și amploarea interesului generator de beneficii deținut.
 
 (10) În vederea îndeplinirii cerințelor referitoare la aplicarea măsurilor de cunoaștere a clientelei referitoare la beneficiarul real, entitățile raportoare nu se vor baza exclusiv pe registrul central prevăzut la alin. (5). Aceste cerințe sunt considerate ca fiind îndeplinite prin utilizarea unei abordări bazate pe riscuri.
 

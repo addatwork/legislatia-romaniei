@@ -24,6 +24,10 @@ e) dacă există îndoieli privind veridicitatea sau suficiența informațiilor 
 
 (2) Entitățile raportoare prevăzute la art. 5 alin. (1) lit. d) au obligația de a aplica măsurile standard de cunoaștere a clientelei în momentul colectării câștigurilor, la cumpărarea sau schimbarea de jetoane atunci când se efectuează tranzacții a căror valoare minimă reprezintă echivalentul în lei a minimum 2.000 euro, printr-o singură operațiune.
 
+(2^1) Casele de schimb valutar au obligația de a aplica măsurile standard de cunoaștere a clientelei atunci când se efectuează tranzacții a căror valoare minimă reprezintă echivalentul în lei a minimum 2.000 euro, indiferent dacă tranzacția se efectuează printr-o singură operațiune sau prin mai multe operațiuni care au o legătură între ele.
+
+(2^2) Furnizorii de servicii de criptoactive au obligația de a aplica măsurile standard de cunoaștere a clientelei atunci când se efectuează tranzacții a căror valoare minimă reprezintă echivalentul în lei a minimum 1.000 euro, indiferent dacă tranzacția se efectuează printr-o singură operațiune sau prin mai multe operațiuni care au o legătură între ele.
+
 (3) Când suma nu este cunoscută în momentul acceptării tranzacției, entitatea raportoare aplică măsurile standard de cunoaștere a clientelei atunci când este informată despre valoarea tranzacției și când a stabilit că a fost atinsă limita minimă aplicabilă.
 
 (4) În cazul asigurărilor de viață sau al altor tipuri de asigurări care includ o componentă investițională, instituțiile de credit și instituțiile financiare aplică, în plus față de măsurile standard de cunoaștere a clientelei impuse în ceea ce privește clientul și beneficiarul real, următoarele măsuri de cunoaștere, de îndată ce beneficiarii acestor tipuri de asigurări sunt identificați sau desemnați:

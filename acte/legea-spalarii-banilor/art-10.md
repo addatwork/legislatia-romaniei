@@ -6,7 +6,7 @@ cale: ["Capitolul IV"]
 
 # Articolul 10
 
-(1) Instituțiile de credit și instituțiile financiare nu vor furniza conturi anonime, carnete de economii anonime sau casete de valori anonime și nici servicii de acceptare la plată a cardurilor preplătite anonime.
+(1) Instituțiile de credit și instituțiile financiare nu vor furniza produse persoanelor cu nume fictive, conturi anonime, carnete de economii anonime sau casete de valori anonime și nici servicii de acceptare la plată a cardurilor preplătite anonime.
 
 (2) În aplicarea prevederilor alin. (1), instituțiile de credit și instituțiile financiare aplică măsurile de cunoaștere a clientelei tuturor titularilor și beneficiarilor conturilor anonime, carnetelor de economii anonime și a casetelor de valori anonime existente.
 

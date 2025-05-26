@@ -21,3 +21,5 @@ c) transmiterea de informații între persoanele prevăzute la art. 5 alin. (1) 
 d) transmiterea, în cadrul unui grup, a informațiilor raportate către Oficiu referitoare la suspiciunea că bunurile/fondurile provin din activități infracționale sau au legătură cu finanțarea terorismului, cu excepția cazului în care Oficiul interzice acest lucru.
 
 (4) Nu se consideră o încălcare a obligațiilor prevăzute la alin. (2) fapta persoanelor prevăzute la art. 5 alin. (1) lit. e) și f) care, în conformitate cu prevederile statutare, încearcă să descurajeze un client să desfășoare activități ilicite.
+
+(5) Nu se consideră încălcare a cerințelor privind secretul profesional și bancar schimbul de informații între entitățile raportoare în scopul îndeplinirii sarcinilor ce le revin acestora, în contextul relațiilor de corespondent și în cazul în care sunt utilizate ca terțe părți potrivit dispozițiilor art. 18.

@@ -14,4 +14,6 @@ b) în cazul persoanelor juridice - datele cuprinse în actele constitutive sau 
 
 c) datele și informațiile prevăzute în reglementările sectoriale aplicabile.
 
+(1^1) În cazul persoanelor juridice, entitățile raportoare solicită informații despre sediul real dacă este diferit de sediul social.
+
 (2) În cazul persoanelor juridice străine va fi solicitată și o traducere în limba română a documentelor prevăzute la alin. (1) lit. b), legalizată în condițiile legii.

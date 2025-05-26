@@ -44,4 +44,6 @@ c) factori de risc geografic - înregistrare, stabilire, reședință în:
 
 (3) Înainte de a aplica măsurile simplificate de cunoaștere a clientelei, entitățile raportoare au obligația de a se asigura că relația de afaceri sau tranzacția ocazională prezintă un grad de risc redus, determinat cel puțin pe baza factorilor de la alin. (2).
 
-(4) Entitățile raportoare efectuează, în toate cazurile, monitorizarea adecvată, documentată și formalizată a tranzacțiilor și relațiilor de afaceri pentru a permite depistarea tranzacțiilor neobișnuite sau suspecte.
+(4) Entitățile raportoare efectuează, în toate cazurile, identificarea și verificarea identității clientului și a beneficiarului real și monitorizarea adecvată, documentată și formalizată a tranzacțiilor și relațiilor de afaceri, pentru a permite depistarea tranzacțiilor neobișnuite sau suspecte.
+
+(5) Se interzice entităților raportoare să aplice măsuri simplificate de cunoaștere a clientelei ori de câte ori există suspiciuni de spălare a banilor sau de finanțare a terorismului.

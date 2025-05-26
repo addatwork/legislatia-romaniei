@@ -20,7 +20,7 @@ d) autorități administrative autonome și instituții cu rol de reglementare �
 
 (2) Unitatea de informații financiare a României este Oficiul Național de Prevenire și Combatere a Spălării Banilor, denumit în continuare Oficiul.
 
-(3) Oficiul este autoritatea care coordonează realizarea evaluării riscurilor de spălare a banilor și finanțare a terorismului la nivel național, evaluare care se realizează în cooperare cu autoritățile și instituțiile prevăzute la alin. (1), cu asigurarea protecției datelor cu caracter personal. Oficiul coordonează răspunsul național la riscurile evaluate, în cooperare cu autoritățile și instituțiile prevăzute la alin. (1), și informează în acest sens Comisia Europeană, Autoritatea Bancară Europeană și statele membre.
+(3) Oficiul este autoritatea competentă care coordonează realizarea evaluării riscurilor de spălare a banilor și finanțare a terorismului la nivel național, evaluare care se realizează în cadrul unui mecanism de cooperare cu autoritățile și instituțiile prevăzute la alin. (1), precum și cu organismele de autoreglementare, cu asigurarea protecției datelor cu caracter personal și a secretului profesional în condițiile prevăzute de lege. Oficiul este autoritatea competentă care coordonează răspunsul național la riscurile evaluate, inclusiv procedura de lucru și activitatea operațională în cadrul mecanismului de cooperare, și informează în acest sens Comisia Europeană, Autoritatea Bancară Europeană și statele membre.
 
 (4) În scopul prevenirii și combaterii riscurilor de spălare a banilor și finanțare a terorismului, autoritățile și instituțiile prevăzute la alin. (1) lit. b)-d) realizează evaluări ale riscului de producere a acestor fenomene infracționale la nivel sectorial și, după caz, emit reglementări sau instrucțiuni cu privire la factorii de risc și măsurile de contracarare și diminuare.
 
@@ -36,11 +36,11 @@ b) îndeplinirea obligațiilor impuse la lit. a) prin măsuri adoptate și aplic
 
 (6^2) Oficiul centralizează informațiile primite conform alin. (6^1) și transmite un raport Comisiei Europene privind măsurile luate pentru prevenirea și combaterea spălării banilor și finanțării terorismului conform planului de acțiune stabilit prin evaluarea națională a riscurilor, autoritățile implicate, contribuția fiecăreia, modalitatea de cooperare internă, resursele umane și financiare alocate pentru combaterea spălării banilor și finanțării terorismului.
 
-(7) Oficiul asigură publicarea, pe pagina proprie de internet, a unei sinteze a evaluării naționale de risc și transmite autorităților de supraveghere elementele relevante din evaluarea națională.
+(7) Oficiul realizează diseminarea informațiilor privind evaluarea națională a riscurilor pentru entitățile raportoare care nu au organism de autoreglementare prin publicarea, pe pagina proprie de internet, a unei sinteze a evaluării naționale a riscurilor și prin transmiterea acesteia către autoritățile și instituțiile prevăzute la alin. (1), precum și către organismele de autoreglementare.
 
 (8) Autoritățile de supraveghere pun de îndată la dispoziția entităților raportoare elementele relevante din evaluarea națională și sectorială corespunzătoare domeniului, în scopul realizării și actualizării propriilor evaluări ale riscului după finalizarea evaluărilor de risc prevăzute la alin. (3) și (4).
 
-(9) Autoritățile și instituțiile prevăzute la alin. (1) lit. a), b) și d) întocmesc statistici privind eficacitatea măsurilor de prevenire și combatere a spălării banilor și a finanțării terorismului, în domeniul specific de activitate, care includ:
+(9) Autoritățile și instituțiile prevăzute la alin. (1) lit. a), b) și d), precum și organismele de autoreglementare întocmesc statistici privind eficacitatea măsurilor de prevenire și combatere a spălării banilor și a finanțării terorismului, în domeniul specific de activitate, care includ:
 
 a) date de măsurare a dimensiunii și a importanței diferitelor sectoare care intră în domeniul de aplicare al prezentei legi, inclusiv numărul de entități și persoane, precum și importanța economică a fiecărui sector;
 
@@ -54,7 +54,7 @@ e) resursele umane alocate autorităților responsabile cu supravegherea combate
 
 f) numărul și tipul de acțiuni de supraveghere, numărul de încălcări identificate pe baza acțiunilor de supraveghere și sancțiuni sau măsuri administrative aplicate de autoritățile de supraveghere.
 
-(10) Autoritățile și instituțiile prevăzute la alin. (1) lit. a), b) și d) transmit Oficiului, în format electronic, statisticile prevăzute la alin. (9), în forma stabilită de acesta. Oficiul asigură publicarea anuală a unei versiuni consolidate a statisticilor, pe pagina proprie de internet.
+(10) Autoritățile și instituțiile prevăzute la alin. (1) lit. a), b) și d), precum și organismele de autoreglementare transmit Oficiului, în calitate de punct central la nivel național, în format electronic, statisticile prevăzute la alin. (9), în forma stabilită de acesta. Oficiul asigură publicarea anuală a unei versiuni consolidate a statisticilor, pe pagina proprie de internet.
 
 (11) Oficiul transmite anual Comisiei Europene statisticile prevăzute la alin. (10).
 
