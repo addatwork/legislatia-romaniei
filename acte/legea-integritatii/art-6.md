@@ -23,3 +23,5 @@ f) generează prin intermediul e-DAI, după expirarea termenului de depunere, o 
 g) acordă consultanță referitor la conținutul și aplicarea prevederilor legale privind completarea și depunerea declarațiilor de avere și a declarațiilor de interese persoanelor care au obligația depunerii acestora.
 
 (2) Lista definitivă cu persoanele care nu au depus în termen sau au depus cu întârziere declarațiile de avere și declarațiile de interese, însoțită de punctele de vedere primite, se transmite Agenției până la data de 1 august a aceluiași an.
+
+> Alin. (1) lit. d) este suspendat din 12 iunie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 297/2025 (Monitorul Oficial nr. 543 din 12 iunie 2025).
