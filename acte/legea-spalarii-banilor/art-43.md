@@ -26,7 +26,11 @@ h) încălcările prevăzute la art. 29 din Regulamentul (UE) 2023/1.113;
 
 i) nerespectarea prevederilor art. 30^2 alin. (1).
 
+j) nerespectarea dispozițiilor art. 26^1 alin. (2).
+
 (2) Pentru persoanele fizice, contravențiile prevăzute la alin. (1) lit. a), d), g) și h) se sancționează cu avertisment sau amendă de la 25.000 lei la 150.000 lei, contravențiile prevăzute la alin. (1) lit. b) se sancționează cu avertisment sau amendă de la 20.000 lei la 120.000 lei, contravențiile prevăzute la alin. (1) lit. c), e) și f) se sancționează cu avertisment sau amendă de la 10.000 lei la 90.000 lei, iar contravenția prevăzută la alin. (1) lit. i) se sancționează cu avertisment sau amendă de la 5.000 lei la 10.000 lei.
+
+(2^1) Contravenția prevăzută la alin. (1) lit. j) se sancționează cu avertisment sau amendă de la 10.000 lei la 90.000 lei.
 
 (3) Pentru persoanele juridice contravențiile prevăzute la alin. (1) se sancționează cu avertisment sau cu amendă prevăzută la alin. (2) ale cărei limite maxime se majorează cu 10% din veniturile totale raportate la perioada fiscală încheiată, anterioară datei întocmirii procesului-verbal de constatare și sancționare a contravenției. Sancțiunile și măsurile pot fi aplicate membrilor organului de conducere și altor persoane fizice care sunt responsabile de încălcarea legii.
 

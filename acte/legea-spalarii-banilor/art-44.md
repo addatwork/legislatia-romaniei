@@ -37,3 +37,5 @@ i) o interdicție temporară de a exercita funcții de conducere în entitățil
 (6) Amenzile încasate se fac venituri, după caz, la bugetul de stat sau la bugetul local, potrivit legii. Executarea se realizează în condițiile prevăzute de dispozițiile legale privind executarea silită a creanțelor fiscale.
 
 (7) Contravențiile se constată și se sancționează de reprezentanții împuterniciți ai autorităților prevăzute la art. 26 alin. (1) lit. b)-d) sau de Autoritatea de Supraveghere Financiară, potrivit legislației specifice.
+
+(8) Constatarea contravenției prevăzute la art. 43 alin. (1) lit. j) și aplicarea sancțiunii prevăzute la art. 43 alin. (2^1) se fac de către reprezentanții împuterniciți ai Oficiului.
