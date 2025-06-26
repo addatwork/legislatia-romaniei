@@ -1,0 +1,11 @@
+---
+articol: 42
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 42
+
+(1) De câte ori Consiliul Concurenței dispune declanșarea unei investigații, în ordinul de declanșare a investigației este desemnat raportorul de caz, la propunerea directorului general. Raportorul este responsabil pentru întocmirea raportului asupra investigației, comunicarea lui părților în cauză, primirea observațiilor și prezentarea raportului în Plenul Consiliului Concurenței, dacă este cazul.
+
+(2) Raportorul desemnat instrumentează toate actele procedurii de investigație, propunând Consiliului Concurenței dispunerea măsurilor care sunt de competența acestuia.

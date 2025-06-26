@@ -1,0 +1,9 @@
+---
+articol: 22
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 22
+
+Funcția de președinte al Consiliului Concurenței este asimilată celei de ministru, iar funcțiile de vicepreședinte și consilier de concurență sunt asimilate celei de secretar de stat.

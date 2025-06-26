@@ -1,0 +1,15 @@
+---
+articol: 63
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 63
+
+(1) Dreptul Consiliului Concurenței de a aplica sancțiuni contravenționale pentru încălcarea prevederilor prezentei legi se prescrie după cum urmează:
+
+a) în termen de 3 ani, în cazul săvârșirii uneia dintre contravențiile prevăzute la art. 53 și 54;
+
+b) în termen de 5 ani, în cazul tuturor celorlalte contravenții prevăzute de prezenta lege.
+
+(2) Prescripția dreptului Consiliului Concurenței de a aplica sancțiuni începe să curgă de la data săvârșirii încălcării. În cazul încălcărilor care au caracter de continuitate sau de repetabilitate, prescripția începe să curgă de la data încetării ultimului act sau fapt anticoncurențial în cauză.

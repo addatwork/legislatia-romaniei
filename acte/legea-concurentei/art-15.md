@@ -1,0 +1,85 @@
+---
+articol: 15
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 15
+
+(1) Plenul Consiliului Concurenței este un organ colegial și este format din 9 membri: un președinte, 2 vicepreședinți și 6 consilieri de concurență, numiți de cele două Camere reunite ale Parlamentului: trei membri, la propunerea grupurilor parlamentare din Senat, patru membri, la propunerea grupurilor parlamentare din Camera Deputaților, un vicepreședinte, la propunerea Președintelui României și un vicepreședinte, la propunerea prim-ministrului. Propunerile de candidați se transmit la Birourile permanente ale Camerei Deputaților și Senatului. Birourile permanente, potrivit unui calendar stabilit în vederea numirii celor 9 membri, transmit candidaturile la Comisiile juridice și Comisiile economice ale Camerelor. Candidații vor fi audiați de cele 4 comisii reunite. Raportul comisiilor se va referi, motivat, la toți candidații. Fiecare candidat, în vederea audierii, va depune la cele 4 comisii actele doveditoare că îndeplinește condițiile prevăzute de lege.
+
+(1^1) Numirea președintelui Plenului Consiliului Concurenței, a vicepreședinților și a celor 6 consilieri de concurență, cu nominalizarea funcțiilor, se face de către cele două Camere ale Parlamentului, reunite în ședință comună, cu votul majorității deputaților și senatorilor prezenți.
+
+(2) Actele doveditoare prin care candidații fac dovada îndeplinirii condițiilor pentru numirea ca membru al Consiliului Concurenței sunt:
+
+a) copie carte de identitate;
+
+b) curriculum vitae;
+
+c) diplomă studii superioare;
+
+d) documente legale care să ateste vechimea de minimum 10 ani în activități din domeniul economic sau juridic;
+
+e) declarație pe propria răspundere că nu s-a constatat în mod definitiv că s-a aflat într-o stare de incompatibilitate sau în conflict de interese;
+
+f) aviz medical pentru exercitarea funcției;
+
+g) cazier judiciar;
+
+h) cazier fiscal.
+
+(3) Președintele, vicepreședinții și consilierii de concurență trebuie să aibă o independență reală și să se bucure de o înaltă reputație profesională și probitate civică. Durata unui mandat este de 5 ani și poate fi înnoit o singură dată.
+
+(3^1) În vederea exercitării mandatului, membrii Plenului Consiliului Concurenței îndeplinesc atribuții conform legii și regulamentelor aprobate de către Plen sau conform ordinelor de delegare aprobate de către președintele Consiliului Concurenței.
+
+(4) Pentru a fi numită pentru un mandat de membru al Consiliului Concurenței sau pentru reînnoirea mandatului, o persoană trebuie să îndeplinească următoarele condiții, cumulativ:
+
+a) este cetățean român;
+
+b) are capacitate deplină de exercițiu;
+
+c) este aptă din punct de vedere medical pentru exercitarea funcției;
+
+d) are studii superioare, dovedite cu diplomă;
+
+e) are o vechime de minimum 10 ani în activități din domeniul economic sau juridic;
+
+f) nu a fost condamnată definitiv pentru infracțiuni săvârșite cu intenție, pentru care nu a intervenit reabilitarea, și nu are cazier fiscal;
+
+g) nu s-a constatat în mod definitiv că s-a aflat într-o stare de incompatibilitate sau în conflict de interese.
+
+(5) Abrogat.
+
+(6) Calitatea de membru al Consiliului Concurenței este incompatibilă cu exercitarea oricărei alte activități profesionale sau de consultanță, cu participarea, directă ori prin persoane interpuse, la conducerea sau administrarea unor entități publice ori private sau cu deținerea de funcții ori de demnități publice, cu excepția funcțiilor și activităților didactice din învățământul superior, cercetare științifică și creație literar-artistică. Ei nu pot fi desemnați experți sau arbitri nici de părți și nici de instanța judecătorească sau de către o altă instituție.
+
+(6^1) Abrogat.
+
+(7) Membrii Plenului Consiliului Concurenței nu reprezintă autoritatea care i-a numit și sunt independenți în luarea deciziilor.
+
+(8) Membrii Plenului Consiliului Concurenței și inspectorii de concurență nu pot face parte din partide sau alte formațiuni politice.
+
+(9) Mandatul de membru al Plenului Consiliului Concurenței încetează:
+
+a) la expirarea duratei mandatului;
+
+b) prin demisie;
+
+c) prin deces;
+
+d) prin imposibilitate definitivă de exercitare, constând într-o indisponibilitate mai lungă de 60 de zile consecutive;
+
+e) la survenirea unei incompatibilități dintre cele prevăzute la alin. (6) și (8), conform prevederilor alin. (12);
+
+f) prin revocare, în cazul în care nu mai îndeplinește condițiile cerute de lege pentru numirea în funcție, în caz de încălcare gravă a atribuțiilor de serviciu sau în caz de condamnare, prin hotărâre judecătorească definitivă, pentru săvârșirea unei infracțiuni.
+
+(10) În caz de condamnare, prin hotărâre judecătorească definitivă, revocarea din funcție intervine de drept. Până la rămânerea definitivă a hotărârii judecătorești de condamnare, membrii Consiliului Concurenței pot fi suspendați din funcție de Parlament de la data punerii în mișcare a acțiunii penale.
+
+(11) În situațiile prevăzute la alin. (9) lit. b)-f) se va proceda, conform prevederilor alin. (1) și (2), la desemnarea și numirea unui nou membru al Plenului Consiliului Concurenței pentru restul de mandat rămas neefectuat.
+
+(12) Membrii Consiliului Concurenței sunt obligați să notifice, de îndată, Plenului Consiliului Concurenței survenirea oricărei situații de incompatibilitate sau impediment dintre cele prevăzute la alin. (6) și (8), ei fiind de drept suspendați din funcție din momentul survenirii acestei situații. Dacă incompatibilitatea sau impedimentul se prelungesc peste 10 zile consecutive, mandatul încetează și se procedează conform prevederilor alin. (10) și (11).
+
+(13) Activitatea desfășurată de către membrii Plenului Consiliului Concurenței este considerată experiență de specialitate necesară numirii în organele de conducere ale autorităților de reglementare, precum și ale oricăror alte autorități sau instituții publice.
+
+(13^1) În cazurile unor activități care presupun participarea în cadrul unor organisme sau instituții publice ale Uniunii Europene sau internaționale, Plenul Consiliului Concurenței poate desemna membrii Plenului să desfășoare activități în cadrul acestora, în condițiile în care activitățile respective sunt circumscrise domeniului de activitate al Consiliului Concurenței și nu afectează exercitarea atribuțiilor de membru al Consiliului Concurenței.
+
+(14) În vederea asigurării garanțiilor de independență și stabilitate ale Consiliului Concurenței, necesare pentru consolidarea caracterului de autoritate autonomă națională în domeniul concurenței, procedura privind selecția și numirea membrilor Plenului Consiliului Concurenței se va desfășura și finaliza potrivit prevederilor legale în vigoare la momentul declanșării.

@@ -1,0 +1,51 @@
+---
+articol: 31
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 31
+
+(1) Prin prezenta lege se instituie următoarea taxă: taxa de autorizare a concentrărilor economice, care se plătește în cazul emiterii unei decizii de autorizare potrivit prevederilor art. 47 alin. (2) și alin. (4) lit. b) și c).
+
+(2) Taxa de autorizare a concentrării economice se stabilește prin instrucțiuni ale Consiliului Concurenței între 10.000 euro și 25.000 euro, în cazul emiterii unei decizii de autorizare potrivit prevederilor art. 47 alin. (2), respectiv între 25.001 euro și 50.000 euro, în cazul emiterii unei decizii de autorizare potrivit prevederilor art. 47 alin. (4) lit. b) și c). Echivalentul în lei al taxei de autorizare se calculează la cursul de schimb comunicat de Banca Națională a României valabil pentru ultima zi a exercițiului financiar din anul anterior emiterii deciziei de autorizare a concentrării economice.
+
+(3) Sumele prevăzute la alin. (1) se fac venituri proprii la bugetul Consiliului Concurenței.
+
+(4) Consiliul Concurenței poate reține și utiliza veniturile din taxa de autorizare a concentrărilor economice, prin înființarea pe lângă acesta a unei activități finanțate integral din venituri proprii.
+
+(5) Veniturile proprii realizate de Consiliul Concurenței din încasarea și reținerea taxei de autorizare a concentrărilor economice se utilizează pentru:
+
+a) pregătire profesională pentru personalul Consiliului Concurenței;
+
+b) consultanță și expertiză;
+
+c) indemnizație de performanță acordată o dată pe an personalului Consiliului Concurenței cu rezultate deosebite, în condițiile prezentei legi, pentru stimularea performanțelor profesionale, în cuantum aprobat de Plenul Consiliului Concurenței, în limita fondurilor prevăzute la alin. (3), indemnizație care nu reprezintă premiu și nu se ia în calcul la determinarea limitei prevăzute de art. 25 alin. (1) din Legea-cadru nr. 153/2017, cu modificările și completările ulterioare;
+
+c^1) indemnizație de ședință acordată membrilor Plenului Consiliului Concurenței;
+
+d) editarea și tipărirea Revistei Române de Concurență;
+
+d^1) organizarea de către Consiliul Concurenței de congrese, conferințe și alte acțiuni de protocol similare.
+
+e) alte activități din domeniul de activitate a Consiliului Concurenței, în condițiile legii.
+
+(6) Personalul Consiliului Concurenței poate beneficia de indemnizația de performanță acordată din veniturile prevăzute la alin. (4). Modul de acordare a indemnizației de performanță se stabilește prin regulament al Consiliului Concurenței.
+
+(6^1) Membrii Plenului Consiliului Concurenței beneficiază de indemnizație de ședință în cuantum aprobat de Plenul Consiliului Concurenței, acordată din veniturile prevăzute la alin. (3). Indemnizația de ședință acordată într-o lună membrilor Plenului Consiliului Concurenței nu va depăși cuantumul indemnizației lunare de care aceștia beneficiază în calitate de membri ai plenului, indiferent de numărul de ședințe ale plenului desfășurate în cursul unei luni.
+
+(6^2) Modul de acordare a indemnizațiilor prevăzute la alin. (5) lit. c) și c^1) se stabilește prin regulament al Consiliului Concurenței, în limita sumelor prevăzute la alin. (3).
+
+(6^3) Consiliul Concurenței poate reține și utiliza veniturile din taxa de autorizare a concentrărilor economice prin înființarea pe lângă acesta a unei activități finanțate integral din veniturile prevăzute la alin. (3); bugetul de venituri și cheltuieli al acestei activități se va întocmi și utiliza cu respectarea prevederilor art. 68 din Legea nr. 500/2002 privind finanțele publice, cu modificările și completările ulterioare.
+
+(7) Activitatea prevăzută la alin. (4) se încadrează în același capitol bugetar la care este încadrat și ordonatorul de credite pe lângă care s-a înființat.
+
+(8) Bugetul de venituri și cheltuieli pentru această activitate se elaborează și se aprobă odată cu bugetul Consiliului Concurenței, conform prevederilor legale în vigoare.
+
+(9) Excedentul anual rezultat din execuția bugetului de venituri și cheltuieli al activității se reportează în anul următor cu aceeași destinație, conform prevederilor legale în vigoare.
+
+(10) Execuția de casă a bugetului de venituri și cheltuieli al activității se realizează prin Trezoreria Statului, conform prevederilor legale în vigoare.
+
+(11) Raportarea execuției de casă a bugetului de venituri și cheltuieli al activității se efectuează în conformitate cu prevederile legale în vigoare.
+
+(12) În relațiile contractuale, activitatea prevăzută la alin. (4) este reprezentată de persoanele autorizate ale instituției pe lângă care s-a înființat.

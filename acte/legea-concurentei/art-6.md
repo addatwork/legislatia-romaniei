@@ -1,0 +1,21 @@
+---
+articol: 6
+titlu: ""
+cale: ["Capitolul II"]
+---
+
+# Articolul 6
+
+(1) Este interzisă folosirea în mod abuziv de către una sau mai multe întreprinderi a unei poziții dominante deținute pe piața românească sau pe o parte substanțială a acesteia. Aceste practici abuzive pot consta în special în:
+
+a) impunerea, direct sau indirect, a prețurilor de vânzare sau de cumpărare sau a altor condiții de tranzacționare inechitabile;
+
+b) limitarea producției, comercializării sau dezvoltării tehnice în dezavantajul consumatorilor;
+
+c) aplicarea în raporturile cu partenerii comerciali a unor condiții inegale la prestații echivalente, creând astfel acestora un dezavantaj concurențial;
+
+d) condiționarea încheierii contractelor de acceptarea de către parteneri a unor prestații suplimentare care, prin natura lor sau în conformitate cu uzanțele comerciale, nu au legătură cu obiectul acestor contracte.
+
+(2) Ori de câte ori Consiliul Concurenței aplică prevederile alin. (1), în măsura în care folosirea în mod abuziv a poziției dominante poate afecta comerțul dintre statele membre, acesta aplică, de asemenea, prevederile art. 102 din Tratatul privind funcționarea Uniunii Europene.
+
+(3) Se prezumă, până la proba contrară, că una sau mai multe întreprinderi se află în poziție dominantă, în situația în care cota ori cotele cumulate pe piața relevantă, înregistrate în perioada supusă analizei, depășesc 40%.

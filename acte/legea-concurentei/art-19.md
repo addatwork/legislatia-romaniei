@@ -1,0 +1,35 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 19
+
+(1) Consiliul Concurenței își desfășoară activitatea, deliberează și ia decizii în plen sau în comisii. Plenul Consiliului Concurenței se întrunește valabil în prezența majorității membrilor în funcție, dar nu mai puțin de 3 dintre aceștia, și adoptă hotărâri cu votul majorității membrilor prezenți. Comisia adoptă hotărâri cu majoritatea voturilor membrilor. Plenul adoptă hotărâri asupra chestiunilor de natură economico-administrativă, la solicitarea președintelui.
+
+(2) Fiecare comisie este formată din 3 membri ai Plenului Consiliului Concurenței. Președintele Consiliului Concurenței stabilește componența comisiei pentru fiecare caz în parte și îl desemnează pe unul dintre membri pentru a conduce lucrările acesteia. La cererea unui membru al comisiei sau a președintelui Consiliului Concurenței, cazul cu care comisia a fost învestită este supus atenției Plenului Consiliului Concurenței, care va decide.
+
+(3) Pe baza hotărârii luate de plen sau de comisie, după caz, președintele Consiliului Concurenței dispune, prin ordin, efectuarea de investigații. Prin același ordin este desemnat raportorul de caz, în baza propunerii directorului general.
+
+(4) În aplicarea prezentei legi, Consiliul Concurenței examinează și decide în plen cu privire la:
+
+a) declanșarea investigațiilor sau clasarea plângerii pentru fiecare caz în parte;
+
+b) adoptarea rapoartelor de investigație și a măsurilor corelative, cu opiniile concurente sau divergente, după caz, formulate de membri ai Consiliului;
+
+c) autorizarea concentrărilor economice;
+
+d) punctele de vedere, recomandările și avizele formulate în realizarea atribuțiilor;
+
+e) proiectele de reglementări propuse spre adoptare;
+
+f) raportul anual prevăzut la art. 30 alin. (1), raportul anual privind ajutoarele de stat, precum și orice alte rapoarte privind concurența și ajutoarele de stat;
+
+g) orice alte chestiuni stabilite potrivit prezentei legi.
+
+(5) Plenul Consiliului Concurenței va putea delega unei comisii formate din 3 membri ai Plenului Consiliului Concurenței exercitarea atribuțiilor prevăzute la alin. (4) lit. a), b), c), g), precum și analiza și luarea deciziilor rezultate din exercitarea atribuțiilor prevăzute la art. 25 alin. (1) lit. ș), t), ț), u), v) și w).
+
+(6) În formațiunile deliberative fiecare membru dispune de un vot; în caz de partaj egal al voturilor, soluția votată de președinte prevalează.
+
+(7) În vederea îndeplinirii procedurii de comunicare și în aplicarea dispozițiilor art. 20 alin. (1) teza întâi, alin. (2) și (3), deciziile adoptate de formațiunile deliberative se semnează de președinte, în numele Consiliului Concurenței, sau, în cazul în care acesta nu face parte din formațiunea deliberativă, de membrul plenului, desemnat să conducă ședința formațiunii deliberative. Deciziile vor putea fi atacate în termen de 30 de zile de la comunicare, la instanța de contencios administrativ și fiscal din cadrul Curții de Apel București.

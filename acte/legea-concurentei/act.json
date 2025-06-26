@@ -1,0 +1,56 @@
+{
+  "cod": "legea-concurentei",
+  "titlu": "Legea concurenței (Legea nr. 21/1996)",
+  "in_vigoare_din": "2025-06-26",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 153 din 29 februarie 2016",
+  "act_modificator": {
+    "titlu": "Legea nr. 111/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 582 din 23 iunie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/299218"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/8005",
+  "articole": 101,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul II",
+      "denumire": "Practici anticoncurențiale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul III",
+      "denumire": "Concentrarea economică"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul IV",
+      "denumire": "Înființarea și funcționarea Consiliului Concurenței și statutul membrilor plenului și al personalului de specialitate"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul V",
+      "denumire": "Procedura de examinare preliminară, de investigare și de luare a deciziilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VI^1",
+      "denumire": "Asistență reciprocă"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Capitolul VII",
+      "denumire": "Dispoziții comune și finale"
+    }
+  ]
+}

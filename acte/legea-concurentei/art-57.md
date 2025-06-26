@@ -1,0 +1,33 @@
+---
+articol: 57
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 57
+
+(1) Individualizarea sancțiunilor prevăzute la art. 53-56 se face ținând seama de gravitatea și durata faptei, cu respectarea principiului eficacității, proporționalității și al efectului disuasiv al sancțiunii aplicate. Prin instrucțiuni adoptate de către Consiliul Concurenței se stabilesc și celelalte elemente în funcție de care se face individualizarea sancțiunilor, precum:
+
+a) reperele financiare intermediare în funcție de care se va stabili cuantumul final al amenzii în limita maximă prevăzută de lege, precum veniturile totale realizate pe teritoriul României sau alte tipuri de venituri;
+
+b) circumstanțele atenuante și agravante;
+
+c) capacitatea întreprinderii de a plăti amenda;
+
+d) majorarea specifică pe care o poate stabili Consiliul Concurenței în realizarea efectului disuasiv.
+
+În scopul aplicării dispozițiilor prezentului alineat, Consiliul Concurenței va stabili în instrucțiuni și metodologia de individualizare a sancțiunilor în funcție de participarea la săvârșirea faptei a persoanelor juridice ce constituie entitatea economică unică.
+
+(1^1) Noțiunile de intenție și neglijență se interpretează în conformitate cu jurisprudența Curții de Justiție a Uniunii Europene cu privire la aplicarea art. 101 și 102 din TFUE.
+
+(2) În cazul contravențiilor prevăzute la art. 55 alin. (1), dacă întreprinderea sau asocierea de întreprinderi recunoaște, în mod expres, înainte de audieri, săvârșirea faptei anticoncurențiale și, acolo unde este cazul, propune remedii care duc la înlăturarea cauzelor încălcării, Consiliul Concurenței aplică o reducere a amenzii cu un procent cuprins între 10% și 30% din nivelul de bază determinat conform instrucțiunilor adoptate potrivit prevederilor alin. (1). Fără a aduce atingere dispozițiilor art. 55 alin. (1^2), în cazul acordării reducerii pentru recunoașterea faptei, amenda se va stabili între 0,2% din veniturile totale obținute pe teritoriul României și 10% din cifra de afaceri totală mondială, realizate de întreprinderea sau asocierea de întreprinderi în anul financiar anterior transmiterii de către aceasta a propunerii de recunoaștere a faptei în temeiul alin. (4). Acest prag poate fi depășit în cazul aplicării de circumstanțe agravante și/sau al majorării specifice pentru realizarea efectului disuasiv, fără ca amenda individualizată potrivit prezentului alineat să depășească limita maximă a amenzii prevăzute la art. 55 alin. (1).
+
+(3) Reducerea cuantumului amenzii în baza alin. (2) este posibilă doar pe baza unei solicitări exprese formulate de întreprinderea interesată. Solicitarea va conține recunoașterea clară și neechivocă a răspunderii pentru încălcare, precum și o declarație privind cuantumul maxim al amenzii pe care întreprinderea este dispusă să o plătească. În decizia Consiliului Concurenței se vor menționa cuantumul amenzii determinat anterior aplicării dispozițiilor alin. (2), precum și cuantumul amenzii rezultat în urma reducerii acordate pentru recunoaștere. În situația în care Consiliul Concurenței nu acceptă termenii solicitării adresate de întreprindere, nu se va acorda o reducere a amenzii și recunoașterea formulată nu va fi utilizată ca element probatoriu.
+
+(4) În situația în care, înainte de comunicarea raportului de investigație, întreprinderea transmite o propunere privind formularea unei recunoașteri în condițiile alin. (3), Consiliul Concurenței va putea aplica o procedură simplificată, conform instrucțiunilor adoptate de autoritate.
+
+(5) Exercitarea de către întreprindere a acțiunii în anulare a deciziei Consiliului Concurenței, în privința aspectelor care fac obiectul recunoașterii, atrage pierderea beneficiului prevăzut la alin. (2), referitor la reducerea cuantumului amenzii. La solicitarea Consiliului Concurenței, instanța va soluționa acțiunea în anulare înlăturând beneficiul reducerii acordat pentru recunoaștere și va stabili amenda în consecință.
+
+(6) În cazurile implicând părți care beneficiază de aplicarea politicii de clemență, dar nu sunt absolvite de răspunderea pecuniară, reducerea cuantumului amenzii ca urmare a recunoașterii va fi adăugată reducerii aplicate în urma procedurii de clemență, fără ca însumate să depășească 60% din nivelul determinat conform instrucțiunilor privind individualizarea sancțiunilor.
+
+(7) Consiliul Concurenței stabilește prin instrucțiuni procedura specifică privind cadrul pentru acordarea unui tratament favorabil întreprinderilor care recunosc săvârșirea unei fapte anticoncurențiale.

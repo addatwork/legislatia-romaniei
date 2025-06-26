@@ -1,0 +1,9 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 36
+
+În scopul îndeplinirii atribuțiilor legale, Consiliul Concurenței poate să ia declarații de la orice persoană fizică sau de la reprezentantul legal al persoanei juridice, care consimte să dea astfel de declarații.

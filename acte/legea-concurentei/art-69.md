@@ -1,0 +1,9 @@
+---
+articol: 69
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 69
+
+În scopul aplicării prevederilor art. 12, dar fără a contraveni dispozițiilor art. 67 alin. (2) și (3), dacă vreuna dintre întreprinderile avute în vedere la aplicarea prevederilor art. 12 face parte dintr-un grup de întreprinderi, pentru cifra sa de afaceri se va lua în considerare cifra de afaceri cumulată a respectivului grup, conform situațiilor financiare anuale consolidate.

@@ -1,0 +1,21 @@
+---
+articol: 28
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 28
+
+Consiliul Concurenței va comunica punctul său de vedere asupra oricărui aspect în domeniul politicii concurențiale, la cererea:
+
+a) Administrației Prezidențiale și Guvernului României;
+
+b) comisiilor parlamentare, senatorilor și deputaților;
+
+c) autorităților și instituțiilor administrației publice centrale și locale;
+
+d) organizațiilor profesionale și patronale în măsura în care acestea au atribuții legale de reglementare a domeniilor în care activează;
+
+e) organizațiilor pentru protecția consumatorilor;
+
+f) instanțelor judecătorești și parchetelor.

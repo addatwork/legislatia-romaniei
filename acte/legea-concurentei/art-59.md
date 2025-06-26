@@ -1,0 +1,29 @@
+---
+articol: 59
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 59
+
+(1) Consiliul Concurenței poate obliga, prin decizie, întreprinderile sau asocierile de întreprinderi la plata unor amenzi cominatorii proporționale și disuasive, în sumă de până la 5% din cifra de afaceri totală mondială medie realizată pe zi în anul financiar anterior sancționării, pentru fiecare zi de întârziere, calculată de la data stabilită prin decizie, pentru a le determina:
+
+a) să înceteze o încălcare a prevederilor art. 5 și/sau 6 din prezenta lege și/sau a prevederilor art. 101 și/sau 102 din TFUE și să respecte măsurile dispuse prin decizia de constatare a încălcării;
+
+b) să respecte o decizie prin care se impun măsuri interimare, potrivit prevederilor art. 50;
+
+c) să respecte un angajament devenit obligatoriu printr-o decizie, luată potrivit prevederilor art. 49 alin. (3);
+
+d) să respecte condițiile și/sau obligațiile impuse printr-o decizie, luată potrivit prevederilor art. 47 alin. (2) lit. b) și alin. (4) lit. c);
+
+e) să furnizeze în mod complet și corect informațiile și documentele care le-au fost cerute potrivit prevederilor art. 34 alin. (1) lit. a) sau cu ocazia procedurilor desfășurate în temeiul art. 37;
+
+f) să se supună inspecției prevăzute la art. 38;
+
+g) să se prezinte la interviurile realizate potrivit prevederilor art. 37.
+
+(2) Prin excepție de la prevederile alin. (1):
+
+a) în cazul în care cifra de afaceri realizată în anul financiar anterior sancționării nu poate fi determinată, se ia în considerare cifra de afaceri mondială medie pe zi aferentă anului financiar în care întreprinderea sau asocierea de întreprinderi a înregistrat cifră de afaceri, an imediat anterior anului de referință pentru calcularea cifrei de afaceri în vederea aplicării sancțiunii;
+
+b) în cazul întreprinderii sau asocierii de întreprinderi nou-înființate, care nu a înregistrat cifra de afaceri în anul anterior sancționării, aceasta va fi sancționată cu amendă de la 500 lei la 10.000 lei, în cazul alin. (1) lit. a)-d), respectiv cu amendă de la 300 lei la 7.000 lei, în cazul alin. (1) lit. e) și f).

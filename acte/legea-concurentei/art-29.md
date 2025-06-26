@@ -1,0 +1,13 @@
+---
+articol: 29
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 29
+
+(1) Cu privire la politica de privatizare, respectiv politicile de ramură sau sectoriale, Consiliul Concurenței va consulta ministerele de resort și alte organe ale administrației publice centrale sau locale, precum și organizațiile patronale în cauză.
+
+(2) Organele și organizațiile prevăzute la alin. (1) vor trimite Consiliului Concurenței punctul lor de vedere în termen de 30 de zile de la solicitare. Acest punct de vedere va fi atașat la raportul asupra cazului analizat.
+
+(3) În îndeplinirea atribuțiilor sale Consiliul Concurenței se va consulta cu organele administrației publice centrale sau locale și va solicita informații și asistență din partea acestora.

@@ -1,0 +1,9 @@
+---
+articol: 11
+titlu: ""
+cale: ["Capitolul III"]
+---
+
+# Articolul 11
+
+Sunt interzise concentrările economice care pot ridica obstacole semnificative în calea concurenței efective pe piața românească sau pe o parte a acesteia, în special ca urmare a creării sau consolidării unei poziții dominante.

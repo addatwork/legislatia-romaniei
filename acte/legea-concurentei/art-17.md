@@ -1,0 +1,17 @@
+---
+articol: 17
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 17
+
+(1) După adoptarea hotărârii de numire în funcție, fiecare membru al Consiliului Concurenței depune, în ședința comună a Camerei Deputaților și Senatului, următorul jurământ:
+
+Jur să respect Constituția și legile țării, să apăr interesele României, drepturile și libertățile fundamentale ale cetățenilor, să-mi îndeplinesc cu onoare, demnitate, loialitate, responsabilitate și fără părtinire atribuțiile ce-mi revin. Așa să-mi ajute Dumnezeu!
+
+(2) Președintele Consiliului Concurenței prestează cel dintâi jurământul.
+
+(3) În cazul nedepunerii jurământului, din culpă proprie, în termen de 30 de zile de la data publicării în Monitorul Oficial al României, Partea I, a hotărârii de numire, membrul numit este considerat demisionar, urmând a se relua procedura numirii altei persoane pentru funcția devenită vacantă.
+
+(4) Actele efectuate de oricare dintre membrii Consiliului Concurenței înainte de prestarea jurământului sunt nule de drept.

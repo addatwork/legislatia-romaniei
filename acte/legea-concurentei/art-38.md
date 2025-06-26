@@ -1,0 +1,65 @@
+---
+articol: 38
+titlu: ""
+cale: ["Capitolul V"]
+---
+
+# Articolul 38
+
+(1) Numai în cazul în care există indicii că pot fi găsite documente/informații necesare investigării unei încălcări a prezentei legi, în baza procedurii legale, inspectorii de concurență, cu excepția inspectorilor debutanți, sunt abilitați cu puteri de inspecție, după cum urmează:
+
+a) să intre în spațiile, terenurile sau mijloacele de transport pe care întreprinderile sau asocierile de întreprinderi le dețin legal și/sau în care își desfășoară activitatea;
+
+b) să examineze orice documente, registre, acte financiar-contabile și comerciale sau alte evidențe legate de activitatea întreprinderii sau a asocierii de întreprinderi, precum și să acceseze orice informație accesibilă entității care face obiectul inspecției, indiferent de locul în care sunt depozitate și de suportul fizic sau electronic pe care sunt păstrate;
+
+c) să ceară oricărui reprezentant sau membru al personalului întreprinderii sau asocierii de întreprinderi explicații cu privire la faptele sau documentele legate de obiectul și scopul inspecției și să consemneze sau să înregistreze răspunsurile acestora;
+
+d) să ridice sau să obțină în orice formă copii ori extrase din orice documente, registre, acte financiar-contabile și comerciale sau din alte evidențe legate de activitatea întreprinderii sau asocierii de întreprinderi;
+
+e) să sigileze orice amplasament destinat activităților întreprinderii sau asocierii de întreprinderi și orice documente, registre, acte financiar-contabile și comerciale sau alte evidențe legate de activitatea întreprinderii sau a asocierii de întreprinderi, pe durata și în măsura necesară inspecției.
+
+(1^1) Abrogat.
+
+(1^2) Abrogat.
+
+(2) Inspectorii de concurență cu puteri de inspecție vor proceda la actele prevăzute la alin. (1) numai dacă există indicii că pot fi găsite documente sau pot fi obținute informații considerate necesare pentru îndeplinirea misiunii lor, iar rezultatul acestora va fi consemnat într-un proces-verbal de constatare și inventariere.
+
+(3) Inspectorii de concurență cu puteri de inspecție pot face inspecții inopinate și pot solicita orice fel de informații sau justificări legate de îndeplinirea misiunii, atât la fața locului, cât și la convocare la sediul Consiliului Concurenței.
+
+(3^1) Activitatea de inspecție nu se limitează la documentele clasice, putând fi verificate și ridicate orice informații stocate sau arhivate în mediul electronic, indiferent de suportul pe care se află, precum telefon mobil, tabletă, Personal Digital Assistant, laptop, inclusiv cele personale utilizate în interes de serviciu sau de locul în care sunt stocate/arhivate, precum server extern, cloud. În cursul inspecției, informațiile stocate sau arhivate în mediul electronic pot fi copiate integral și ridicate pe suport electronic, cu aplicarea de sigilii, urmând ca prelevarea informațiilor necesare investigației să se realizeze în prezența reprezentantului întreprinderii/asocierii de întreprinderi, la sediul Consiliului Concurenței.
+
+În baza autorizării judiciare a inspecției inopinate la sediul unei întreprinderi sau asocieri de întreprinderi, pot fi inspectate inclusiv orice dispozitive personale utilizate în baza politicii întreprinderii, în interes de serviciu și identificate în cadrul inspecției derulate în spațiile, terenurile sau mijloacele de transport ale întreprinderii ori asocierii de întreprinderi în care aceasta își desfășoară activitatea.
+
+(3^2) Măsurile prevăzute la alin. (3^1) se realizează în baza ordinului emis de președintele Consiliului Concurenței și a autorizării judiciare, prevederile art. 40 fiind aplicabile în mod corespunzător.
+
+(3^3) Prin excepție de la prevederile alin. (3), pentru investigarea încălcării prevederilor prezentei legi, Consiliul Concurenței poate realiza inspecții anunțate la sediul întreprinderilor, cu acordul acestora, în conformitate cu dispozițiile alin. (1). Inspecțiile anunțate se realizează în baza ordinului președintelui Consiliului Concurenței, fără autorizare judiciară prealabilă.
+
+(3^4) Întreprinderile și asocierile de întreprinderi sunt obligate să se supună inspecțiilor inopinate.
+
+(4) Inspectorii de concurență sunt abilitați cu puteri de inspecție prin ordin al președintelui Consiliului Concurenței. O copie certificată a acestui ordin și a autorizării judiciare se comunică întreprinderii sau asocierii de întreprinderi supuse inspecției dispuse cu respectarea dispozițiilor alin. (2). În cazul în care comunicarea nu se poate face fizic reprezentantului legal sau, în lipsa acestuia, oricărui angajat al întreprinderii respective, aceasta se poate efectua și prin telefax, poștă electronică sau prin alte mijloace care asigură transmiterea textului ordinului și autorizării judiciare, precum și confirmarea expedierii acestuia. În această situație, comunicarea ordinului de inspecție și a documentelor aferente acestuia se socotește îndeplinită la data și ora înscrise pe copia imprimată a confirmării expedierii. În ipoteza în care comunicarea nu se poate face prin niciuna dintre modalitățile prevăzute mai sus, inspectorii de concurență vor proceda la afișarea ordinului de inspecție, a autorizării judiciare și a ordinului de declanșare a investigației la amplasamentul destinat inspecției, întocmind în acest sens un proces-verbal de afișare, în care vor fi indicate data și ora afișării.
+
+(5) Consiliul Concurenței desfășoară inspecții la solicitarea Comisiei Europene sau a unei alte autorități de concurență a unui stat membru, potrivit prevederilor art. 22 din Regulamentul Consiliului (CE) nr. 1/2003 și ale art. 12 din Regulamentul Consiliului (CE) nr. 139/2004, în baza ordinului de inspecție emis de președintele Consiliului Concurenței. Consiliul Concurenței poate permite persoanelor autorizate de autoritățile de concurență din statele membre să asiste, să coopereze sau să participe alături de inspectorii Consiliului Concurenței desemnați prin ordin conform alin. (4) la inspecțiile desfășurate de Consiliul Concurenței potrivit prevederilor art. 22 din Regulamentul Consiliului (CE) nr. 1/2003.
+
+(6) Ordinul de inspecție va indica obiectul și scopul inspecției, stabilește data la care începe și arată sancțiunile prevăzute la art. 53 și 59, precum și dreptul de a ataca ordinul la Curtea de Apel București, Secția contencios administrativ și fiscal, în termen de 15 zile de la comunicare, prin derogare de la Legea nr. 554/2004, cu modificările și completările ulterioare. Hotărârea curții de apel este supusă recursului, care se declară în termen de 5 zile de la comunicare. Instanțele vor soluționa cauza de urgență și cu precădere.
+
+(7) La solicitarea Consiliului Concurenței, în ipoteza în care poate exista o opoziție la desfășurarea inspecției inopinate, organele de ordine și siguranță publică sunt obligate să însoțească și să asigure sprijinul necesar inspectorilor de concurență în exercitarea de către aceștia a puterilor de inspecție. Dacă întreprinderea supusă inspecției refuză accesul reprezentanților Consiliului Concurenței în oricare dintre spațiile prevăzute la alin. (1) lit. a), inspectorii de concurență pot să pătrundă în acestea în prezența reprezentanților organelor de poliție, jandarmerie sau altor agenți ai forței publice și a doi martori care să fi împlinit vârsta de 18 ani.
+
+(7^1) În scopul pregătirii, respectiv efectuării inspecțiilor inopinate, inspectorii de concurență abilitați cu puteri de inspecție pot beneficia de asistență din partea structurilor de specialitate ale Poliției Române, în condițiile stabilite prin ordin al președintelui Consiliului Concurenței și ministrului afacerilor interne. Prin ordin se stabilesc și modalitățile de realizare a schimbului de informații și a pregătirii profesionale în comun.
+
+(7^2) Prin excepție de la prevederile alin. (3) și (3^1), la copierea, ridicarea și prelevarea informațiilor din mediul electronic, necesare investigației, Consiliul Concurenței poate beneficia de asistența structurilor de specialitate ale Poliției Române, în măsura disponibilității, în cazurile în care resursele umane și tehnice de analiză și prelucrare a informațiilor digitale ale Consiliului Concurenței sunt insuficiente. Modalitatea prin care se asigură asistența se stabilește prin ordinul prevăzut la alin. (7^1).
+
+(8) Comunicările dintre întreprinderea sau asocierea de întreprinderi investigate și avocatul acesteia, realizate în cadrul și în scopul exclusiv al exercitării dreptului la apărare al întreprinderii sau asocierii de întreprinderi, respectiv după deschiderea procedurii administrative în baza prezentei legi ori anterior deschiderii procedurii administrative, cu condiția ca aceste comunicări să aibă legătură cu obiectul procedurii, nu pot fi prelevate ori folosite ca probă în cursul procedurilor desfășurate de Consiliul Concurenței.
+
+(9) Întreprinderea care solicită protecția comunicării sale cu avocatul este obligată să prezinte inspectorilor de concurență o justificare rezonabilă și elementele relevante prin prisma argumentelor invocate în acest scop, fără să fie necesar însă să divulge conținutul acesteia. În vederea determinării aplicabilității dispozițiilor alin. (10) teza întâi, inspectorii de concurență au dreptul să procedeze la o examinare imediată și sumară a elementelor extrinseci ale documentului, precum aspectul general, titlul, data, autorul, destinatarul sau subiectul comunicării cu avocatul, examinare de natură a le permite inspectorilor să confirme sau nu exactitatea motivelor invocate de întreprindere. În cazul în care, în cursul unei inspecții, pe baza justificării și elementelor prezentate de întreprindere, inspectorii de concurență care desfășoară inspecția ajung la concluzia definitivă a lipsei incidenței prevederilor alin. (8) în privința unei comunicări cu avocatul, existând o probabilitate semnificativă ca aceasta să nu fie protejată, aceștia au dreptul să sigileze și să ridice respectiva comunicare, în dublu exemplar, și vor supune analizei și deciziei președintelui Consiliului Concurenței acceptarea sau respingerea caracterului protejat al comunicării.
+
+(10) Președintele Consiliului Concurenței va decide, de urgență, pe baza probelor și argumentelor prezentate cu privire la acceptarea sau nu a caracterului protejat al comunicării. Decizia președintelui Consiliului Concurenței cu privire la respingerea caracterului protejat al comunicării poate fi atacată în contencios administrativ la Curtea de Apel București, în termen de 15 zile de la comunicare. Termenul pentru depunerea întâmpinării este de 15 zile de la comunicarea cererii de chemare în judecată. Hotărârea curții de apel este supusă recursului, care se declară în termen de 5 zile de la comunicare. Instanțele soluționează cauza de urgență și cu precădere, dezbaterile asupra fondului litigiului în fața primei instanțe urmând a avea loc într-un termen de 60 de zile de la primul termen de judecată stabilit prin citație. În condițiile în care președintele Consiliului Concurenței decide să respingă caracterul protejat al comunicării, desigilarea documentului poate avea loc doar după expirarea termenului în care decizia poate fi contestată, potrivit prevederilor prezentului alineat sau în condițiile alin. (11).
+
+(11) Cererea de suspendare a executării deciziei președintelui prin care s-a respins caracterul protejat al comunicării se poate introduce de către întreprinderea în cauză în termen de 15 zile de la comunicare, în condițiile Legii nr. 554/2004, cu modificările și completările ulterioare. Consiliul Concurenței are posibilitatea de a desigila documentul în oricare din următoarele cazuri:
+
+a) la expirarea termenului de 15 zile de la comunicarea deciziei președintelui, dacă întreprinderea nu a formulat cererea de suspendare a executării acesteia;
+
+b) la data pronunțării hotărârii prin care s-a respins definitiv cererea de suspendare a executării deciziei președintelui formulată de întreprindere.
+
+(11^1) Termenul de prescripție pentru aplicarea sancțiunilor contravenționale pentru încălcarea prevederilor prezentei legi se suspendă față de toate părțile implicate pe durata în care decizia președintelui Consiliului Concurenței este contestată în instanță. Suspendarea termenului de prescripție nu împiedică instrumentarea investigației.
+
+(12) Exercitarea puterilor de inspecție se face în conformitate cu Regulamentul de procedură al Consiliului Concurenței.

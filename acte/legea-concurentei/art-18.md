@@ -1,0 +1,17 @@
+---
+articol: 18
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 18
+
+(1) Mandatele membrilor Consiliului Concurenței încep de la data depunerii jurământului de către aceștia și expiră la împlinirea termenului prevăzut la art. 15 alin. (3).
+
+(2) Dacă, până la expirarea mandatului în curs, președintele Consiliului Concurenței desemnat pentru mandatul următor nu va fi prestat jurământul, cu respectarea dispozițiilor art. 17, membrii Consiliului Concurenței în exercițiu își vor continua activitatea sub conducerea președintelui anterior până la depunerea jurământului de către președintele desemnat pentru mandatul următor. Activitatea președintelui anterior nu poate continua mai mult de 12 luni de la data expirării mandatului său. În mod excepțional, activitatea acestuia poate continua după această dată, dacă se instituie starea de urgență sau de alertă pe teritoriul României, însă nu mai mult de 6 luni de la încetarea stării de urgență sau de alertă, după caz.
+
+(3) Abrogat.
+
+(4) Procedura de desemnare a noilor membri ai Consiliului Concurenței va fi demarată cu cel puțin 6 luni înainte de expirarea duratei mandatelor în curs sau de îndată ce o funcție devine vacantă în situațiile prevăzute la art. 15 alin. (9) lit. b)-f).
+
+(5) Cu excepția președintelui Consiliului Concurenței, în situația în care, la expirarea duratei mandatului unui membru al Plenului Consiliului Concurenței, potrivit prevederilor art. 15 alin. (9) lit. b^1), nu este numit un succesor, membrul Plenului al cărui mandat expiră își va continua activitatea până la depunerea jurământului de către cel desemnat pentru mandatul următor, dar nu mai mult de 9 luni de la data expirării mandatului sau, în mod excepțional, după această dată, dacă se instituie stare de urgență sau de alertă pe teritoriul României, însă nu mai mult de 6 luni de la încetarea stării de urgență sau de alertă, după caz.

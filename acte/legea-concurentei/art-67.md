@@ -1,0 +1,13 @@
+---
+articol: 67
+titlu: ""
+cale: ["Capitolul VII"]
+---
+
+# Articolul 67
+
+(1) Cifra de afaceri prevăzută la art. 12 este suma veniturilor realizate din vânzările de produse și/sau din prestările de servicii realizate de întreprindere în cursul ultimului exercițiu financiar, din care se scad sumele datorate cu titlu de obligații fiscale și valoarea contabilizată a exporturilor efectuate direct sau prin mandatar, inclusiv a livrărilor intracomunitare.
+
+(2) Când o operațiune de concentrare economică are loc în modalitatea prevăzută la art. 9 alin. (1) lit. b), prin cumpărare de elemente de activ, din cifra de afaceri stabilită potrivit prevederilor alin. (1) va fi luată în considerare numai suma aferentă activelor constituind obiect al tranzacției.
+
+(3) Dacă, în cursul unei perioade de 2 ani, două sau mai multe tranzacții de felul celor prevăzute la alin. (2) au loc între aceleași persoane fizice și/sau juridice, ele sunt considerate ca o singură operațiune de concentrare economică, realizată la data ultimei tranzacții.

@@ -1,0 +1,9 @@
+---
+articol: 58
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 58
+
+Dacă în termen de 45 de zile de la notificarea deciziei luate de Consiliul Concurenței, potrivit prevederilor prezentei legi, întreprinderea în cauză nu se conformează măsurilor dispuse, Consiliul Concurenței îi poate aplica amenda maximă prevăzută la art. 55 și 56.

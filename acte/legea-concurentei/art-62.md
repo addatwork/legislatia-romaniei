@@ -1,0 +1,11 @@
+---
+articol: 62
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 62
+
+(1) Deciziile emise de către Consiliul Concurenței în aplicarea prezentei legi vor fi comunicate părților în cauză de către Consiliul Concurenței și vor fi publicate în Monitorul Oficial al României, Partea I, pe cheltuiala contravenientului sau a solicitantului, după caz, ori pe pagina de internet a Consiliului Concurenței.
+
+(2) La publicarea deciziilor se va ține seama de interesele legitime ale întreprinderilor în cauză, astfel încât secretul de afaceri să nu fie divulgat.

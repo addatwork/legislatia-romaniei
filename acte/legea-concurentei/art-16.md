@@ -1,0 +1,11 @@
+---
+articol: 16
+titlu: ""
+cale: ["Capitolul IV"]
+---
+
+# Articolul 16
+
+(1) În cazul în care funcția de președinte sau de vicepreședinte al Consiliului Concurenței este vacantă în baza uneia dintre situațiile prevăzute la art. 15 alin. (9) lit. b)-f), până la numirea, în condițiile legii, a unui nou președinte sau vicepreședinte, după caz, pentru durata rămasă din mandat, interimatul va fi asigurat de unul dintre vicepreședinții Consiliului Concurenței pentru funcția de președinte și de un consilier de concurență pentru funcția de vicepreședinte, ales prin votul majorității membrilor Consiliului.
+
+(2) În termen de 60 de zile de la această vacantare, Parlamentul numește președintele sau vicepreședintele, după caz, pentru durata rămasă din mandat. Art. 15 alin. (1) se aplică în mod corespunzător.
