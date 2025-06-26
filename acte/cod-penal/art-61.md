@@ -8,7 +8,7 @@ cale: ["Partea generală", "Titlul III", "Capitolul II", "Secțiunea a 3-a"]
 
 (1) Amenda constă în suma de bani pe care condamnatul este obligat să o plătească statului.
 
-(2) Cuantumul amenzii se stabilește prin sistemul zilelor-amendă. Suma corespunzătoare unei zile-amendă, cuprinsă între 10 lei și 500 lei, se înmulțește cu numărul zilelor-amendă, care este cuprins între 30 de zile și 400 de zile.
+(2) Cuantumul amenzii se stabilește prin sistemul zileloramendă. Suma corespunzătoare unei zile-amendă, cuprinsă între 60 lei și 600 lei, se înmulțește cu numărul zileloramendă, care este cuprins între 30 de zile și 400 de zile.
 
 (3) Instanța stabilește numărul zilelor-amendă potrivit criteriilor generale de individualizare a pedepsei. Cuantumul sumei corespunzătoare unei zile-amendă se stabilește ținând seama de situația materială a condamnatului și de obligațiile legale ale condamnatului față de persoanele aflate în întreținerea sa.
 
