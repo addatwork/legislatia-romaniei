@@ -645,7 +645,7 @@ a) pentru personalul din unități, secții și compartimente de boli infecțioa
 
 b) pentru condiții deosebit de periculoase: leprozerii, anatomie patologică, TBC, SIDA, dializă, recuperare neuromotorie, neuropsihomotorie, neuromusculară și neurologică, psihiatrie, medicină legală, asistență medicală de urgență și transport sanitar, acordată prin serviciile de ambulanță și structurile de primire a urgențelor (UPU - SMURD, UPU, CPU), secții și compartimente de ATI, de terapie intensivă și de terapie acută, unități de supraveghere și tratament avansat al pacienților cardiaci critici (USTACC), secții și compartimente de îngrijiri paliative, secții și compartimente de oncologie medicală, oncologie pediatrică, radioterapie, hematologie oncologică, neurologie, neurochirurgie, transplant de organe, secții/compartimente pentru arși, laboratoare de radioterapie, centru pentru arși, serviciul/compartimentul de prevenire a infecțiilor asociate asistenței medicale, Institutul Național de Hematologie Transfuzională "Prof. Dr. C.T. Nicolau" București, centrele de transfuzie sanguină regionale/județene și al municipiului București, personalul încadrat în blocul operator, în punctele de transfuzii din spital, în laboratoarele de cardiologie și radiologie intervențională, în laboratoarele de endoscopie intervențională, unități de accidente vasculare cerebrale acute (UAVCA)/unitate de urgențe neurovasculare, genetică medicală, precum și medicii de specialitate chirurgicală, epidemii deosebit de grave și altele asemenea, stabilite de Ministerul Sănătății, cuantumul sporului este de până la 85% din salariul de bază. Nivelul sporului se stabilește de conducerea fiecărei unități sanitare cu personalitate juridică, de comun acord cu sindicatele reprezentative semnatare ale contractului colectiv de muncă la nivel de sistem sanitar și cu încadrarea în cheltuielile de personal aprobate în bugetul de venituri și cheltuieli;
 
-c) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
+c) pentru condiții periculoase sau vătămătoare, un spor în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
 
 d) pentru condiții grele de muncă, un spor de până la 15% din salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
 
@@ -701,7 +701,7 @@ b) pentru condiții grele de muncă, un spor de până la 15% din salariul de ba
 
 c) pentru personalul care lucrează în unități de asistență socială aflate în localități izolate, situate la altitudine, care au căi de acces dificile sau unde atragerea personalului se face cu greutate, un spor de până la 20% din salariul de bază;
 
-d) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
+d) pentru condiții periculoase sau vătămătoare, un spor în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
 
 e) pentru activități care se desfășoară în condiții deosebite, cum ar fi stres sau risc, un spor de până la 15% din salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
 

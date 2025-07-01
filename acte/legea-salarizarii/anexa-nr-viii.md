@@ -293,7 +293,7 @@ B. Reglementări specifice funcționarilor publici
 
 Articolul 1
 
-(1) Funcționarii publici beneficiază de un spor pentru condiții periculoase sau vătămătoare de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar corespunzător timpului lucrat.
+(1) Funcționarii publici beneficiază de un spor pentru condiții periculoase sau vătămătoare în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat.
 
 (2) Locurile de muncă, categoriile de personal, mărimea concretă a sporului, precum și condițiile de acordare a acestora se stabilesc de către ordonatorul principal de credite, cu consultarea sindicatelor sau, după caz, a reprezentanților funcționarilor publici, în limita prevederilor din Regulamentul elaborat potrivit prezentei legi, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
 
@@ -745,7 +745,7 @@ NOTĂ:
 
 3. Personalul Consiliului Concurenței care, prin natura muncii desfășurate, are acces la documente și informații care, potrivit legii, sunt clasificate beneficiază de un spor de până la 15% din salariul de bază acordat pentru gestionarea datelor și informațiilor clasificate. Locurile de muncă, categoriile de personal și mărimea concretă a sporului se stabilesc prin ordin al președintelui Consiliului Concurenței, în funcție de certificatul/avizul de securitate deținut, obținut potrivit legii.
 
-4. Pentru condiții de muncă vătămătoare, personalului Consiliului Concurenței i se acordă un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător cu timpul efectiv lucrat în aceste condiții. Locurile de muncă, categoriile de personal și condițiile de acordare a sporului se aprobă de ordonatorul principal de credite, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
+4. Pentru condiții de muncă vătămătoare, personalului Consiliului Concurenței i se acordă un spor în cuantum de până la 300 lei brut lunar, corespunzător cu timpul efectiv lucrat în aceste condiții. Locurile de muncă, categoriile de personal și condițiile de acordare a sporului se aprobă de ordonatorul principal de credite, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
 
 5. Personalul Consiliului Concurenței beneficiază, pentru complexitatea muncii, de o majorare a salariului de bază de 10%.
 
@@ -1592,7 +1592,7 @@ I. Reglementări specifice personalului încadrat pe bază de contract individua
 
 Articolul 1
 
-(1) Personalul contractual salarizat potrivit prezentei anexe la cap. II lit. A - lit. E poate beneficia de un spor pentru condiții periculoase sau vătămătoare de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat.
+(1) Personalul contractual salarizat potrivit prezentei anexe la cap. II lit. A-lit. E poate beneficia de un spor pentru condiții periculoase sau vătămătoare în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat.
 
 (2) Locurile de muncă, categoriile de personal, mărimea concretă a sporului, precum și condițiile de acordare a acestuia se stabilesc de către ordonatorul principal de credite, cu consultarea sindicatelor sau, după caz, a reprezentanților salariaților, în limita prevederilor din regulamentul elaborat potrivit prezentei legi, având la bază buletinele de determinare sau, după caz, expertizare emise de către autoritățile abilitate în acest sens.
 
@@ -1600,7 +1600,7 @@ Articolul 2
 
 (1) În raport cu condițiile în care se desfășoară activitatea, pot fi acordate personalului salarizat potrivit prezentei anexe la cap. II lit. F - lit. H și J, cu respectarea prevederilor legale, următoarele categorii de sporuri:
 
-a) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
+a) pentru condiții periculoase sau vătămătoare, un spor în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
 
 b) pentru condiții grele de muncă, un spor de până la 15% din salariul de bază, corespunzător timpului lucrat la locurile de muncă respective;
 
@@ -1664,7 +1664,7 @@ Secțiunea a 2-a - Sporuri și alte drepturi
 
 Articolul 7
 
-(1) Pentru condiții de muncă vătămătoare, personalului Curții de Conturi i se acordă un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător cu timpul efectiv lucrat în aceste condiții.
+(1) Pentru condiții de muncă vătămătoare, personalului Curții de Conturi i se acordă un spor în cuantum de până la 300 lei brut lunar, corespunzător cu timpul efectiv lucrat în aceste condiții.
 
 (2) Locurile de muncă, categoriile de personal și condițiile de acordare a sporului prevăzut la alin. (1) se aprobă de ordonatorul principal de credite, având la bază buletinele de determinare sau, după caz, expertizare emise de către autoritățile abilitate în acest sens.
 

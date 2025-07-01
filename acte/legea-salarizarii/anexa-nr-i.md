@@ -388,7 +388,7 @@ Articolul 12
 
 Articolul 13
 
-(1) În raport cu condițiile de muncă în care se desfășoară activitatea, condiții periculoase sau vătămătoare, personalul salarizat poate primi un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective, cu respectarea prevederilor legale în vigoare.
+(1) În raport cu condițiile de muncă în care se desfășoară activitatea, condiții periculoase sau vătămătoare, personalul salarizat poate primi un spor în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective, cu respectarea prevederilor legale în vigoare.
 
 (2) Locurile de muncă, categoriile de personal, mărimea concretă a sporului, precum și condițiile de acordare a acestora se stabilesc de către ordonatorul de credite, cu consultarea partenerilor sociali, în limita prevederilor din Regulamentul prevăzut la art. 23 din prezenta lege, elaborat potrivit prezentei legi, având la bază buletinele de determinare sau, după caz, expertizare, emise de către autoritățile abilitate în acest sens.
 

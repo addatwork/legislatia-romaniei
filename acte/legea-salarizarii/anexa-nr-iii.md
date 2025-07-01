@@ -409,7 +409,7 @@ Articolul 1
 
 (1) În raport cu condițiile în care se desfășoară activitatea, pot fi acordate personalului salarizat, cu respectarea prevederilor legale, următoarele categorii de sporuri:
 
-a) pentru condiții periculoase sau vătămătoare, un spor de până la 15% din salariul de bază, dar nu mai mult de 1.500 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
+a) pentru condiții periculoase sau vătămătoare, un spor în cuantum de până la 300 lei brut lunar, corespunzător timpului lucrat la locurile de muncă respective;
 
 b) pentru condiții grele de muncă, un spor de până la 15% din salariul de bază, corespunzător timpului lucrat la locurile respective de muncă.
 
