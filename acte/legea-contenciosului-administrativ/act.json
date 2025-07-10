@@ -1,21 +1,14 @@
 {
   "cod": "legea-contenciosului-administrativ",
   "titlu": "Legea contenciosului administrativ (Legea nr. 554/2004)",
-  "in_vigoare_din": "2023-04-27",
+  "in_vigoare_din": "2025-07-10",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 1.154 din 7 decembrie 2004",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 84/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 294 din 7 aprilie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/266690"
-    },
-    {
-      "titlu": "Legea nr. 102/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 322 din 18 aprilie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/267165"
-    }
-  ],
+  "act_modificator": {
+    "titlu": "Decizia Curții Constituționale nr. 208/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 649 din 10 iulie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/299748"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/57426",
   "articole": 32,
   "cuprins": [
