@@ -48,7 +48,6 @@ A. JUDECĂTORIILE, PARCHETELE ȘI LOCALITĂȚILE DE REȘEDINȚĂ ALE ACESTORA
 |  | Zărnești | orașul Zărnești |
 | Brăila | Brăila | municipiul Brăila |
 |  | Făurei | orașul Făurei |
-|  | Însurăței | orașul Însurăței |
 | Buzău | Buzău | municipiul Buzău |
 |  | Râmnicu Sărat | municipiul Râmnicu Sărat |
 |  | Pătârlagele | orașul Pătârlagele |
