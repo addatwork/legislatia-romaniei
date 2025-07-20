@@ -15,3 +15,5 @@ b) prin decizie a directorului direcției pentru agricultură județene, pentru 
 b^1) prin decizie a directorului direcției pentru agricultură județene, pentru terenurile agricole pentru amplasarea obiectivelor prevăzute la art. 92 alin. (2) lit. j) cu avizul structurii de specialitate din cadrul Ministerului Agriculturii și Dezvoltării Rurale pentru suprafețe mai mari de 1 ha. Decizia directorului direcției pentru agricultură județene și, acolo unde este cazul, avizul structurii de specialitate din cadrul Ministerului Agriculturii și Dezvoltării Rurale se eliberează solicitantului în maximum 45 de zile de la înregistrarea solicitării. Depășirea termenului se consideră acord tacit.
 
 c) prin hotărâre a Guvernului, pentru terenurile agricole a căror suprafață depășește 100 ha, inițiată de Ministerul Agriculturii și Dezvoltării Rurale.
+
+> Modificările aduse acestui articol de Legea nr. 254/2022 se aplică până la 31 decembrie 2026: Legea nr. 254/2022 (Monitorul Oficial nr. 736 din 21 iulie 2022).

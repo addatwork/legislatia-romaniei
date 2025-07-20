@@ -61,3 +61,5 @@ c) amplasarea obiectivelor prevăzute la alin. (2) lit. j), în sistem dual, num
 (11) Abrogat.
 
 (12) Abrogat.
+
+> Modificările aduse acestui articol de Legea nr. 254/2022 se aplică până la 31 decembrie 2026: Legea nr. 254/2022 (Monitorul Oficial nr. 736 din 21 iulie 2022).
