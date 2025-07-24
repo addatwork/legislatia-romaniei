@@ -15,3 +15,5 @@ cale: ["Capitolul IX", "Secțiunea 1"]
 (4) În cazul în care asociația sau fundația a fost dizolvată pentru motivele prevăzute la art. 56 alin. (1) lit. a)-c) sau art. 56 alin. (1^1), bunurile rămase după lichidare vor fi preluate de către stat, prin Ministerul Finanțelor Publice, sau, după caz, de comuna sau orașul în a cărui rază teritorială asociația sau fundația își avea sediul, dacă aceasta din urmă era de interes local.
 
 (5) Data transmiterii bunurilor este cea a întocmirii procesului-verbal de predare-preluare, dacă prin acesta nu s-a stabilit o data ulterioară.
+
+> Textul „sau art. 56 alin. (1^1)” de la alin. (4) este suspendat din 24 iulie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 349/2025 (Monitorul Oficial nr. 695 din 24 iulie 2025).
