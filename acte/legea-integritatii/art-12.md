@@ -22,4 +22,4 @@ b) pe baza unei note întocmite de inspectorul de integritate, aprobată de cond
 
 (6) Agenția asigură afișarea declarațiilor de avere și a declarațiilor de interese, prevăzute în anexele nr. 1 și 2, pe pagina de internet a Agenției, în termen de cel mult 30 de zile de la primire, prin anonimizarea adresei imobilelor declarate, cu excepția localității unde sunt situate, a adresei instituției care administrează activele financiare, a codului numeric personal, precum și a semnăturii. Declarațiile de avere și declarațiile de interese se mențin pe pagina de internet a Agenției pe toată durata exercitării funcției sau mandatului și 3 ani după încetarea acestuia și se arhivează potrivit legii.
 
-> Alin. (6) este suspendat din 12 iunie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 297/2025 (Monitorul Oficial nr. 543 din 12 iunie 2025).
+> Alin. (6) nu mai produce efecte din 27 iulie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 297/2025 (Monitorul Oficial nr. 543 din 12 iunie 2025).
