@@ -14,4 +14,4 @@ cale: ["Titlul I", "Capitolul V", "Secțiunea a 12-a", "A"]
 
 (4) Alocarea locurilor și a granturilor către IOSUD se aprobă prin ordin al ministrului educației.
 
-(5) Granturile aferente studiilor universitare de doctorat includ cuantumul burselor individuale pentru doctoratul științific/profesional organizat la forma de învățământ cu frecvență și nu includ cuantumul burselor individuale pentru doctoratul științific/profesional organizat la forma de învățământ cu frecvență redusă.
+(5) Granturile aferente studiilor universitare de doctorat includ cuantumul burselor individuale pentru doctoratul științific/profesional organizat la forma de învățământ cu frecvență și nu includ cuantumul burselor individuale pentru doctoratul științific/profesional organizat la forma de învățământ cu frecvență redusă. Bursele individuale acordate studenților- doctoranzi înmatriculați la programele de studii universitare de doctorat, organizate cu finanțare de la bugetul de stat la forma de învățământ cu frecvență, se acordă pe toată durata anului calendaristic.
