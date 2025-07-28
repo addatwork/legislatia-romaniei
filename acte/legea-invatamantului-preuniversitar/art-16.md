@@ -8,19 +8,17 @@ cale: ["Titlul I", "Capitolul II"]
 
 (1) Unitățile de învățământ de stat au personalitate juridică, dacă se organizează și funcționează, după caz, astfel:
 
-a) cu minimum 300 de elevi;
+a) cu minimum 500 de elevi;
 
-b) cu minimum 300 de elevi, preșcolari și/sau antepreșcolari;
+b) cu minimum 500 de elevi, preșcolari și/sau antepreșcolari;
 
-c) cu minimum 140 de preșcolari și/sau antepreșcolari;
+c) cu minimum 250 de preșcolari și/sau antepreșcolari;
 
-d) cu minimum 120 de antepreșcolari;
+d) cu minimum 200 de antepreșcolari;
 
-e) cu minimum 80 de elevi, în cazul unităților de învățământ liceal tehnologic care școlarizează exclusiv în sistem dual;
+e) cu minimum 300 de elevi, în cazul unităților de învățământ postliceal;
 
-f) cu minimum 50 de elevi sau minimum 50 de elevi și/sau preșcolari, în cazul unităților de învățământ special;
-
-g) cu minimum 100 de elevi, în cazul unităților de învățământ postliceal.
+f) cu minimum 50 de elevi sau minimum 50 de elevi și/sau preșcolari, în cazul unităților de învățământ special.
 
 (2) Prin excepție de la prevederile alin. (1), în unitățile administrativ-teritoriale în care numărul total al beneficiarilor primari nu se încadrează în prevederile alin. (1), se organizează o singură unitate de învățământ cu personalitate juridică.
 

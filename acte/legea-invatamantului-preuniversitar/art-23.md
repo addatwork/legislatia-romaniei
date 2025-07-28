@@ -10,27 +10,27 @@ cale: ["Titlul I", "Capitolul III", "Secțiunea a 2-a"]
 
 a) educația timpurie, nivel antepreșcolar:
 
-(i) grupa mică cuprinde, în medie, 7 copii, dar nu mai puțin de 5 și nu mai mult de 9;
+(i) grupa mică cuprinde, în medie, 9 copii, dar nu mai puțin de 7 și nu mai mult de 11;
 
-(ii) grupa mijlocie cuprinde, în medie, 12 copii, dar nu mai puțin de 8 și nu mai mult de 15;
+(ii) grupa mijlocie cuprinde, în medie, 14 copii, dar nu mai puțin de 10 și nu mai mult de 17
 
-(iii) grupa mare cuprinde, în medie, 14 copii, dar nu mai puțin de 8 și nu mai mult de 20;
+(iii) grupa mare cuprinde, în medie, 16 copii, dar nu mai puțin de 10 și nu mai mult de 22;
 
-b) educația timpurie, nivel preșcolar: grupa cuprinde, în medie, 15 preșcolari, dar nu mai puțin de 10 și nu mai mult de 20;
+b) educația timpurie, nivel preșcolar: grupa cuprinde, în medie, 17 preșcolari, dar nu mai puțin de 12 și nu mai mult de 22;
 
-c) învățământul primar: clasa cuprinde, în medie, 16 elevi, dar nu mai puțin de 10 și nu mai mult de 22;
+c) învățământul primar: clasa cuprinde, în medie, 18 elevi, dar nu mai puțin de 12 și nu mai mult de 24;
 
-d) învățământul gimnazial: clasa cuprinde, în medie, 18 elevi, dar nu mai puțin de 10 și nu mai mult de 26;
+d) învățământul gimnazial: clasa cuprinde, în medie, 20 de elevi, dar nu mai puțin de 12 și nu mai mult de 28;
 
 e) învățământul sportiv și de artă: clasa cuprinde, în medie, 16 elevi, dar nu mai puțin de 8 și nu mai mult de 24, și poate fi constituită din maximum 4 grupe. Grupa cuprinde, în medie, 7 elevi, dar nu mai puțin de 4 și nu mai mult de 10;
 
-f) învățământul liceal, inclusiv dual: clasa cuprinde, în medie, 22 de elevi, dar nu mai puțin de 15 și nu mai mult de 26;
+f) învățământul liceal, inclusiv dual: clasa cuprinde, în medie, 23 de elevi, dar nu mai puțin de 16 și nu mai mult de 30;
 
 g) instruirea practică și pregătirea de specialitate se desfășoară pe grupe de minimum 8 elevi și maximum 15 elevi;
 
 h) clasele din învățământul liceal tehnologic pot fi constituite din maximum 3 grupe cu calificări diferite;
 
-i) învățământul postliceal: clasa cuprinde, în medie, 22 de elevi, dar nu mai puțin de 15 și nu mai mult de 28;
+i) învățământul postliceal: clasa cuprinde, în medie, 26 de elevi, dar nu mai puțin de 20 și nu mai mult de 32;
 
 j) învățământul special:
 
@@ -43,6 +43,16 @@ j) învățământul special:
 (iv) învățământul special pentru beneficiarii primari cu sprijin special de nivel III-IV: grupa/clasa cuprinde, în medie, 5 elevi, dar nu mai puțin de 4 și nu mai mult de 6;
 
 k) prin excepție de la lit. j), în învățământul tehnologic special pentru elevi cu deficiențe ușoare și/sau moderate: clasa cuprinde în medie 10 elevi, dar nu mai puțin de 8 și nu mai mult de 12.
+
+(1^1) În învățământul preuniversitar, altul decât cel militar/învățământul cu predare în limbile minorităților naționale/învățământul cu predare în limba română organizat în unități administrativ-teritoriale în care o minoritate națională constituie majoritatea populației, formațiunile de studiu se constituie astfel încât pe fiecare nivel/filieră/profil numărul copiilor/elevilor să depășească valoarea medie prevăzută la alin. (1).
+
+(1^2) Prin excepție de la prevederile alin. (1^1), într-o unitate de învățământ cu personalitate juridică se poate constitui cel mult o formațiune de studiu pe nivel/filieră/profil, cu numărul copiilor/elevilor sub valoarea medie prevăzută la alin. (1).
+
+(1^3) Prin excepție de la prevederile alin. (1), învățământul cu predare în limbile minorităților naționale, precum și învățământul cu predare în limba română organizat în unități administrativ-teritoriale în care o minoritate națională constituie majoritatea populației se organizează și funcționează după cum urmează:
+
+a) unități de învățământ cu personalitate juridică, cu un număr minim de antepreșcolari/preșcolari/elevi echivalent cu 60% din numărul prevăzut la art. 16 alin (1);
+
+b) formațiuni de studiu, grupe sau clase, care cuprind un număr de antepreșcolari/preșcolari/elevi echivalent cu 80% din numărul stabilit la alin. (1).
 
 (2) Prin excepție de la prevederile alin. (1) lit. i), formațiunile de studiu și efectivele de elevi pentru unitățile de învățământ postliceal militar pot fi organizate și stabilite numeric pentru unele arme/specializări/specialități militare, cu aprobarea eșalonului ierarhic superior.
 
@@ -58,7 +68,7 @@ c) organizarea, reorganizarea sau desființarea oricărei formațiuni de studiu,
 
 (5) Prevederile alin. (4) se aplică și formațiunilor de studiu în limba română, atunci când acestea funcționează în zone unde ponderea unei minorități etnice este majoritară. În aceste situații, aprobarea prevăzută la alin. (4) lit. b) se realizează de Ministerul Educației la propunerea DJIP/DMBIP sau a consiliului de administrație al unității de învățământ.
 
-(6) În situații excepționale, formațiunile de antepreșcolari, preșcolari sau de elevi pot funcționa cu cel mult 2 beneficiari sub efectivul minim sau peste efectivul maxim prevăzut la alin. (1), după caz, cu aprobarea DJIP/DMBIP, pe baza unei justificări din partea consiliului de administrație al unității de învățământ, care solicită exceptarea de la prevederile alin. (1). Pentru cazurile în care se solicită depășirea cu peste 2 beneficiari primari a numărului maxim, aprobarea va fi dată de Ministerul Educației, în baza unei metodologii aprobate prin ordin al ministrului.
+(6) În situații excepționale, formațiunile de antepreșcolari, preșcolari sau de elevi pot funcționa cu cel mult 2 beneficiari sub efectivul minim și, respectiv cu cel mult 4 beneficiari peste efectivul maxim prevăzut la alin. (1), după caz, cu aprobarea DJIP/DMBIP, pe baza unei justificări din partea consiliului de administrație al unității de învățământ, care solicită exceptarea de la prevederile alin. (1).
 
 (7) Situațiile prevăzute la alin. (6) se comunică DJIP/DMBIP și autorităților locale, în vederea asigurării finanțării. Clasele/Grupele în funcțiune la data intrării în vigoare a prezentei legi rămân cu același număr de elevi până la finalizarea nivelului de învățământ.
 
@@ -68,6 +78,4 @@ c) organizarea, reorganizarea sau desființarea oricărei formațiuni de studiu,
 
 (10) Pentru a asigura respectarea principiului desegregării școlare și al combaterii oricăror forme de discriminare asumat la nivelul sistemului național de învățământ, la începutul nivelului de învățământ, formațiunile de studiu se vor constitui prin distribuție aleatorie a elevilor, acolo unde există mai multe clase pe an de studiu. Procedura de distribuție aleatorie va fi stabilită prin ordin al ministrului educației.
 
-(11) În unitățile administrativ-teritoriale izolate geografic sau lingvistic ori în unitățile administrativ-teritoriale în care efectivele de elevi corespunzătoare unui anumit nivel de clasă din învățământul primar sau gimnazial sunt mai mici decât efectivele minime prevăzute de lege și nu există posibilitatea asigurării transportului școlar, se organizează clase în regim simultan, în conformitate cu prevederile metodologiei aprobate prin ordin al ministrului educației. Clasa a VIII-a se organizează în clasă separată, indiferent de numărul de elevi.
-
-> Aplicarea alin. (1) lit. f) este amânată până la începutul anului școlar 2026-2027: Ordonanța de urgență a Guvernului nr. 156/2024 (Monitorul Oficial nr. 1.334 din 31 decembrie 2024).
+(11) În unitățile administrativ-teritoriale izolate geografic sau lingvistic ori în unitățile administrativ-teritoriale în care efectivele de elevi corespunzătoare unui anumit nivel de clasă din învățământul primar sau gimnazial sunt mai mici decât efectivele minime prevăzute de lege și nu există posibilitatea asigurării transportului școlar, se organizează clase în regim simultan, în conformitate cu prevederile metodologiei aprobate prin ordin al ministrului educației și cercetării.
