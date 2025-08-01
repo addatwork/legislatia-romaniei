@@ -10,7 +10,7 @@ Pentru livrările de bunuri/prestările de servicii taxabile, respectiv cele car
 
 a) se aplică cota legală de TVA la contravaloarea livrării/prestării, în cazul în care rezultă că părțile au convenit că TVA nu este inclusă în contravaloarea livrării, sau în cazul în care contrapartida nu este stabilită de părți, ci este stabilită prin lege, prin licitație, printr-o hotărâre a instanței, sau alte situații similare, și nu include taxa;
 
-b) contrapartida unei livrări de bunuri/prestări de servicii trebuie considerată ca incluzând deja taxa pe valoarea adăugată, taxa determinându-se prin aplicarea procedeului sutei mărite, respectiv 20 x 100/120 în cazul cotei standard și 19 x 100/119 începând cu data de 1 ianuarie 2017, 9 x 100/109 sau 5 x 100/105 în cazul cotelor reduse, în următoarele situații:
+b) contrapartida unei livrări de bunuri/prestări de servicii trebuie considerată ca incluzând deja taxa pe valoarea adăugată, taxa determinându-se prin aplicarea procedeului sutei mărite, respectiv 21 x 100/121 în cazul cotei standard și 11 x 100/111 în cazul cotei reduse, în următoarele situații:
 
 1. atunci când părțile au convenit că TVA este inclusă în contravaloarea livrării/prestării;
 
