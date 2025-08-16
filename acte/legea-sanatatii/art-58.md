@@ -8,11 +8,13 @@ cale: ["Titlul II", "Capitolul III"]
 
 (1) Finanțarea programelor naționale de sănătate se realizează astfel:
 
-a) de la bugetul Ministerului Sănătății, din bugetul de stat și din venituri proprii, pentru programele naționale de sănătate publică;
+a) de la bugetul de stat, prin bugetul Ministerului Sănătății pentru programele naționale de sănătate publică;
 
 b) de la bugetul Fondului național unic de asigurări sociale de sănătate, pentru programele naționale de sănătate curative;
 
-c) din alte surse, inclusiv din donații și sponsorizări, în condițiile legii.
+c) de la bugetul de stat, prin bugetul Ministerului Sănătății, sub formă de transferuri în bugetul Fondului național unic de asigurări sociale de sănătate pentru programele naționale de sănătate publică implementate potrivit prevederilor art. 48 alin. (2) pct. (viii);
+
+d) din alte surse, inclusiv din donații și sponsorizări, în condițiile legii.
 
 (2) Sumele alocate programelor naționale de sănătate multianuale sunt aprobate prin legea bugetului de stat potrivit prevederilor Legii nr. 500/2002 privind finanțele publice, cu modificările și completările ulterioare.
 
