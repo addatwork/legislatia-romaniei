@@ -8,7 +8,7 @@ cale: ["Titlul III", "Capitolul II", "Secțiunea a 2-a"]
 
 (1) Fondul forestier proprietate publică și privată a statului se administrează prin Romsilva, care funcționează ca regie autonomă de interes național, aflată sub autoritatea statului, prin Autoritate.
 
-(2) În termen de maximum 90 de zile de la data intrării în vigoare a prezentei legi, la propunerea Autorității, Guvernul, prin hotărâre, va adopta Regulamentul de organizare și funcționare al Romsilva, care se publică în Monitorul Oficial al României, Partea I.
+(2) Măsurile de organizare și funcționare, precum și de reorganizare ale Romsilva se aprobă prin hotărâre a Guvernului, la propunerea Autorității.
 
 (3) Romsilva poate să desfășoare, în FFN proprietate publică a statului pe care îl administrează, și alte activități suplimentare administrării.
 
