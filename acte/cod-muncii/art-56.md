@@ -35,3 +35,5 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 (4) Pe baza unei cereri formulate cu 30 de zile înainte de data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare și cu aprobarea angajatorului, salariatul poate fi menținut în aceeași funcție maximum 3 ani peste vârsta standard de pensionare, cu posibilitatea prelungirii anuale a contractului individual de muncă.
 
 > Alin. (1) lit. c) teza a doua, prima ipoteză nu mai produce efecte din 22 martie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 759/2017 (Monitorul Oficial nr. 108 din 5 februarie 2018).
+
+> Alin. (1) lit. c) teza a doua, prima ipoteză este suspendat din 29 septembrie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 202/2025 (Monitorul Oficial nr. 887 din 29 septembrie 2025).
