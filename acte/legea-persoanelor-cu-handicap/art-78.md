@@ -34,8 +34,8 @@ b) să plătească, lunar, către bugetul de stat o sumă reprezentând echivale
 
 (4^2) Fac excepție de la prevederile alin. (3) lit. b) unitățile protejate autorizate înființate în cadrul organizațiilor persoanelor cu handicap, care pot desfășura și activități de vânzări și/sau intermedieri, cu condiția ca minimum 75% din profitul obținut să fie destinat programelor de integrare socioprofesională pentru persoanele cu handicap din organizațiile respective. Aceste unități au obligația prezentării unui raport financiar la fiecare început de an, din care să rezulte cum au fost utilizate fondurile obținute prin activitatea comercială.
 
-(4^3) Activitățile de intermedieri prevăzute la alin. (4^2) se referă numai la produse și/sau servicii oferite de către o altă unitate protejată autorizată potrivit dispozițiilor prezentei legi.
+(4^3) Activitățile de vânzări și/sau intermedieri prevăzute la alin. (4^2) se referă numai la produse și/sau servicii realizate parțial sau integral prin activitatea proprie a persoanelor cu handicap angajate și oferite de către o altă unitate protejată autorizată potrivit dispozițiilor prezentei legi.
 
-(5) Monitorizarea și controlul respectării prevederilor art. 78 alin. (2) și (3) se fac de către organele fiscale din cadrul Agenției Naționale de Administrare Fiscală.
+(5) Controlul respectării prevederilor alin. (2) și (3) se face de către organele fiscale din cadrul Agenției Naționale de Administrare Fiscală.
 
 (6) În scopul stimulării angajării persoanelor cu handicap, în condițiile prevăzute la alin. (2), autoritățile și instituțiile publice, persoanele juridice publice, cu excepția celor prevăzute la alin. (4), au obligația organizării unor concursuri de angajare exclusiv pentru persoanele cu handicap, cu respectarea prevederilor legale în vigoare. Această măsură nu exclude posibilitatea persoanelor cu handicap de a participa la toate celelalte concursuri de angajare organizate de către instituția publică.
