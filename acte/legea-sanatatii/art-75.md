@@ -8,7 +8,7 @@ cale: ["Titlul III", "Capitolul III"]
 
 (1) Un medic de familie poate fi titularul unui singur cabinet.
 
-(2) Cabinetele de medicină de familie pot deschide cel mult două puncte secundare de lucru dacă solicitantul asigură un program fracționat de minimum 10 ore pe săptămână în norma lui de bază sau peste norma lui de bază. Punctele de lucru pot obține, la cerere, statutul de utilitate publică.
+(2) Cabinetele de medicină de familie pot deschide cel mult două puncte secundare de lucru dacă solicitantul asigură un program fracționat de minimum 5 ore pe săptămână în norma lui de bază sau peste norma lui de bază. Punctele de lucru pot obține, la cerere, statutul de utilitate publică.
 
 (3) Punctele de lucru pot fi deschise în mediul rural în aceeași unitate administrativ-teritorială sau în alte unități unde există deficit de medici stabilit de către o comisie organizată la nivelul direcțiilor de sănătate publică județene sau a municipiului București, alcătuită din:
 
@@ -26,4 +26,4 @@ cale: ["Titlul III", "Capitolul III"]
 
 (7) Prevederile alin. (5) și (6) se aplică și punctelor de lucru deja înființate.
 
-(8) Prevederile alin. (2)-(7) sunt aplicabile și unităților medico-sanitare cu personalitate juridică, care desfășoară activitate în conformitate cu art. 15 din Ordonanța Guvernului nr. 124/1998 privind organizarea și funcționarea cabinetelor medicale, republicată, cu modificările și completările ulterioare, înființate potrivit Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, în care își desfășoară activitatea, într-o formă legală, un singur medic.
+(8) Prevederile alin. (2)-(7) sunt aplicabile și cabinetelor medicale cu personalitate juridică, care desfășoară activitate în conformitate cu art. 1 alin. (5) din Ordonanța Guvernului nr. 124/1998 privind organizarea și funcționarea cabinetelor medicale, republicată, cu modificările și completările ulterioare, în care își desfășoară activitatea, într-o formă legală, un singur medic.
