@@ -36,4 +36,4 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 
 > Alin. (1) lit. c) teza a doua, prima ipoteză nu mai produce efecte din 22 martie 2018: declarat neconstituțional prin Decizia Curții Constituționale nr. 759/2017 (Monitorul Oficial nr. 108 din 5 februarie 2018).
 
-> Alin. (1) lit. c) teza a doua, prima ipoteză este suspendat din 29 septembrie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 202/2025 (Monitorul Oficial nr. 887 din 29 septembrie 2025).
+> Alin. (1) lit. c) teza a doua, prima ipoteză nu mai produce efecte din 13 noiembrie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 202/2025 (Monitorul Oficial nr. 887 din 29 septembrie 2025).
