@@ -10,7 +10,13 @@ cale: ["Titlul III", "Capitolul II", "Secțiunea a 2-a"]
 
 (2) Măsurile de organizare și funcționare, precum și de reorganizare ale Romsilva se aprobă prin hotărâre a Guvernului, la propunerea Autorității.
 
+(2^1) Metodologia pentru înființarea, organizarea și funcționarea subunităților din cadrul unităților fără personalitate juridică din Romsilva se aprobă prin ordin al conducătorului Autorității, la propunerea consiliului de administrație.
+
 (3) Romsilva poate să desfășoare, în FFN proprietate publică a statului pe care îl administrează, și alte activități suplimentare administrării.
+
+(3^1) Hotărârea prevăzută la alin. (2) reglementează activitățile economice suplimentare celor de administrare a fondului forestier desfășurate de Romsilva, inclusiv pe cele care se desfășoară în condiții de eficiență economică.
+
+(3^2) În sensul prevederilor alin. (3^1), prin eficiență economică se înțelege faptul că raportul dintre veniturile obținute și cheltuielile efectuate într-un an este cel puțin egal cu 1.
 
 (4) Romsilva are dreptul de a utiliza terenuri din FFN proprietate publică a statului pe care le administrează și pentru înființarea de crescătorii de vânat și de complexuri de vânătoare, precum și pentru realizarea de obiective necesare asigurării managementului ariilor naturale protejate pe care le administrează.
 
@@ -45,3 +51,5 @@ c) instituții de învățământ de stat cu profil silvic, prin bazele experime
 (7) Pentru terenurile izolate din FFN proprietate publică a statului, paza și serviciile minimale pot fi asigurate și de către ocoalele silvice de regim, pe bază de contract cu Romsilva.
 
 (8) Atribuțiile Romsilva privind administrarea fondului forestier proprietate publică a statului nu pot fi exercitate astfel încât să afecteze prerogativele conferite ministerelor sau organelor de specialitate ale administrației publice centrale din subordinea Guvernului sau a ministerelor prin dreptul de administrare, ca drept real corespunzător proprietății publice a statului, potrivit Legii nr. 287/2009, republicată, cu modificările și completările ulterioare, și Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
+
+(9) Parcul auto și de utilaje al Romsilva se gestionează prin intermediul unei aplicații informatice de management al flotei auto care include obligatoriu monitorizare GPS și sonde litrometrice.
