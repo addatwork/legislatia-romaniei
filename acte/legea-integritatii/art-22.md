@@ -6,7 +6,7 @@ cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 
 # Articolul 22
 
-(1) Persoana care face obiectul evaluării poate contesta raportul de evaluare a conflictului de interese sau a incompatibilității în termen de 15 zile de la primirea acestuia, la instanța de contencios administrativ.
+(1) Persoana care face obiectul evaluării poate contesta raportul de evaluare a conflictului de interese, a incompatibilității ori a încălcării restricțiilor pre- și postangajare în termen de 15 zile de la primirea acestuia, la instanța de contencios administrativ competentă.
 
 (2) Dacă raportul de evaluare a conflictului de interese nu a fost contestat în termenul prevăzut la alin. (1) la instanța de contencios administrativ, Agenția sesizează, în termen de 6 luni, organele competente pentru declanșarea procedurii disciplinare, precum și, dacă este cazul, instanța de contencios administrativ, în vederea anulării actelor emise, adoptate sau întocmite cu încălcarea prevederilor legale privind conflictul de interese.
 

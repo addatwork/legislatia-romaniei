@@ -16,8 +16,10 @@ a) partea descriptivă a situației de fapt;
 
 b) punctul de vedere al persoanei supuse evaluării, dacă acesta a fost exprimat;
 
-c) evaluarea elementelor de conflict de interese sau de incompatibilitate;
+c) evaluarea elementelor de conflict de interese, de incompatibilitate sau referitoare la încălcarea restricțiilor pre- sau postangajare;
 
-d) concluzii.
+d) concluzii;
+
+e) sancțiunea.
 
 (4) Raportul de evaluare se comunică în termen de 5 zile de la finalizare persoanei care a făcut obiectul activității de evaluare și, după caz, organelor de urmărire penală și celor disciplinare.

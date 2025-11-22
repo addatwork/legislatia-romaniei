@@ -1,17 +1,17 @@
 {
   "cod": "legea-integritatii",
   "titlu": "Legea integrității (Legea nr. 176/2010)",
-  "in_vigoare_din": "2025-07-27",
+  "in_vigoare_din": "2025-11-22",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 621 din 2 septembrie 2010",
   "act_modificator": {
-    "titlu": "Decizia Curții Constituționale nr. 297/2025",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 543 din 12 iunie 2025",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/298986"
+    "titlu": "Legea nr. 189/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.065 din 19 noiembrie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/304576"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/285028",
-  "articole": 40,
-  "anexe": 2,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/303284",
+  "articole": 49,
+  "anexe": 4,
   "cuprins": [
     {
       "nivel": 0,
@@ -32,6 +32,11 @@
       "nivel": 2,
       "eticheta": "Capitolul II",
       "denumire": "Implementarea prevederilor legale privind declarațiile de avere și declarațiile de interese"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Capitolul III",
+      "denumire": "Restricții pre- și postangajare în instituțiile și autoritățile publice"
     },
     {
       "nivel": 1,

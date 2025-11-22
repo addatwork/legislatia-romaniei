@@ -6,7 +6,7 @@ cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 3-a"]
 
 # Articolul 20
 
-(1) Dacă, în urma evaluării declarației de interese, precum și a altor date și informații, inspectorul de integritate identifică elemente în sensul existenței unui conflict de interese sau a unei incompatibilități, informează despre aceasta persoana în cauză și are obligația de a o invita pentru a prezenta un punct de vedere.
+(1) Dacă, în urma evaluării declarației de interese, a declarațiilor privind restricțiile pre- și postangajare, precum și a altor date și informații, inspectorul de integritate identifică elemente în sensul existenței unui conflict de interese sau a unei incompatibilități sau al nerespectării restricțiilor pre- sau postangajare, informează despre aceasta persoana în cauză și are obligația de a o invita pentru a prezenta un punct de vedere.
 
 (2) Persoana informată potrivit prevederilor alin. (1) este invitată să prezinte inspectorului de integritate date sau informații pe care le consideră necesare, personal ori prin transmiterea unui punct de vedere scris.
 
