@@ -30,7 +30,7 @@ c) exercită un mandat de reprezentare, pe baza desemnării de către o autorita
 
 (2^3) Nu se află în situație de incompatibilitate, în sensul prevederilor alin. (2), funcționarul public al cărui raport de serviciu este suspendat în condițiile prevăzute la art. 514 alin. (1) lit. k) din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
 
-(3) Funcționarii publici care, în exercitarea funcției publice, au desfășurat activități de monitorizare și control cu privire la societăți comerciale sau alte unități cu scop lucrativ de natura celor prevăzute la alin. (2) lit. c) nu pot să-și desfășoare activitatea și nu pot acorda consultanța de specialitate la aceste societăți timp de 3 ani după ieșirea din corpul funcționarilor publici.
+(3) Abrogat.
 
 (4) Funcționarii publici nu pot fi mandatari ai unor persoane în ceea ce privește efectuarea unor acte în legătura cu funcția publică pe care o exercită.
 
