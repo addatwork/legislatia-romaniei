@@ -110,6 +110,8 @@ C. Alte definiții
 
 9. Bunuri înseamnă orice bun corporal.
 
+10. «Serviciu de Identificare» înseamnă un proces electronic pus gratuit de către un stat membru sau de către Uniunea Europeană la dispoziția unui Operator de platformă care are obligația de raportare, în scopul stabilirii identității și a rezidenței fiscale a unui Vânzător.
+
 Secțiunea II Procedura de diligență fiscală
 
 În scopul identificării Vânzătorilor Raportabili se aplică procedura descrisă în continuare.
@@ -148,7 +150,7 @@ e) numărul de înregistrare în Registrul Comerțului;
 
 f) existența oricărui sediu permanent prin care se realizează Activități Relevante în România sau în oricare alt stat membru, dacă informația este disponibilă, indicând fiecare stat membru în care este situat un astfel de sediu permanent.
 
-3. Prin excepție de la pct. 1 și 2, Operatorul de platformă care are obligația de raportare nu este obligat să colecteze informațiile prevăzute la pct. 1 lit. b)-e) și pct. 2 lit. b)-f) în cazul în care se bazează pe confirmarea directă a identității și a rezidenței Vânzătorului prin intermediul unui serviciu de identificare pus la dispoziție de un stat membru sau de Uniunea Europeană pentru a stabili identitatea și rezidența fiscală a Vânzătorului.
+3. Abrogat.
 
 4. Prin excepție de la pct. 1 lit. c) și pct. 2 lit. c) și e), Operatorul de platformă care are obligația de raportare nu este obligat să colecteze NIF-ul sau, după caz, numărul de înregistrare în Registrul Comerțului în niciuna dintre situațiile următoare:
 
@@ -265,6 +267,8 @@ f) Contraprestația totală plătită sau creditată în fiecare trimestru al Pe
 g) orice onorarii, comisioane sau taxe reținute sau percepute de Operatorul de platformă care are obligația de raportare în fiecare trimestru al Perioadei de Raportare;
 
 h) dacă este disponibil, numărul de zile pentru care a fost închiriat fiecare Bun Imobil Listat în timpul Perioadei de Raportare și tipul fiecărui Bun Imobil Listat.
+
+4. Fără a aduce atingere pct. 2 lit. a) și pct. 3 lit. a) din prezenta secțiune, Operatorul de platformă care are obligația de raportare nu este obligat să raporteze informațiile care trebuie colectate în temeiul subsecțiunii B secțiunea II în cazul în care raportează către o autoritate competentă care folosește un Serviciu de Identificare și se bazează pe confirmarea directă a identității și a rezidenței Vânzătorului prin intermediul unui Serviciu de Identificare pus la dispoziție de un stat membru sau de Uniunea Europeană pentru a stabili identitatea și toate rezidențele fiscale ale Vânzătorului. În cazul în care Operatorul de platformă care are obligația de raportare s-a bazat pe un Serviciu de Identificare pentru a stabili identitatea și toate rezidențele fiscale ale unui Vânzător Raportabil, acesta trebuie să raporteze numele, identificatorul (identificatorii) Serviciului de Identificare și statul membru (statele membre) emitent(e).
 
 Secțiunea IV Punerea în aplicare efectivă
 
