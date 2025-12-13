@@ -1,0 +1,9 @@
+---
+articol: 41
+titlu: "Legislația aplicabilă"
+cale: ["Capitolul XI"]
+---
+
+# Articolul 41 - Legislația aplicabilă
+
+Prezenta lege se completează cu dispozițiile Legii nr. 287/2009 privind Codul civil, republicată, cu modificările ulterioare, cu cele ale Ordonanței de urgență a Guvernului nr. 195/2002, republicată, cu modificările și completările ulterioare, și cu cele ale Ordonanței de urgență a Guvernului nr. 189/2005, aprobată cu modificări prin Legea nr. 432/2006.

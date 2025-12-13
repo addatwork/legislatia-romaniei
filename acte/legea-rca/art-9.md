@@ -1,0 +1,13 @@
+---
+articol: 9
+titlu: "Asigurarea RCA multiplă"
+cale: ["Capitolul III"]
+---
+
+# Articolul 9 - Asigurarea RCA multiplă
+
+(1) În cazul în care, pentru același vehicul, la data producerii accidentului, existau mai multe contracte RCA valabile, despăgubirea se suportă în părți egale de către toți asigurătorii RCA.
+
+(2) Despăgubirea se plătește integral de către asigurătorul RCA la care s-a adresat persoana prejudiciată, urmând ca ulterior asigurătorul RCA în cauză să se îndrepte împotriva celorlalți asigurători RCA pentru recuperarea părții de despăgubire, plătită în numele acestora.
+
+(3) Abrogat.

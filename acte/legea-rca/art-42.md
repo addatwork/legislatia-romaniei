@@ -1,0 +1,9 @@
+---
+articol: 42
+titlu: "Notificarea tarifelor"
+cale: ["Capitolul XI"]
+---
+
+# Articolul 42 - Notificarea tarifelor
+
+A.S.F. poate solicita asigurătorilor să notifice în prealabil majorarea tarifelor sau să supună aprobării sale prealabile majorarea acestora numai în cazul introducerii unui sistem național general de control al prețurilor, conform reglementărilor europene.

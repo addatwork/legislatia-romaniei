@@ -1,0 +1,17 @@
+---
+articol: 19
+titlu: ""
+cale: ["Capitolul VI"]
+---
+
+# Articolul 19
+
+(1) Un asigurat cu risc ridicat, în condițiile în care se încadrează în clasele de risc, potrivit art. 2 pct. 5, se poate adresa BAAR pentru alocarea unui asigurător în vederea încheierii contractului RCA.
+
+(2) Factorul „N” prevăzut la art. 2 pct. 5 este stabilit de către BAAR, cu avizul Autorității de Supraveghere Financiară, și este calculat pentru un vehicul cu aceleași caracteristici tehnice cu cele ale vehiculului pentru care se solicită asigurarea, precum și pentru aceeași clasă de bonus-malus a asiguratului/ utilizatorului.
+
+(3) BAAR, în baza politicilor și procedurilor proprii, alocă un asigurător RCA în vederea încheierii contractului RCA.
+
+(4) Condițiile în care sunt încheiate asigurările RCA pentru asigurații cu risc ridicat se regăsesc în procedurile interne ale BAAR; condițiile se publică pe site-ul BAAR și se actualizează ori de câte ori se modifică.
+
+(5) BAAR se asigură de existența valabilității polițelor de asigurare aferente clienților cu risc ridicat în baza de date cu asigurările obligatorii de răspundere civilă auto încheiate pe teritoriul României.

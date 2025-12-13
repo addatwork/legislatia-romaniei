@@ -1,0 +1,9 @@
+---
+articol: 46
+titlu: "Intrarea în vigoare a legii"
+cale: ["Capitolul XI"]
+---
+
+# Articolul 46 - Intrarea în vigoare a legii
+
+Prezenta lege intră în vigoare la 30 de zile de la data publicării în Monitorul Oficial al României, Partea I.

@@ -1,0 +1,9 @@
+---
+articol: 3
+titlu: "Obligativitatea încheierii contractului RCA"
+cale: ["Capitolul I"]
+---
+
+# Articolul 3 - Obligativitatea încheierii contractului RCA
+
+Proprietarul sau utilizatorul unui vehicul care staționează în mod obișnuit în România încheie și menține în valabilitate o asigurare RCA pentru a acoperi riscurile care decurg din utilizarea acestuia în limitele teritoriale de aplicare prevăzute la art. 2 pct. 18.

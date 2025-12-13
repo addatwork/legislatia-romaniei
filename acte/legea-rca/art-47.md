@@ -1,0 +1,9 @@
+---
+articol: 47
+titlu: "Înființarea/Preluarea unei companii de asigurări"
+cale: ["Capitolul XI"]
+---
+
+# Articolul 47 - Înființarea/Preluarea unei companii de asigurări
+
+Ministerul Finanțelor Publice, în termen de 12 luni de la intrarea în vigoare a prezentei legi, poate elabora actul normativ pentru înființarea/preluarea unei companii de asigurări, cu capital de stat, în domeniul asigurărilor RCA și altor tipuri de asigurări.

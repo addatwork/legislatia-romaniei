@@ -1,0 +1,11 @@
+---
+articol: 38
+titlu: "Infracțiuni"
+cale: ["Capitolul X"]
+---
+
+# Articolul 38 - Infracțiuni
+
+(1) Emiterea și comercializarea polițelor de asigurare RCA false sau falsificate constituie infracțiune, care se pedepsește conform Legii nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare.
+
+(2) Utilizarea în reparația vehiculelor avariate a pieselor sau ansamblelor contrafăcute și/sau falsificate de către unitățile reparatoare auto.

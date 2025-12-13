@@ -1,0 +1,9 @@
+---
+articol: 27
+titlu: "Condiții speciale de verificare a vehiculelor înmatriculate/înregistrate pe teritoriul României"
+cale: ["Capitolul VII"]
+---
+
+# Articolul 27 - Condiții speciale de verificare a vehiculelor înmatriculate/înregistrate pe teritoriul României
+
+La înmatricularea/înregistrarea în circulație, la efectuarea de modificări în certificatul de înmatriculare/înregistrare sau în cartea de identitate a unui vehicul și la efectuarea verificărilor tehnice periodice este obligatorie prezentarea dovezii existenței contractului RCA, în condițiile prezentei legi.

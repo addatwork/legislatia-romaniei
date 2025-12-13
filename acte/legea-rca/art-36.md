@@ -1,0 +1,21 @@
+---
+articol: 36
+titlu: ""
+cale: ["Capitolul IX"]
+---
+
+# Articolul 36
+
+(1) BAAR elaborează politici și proceduri pentru gestionarea asigurărilor RCA aplicabile asiguratului cu risc ridicat, care cuprind cel puțin următoarele:
+
+a) elaborarea de atribuții privind gestionarea asigurărilor RCA aplicabile asiguratului cu risc ridicat către structurile proprii;
+
+b) modalitatea de alocare și ofertare în vederea încheierii contractului RCA pentru asiguratul cu risc ridicat;
+
+c) modul de determinare și publicare a factorului „N” prevăzut la art. 2 pct. 5 și art. 19 alin. (2);
+
+d) reguli de conduită aplicabile membrilor, inclusiv cu privire la încheierea asigurării RCA pentru asigurații cu risc ridicat;
+
+e) aspectele referitoare la încheierea contractului de asigurare RCA de către asigurătorul alocat.
+
+(2) Politicile și procedurile prevăzute la alin. (1) sunt aprobate de către adunarea generală a BAAR și supuse avizului A.S.F.; politicile și procedurile proprii sunt aplicate de către BAAR și membrii acestuia.
