@@ -1,22 +1,15 @@
 {
   "cod": "cod-procedura-civila",
   "titlu": "Codul de procedură civilă (Legea nr. 134/2010)",
-  "in_vigoare_din": "2025-05-15",
+  "in_vigoare_din": "2025-12-14",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 247 din 10 aprilie 2015",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 139/2024",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 448 din 15 mai 2024",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/282713"
-    },
-    {
-      "titlu": "Legea nr. 57/2025",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 433 din 12 mai 2025",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/297925"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/297185",
+  "act_modificator": {
+    "titlu": "Legea nr. 216/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1151 din 11 decembrie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/305141"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/167140",
   "articole": 1143,
   "cuprins": [
     {
