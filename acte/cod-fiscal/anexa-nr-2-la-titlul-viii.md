@@ -15,3 +15,4 @@ cale: ["Titlul VIII"]
 | 4 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este cuprins între 5 g-8 g/100 ml | hl | 40 | 44 | 48,4 |
 | 5 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este peste 8 g/100 ml | hl | 60 | 66 | 72,6 |
 | 6 | Produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală | kg | 115 | 120,5 | 126 |
+| 7 | Tutunuri pentru mestecat și tutunuri pentru uz nazal | kg | - | 1.172,45 | 1.198,28 |
