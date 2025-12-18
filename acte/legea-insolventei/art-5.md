@@ -216,6 +216,20 @@ d) compensarea, până la obținerea unei sume nete (off-set), a oricăror valor
 
 42^1. perioada suspectă reprezintă oricare dintre intervalele prevăzute de prezenta lege, anterioare deschiderii unei proceduri de insolvență, în care sunt încheiate acte sau operațiuni frauduloase ale debitorului în dauna drepturilor creditorilor, supuse verificării potrivit prevederilor prezentei legi;
 
+42^2. persoana strâns legată de debitor este considerată persoana care, într-o perioadă de 2 ani înaintea deschiderii unei proceduri prevăzute de prezenta lege, a avut cel puțin una dintre următoarele calități:
+
+a) persoană afiliată în sensul art. 7 pct. 26 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare;
+
+b) membru al organelor de administrare, de conducere sau de supraveghere ale debitorului;
+
+c) persoană juridică în care directorii, administratorii sau asociații/acționarii debitorului sunt membri în organele de administrare, conducere sau supraveghere;
+
+d) persoane care au acces la informații fără caracter public cu privire la întreprinderea debitorului și care au posibilitatea de a controla operațiunile acestuia, inclusiv în cazul în care sunt într-un raport de muncă cu debitorul, sau care au posibilitatea de a obține beneficii de pe urma situației financiare a debitorului, în calitate de consilieri externi, contabili sau auditori;
+
+e) soțul/soția sau rudele până la gradul al III-lea inclusiv cu persoanele prevăzute la lit. a) și b);
+
+f) beneficiarul real al debitorului, în sensul art. 4 din Legea nr. 129/2019 pentru prevenirea și combaterea spălării banilor și finanțării terorismului, precum și pentru modificarea și completarea unor acte normative, cu modificările și completările ulterioare.
+
 43. piața reglementată este sistemul de tranzacționare prevăzut de art. 125 din Legea nr. 297/2004 privind piața de capital, cu modificările și completările ulterioare;
 
 43^1. procedura acordului de restructurare reprezintă procedura de prevenire a insolvenței prin care debitorul supune confirmării judecătorului-sindic un acord de restructurare negociat în prealabil cu creditorii ale căror creanțe sunt afectate și aprobat în condițiile prezentei legi, în baza căruia își redresează activitatea și își achită total sau parțial creanțele afectate în perioada stabilită prin acordul de restructurare;
@@ -306,7 +320,7 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 
 68. tabelul definitiv consolidat de creanțe cuprinde totalitatea creanțelor care figurează ca admise în tabelul definitiv de creanțe și cele din tabelul suplimentar necontestate, precum și cele rezultate în urma soluționării contestațiilor la tabelul suplimentar. În situația în care s-a dispus intrarea în faliment după confirmarea unui plan de reorganizare, tabelul definitiv consolidat va cuprinde: totalitatea creanțelor ce figurează ca admise în tabelul definitiv de creanțe, cele din tabelul suplimentar necontestate, cele rezultate în urma soluționării contestațiilor la tabelul suplimentar, din care se vor deduce sumele achitate pe parcursul derulării planului de reorganizare;
 
-69. tabelul preliminar de creanțe cuprinde toate creanțele scadente sau nescadente, sub condiție sau în litigiu, născute înainte de data deschiderii procedurii, acceptate de către administratorul judiciar în urma verificării acestora. În tabel vor fi menționate atât suma solicitată de către creditor, cât și suma acceptată și rangul de prioritate, iar în situația creditorului aflat în procedura insolvenței se va arăta și administratorul judiciar/lichidatorul judiciar desemnat. În cazul procedurii simplificate, în acest tabel se vor înregistra și creanțele născute după deschiderea procedurii și până la momentul intrării în faliment;
+69. tabelul preliminar de creanțe cuprinde toate creanțele scadente sau nescadente, sub condiție sau în litigiu, născute înainte de data deschiderii procedurii, acceptate de către administratorul judiciar în urma verificării acestora. În tabel vor fi menționate: suma solicitată de către creditor, suma acceptată, rangul de prioritate, iar în situația creditorului aflat în procedura insolvenței se va arăta și administratorul judiciar/lichidatorul judiciar desemnat. În cazul procedurii simplificate, în acest tabel se vor înregistra și creanțele născute după deschiderea procedurii și până la momentul intrării în faliment. Pentru creanțele creditorilor care fac parte din categoria persoanelor strâns legate de debitor, în tabelul preliminar de creanțe se vor menționa suplimentar înscrisurile care constată creanța și datele înscrise în registrele de publicitate.
 
 70. tabelul suplimentar cuprinde toate creanțele născute după data deschiderii procedurii generale și până la data începerii procedurii falimentului, acceptate de către lichidatorul judiciar în urma verificării acestora. În tabel vor fi menționate atât suma solicitată de către creditor, cât și suma acceptată și rangul de preferință;
 

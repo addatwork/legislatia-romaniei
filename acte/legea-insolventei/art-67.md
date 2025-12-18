@@ -12,7 +12,7 @@ a) ultima situație financiară anuală, certificată de către administrator ș
 
 b) lista completă a tuturor bunurilor debitorului, incluzând toate conturile și băncile prin care debitorul își rulează fondurile; pentru bunurile grevate se vor menționa datele din registrele de publicitate;
 
-c) lista numelor și a adreselor creditorilor, oricum ar fi creanțele acestora: certe sau sub condiție, lichide ori nelichide, scadente sau nescadente, necontestate ori contestate, arătându-se suma, cauza și drepturile de preferință;
+c) lista numelor și a adreselor creditorilor, oricum ar fi creanțele acestora: certe sau sub condiție, lichide ori nelichide, scadente sau nescadente, necontestate ori contestate, arătându-se suma, cauza și drepturile de preferință, precizând, dacă este cazul, și care dintre creditori intră în categoria persoanelor strâns legate de debitor.
 
 d) lista cuprinzând plățile și transferurile patrimoniale efectuate de debitor în cele 6 luni anterioare înregistrării cererii introductive;
 

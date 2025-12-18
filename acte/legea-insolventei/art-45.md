@@ -20,6 +20,8 @@ e) confirmarea, prin încheiere, a administratorului judiciar sau a lichidatorul
 
 f) înlocuirea, pentru motive temeinice, prin încheiere, a administratorului judiciar sau a lichidatorului judiciar, potrivit prevederilor art. 57 alin. (4);
 
+f^1) desemnarea primului comitet al creditorilor și confirmarea, prin încheiere, a comitetului creditorilor desemnat de adunarea creditorilor;
+
 g) judecarea cererilor de a i se ridica debitorului dreptul de ași mai conduce activitatea;
 
 h) judecarea cererilor de atragere a răspunderii membrilor organelor de conducere care au contribuit la ajungerea debitorului în insolvență, potrivit art. 169, sau sesizarea organelor de urmărire penală atunci când există date cu privire la săvârșirea unei infracțiuni;

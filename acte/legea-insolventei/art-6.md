@@ -18,4 +18,6 @@ c) indicatorii financiari aplicabili respectivului debitor, care pot justifica e
 
 d) motivul pentru care dificultatea nu poate fi considerată reversibilă în mod natural prin continuarea activității planificate a debitorului fără luarea unor măsuri adecvate de redresare.
 
-(3) Raportul va fi anexat acordului de restructurare, iar în cazul procedurii concordatului, cererii debitorului privind deschiderea procedurii.
+e) analiza situației economice a debitorului din care să reiasă elemente care să probeze că debitorul nu este în stare de insolvență, cu indicarea documentelor pe care această analiză este bazată.
+
+(3) Raportul și documentele prevăzute la alin. (2) lit. e) vor fi anexate acordului de restructurare, iar în cazul procedurii concordatului, cererii debitorului privind deschiderea procedurii.

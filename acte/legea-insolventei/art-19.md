@@ -8,7 +8,11 @@ cale: ["Titlul I", "Capitolul III", "Secțiunea 1"]
 
 Principalele atribuții ale administratorului concordatar sunt următoarele:
 
-a) întocmește raportul privind starea de dificultate a debitorului, lista creanțelor și lista creanțelor în litigiu;
+a) întocmește raportul privind starea de dificultate a debitorului;
+
+a^1) justifică, pe baza elementelor incluse în raport, că debitorul nu se află în stare de insolvență;
+
+a^2) analizează înscrisurile din care constată creanțele împotriva averii debitorului și întocmește lista creanțelor cu identificarea creditorilor, grupate pe categorii de creanțe și împărțite în: creanțe a căror realizare va fi afectată de planul de restructurare, cu indicarea gradului de îndestulare a acestora; creanțe neafectate, împreună cu o descriere a motivelor pentru care debitorul propune ca acestea să nu fie afectate de planul de restructurare; creanțele în litigiu și tratamentul acestora;
 
 b) elaborează sau, după caz, asistă debitorul în elaborarea planului de restructurare;
 

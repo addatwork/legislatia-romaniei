@@ -18,7 +18,7 @@ c) analiza situației economice a debitorului, a situației salariaților, precu
 
 d) lista creanțelor, cu identificarea creditorilor, grupate pe categorii de creanțe și împărțite în:
 
-- creanțe a căror realizare va fi afectată de planul de restructurare, cu indicarea gradului de îndestulare a acestora;
+- creanțe a căror realizare va fi afectată de planul de restructurare, cu indicarea gradului de îndestulare a acestora; o creanță afectată a unui creditor cu mai mulți debitori solidari aflați în procedură de concordat va fi înscrisă în lista creanțelor cu valoarea nominală a creanței deținute, cu indicarea gradului de îndestulare, creditorul având obligația ca, în cazul în care a primit o plată parțială de la un codebitor sau de la un fidejusor, să raporteze orice sumă încasată, în termen de 3 zile de la momentul încasării, lista creanțelor fiind actualizată în mod corespunzător sau, după caz, creanța va fi înscrisă în lista creanțelor numai pentru partea pe care nu a încasat-o încă;
 
 - creanțe neafectate, împreună cu o descriere a motivelor pentru care debitorul propune ca acestea să nu fie afectate de planul de restructurare;
 

@@ -22,6 +22,8 @@ c) neîndeplinirii obligației de modificare a planului de restructurare dispus�
 
 d) în cazul în care planul de restructurare nu este votat de creditori în termenul de negociere, nu este omologat de judecătorul-sindic sau în cazul în care debitorul consideră că negocierile nu pot conduce la aprobarea unui plan de restructurare.
 
+e) din oficiu sau la cererea oricărei părți interesate, în situația în care planul de restructurare nu a fost depus în termenul prevăzut de art. 24 alin. (1) și nu a fost formulată o cerere de prelungire a perioadei negocierilor, conform art. 26 alin. (5), sau aceasta nu a fost aprobată de judecătorul-sindic.
+
 (2) Ca urmare a eșuării planului de restructurare potrivit alin. (1) lit. b):
 
 a) eventualele creanțe reduse renasc la data pronunțării hotărârii de închidere a procedurii, diminuate ca urmare a plăților efectuate pe durata procedurii concordatului preventiv;

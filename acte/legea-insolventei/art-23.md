@@ -10,7 +10,7 @@ cale: ["Titlul I", "Capitolul III", "Secțiunea 1"]
 
 (2) Cererea va cuprinde:
 
-a) raportul administratorului concordatar, care analizează starea de dificultate;
+a) raportul administratorului concordatar prin care se analizează starea de dificultate și se justifică faptul că debitorul nu se află în stare de insolvență, însoțit de documentele care au stat la baza analizei administratorului;
 
 b) indicarea administratorului concordatar contractat, documentele care îi atestă acestuia calitatea de practician în insolvență activ și asigurarea profesională valabilă;
 
@@ -26,4 +26,6 @@ c) declarația debitorului potrivit căreia acesta nu se află în una dintre si
 
 (4) În cazul în care creditorul are acordul debitorului, dar lipsesc celelalte documente care trebuie să însoțească cererea, judecătorul-sindic poate acorda un termen pentru depunerea acestora.
 
-(5) Judecătorul-sindic, prin încheiere executorie, constatând îndeplinite condițiile prevăzute de art. 16, deschide procedura de concordat preventiv și numește administratorul concordatar contractat de către debitor. Încheierea se comunică, în vederea efectuării mențiunii, și către registrul în care debitorul este înregistrat.
+(5) Judecătorul-sindic, prin încheiere executorie, pronunțată în procedură necontencioasă, constatând îndeplinite condițiile prevăzute de art. 16, deschide procedura de concordat preventiv și numește administratorul concordatar contractat de către debitor sau, dacă aceste condiții nu sunt îndeplinite, respinge cererea de deschidere a procedurii. Încheierea se comunică, în vederea efectuării mențiunii, și către registrul în care debitorul este înregistrat.
+
+(6) Încheierea este supusă numai apelului, în termen de 7 zile care curge de la data comunicării pentru debitor și de la data efectuării mențiunii privind deschiderea procedurii de concordat în registrul în care debitorul este înregistrat, pentru orice altă persoană interesată. Apelul se judecă în camera de consiliu, de urgență și cu precădere.

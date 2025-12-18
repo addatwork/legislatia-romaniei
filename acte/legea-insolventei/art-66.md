@@ -6,7 +6,9 @@ cale: ["Titlul II", "Capitolul I", "Secțiunea a 3-a", "§1"]
 
 # Articolul 66
 
-(1) Debitorul aflat în stare de insolvență este obligat să adreseze tribunalului o cerere pentru a fi supus dispozițiilor prezentei legi, în termen de maximum 30 de zile de la apariția stării de insolvență. La cererea adresată tribunalului va fi atașată dovada notificării organului fiscal competent cu privire la intenția de deschidere a procedurii insolvenței.
+(1) Debitorul aflat în stare de insolvență este obligat să adreseze tribunalului o cerere pentru a fi supus dispozițiilor prezentei legi, în termen de maximum 45 de zile de la apariția stării de insolvență. La cererea adresată tribunalului va fi atașată dovada notificării organului fiscal competent cu privire la intenția de deschidere a procedurii insolvenței.
+
+(1^1) Notificarea organului fiscal competent se realizează cu 15 zile înainte de depunerea cererii de deschidere a procedurii insolvenței.
 
 (2) Dacă la data expirării termenului prevăzut la alin. (1) debitorul este angrenat, cu bună-credință, în negocieri extrajudiciare pentru restructurarea datoriilor sale, acesta are obligația de a adresa tribunalului o cerere pentru a fi supus dispozițiilor prezentei legi, în termen de 5 zile de la eșuarea negocierilor.
 
