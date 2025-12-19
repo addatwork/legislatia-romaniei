@@ -1,0 +1,33 @@
+---
+articol: 67
+titlu: "Definirea surselor regenerabile de energie"
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 67 - Definirea surselor regenerabile de energie
+
+În condițiile prezentului titlu, se definesc ca surse regenerabile de energie:
+
+a) energia eoliană;
+
+b) energia solară;
+
+c) energia valurilor și a mareelor;
+
+d) energia geotermală;
+
+e) energia hidroelectrică;
+
+f) energia conținută în fracțiunea biodegradabilă a produselor, deșeurilor și reziduurilor din agricultură (inclusiv substanțe vegetale și reziduuri de origine animală), silvicultură și industrii conexe, precum și fracțiunea biodegradabilă a deșeurilor industriale și comunale, orășenești și municipale, denumită biomasă;
+
+g) energia conținută în gazul de fermentare a deșeurilor, denumit și gaz de depozit;
+
+h) energia conținută în gazul de fermentare a nămolurilor din instalațiile de epurare a apelor uzate;
+
+i) energia conținută în produse secundare gazoase, obținute prin fermentare din materii reziduale organice, formând categoria de combustibil gazos, denumită biogaz;
+
+j) abrogată;
+
+k) energia termică prezentă în mod natural și energia acumulată în mediu în zone determinate, care poate fi stocată în aerul înconjurător, cu excepția aerului evacuat, sau în apele de suprafață ori reziduale, denumită energie ambientală;
+
+l) abrogată.

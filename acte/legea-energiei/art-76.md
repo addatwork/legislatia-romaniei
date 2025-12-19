@@ -1,0 +1,13 @@
+---
+articol: 76
+titlu: "Metodologiile de reglementare a prețurilor și tarifelor"
+cale: ["Titlul I", "Capitolul VI"]
+---
+
+# Articolul 76 - Metodologiile de reglementare a prețurilor și tarifelor
+
+(1) Prețurile și tarifele reglementate pentru activitățile de transport și distribuție a energiei electrice și pentru energia termică produsă în centrale de cogenerare se stabilesc pe baza metodologiilor aprobate și publicate de ANRE. În calculul acestora vor fi luate în considerare costurile justificate ale activităților respective, cheltuielile pentru dezvoltare și protecția mediului, precum și o cotă rezonabilă de profit.
+
+(2) Metodologiile de calcul al prețurilor și tarifelor se aprobă de ANRE după parcurgerea procedurii de consultare publică.
+
+(3) Pentru a spori transparența pe piață și a oferi tuturor părților interesate toate informațiile privind tarifele de transport și de distribuție, ANRE publică costurile subiacente utilizate la calcularea tarifelor de rețea relevante, asigurând confidențialitatea informațiilor sensibile.

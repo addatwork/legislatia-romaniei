@@ -1,0 +1,15 @@
+---
+articol: 97
+titlu: "Dispoziții finale"
+cale: ["Titlul I", "Capitolul IX"]
+---
+
+# Articolul 97 - Dispoziții finale
+
+(1) În actele normative în care apar sintagmele "furnizor implicit" și "furnizor de ultimă opțiune", acestea se înlocuiesc cu sintagma "furnizor de ultimă instanță".
+
+(2) Ministerul de resort notifică Comisiei Europene adoptarea prezentei legi și a altor acte administrative necesare pentru punerea în aplicare a prevederilor Directivei (UE) 2019/944, inclusiv prin transmiterea textelor acestor acte normative.
+
+(3) Abrogat.
+
+(4) Un operator economic integrat pe verticală care deține în proprietate o rețea de transport nu poate fi împiedicat să adopte măsurile necesare implementării modelului de separare a proprietății prevăzut la art. 31 alin. (2) din prezenta lege.

@@ -1,0 +1,21 @@
+---
+articol: 30
+titlu: "Transportul energiei electrice"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 30 - Transportul energiei electrice
+
+(1) Activitatea de transport al energiei electrice constituie serviciu public de interes național.
+
+(2) Transportul energiei electrice se realizează de către operatori de transport și de sistem, persoane juridice certificate de autoritatea competentă, în condițiile prezentei legi.
+
+(3) Rețeaua electrică de transport al energiei electrice existentă pe teritoriul României este proprietatea publică a statului pentru activele concesionate către Compania Națională de Transport al Energiei Electrice "Transelectrica" - S.A., precum și pentru bunurile de retur conform contractului de concesiune și dispozițiilor legale.
+
+(4) Terenurile pe care se situează rețeaua electrică de transport prevăzută la alin. (3) sunt și rămân în proprietatea publică a statului pe durata de existență a rețelei.
+
+(5) Activele rezultate din investițiile efectuate din surse proprii sau din surse atrase ale operatorului de transport și de sistem, pe durata concesiunii, concretizate în dezvoltări, modernizări și retehnologizări ale rețelei electrice de transport al energiei electrice prevăzute la alin. (3), fac parte din proprietatea publică a statului.
+
+(6) Activele prevăzute la alin. (5) sunt considerate active corporale supuse amortizării, dacă prin lege nu se prevede altfel.
+
+(7) Prin derogare de la prevederile pct. 14 din anexa nr. 2 la Ordonanța de urgență nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare, rețelele electrice de transport al energiei electrice, realizate de către operatori economici care se pot certifica drept operatori de transport și de sistem conform prevederilor art. 34 alin. (2), au regimul juridic de proprietate privată și se pot conecta la rețeaua electrică de transport al energiei electrice prevăzută la alin. (3), în condițiile de serviciu public reglementate de ANRE.

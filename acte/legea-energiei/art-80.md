@@ -1,0 +1,29 @@
+---
+articol: 80
+titlu: "Intervenții în formarea prețurilor"
+cale: ["Titlul I", "Capitolul VI"]
+---
+
+# Articolul 80 - Intervenții în formarea prețurilor
+
+(1) Furnizorii sunt liberi să stabilească prețul la care furnizează energie electrică clienților.
+
+(2) Protecția clienților casnici afectați de sărăcie energetică și a celor vulnerabili se realizează prin intermediul politicii sociale sau prin orice alte mijloace legale, altele decât intervențiile publice în stabilirea prețurilor de furnizare a energiei electrice.
+
+(3) Prin excepție de la prevederile alin. (1) și ale alin. (2), la propunerea ANRE și a Ministerului Muncii și Protecției Sociale, Guvernul, cu avizul Consiliului Concurenței, poate interveni în formarea prețurilor pentru furnizarea energiei electrice către consumatorii casnici vulnerabili sau afectați de sărăcie energetică, după notificarea Comisiei Europene a acestor măsuri în termen de o lună de la adoptarea acestora.
+
+(4) Oricare și toate intervențiile publice în formarea prețurilor pentru furnizarea energiei electrice trebuie:
+
+a) să urmărească un interes economic general și să nu depășească ceea ce este necesar pentru a atinge acel interes economic general;
+
+b) să fie clar definite, transparente, nediscriminatorii și verificabile;
+
+c) să garanteze accesul egal la clienți al operatorilor economici din domeniul energiei din Uniunea Europeană;
+
+d) să fie limitate în timp și proporționale în ceea ce privește beneficiarii lor;
+
+e) să nu conducă la costuri suplimentare pentru participanții la piață într-un mod discriminatoriu.
+
+(5) Notificarea prevăzută la alin. (3) este însoțită de o explicație a motivelor pentru care obiectivul urmărit nu putea fi atins într-o măsură satisfăcătoare cu ajutorul altor instrumente, a modului în care sunt îndeplinite cerințele prevăzute la alin. (4) și a efectelor măsurilor notificate asupra concurenței. Notificarea descrie categoriile de beneficiari, durata măsurilor și numărul clienților casnici afectați de măsuri și explică modul în care au fost stabilite prețurile reglementate.
+
+(6) Intervențiile publice în formarea prețurilor pentru furnizarea energiei electrice trebuie să respecte prevederile art. 3 alin. (3) lit. d) și ale art. 24 din Regulamentul (UE) 2018/1999, chiar dacă există un număr semnificativ de gospodării afectate de sărăcie energetică.

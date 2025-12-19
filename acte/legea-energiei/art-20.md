@@ -1,0 +1,17 @@
+---
+articol: 20
+titlu: "Piața de energie electrică"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 20 - Piața de energie electrică
+
+(1) Piața de energie electrică este concurențială, iar tranzacțiile cu energie se fac angro sau cu amănuntul.
+
+(2) Se înființează Comisia de soluționare a disputelor, ca organism care soluționează disputele pe piața angro și cu amănuntul apărute între participanții la piața de energie electrică.
+
+(3) Comisia de soluționare a disputelor este formată din 5 membri, care sunt numiți prin decizie a președintelui ANRE pe o perioadă de 3 ani, dintre specialiștii ANRE cu vechime de cel puțin 8 ani în sectorul energiei electrice.
+
+(4) Comisia de soluționare a disputelor își desfășoară activitatea pe baza unui regulament de organizare și funcționare, aprobat prin ordin a președintelui ANRE, după consultare publică.
+
+(5) Participarea operatorilor economici din domeniul energiei electrice la mecanismele de soluționare alternativă a litigiilor pentru clienții casnici este obligatorie.

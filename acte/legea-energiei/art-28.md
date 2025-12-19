@@ -1,0 +1,19 @@
+---
+articol: 28
+titlu: "Obligațiile producătorilor"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 28 - Obligațiile producătorilor
+
+(1) Producătorii de energie electrică au, în principal, următoarele obligații:
+
+a) să asigure livrările de energie electrică și serviciile de sistem, cu respectarea condițiilor impuse prin licențe, clauze contractuale și reglementări în vigoare;
+
+b) producătorul care este furnizor de servicii de echilibrare și care deține un contract pentru furnizarea capacității de echilibrare are obligația să transmită operatorului pieței de echilibrare ofertele de energie de echilibrare corespunzătoare volumului, produselor și altor cerințe prevăzute în contractul de furnizare a capacității pentru echilibrare;
+
+c) să oferteze serviciile de sistem, în situațiile prevăzute în reglementările emise de ANRE sau reglementările europene;
+
+d) să se conformeze, din punct de vedere operativ, cerințelor operatorului de transport și de sistem.
+
+(2) În vederea menținerii unei lichidități adecvate a pieței de electricitate, producătorii au obligația să tranzacționeze cel puțin 50% din producția anuală de energie electrică prin contracte pe piețele de energie electrică, pe alte piețe decât PZU, PI și PE. Sunt exceptați de la această prevedere producătorii care dețin în portofoliu numai capacități de producere din surse eoliene, fotovoltaice, microhidrocentrale care beneficiază de schemă de sprijin prin certificate verzi, precum și capacități de producere de energie electrică în cogenerare.

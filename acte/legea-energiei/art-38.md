@@ -1,0 +1,25 @@
+---
+articol: 38
+titlu: "Separarea proprietarului rețelei de transport"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 38 - Separarea proprietarului rețelei de transport
+
+(1) În cazul în care proprietarul rețelei de transport face parte dintr-un operator economic integrat pe verticală, proprietarul rețelei de transport este independent cel puțin în ceea ce privește statutul său juridic, organizarea și procesul decizional față de alte activități care nu au legătură cu transportul energiei electrice.
+
+(2) Pentru a asigura independența proprietarului rețelei de transport în condițiile alin. (1), se aplică următoarele criterii minime:
+
+a) persoanele cu funcție de conducere din cadrul proprietarului rețelei de transport nu pot face parte din structurile operatorului economic integrat din domeniul energiei electrice care răspunde, direct sau indirect, de gestionarea zilnică a activităților de producere, distribuție și furnizare a energiei electrice;
+
+b) persoanele cu funcție de conducere din cadrul proprietarului rețelei de transport acționează independent de orice interes de piață în îndeplinirea atribuțiilor de serviciu;
+
+c) proprietarul rețelei de transport stabilește un program de conformitate, care conține măsurile luate pentru a garanta excluderea practicilor discriminatorii și stabilește și obligațiile specifice impuse angajaților pentru realizarea obiectivului de independență;
+
+d) proprietarul rețelei de transport desemnează o persoană sau un organism, denumită/ denumit agent de conformitate, care să asigure monitorizarea adecvată a respectării programului de conformitate și care depune la ANRE, în luna decembrie a fiecărui an, un raport cu privire la măsurile luate, ce se va publica pe site-ul operatorului de transport și de sistem.
+
+e) proprietarul rețelei de transport și operatorul de transport și de sistem, respectiv partea rămasă din operatorul economic prevăzut la alin. (1) nu utilizează servicii comune, cu excepția serviciilor pur administrative sau a celor informatice;
+
+f) proprietarul rețelei de transport păstrează confidențialitatea informațiilor sensibile din punct de vedere comercial pe care lea obținut în cursul desfășurării activităților sale, previne transferarea discriminatorie a acestora și nu divulgă nicio informație sensibilă din punct de vedere comercial către celelalte părți ale operatorului economic, cu excepția cazului în care acest lucru se impune în vederea încheierii unei tranzacții comerciale.
+
+(3) Proprietarul rețelei de transport transmite spre aprobare, la ANRE, toate proiectele de contracte ce urmează a fi încheiate cu operatorul de transport și de sistem, inclusiv cele referitoare la utilizarea bunurilor existente, precum și a celor realizate ca urmare a investițiilor în rețeaua de transport.

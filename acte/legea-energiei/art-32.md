@@ -1,0 +1,29 @@
+---
+articol: 32
+titlu: "Certificarea unui operator de transport și de sistem care este controlat de țări terțe"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 32 - Certificarea unui operator de transport și de sistem care este controlat de țări terțe
+
+(1) Înainte de certificarea unui operator de transport și de sistem care este controlat de o persoană sau de persoane din una sau mai multe țări terțe, ANRE solicită un aviz Comisiei Europene cu privire la faptul că:
+
+a) entitatea respectivă respectă cerințele art. 34 alin. (1) și (2);
+
+b) acordarea certificării nu pune în pericol siguranța alimentării cu energie a Uniunii Europene.
+
+(2) În termen de 60 de zile de la emiterea avizului de către Comisia Europeană, ANRE adoptă și publică decizia finală cu privire la certificare împreună cu avizul, ținând cont în cel mai înalt grad de acesta. În situația în care Comisia Europeană nu emite un aviz în termen de două luni de la primirea solicitării sau în termen de 120 de zile în cazul în care aceasta a solicitat o opinie suplimentară, se poate considera că nu există obiecții privind decizia ANRE.
+
+(3) În cazul în care decizia finală a ANRE diferă de avizul Comisiei Europene, se publică motivarea acestei decizii.
+
+(4) ANRE refuză certificarea prevăzută la alin. (1) în următoarele situații:
+
+a) entitatea în cauză nu îndeplinește cerințele prevăzute la art. 34;
+
+b) acordarea certificării poate pune în pericol siguranța alimentării cu energie electrică pe teritoriul național sau al Uniunii Europene. La examinarea acestui aspect, ANRE ține seama de:
+
+(i) drepturile și obligațiile Uniunii Europene față de țara terță respectivă în temeiul dreptului internațional, inclusiv al oricărui acord încheiat cu una sau mai multe țări terțe la care Uniunea Europeană este parte și în care sunt abordate aspecte legate de siguranța alimentării cu energie;
+
+(ii) drepturile și obligațiile României față de țara terță respectivă în temeiul acordurilor încheiate cu țara terță respectivă, în măsura în care acestea respectă dreptul european; precum și
+
+(iii) alte elemente specifice ale cazului și de țara terță implicată.

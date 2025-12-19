@@ -1,0 +1,161 @@
+{
+  "cod": "legea-energiei",
+  "titlu": "Legea energiei electrice și a gazelor naturale (Legea nr. 123/2012)",
+  "in_vigoare_din": "2025-12-19",
+  "forma": "consolidată, prima din istoric",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 485 din 16 iulie 2012",
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 80/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.181 din 19 decembrie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/305666"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/139677",
+  "articole": 235,
+  "cuprins": [
+    {
+      "nivel": 0,
+      "eticheta": "Titlul I",
+      "denumire": "Energia electrică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Strategia și politica energetică, autorități și competențe"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Autorizații, licențe și concesiuni"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Autorizații și licențe"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Proceduri pentru noi capacități energetice de producție"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Energia electrică"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Promovarea energiei electrice produse din resurse regenerabile de energie și în cogenerare de înaltă eficiență"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Prețuri și tarife"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Procedura de desfășurare a investigațiilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Infracțiuni și contravenții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Dispoziții tranzitorii și finale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Titlul II",
+      "denumire": "Gazele naturale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul II",
+      "denumire": "Autorități și competențe"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul III",
+      "denumire": "Concesionarea și regimul drepturilor asupra proprietății altuia"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IV",
+      "denumire": "Autorizații și licențe"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul V",
+      "denumire": "Prevederi generale privind producția, transportul, distribuția, înmagazinarea subterană, furnizarea și administrarea piețelor centralizate de gaze naturale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VI",
+      "denumire": "Accesul și racordarea la rețea"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VII",
+      "denumire": "Prevederi generale privind gazul natural lichefiat (GNL)"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Asigurarea calității echipamentelor, instalațiilor, aparatelor, produselor și procedeelor utilizate în sectorul gazelor naturale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul IX",
+      "denumire": "Noua infrastructură"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul X",
+      "denumire": "Obligația de serviciu public"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XI",
+      "denumire": "Piața gazelor naturale"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XII",
+      "denumire": "Prețuri și tarife"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIII",
+      "denumire": "Procedura de desfășurare a investigațiilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XIV",
+      "denumire": "Interdicții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XV",
+      "denumire": "Infracțiuni și contravenții"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Capitolul XVI",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

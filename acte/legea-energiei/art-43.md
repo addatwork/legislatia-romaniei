@@ -1,0 +1,19 @@
+---
+articol: 43
+titlu: "Operatorul desemnat al pieței de energie electrică"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 43 - Operatorul desemnat al pieței de energie electrică
+
+(1) Operatorul desemnat al pieței de energie electrică asigură organizarea și administrarea pieței cuplate intrazilnice și a pieței cuplate pentru ziua următoare.
+
+(2) Operatorului desemnat al pieței de energie electrică nu îi este permisă divulgarea informațiilor legate de tranzacțiile de energie electrică pe care le deține, obținute pe parcursul activității sale altfel decât în condițiile legii.
+
+(3) Prețurile și cantitățile stabilite în urma tranzacțiilor efectuate pe piața intrazilnică și pe piața pentru ziua următoare se fac publice conform reglementărilor ANRE.
+
+(4) Operatorul desemnat al pieței de energie electrică are dreptul să perceapă tarife corespunzătoare serviciilor prestate pentru realizarea activităților prevăzute la alin. (1).
+
+(5) Operatorul desemnat al pieței de energie electrică are dreptul să își recupereze prin tarife costurile suportate, în cazul în care acestea sunt efectuate în mod eficient, sunt rezonabile și proporționale.
+
+(6) Tarifele practicate de operatorul desemnat al pieței de energie electrică, menționate la alin. (4) și (5), se stabilesc pe baza metodologiei aprobate și publicate de ANRE. În calculul acestora vor fi luate în considerare costurile justificate ale activităților respective, precum și o cotă rezonabilă de profit.

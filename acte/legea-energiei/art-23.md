@@ -1,0 +1,37 @@
+---
+articol: 23
+titlu: "Funcționarea pieței de energie electrică"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 23 - Funcționarea pieței de energie electrică
+
+(1) Pe piața de energie electrică tranzacțiile comerciale se fac angro sau cu amănuntul, iar prețurile se formează în baza cererii și ofertei, ca rezultat al unor mecanisme concurențiale.
+
+(2) Pe piața angro se pot încheia, în toate intervalele de timp, cel puțin următoarele tipuri de tranzacții:
+
+a) tranzacții bilaterale negociate direct;
+
+b) tranzacții încheiate în urma desfășurării licitațiilor pe piețe organizate, inclusiv pe piața de echilibrare a energiei electrice;
+
+c) tranzacții de import și de export a energiei electrice.
+
+(3) Participanții la piață au dreptul să tranzacționeze energie cât mai aproape posibil de timpul real și cel puțin până la ora de închidere a porții pieței intrazilnice interzonale, având posibilitatea de a tranzacționa energie în intervale de timp cel puțin la fel de scurte ca intervalul de decontare a dezechilibrelor, atât pe piețele pentru ziua următoare, cât și pe piețele intrazilnice.
+
+(4) Pentru a permite protecția participanților la piață împotriva riscurilor de volatilitate a prețurilor pe baza pieței și pentru a reduce incertitudinea referitoare la randamentul viitor al investițiilor, produsele de acoperire a riscurilor pe termen lung sunt tranzacționabile la bursă într-un mod transparent, iar contractele de furnizare pe termen lung sunt negociabile pe piețele extrabursiere, sub rezerva respectării legislației europene în domeniul concurenței.
+
+(5) Operatorul desemnat al pieței de energie electrică furnizează produse pentru tranzacționare pe piețele pentru ziua următoare și pe piețele intrazilnice care să fie de dimensiuni suficient de mici, dimensiunea ofertei minime fiind de 500 kW sau mai puțin, pentru a permite participarea eficace a consumului dispecerizabil, a stocării energiei și a surselor regenerabile de energie la scară mică, inclusiv participarea directă a clienților.
+
+(6) Contractele de rezervare de capacitate de producere a energiei electrice se încheie bilateral, la tarife negociate de rezervare de capacitate de producere a energiei electrice, cu respectarea regulilor de concurență.
+
+(7) Pe piața de energie electrică, operatorul de transport și de sistem achiziționează servicii de sistem, respectiv de capacitate și de energie.
+
+(8) Pe piața cu amănuntul, furnizorii vând energie electrică clienților finali prin contracte bilaterale, la prețuri negociate sau stabilite prin oferte-tip.
+
+(9) Datele relevante cum sunt durata, regulile privind livrarea și decontarea, cantitatea, termenele de executare, prețurile tranzacției, mijloacele de identificare a clientului angro, cu privire la toate tranzacțiile din cadrul contractelor de furnizare de energie electrică și al instrumentelor derivate din domeniul energiei electrice încheiate cu clienți angro și cu operatori de transport și de sistem se păstrează de furnizori cel puțin 5 ani și se pun la dispoziția ANRE, a Comisiei Europene și a celorlalte autorități naționale competente, la cererea acestora.
+
+(10) Obligația de păstrare a datelor privitoare la tranzacțiile din cadrul instrumentelor financiare derivate se aplică în conformitate cu prevederile liniilor directoare publicate de către Comisia Europeană.
+
+(11) Datele agregate prevăzute la alin. (9) vor fi publicate de ANRE în termen de 30 de zile de la primirea acestora, cu respectarea confidențialității datelor sensibile comercial.
+
+(12) Participarea la oricare piață de energie electrică este voluntară pentru participanții la piață.

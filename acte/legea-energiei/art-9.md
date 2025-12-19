@@ -1,0 +1,47 @@
+---
+articol: 9
+titlu: "Regimul autorizării"
+cale: ["Titlul I", "Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 9 - Regimul autorizării
+
+(1) Pentru autorizare, solicitantul va înregistra cererea la autoritatea competentă.
+
+(2) Solicitantul va atașa, la cerere, actele și documentele care probează îndeplinirea de către acesta a condițiilor economice, financiare, tehnice și profesionale stabilite pe categorii de capacități energetice și de activități în domeniu.
+
+(3) Nu pot fi autorizați solicitanții care au ca acționari deținători ai controlului sau ca administratori persoane care anterior au avut calitatea de acționar deținător al controlului ori administrator în cadrul unor operatori economici titulari de licență care nu și-au achitat obligațiile de plată rezultate din tranzacțiile realizate pe piața de energie electrică și/sau rezultate din aplicarea de sancțiuni contravenționale prin raportare la cifra de afaceri a acestora, pentru faptele prevăzute la art. 93 alin. (1).
+
+(4) Procedura de acordare, modificare, suspendare și retragere a autorizațiilor și licențelor, termenele și condițiile de acordare, constând în: criterii, limite de putere, atestări, avize, garanții și altele asemenea, diferențiate pe categorii de capacități și activități supuse autorizării, se stabilesc prin regulament aprobat prin ordin al președintelui ANRE.
+
+(5) Refuzul acordării unei autorizații sau licențe, lipsa de răspuns înăuntrul termenului și orice altă soluție a autorității competente, considerate de solicitant ilegale și prejudiciabile, pot fi atacate la Curtea de Apel București, Secția de contencios administrativ, în condițiile legii.
+
+(6) Pentru capacitățile de producere distribuită și/sau pentru micii producători de energie electrică, criteriile de autorizare vor avea în vedere dimensiunile limitate ale capacităților de producere și impactul asupra funcționării rețelelor electrice de distribuție.
+
+(7) La stabilirea condițiilor de acordare a licențelor și autorizațiilor pentru capacități de producere noi se iau în considerare următoarele elemente:
+
+a) siguranța și securitatea sistemelor electrice, a instalațiilor și a echipamentelor asociate;
+
+b) protecția sănătății și siguranței publice;
+
+c) protecția mediului;
+
+d) ocuparea terenurilor și alegerea amplasamentelor;
+
+e) utilizarea domeniului public;
+
+f) eficiența energetică;
+
+g) natura surselor primare;
+
+h) caracteristicile specifice solicitantului, cum ar fi: capacitățile tehnice, economice și financiare;
+
+i) conformitatea cu măsurile adoptate în legătură cu obligațiile de serviciu public și protecția consumatorului;
+
+j) contribuția României la crearea de capacități pentru realizarea obiectivului global european privind energia din surse regenerabile, stabilită prin Planul național integrat în domeniul energiei și schimbărilor climatice 2021-2030 elaborat conform Regulamentului (UE) 2018/1.999 al Parlamentului European și al Consiliului din 11 decembrie 2018 privind guvernanța uniunii energetice și a acțiunilor climatice, de modificare a Regulamentelor (CE) nr. 663/2009 și (CE) nr. 715/2009 ale Parlamentului European și ale Consiliului, a Directivelor 94/22/CE, 98/70/CE, 2009/31/CE,2009/73/CE, 2010/31/UE, 2012/27/UE și 2013/30/UE ale Parlamentului European și ale Consiliului, a Directivelor 2009/119/CE și (UE) 2015/652 ale Consiliului și de abrogare a Regulamentului (UE) nr. 525/2013 al Parlamentului European și al Consiliului și aprobat prin Hotărârea Guvernului nr. 1.076/2021;
+
+k) contribuția la crearea de capacități energetice de producere pentru reducerea emisiilor;
+
+l) valorificarea eficientă și rațională a resurselor de materie primă energetică în conformitate cu interesul strategic de dezvoltare durabilă a României și de funcționare sigură și stabilă a SEN în vederea realizării independenței energetice naționale.
+
+m) alternativele la construirea de noi capacități de producere, cum ar fi consumul dispecerizabil și stocarea energiei.

@@ -1,0 +1,23 @@
+---
+articol: 96
+titlu: "Intrarea în vigoare"
+cale: ["Titlul I", "Capitolul IX"]
+---
+
+# Articolul 96 - Intrarea în vigoare
+
+(1) Dispozițiile art. 32 intră în vigoare la data de 3 martie 2013.
+
+(2) La data intrării în vigoare a prezentei legi se abrogă Legea energiei electrice nr. 13/2007, publicată în Monitorul Oficial al României, Partea I, nr. 51 din 23 ianuarie 2007, cu modificările și completările ulterioare, cu excepția art. 7-11.
+
+(3) În termen de maximum 60 de zile de la data intrării în vigoare a prezentei legi, autoritatea competentă aprobă regulamentul de furnizare a energiei electrice.
+
+(4) În termen de 6 luni de la data intrării în vigoare a prezentei legi, ANRE va adapta cadrul de reglementare în concordanță cu prezentul titlu.
+
+(5) Până la adaptarea cadrului de reglementare, toate actele normative emise în temeiul Legii nr. 13/2007, cu modificările și completările ulterioare, își păstrează valabilitatea, cu excepția prevederilor contrare prezentului titlu.
+
+(6) Autorizarea electricienilor în domeniul instalațiilor electrice, respectiv a verificatorilor de proiecte și a experților tehnici de calitate și extrajudiciari în domeniul instalațiilor electrice tehnologice se realizează numai de către ANRE, în condițiile reglementărilor emise de aceasta.
+
+(7) Orice altă formă de autorizare realizată de alte entități publice referitoare la activitățile prevăzute la alin. (6) este interzisă începând cu data intrării în vigoare a prezentei legi.
+
+(8) Persoanele fizice autorizate până la data intrării în vigoare a prezentei legi își desfășoară activitatea până la expirarea termenului de valabilitate a autorizațiilor.

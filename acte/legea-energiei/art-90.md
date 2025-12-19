@@ -1,0 +1,9 @@
+---
+articol: 90
+titlu: "Procedura de investigare"
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 90 - Procedura de investigare
+
+Procedura de investigare se face în conformitate cu regulamentul privind organizarea și desfășurarea activității de investigare, aprobat prin ordin al președintelui ANRE.

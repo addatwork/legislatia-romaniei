@@ -1,0 +1,9 @@
+---
+articol: 74
+titlu: "Aplicarea schemelor de sprijin"
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 74 - Aplicarea schemelor de sprijin
+
+Aplicarea schemelor de sprijin pentru promovarea producerii energiei electrice din surse regenerabile de energie electrică și în cogenerare de înaltă eficiență se face după autorizarea acestora de către Comisia Europeană, în condițiile legii.

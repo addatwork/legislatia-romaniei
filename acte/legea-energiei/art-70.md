@@ -1,0 +1,9 @@
+---
+articol: 70
+titlu: ""
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 70
+
+ANRE stabilește regulile tehnice și comerciale pentru dispecerizarea prioritară a energiei electrice produse din surse regenerabile de energie și în cogenerare de înaltă eficiență, în conformitate cu prevederile art. 12 din Regulamentul (UE) 2019/943, în măsura în care nu este afectat nivelul de siguranță a SEN, respectiv pentru preluarea energiei electrice produse în centralele de producere a energiei electrice din surse regenerabile de energie acreditate pentru aplicarea sistemului de promovare prin certificate verzi instituit prin Legea nr. 220/2008 având în vedere prevederile art. 27 alin. (3).

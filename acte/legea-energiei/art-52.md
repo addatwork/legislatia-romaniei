@@ -1,0 +1,15 @@
+---
+articol: 52
+titlu: "Furnizarea energiei electrice"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 52 - Furnizarea energiei electrice
+
+(1) Pentru furnizarea energiei electrice la clienți se încheie un contract, în conformitate cu prevederile legale în vigoare.
+
+(2) Furnizorii sunt liberi să stabilească prețul la care furnizează energia electrică clienților, cu excepția situațiilor expres reglementate de prezenta lege.
+
+(3) Energia electrică furnizată clientului se facturează de către furnizor, conform reglementărilor emise de ANRE și prevederilor legale în vigoare.
+
+(4) Sunt interzise consumul și furnizarea de energie electrică fără încheierea contractului de furnizare, cu excepția situațiilor reglementate în acest sens de către ANRE;

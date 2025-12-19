@@ -1,0 +1,45 @@
+---
+articol: 65
+titlu: "Măsurarea energiei electrice"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 65 - Măsurarea energiei electrice
+
+(1) Energia electrică furnizată clienților finali pe piața de energie electrică și energia electrică produsă în instalațiile utilizatorilor se măsoară de către operatorii de măsurare, prin grupuri de măsurare, conform codului de măsurare elaborat de ANRE.
+
+(2) Transformatoarele de măsură aferente grupurilor de măsurare a energiei electrice în vederea decontării se asigură, după caz, de:
+
+a) operatorul de transport și de sistem;
+
+b) producători;
+
+c) operatorii de distribuție;
+
+d) clienții finali de energie electrică.
+
+(2^1) În cazurile în care, prin reglementări ANRE, se stabilește măsurarea în instalațiile utilizatorilor, a energiei electrice produse de aceștia, grupurile de măsurare a energiei electrice produse se asigură de către operatorii la rețelele cărora sunt racordate instalațiile de utilizare respective.
+
+(3) Operatorii de măsurare pot fi:
+
+a) operatorul de transport și de sistem;
+
+b) producătorii;
+
+c) operatorul de distribuție.
+
+(4) Operatorul de transport și de sistem, respectiv operatorii de distribuție au obligația de a presta serviciul de măsurare a energiei electrice pentru utilizatorii rețelelor electrice respective, respectiv, în cazurile prevăzute în reglementările ANRE, serviciul de măsurare în instalațiile utilizatorilor a energiei electrice produse de aceștia.
+
+(5) Operatorul de transport și de sistem, respectiv operatorul de distribuție pot cesiona serviciul de măsurare și gestiunea datelor măsurate unui operator economic, cu condiția încadrării în costurile recunoscute de autoritatea competentă și cu respectarea reglementărilor aplicabile emise de aceasta.
+
+(6) În situațiile în care consumul de energie electrică nu poate fi determinat prin măsurare, acesta se stabilește în sistem paușal.
+
+(7) Stabilirea consumului de energie electrică în sistem paușal este permisă doar în următoarele situații:
+
+(i) pentru clienții finali temporari, cu durată de existență mai mică de 6 luni, pentru care nu se justifică sau nu este posibilă montarea unui grup de măsurare;
+
+(ii) pentru locuri de consum cu puteri absorbite sub 100 W, pentru care nu se justifică sau nu este posibilă montarea unui grup de măsurare;
+
+(iii) în cazul înregistrării eronate sau al defectării grupurilor de măsurare, conform reglementărilor ANRE.
+
+(8) Sistemul paușal poate fi utilizat la stabilirea prejudiciului în cazurile de suspiciune de sustragere de energie electrică, exclusiv ca mod de calcul în spețele deduse soluționării instanțelor judecătorești; durata pentru care se aplică este cea stabilită prin hotărâre judecătorească definitivă.

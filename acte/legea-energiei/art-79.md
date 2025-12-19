@@ -1,0 +1,33 @@
+---
+articol: 79
+titlu: "Principiile pentru stabilirea tarifelor reglementate"
+cale: ["Titlul I", "Capitolul VI"]
+---
+
+# Articolul 79 - Principiile pentru stabilirea tarifelor reglementate
+
+(1) Tarifele reglementate se stabilesc în conformitate cu metodologiile aprobate de ANRE.
+
+(2) Operatorii economici din sectorul energiei electrice vor transmite ANRE toate datele necesare pentru fundamentarea solicitării de tarife și vor asigura accesul la aceste date al reprezentanților desemnați de ANRE.
+
+(3) Ordinul de aprobare a metodologiilor de calcul al acestora se publică în Monitorul Oficial al României, Partea I. Ordinul va conține și data intrării lor în vigoare.
+
+(4) Tarifele reglementate se publică în conformitate cu reglementările ANRE cu suficient timp înainte de intrarea lor în vigoare.
+
+(5) Principiile care stau la baza stabilirii tarifelor reglementate pentru activitățile și serviciile desfășurate în sectorul energiei electrice au în vedere următoarele:
+
+a) tarifele trebuie să fie nediscriminatorii, bazate pe criterii obiective și determinate într-o manieră transparentă, pe baza metodologiilor aprobate și publicate de ANRE;
+
+b) tarifele trebuie să acopere costurile justificate economic care să corespundă costurilor unui operator de rețea eficient și comparabil din punct de vedere structural;
+
+c) tarifele trebuie să asigure o rată rezonabilă a rentabilității capitalului investit, stabilită conform reglementărilor emise de ANRE;
+
+d) tarifele de racordare trebuie să conțină numai costurile efective de realizare a lucrărilor de racordare a clienților la rețeaua electrică;
+
+e) metodologiile de calcul al tarifelor de transport și de distribuție sau de racordare la rețea trebuie să conțină elemente stimulative pe termen scurt și pe termen lung în legătură cu dezvoltarea unei rețele inteligente care să promoveze creșterea eficienței energetice, a siguranței în alimentare, integrarea armonioasă în piață, pentru sprijinirea activității de cercetare aferente domeniului de activitate și pentru a facilita inovarea în domenii precum serviciile de flexibilitate și interconectare.
+
+f) tarifele de transport, de distribuție sau de racordare la rețea trebuie să acopere și cheltuielile cu redevența percepută de autoritatea contractantă;
+
+g) tarifele reglementate oferă semnalele de localizare și iau în considerare pierderile din rețea și congestiile provocate, precum și costurile investițiilor în infrastructură ținând cont și de costurile de rețea marginale evitate pe termen lung ca urmare a producerii distribuite și a măsurilor de gestionare a cererii;
+
+h) metodologiile de calcul al tarifelor reglementate trebuie să conțină reguli prin care să se evite subvenția încrucișată între activitățile reglementate, precum și între activitățile reglementate și cele nereglementate ale unui operator economic.

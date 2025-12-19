@@ -1,0 +1,11 @@
+---
+articol: 54
+titlu: "Serviciul universal"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 54 - Serviciul universal
+
+(1) Serviciul universal se asigură de către furnizorii de energie electrică pe bază de contract-cadru elaborat și aprobat de către ANRE.
+
+(2) Furnizorii de energie electrică care au încheiate contracte în piața concurențială cu clienți casnici au obligația de a publica, conform reglementărilor ANRE, oferte de serviciu universal și de a încheia contracte de furnizare a energiei electrice în cazul în care primesc o solicitare în acest sens de la un client care are dreptul la serviciul universal.

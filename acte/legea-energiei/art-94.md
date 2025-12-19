@@ -1,0 +1,9 @@
+---
+articol: 94
+titlu: ""
+cale: ["Titlul I", "Capitolul VIII"]
+---
+
+# Articolul 94
+
+Contravențiilor prevăzute la art. 93 alin. (1) le sunt aplicabile prevederile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, cu excepția dispozițiilor art. 8 alin. (2) lit. a), precum și ale art. 28 alin. (1) și art. 29 din respectiva ordonanță. Contravenientul achită amenda stabilită prin procesul-verbal în termen de cel mult 30 de zile de la data înmânării sau comunicării acestuia, agentul constatator făcând mențiune despre acest termen în procesul-verbal.

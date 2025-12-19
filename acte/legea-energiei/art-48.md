@@ -1,0 +1,33 @@
+---
+articol: 48
+titlu: "Separarea activităților de distribuție și furnizare"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 48 - Separarea activităților de distribuție și furnizare
+
+(1) În cazul în care operatorul de distribuție face parte dintr-un operator economic integrat pe verticală, acesta trebuie să fie independent cel puțin în ceea ce privește forma sa juridică, organizarea și procesul decizional, în raport cu celelalte activități care nu au legătură cu distribuția. Această regulă nu creează obligația separării proprietății asupra activelor aparținând operatorului de distribuție față de operatorul economic integrat pe verticală.
+
+(2) Suplimentar față de cerințele prevăzute la alin. (1), în cazul în care operatorul de distribuție face parte dintr-un operator economic integrat pe verticală, acesta trebuie să fie independent în ceea ce privește organizarea sa și procesul decizional, în raport cu celelalte activități care nu au legătură cu distribuția. În acest scop, trebuie aplicate următoarele criterii minimale:
+
+a) persoanele cu funcție de conducere ale unui operator de distribuție nu pot face parte din structurile întreprinderii integrate din domeniul energiei electrice, care răspund, direct sau indirect, de gestionarea zilnică a activităților de producere, transport sau furnizare a energiei electrice;
+
+b) trebuie luate măsurile corespunzătoare pentru a asigura faptul că interesele profesionale ale persoanelor cu funcție de conducere ale operatorului de distribuție sunt luate în considerare astfel încât aceste persoane să aibă posibilitatea de a acționa independent;
+
+c) operatorul de distribuție are dreptul de a lua decizii, în mod efectiv, independent de operatorul economic integrat pe verticală, cu privire la activele necesare pentru operarea, menținerea sau dezvoltarea rețelei. Se interzice societății-mamă să dea orice fel de instrucțiuni privind activitatea de distribuție sau să ia decizii individuale ce au în vedere construirea ori reabilitarea unor capacități energetice de distribuție. Operatorul de distribuție este obligat să nu depășească condițiile stabilite în planul financiar aprobat și să nu aducă atingere drepturilor societății-mamă de supraveghere economică și cele de supraveghere a rentabilității activelor unei filiale, a dreptului de a aproba planul financiar anual sau al oricărui instrument echivalent acestuia, precum și a dreptului de stabilire a limitelor generale ale nivelului de îndatorare a filialei sale. Operatorul de distribuție este obligat să publice toate costurile privind operarea, menținerea și dezvoltarea rețelei, în conformitate cu reglementările ANRE;
+
+d) operatorul de distribuție stabilește un program de conformitate, care conține măsurile luate pentru a garanta excluderea practicilor discriminatorii și stabilește și obligațiile specifice impuse angajaților pentru realizarea obiectivului de independență;
+
+e) operatorul de distribuție desemnează o persoană sau un organism, denumită/denumit agent de conformitate, care să asigure monitorizarea adecvată a respectării programului de conformitate și care depune la ANRE, în luna decembrie a fiecărui an, un raport cu privire la măsurile luate ce se va publica pe site-ul operatorului de distribuție. Agentul de conformitate al operatorului de distribuție este complet independent și are acces la toate informațiile operatorului de distribuție sau ale oricărui operator economic afiliat, care sunt necesare în vederea îndeplinirii atribuțiilor sale.
+
+(3) Operatorii economici integrați pe verticală, care furnizează servicii pentru mai puțin de 100.000 de clienți conectați sau care deservesc sisteme mici, izolate, nu au obligația de implementare a măsurilor prevăzute la alin. (1) și (2).
+
+(4) Operatorul de distribuție este obligat să păstreze confidențialitatea informațiilor comerciale obținute în cursul desfășurării activității sale.
+
+(5) Operatorul de distribuție este obligat să împiedice divulgarea discriminatorie a informațiilor privind propria activitate, care pot fi avantajoase din punct de vedere comercial.
+
+(6) Pentru a îndeplini obligațiile prevăzute la alin. (2) lit. c), operatorul de distribuție trebuie să aibă la dispoziție resursele necesare, care includ resurse umane, tehnice și financiare.
+
+(7) În desfășurarea activității economice, inclusiv de comunicare și publicitate, operatorul de distribuție este obligat să nu creeze confuzie cu privire la identitatea separată față de operatorul economic care realizează serviciul de furnizare a energiei electrice din cadrul operatorului economic integrat pe verticală.
+
+(8) ANRE monitorizează activitatea operatorului de distribuție care face parte dintr-un operator economic integrat pe verticală, luând măsuri pentru a evita sau elimina eventuale practici care denaturează concurența.

@@ -1,0 +1,19 @@
+---
+articol: 75
+titlu: "Tipurile de prețuri și tarife"
+cale: ["Titlul I", "Capitolul VI"]
+---
+
+# Articolul 75 - Tipurile de prețuri și tarife
+
+(1) Pentru activitățile desfășurate în sectorul energiei electrice se aplică următoarele prețuri și tarife:
+
+a) tarife reglementate pentru serviciile de transport, inclusiv pentru acoperirea costurilor de achiziție a serviciilor de sistem, precum și tarife de distribuție a energiei electrice;
+
+b) tarife reglementate de racordare la rețea;
+
+c) prețuri și tarife aferente activităților conexe prevăzute de legislația primară și de reglementările ANRE desfășurate de operatorul de transport și sistem sau de operatorul de distribuție;
+
+d) prețuri pentru energia termică destinată consumului sistemelor de alimentare publică cu energie termică (SACET) produsă în centralele de cogenerare.
+
+(2) Pentru tranzacțiile de vânzare/cumpărare de energie electrică și serviciile de sistem asociate se aplică prețuri negociate între părți sau stabilite prin mecanisme concurențiale de piață.

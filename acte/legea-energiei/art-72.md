@@ -1,0 +1,11 @@
+---
+articol: 72
+titlu: "Scheme de sprijin pentru promovarea producerii energiei electrice din surse regenerabile și în cogenerare de înaltă eficiență"
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 72 - Scheme de sprijin pentru promovarea producerii energiei electrice din surse regenerabile și în cogenerare de înaltă eficiență
+
+(1) Pentru promovarea producerii energiei electrice din surse regenerabile de energie și în cogenerare de înaltă eficiență se aplică scheme de sprijin, în conformitate cu prevederile legislației europene.
+
+(2) Pentru accesul la schemele de sprijin pentru promovarea energiei electrice produse din surse regenerabile de energie și în cogenerare de înaltă eficiență se aplică regulile de acreditare și calificare stabilite de autoritatea competentă.

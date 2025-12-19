@@ -1,0 +1,21 @@
+---
+articol: 42
+titlu: "Interdicții"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 42 - Interdicții
+
+Pentru protecția instalațiilor de transport se interzice persoanelor fizice sau juridice:
+
+a) să efectueze construcții de orice fel în zona de siguranță a rețelelor electrice de transport, fără avizul de amplasament al operatorului de transport și de sistem și/sau fără respectarea condiționărilor/limitărilor prevăzute în acesta;
+
+b) să efectueze săpături de orice fel sau să înființeze plantații sau vegetație forestieră, în zona de siguranță a rețelelor electrice de transport, fără acordul operatorului de transport și de sistem;
+
+c) să depoziteze materiale pe culoarele de trecere și în zonele de protecție și de siguranță a instalațiilor, fără acordul operatorului de transport și de sistem;
+
+d) să arunce obiecte de orice fel pe rețelele electrice de transport sau să intervină în orice alt mod asupra acestora;
+
+e) să deterioreze construcțiile, îngrădirile sau inscripțiile de identificare și de avertizare aferente instalațiilor de transport;
+
+f) să limiteze sau să îngrădească, prin execuția de împrejmuire, prin construcții ori prin orice alt mod, accesul la instalații al operatorului de transport și de sistem.

@@ -1,0 +1,9 @@
+---
+articol: 85
+titlu: "Solicitarea informațiilor și documentelor"
+cale: ["Titlul I", "Capitolul VII"]
+---
+
+# Articolul 85 - Solicitarea informațiilor și documentelor
+
+În realizarea investigațiilor, precum și a competențelor conferite în baza prezentului titlu, autoritatea competentă poate solicita operatorilor economici informațiile și documentele care sunt necesare, menționând baza legală și scopul solicitării, și poate stabili termene până la care aceste informații și documente să îi fie furnizate.

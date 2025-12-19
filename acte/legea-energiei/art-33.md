@@ -1,0 +1,19 @@
+---
+articol: 33
+titlu: "Reevaluarea certificării operatorului de transport și de sistem"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 33 - Reevaluarea certificării operatorului de transport și de sistem
+
+(1) Operatorul de transport și de sistem notifică ANRE orice tranzacție planificată care poate necesita o reevaluare a conformității acesteia cu cerințele art. 34, precum și orice circumstanțe în baza cărora o persoană sau persoane dintr-una ori din mai multe țări terțe ar putea dobândi controlul asupra sistemului de transport sau asupra operatorului de transport și de sistem.
+
+(2) ANRE poate decide o reevaluare a îndeplinirii de către operatorul de transport și de sistem a cerințelor prevăzute la art. 34 alin. (1)- (3):
+
+a) din oficiu;
+
+b) în urma notificării de către operatorul de transport și de sistem în condițiile alin. (1);
+
+c) la cererea motivată a Comisiei Europene.
+
+(3) ANRE verifică îndeplinirea cerințelor prevăzute la art. 34, ori de câte ori au loc modificări cu privire la acționarii majoritari, persoanele care fac parte din organele de conducere, precum și candidații propuși în organele de conducere ale operatorului de transport și de sistem. În cazul constatării neîndeplinirii cerințelor prevăzute la art. 34, operatorul de transport și de sistem și persoanele verificate au obligația să ducă la îndeplinire măsurile dispuse de ANRE în urma acțiunii de verificare.

@@ -1,0 +1,15 @@
+---
+articol: 27
+titlu: "Producerea de energie electrică"
+cale: ["Titlul I", "Capitolul IV"]
+---
+
+# Articolul 27 - Producerea de energie electrică
+
+(1) Producerea de energie electrică și producerea de energie electrică și termică în cogenerare se realizează de către operatorii economici care dețin unități de producere a energiei electrice, în condițiile prezentei legi.
+
+(1^1) Abrogat.
+
+(2) Producătorii de energie electrică pot beneficia de dispecerizare prioritară în condițiile prezentei legi și conform art. 12 din Regulamentul (UE) 2019/943 și a reglementărilor ANRE în vigoare.
+
+(3) Pentru energia electrică produsă din surse regenerabile în centrale electrice acreditate pentru aplicarea sistemului de promovare prin certificate verzi instituit prin Legea nr. 220/2008, republicată, cu modificările și completările ulterioare, contractată pe piața de energie electrică se garantează preluarea în rețeaua electrică.

@@ -1,0 +1,29 @@
+---
+articol: 13
+titlu: "Obligațiile decurgând din autorizațiile de înființare și din licențe"
+cale: ["Titlul I", "Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 13 - Obligațiile decurgând din autorizațiile de înființare și din licențe
+
+(1) Titularul autorizației de înființare are următoarele obligații:
+
+a) să stabilească și să aplice, pe întreaga durată a executării lucrărilor, măsurile de protecție a persoanelor, bunurilor și mediului;
+
+b) să obțină toate avizele, acordurile și atestatele prevăzute de lege pentru realizarea obiectivului autorizat.
+
+(2) Pe durata de valabilitate a licențelor, titularii de licențe sunt obligați:
+
+a) să respecte condițiile care însoțesc licența;
+
+b) în cazul operatorilor economici din domeniul energiei electrice, aceștia trebuie să organizeze evidența contabilă utilizând conturi separate pentru fiecare dintre activitățile de transport și distribuție, așa cum li s-ar cere să facă dacă respectivele activități ar fi realizate de operatori economici separați, astfel încât să permită reflectarea exactă a veniturilor și cheltuielilor aferente fiecărei activități, în scopul evitării discriminării și subvențiilor încrucișate și denaturării concurenței, precum și pentru încurajarea competiției; de asemenea, aceștia țin evidențe contabile separate, care pot fi consolidate, pentru alte activități din sectorul energiei electrice, precum și pentru alte activități din afara sectorului energiei electrice; veniturile rezultate din deținerea în proprietate a rețelei de transport sau de distribuție trebuie specificate separat în conturi analitice de venituri; evidențele contabile interne cuprind un bilanț și un cont de profit și de pierderi pentru fiecare activitate în parte;
+
+c) să constituie și să mențină garanții financiare care să le permită desfășurarea activității și asigurarea continuității serviciului;
+
+d) să pună la dispoziția autorității competente informațiile necesare pentru desfășurarea în bune condiții a activității acesteia;
+
+e) să întocmească, să supună spre auditare și să publice evidențele lor contabile anuale la nivel de societate comercială, fără a cuprinde în mod distinct sediile secundare fără personalitate juridică, conform legislației specifice, adoptate în conformitate cu cea de-a Patra Directivă 78/660/CEE a Consiliului din 25 iulie 1978.
+
+(3) Operatorii economici care nu au obligația de a publica conturile anuale păstrează la sediul lor un exemplar din acestea la dispoziția publicului.
+
+(4) Activitatea de audit prevăzută la alin. (2) lit. e) constă, în special, în verificarea respectării obligației de a evita discriminările și subvențiile încrucișate între activitățile desfășurate de operatorul economic auditat.

@@ -1,0 +1,31 @@
+---
+articol: 68
+titlu: "Tehnologii de cogenerare"
+cale: ["Titlul I", "Capitolul V"]
+---
+
+# Articolul 68 - Tehnologii de cogenerare
+
+În condițiile prezentului titlu, se definesc următoarele tehnologii de cogenerare cu:
+
+a) turbine cu gaze în ciclu combinat cu recuperare de căldură și turbine cu abur;
+
+b) turbina cu abur cu contrapresiune;
+
+c) turbina cu abur cu condensație și prize reglabile;
+
+d) turbine cu gaze și cazane recuperatoare;
+
+e) motoare cu ardere internă;
+
+f) microturbine;
+
+g) motoare Stirling;
+
+h) celule de combustie;
+
+i) motoare termice;
+
+j) cicluri organice Rankine;
+
+k) orice altă instalație sau combinație de instalații prin care se produce simultan energie termică și electrică.
