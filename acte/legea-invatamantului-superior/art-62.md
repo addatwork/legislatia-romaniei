@@ -20,4 +20,8 @@ b) un program individual de cercetare științifică sau de cercetare aplicativ�
 
 (5) Studiile universitare de doctorat se pot întrerupe din motive temeinice, în condițiile stabilite prin regulamentul propriu privind studiile universitare de doctorat. Durata acestor studii se prelungește corespunzător cu perioadele cumulate ale întreruperilor aprobate.
 
+(5^1) Prin excepție de la prevederile alin. (3), în cazul întreruperii programului de doctorat pentru concediu de creștere a copilului în vârstă de până la 2 ani, respectiv 3 ani, în cazul copilului cu handicap, precum și pentru concediu de acomodare, la cererea studentului-doctorand, în conformitate cu prevederile legale, durata programului de studii universitare de doctorat se prelungește cu perioada concediului.
+
+(5^2) Prevederile alin. (5^1) se aplică și în cazul concediilor succesive de creștere a copilului, respectiv de acomodare, fiecare perioadă de concediu determinând întreruperea corespunzătoare și prelungirea duratei studiilor universitare de doctorat.
+
 (6) Modul de desfășurare a programului de studii universitare de doctorat, conform alin. (1), este stabilit de conducătorul de doctorat, cu consultarea studentului-doctorand, și avizat de consiliul școlii doctorale.
