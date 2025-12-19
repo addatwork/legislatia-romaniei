@@ -22,6 +22,10 @@ f) informează adultul cu handicap sau reprezentantul legal al acestuia cu privi
 
 g) promovează drepturile persoanelor cu handicap în toate activitățile pe care le întreprinde.
 
+h) identifică toate beneficiile care se cuvin adultului încadrat în grad de handicap acordate în baza certificatului de încadrare în grad de handicap;
+
+i) transmite în numele și pentru beneficiar certificatul de încadrare în grad de handicap, la solicitarea adultului încadrat în grad de handicap sau al reprezentantului legal al acestuia, după caz, în vederea acordării beneficiilor prevăzute la lit. h), tuturor autorităților și instituțiilor competente. Modelul solicitării se stabilește prin normele metodologice de aplicare a prezentei legi.
+
 (1^1) Pentru persoanele cu handicap a căror afecțiune a generat deficiențe funcționale și/sau structural-anatomice într-un stadiu ireversibil și care nu pot urma programe de recuperare, Comisia de evaluare este obligată să stabilească un termen permanent de valabilitate a certificatului fără a fi necesară prezentarea acestora la reevaluările periodice.
 
 (1^2) Pentru persoanele cu handicap, pentru care comisia de evaluare a stabilit anterior încadrarea în gradul de handicap grav, cu excepția celor prevăzute la alin. (1^1), evaluarea periodică se poate face la domiciliul persoanei, la cererea acesteia ori a reprezentantului său legal. Serviciul de evaluare complexă a persoanelor adulte cu handicap din cadrul direcțiilor generale de asistență socială și protecția copilului județene, respectiv locale ale sectoarelor municipiului București se deplasează la domiciliul persoanei după o prealabilă programare și informare a acesteia cu privire la data și ora efectuării evaluării periodice.
