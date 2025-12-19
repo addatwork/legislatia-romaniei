@@ -1,15 +1,15 @@
 {
   "cod": "cod-penal",
   "titlu": "Codul penal (Legea nr. 286/2009)",
-  "in_vigoare_din": "2025-10-02",
+  "in_vigoare_din": "2025-12-19",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 510 din 24 iulie 2009",
   "act_modificator": {
-    "titlu": "Legea nr. 142/2025",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 891 din 29 septembrie 2025",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/302606"
+    "titlu": "Legea nr. 232/2025",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 1164 din 16 decembrie 2025",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/305267"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/302157",
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/304554",
   "articole": 457,
   "cuprins": [
     {
