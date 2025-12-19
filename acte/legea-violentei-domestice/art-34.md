@@ -18,4 +18,4 @@ cale: ["Capitolul IV", "Secțiunea a 6-a"]
 
 (6) Imediat după confirmarea prevăzută la alin. (4), procurorul înaintează ordinul de protecție provizoriu, însoțit de documentele care au stat la baza emiterii și confirmării acestuia, judecătoriei competente în a cărei rază teritorială a fost emis, însoțit de o cerere pentru emiterea ordinului de protecție, întocmită potrivit prevederilor art. 40 alin. (3) lit. a) și art. 41.
 
-(7) În situația înaintării ordinului de protecție provizoriu potrivit prevederilor alin. (6), durata inițială pentru care a fost dispus se prelungește, de drept, cu durata necesară îndeplinirii procedurii judiciare de emitere a ordinului de protecție, cu informarea agresorului despre acest fapt.
+(7) În situația înaintării ordinului de protecție provizoriu potrivit prevederilor alin. (6), durata inițială pentru care a fost dispus se prelungește, de drept, până la soluționarea în primă instanță a cererii pentru emiterea ordinului de protecție. Procurorul comunică acest lucru de îndată unității de poliție care a înaintat ordinul de protecție provizoriu, care ia măsuri pentru informarea imediată a persoanelor ce făceau obiectul acestuia.
