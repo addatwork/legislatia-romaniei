@@ -10,6 +10,10 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (1^1) Prin excepție de la prevederile alin. (1), candidații care solicită obținerea categoriilor Tr, Tr1, Tb sau Tv, precum și candidații cu dizabilități fizice pot fi examinați de autoritatea competentă pe raza căreia se află școala de conducători auto autorizată unde aceștia au absolvit cursurile de pregătire teoretică și practică.
 
+(1^2) Persoanele care au obținut permisul de conducere pentru categoria A1 și solicită obținerea categoriei A2 sau A sunt exceptate de la susținerea probei teoretice, cu condiția de a fi acumulat o experiență de minimum 2 ani în conducerea unei motociclete din categoria A1 în cazul solicitării obținerii categoriei A2, respectiv cu condiția de a fi acumulat o experiență de minimum 2 ani în conducerea unei motociclete din categoria A2 în cazul solicitării obținerii categoriei A. Celelalte condiții prevăzute în prezenta ordonanță de urgență rămân aplicabile.
+
+(1^3) Persoanele care dețin permisul de conducere pentru categoria B la data intrării în vigoare a Legii nr. 240/2025 pentru completarea Ordonanței de urgență a Guvernului nr. 195/2002 privind circulația pe drumurile publice și fac dovada absolvirii cursurilor teoretice și practice pentru categoria A și solicită obținerea categoriei A sau A2 sunt exceptate de la susținerea probei teoretice, fiind necesare promovarea probei practice și îndeplinirea celorlalte condiții prevăzute de lege.
+
 (2) Forma și conținutul permisului de conducere se stabilesc prin ordin al ministrului afacerilor interne, care se publică în Monitorul Oficial al României, Partea I.
 
 (3) În localitățile în care autoritatea competentă autorizează desfășurarea cursurilor de pregătire și susținerea examenului pentru obținerea permisului de conducere, acestea se pot organiza, la cerere, și în limba minorității naționale respective.

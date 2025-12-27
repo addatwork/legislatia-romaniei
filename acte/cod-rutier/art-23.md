@@ -26,6 +26,8 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 (4^1) Persoanele care solicită participarea la examen pentru proba practică în vederea obținerii permisului de conducere sau a unor noi categorii trebuie să fie apte din punct de vedere medical, potrivit legii, să facă dovada pregătirii practice prin cursuri organizate de unități autorizate și să fi fost declarate «admise» de către autoritatea competentă la proba teoretică de verificare a cunoștințelor, potrivit legii.
 
+(4^2) Prin excepție de la prevederile alin. (4^1), persoanele care dețin permis de conducere categoria B1, obținut la vârsta de 16 ani sau 17 ani, sunt exceptate de la susținerea probei teoretice pentru obținerea permisului de conducere categoria B, cu condiția de a fi acumulat o experiență de minimum un an în conducerea unui vehicul din categoria B1 și de a îndeplini celelalte condiții prevăzute de lege.ˮ
+
 (5) Abrogat.
 
 (6) Pot fi atestați ca profesori de legislație sau instructori auto pentru pregătirea practică, fără școlarizare și susținerea examenului de atestare, polițiștii rutieri cu grad de ofițer cărora le-au încetat raporturile de serviciu și care și-au desfășurat activitatea neîntrerupt în ultimii 10 ani în structurile poliției rutiere.
