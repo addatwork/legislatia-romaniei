@@ -38,7 +38,7 @@ c) 12% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu
 
 (6) Nu pot beneficia de prevederile alin. (4):
 
-a) adulții cu handicap îngrijiți și protejați în centre rezidențiale publice, cu excepția centrului de tip respiro, ori în alte tipuri de instituții rezidențiale publice cu caracter social sau medico-social, în care se asigură întreținere completă din partea autorității administrației publice pe o perioadă mai mare de o lună;
+a) adulții cu handicap îngrijiți și protejați în centre rezidențiale, cu excepția centrului de tip respiro, ori în alte tipuri de instituții rezidențiale cu caracter social, medical sau medico-social, în care se asigură întreținere din partea autorității administrației publice pe o perioadă mai mare de o lună;
 
 b) persoanele cu handicap care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției;
 

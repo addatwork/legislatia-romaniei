@@ -16,6 +16,6 @@ cale: ["Capitolul III", "Secțiunea a 2-a"]
 
 a) părinții sau reprezentanții legali ai copilului cu handicap grav pentru care s-a stabilit măsură de protecție specială, în condițiile legii, la un asistent maternal sau într-un serviciu de tip rezidențial;
 
-b) adulții cu handicap grav sau reprezentanții lor legali, pe perioada în care adulții cu handicap grav se află în îngrijirea și protecția asistentului personal profesionist, în centre rezidențiale publice, cu excepția centrului de tip respiro, ori în alte tipuri de instituții rezidențiale publice cu caracter social, medico-social, în care se asigură întreținere completă din partea autorității administrației publice pe o perioadă mai mare de o lună;
+b) adulții cu handicap grav sau reprezentanții lor legali, pe perioada în care adulții cu handicap grav se află în îngrijirea și protecția asistentului personal profesionist, în centre rezidențiale, cu excepția centrului de tip respiro, ori în alte tipuri de instituții rezidențiale cu caracter social, medical și medico-social, în care se asigură întreținere din partea autorității administrației publice pe o perioadă mai mare de o lună;
 
 c) persoanele cu handicap grav care sunt reținute, arestate sau condamnate definitiv la o pedeapsă privativă de libertate, pe perioada reținerii, arestării ori a detenției.

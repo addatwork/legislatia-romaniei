@@ -18,6 +18,6 @@ d) să faciliteze accesul persoanelor cu handicap la noile tehnologii;
 
 e) să asigure accesul la informațiile publice pentru persoanele cu handicap;
 
-f) să asigure interpreți autorizați ai limbajului mimico-gestual și ai limbajului specific persoanelor cu surdocecitate;
+f) să asigure interpreți autorizați în limba semnelor române și ai limbajului specific persoanelor cu surdocecitate;
 
 g) să proiecteze și să deruleze, în colaborare sau în parteneriat cu persoanele juridice, publice ori private, programe de accesibilitate sau de conștientizare asupra importanței acesteia.

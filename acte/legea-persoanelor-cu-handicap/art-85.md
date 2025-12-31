@@ -14,11 +14,11 @@ cale: ["Capitolul VI"]
 
 (4) Comisia de evaluare este organ de specialitate al consiliului județean, după caz, al consiliului local al sectorului municipiului București, cu activitate decizională în materia încadrării persoanelor adulte în grad și tip de handicap și are următoarea componență:
 
-a) președinte - un medic de specialitate expertiză medicală a capacității de muncă, medicină internă, medicină de familie sau un medic de medicină generală, absolvent de cursuri de management în domeniul sociomedical;
+a) președinte - un medic primar sau specialist în una dintre specialitățile: expertiza medicală a capacității de muncă, medicină de familie, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică;
 
-a^1) vicepreședinte - un medic de specialitate expertiză medicală a capacității de muncă, medicină de familie sau un medic de medicină generală, propus de directorul executiv/directorul general al direcției generale de asistență socială și protecția copilului;
+a^1) vicepreședinte - un medic primar sau specialist în una dintre specialitățile: expertiza medicală a capacității de muncă, medicină de familie, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică, propus de directorul executiv/directorul general al direcției generale de asistență socială și protecția copilului;
 
-b) un medic de specialitate expertiză medicală a capacității de muncă, medicină de familie sau un medic de medicină generală, propus de direcția de sănătate publică județeană, respectiv a municipiului București;
+b) un medic primar sau specialist în una dintre specialitățile: expertiza medicală a capacității de muncă, medicină de familie, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică, propus de direcția de sănătate publică județeană, respectiv a municipiului București.
 
 c) un reprezentant desemnat de organizațiile neguvernamentale care desfășoară activități în beneficiul persoanelor cu handicap;
 
@@ -30,7 +30,7 @@ f) un membru licențiat în științe juridice și cu experiență în dizabilit
 
 (5) Componența nominală a comisiilor de evaluare se aprobă prin hotărâre de către consiliile județene sau, după caz, locale ale sectoarelor municipiului București, cu avizul Autorității Naționale pentru Persoanele cu Dizabilități.
 
-(6) Președintele comisiei de evaluare, fără a fi funcționar public, face parte din structura de personal a direcției generale de asistență socială și protecția copilului județene, respectiv a sectorului municipiului București.
+(6) Președintele comisiei de evaluare, fără a fi funcționar public, poate face parte din structura de personal a direcției.
 
 (7) Membrii comisiilor de evaluare, inclusiv președintele și vicepreședintele, au dreptul la o indemnizație de ședință echivalentă cu 5% din indemnizația președintelui consiliului județean, respectiv a primarilor sectoarelor municipiului București. Plata indemnizației se suportă din bugetele consiliilor județene, respectiv locale ale sectoarelor municipiului București. Cuantumul lunar brut al indemnizațiilor de ședință, pentru fiecare membru al comisiei de evaluare, nu poate depăși 35% din indemnizația președintelui consiliului județean, respectiv a primarilor sectoarelor municipiului București și se acordă proporțional cu numărul de ședințe la care a participat în luna respectivă.
 

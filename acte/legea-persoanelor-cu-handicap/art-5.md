@@ -20,7 +20,7 @@ cale: ["Capitolul I"]
 
 6. asistent personal al persoanei cu handicap grav - persoana care supraveghează, acordă asistență și îngrijire copilului sau adultului cu handicap grav, pe baza planului de abilitare-reabilitare pentru copilul cu handicap, respectiv a planului individual de servicii al persoanei adulte cu handicap;
 
-7. asistent personal profesionist - persoana fizică atestată care asigură la domiciliul său îngrijirea și protecția adultului cu handicap grav sau accentuat, aflat în condițiile precizate de lege;
+7. asistent personal profesionist - persoana fizică atestată care acordă asistență personală necesară vieții și integrării în comunitate, precum și pentru prevenirea izolării sau segregării de comunitate adultului cu handicap grav sau accentuat, aflat în condițiile prevăzute de lege;
 
 8. asistență vie - include asistența animală, ca de exemplu, câinele-ghid;
 
@@ -54,7 +54,7 @@ cale: ["Capitolul I"]
 
 23. manager de caz - membrul echipei pluridisciplinare care coordonează, monitorizează și evaluează îndeplinirea planului individual de servicii, precum și măsurile luate în legătură cu adultul cu handicap;
 
-23^1. măsuri de protecție - măsuri stabilite de comisia de evaluare a persoanelor adulte cu handicap, cuprinse în programul individual de reabilitare și integrare socială, referitoare la servicii sociale de tip asistent personal, asistent personal profesionist, servicii de îngrijire la domiciliu, echipă mobilă, servicii de asistență și suport, servicii de recuperare neuromotorie de tip ambulatoriu, centre de zi și/sau centre rezidențiale;
+23^1. măsuri de protecție - măsuri stabilite de comisia de evaluare a persoanelor adulte cu handicap, cuprinse în programul individual de reabilitare și integrare socială, referitoare la servicii sociale de tip: asistent personal, asistent personal profesionist, servicii de îngrijire la domiciliu, echipă mobilă, servicii de asistență și suport, servicii de recuperare neuromotorie de tip ambulatoriu, centre de zi și/sau centre rezidențiale, servicii de locuire asistată în comunitate pentru viață independentă de tip: locuință protejată, centre pentru viață independentă, precum și alte servicii de sprijin pentru viață independentă;
 
 24. plan individual de servicii - documentul care fixează obiective pe termen scurt, mediu și lung, precizând modalitățile de intervenție și sprijin pentru adulții cu handicap, prin care se realizează activitățile și serviciile precizate în programul individual de reabilitare și integrare socială;
 
