@@ -16,6 +16,6 @@ c) să coreleze pregătirea profesională a persoanelor cu handicap cu cerințel
 
 d) să creeze cadrul necesar pentru accesul la evaluare și orientare profesională în orice meserie, în funcție de abilitățile persoanelor cu handicap.
 
-(2) Evaluarea și orientarea profesională a adulților cu handicap se realizează de comisia de evaluare a persoanelor adulte cu handicap, în condițiile legii.
+(2) În vederea dezvoltării potențialului persoanelor cu handicap, acestea pot beneficia de servicii și activități de pregătire pentru muncă, precum și de angajare asistată.
 
 (3) Modalitățile de organizare și funcționare, de evaluare și de referire a beneficiarilor pentru angajare asistată se aprobă prin ordin al președintelui Autorității Naționale pentru Protecția Drepturilor Persoanelor cu Dizabilități.

@@ -8,7 +8,7 @@ cale: ["Capitolul VI"]
 
 (1) Odată cu emiterea certificatului de încadrare în grad și tip de handicap, comisia de evaluare are obligația de a elabora programul individual de reabilitare și integrare socială a adultului cu handicap.
 
-(2) Pentru elaborarea programului individual de reabilitare și integrare socială, comisia de evaluare va colabora cu persoana cu handicap sau cu reprezentantul legal al acesteia.
+(2) Programul individual de reabilitare și integrare socială a adultului cu handicap, prevăzut la alin. (1), se comunică serviciului de evaluare complexă a persoanelor adulte cu handicap, care are obligația de a-l aduce la cunoștință managerului de caz definit la art. 5 pct. 23 din lege.
 
 (3) Certificatul prevăzut la alin. (1) dă dreptul adultului cu handicap de a beneficia de dispozițiile prevăzute de lege pentru gradul de handicap respectiv.
 
