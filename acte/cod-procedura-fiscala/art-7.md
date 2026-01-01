@@ -48,7 +48,7 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 
 (9) Procedura de soluționare a contestațiilor nu se realizează în funcție de clasa/subclasa de risc.
 
-(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului.
+(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului. Clasa/Subclasa de risc fiscal se comunică contribuabilului, la cererea acestuia, prin orice mijloc de comunicare care asigură dovada primirii informației, cu excepția cazului în care obiective de interes general justifică restrângerea accesului la această informație.
 
 (11) Contribuabilul nu poate face obiecții cu privire la modul de stabilire a riscului și a clasei/subclasei de risc fiscal în care a fost încadrat.
 
