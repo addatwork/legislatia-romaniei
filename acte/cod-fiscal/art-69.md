@@ -14,7 +14,7 @@ a) stabilirea nivelului normelor de venit;
 
 b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior celui în care urmează a se aplica, precum și a coeficienților de corecție stabiliți prin consultarea consiliilor județene/Consiliului General al Municipiului București, după caz.
 
-(3) Norma de venit pentru fiecare activitate desfășurată de contribuabil nu poate fi mai mică decât salariul de bază minim brut pe țară garantat în plată, în vigoare la momentul stabilirii acesteia, înmulțit cu 12. Prevederile prezentului alineat se aplică și în cazul în care activitatea se desfășoară în cadrul unei asocieri fără personalitate juridică, norma de venit fiind stabilită pentru fiecare membru asociat.
+(3) Norma de venit pentru fiecare activitate desfășurată de contribuabil nu poate fi mai mică decât nivelul a 12 salarii de bază minime brute pe țară garantate în plată, în vigoare la data de 1 ianuarie a anului de realizare a venitului. Prevederile prezentului alineat se aplică și în cazul în care activitatea se desfășoară în cadrul unei asocieri fără personalitate juridică, norma de venit fiind stabilită pentru fiecare membru asociat.
 
 (4) La stabilirea normelor anuale de venit, plafonul de venit determinat prin înmulțirea cu 12 a salariului de bază minim brut pe țară garantat în plată reprezintă venitul net anual înainte de aplicarea criteriilor. Criteriile pentru stabilirea normelor de venit de către direcțiile generale regionale ale finanțelor publice sunt cele prevăzute în normele metodologice.
 

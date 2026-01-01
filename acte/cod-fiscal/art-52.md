@@ -14,7 +14,7 @@ cale: ["Titlul III"]
 
 (4) Microîntreprinderile care în cursul unui trimestru încep să desfășoare activități dintre cele prevăzute de art. 47 alin. (3) lit. f)-i) datorează impozit pe profit începând cu trimestrul respectiv.
 
-(5) Limitele fiscale prevăzute la art. 51 alin. (1), (4^1) și (4^2), precum și alin. (1) al prezentului articol se verifică pe baza veniturilor înregistrate cumulat de la începutul anului fiscal. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar precedent.
+(5) Limitele fiscale prevăzute la alin. (1) se verifică pe baza veniturilor înregistrate cumulat de la începutul anului fiscal. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar precedent.
 
 (5^1) În cazul microîntreprinderii care, în cursul anului, se găsește în situația prevăzută la art. 47 alin. (1^1), suplimentar față de regulile prevăzute la alin. (5), limita fiscală privitoare la plafonul de 250.000 euro, respectiv 100.000 euro începând cu 1 ianuarie 2026, prevăzută la alin. (1), se verifică luând în calcul veniturile acesteia cumulate cu veniturile întreprinderilor legate.
 

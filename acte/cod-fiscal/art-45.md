@@ -52,6 +52,18 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 
 (21) Contribuabilii care intră sub incidența art. 46^1 și art. 46^2 din titlul II^1, pe perioada aplicării acestor prevederi, sunt exceptați de la aplicarea prevederilor art. 18^1.
 
+(21^1) Contribuabilii care au scăzut valoarea imobilizărilor în curs de execuție/activelor potrivit indicatorilor I și A din cadrul art. 18^1 alin. (3), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, respectiv din cadrul art. 46^2 alin. (2), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, au obligația de a păstra în patrimoniu activele respective pe perioada rămasă din perioada egală cu jumătate din durata de utilizare economică, stabilită potrivit reglementărilor contabile aplicabile, dar nu mai mult de 5 ani. În cazul nerespectării obligației, pentru sumele respective se recalculează impozitul minim pe cifra de afaceri/impozitul specific pe cifra de afaceri și, după caz, se percep creanțe fiscale accesorii potrivit Legii nr. 207/2015 privind Codului de procedură fiscală, cu modificările și completările ulterioare, de la trimestrul/anul scăderii acestora, potrivit prevederilor art. 18^1 alin. (3), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, respectiv potrivit prevederilor art. 46^2 alin. (2), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv. În acest caz, contribuabilul are obligația depunerii declarației fiscale rectificative. Nu intră sub incidența acestor prevederi activele care se înscriu în oricare dintre următoarele situații:
+
+a) sunt transferate în cadrul operațiunilor de reorganizare, efectuate potrivit legii;
+
+b) sunt înstrăinate în procedura de lichidare/faliment, potrivit legii;
+
+c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile în care aceste situații sunt demonstrate sau confirmate în mod corespunzător de contribuabil. În cazul activelor furate, contribuabilul demonstrează furtul pe baza actelor doveditoare emise de organele judiciare;
+
+d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzute de lege.
+
+(21^2) Costurile excedentare ale îndatorării rezultate din tranzacții/operațiuni care au finanțat achiziția/producția imobilizărilor în curs de execuție/activelor stabilite potrivit prevederilor art. 18^1 alin. (3) și (12), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, respectiv potrivit prevederilor art. 46^2 alin. (2), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, se alocă, pentru aplicarea prevederilor art. 40^2 alin. (4) în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
+
 (22) În cazul grupului fiscal, prevederile art. 46^1 și 46^2 din titlul II^1 se aplică în mod corespunzător de către membri, în funcție de situația individuală.
 
 (23) Începând cu anul fiscal 2025, respectiv anul fiscal modificat care începe în anul 2025, trimiterea la prevederile art. 18^3 alin. (2) și (9) din cadrul art. 40^2 se consideră efectuată la prevederile art. 46^2 alin. (2) și (7).

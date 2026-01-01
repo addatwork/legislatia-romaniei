@@ -26,15 +26,17 @@ cale: ["Titlul IV", "Capitolul V"]
 
 a) în cazul titlurilor de valoare:
 
-(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
+(i) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
 
-(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
+(ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
 
 b) în cazul operațiunilor cu instrumente financiare derivate:
 
-(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
+(i) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
 
-(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii. Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/ răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
+(ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii.
+
+Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
 
 (8^2) Pentru calculul câștigului prevăzut la alin. (8^1), valoarea fiscală se determină prin aplicarea metodei prețului mediu ponderat, cuprinzând și costurile aferente transferului/ operațiunii, pe fiecare simbol, indiferent de perioada de deținere.
 
