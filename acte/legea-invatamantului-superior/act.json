@@ -1,14 +1,21 @@
 {
   "cod": "legea-invatamantului-superior",
   "titlu": "Legea învățământului superior (Legea nr. 199/2023)",
-  "in_vigoare_din": "2025-12-19",
+  "in_vigoare_din": "2026-01-19",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 614 din 5 iulie 2023",
-  "act_modificator": {
-    "titlu": "Legea nr. 235/2025",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 1.163 din 16 decembrie 2025",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/305241"
-  },
+  "act_modificator": [
+    {
+      "titlu": "Legea nr. 16/2026",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 29 din 16 ianuarie 2026",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/306445"
+    },
+    {
+      "titlu": "Legea nr. 17/2026",
+      "publicare": "Monitorul Oficial al României, Partea I, nr. 29 din 16 ianuarie 2026",
+      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/306447"
+    }
+  ],
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/271898",
   "articole": 266,
   "anexe": 1,

@@ -40,6 +40,8 @@ cale: []
 
 17. Certificarea rezultatelor învățării reprezintă procesul prin care se confirmă în mod formal rezultatele învățării dobândite de persoana care învață, în urma unui proces de evaluare.
 
+17^1. Cerințele educaționale speciale (CES) reprezintă necesitățile educaționale suplimentare, complementare obiectivelor generale ale educației, adaptate particularităților individuale și celor caracteristice unei anumite deficiențe/dizabilități sau tulburări/dificultăți de învățare ori de altă natură, precum și o asistență complexă de natură medicală, socială și/sau educațională.
+
 18. Clasificarea europeană a ocupațiilor - ESCO este clasificarea multilingvă europeană a aptitudinilor, competențelor și ocupațiilor. ESCO descrie, identifică și clasifică ocupațiile și competențele profesionale relevante pentru piața muncii din Uniunea Europeană și educație și formare profesională.
 
 19. Clasificarea internațională standard a educației (ISCED-F 2013) este clasificarea internațională de referință pentru organizarea programelor de educație și a calificărilor aferente pe domenii și niveluri educaționale.
