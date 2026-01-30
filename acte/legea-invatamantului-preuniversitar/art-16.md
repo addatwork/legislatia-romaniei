@@ -26,6 +26,8 @@ f) cu minimum 50 de elevi sau minimum 50 de elevi și/sau preșcolari, în cazul
 
 (4) Prin excepție de la prevederile alin. (1), unitățile de învățământ care școlarizează pe filiera vocațională cu profil teologic, la cererea cultelor recunoscute de stat, precum și unitățile de învățământ special, la cererea părinților/ reprezentanților legali, pot funcționa cu personalitate juridică și cu efective mai mici de elevi.
 
+(4^1) Prin excepție de la prevederile alin. (1), liceele tehnologice cu profil preponderent agricol și silvic, precum și liceele care școlarizează peste 75% din numărul de elevi în sistem dual pot funcționa cu personalitate juridică și cu efective mai mici de elevi.
+
 (5) Prin excepție de la prevederile alin. (1), unitățile de învățământ preuniversitar din sistemul de apărare, ordine publică și securitate națională, la cererea ministerului/instituției de resort, pot funcționa cu efective mai mici de elevi și cu menținerea personalității juridice.
 
 (6) Autoritățile administrației publice locale, în baza avizului conform al DJIP/DMBIP, aprobă organizarea, funcționarea și, după caz, desființarea unor structuri ale unității de învățământ, fără personalitate juridică.
