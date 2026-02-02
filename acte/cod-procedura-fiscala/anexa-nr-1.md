@@ -48,7 +48,7 @@ Veniturile brute totale dintr-o vânzare sau răscumpărare înseamnă suma tota
 
 6^1. în cazul oricărei participații în capitalurile proprii deținute într-o entitate de investiții care este o construcție juridică, rolul (rolurile) în temeiul căruia (cărora) persoana care face obiectul raportării este un deținător de participații în capitalurile proprii;
 
-7. în cazul oricărui cont care nu este descris la pct. 5 sau la pct. 6, cuantumul brut total plătit sau creditat titularului de cont în legătură cu respectivul cont în cursul anului calendaristic relevant sau al altei perioade de raportare adecvate în legătură cu care instituția financiară raportoare este debitoare sau datoare să îl plătească, inclusiv cuantumul agregat al oricăror rambursări plătite titularului de cont în cursul anului calendaristic relevant sau al altei perioade de raportare adecvate.
+7. în cazul oricărui cont care nu este descris la pct. 5 sau la pct. 6, cuantumul brut total plătit sau creditat titularului de cont în legătură cu respectivul cont în cursul anului calendaristic relevant sau al altei perioade de raportare adecvate în legătură cu care instituția financiară raportoare este debitoare sau datoare să îl plătească, inclusiv cuantumul agregat al oricăror răscumpărări plătite titularului de cont în cursul anului calendaristic relevant sau al altei perioade de raportare adecvate.
 
 B. Informațiile trebuie raportate în moneda în care este exprimat contul, iar informațiile raportate trebuie să identifice moneda în care este exprimată fiecare sumă. În cazul unui cont exprimat în mai multe monede, instituția financiară raportoare poate alege să raporteze informațiile într-o monedă în care este exprimat contul și este obligată să identifice moneda în care este raportat contul.
 
