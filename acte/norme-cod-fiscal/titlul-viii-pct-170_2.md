@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 # Punctul 170^2 din titlul VIII
 
-(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, care sunt exportate, accizele virate la bugetul de stat pot fi restituite dacă se face dovada că produsele accizabile au părăsit teritoriul Uniunii Europene.
+(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, care sunt exportate, accizele virate la bugetul de stat pot fi restituite dacă se face dovada că produsele accizabile au părăsit teritoriul Uniunii Europene.
 
 (2) Exportatorul anunță în scris autoritatea vamală teritorială despre intenția de a exporta produsele accizabile, cu cel puțin 2 zile lucrătoare înainte de expediere.
 

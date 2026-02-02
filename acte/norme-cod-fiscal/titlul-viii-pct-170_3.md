@@ -8,23 +8,23 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 (1) În aplicarea art. 444^1 alin. (1) din Codul fiscal, nu intră sub incidența sistemului de marcare:
 
-a) produsele accizabile prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal supuse marcării, care provin din producția internă și sunt destinate exportului sau livrării în alt stat membru;
+a) produsele accizabile prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal supuse marcării, care provin din producția internă și sunt destinate exportului sau livrării în alt stat membru;
 
-b) produsele accizabile prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal supuse marcării, provenite din import, aflate în regim de tranzit sau de import temporar.
+b) produsele accizabile prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal supuse marcării, provenite din import, aflate în regim de tranzit sau de import temporar.
 
 (2) În aplicarea art. 444^1 alin. (3) din Codul fiscal:
 
-a) operatorii economici care produc și comercializează în România produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal au obligația de a aplica timbrele pe produse, în locurile de producție, înainte de comercializare;
+a) operatorii economici care produc și comercializează în România produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal au obligația de a aplica timbrele pe produse, în locurile de producție, înainte de comercializare;
 
-b) operatorii economici care achiziționează din teritoriul Uniunii Europene produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal au obligația de a aplica timbrele pe produse, în locurile de recepție autorizate, atunci când furnizorul extern nu aplică timbrele. În această situație, timbrele se aplică înainte de comercializarea pe teritoriul României, dar nu mai târziu de data de 25 a lunii următoare celei în care accizele au devenit exigibile;
+b) operatorii economici care achiziționează din teritoriul Uniunii Europene produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal au obligația de a aplica timbrele pe produse, în locurile de recepție autorizate, atunci când furnizorul extern nu aplică timbrele. În această situație, timbrele se aplică înainte de comercializarea pe teritoriul României, dar nu mai târziu de data de 25 a lunii următoare celei în care accizele au devenit exigibile;
 
-c) operatorii economici care importă produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal au obligația de a aplica timbrele pe produse, în antrepozite vamale, antrepozite libere sau zone libere, atunci când furnizorul extern nu aplică timbrele.
+c) operatorii economici care importă produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal au obligația de a aplica timbrele pe produse, în antrepozite vamale, antrepozite libere sau zone libere, atunci când furnizorul extern nu aplică timbrele.
 
 (3) Dimensiunile timbrelor sunt prevăzute în anexa nr. 40, care face parte integrantă din prezentele norme metodologice.
 
 (4) Timbrele sunt hârtii de valoare cu regim special și se realizează de către Compania Națională «Imprimeria Națională» - S.A. prin emisiuni identificate printr-un cod și o serie de emisiune aprobate de către direcția specializată cu atribuții de control din cadrul Agenției Naționale de Administrare Fiscală.
 
-(5) Timbrele pentru marcarea produselor prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal sunt inscripționate cu următoarele elemente:
+(5) Timbrele pentru marcarea produselor prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal sunt inscripționate cu următoarele elemente:
 
 a) denumirea operatorului economic cu drept de marcare și codul de marcare atribuit acestuia;
 
@@ -34,17 +34,17 @@ c) seria și numărul care identifică în mod unic timbrul.
 
 (6) Inscripționarea pe timbre a elementelor prevăzute la alin. (5) se poate face codificat, modalitatea de citire a codului fiind pusă la dispoziția organelor în drept de către Compania Națională «Imprimeria Națională» - S.A., la solicitarea acestora.
 
-(7) În cazul produselor prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, timbrele se aplică pe ambalajele individuale, pachete din carton sau celofanate ori cutii din diferite materiale în care sunt prezentate pentru vânzare aceste produse.
+(7) În cazul produselor prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, timbrele se aplică pe ambalajele individuale, pachete din carton sau celofanate ori cutii din diferite materiale în care sunt prezentate pentru vânzare aceste produse.
 
 (8) În situația în care dimensiunile timbrelor nu permit includerea în întregime a denumirii operatorilor economici cu drept de marcare, se inscripționează prescurtările sau inițialele stabilite de fiecare operator economic, de comun acord cu Compania Națională «Imprimeria Națională» - S.A.
 
-(9) Fiecărui operator economic cu drept de marcare i se atribuie un cod de marcare compus din 13 caractere. În cazul operatorilor economici care produc și comercializează în România, achiziționează din teritoriul Uniunii Europene ori importă produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, codul de marcare este codul de acciză.
+(9) Fiecărui operator economic cu drept de marcare i se atribuie un cod de marcare compus din 13 caractere. În cazul operatorilor economici care produc și comercializează în România, achiziționează din teritoriul Uniunii Europene ori importă produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, codul de marcare este codul de acciză.
 
-(10) În aplicarea prevederilor art. 444^1 alin. (12) din Codul fiscal, în vederea eliberării timbrelor, operatorii economici care produc și comercializează în România, achiziționează din teritoriul Uniunii Europene ori importă produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, după caz, depun o notă de comandă la autoritatea vamală teritorială. Modelul notei de comandă este prevăzut în anexa nr. 41, care face parte integrantă din prezentele norme metodologice.
+(10) În aplicarea prevederilor art. 444^1 alin. (12) din Codul fiscal, în vederea eliberării timbrelor, operatorii economici care produc și comercializează în România, achiziționează din teritoriul Uniunii Europene ori importă produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, după caz, depun o notă de comandă la autoritatea vamală teritorială. Modelul notei de comandă este prevăzut în anexa nr. 41, care face parte integrantă din prezentele norme metodologice.
 
 (11) Nota de comandă se depune în trei exemplare și este însoțită de următoarele documente:
 
-a) contractul de achiziție a produselor accizabile supuse marcării, în copie, în cazul operatorului economic care achiziționează din teritoriul Uniunii Europene ori importă produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal;
+a) contractul de achiziție a produselor accizabile supuse marcării, în copie, în cazul operatorului economic care achiziționează din teritoriul Uniunii Europene ori importă produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal;
 
 b) situația livrărilor de produse accizabile marcate pe ultimele șase luni, după caz.
 
@@ -68,9 +68,9 @@ c) al treilea exemplar se păstrează de către autoritatea vamală teritorială
 
 (16) Eliberarea timbrelor se face de către Compania Națională «Imprimeria Națională» - S.A.
 
-(17) În cazul produselor prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, achiziționate din teritoriul Uniunii Europene sau importate, după caz, pentru care aplicarea timbrelor se face de către furnizorul extern, expedierea timbrelor în vederea aplicării pe produse se realizează în termen de 15 zile lucrătoare de la eliberarea timbrelor de către Compania Națională «Imprimeria Națională» - S.A., de către operatorii economici care achiziționează din teritoriul Uniunii Europene sau importă produsele.
+(17) În cazul produselor prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, achiziționate din teritoriul Uniunii Europene sau importate, după caz, pentru care aplicarea timbrelor se face de către furnizorul extern, expedierea timbrelor în vederea aplicării pe produse se realizează în termen de 15 zile lucrătoare de la eliberarea timbrelor de către Compania Națională «Imprimeria Națională» - S.A., de către operatorii economici care achiziționează din teritoriul Uniunii Europene sau importă produsele.
 
-(18) După expirarea termenului de 15 zile, timbrele neexpediate în termen se returnează, de către operatorii economici care achiziționează din teritoriul Uniunii Europene sau importă, după caz, produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, Companiei Naționale «Imprimeria Națională» - S.A., în vederea distrugerii.
+(18) După expirarea termenului prevăzut la alin. (17), timbrele neexpediate în termen se returnează, de către operatorii economici care achiziționează din teritoriul Uniunii Europene sau importă, după caz, produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, Companiei Naționale «Imprimeria Națională» - S.A., în vederea distrugerii.
 
 (19) În cazul importurilor de produse accizabile supuse marcării, expedierea timbrelor către furnizorul extern se face numai ca bagaj neînsoțit, în regim vamal de export temporar. În vederea acordării acestui regim vamal, operatorul economic care importă produsele va prezenta autorității vamale competente:
 
@@ -82,7 +82,7 @@ c) autorizația de operator economic cu produse supuse accizelor nearmonizate, �
 
 (20) Reimportul timbrelor se realizează odată cu importul produselor accizabile marcate.
 
-(21) Operatorii economici cu drept de marcare, care produc și comercializează în România produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, au obligația utilizării timbrelor aprobate prin nota de comandă în termen de 6 luni de la eliberarea acestora de către Compania Națională «Imprimeria Națională» - S.A. La expirarea acestui termen, timbrele neutilizate și timbrele deteriorate în procesul de marcare se restituie Companiei Naționale «Imprimeria Națională» - S.A., în vederea distrugerii. Termenul de restituire nu poate depăși 6 luni de la expirarea termenului de utilizare a marcajelor.
+(21) Operatorii economici cu drept de marcare, care produc și comercializează în România produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, au obligația utilizării timbrelor aprobate prin nota de comandă în termen de 6 luni de la eliberarea acestora de către Compania Națională «Imprimeria Națională» - S.A. La expirarea acestui termen, timbrele neutilizate și timbrele deteriorate în procesul de marcare se restituie Companiei Naționale «Imprimeria Națională» - S.A., în vederea distrugerii. Termenul de restituire nu poate depăși 6 luni de la expirarea termenului de utilizare a marcajelor.
 
 (22) Operatorii economici cu drept de marcare sunt obligați să transmită lunar, până la data de 15 inclusiv a fiecărei luni, autorității vamale teritoriale evidența achiziționării, utilizării și returnării timbrelor pentru luna anterioară celei în care se face raportarea, potrivit modelului prevăzut în anexa nr. 42, care face parte integrantă din prezentele norme metodologice.
 
@@ -96,10 +96,10 @@ c) autorizația de operator economic cu produse supuse accizelor nearmonizate, �
 
 (27) Distrugerea timbrelor neutilizate și a celor deteriorate în procesul de marcare se face cu aprobarea autorității vamale teritoriale și sub supraveghere vamală, conform procedurii aprobate prin ordin al președintelui Autorității Vamale Române, care se publică în Monitorul Oficial al României, Partea I.
 
-(28) Contravaloarea timbrelor se asigură de la bugetul de stat, din valoarea accizelor aferente produselor prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, supuse marcării, astfel:
+(28) Contravaloarea timbrelor se asigură de la bugetul de stat, din valoarea accizelor aferente produselor prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, supuse marcării, astfel:
 
-a) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 165 alin. (6) teza a doua, operatorii economici care produc și vând în România deduc lunar numai contravaloarea timbrelor aferente cantităților de produse vândute pe teritoriul României, pentru care a intervenit exigibilitatea accizelor în cursul lunii respective. Contravaloarea timbrelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA;
+a) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 165 alin. (6) teza a doua și a treia, după caz, operatorii economici care produc și vând în România deduc lunar exclusiv contravaloarea timbrelor aferente cantităților de produse vândute pe teritoriul României pentru care a intervenit exigibilitatea accizelor în cursul lunii respective. Contravaloarea timbrelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA;
 
-b) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 165 alin. (6) teza a doua, operatorii economici care achiziționează din teritoriul Uniunii Europene deduc lunar numai contravaloarea timbrelor aferente cantităților de produse recepționate pentru care a intervenit exigibilitatea accizelor în cursul lunii respective. Contravaloarea timbrelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA;
+b) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 165 alin. (6) teza a doua și a treia, după caz, operatorii economici care achiziționează din teritoriul Uniunii Europene deduc lunar exclusiv contravaloarea timbrelor aferente cantităților de produse recepționate pentru care a intervenit exigibilitatea accizelor în cursul lunii respective. Contravaloarea timbrelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA;
 
-c) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 165 alin. (6) teza a doua, operatorul economic care importă deduce cu ocazia fiecărei operațiuni de import de produse marcate numai contravaloarea timbrelor aferente cantităților de produse efectiv importate. Contravaloarea timbrelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA.
+c) din suma ce urmează a se vira bugetului de stat cu titlu de accize, determinată potrivit prevederilor pct. 165 alin. (6) teza a doua și a treia, după caz, operatorul economic care importă deduce cu ocazia fiecărei operațiuni de import de produse marcate exclusiv contravaloarea timbrelor aferente cantităților de produse efectiv importate. Contravaloarea timbrelor ce urmează a se deduce din accize se determină pe baza prețurilor fără TVA.

@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 # Punctul 170^1 din titlul VIII
 
-(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, pentru care accizele nearmonizate au fost plătite în România și care ulterior sunt livrate intracomunitar, accizele virate la bugetul de stat pot fi restituite dacă livrarea este însoțită de documentul prevăzut în anexa nr. 46, care face parte integrantă din prezentele norme metodologice, și dacă se face dovada că produsele au fost recepționate în statul membru de destinație.
+(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, pentru care accizele nearmonizate au fost plătite în România și care ulterior sunt livrate intracomunitar, accizele virate la bugetul de stat pot fi restituite dacă livrarea este însoțită de documentul prevăzut în anexa nr. 46, care face parte integrantă din prezentele norme metodologice, și dacă se face dovada că produsele au fost recepționate în statul membru de destinație.
 
 (2) Antrepozitarul anunță în scris autoritatea vamală teritorială despre intenția de a expedia produsele accizabile într-un alt stat membru, cu cel puțin 2 zile lucrătoare înainte de expediere.
 

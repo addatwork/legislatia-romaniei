@@ -6,11 +6,11 @@ cale: ["Titlul VIII"]
 
 # Anexa nr. 45 la titlul VIII
 
-Nr. înregistrare …………..
+Nr. înregistrare .......................
 
-Data …………….
+Data ..................................
 
-CERERE privind acordarea autorizației de operator economic cu produse supuse accizelor nearmonizate prevăzute la art. 439 alin. (2) lit. a) - c) și f) din Codul fiscal (atașați numărul suplimentar de pagini necesar pentru a asigura informațiile complete)
+CERERE privind acordarea autorizației de operator economic cu produse supuse accizelor nearmonizate prevăzute la art. 439 alin. (2) lit. a) - c), f) și g) din Codul fiscal (atașați numărul suplimentar de pagini necesar pentru a asigura informațiile complete)
 
 I. INFORMAȚII GENERALE
 
@@ -18,25 +18,25 @@ I. INFORMAȚII GENERALE
 
 2. Adresa
 
-Județul.................................................
+Județul …………………….
 
-Sectorul..............................................
+Sectorul ……………...........
 
-Localitatea........................................
+Localitatea ………………..
 
-Strada................................................
+Strada …………………….
 
-Nr............ Bloc............. Scara.........
+Nr. …Bloc. …Scara. ……..
 
-Etaj................... Ap............................
+Etaj ……….. Ap …………
 
-Cod poștal.......................
+Cod poștal………….
 
 3. Telefon
 
 4. Fax
 
-5. Adresă de e-mail
+5. Adresă e-mail
 
 6. Codul de identificare fiscală
 
@@ -50,43 +50,21 @@ Cod poștal.......................
 
 11. Arătați dacă operatorul economic (sau în cazul în care operatorul economic este persoană juridică, oricare dintre administratorii săi) a fost condamnat definitiv în ultimii 5 ani pentru infracțiunile prevăzute în legislația fiscală.
 
-Da
+Da Nu
 
-[ ] Nu
+[ ] [ ]
 
-[ ] 12. Anexați confirmarea organului fiscal cu privire la calitatea de plătitor de accize, după caz.
+12. Anexați confirmarea organului fiscal cu privire la calitatea de plătitor de accize, după caz.
 
 13. Anexați copiile contractelor de achiziție încheiate între operatorul economic și partenerul extern, sau ale contractelor de prestări servicii, după caz.
 
 14. Anexați un certificat constatator, eliberat de Oficiul Național al Registrului Comerțului, din care să rezulte: capitalul social, asociații, obiectul de activitate, administratorii, precum și copia certificatului de înregistrare eliberat potrivit reglementărilor în vigoare.
 
-II. INFORMAȚII PRIVIND LOCUL UNDE URMEAZĂ SĂ FIE PRODUSE/ RECEPȚIONATE PRODUSELE (pentru fiecare locație se depune separat câte o parte a II-a)
+II. INFORMAȚII PRIVIND LOCUL UNDE URMEAZA SA FIE PRODUSE/ RECEPȚIONATE PRODUSELE (pentru fiecare locație se depune separat câte o parte a II-a)
 
-1. Adresa locului unde se produc/ recepționează produsele
-
-Județul...................................
-
-Sectorul.................................
-
-Localitatea............................
-
-Strada...................................
-
-Nr........ Bloc ... Scara...........
-
-Etaj................ Ap...................
-
-Cod poștal.............................
-
-2. Enumerați tipurile de produse accizabile ce urmează a fi produse/ achiziționate/importate, cantitatea de produse estimată a fi produsă/ achiziționată intracomunitar/ importată la nivelul unui an
-
-[ ] produse care conțin tutun, destinate inhalării fără ardere, cu încadrarea tarifară NC 2404 11 00, inclusiv cele conținute în rezerve livrate împreună cu țigări electronice și alte dispozitive de vaporizare electrice personale similare de la codul NC 8543 40 00_ kg.
-
-[ ] lichide cu sau fără nicotină, destinate inhalării fără ardere, cu încadrarea tarifară NC 2404 12 00, 2404 19 90, inclusiv cele conținute în rezerve livrate împreună cu țigări electronice și alte dispozitive de vaporizare electrice personale similare de la codul NC 8543 40 00 _ ml.
-
-[ ] produse destinate inhalării fără ardere, care conțin înlocuitori de tutun, cu sau fără nicotină cu încadrarea tarifară NC 2404 12 00, 2404 19 10, inclusiv cele conținute în rezerve livrate împreună cu țigări electronice și alte dispozitive de vaporizare electrice personale similare de la codul NC 8543 40 00__ kg.
-
-[ ] produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală, prezentate sub formă de pulbere sau particule sau în orice combinație a formelor respective, comercializate în porții ambalate în pliculețe, cu încadrarea tarifară NC 2404 91 90___kg.
+| 1. Adresa locului unde se produc/ recepționează produsele | Județul ……………………. Sectorul ……………........... Localitatea ……………….. Strada ……………………. Nr. …Bloc. …Scara. …….. Etaj ……….. Ap ………… Cod poștal…………. |
+| --- | --- |
+| 2. Enumerați tipurile de produse accizabile ce urmează a fi produse/ achiziționate/importate, cantitatea de produse estimată a fi produsă/ achiziționată intracomunitar/ importată la nivelul unui an | [ ] produse care conțin tutun, destinate inhalării fără ardere, cu încadrarea tarifară NC 2404 11 00, inclusiv cele conținute în rezerve livrate împreună cu țigări electronice și alte dispozitive de vaporizare electrice personale similare de la codul NC 8543 40 00…. kg. [ ] lichide cu sau fără nicotină, destinate inhalării fără ardere, cu încadrarea tarifară NC 2404 12 00, 2404 19 90, inclusiv cele conținute în rezerve livrate împreună cu țigări electronice și alte dispozitive de vaporizare electrice personale similare de la codul NC 8543 40 00 … ml. [ ] produse destinate inhalării fără ardere, care conțin înlocuitori de tutun, cu sau fără nicotină cu încadrarea tarifară NC 2404 12 00, 2404 19 10, inclusiv cele conținute în rezerve livrate împreună cu țigări electronice și alte dispozitive de vaporizare electrice personale similare de la codul NC 8543 40 00 ….. kg. [ ] produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală, prezentate sub formă de pulbere sau particule sau în orice combinație a formelor respective, comercializate în porții ambalate în pliculețe, cu încadrarea tarifară NC 2404 91 90 … kg. [ ] tutunuri pentru mestecat și tutunuri pentru uz nazal de la codul NC 2403 99 10 00 … kg. |
 
 III. INFORMAȚII PRIVIND GARANȚIA
 
@@ -106,12 +84,10 @@ Declarația garantului propus cu privire la intenția de a asigura garanția ban
 
 Cunoscând dispozițiile art. 326 privind falsul în declarații, din Codul penal, declar că datele înscrise în acest formular sunt corecte și complete.
 
-………………………
+………………………….
 
 Numele și prenumele
 
-………………………..
-
-………………………..
+…………………….
 
 Data

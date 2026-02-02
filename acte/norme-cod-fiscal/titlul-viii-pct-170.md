@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul II", "Secțiunea a 3-a"]
 
 # Punctul 170 din titlul VIII
 
-(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. a)-c) și f) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
+(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. a)-c), f) și g) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
 
 (2) Pentru obținerea autorizației prevăzute la alin. (1), operatorul economic depune o cerere, potrivit modelului din anexa nr. 45, care face parte integrantă din prezentele norme metodologice, însoțită de documentele prevăzute în aceasta.
 
