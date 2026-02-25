@@ -1,28 +1,16 @@
 {
   "cod": "legea-venitului-minim-de-incluziune",
   "titlu": "Venitul minim de incluziune (Legea nr. 196/2016)",
-  "in_vigoare_din": "2023-04-01",
-  "forma": "consolidată, prima din istoric",
+  "in_vigoare_din": "2026-02-25",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 882 din 3 noiembrie 2016",
-  "act_modificator": [
-    {
-      "titlu": "Legea nr. 226/2021",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 891 din 16 septembrie 2021",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/246430"
-    },
-    {
-      "titlu": "Ordonanța de urgență a Guvernului nr. 114/2022",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 844 din 29 august 2022",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/258691"
-    },
-    {
-      "titlu": "Legea nr. 56/2023",
-      "publicare": "Monitorul Oficial al României, Partea I, nr. 188 din 6 martie 2023",
-      "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/265517"
-    }
-  ],
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/265018",
-  "articole": 114,
+  "act_modificator": {
+    "titlu": "Ordonanța de urgență a Guvernului nr. 7/2026",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 146 din 25 februarie 2026",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/307573"
+  },
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/307023",
+  "articole": 115,
   "cuprins": [
     {
       "nivel": 0,
