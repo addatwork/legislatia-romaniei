@@ -32,7 +32,11 @@ c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile �
 
 d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzute de lege.
 
-(9) Prin excepție de la prevederile art. 28 alin. (5) lit. b), contribuabilii care beneficiază de prevederile alin. (1) nu pot opta pentru metoda de amortizare accelerată pentru activele respective.
+(9) Contribuabilii care aplică prevederile alin. (1) nu pot opta pentru metoda de amortizare accelerată/superaccelerată, potrivit art. 28 alin. (5) lit. b) și alin. (8^1), pentru activele respective. Prin excepție de la aceste prevederi, în cazul în care scutirea de impozit se aplică în anul 2026 pentru subgrupa 2.1 - Echipamente tehnologice, respectiv mașini, unelte și instalații de lucru, precum și pentru computere și echipamente periferice ale acestora contribuabilii pot opta pentru amortizarea accelerată potrivit prevederilor art. 28 alin. (5) lit. b). Pentru contribuabilii care intră sub incidența prevederilor art. 16 alin. (5), excepția prevăzută în cadrul prezentului alineat se aplică pentru anul fiscal modificat care începe în anul 2026. În cazul contribuabililor prevăzuți la art. 16 alin. (5), se aplică și următoarele reguli:
+
+a) în cazul contribuabililor care optează pentru modificarea anului calendaristic și primul an fiscal modificat începe în anul 2026, excepția prevăzută în cadrul prezentului alineat se aplică pentru perioada corespunzătoare anului modificat care începe în anul 2026 care nu cuprinde perioada din anul calendaristic cuprinsă între 1 ianuarie și ziua anterioară primei zile a anului fiscal modificat pentru care contribuabilul a optat;
+
+b) în cazul contribuabililor care optează ca anul fiscal modificat să redevină an fiscal calendaristic și ultimul an fiscal modificat se încheie în anul 2026, excepția prevăzută în cadrul prezentului alineat se aplică pentru perioada 1 ianuarie-31 decembrie 2026, inclusiv.
 
 (10) Contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) aplică prevederile prezentului articol în mod corespunzător pentru anul fiscal modificat.
 

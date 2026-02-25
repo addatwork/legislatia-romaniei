@@ -6,7 +6,7 @@ cale: ["Titlul III"]
 
 # Articolul 54 - Reguli de determinare a condițiilor de aplicare a sistemului de impunere pe veniturile microîntreprinderilor
 
-(1) Pentru încadrarea în condițiile privind nivelul veniturilor prevăzute la art. 47 alin. (1) lit. c) și la art. 52 alin. (1) se iau în calcul aceleași elemente care constituie baza impozabilă prevăzută la art. 53.
+(1) Pentru încadrarea în condițiile privind nivelul veniturilor prevăzute la art. 47 alin. (1) lit. c) și la art. 52 alin. (1) se iau în calcul veniturile care constituie cifra de afaceri definită potrivit reglementărilor contabile aplicabile. Pentru aplicarea prevederilor art. 52 alin. (1), la calculul cifrei de afaceri se adaugă și veniturile din transferul mijloacelor fixe/terenurilor înregistrate cumulat de la începutul anului fiscal, în situația în care microîntreprinderea transferă, în cursul anului fiscal, mai mult de un activ din oricare subgrupă, astfel cum sunt prevăzute în Catalogul privind clasificarea și duratele normale de funcționare a mijloacelor fixe, aprobat prin hotărâre a Guvernului, respectiv mai mult de un teren.
 
 (2) Verificarea aplicării prevederilor art. 47 alin. (1) lit. h) și i), alin. (4) și art. 52 alin. (7) se efectuează pe baza unei proceduri aprobate prin ordin al președintelui A.N.A.F.
 

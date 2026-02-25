@@ -39,3 +39,7 @@ n) veniturile înregistrate printr-un sediu permanent dintr-un stat străin, în
 o) sumele primite ca urmare a restituirii cotei-părți din aporturile acționarilor/asociaților, cu ocazia reducerii capitalului social, potrivit legii.
 
 p) veniturile din reversarea ajustării creanțelor rezultate din operațiuni legate de capitalul social subscris și nevărsat, înregistrate ca active financiare potrivit reglementărilor contabile conforme cu Standardele internaționale de raportare financiară aplicabile instituțiilor de credit persoane juridice române constituite în conformitate cu prevederile Legii nr. 207/2022 pentru reglementarea unor măsuri privind cadrul general aplicabil constituirii și funcționării băncilor de dezvoltare din România, cu modificările și completările ulterioare.
+
+r) veniturile reprezentând diferența de credit fiscal pentru cheltuielile de cercetare-dezvoltare care se compensează sau se restituie în conformitate cu prevederile art. 20^1;
+
+s) veniturile reprezentând bonificația acordată de către organul fiscal.

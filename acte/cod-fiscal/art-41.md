@@ -16,9 +16,9 @@ cale: ["Titlul II", "Capitolul IV"]
 
 (5) Următorii contribuabili au obligația de a declara și plăti impozitul pe profit, astfel:
 
-a) persoanele juridice române prevăzute la art. 15 au obligația de a declara și plăti impozitul pe profit, anual, până la data de 25 februarie inclusiv a anului următor celui pentru care se calculează impozitul, cu excepția celor care intră sub incidența prevederilor art. 16 alin. (5), care au obligația să depună declarația și să plătească impozitul pe profit aferent anului fiscal respectiv până la data de 25 a celei de-a doua luni inclusiv de la închiderea anului fiscal modificat;
+a) persoanele juridice române prevăzute la art. 15 au obligația de a declara și plăti impozitul pe profit, anual, până la termenele prevăzute la art. 42;
 
-b) contribuabilii care obțin venituri majoritare din cultura cerealelor, a plantelor tehnice și a cartofului, pomicultură și viticultură au obligația de a declara și de a plăti impozitul pe profit anual, până la data de 25 februarie inclusiv a anului următor celui pentru care se calculează impozitul, cu excepția celor care intră sub incidența prevederilor art. 16 alin. (5), care au obligația să depună declarația și să plătească impozitul pe profit aferent anului fiscal respectiv până la data de 25 a celei de-a doua luni inclusiv de la închiderea anului fiscal modificat;
+b) contribuabilii care obțin venituri majoritare din cultura cerealelor, a plantelor tehnice și a cartofului, pomicultură și viticultură au obligația de a declara și de a plăti impozitul pe profit anual, până la termenele prevăzute la art. 42;
 
 c) contribuabilii prevăzuți la art. 13 alin. (1) lit. d) au obligația de a declara și plăti impozit pe profit trimestrial, conform alin. (1).
 
@@ -39,6 +39,8 @@ d) au fost plătitori de impozit pe veniturile microîntreprinderilor.
 (9) În cazul contribuabililor care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară, plățile anticipate trimestriale se efectuează în sumă de o pătrime din impozitul pe profit aferent anului precedent determinat potrivit alin. (8), fără a lua în calcul influența ce provine din aplicarea prevederilor art. 21.
 
 (10) Prin excepție de la prevederile alin. (8), contribuabilii care aplică sistemul de declarare și plată a impozitului pe profit prevăzut la alin. (2) și care, în primul an al perioadei obligatorii prevăzute la alin. (3), înregistrează pierdere fiscală, respectiv nu au datorat impozit pe profit anual, pentru cel de-al doilea an al perioadei obligatorii efectuează plăți anticipate în contul impozitului pe profit la nivelul sumei rezultate din aplicarea cotei de impozit asupra profitului contabil al perioadei pentru care se efectuează plata anticipată până la data de 25 inclusiv a lunii următoare trimestrului pentru care se efectuează plata anticipată, pentru trimestrele I-III. Definitivarea și plata impozitului pe profit aferent anului fiscal respectiv se efectuează până la termenul de depunere a declarației privind impozitul pe profit prevăzut la art. 42.
+
+(10^1) Prin excepție de la prevederile alin. (8), plata anticipată pentru trimestrul I al fiecărui an fiscal/an fiscal modificat se calculează prin aplicarea cotei de impozit asupra profitului contabil al perioadei pentru care se efectuează plata anticipată. Aceasta se declară și se plătește până la data de 25 inclusiv a lunii următoare trimestrului I.
 
 (11) În cazul contribuabililor care aplică sistemul de declarare și plată a impozitului pe profit prevăzut la alin. (2) și care, în anul precedent, au beneficiat de scutiri de la plata impozitului pe profit, conform legii, iar în anul pentru care se calculează și se efectuează plățile anticipate nu mai beneficiază de facilitățile fiscale respective, impozitul pe profit pentru anul precedent, pe baza căruia se determină plățile anticipate, este impozitul pe profit determinat conform declarației privind impozitul pe profit pentru anul precedent, luându-se în calcul și impozitul pe profit scutit.
 

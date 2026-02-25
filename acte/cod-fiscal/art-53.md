@@ -18,7 +18,7 @@ d) veniturile din subvenții;
 
 e) veniturile din provizioane, ajustări pentru depreciere sau pentru pierdere de valoare, care au fost cheltuieli nedeductibile la calculul profitului impozabil sau au fost constituite în perioada în care persoana juridică română era supusă impozitului pe veniturile microîntreprinderilor;
 
-e^1) veniturile din ajustări pentru pierderi așteptate aferente activelor financiare constituite de persoanele juridice române care desfășoară activități în domeniul bancar, în domeniile asigurărilor și reasigurărilor, al pieței de capital, care au fost cheltuieli nedeductibile la calculul profitului impozabil sau au fost constituite în perioada în care persoana juridică română era supusă impozitului pe veniturile microîntreprinderilor.
+e^1) abrogată;
 
 f) veniturile rezultate din restituirea sau anularea unor dobânzi și/sau penalități de întârziere, care au fost cheltuieli nedeductibile la calculul profitului impozabil;
 
@@ -39,6 +39,8 @@ m) veniturile obținute dintr-un stat străin cu care România are încheiată c
 n) dividendele primite de la o persoană juridică română.
 
 o) dividendele primite de la o filială a microîntreprinderii, persoană juridică situată într-un alt stat membru al Uniunii Europene, în măsura în care atât microîntreprinderea, cât și filiala îndeplinesc condițiile prevăzute la art. 24; dispozițiile prezentei litere prevalează față de cele ale lit. m).
+
+p) veniturile reprezentând bonificația acordată de către organul fiscal;
 
 (2) Pentru determinarea impozitului pe veniturile microîntreprinderilor, la baza impozabilă determinată potrivit alin. (1) se adaugă următoarele:
 

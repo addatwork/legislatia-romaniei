@@ -64,6 +64,10 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 
 (21^2) Costurile excedentare ale îndatorării rezultate din tranzacții/operațiuni care au finanțat achiziția/producția imobilizărilor în curs de execuție/activelor stabilite potrivit prevederilor art. 18^1 alin. (3) și (12), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, respectiv potrivit prevederilor art. 46^2 alin. (2), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, se alocă, pentru aplicarea prevederilor art. 40^2 alin. (4) în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
 
+(21^3) În aplicarea prevederilor art. 28 alin. (2) lit. b), valoarea fiscală rămasă neamortizată a mijloacelor fixe cu valoarea fiscală de intrare cuprinsă între 2.500 lei și 5.000 lei, existente în patrimoniul contribuabililor la data de 31 decembrie 2025/ultima zi a anului fiscal modificat care se încheie în anul 2026, se recuperează pe durata normală de utilizare rămasă.
+
+(21^4) Prevederile art. 42 alin. (1) și (2) și art. 42^9 alin. (4) se aplică începând cu declarația anuală privind impozitul pe profit aferentă anului 2026/anului fiscal modificat care începe în anul 2026.
+
 (22) În cazul grupului fiscal, prevederile art. 46^1 și 46^2 din titlul II^1 se aplică în mod corespunzător de către membri, în funcție de situația individuală.
 
 (23) Începând cu anul fiscal 2025, respectiv anul fiscal modificat care începe în anul 2025, trimiterea la prevederile art. 18^3 alin. (2) și (9) din cadrul art. 40^2 se consideră efectuată la prevederile art. 46^2 alin. (2) și (7).

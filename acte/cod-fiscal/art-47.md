@@ -12,7 +12,7 @@ a) Abrogată.
 
 b) Abrogată.
 
-c) a realizat venituri care nu au depășit echivalentul în lei a 250.000 euro, respectiv 100.000 euro începând cu 1 ianuarie 2026. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
+c) a realizat venituri care nu au depășit echivalentul în lei a 100.000 euro. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
 
 d) capitalul social al acesteia este deținut de persoane, altele decât statul și unitățile administrativ-teritoriale;
 
@@ -26,7 +26,7 @@ h) are asociați/acționari care dețin, în mod direct sau indirect, peste 25% 
 
 i) a depus în termen situațiile financiare anuale, dacă are această obligație potrivit legii.
 
-(1^1) În aplicarea prevederilor alin. (1) lit. c) limita privind veniturile realizate se verifică luând în calcul veniturile realizate de persoana juridică română, cumulate cu veniturile întreprinderilor legate cu aceasta, iar elementele care se iau în calcul sunt cele care constituie baza impozabilă prevăzută la art. 53. În sensul prezentului titlu, persoana juridică română este legată cu o altă persoană dacă există oricare dintre următoarele raporturi:
+(1^1) În aplicarea prevederilor alin. (1) lit. c) limita privind veniturile realizate se verifică luând în calcul veniturile realizate de persoana juridică română, cumulate cu veniturile întreprinderilor legate cu aceasta, iar veniturile care se iau în calcul sunt cele care constituie cifra de afaceri definită potrivit reglementărilor contabile aplicabile/veniturile menționate la lit. d), după caz. În sensul prezentului titlu, persoana juridică română este legată cu o altă persoană dacă există oricare dintre următoarele raporturi:
 
 a) persoana juridică română care verifică condiția deține la o altă persoană juridică română, direct și/sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot, sau aceasta are dreptul de a numi sau de a revoca administratorul/majoritatea membrilor consiliului de administrație, de conducere ori de supraveghere al acelei alte persoane juridice române;
 
