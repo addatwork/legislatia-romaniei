@@ -40,7 +40,7 @@ cale: ["Titlul I", "Capitolul I"]
 
 (8) În subordinea Agenției Naționale funcționează Centrul Național de Cartografie, ca instituție cu personalitate juridică, care preia întreg patrimoniul și personalul Centrului Național de Geodezie, Cartografie, Fotogrammetrie și Teledetecție.
 
-(9) Agenția Națională este condusă de un consiliu de administrație format din 9 membri, incluzând reprezentanți din sectorul public și privat, numiți exclusiv pe criterii de competență profesională, dintre care unul este directorul general al Agenției Naționale și președinte al consiliului de administrație.
+(9) Agenția Națională este condusă de un consiliu de administrație format din 5 membri, dintre care unul este directorul general al Agenției Naționale și președinte al consiliului de administrație.
 
 (9^1) Directorul general al Agenției Naționale de Cadastru și Publicitate Imobiliară are rang de secretar de stat.
 
