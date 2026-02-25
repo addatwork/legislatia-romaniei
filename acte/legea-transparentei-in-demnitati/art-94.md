@@ -26,6 +26,8 @@ b) este desemnat printr-un act administrativ, emis în condițiile legii, să pa
 
 c) exercită un mandat de reprezentare, pe baza desemnării de către o autoritate sau instituție publică, în condițiile expres prevăzute de actele normative în vigoare.
 
+d) exercită raporturi de serviciu cu timp parțial în cadrul autorităților administrației publice locale sau instituțiilor publice subordonate, după caz, potrivit art. 378^1 din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
+
 (2^2) Nu se află în situație de incompatibilitate, în sensul prevederilor alin. (2), funcționarul public care este desemnat prin act administrativ pentru a face parte din echipa de proiect finanțat din fonduri comunitare nerambursabile postaderare, precum și din împrumuturi externe contractate sau garantate de stat rambursabile sau nerambursabile, cu excepția funcționarilor publici care exercită atribuții ca auditor sau atribuții de control asupra activității derulate în cadrul acesteia și a funcționarilor publici care fac parte din echipa de proiect, dar pentru care activitatea desfășurată în cadrul respectivei echipe generează o situație de conflict de interese cu funcția publică pe care o ocupă.
 
 (2^3) Nu se află în situație de incompatibilitate, în sensul prevederilor alin. (2), funcționarul public al cărui raport de serviciu este suspendat în condițiile prevăzute la art. 514 alin. (1) lit. k) din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
