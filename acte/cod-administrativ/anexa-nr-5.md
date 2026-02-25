@@ -20,7 +20,7 @@ A. Funcții publice corespunzătoare categoriei înalților funcționari publici
 
 4. abrogat.
 
-5. inspector guvernamental.
+5. Abrogat.
 
 6. secretar general al instituției prefectului;
 

@@ -64,7 +64,7 @@ z) funcția de demnitate publică - ansamblul de atribuții și responsabilită�
 
 w) instituția publică - structură funcțională care acționează în regim de putere publică și/sau prestează servicii publice și care este finanțată din venituri bugetare și/sau din venituri proprii, în condițiile legii finanțelor publice;
 
-aa) instituția de utilitate publică - persoana juridică de drept privat care, potrivit legii, a obținut statut de utilitate publică;
+aa) instituția de utilitate publică - autoritate sau instituție publică centrală sau locală, precum și persoana juridică de drept privat care, potrivit legii, a obținut statut de utilitate publică;
 
 bb) majoritatea - numărul de voturi necesar a fi exprimate de membrii unui organ colegial pentru adoptarea unui act administrativ, stabilit în condițiile legii;
 

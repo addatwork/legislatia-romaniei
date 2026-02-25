@@ -12,13 +12,13 @@ cale: ["Partea a III-a", "Titlul II", "Capitolul II"]
 
 (3) Ministerul coordonator al procesului de descentralizare sprijină fundamentarea și implementarea politicii de descentralizare a Guvernului prin:
 
-a) elaborarea strategiei și a politicilor generale de descentralizare;
+a) elaborarea cadrului strategic și legislativ privind implementarea procesului de descentralizare;
 
 b) coordonarea tehnică și monitorizarea procesului de descentralizare;
 
 c) elaborarea politicii de descentralizare financiară și fiscală, în colaborare cu ministerul cu atribuții în domeniul finanțelor publice;
 
-d) furnizarea de expertiză și asistență tehnică de specialitate ministerelor și celorlalte organe de specialitate ale administrației publice centrale, în vederea elaborării și implementării strategiilor de descentralizare sectorială;
+d) furnizarea de expertiză și asistență tehnică de specialitate ministerelor și celorlalte organe de specialitate ale administrației publice centrale, în vederea elaborării și implementării strategiilor și actelor normative privind descentralizarea sectorială;
 
 e) colectarea și gestionarea, în colaborare cu ministerul cu atribuții în domeniul finanțelor publice, cu celelalte ministere și organe de specialitate ale administrației publice centrale, cu autoritățile administrației publice locale, precum și cu alte autorități și instituții publice, a datelor statistice necesare fundamentării și estimării impactului politicilor de descentralizare;
 
