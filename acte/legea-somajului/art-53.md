@@ -12,6 +12,6 @@ a) creșterea șanselor de ocupare a persoanelor în căutarea unui loc de munc�
 
 b) stimularea angajatorilor pentru încadrarea în muncă a șomerilor și crearea de noi locuri de muncă.
 
-c) promovarea participării pe piața muncii a tinerilor cu risc de marginalizare socială.
+c) promovarea participării pe piața muncii a tinerilor cu risc de marginalizare socială și a persoanelor care fac parte dintr-un grup vulnerabil;
 
 d) stimularea angajatorilor pentru încadrarea în muncă a persoanelor care au executat o pedeapsă privativă de libertate sau care au fost condamnate la executarea unei pedepse, a unei măsuri educative ori a altor măsuri neprivative de libertate dispuse de organele judiciare.

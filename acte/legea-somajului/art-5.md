@@ -26,7 +26,7 @@ d) este disponibilă să înceapă lucrul în perioada imediat următoare, dacă
 
 IV^1. șomer înregistrat - persoana care îndeplinește cumulativ condițiile prevăzute la pct. IV și se înregistrează la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința ori la alt furnizor de servicii de ocupare, care funcționează în condițiile prevăzute de lege, în vederea obținerii unui loc de muncă.
 
-IV^2. șomer de lungă durată - persoana care este șomer pe o perioadă mai mare de 12 luni, în cazul persoanelor cu vârsta de minimum 25 de ani și pe o perioadă de 6 luni, în cazul persoanelor cu vârsta cuprinsă între 16 ani și până la împlinirea vârstei de 25 de ani;
+IV^2. șomer de lungă durată - persoana care este șomer pe o perioadă mai mare de 12 luni, în cazul persoanelor cu vârsta de peste 30 de ani, și pe o perioadă de 6 luni, în cazul persoanelor cu vârsta cuprinsă între 16 ani și până la împlinirea vârstei de 30 de ani;
 
 IV^3. tânăr cu risc de marginalizare socială - persoana cu vârsta cuprinsă între 16-26 de ani, care îndeplinește condițiile prevăzute la punctul IV, se înregistrează la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința și se încadrează în una dintre următoarele categorii:
 
@@ -45,6 +45,8 @@ f) este victimă a traficului de persoane.
 g) se află în executarea unei pedepse, a unei măsuri educative sau a altor măsuri neprivative de libertate dispuse de organele judiciare.
 
 IV^4. tânăr NEET - persoana cu vârsta cuprinsă între 16 ani și până la împlinirea vârstei de 30 de ani, care nu are loc de muncă, nu urmează o formă de învățământ și nu participă la activități de formare profesională;
+
+IV^5. persoana care face parte dintr-un grup vulnerabil - persoana din grupul vulnerabil, așa cum este definit la art. 6 alin. (1) lit. j) din Legea nr. 219/2015 privind economia socială, cu modificările și completările ulterioare, care îndeplinește cumulativ condițiile prevăzute la punctul IV și care se înregistrează la agenția pentru ocuparea forței de muncă în a cărei rază teritorială își are domiciliul sau, după caz, reședința;
 
 V. stagiu de cotizare - perioada de timp pentru care persoana a fost asigurată obligatoriu în sistemul asigurărilor pentru șomaj, precum și perioada de timp pentru care persoana a fost asigurată facultativ prin încheierea unui contract de asigurare pentru șomaj și prin plata în temeiul acestui contract de asigurare a contribuției la bugetul asigurărilor pentru șomaj;
 

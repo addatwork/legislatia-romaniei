@@ -1,16 +1,16 @@
 {
   "cod": "legea-somajului",
   "titlu": "Legea șomajului (Legea nr. 76/2002)",
-  "in_vigoare_din": "2025-04-11",
+  "in_vigoare_din": "2026-03-09",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 103 din 6 februarie 2002",
   "act_modificator": {
-    "titlu": "Legea nr. 45/2025",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 309 din 8 aprilie 2025",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/296479"
+    "titlu": "Ordonanța de urgență a Guvernului nr. 11/2026",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 181 din 9 martie 2026",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/308123"
   },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/33919",
-  "articole": 169,
+  "articole": 170,
   "cuprins": [
     {
       "nivel": 0,
@@ -90,7 +90,7 @@
     {
       "nivel": 1,
       "eticheta": "Secțiunea 3^1",
-      "denumire": "Promovarea participării pe piața muncii a tinerilor cu risc de marginalizare socială"
+      "denumire": "Promovarea participării pe piața muncii a tinerilor cu risc de marginalizare socială și a persoanelor care fac parte dintr-un grup vulnerabil"
     },
     {
       "nivel": 1,

@@ -12,7 +12,7 @@ cale: ["Capitolul V", "Secțiunea a 3-a"]
 
 a) încetarea raportului de muncă în temeiul art. 55 lit. b), art. 56 lit. d) și e), art. 61 lit. d) și art. 65 din Legea nr. 53/2003, republicată, cu modificările și completările ulterioare;
 
-b) încetarea raportului de serviciu în temeiul art. 97 lit. b), art. 98 alin. (1) lit. e), art. 99 alin. (1) lit. b) și c) din Legea nr. 188/1999 privind Statutul funcționarilor publici, republicată, cu modificările și completările ulterioare.
+b) încetarea raportului de serviciu în temeiul art. 516 lit. b), art. 517 alin. (1) lit. f) și art. 519 alin. (1) lit. c) și d) din Ordonanța de urgență a Guvernului nr. 57/2019, cu modificările și completările ulterioare.
 
 (3) Abrogat.
 
