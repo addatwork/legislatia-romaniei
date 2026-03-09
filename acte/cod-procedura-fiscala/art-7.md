@@ -55,3 +55,5 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 (12) Procedurile de administrare corespunzătoare fiecărei clase/subclase de risc fiscal se stabilesc prin ordin al președintelui A.N.A.F.
 
 (13) Ordinele prevăzute la alin. (8) și (12) se elaborează în termen de 90 de zile de la data intrării în vigoare a prezentei legi și se publică în Monitorul Oficial al României, Partea I.
+
+> Aplicarea alin. (10) este suspendată până la 31 decembrie 2026: Ordonanța de urgență a Guvernului nr. 13/2026 (Monitorul Oficial nr. 181 din 9 martie 2026).
