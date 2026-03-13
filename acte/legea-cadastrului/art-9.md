@@ -6,13 +6,13 @@ cale: ["Titlul I", "Capitolul II"]
 
 # Articolul 9
 
-(1) Agenția Națională este finanțată din venituri proprii și subvenții acordate de la bugetul de stat prin bugetul Ministerului Dezvoltării Regionale și Administrației Publice.
+(1) Agenția Națională este finanțată din venituri proprii.
 
 (1^1) În exercitarea atribuțiilor prevăzute de lege, Agenția Națională și instituțiile subordonate prelucrează date cu caracter personal, responsabilitatea protejării datelor transmise către terți revenind acestora din urmă, în condițiile legii.
 
-(2) Subvenția de la bugetul de stat se acordă pentru finanțarea valorii totale a proiectelor finanțate din fonduri externe rambursabile, potrivit Ordonanței de urgență a Guvernului nr. 64/2007 privind datoria publică, aprobată cu modificări și completări prin Legea nr. 109/2008, cu modificările și completările ulterioare, și pentru finanțarea valorii totale a proiectelor finanțate din fonduri externe nerambursabile potrivit Ordonanței de urgență a Guvernului nr. 40/2015 privind gestionarea financiară a fondurilor europene pentru perioada de programare 2014-2020, aprobată cu modificări și completări prin Legea nr. 105/2016, cu modificările și completările ulterioare, cât și pentru perioada de programare 2021-2027, cu excepția Proiectului major „Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România”, caz în care finanțarea valorii totale a proiectului major se suportă din veniturile proprii ale Agenției Naționale de Cadastru și Publicitate Imobiliară, cu aplicarea mecanismului rambursării pentru contravaloarea contribuției din fonduri europene.
+(2) Abrogat.
 
-(2^1) Pentru asigurarea managementului financiar al proiectului major prevăzut la alin. (2), în bugetul Agenției Naționale de Cadastru și Publicitate Imobiliară se cuprind creditele de angajament și creditele bugetare aferente valorii totale a proiectului finanțat din fonduri europene, cu respectarea prevederilor art. 6 alin. (5), art. 11, precum și a normelor aplicabile proiectelor implementate în parteneriat din Ordonanța de urgență a Guvernului nr. 40/2015 privind gestionarea financiară a fondurilor europene pentru perioada de programare 2014-2020, cu modificările și completările ulterioare.
+(2^1) Abrogat.
 
 (2^2) Activitățile prevăzute în cadrul Proiectului major „Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România” și care nu au fost finalizate în perioada de eligibilitate sunt incluse în Programul național de cadastru și carte funciară, care se derulează până la finalizarea înregistrării sistematice a imobilelor la nivelul întregii țări și vor fi finanțate din veniturile proprii ale Agenției Naționale.
 
@@ -34,17 +34,17 @@ c) donații și sponsorizări primite potrivit legii;
 
 d) alte sume încasate în condițiile legii.
 
-(3^1) Veniturile proprii prevăzute la alin. (3) se utilizează pentru finanțarea cheltuielilor curente și de capital ale Agenției Naționale și ale instituțiilor subordonate, pentru cofinanțarea proiectelor cu finanțare din fonduri externe nerambursabile, altele decât cele prevăzute la alin. (2), precum și pentru finanțarea Proiectului major „Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România”.
+(3^1) Veniturile proprii prevăzute la alin. (3) se utilizează pentru finanțarea cheltuielilor curente și de capital ale Agenției Naționale și ale instituțiilor subordonate și pentru finanțarea sau cofinanțarea proiectelor cu finanțare din fonduri externe nerambursabile. Sumele cuvenite a fi rambursate în condițiile legii beneficiarului proiectului se virează de către autoritățile de management în conturile de venituri ale bugetului Agenției Naționale și se vor face venit la bugetul acesteia.
 
 (3^2) Activitățile cuprinse în Programul național de cadastru și carte funciară, prevăzut la alin. (23), se pot finanța și din fonduri externe nerambursabile, precum și din alte surse financiare alocate din bugetul unităților administrativ-teritoriale.
 
-(3^3) Sumele rambursate de autoritatea de management aferente cheltuielilor efectuate în cadrul proiectelor cu finanțare externă nerambursabilă se restituie de către Agenția Națională în conturile de cheltuieli bugetare ale ordonatorului principal de credite din care a fost acordată subvenția, în termen de 7 zile lucrătoare de la data încasării, cu respectarea prevederilor art. 8 din Ordonanța de urgență a Guvernului nr. 37/2008 privind reglementarea unor măsuri financiare în domeniul bugetar, aprobată cu modificări prin Legea nr. 275/2008, cu modificările și completările ulterioare, în cazul în care restituirea subvenției se efectuează în anul următor celui în care s-a acordat, iar în cazul Proiectului major „Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România”, pentru finanțarea din veniturile proprii ale Agenției Naționale, sumele cuvenite a fi rambursate în condițiile legii beneficiarului proiectului se virează de către autoritățile de management în conturile de venituri ale bugetului Agenției Naționale și se vor face venit la bugetul acesteia.
+(3^3) Abrogat.
 
 (3^4) În cazul în care unitățile administrativ-teritoriale inițiază lucrări de înregistrare sistematică în condițiile prezentei legi, din surse financiare alocate din bugetul unităților administrativ-teritoriale, acestea pot beneficia de sponsorizări de la persoane fizice sau juridice pentru finalizarea acestor lucrări, în condițiile legii.
 
 (3^5) Prin derogare de la prevederile art. 222^2 alin. (5) din Legea nr. 98/2016 privind achizițiile publice, cu modificările și completările ulterioare, și ale altor acte normative care cuprind referiri la clauze de ajustare a prețului de contract, în cazul contractelor de servicii de înregistrare sistematică și acordurilor-cadru încheiate în cadrul Programului național de cadastru și carte funciară, contracte în care s-a prevăzut o clauză de ajustare a prețului unitar al contractului, prețul contractului se va ajusta pe baza cererii formulate de prestator și a indicelui prețurilor de consum, pentru restul rămas de executat.
 
-(4) Veniturile prevăzute la alin. (3) sunt venituri proprii ale Agenției Naționale și pot fi încasate și prin intermediul unităților subordonate. Agenția Națională repartizează unităților subordonate subvenții și sume aferente veniturilor proprii.
+(4) Veniturile prevăzute la alin. (3) sunt venituri proprii ale Agenției Naționale și pot fi încasate și prin intermediul unităților subordonate. Agenția Națională repartizează unităților subordonate sume aferente veniturilor proprii.
 
 (4^1) Sumele încasate de către instituțiile subordonate se virează în conturile corespunzătoare de venituri proprii ale bugetului Agenției Naționale, în funcție de natura acestora, o dată pe săptămână.
 
@@ -88,7 +88,7 @@ d) alte sume încasate în condițiile legii.
 
 (18) Veniturile încasate se virează în contul Agenției Naționale deschis la Trezoreria Statului.
 
-(19) Sumele rămase neutilizate la sfârșitul anului din subvenția acordată de la bugetul de stat se restituie la acest buget. Subvenția nu se regularizează cu veniturile proprii, iar veniturile proprii rămase neutilizate la sfârșitul anului se reportează în anul următor.
+(19) Veniturile proprii rămase neutilizate la sfârșitul anului se reportează în anul următor.
 
 (20) Agenția Națională poate colabora cu persoane fizice și juridice române sau străine de specialitate, în condițiile legii, pentru realizarea unor obiective de interes comun, corespunzătoare domeniului său de activitate.
 
