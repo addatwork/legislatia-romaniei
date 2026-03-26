@@ -70,6 +70,20 @@ x) nerespectarea prevederilor art. 21 referitoare la plata tarifului de bază î
 
 y) nerespectarea prevederilor art. 22 referitoare la plăți suplimentare și ale art. 24 alin. (3) referitoare la termene se sancționează cu amendă de la 5.000 lei la 15.000 lei.
 
+z) nerespectarea prevederilor art. 11^1 referitoare la exercitarea dreptului de retragere din contractele la distanță încheiate prin intermediul unei interfețe online se sancționează cu amendă de la 5.000 lei la 15.000 lei;
+
+aa) nerespectarea prevederilor art. 16^1 referitoare la cerințe de informare pentru contractele la distanță pentru servicii financiare de consum se sancționează cu amendă de la 5.000 lei la 15.000 lei;
+
+bb) nerespectarea prevederilor art. 16^2 referitoare la dreptul de retragere din contractele la distanță pentru servicii financiare se sancționează cu amendă de la 5.000 lei la 15.000 lei;
+
+cc) nerespectarea prevederilor art. 16^3 referitoare la plata serviciului prestat înainte de retragere se sancționează cu amendă de la 5.000 lei la 15.000 lei;
+
+dd) nerespectarea prevederilor art. 16^4 referitoare la explicații adecvate se sancționează cu amendă de la 5.000 lei la 15.000 lei;
+
+ee) nerespectarea prevederilor art. 16^5 referitoare la protecție suplimentară în ceea ce privește interfețele online se sancționează cu amendă de la 5.000 lei la 15.000 lei;
+
+ff) nerespectarea prevederilor art. 19^1 referitoare la comisioane pentru folosirea unor mijloace de plată se sancționează cu amendă de la 5.000 lei la 15.000 lei.
+
 (5^1) În cazul în care se impune aplicarea unor sancțiuni în conformitate cu dispozițiile art. 21 din Regulamentul (UE) 2017/2.394 al Parlamentului European și al Consiliului din 12 decembrie 2017 privind cooperarea dintre autoritățile naționale însărcinate să asigure respectarea legislației în materie de protecție a consumatorului și de abrogare a Regulamentului (CE) nr. 2.006/2004, cu amendă de la 0,1% până la inclusiv 4% din cifra de afaceri anuală a profesionistului realizată în anul financiar anterior sancționării, realizată pe teritoriul României, pentru încălcările pe scară largă și încălcările pe scară largă cu o dimensiune specifică Uniunii Europene, astfel cum sunt definite la art. 3 pct. 3 și 4 din Regulamentul (UE) 2017/2.394.
 
 (5^2) În cazul în care se impune aplicarea unei amenzi în conformitate cu alin. (5^1), însă informațiile privind cifra de afaceri anuală a profesionistului realizată în anul financiar anterior sancționării nu este disponibilă, se sancționează cu amendă cuprinsă între 200.000 euro și 2 milioane euro echivalent în lei la cursul de schimb comunicat de Banca Națională a României.
