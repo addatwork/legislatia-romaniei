@@ -24,6 +24,10 @@ f) condițiile și procedura pentru acordarea compensațiilor financiare de căt
 
 g) măsurile ce pot fi dispuse prin ordinul de protecție provizoriu și, după caz, prin ordinul de protecție, demersurile necesare pentru emiterea acestora și procedura de judecată.
 
+(2^1) În scopul îndeplinirii atribuțiilor prevăzute la alin. (2), autoritățile administrației publice locale au obligația de a contacta victima, în termen de 3 zile de la emiterea ordinului de protecție, precum și la expirarea măsurilor de protecție, în vederea asigurării exercitării dreptului la informare al victimelor violenței domestice, inclusiv cu privire la posibilitatea prelungirii ordinului de protecție, potrivit competențelor ce le revin.
+
+(2^2) Cu cel puțin 14 zile anterioare expirării duratei pentru care a fost emis ordinul de protecție, autoritățile administrației publice locale au obligația de a contacta victima pentru a o informa cu privire la dreptul acesteia de a solicita prelungirea ordinului de protecție, în cazul în care motivele emiterii acestuia subzistă sau în cazul în care au apărut motive noi.
+
 (3) Autoritățile administrației publice centrale și locale competente în prevenirea și combaterea violenței domestice au obligația de a colecta date statistice relevante, dezagregate și la intervale regulate privind cazurile de violență domestică. Aceste date sunt colectate în vederea monitorizării funcționării serviciilor sociale destinate victimelor, precum și în vederea studierii cauzelor și efectelor violenței domestice și sunt centralizate de către Agenția Națională pentru Egalitatea de Șanse între Femei și Bărbați, care are obligația de a realiza anual un studiu național și defalcat pe județe privind violența domestică.
 
 (4) Autoritățile administrației publice centrale sprijină anual derularea de analize sau studii reprezentative la nivel național privind prevalența și tendințele tuturor formelor de violență domestică.

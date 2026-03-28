@@ -6,7 +6,7 @@ cale: ["Capitolul V"]
 
 # Articolul 46
 
-(1) O copie a dispozitivului hotărârii prin care s-a dispus cererea de emitere a ordinului de protecție se comunică, în maximum 5 ore de la momentul pronunțării hotărârii, structurilor Poliției Române în a căror rază teritorială se află locuința victimei și/sau a agresorului, precum și Direcției pentru Evidența Persoanelor și Administrarea Bazelor de Date.
+(1) O copie a dispozitivului hotărârii prin care s-a dispus cererea de emitere a ordinului de protecție se comunică, în maximum 5 ore de la momentul pronunțării hotărârii, structurilor Poliției Române în a căror rază teritorială se află locuința victimei și/sau a agresorului, Direcției pentru Evidența Persoanelor și Administrarea Bazelor de Date, precum și reprezentantului autorității sau structurii competente, la nivelul unității administrativ-teritoriale, cu atribuții în materia protecției victimelor violenței domestice.
 
 (2) Ordinul de protecție prin care se dispune oricare dintre măsurile prevăzute la art. 38 alin. (1) se pune în executare de îndată, de către sau, după caz, sub supravegherea poliției.
 

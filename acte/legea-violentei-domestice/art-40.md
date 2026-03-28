@@ -6,7 +6,7 @@ cale: ["Capitolul V"]
 
 # Articolul 40
 
-(1) Cererea pentru emiterea ordinului de protecție este de competența judecătoriei de pe raza teritorială în care își are domiciliul sau reședința victima.
+(1) Cererea pentru emiterea ordinului de protecție este de competența judecătoriei de pe raza teritorială în care își are domiciliul sau reședința victima sau de pe raza teritorială a locului săvârșirii actelor de violență.
 
 (2) Cererea pentru emiterea ordinului poate fi introdusă de victimă personal sau prin reprezentant legal.
 
