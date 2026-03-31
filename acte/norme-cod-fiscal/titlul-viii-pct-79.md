@@ -10,7 +10,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 14-a"]
 
 (2) Denaturarea alcoolului etilic se efectuează în antrepozitele fiscale de producție autorizate pentru această operațiune, sub supravegherea autorității vamale teritoriale.
 
-(3) Pentru obținerea soluțiilor de spălat sau de curățare este permisă numai utilizarea alcoolului tehnic rezultat exclusiv ca produs secundar din procesul de obținere a alcoolului etilic rafinat și care datorită compoziției sale nu poate fi utilizat în industria alimentară, denaturat potrivit pct. 78 alin. (3) lit. b) coroborat cu pct. 78 alin. (7) sau prin utilizarea denaturantului pentru care s-a primit avizul laboratorului vamal, potrivit pct. 78 alin. (8) și (9).
+(3) Alcoolul tehnic rezultat ca produs secundar din procesul de obținere a alcoolului etilic rafinat și care datorită compoziției sale nu poate fi utilizat în industria alimentară poate fi utilizat doar complet denaturat potrivit dispozițiilor pct. 78 alin. (1) și (2) sau denaturat potrivit pct. 78 alin. (3) lit. b) coroborat cu pct. 78 alin. (7) sau prin utilizarea denaturantului pentru care s-a primit avizul laboratorului vamal, potrivit pct. 78 alin. (8) și (9).
 
 (4) Realizarea în interiorul antrepozitelor fiscale de producție a produselor care nu sunt destinate consumului uman prevăzute la pct. 78 alin. (10) este interzisă, cu excepția alcoolului sanitar.
 

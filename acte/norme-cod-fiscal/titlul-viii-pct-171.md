@@ -34,6 +34,8 @@ g) întocmirea studiilor prevăzute la pct. 2 alin. (1) lit. b) sau a referatelo
 
 h) utilizarea biocombustibililor și biocarburanților în amestec cu combustibili pentru încălzire sau carburanți tradiționali, dacă pentru produsul astfel obținut nu se face dovada plății accizelor la nivelul prevăzut pentru combustibilul tradițional.
 
+i) netransmiterea notificării către Comisia prevăzută la art. 359 alin. (1) din Codul fiscal cu privire la activitățile desfășurate și, după caz, locațiile din care se desfășoară activitatea.
+
 (3) Contravențiile prevăzute la alin. (2) se sancționează cu amendă de la 20.000 lei la 50.000 lei, precum și cu:
 
 a) confiscarea produselor, iar în situația când acestea au fost vândute, confiscarea sumelor rezultate din această vânzare, în cazurile prevăzute la lit. a), c), d), e) și h);

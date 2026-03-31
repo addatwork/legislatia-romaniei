@@ -24,7 +24,7 @@ f) capacitatea persoanei care urmează a fi antrepozitar autorizat de a satisfac
 
 g) capacitatea maximă de producție a instalațiilor și utilajelor în 24 de ore, în cazul locului propus pentru producția produselor accizabile, și/sau capacitatea de depozitare, în cazul locului propus pentru depozitarea exclusivă a produselor accizabile, declarate pe propria răspundere de persoana fizică ori de reprezentantul legal al persoanei juridice care intenționează să fie antrepozitar autorizat;
 
-h) deținerea autorizației de mediu/autorizației integrate de mediu, eliberată potrivit legislației în domeniu, sau dovada că au fost întreprinse demersurile în vederea obținerii acestora;
+h) deținerea autorizației de mediu/autorizației integrate de mediu, pentru fiecare locație autorizată, eliberată potrivit legislației în domeniu;
 
 i) dovada constituirii capitalului social minim subscris și vărsat în cuantumul prevăzut în normele metodologice.
 

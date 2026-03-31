@@ -14,4 +14,6 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 6-a"]
 
 (4) În cazul operatorilor economici care efectuează achiziții de gaz natural din alte state membre ori care importă gaz natural pentru consum propriu, inclusiv în scop de producție, accizele devin exigibile la momentul consumului. Operatorii economici aflați în această situație au obligația să întocmească o autofactură în scopuri de accize până pe data de 25 a lunii următoare celei în care a fost înregistrat consumul propriu.
 
+(4^1) În sensul art. 356 alin. (4) din Codul fiscal, consumul de gaz natural utilizat pentru menținerea capacității de a transporta și de a distribui gaz natural, care depășește limitele aprobate de Autoritatea Națională de Reglementare în Domeniul Energiei pentru fiecare operator economic sau, în lipsa acestora, normele proprii de consum tehnologic stabilite de operatorul economic, este considerat consum propriu pentru care se aplică prevederile alin. (4).
+
 (5) În sensul art. 355 alin. (8) din Codul fiscal, în cazul operatorilor economici care produc gaz natural pentru consum propriu, în alte scopuri decât cel de producție, accizele devin exigibile la momentul consumului. Operatorii economici aflați în această situație au obligația să întocmească o autofactură în scopuri de accize până pe data de 25 a lunii următoare celei în care a fost înregistrat consumul propriu.

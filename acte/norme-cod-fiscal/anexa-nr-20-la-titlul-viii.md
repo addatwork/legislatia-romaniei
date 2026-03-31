@@ -40,6 +40,8 @@ i) contractele încheiate direct cu beneficiarul dintr-o țară terță sau dint
 
 j) declarație pe propria răspundere care să cuprindă o prezentare a operațiunilor cu produse accizabile ce urmează a se desfășura, în cazul expeditorului înregistrat.
 
+k) declarație privind locul/locurile în care urmează a se primi și din care urmează a se livra produsele accizabile provenite din operațiuni de import, precum și dovada înregistrării locului/locurilor la oficiul registrului comerțului, în cazul importatorului autorizat.
+
 Data .................................
 
 Numele și prenumele ..................

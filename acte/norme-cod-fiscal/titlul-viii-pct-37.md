@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 # Punctul 37 din titlul VIII
 
-(1) În aplicarea prevederilor art. 367 alin. (1) din Codul fiscal, autoritatea vamală teritorială competentă pentru autorizare stabilește în sarcina antrepozitarilor autorizați o garanție care să acopere riscul neplății accizelor pentru produsele accizabile produse și/sau depozitate în fiecare antrepozit fiscal, precum și riscul neplății accizelor pentru produsele accizabile deplasate în regim suspensiv de accize, în cazul circulației intracomunitare.
+(1) În aplicarea prevederilor art. 367 alin. (1) din Codul fiscal, Comisia prevăzută la art. 359 alin. (1) din Codul fiscal sau, după caz, autoritatea vamală teritorială competentă pentru autorizare stabilește în sarcina antrepozitarilor autorizați o garanție care să acopere riscul neplății accizelor pentru produsele accizabile produse și/sau depozitate în fiecare antrepozit fiscal, precum și riscul neplății accizelor pentru produsele accizabile deplasate în regim suspensiv de accize, în cazul circulației intracomunitare.
 
 (2) Nu se solicită nicio garanție pentru deplasările de produse energetice prin conducte fixe, cu excepția cazului în care există circumstanțe justificate în mod corespunzător.
 

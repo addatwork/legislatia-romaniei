@@ -6,7 +6,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 # Punctul 30 din titlul VIII
 
-(1) În aplicarea art. 364 alin. (1) lit. a) și b) din Codul fiscal, locul care urmează să fie autorizat ca antrepozit fiscal trebuie să fie strict delimitat, respectiv trebuie să fie împrejmuit și să aibă acces propriu, iar activitatea care se desfășoară în acest loc trebuie să fie independentă de alte activități desfășurate de persoana care solicită autorizarea și care nu au legătură cu producția sau depozitarea de produse accizabile.
+(1) În aplicarea prevederilor art. 364 alin. (1) lit. a) și b) din Codul fiscal, locul care urmează să fie autorizat ca antrepozit fiscal trebuie să fie strict delimitat, respectiv trebuie să fie împrejmuit și să aibă acces propriu direct, iar activitatea care se desfășoară în acest loc trebuie să fie independentă de alte activități desfășurate de persoana care solicită autorizarea și care nu au legătură cu producția sau depozitarea de produse accizabile.
 
 (2) Fac excepție de la prevederile alin. (1) tancurile plutitoare și barjele aflate în perimetrul zonelor portuare, destinate depozitării produselor energetice în vederea aprovizionării navelor.
 
@@ -20,7 +20,7 @@ cale: ["Titlul VIII", "Capitolul I", "Secțiunea a 9-a"]
 
 (6) În situația în care funcționarea instalației pentru îmbutelierea apei și a băuturilor nealcoolice, plate sau carbogazoase, influențează declarația prevăzută la pct. 22 alin. (5), aceasta va fi modificată în mod corespunzător de către antrepozitarul autorizat.
 
-(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat către autoritatea vamală teritorială competentă pentru autorizare doar în situația în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare.
+(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat direcției de specialitate care asigură secretariatul comisiei sau, după caz, către autoritatea vamală teritorială competentă pentru autorizare în situația în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare.
 
 (8) Un loc poate fi autorizat/reautorizat ca antrepozit fiscal de depozitare atunci când volumul mediu trimestrial al intrărilor/ieșirilor de produse accizabile estimate/depozitate la nivelul unui an calendaristic depășește următoarele limite:
 
@@ -46,7 +46,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 
 (9) Nu intră sub incidența prevederilor alin. (8) lit. b) antrepozitarii autorizați care dețin atât antrepozite fiscale pentru producția de vinuri, cât și antrepozite fiscale pentru depozitarea vinurilor.
 
-(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit către autoritatea vamală teritorială competentă pentru autorizare o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri, după caz, doar în cazul în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare.
+(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit către direcția care asigură secretariatul comisiei din cadrul Agenției Naționale de Administrare Fiscală - aparat central o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri după caz.
 
 (11) Locurile destinate producției de vinuri sau de băuturi fermentate, altele decât berea și vinurile, trebuie să fie dotate cu vase litrate.
 
@@ -80,7 +80,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 
 (25) Obligativitatea calibrării rezervoarelor aferente tancurilor plutitoare și a barjelor pentru depozitarea produselor energetice intervine potrivit reglementărilor specifice ale Biroului Român de Metrologie Legală.
 
-(26) Locurile destinate producției sau depozitării de produse energetice trebuie să fie dotate cu mijloace de măsurare a debitului volumic sau masic.
+(26) Locurile destinate producției sau depozitării de produse energetice trebuie să fie dotate cu mijloace de măsurare a debitului volumic sau masic. Totodată, locurile destinate producției sau depozitării de produse energetice trebuie să fie dotate cu un sistem de supraveghere prin camere video a căilor de acces ale antrepozitului fiscal. Stocarea imaginilor înregistrate se face pe o durată de minimum 30 de zile. Sistemul de supraveghere trebuie să funcționeze permanent, inclusiv în perioadele de nefuncționare a antrepozitului, chiar și în condițiile întreruperii alimentării cu energie electrică de la rețeaua de distribuție.
 
 (27) Locurile destinate producerii de produse energetice pentru care nivelul accizelor este exprimat în lei/tonă se dotează cu mijloace de măsurare a masei.
 
