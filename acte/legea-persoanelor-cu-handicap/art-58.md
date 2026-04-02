@@ -30,11 +30,11 @@ b) buget personal complementar lunar, indiferent de venituri:
 
 (5) Părintele, tutorele sau persoana care se ocupă de creșterea și îngrijirea copilului cu handicap în baza unei măsuri de protecție specială, stabilită în condițiile legii, beneficiază de prestații sociale, pe perioada în care îl are în îngrijire, supraveghere și întreținere, astfel:
 
-a) 70% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap grav;
+a) 83% din indicatorul social de referință, prevăzut de Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, în cazul copilului cu handicap grav;
 
-b) 35% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap accentuat;
+b) 60% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap accentuat;
 
-c) 12% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap mediu.
+c) 30% din indicatorul social de referință, prevăzut de Legea nr. 76/2002, cu modificările și completările ulterioare, în cazul copilului cu handicap mediu.
 
 (6) Nu pot beneficia de prevederile alin. (4):
 
