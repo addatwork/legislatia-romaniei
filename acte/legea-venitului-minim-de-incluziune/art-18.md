@@ -8,7 +8,7 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 
 (1) Componenta venitului minim de incluziune reprezentată de ajutorul pentru familia cu copii se acordă în funcție de nivelul venitului net lunar ajustat și numărul de copii din familie.
 
-(2) Pentru familia beneficiară de ajutor de incluziune, precum și pentru cea cu venituri nete lunare ajustate de până la 366 de lei/lună, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
+(2) Pentru familia beneficiară de ajutor de incluziune, precum și pentru cea cu venituri nete lunare ajustate de până la 393 de lei/lună, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
 
 a) 186 de lei, pentru familia cu un copil;
 
@@ -18,7 +18,7 @@ c) 556 de lei, pentru familia cu 3 copii;
 
 d) 741 de lei, pentru familia cu 4 copii sau mai mulți.
 
-(3) Pentru familia monoparentală beneficiară de ajutor de incluziune, precum și pentru cea cu venituri nete lunare ajustate de până la 366 de lei/lună, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
+(3) Pentru familia monoparentală beneficiară de ajutor de incluziune, precum și pentru cea cu venituri nete lunare ajustate de până la 393 de lei/lună, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
 
 a) 227 de lei, pentru familia cu un copil;
 
@@ -28,7 +28,7 @@ c) 675 de lei, pentru familia cu 3 copii;
 
 d) 900 de lei, pentru familia cu 4 copii sau mai mulți.
 
-(4) Pentru familiile care au un venit net lunar ajustat cuprins între 367 de lei/lună și 930 de lei/lună inclusiv, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
+(4) Pentru familiile care au un venit net lunar ajustat cuprins între 394 de lei/lună și 998 de lei/lună, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
 
 a) 145 de lei, pentru familia cu un copil;
 
@@ -38,7 +38,7 @@ c) 431 de lei, pentru familia cu 3 copii;
 
 d) 571 de lei, pentru familia cu 4 copii sau mai mulți.
 
-(5) Pentru familiile monoparentale care au un venit net lunar ajustat cuprins între 367 de lei/lună și 930 de lei/lună inclusiv, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
+(5) Pentru familiile monoparentale care au un venit net lunar ajustat cuprins între 394 de lei/lună și 998 de lei/lună inclusiv, cuantumul lunar al ajutorului pentru familia cu copii este stabilit după cum urmează:
 
 a) 202 de lei, pentru familia cu un copil;
 
