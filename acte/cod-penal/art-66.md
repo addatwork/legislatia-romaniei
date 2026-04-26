@@ -40,9 +40,9 @@ o) dreptul de a se apropia de locuința, locul de muncă, școala sau alte locur
 
 (1^1) Interzicerea exercitării drepturilor prevăzute la alin. (1) se dispune de către instanță după cum urmează:
 
-a) pe o perioadă de la 1 la 5 ani, în cazul interzicerii exercitării drepturilor prevăzute la lit. a)-h) și j)-o);
+a) pe o perioadă de la 1 la 5 ani, în cazul interzicerii exercitării drepturilor prevăzute la lit. a)-d), g) și j)-m);
 
-b) pe o perioadă de la 1 la 10 ani, în cazul interzicerii exercitării dreptului prevăzut la lit. i).
+b) pe o perioadă de la 1 la 10 ani, în cazul interzicerii exercitării drepturilor prevăzute la lit. e), f), h), i), n) și o).
 
 (2) Când legea prevede interzicerea exercitării dreptului de a ocupa o funcție publică, instanța dispune interzicerea exercitării drepturilor prevăzute în alin. (1) lit. a) și lit. b).
 
