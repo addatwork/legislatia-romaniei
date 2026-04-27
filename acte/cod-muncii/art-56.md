@@ -28,7 +28,13 @@ i) la data expirării termenului contractului individual de muncă încheiat pe 
 
 j) retragerea acordului părinților sau al reprezentanților legali, în cazul salariaților cu vârsta cuprinsă între 15 și 16 ani.
 
+k) ca urmare a respingerii cererii unice, astfel cum este definită la art. 2 lit. uu) din Ordonanța de urgență a Guvernului nr. 194/2002 privind regimul străinilor în România, republicată, cu modificările și completările ulterioare;
+
+l) în situația în care, față de străin, de cetățeanul Uniunii Europene, al Spațiului Economic European sau al Confederației Elvețiene, precum și față de beneficiarul art. 50 din TUE, se constată de către Inspectoratul General pentru Imigrări șederea ilegală pe teritoriul României.
+
 (2) Pentru situațiile prevăzute la alin. (1) lit. c)-j), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
+
+(2^1) Constatarea cazului de încetare de drept a contractului individual de muncă se face prin decizie a angajatorului, pentru situația prevăzută la alin. (1) lit. k) la notificarea primită prin platforma electronică prevăzută la art. 3 alin. (1) din titlul I al Ordonanței de urgență a Guvernului privind accesul străinilor pe piața muncii din România, precum și pentru modificarea și completarea unor acte normative, iar pentru situația prevăzută la alin. (1) lit. l), la notificarea Inspectoratului General pentru Imigrări transmisă angajatorului.
 
 (3) Angajatorul nu poate îngrădi sau limita dreptul salariatei de a continua activitatea în condițiile prevăzute la alin. (1) lit. c) teza întâi.
 

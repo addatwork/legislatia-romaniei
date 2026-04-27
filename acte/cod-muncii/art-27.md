@@ -15,3 +15,7 @@ cale: ["Titlul II", "Capitolul I"]
 (4) Solicitarea, la angajare, a testelor de graviditate este interzisă.
 
 (5) La angajarea în domeniile sănătate, alimentație publică, educație și în alte domenii stabilite prin acte normative se pot solicita și teste medicale specifice.
+
+(6) Prin excepție de la prevederile alin. (1) și (5), salariatul străin poate fi angajat fără prezentarea certificatului medical care să constate faptul că acesta este apt pentru prestarea acelei munci.
+
+(7) Certificatul medical prevăzut la alin. (6) trebuie obținut de salariatul străin până cel târziu la data începerii activității străinului.

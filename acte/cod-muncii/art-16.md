@@ -24,6 +24,8 @@ cale: ["Titlul II", "Capitolul I"]
 
 (1^8) Organele de control competente au obligația de a accepta, pentru verificare și control, contractele individuale de muncă și actele adiționale, precum și înscrisurile/documentele din domeniul relațiilor de muncă/securității și sănătății în muncă încheiate în format electronic, cu semnătura electronică, potrivit legii, fără a le solicita și în format letric. La solicitarea acestora, documentele încheiate cu semnătura electronică pot fi transmise în format electronic și anterior efectuării controlului.
 
+(1^9) Angajatorul este obligat ca, în cazul în care salariatul este cetățean străin, să încheie contractul individual de muncă atât în limba română, cât și în limba statului de origine a străinului sau într-o limbă de circulație internațională pe care străinul o înțelege sau despre care se presupune în mod rezonabil că o înțelege.
+
 (2) Anterior începerii activității, contractul individual de muncă se înregistrează în registrul general de evidență a salariaților, care se transmite inspectoratului teritorial de muncă cel târziu în ziua anterioară începerii activității.
 
 (3) Angajatorul este obligat ca, anterior începerii activității, să înmâneze salariatului un exemplar din contractul individual de muncă.
