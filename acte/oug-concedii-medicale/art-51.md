@@ -24,9 +24,9 @@ c) verificarea corectitudinii completării certificatelor de concediu medical ș
 
 (2^4) Certificatele de concediu medical care în urma controlului efectuat de CNAS sau casa de asigurări de sănătate sunt neconforme se transmit cabinetelor de expertizare a capacității de muncă în vederea analizării și verificării din punct de vedere medical a acestora, potrivit protocolului încheiat între Casa Națională de Asigurări de Sănătate - Casa Națională de Pensii Publice și Institutul Național de Expertiză Medicală și Recuperare a Capacității de Muncă.
 
-(2^5) În cazul în care, în urma controlului prevăzute la alin. (1)-(2^4), se constată că certificatul de concediu medical a fost eliberat cu nerespectarea prevederilor legale, asiguratul nu beneficiază de indemnizația aferentă concediului medical.
+(2^5) În cazul în care, în urma controlului prevăzut la alin. (1)-(2^4), se constată că certificatul de concediu medical a fost eliberat cu nerespectarea prevederilor legale, asiguratul nu beneficiază de indemnizația aferentă concediului medical.
 
-(2^6) Procedura de desfășurare a controlului prevăzute la alin. (2^1)-(2^4), precum și modalitatea de aplicare a dispozițiilor alin. (2^5) se stabilesc prin hotărâre a Guvernului.
+(2^6) Procedura de desfășurare a controlului prevăzut la alin. (2^1)-(2^4), precum și modalitatea de aplicare a dispozițiilor alin. (2^5) se stabilesc prin hotărâre a Guvernului.
 
 (3) Controlul privind respectarea obligațiilor prevăzute în convențiile încheiate de către medicii curanți cu casele de asigurări de sănătate se efectuează de către organele de control ale CNAS, respectiv ale caselor de asigurări de sănătate.
 
