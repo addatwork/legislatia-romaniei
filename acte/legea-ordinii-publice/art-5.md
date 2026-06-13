@@ -1,0 +1,15 @@
+---
+articol: 5
+titlu: ""
+cale: []
+---
+
+# Articolul 5
+
+Repetarea contravențiilor prevăzute la art. 2 pct. 1) și 25)-27), într-un interval de 72 de ore de la constatarea primei fapte, se sancționează după cum urmează:
+
+a) cu amendă de la 1.000 lei la 3.000 lei sau prestarea a 50100 de ore de activități în folosul comunității, faptele prevăzute la pct. 1) și 25);
+
+b) cu amendă de la 4.000 lei la 6.000 lei sau prestarea a 70120 de ore de activități în folosul comunității, faptele prevăzute la pct. 26);
+
+c) cu amendă de la 6.000 lei la 12.000 lei sau prestarea a 100-150 de ore de activități în folosul comunității, faptele prevăzute la pct. 27).

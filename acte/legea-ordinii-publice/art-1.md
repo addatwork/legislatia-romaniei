@@ -1,0 +1,9 @@
+---
+articol: 1
+titlu: ""
+cale: []
+---
+
+# Articolul 1
+
+Pentru asigurarea climatului de ordine și liniște publică necesar desfășurării normale a activității economice și social-culturale și promovarea unor relații civilizate în viața cotidiană, cetățenii sunt obligați să aibă un comportament civic, moral și responsabil, în spiritul legilor țării și al normelor de conviețuire socială.

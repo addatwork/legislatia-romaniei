@@ -1,0 +1,13 @@
+---
+articol: 8
+titlu: ""
+cale: []
+---
+
+# Articolul 8
+
+(1) Plângerea împotriva procesului-verbal de constatare a contravenției se soluționează de judecătorie.
+
+(2) Hotărârea prin care s-a soluționat plângerea poate fi atacată numai cu apel. Apelul se soluționează de secția de contencios administrativ și fiscal a tribunalului.
+
+(3) Hotărârea judecătorească prin care tribunalul soluționează apelul este definitivă.

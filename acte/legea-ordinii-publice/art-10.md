@@ -1,0 +1,9 @@
+---
+articol: 10
+titlu: ""
+cale: []
+---
+
+# Articolul 10
+
+Dispozițiile prezentei legi se completează cu prevederile Ordonanței Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare.

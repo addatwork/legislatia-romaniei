@@ -1,0 +1,11 @@
+---
+articol: 4
+titlu: ""
+cale: []
+---
+
+# Articolul 4
+
+(1) Sunt supuse confiscării bunurile care au servit la săvârșirea contravențiilor prevăzute la art. 2 pct. 4), 5) și 14), dacă sunt ale contravenientului, precum și bunurile dobândite prin săvârșirea contravențiilor, dacă nu sunt restituite persoanei vătămate.
+
+(2) În cazul contravenției prevăzute la art. 2 pct. 28) este necesară plângerea părții vătămate. Retragerea plângerii ori împăcarea părților înlătură răspunderea făptuitorului. Organele constatatoare sunt abilitate să restabilească situația anterioară.

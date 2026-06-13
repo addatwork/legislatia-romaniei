@@ -1,0 +1,11 @@
+---
+articol: 6
+titlu: ""
+cale: []
+---
+
+# Articolul 6
+
+(1) Contravențiile se constată de către primar, împuterniciții acestuia, de către ofițerii sau agenții de poliție ori de către ofițerii, maiștrii militari și subofițerii din jandarmerie, precum și, pentru faptele constatate în zona specifică de competență, de către polițiștii de frontieră.
+
+(2) În cazul contravențiilor pentru care legea prevede sancțiunea amenzii, agentul constatator, odată cu constatarea, aplică și sancțiunea.

@@ -1,0 +1,9 @@
+---
+articol: 7
+titlu: ""
+cale: []
+---
+
+# Articolul 7
+
+Împotriva procesului-verbal de constatare a contravențiilor prin care s-a aplicat sancțiunea amenzii se poate face plângere în termen de 15 zile de la comunicarea acestuia.
