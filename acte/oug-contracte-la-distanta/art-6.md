@@ -24,7 +24,7 @@ f) costul de utilizare a mijloacelor de comunicare la distanță în vederea în
 
 g) modalitățile de plată, livrare, executare, data până la care profesionistul se angajează să livreze bunurile sau să presteze serviciile și, după caz, procedura profesionistului de soluționare a reclamațiilor;
 
-h) în cazul în care există un drept de retragere, condițiile, termenele și procedurile de exercitare a dreptului respectiv, în conformitate cu art. 11 alin. (1), precum și formularul tipizat de retragere, prezentat în partea B din anexă;
+h) în cazul în care există un drept de retragere, condițiile, termenele și procedurile de exercitare a dreptului respectiv, în conformitate cu prevederile art. 11 alin. (1), formularul tipizat de retragere, prevăzut în anexă la partea B, precum și, după caz, informații cu privire la existența și amplasarea funcției de retragere prevăzute la art. 11^1;
 
 i) acolo unde este cazul, informația potrivit căreia consumatorul va trebui să suporte costul aferent returnării bunurilor în caz de retragere și, pentru contractele la distanță, dacă bunurile, prin însăși natura lor, nu pot fi, în mod normal, returnate prin poștă, costul aferent returnării bunurilor;
 

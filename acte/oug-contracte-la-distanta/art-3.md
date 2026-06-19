@@ -14,6 +14,14 @@ a) când datele cu caracter personal furnizate de consumator sunt prelucrate exc
 
 b) când datele cu caracter personal furnizate de consumator pentru a-i permite profesionistului să respecte cerințele legale la care este supus, iar profesionistul nu prelucrează aceste date în niciun alt scop.
 
+(1^2) Contractelor la distanță încheiate între un profesionist și un consumator pentru prestarea de servicii financiare le sunt aplicabile numai dispozițiile art. 1, art. 2, art. 3 alin. (2) și (5), art. 6^1, art. 8 alin. (6), art. 11^1, art. 16^1-16^5, art. 19^1, art. 21-23, art. 25-28 și art. 31.
+
+(1^3) Cu excepția art. 21, în cazul în care contractele prevăzute la alin. (1^2) cuprind un contract inițial de prestări servicii, urmat de o serie de operațiuni succesive sau de o serie de operațiuni separate, de aceeași natură, efectuate în timp, dispozițiile prevăzute la alin. (1) se aplică numai contractului inițial.
+
+(1^4) În cazul în care nu există un contract inițial de prestări servicii, dar operațiunile succesive sau operațiunile separate, de aceeași natură, efectuate în timp, sunt efectuate între aceleași părți contractuale, prevederile art. 16^1 și 16^4 se aplică numai primei operațiuni.
+
+(1^5) În cazul în care nu se efectuează o operațiune de aceeași natură timp de mai mult de un an, următoarea operațiune se consideră a fi prima dintr-o nouă serie de operațiuni și prevederile art. 16^1 și 16^4 se aplică în consecință.
+
 (2) În cazul în care vreo dispoziție a prezentei ordonanțe de urgență intră în contradicție cu o dispoziție a unui alt act din legislația națională ce transpune un act al Uniunii Europene care reglementează sectoare specifice, dispozițiile acestuia din urmă prevalează și se aplică sectoarelor specifice în cauză.
 
 (3) Prezenta ordonanță de urgență nu se aplică următoarelor contracte:
@@ -24,7 +32,7 @@ b) având ca obiect serviciile de sănătate furnizate pacienților de către ca
 
 c) având ca obiect jocurile de noroc care implică mizarea pe un pot cu valoare pecuniară în jocuri de noroc, inclusiv loterii, jocuri de cazinou și tranzacții de tipul pariurilor;
 
-d) referitoare la servicii financiare;
+d) referitoare la serviciile financiare care nu intră sub incidența prevederilor alin. (1^2)-(1^5);
 
 e) pentru crearea, dobândirea sau transferul unui bun imobil sau al unor drepturi asupra unui bun imobil;
 
