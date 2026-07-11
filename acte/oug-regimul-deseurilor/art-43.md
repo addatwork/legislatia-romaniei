@@ -6,9 +6,9 @@ cale: ["Capitolul V"]
 
 # Articolul 43 - Evaluarea/Monitorizarea și revizuirea planurilor și a programelor
 
-(1) Planul național de gestionare a deșeurilor și programul național de prevenire a generării deșeurilor se evaluează cel puțin o dată la 6 ani și se revizuiesc, după caz, de către autoritatea publică centrală pentru protecția mediului, în baza raportului de monitorizare întocmit de ANPM, având în vedere prevederile art. 13 și 17, acolo unde acestea sunt aplicabile.
+(1) Planul național de gestionare a deșeurilor și programul național de prevenire a generării deșeurilor se evaluează cel puțin o dată la 6 ani și se revizuiesc, după caz, de către autoritatea publică centrală pentru protecția mediului, în baza raportului de monitorizare întocmit de ANMAP, având în vedere prevederile art. 13 și 17, acolo unde acestea sunt aplicabile.
 
-(2) Planul național de gestionare a deșeurilor și programul național de prevenire a generării deșeurilor se monitorizează anual de către ANPM.
+(2) Planul național de gestionare a deșeurilor și programul național de prevenire a generării deșeurilor se monitorizează anual de către ANMAP.
 
 (3) PJGD și PMGD, respectiv programele județene și al municipiului București de prevenire a generării deșeurilor, ca parte integrantă din PJGD și PMGD, se monitorizează anual, se evaluează de către APM, o dată la 2 ani și se revizuiesc, după caz, de către Consiliul Județean și Consiliul General al Municipiului București, în baza raportului de monitorizare/ evaluare întocmit de APM.
 

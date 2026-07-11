@@ -8,7 +8,7 @@ cale: ["Capitolul II"]
 
 (1) Pentru a calcula dacă s-au îndeplinit obiectivele prevăzute la art. 17 alin. (5) lit. (c)-(e) și la art. 18 alin. (1) și (2):
 
-a) ANPM calculează cantitatea deșeurilor municipale generate și pregătite pentru reutilizare sau reciclate într-un an calendaristic;
+a) ANMAP calculează cantitatea deșeurilor municipale generate și pregătite pentru reutilizare sau reciclate într-un an calendaristic;
 
 b) cantitatea deșeurilor municipale pregătite pentru reutilizare se calculează ca fiind cantitatea produselor sau a componentelor produselor care au devenit deșeuri municipale și care au fost supuse tuturor operațiunilor necesare de verificare, curățare sau reparare pentru a se permite reutilizarea lor fără nicio operațiune suplimentară de sortare sau pre-tratare;
 
@@ -30,13 +30,13 @@ b) cantitatea materialelor sau a substanțelor care sunt eliminate prin operați
 
 (6) Ratele medii ale pierderilor în urma procesului de sortare, aplicate potrivit alin. (3), se utilizează numai în cazurile în care nu pot fi obținute date fiabile și se calculează pe baza regulilor de calcul prevăzute în deciziile delegate adoptate de către Comisia Europeană.
 
-(7) Începând cu 1 ianuarie 2027, ANPM consideră biodeșeurile municipale care intră în tratare aerobă sau anaerobă ca fiind reciclate numai dacă au fost colectate separat sau au fost separate la sursă, conform art. 33.
+(7) Începând cu 1 ianuarie 2027, ANMAP consideră biodeșeurile municipale care intră în tratare aerobă sau anaerobă ca fiind reciclate numai dacă au fost colectate separat sau au fost separate la sursă, conform art. 33.
 
-(8) Cantitatea de deșeuri care nu mai sunt considerate deșeuri în urma unei operațiuni de pregătire înainte de reprocesare poate fi considerată reciclată și inclusă de ANPM în calculul obiectivelor prevăzute la art. 17 alin. (5) lit. (c)-(e) și la art. 18 alin. (1) numai dacă materialele în cauză sunt destinate reprocesării ulterioare în produse, materiale sau substanțe ce vor fi folosite în scopul inițial sau în alte scopuri.
+(8) Cantitatea de deșeuri care nu mai sunt considerate deșeuri în urma unei operațiuni de pregătire înainte de reprocesare poate fi considerată reciclată și inclusă de ANMAP în calculul obiectivelor prevăzute la art. 17 alin. (5) lit. (c)-(e) și la art. 18 alin. (1) numai dacă materialele în cauză sunt destinate reprocesării ulterioare în produse, materiale sau substanțe ce vor fi folosite în scopul inițial sau în alte scopuri.
 
 (9) Materialele care nu mai au statutul de deșeu și care urmează să fie folosite drept combustibil sau pentru un alt mod de generare a energiei sau care urmează să fie incinerate, folosite pentru rambleiere sau eliminate în depozitele de deșeuri nu sunt luate în calcul la îndeplinirea obiectivelor de reciclare prevăzute la art. 17 alin. (5).
 
-(10) Pentru a calcula dacă s-au îndeplinit obiectivele prevăzute la art. 17 alin. (5) lit. (c)-(e) și la art. 18 alin. (1), ANPM consideră reciclarea metalelor separate după incinerarea deșeurilor municipale, cu condiția ca metalele reciclate să îndeplinească criteriile de calitate prevăzute în actul adoptat de Comisia Europeană și publicat în Jurnalul Oficial al Uniunii Europene care reglementează normele pentru calculul, verificarea și raportarea datelor, în special în ceea ce privește metodologia comună pentru calculul greutății metalelor care au fost reciclate.
+(10) Pentru a calcula dacă s-au îndeplinit obiectivele prevăzute la art. 17 alin. (5) lit. (c)-(e) și la art. 18 alin. (1), ANMAP consideră reciclarea metalelor separate după incinerarea deșeurilor municipale, cu condiția ca metalele reciclate să îndeplinească criteriile de calitate prevăzute în actul adoptat de Comisia Europeană și publicat în Jurnalul Oficial al Uniunii Europene care reglementează normele pentru calculul, verificarea și raportarea datelor, în special în ceea ce privește metodologia comună pentru calculul greutății metalelor care au fost reciclate.
 
 (11) În cazul în care, în vederea îndeplinirii obiectivelor prevăzute la art. 17 alin. (5) lit. b)-e) și art. 18 alin. (1), deșeurile sunt trimise către alt stat membru în scopul pregătirii pentru reutilizare, reciclării sau al rambleierii, sunt luate în calcul numai deșeurile colectate de pe teritoriul național.
 

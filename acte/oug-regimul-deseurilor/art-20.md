@@ -14,7 +14,7 @@ a) să asigure eliminarea în totalitate a deșeurilor care le sunt încredința
 
 b) să folosească cele mai bune tehnici disponibile și care nu implică costuri excesive pentru eliminarea deșeurilor;
 
-c) să introducă în instalația de eliminare numai deșeurile menționate în autorizația emisă de agenția județeană pentru protecția mediului, ANPM, după caz, și să respecte tehnologia de eliminare aprobată de acestea.
+c) să introducă în instalația de eliminare numai deșeurile menționate în autorizația emisă de agenția județeană pentru protecția mediului, ANMAP, după caz, și să respecte tehnologia de eliminare aprobată de acestea.
 
 (3) Abandonarea, aruncarea, precum și ascunderea deșeurilor sunt interzise.
 

@@ -6,7 +6,7 @@ cale: ["Capitolul V"]
 
 # Articolul 48 - Păstrarea evidenței
 
-(1) Producătorii de deșeuri nepericuloase, unitățile și întreprinderile prevăzute la art. 34, producătorii de deșeuri periculoase și unitățile și întreprinderile care colectează sau transportă deșeuri periculoase, nepericuloase cu titlu profesional ori acționează în calitate de comercianți și de brokeri de deșeuri periculoase și nepericuloase țin o evidență cronologică lunară, o publică în format tabelar și o pun la dispoziția agenției județene pentru protecția mediului electronic în sistemul pus la dispoziție de ANPM, până la 15 martie anul următor raportării, precum și la cerere autorităților competente de control, după:
+(1) Producătorii de deșeuri nepericuloase, unitățile și întreprinderile prevăzute la art. 34, producătorii de deșeuri periculoase și unitățile și întreprinderile care colectează sau transportă deșeuri periculoase, nepericuloase cu titlu profesional ori acționează în calitate de comercianți și de brokeri de deșeuri periculoase și nepericuloase țin o evidență cronologică lunară, o publică în format tabelar și o pun la dispoziția agenției județene pentru protecția mediului electronic în sistemul pus la dispoziție de ANMAP, până la 15 martie anul următor raportării, precum și la cerere autorităților competente de control, după:
 
 a) codul deșeului potrivit art. 7 alin. (1), cantitatea în tone, natura și originea deșeurilor generate, precum și cantitatea de produse și materiale care rezultă din pregătirea pentru reutilizare, din reciclare sau din alte operațiuni de valorificare, eliminare;
 
@@ -16,7 +16,7 @@ c) cantitatea de deșeuri în tone încredințată spre eliminare.
 
 (2) Producătorii și deținătorii de deșeuri periculoase sunt obligați să dețină buletinele de analiză care caracterizează deșeurile periculoase și să le transmită, la cerere, autorităților competente pentru protecția mediului.
 
-(3) ANPM elaborează procedura de raportare a datelor și informațiilor prevăzute la alin. (1) în termen de 180 de zile de la data intrării în vigoare a prezentei ordonanțe de urgență, care va fi aprobată prin ordin al conducătorului autorității publice centrale pentru protecția mediului.
+(3) ANMAP elaborează procedura de raportare a datelor și informațiilor prevăzute la alin. (1) în termen de 180 de zile de la data intrării în vigoare a prezentei ordonanțe de urgență, care va fi aprobată prin ordin al conducătorului autorității publice centrale pentru protecția mediului.
 
 (4) APM păstrează pentru scopuri statistice, cel puțin 5 ani, evidențele prevăzute la alin. (1).
 
@@ -24,15 +24,15 @@ c) cantitatea de deșeuri în tone încredințată spre eliminare.
 
 (6) La cererea autorităților competente sau a unui deținător anterior, operatorii economici prevăzuți la alin. (1) trebuie să furnizeze documentele justificative conform cărora operațiunile de gestionare au fost efectuate.
 
-(7) ANPM instituie un registru electronic sau registre coordonate pentru a înregistra datele privind deșeurile prevăzute la alin. (1) care acoperă întregul teritoriu geografic.
+(7) ANMAP instituie un registru electronic sau registre coordonate pentru a înregistra datele privind deșeurile prevăzute la alin. (1) care acoperă întregul teritoriu geografic.
 
-(8) ANPM, după caz, poate institui astfel de registre și pentru alte fluxuri de deșeuri, în special pentru fluxurile de deșeuri în privința cărora sunt stabilite obiective în actele legislative ale Uniunii Europene.
+(8) ANMAP, după caz, poate institui astfel de registre și pentru alte fluxuri de deșeuri, în special pentru fluxurile de deșeuri în privința cărora sunt stabilite obiective în actele legislative ale Uniunii Europene.
 
-(9) ANPM utilizează datele privind deșeurile raportate de operatorii industriali în cadrul registrului european al emisiilor și transferului de poluanți, înființat în temeiul Regulamentului (CE) nr. 166/2006 al Parlamentului European și al Consiliului din 18 ianuarie 2006 de instituire a unui registru european al emisiilor și transferului de poluanți și de modificare a Directivelor 91/689/CEE și 96/61/CE ale Consiliului.
+(9) ANMAP utilizează datele privind deșeurile raportate de operatorii industriali în cadrul registrului european al emisiilor și transferului de poluanți, înființat în temeiul Regulamentului (CE) nr. 166/2006 al Parlamentului European și al Consiliului din 18 ianuarie 2006 de instituire a unui registru european al emisiilor și transferului de poluanți și de modificare a Directivelor 91/689/CEE și 96/61/CE ale Consiliului.
 
-(10) ANPM centralizează informațiile prevăzute la art. 49 alin. (13) și publică anual un raport național sau include informațiile în Raportul anual privind starea mediului.
+(10) ANMAP centralizează informațiile prevăzute la art. 49 alin. (13) și publică anual un raport național sau include informațiile în Raportul anual privind starea mediului.
 
-(11) Producătorii și deținătorii de deșeuri din sistemul de apărare, ordine publică și securitate națională țin o evidență cronologică lunară tabelară a deșeurilor în propriile registre electronice și o pun la dispoziția ANPM anual, prin structurile de specialitate din cadrul autorităților publice centrale ale acestora.
+(11) Producătorii și deținătorii de deșeuri din sistemul de apărare, ordine publică și securitate națională țin o evidență cronologică lunară tabelară a deșeurilor în propriile registre electronice și o pun la dispoziția ANMAP anual, prin structurile de specialitate din cadrul autorităților publice centrale ale acestora.
 
 (12) Registrele prevăzute la alin. (11) conțin:
 

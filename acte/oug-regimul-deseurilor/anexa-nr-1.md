@@ -18,7 +18,7 @@ DEFINIREA unor termeni în sensul prezentei ordonanțe de urgență
 
 1^4. aruncarea - debarasarea de către o persoană fizică ori juridică a deșeurilor și/sau substanțelor ori obiectelor în locurile sau spațiile, altele decât cele special amenajate pentru colectarea, depozitarea și tratarea acestora;
 
-2. autorități competente - autoritățile publice pentru protecția mediului, respectiv autoritatea publică centrală pentru protecția mediului, Agenția Națională pentru Protecția Mediului, agențiile județene pentru protecția mediului, Administrația Rezervației Biosferei „Delta Dunării“, precum și alte autorități care potrivit competențelor legale asigură reglementarea și controlul activităților în domeniul gestionării deșeurilor;
+2. autorități competente - autoritățile publice pentru protecția mediului, respectiv autoritatea publică centrală pentru protecția mediului, Agenția Națională pentru Mediu și Arii Protejate, agențiile județene pentru protecția mediului, Administrația Rezervației Biosferei „Delta Dunării“, precum și alte autorități care potrivit competențelor legale asigură reglementarea și controlul activităților în domeniul gestionării deșeurilor;
 
 3. biodeșeuri - deșeuri biodegradabile provenite din grădini și parcuri, deșeuri alimentare și de bucătărie provenite de la gospodării, birouri, restaurante, depozite angro, cantine, firme de catering sau magazine de vânzare cu amănuntul și deșeuri comparabile provenite din uzinele de prelucrare a produselor alimentare;
 
