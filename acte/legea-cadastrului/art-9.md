@@ -100,6 +100,14 @@ d) alte sume încasate în condițiile legii.
 
 (23^1) Programul național de cadastru și carte funciară, finanțat în condițiile prezentei legi și gestionat de către Agenția Națională de Cadastru și Publicitate Imobiliară, se derulează pe perioada prevăzută la alin. (2^2).
 
+(23^2) Contractele având ca obiect lucrări de înregistrare sistematică, încheiate în cadrul Proiectului major «Creșterea gradului de acoperire și incluziune a sistemului de înregistrare a proprietăților în zonele rurale din România», finanțat în cadrul axei prioritare 11 a Programului operațional regional 2014-2020, proiect etapizat în cadrul Programului Creștere inteligentă, digitalizare și instrumente financiare 2021-2027, continuă, pe durata de finanțare a acestui program, indiferent de cuantumul penalităților de întârziere acumulate de către prestatori.
+
+(23^3) Prevederile alin. (23^2) sunt aplicabile inclusiv contractelor de servicii de înregistrare sistematică și acordurilor-cadru încheiate anterior, în cadrul cărora s-a prevăzut o clauză de reziliere de drept, fără notificare prealabilă și fără intervenția instanței de judecată, cauzată de depășirea cuantumului penalităților de întârziere.
+
+(23^4) În cazul contractelor prevăzute la alin. (23^3), va putea fi aplicată sancțiunea rezilierii unilaterale, în urma manifestării de voință exprese a autorității contractante, în situația în care aceasta apreciază că măsura este absolut necesară.
+
+(23^5) Durata de prestare a serviciilor, pentru contractele având ca obiect lucrări de înregistrare sistematică prevăzute la alin. (23^2), de către prestator, nu este afectată de durata de obținere a avizelor, certificatelor și a oricăror alte acorduri prevăzute de lege în sarcina altor entități, precum autorități ale administrației publice centrale și locale, pe parcursul etapelor înregistrării sistematice.
+
 (24) Planul cadastral al imobilelor și cărțile funciare deschise potrivit alin. (23) reflectă situația tehnică și juridică actuală a imobilelor.
 
 (25) În aplicarea prevederilor alin. (23) și (24), ca urmare a sesizării camerei notarilor publici, potrivit dispozițiilor art. 11 alin. (2) lit. g) și ale art. 12 alin. (4), notarii publici eliberează certificatele de moștenitor pentru succesiunile nedezbătute.
