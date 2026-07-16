@@ -46,7 +46,7 @@ b) specialiștii care au calitatea de conducător de doctorat în una dintre ins
 
 c) specialiștii care sunt conducători de doctorat în cadrul unor instituții din străinătate, altele decât cele prevăzute la lit. a) sau b), dobândesc calitatea de conducător de doctorat în România prin recunoașterea și emiterea atestatului de recunoaștere a abilitării de către instituțiile organizatoare de studii universitare de doctorat în baza unei convenții internaționale de recunoaștere reciprocă;
 
-d) specialiștii care sunt conducători de doctorat în cadrul unor instituții din străinătate, altele decât cele prevăzute la lit. a)-c), dobândesc calitatea de conducător de doctorat în România conform prevederilor alin. (5) și (6).
+d) specialiștii care au calitatea de conducător de doctorat în cadrul unor instituții din străinătate, altele decât cele prevăzute la lit. a)-c), dobândesc calitatea de conducător de doctorat în România prin recunoașterea și emiterea atestatului de recunoaștere a abilitării de către IOSUD, în baza metodologiilor proprii în care pot fi prevăzute și standardele minimale naționale aferente.
 
 (9) Un conducător de doctorat poate îndruma studenți-doctoranzi numai în domeniul pentru care a obținut acest drept.
 
