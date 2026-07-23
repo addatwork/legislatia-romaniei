@@ -14,11 +14,11 @@ cale: ["Capitolul VI"]
 
 (4) Comisia de evaluare este organ de specialitate al consiliului județean, după caz, al consiliului local al sectorului municipiului București, cu activitate decizională în materia încadrării persoanelor adulte în grad și tip de handicap și are următoarea componență:
 
-a) președinte - un medic primar sau specialist în una dintre specialitățile: expertiza medicală a capacității de muncă, medicină de familie, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică;
+a) președinte - medic primar sau specialist în una dintre specialitățile: expertiză medicală a capacității de muncă, medicină de familie sau medicină generală, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică;
 
-a^1) vicepreședinte - un medic primar sau specialist în una dintre specialitățile: expertiza medicală a capacității de muncă, medicină de familie, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică, propus de directorul executiv/directorul general al direcției generale de asistență socială și protecția copilului;
+a^1) vicepreședinte - medic primar sau specialist în una dintre specialitățile: expertiză medicală a capacității de muncă, medicină de familie sau medicină generală, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică, propus de directorul executiv/directorul general al direcției generale de asistență socială și protecția copilului;
 
-b) un medic primar sau specialist în una dintre specialitățile: expertiza medicală a capacității de muncă, medicină de familie, medicină internă, medicină fizică și de reabilitare, cu drept de liberă practică, propus de direcția de sănătate publică județeană, respectiv a municipiului București.
+b) un medic primar sau specialist în una dintre specialitățile: expertiză medicală a capacității de muncă, medicină de familie sau medicină generală, medicină internă, medicină fizică și de reabilitare, psihiatrie, oftalmologie, neurologie, oncologie, chirurgie, nefrologie, pneumologie, endocrinologie, cu drept de liberă practică, propus de direcția de sănătate publică județeană, respectiv a municipiului București.
 
 c) un reprezentant desemnat de organizațiile neguvernamentale care desfășoară activități în beneficiul persoanelor cu handicap;
 

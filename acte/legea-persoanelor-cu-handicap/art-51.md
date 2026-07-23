@@ -43,3 +43,9 @@ b) în subordinea autorității administrației publice locale la nivel de munic
 (11) Prin excepție de la prevederile alin. (10), până la data de 1 ianuarie 2026, finanțarea măsurii de protecție de tip asistent personal profesionist, precum și drepturile prevăzute la art. 46 se asigură din bugetul propriu al județului, respectiv al sectorului municipiului București în a cărui rază teritorială își are domiciliul sau reședința asistentul personal profesionist, precum și din fonduri externe nerambursabile, după caz.
 
 (12) Începând cu data de 1 ianuarie 2026, finanțarea sumelor prevăzute la art. 47 se asigură de la bugetul de stat, prin bugetul direcțiilor generale de asistență socială și protecția copilului sau al autorității administrației publice locale la nivel de municipiu, oraș sau comună, după caz, din sume defalcate din taxa pe valoarea adăugată alocate cu această destinație, în proporție de cel mult 90% din necesarul stabilit anual de Ministerul Muncii și Solidarității Sociale la elaborarea bugetului de stat, în baza standardelor de cost calculate pentru beneficiari/tipuri de servicii sociale.
+
+(13) Standardul de cost aferent serviciului de tip centru pentru o viață independentă, cod vechi 8790 CR-D-IV, devine standard de cost al serviciului social de locuire asistată în comunitate pentru viață independentă de tip centru pentru o viață independentă.
+
+(14) Standardul de cost al serviciului locuință maxim protejată, cod vechi 8790 CR-D-VII, devine standard de cost al serviciului social de locuire asistată în comunitate pentru viață independentă de tip locuință protejată, iar standardul de cost al serviciului de tip locuință minim protejată se abrogă.
+
+(15) Standardele de cost ale serviciilor sociale de locuire asistată în comunitate pentru viață independentă de tip locuință protejată și centru de pregătire pentru o viață independentă se actualizează prin hotărâre a Guvernului.
