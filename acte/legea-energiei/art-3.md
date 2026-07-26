@@ -56,6 +56,14 @@ cale: ["Titlul I", "Capitolul I"]
 
 23. consumator vulnerabil - persoană singură/familie, client final aparținând unei categorii de clienți casnici care, din motive de sănătate, handicap, vârstă, venituri insuficiente sau izolare față de sursele de energie, se află în risc de marginalizare socială și care, pentru prevenirea acestui risc, beneficiază de măsuri de protecție socială, inclusiv de natură financiară, și servicii suplimentare pentru a-și asigura cel puțin nevoile energetice minimale. Măsurile de protecție socială, precum și criteriile de eligibilitate pentru acestea se stabilesc prin acte normative;
 
+23^1. compensare cantitativă - procesul prin care furnizorul de energie electrică facturează lunar, în una sau mai multe facturi, după caz, emise prosumatorului care deține centrale electrice din surse regenerabile cu putere electrică instalată de cel mult 200 kW pe loc de consum, conform reglementărilor ANRE, următoarele:
+
+a) cantitatea de energie electrică consumată din rețea de către prosumator înmulțită cu prețul energiei electrice active prevăzut în contractul de furnizare a energiei electrice încheiat între furnizor și prosumator, la care se adaugă tarifele și taxele legal prevăzute;
+
+b) cantitatea de energie electrică produsă și livrată de prosumator, cel mult egală cu cantitatea de energie electrică consumată prevăzută la lit. a) înmulțită cu prețul egal cu prețul energiei electrice active prevăzut în contractul de furnizare, fără taxe și tarife;
+
+c) cantitatea de energie electrică produsă și livrată în exces de prosumator, în perioada de facturare, înmulțită cu prețul egal cu prețul energiei electrice active prevăzut în contractul de furnizare, fără taxe și tarife;
+
 24. comunitate de energie a cetățenilor - persoana juridică care îndeplinește, cumulativ, următoarele condiții:
 
 a) este bazată pe o participare voluntară și deschisă și este controlată efectiv de către minimum 5 membri sau acționari persoane fizice, autorități locale, inclusiv municipalități sau întreprinderi mici;
@@ -238,7 +246,15 @@ e) contractele de furnizare și distribuție de energie electrică către clien�
 
 94^1. proiecte de importanță națională în domeniul energiei electrice - proiectele în domeniul energiei electrice reprezentând lucrări de interes național și de utilitate publică, declarate astfel prin hotărâre a Guvernului, la propunerea Ministerului Energiei sau a Secretariatului General al Guvernului; prin prezenta lege acestea se declară ca fiind de securitate națională în sensul prevederilor art. 6 din Ordonanța de urgență a Guvernului nr. 57/2007 privind regimul ariilor naturale protejate, conservarea habitatelor naturale, a florei și faunei sălbatice, aprobată cu modificări și completări prin Legea nr. 49/2011, cu modificările și completările ulterioare, și sunt considerate ca fiind de interes public național în sensul art. 476 alin. (1) lit. e) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare;
 
-95. prosumator - clientul final care își desfășoară activitățile în spațiul propriu deținut cu orice titlu, aferent unui punct de delimitare cu rețeaua electrică, precizat prin certificatul de racordare și care produce energie electrică din surse regenerabile pentru propriul consum, a cărui activitate specifică nu este producerea energiei electrice, care consumă și care poate stoca și vinde energie electrică produsă sau stocată furnizorului de energie electrică cu care acesta are încheiat contract de furnizare a energiei electrice și/sau consumatorilor racordați la barele centralei electrice, inclusiv care poate deconta energia electrică produsă și livrată cu energia electrică consumată din rețea pentru mai multe locuri de producere și consum ale acestora, dacă pentru locurile de consum respective este același furnizor de energie electrică și dacă sunt racordate la rețeaua electrică a distribuitorului la care este racordat prosumatorul, cu condiția ca, în cazul consumatorilor autonomi necasnici de energie, aceste activități să nu constituie activitatea lor comercială sau profesională primară;
+95. prosumator - clientul final care își desfășoară activitățile în spațiul propriu deținut cu orice titlu, aferent unui punct de delimitare cu rețeaua electrică, precizat prin certificatul de racordare, care produce energie electrică din surse regenerabile pentru propriul consum și care:
+
+a) poate stoca și vinde energie electrică produsă sau stocată furnizorului de energie electrică cu care acesta are încheiat contract de furnizare a energiei electrice și/sau consumatorilor racordați la barele centralei electrice;
+
+b) poate compensa cantitativ sau, după caz, regulariza financiar excedentul de energie electrică produs și livrat la un loc de producere și consum cu energia electrică consumată din rețea pentru alte locuri de consum și/sau locuri de producere și consum ale acestuia: (i) dacă serviciul de furnizare pentru locurile de consum și/sau locurile de producere și consum respective este prestat de același furnizor de energie electrică;
+
+(ii) dacă locurile de consum și/sau locurile de producere și consum sunt racordate la rețeaua electrică a aceluiași operator de distribuție a energiei electrice,
+
+cu condiția ca producerea de energie electrică să nu constituie activitatea sa comercială sau profesională primară;
 
 96. punct de reîncărcare - o interfață care este capabilă să încarce, pe rând, câte un vehicul electric sau să schimbe, pe rând, câte o baterie a unui vehicul electric;
 
