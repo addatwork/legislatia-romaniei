@@ -29,3 +29,5 @@ i) promovarea tipurilor naturale de pădure și asigurarea diversității biolog
 j) promovarea și protecția rolului sanogen, educativ, turistic și recreativ al pădurii, inclusiv prin includerea de păduri în centurile verzi din jurul orașelor;
 
 k) majorarea suprafeței terenurilor ocupate cu păduri.
+
+l) utilizarea în cascadă a materialului lemnos, cu prioritizarea utilizării industriale în produse cu valoare adăugată mare.
