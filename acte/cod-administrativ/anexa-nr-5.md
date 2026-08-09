@@ -46,7 +46,7 @@ B. Funcții publice de conducere
 
 C. Funcții publice de execuție
 
-1. consilier, consilier juridic, auditor, expert, inspector, consilier achiziții publice;
+1. consilier, consilier juridic, auditor, inspector, consilier achiziții publice;
 
 2. referent de specialitate;
 

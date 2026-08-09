@@ -1,17 +1,17 @@
 {
   "cod": "cod-administrativ",
   "titlu": "Codul administrativ (OUG nr. 57/2019)",
-  "in_vigoare_din": "2026-07-06",
+  "in_vigoare_din": "2026-08-09",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 555 din 5 iulie 2019",
   "act_modificator": {
-    "titlu": "Legea nr. 124/2026",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 550 din 3 iulie 2026",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/312029"
+    "titlu": "Legea nr. 165/2026",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 651 din 6 august 2026",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/313268"
   },
-  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/311681",
-  "articole": 694,
-  "anexe": 14,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/312619",
+  "articole": 699,
+  "anexe": 16,
   "cuprins": [
     {
       "nivel": 0,
@@ -676,7 +676,7 @@
     {
       "nivel": 2,
       "eticheta": "Capitolul IV",
-      "denumire": "Încadrarea și promovarea personalului contractual"
+      "denumire": "Încadrarea, promovarea și evaluarea performanțelor individuale ale personalului contractual"
     },
     {
       "nivel": 2,
