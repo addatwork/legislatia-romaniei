@@ -1,0 +1,13 @@
+---
+articol: 42
+titlu: "Strategia integrată de dezvoltare intercomunitară/locală durabilă"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul VI", "Secțiunea 1"]
+---
+
+# Articolul 42 - Strategia integrată de dezvoltare intercomunitară/locală durabilă
+
+(1) Strategia integrată de dezvoltare intercomunitară durabilă este documentul aplicabil la nivelul asociațiilor de dezvoltare intercomunitară care stabilește viziunea și obiectivele de dezvoltare durabilă ce se transpun în plan spațial prin intermediul planului de amenajare a teritoriului zonal/ intercomunitar și al planurilor de urbanism.
+
+(2) Strategia integrată de dezvoltare locală durabilă este documentul aplicabil la nivelul unității administrativ-teritoriale care stabilește viziunea și obiectivele de dezvoltare durabilă ce se transpun în plan spațial prin intermediul planurilor de urbanism.
+
+(3) Elaborarea strategiei integrate de dezvoltare locală durabilă este obligatorie doar în cazul unităților administrativ-teritoriale care nu sunt asociate în cadrul unei asociații de dezvoltare intercomunitară și care nu au aprobat o strategie integrată de dezvoltare urbană intercomunitară durabilă.

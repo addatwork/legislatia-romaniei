@@ -1,0 +1,11 @@
+---
+articol: 18
+titlu: "Aprobarea strategiei de dezvoltare teritorială a României"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul III", "Secțiunea 1"]
+---
+
+# Articolul 18 - Aprobarea strategiei de dezvoltare teritorială a României
+
+(1) Strategia de dezvoltare teritorială a României se aprobă prin lege organică.
+
+(2) Prevederile strategiei de dezvoltare teritorială a României sunt transpuse în secțiunile specializate ale Planului de amenajare a teritoriului național și sunt preluate și detaliate, în mod obligatoriu, în strategiile de dezvoltare, planurile de amenajare a teritoriului, planurile de urbanism și în programele de investiții publice.

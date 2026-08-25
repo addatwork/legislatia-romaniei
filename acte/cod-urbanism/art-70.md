@@ -1,0 +1,11 @@
+---
+articol: 70
+titlu: "Elaborarea PUZ"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul VI", "Secțiunea a 3-a"]
+---
+
+# Articolul 70 - Elaborarea PUZ
+
+(1) Elaborarea studiilor de fundamentare necesare elaborării și a PUZ propriu-zis se realizează cu respectarea condiționărilor stabilite prin avizul de inițiere obținut în prealabil.
+
+(2) În cazul inițiativelor unităților administrativ-teritoriale în teritoriul cărora se elaborează PUZ, se poate trece la etapa elaborării studiilor de fundamentare și a PUZ fără obținerea în prealabil a avizului de inițiere.

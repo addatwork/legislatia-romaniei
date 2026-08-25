@@ -1,0 +1,11 @@
+---
+articol: 19
+titlu: "Politica urbană a României"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 19 - Politica urbană a României
+
+(1) Politica urbană a României este documentul strategic elaborat la nivel național ce exprimă direcțiile principale de dezvoltare urbană durabilă, pentru asigurarea dezvoltării de orașe reziliente, verzi, incluzive și competitive.
+
+(2) Elaborarea politicii urbane a României se asigură de către ministerul responsabil în domeniul amenajării teritoriului, urbanismului și construcțiilor.

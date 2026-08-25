@@ -1,0 +1,898 @@
+{
+  "cod": "cod-urbanism",
+  "titlu": "Codul urbanismului (Legea nr. 169/2026)",
+  "in_vigoare_din": "2026-08-25",
+  "forma": "la intrarea în vigoare",
+  "publicare": "Monitorul Oficial al României, Partea I, nr. 661 din 10 august 2026",
+  "act_modificator": null,
+  "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
+  "articole": 584,
+  "anexe": 8,
+  "cuprins": [
+    {
+      "nivel": 1,
+      "eticheta": "Cartea I",
+      "denumire": "Despre amenajarea teritoriului și urbanism"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea I",
+      "denumire": "Dispoziții generale pentru amenajarea teritoriului și pentru urbanism"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții cu privire la amenajarea teritoriului și urbanism"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Instrumente de planificare a dezvoltării teritoriului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Planificarea dezvoltării teritoriului național"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Strategia de dezvoltare teritorială a României"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Politica urbană a României"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Planul de amenajare a teritoriului național"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Planificarea teritoriului județean"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Planificarea dezvoltării teritoriului și reglementarea urbanistică la nivel intercomunitar și metropolitan"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Planul de amenajare a teritoriului zonal/intercomunitar"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Planul urbanistic general al zonei metropolitane"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Planul urbanistic zonal pentru investiții care se realizează pe teritoriul mai multor unități administrativ-teritoriale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Planificarea dezvoltării locale durabile și reglementarea urbanistică a teritoriului la nivel local"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Strategia integrată de dezvoltare intercomunitară/locală durabilă"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Planul urbanistic general"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Planul urbanistic zonal"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Planul urbanistic pentru zone protejate de interes național"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Regulamente locale de urbanism"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Studii de fundamentare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 7-a",
+      "denumire": "Proiectul urbanistic de detaliu"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Dispoziții comune privind avizarea, finanțarea și implementarea documentațiilor de amenajare a teritoriului și a documentațiilor de urbanism"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Avizarea documentațiilor de amenajare a teritoriului și a documentațiilor de urbanism"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Inițiativa elaborării/actualizării/modificării documentațiilor de amenajare a teritoriului și a documentațiilor de urbanism"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Informarea și consultarea publicului cu privire la activitățile de amenajare a teritoriului și activitățile de urbanism"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Evaluarea strategică de mediu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Finanțarea activităților de amenajare a teritoriului și a activităților de urbanism"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Implementarea documentațiilor de amenajare a teritoriului și a documentațiilor de urbanism"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Responsabilitatea publică în domeniul amenajării teritoriului și urbanismului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Atribuțiile administrației publice centrale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Atribuțiile autorităților administrației publice locale"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Atribuțiile autorităților administrației publice județene"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Atribuțiile autorităților administrației publice locale de la nivelul municipiilor, orașelor și comunelor"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Atribuții specifice în domeniul urbanismului la nivelul capitalei"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Consolidarea expertizei locale în domeniul amenajării teritoriului și urbanismului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Registrul Urbaniștilor din România. Certificarea specialiștilor în domeniul amenajării teritoriului și urbanismului"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul IV",
+      "denumire": "Controlul statului în domeniul amenajării teritoriului și urbanismului. Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea II",
+      "denumire": "Prevederi și reguli aplicabile pe întregul teritoriu al României"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții privind zonificarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Zonificarea teritoriului și unități teritoriale specifice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Stabilirea și reglementarea teritoriului intravilan și extravilan"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Stabilirea zonelor și peisajelor protejate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Riscurile naturale și antropice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Reguli urbanistice de bază"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Terenuri construibile și neconstruibile"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Stabilirea folosințelor/utilizării terenurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Reglementările urbanistice"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea III",
+      "denumire": "Imobile și zone cu reglementări speciale, zone protejate/protecția monumentelor istorice, a bunurilor de patrimoniu arheologic, a valorilor naturale și de peisaj"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Imobile și zone cu reglementări speciale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Zone protejate/Protecția monumentelor istorice, a bunurilor de patrimoniu arheologic, a valorilor naturale și de peisaj"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Zone protejate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Monumentele istorice înscrise în Lista patrimoniului mondial"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Protecția și valorificarea peisajului cultural"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Arii naturale protejate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Rezervația Biosferei Delta Dunării"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Litoralul Mării Negre"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VII",
+      "denumire": "Zonele montane"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Protejarea elementelor de cultură și de imagine urbană"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Protejarea și valorificarea zonelor de protecție a albiilor minore, a malurilor și a lucrărilor de gospodărire a apelor și a fronturilor la apă"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Spații verzi"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Zonele de restructurare urbană"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Zone de urbanizare/dezurbanizare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Zone de implementare a proiectelor publice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Zone de reconstrucție ecologică"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul IV",
+      "denumire": "Controlul statului la imobilele și zonele cu reglementări speciale. Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea IV",
+      "denumire": "Regimul operațiunilor urbanistice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Operațiuni urbanistice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Parcelarea/Lotizarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Reconfigurarea parcelarului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Regenerarea urbană"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Restructurarea urbană"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Operațiunile cadastrale de comasare și dezmembrare"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea V",
+      "denumire": "Regimul autorizării construirii și desființării construcțiilor"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale aplicabile autorizării construirii și desființării construcțiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Certificatul de urbanism"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Dispoziții aplicabile clădirilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Autorizarea lucrărilor de construire clădiri"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dispoziții privind autorizarea lucrărilor de realizare a clădirilor noi"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Dispoziții privind autorizarea lucrărilor de intervenție asupra clădirilor existente"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 3-a",
+      "denumire": "Dispoziții privind autorizația de construire pentru lucrări de amenajări"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 4-a",
+      "denumire": "Autorizația de modificare"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 5-a",
+      "denumire": "Dispoziții privind realizarea lucrărilor de construire în baza procedurii simplificate a notificării sau în lipsa oricărei formalități"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 6-a",
+      "denumire": "Autorizația de regularizare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Autorizarea lucrărilor de desființare a clădirilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Dispoziții comune privind autorizarea lucrărilor de construire și desființare clădiri"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Prevederi speciale privind concesionarea, darea în folosință gratuită, atribuirea și închirierea terenurilor pentru construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul IV",
+      "denumire": "Dispoziții aplicabile lucrărilor inginerești"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Autorizarea executării lucrărilor de infrastructură de transport"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Autorizarea executării lucrărilor inginerești în domeniul energiei și comunicațiilor electronice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Autorizarea executării lucrărilor de construcții cu caracter special"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Autorizarea executării lucrărilor la imobilele cu reglementări speciale și în zonele de protecție a acestora"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul V",
+      "denumire": "Controlul în domeniul autorizării executării lucrărilor de construcții și disciplinei în construcții. Sancțiuni"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Controlul statului în domeniul autorizării executării lucrărilor de construcții și disciplinei în construcții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Construcții realizate cu nerespectarea prevederilor legale"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea VI",
+      "denumire": "Elemente de contencios administrativ specific amenajării teritoriului, urbanismului și autorizării construcțiilor"
+    },
+    {
+      "nivel": 1,
+      "eticheta": "Cartea II",
+      "denumire": "Despre construcții"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea I",
+      "denumire": "Definirea ariei de cuprindere"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Domenii de construcții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Clasificări ale construcțiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Clasificări ale lucrărilor de construire"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea II",
+      "denumire": "Criterii de performanță ale construcției"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Sistemul calității în construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Cerințele fundamentale aplicabile construcțiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Rezistența mecanică și stabilitatea construcțiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Securitatea la incendiu"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Igienă, sănătate și mediu înconjurător"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Siguranța și accesibilitatea în exploatare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Protecția împotriva zgomotului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Economia de energie"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VII",
+      "denumire": "Utilizarea sustenabilă a resurselor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Programul privind urmărirea comportării în timp a construcției"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Cerințe specifice aplicabile construcțiilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Cerințe funcționale specifice"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Cerințe tehnice specifice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul IV",
+      "denumire": "Actualizarea reglementărilor tehnice"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul V",
+      "denumire": "Valorificarea experienței în domeniul construcțiilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea III",
+      "denumire": "Roluri și responsabilități"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Prevederi generale cu privire la roluri și responsabilități"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Beneficiarul, investitorul și utilizatorul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Dezvoltatorul"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul IV",
+      "denumire": "Responsabilitățile beneficiarului/dezvoltatorului și utilizatorului în proiectele investiționale"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul V",
+      "denumire": "Proiectanți"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Specialiști în proiectare"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Operatorii economici"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Proiectantul general"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Șeful de proiect"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul VI",
+      "denumire": "Experți tehnici atestați și verificatori de proiecte atestați"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Expertul tehnic atestat și expertizarea tehnică"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Verificatorii de proiecte atestați"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul VII",
+      "denumire": "Executanții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Antreprenori în construcții"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Antreprenorul general"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Antreprenorul de specialitate"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Responsabili cu verificarea execuției"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Dirigintele de șantier"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Responsabilul tehnic cu execuția"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Consultanți și alți specialiști"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea 1",
+      "denumire": "Managerul de proiect"
+    },
+    {
+      "nivel": 4,
+      "eticheta": "Secțiunea a 2-a",
+      "denumire": "Alți specialiști"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Laboratoare de încercări"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul VIII",
+      "denumire": "Factori cu atribuții de urmărire și control"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Inspectoratul de Stat în Construcții - I.S.C."
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Inspectoratul General pentru Situații de Urgență"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Poliția locală - disciplina în construcții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Alte instituții sau autorități cu atribuții de control"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Alți factori implicați"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea IV",
+      "denumire": "Ciclul de viață al proiectului investițional în construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Dispoziții generale"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Concepte generale referitoare la construcție"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Ciclul de viață al proiectului investițional în construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Stadiile ciclului de viață al proiectului investițional în construcții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Stadiul 0 - definirea strategică"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Stadiul 1 - definirea temei de proiectare și determinarea fezabilității"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Stadiul 2 - dezvoltarea conceptului proiectului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Stadiul 3 - definirea soluțiilor de bază ale proiectului și autorizarea"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Stadiul 4 - dezvoltarea tehnică a proiectului"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Stadiul 5 - execuția construcției"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VII",
+      "denumire": "Stadiul 6 - Predarea construcției"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VIII",
+      "denumire": "Stadiul 7 - utilizarea construcției"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Managementul proiectului investițional în construcții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul I",
+      "denumire": "Managementul conținutului/scopului proiectului investițional în construcții"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul II",
+      "denumire": "Managementul calității"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul III",
+      "denumire": "Managementul costurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul IV",
+      "denumire": "Managementul activităților"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul V",
+      "denumire": "Managementul riscurilor"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VI",
+      "denumire": "Gestionarea comunicării"
+    },
+    {
+      "nivel": 3,
+      "eticheta": "Capitolul VII",
+      "denumire": "Gestionarea resurselor umane"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea V",
+      "denumire": "Preluarea riscurilor"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea VI",
+      "denumire": "Materiale, produse, echipamente, sisteme, tehnologii"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul I",
+      "denumire": "Prevederi generale privind materialele, produsele, echipamentele, sistemele și tehnologiile de construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul II",
+      "denumire": "Caracteristici și performanțe aferente materialelor, produselor, echipamentelor, sistemelor și tehnologiilor de construcții"
+    },
+    {
+      "nivel": 2,
+      "eticheta": "Titlul III",
+      "denumire": "Activitatea de reglementare, avizare, certificare, urmărire și control"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea VII",
+      "denumire": "Sancțiuni"
+    },
+    {
+      "nivel": 0,
+      "eticheta": "Partea VIII",
+      "denumire": "Dispoziții tranzitorii și finale"
+    }
+  ]
+}

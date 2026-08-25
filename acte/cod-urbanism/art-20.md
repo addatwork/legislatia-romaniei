@@ -1,0 +1,13 @@
+---
+articol: 20
+titlu: "Aprobarea politicii urbane a României"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul III", "Secțiunea a 2-a"]
+---
+
+# Articolul 20 - Aprobarea politicii urbane a României
+
+(1) Politica urbană a României se aprobă prin hotărâre a Guvernului.
+
+(2) Elementele obligatorii incluse în politica urbană a României se preiau în strategiile integrate de dezvoltare locală durabilă și în planurile de urbanism.
+
+(3) Preluarea obiectivelor din politica urbană a României la nivelul strategiilor integrate de dezvoltare locală durabilă și al planurilor de urbanism se realizează prin particularizarea acestora în funcție de specificul teritorial și de necesitățile comunităților locale.

@@ -1,0 +1,11 @@
+---
+articol: 23
+titlu: "Elaborarea PATN"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 23 - Elaborarea PATN
+
+(1) Secțiunile PATN se elaborează de către colective interdisciplinare de specialiști în amenajarea teritoriului și urbanism în domeniile sectoriale specifice, sub coordonarea ministerului responsabil în domeniul amenajării teritoriului, urbanismului și construcțiilor, în colaborare cu ministerele de resort pe domeniile de competență, pe baza unor studii de fundamentare specifice domeniilor sectoriale.
+
+(2) Componentele grafice ale PATN se elaborează și se actualizează în format vectorial compatibil GIS, având ca suport geospațial datele din infrastructura națională de informații spațiale, se preiau și se întrețin în Observatorul Teritorial Național.

@@ -1,0 +1,17 @@
+---
+articol: 25
+titlu: "Planul de amenajare a teritoriului național Secțiunea a II-a - Managementul resurselor naturale"
+cale: ["Cartea I", "Partea I", "Titlul I", "Capitolul III", "Secțiunea a 3-a"]
+---
+
+# Articolul 25 - Planul de amenajare a teritoriului național Secțiunea a II-a - Managementul resurselor naturale
+
+(1) Secțiunea a II-a - Managementul resurselor naturale din PATN cuprinde:
+
+a) detalierea resurselor naturale de interes național existente, precum și direcțiile principale de conservare, protejare, reabilitare, exploatare și dezvoltare a resurselor naturale;
+
+b) propuneri cu privire la managementul resurselor de apă, al solurilor, al pădurilor, al resurselor energetice și al celor minerale.
+
+(2) Prevederile Secțiunii a II-a - Managementul resurselor naturale din PATN sunt obligatorii și se preiau în cadrul documentațiilor de urbanism.
+
+(3) Delimitarea terenurilor, culoarelor și amplasamentelor în perimetrul cărora se vor realiza lucrări de conservare, protejare, reabilitare, dezvoltare, exploatare sau orice alte tipuri de lucrări asupra resurselor naturale, precum și a limitelor legale și limitelor și interdicțiilor de urbanism instituite pentru resursele naturale incluse în cadrul Secțiunii a II-a - Managementul resurselor naturale din PATN se realizează prin intermediul documentațiilor de amenajare a teritoriului și a documentațiilor de urbanism.
