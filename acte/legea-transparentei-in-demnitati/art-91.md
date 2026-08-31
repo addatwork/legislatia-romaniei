@@ -12,10 +12,10 @@ cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea a 4-a"]
 
 (2) În cazul prevăzut la art. 89, incompatibilitatea cu calitatea de ales local intervine la data la care alesul local, soțul sau rudă de gradul I a acestuia devin acționari.
 
-(3) Alesul local poate renunța la funcția deținută înainte de a fi numit sau ales în funcția care atrage starea de incompatibilitate sau în cel mult 15 zile de la numirea sau alegerea în aceasta funcție. Alesul local care devine incompatibil prin aplicarea prevederilor prezentei secțiuni este obligat să demisioneze din una dintre funcțiile incompatibile în cel mult 60 de zile de la intrarea în vigoare a prezentei legi.
+(3) Alesul local poate renunța la funcția deținută înainte de a fi numit sau ales în funcția care atrage starea de incompatibilitate sau în cel mult 30 de zile de la numirea sau alegerea în această funcție.
 
-(4) În situația în care alesul local aflat în stare de incompatibilitate nu renunța la una dintre cele doua funcții incompatibile în termenul prevăzut la alin. (3), prefectul va emite un ordin prin care constată încetarea de drept a mandatului de ales local la data împlinirii termenului de 15 zile sau, după caz, 60 de zile, la propunerea secretarului unității administrativ-teritoriale. Orice persoană poate sesiza secretarul unității administrativ-teritoriale.
+(4) În situația în care raportul de evaluare privind incompatibilitatea a rămas definitiv, mandatul alesului local încetează de drept înainte de termen. Constatarea încetării de drept a mandatului de ales local se face de către prefect prin ordin, conform prevederilor Ordonanței de urgență a Guvernului nr. 57/2019, cu modificările și completările ulterioare.
 
-(5) Ordinul emis de prefect potrivit alin. (4) poate fi atacat la instanța de contencios administrativ competenta.
+(5) Abrogat.
 
-(6) În cazul primarilor, prefectul va propune Guvernului stabilirea datei pentru alegerea unui nou primar, iar în cazul consilierilor locali și consilierilor județeni, se va proceda la validarea mandatului unui supleant, potrivit prevederilor Legii nr. 70/1991 privind alegerile locale, republicată, cu modificările și completările ulterioare.
+(6) Abrogat.

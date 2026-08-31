@@ -8,7 +8,7 @@ cale: ["Cartea I", "Titlul IV", "Capitolul II", "Secțiunea a 4-a"]
 
 (1) Funcționarul public este în conflict de interese dacă se află în una dintre următoarele situații:
 
-a) este chemat să rezolve cereri, să ia decizii sau să participe la luarea deciziilor cu privire la persoane fizice și juridice cu care are relații cu caracter patrimonial;
+a) rezolvă cereri, ia decizii sau participă la luarea deciziilor cu privire la persoane fizice și juridice cu care are relații cu caracter patrimonial;
 
 b) participa în cadrul aceleiași comisii, constituite conform legii, cu funcționari publici care au calitatea de soț sau rudă de gradul I;
 

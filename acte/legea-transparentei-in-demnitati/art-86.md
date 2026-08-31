@@ -6,10 +6,10 @@ cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea a 3-a"]
 
 # Articolul 86
 
-(1) Persoana care exercită una dintre funcțiile publice de autoritate prevăzute la art. 84 și 85 este obligată, la data depunerii jurământului sau, după caz, la data numirii în funcție, să declare că nu se află în unul dintre cazurile de incompatibilitate prevăzute de lege.
+(1) Persoana care exercită una dintre funcțiile publice de autoritate prevăzute la art. 84 și 85 poate renunța la funcția care atrage starea de incompatibilitate în termen de 15 zile de la data depunerii jurământului sau, după caz, de la data numirii în funcție.
 
-(2) În cazul în care, în timpul exercitării funcției publice de autoritate prevăzute la art. 84 și 85, apare unul dintre cazurile de incompatibilitate prevăzute de lege, se procedează după cum urmează:
+(2) În cazul în care în timpul exercitării funcției publice de autoritate prevăzute la art. 84 și 85 apare unul dintre cazurile de incompatibilitate prevăzute de lege, persoanele vizate au obligația ca în termen de 30 de zile de la apariția stării de incompatibilitate să ia măsuri pentru a înceta starea de incompatibilitate.
 
-a) pentru funcția de prim-ministru, ministru și ministru delegat, se aplică dispozițiile corespunzătoare din Legea nr. 90/2001 privind organizarea și funcționarea Guvernului României și a ministerelor;
+(3) Dacă persoanele care ocupă funcțiile publice de autoritate prevăzute la art. 84 și 85 nu acționează pentru încetarea incompatibilității în termenul prevăzut la alin. (1) și (2), sancțiunea aplicabilă acestora este încetarea mandatului sau, după caz, eliberarea din funcție.
 
-b) pentru funcția de secretar de stat, subsecretar de stat și funcțiile asimilate acestora, precum și pentru funcția de prefect și subprefect, constatarea cazului de incompatibilitate se face de ministrul administrației publice, care îl va informa pe primul-ministru, pentru a dispune măsurile necesare.
+(4) Constatarea stării de incompatibilitate se face în condițiile Legii nr. 176/2010 privind integritatea în exercitarea funcțiilor și demnităților publice, pentru modificarea și completarea Legii nr. 144/2007 privind înființarea, organizarea și funcționarea Agenției Naționale de Integritate, precum și pentru modificarea și completarea altor acte normative, cu modificările și completările ulterioare.

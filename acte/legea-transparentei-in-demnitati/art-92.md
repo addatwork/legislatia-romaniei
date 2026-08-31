@@ -12,8 +12,8 @@ cale: ["Cartea I", "Titlul IV", "Capitolul III", "Secțiunea a 4-a"]
 
 (3) Încălcarea obligației prevăzute la alin. (2) atrage încetarea de drept a mandatului de ales local.
 
-(4) Constatarea încetării mandatului de consilier local sau consilier județean se face prin ordin al prefectului, la propunerea secretarului unității administrativ-teritoriale.
+(4) Abrogat.
 
-(5) Ordinul emis de prefect potrivit alin. (4) poate fi atacat la instanța de contencios administrativ competenta.
+(5) Abrogat.
 
-(6) Prevederile alin. (1) și (3) nu se aplică dacă, până la emiterea ordinului de către prefect, se face dovada că încălcarea dispozițiilor art. 90 a încetat.
+(6) Abrogat.
