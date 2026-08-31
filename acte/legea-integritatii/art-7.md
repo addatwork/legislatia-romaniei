@@ -6,8 +6,10 @@ cale: ["Partea I", "Titlul I", "Capitolul II"]
 
 # Articolul 7
 
-(1) Dacă, în termen de 10 zile de la primirea declarației de avere și a declarației de interese, persoanele responsabile potrivit prevederilor art. 5 alin. (2) sesizează deficiențe în completarea acestora, vor recomanda, în scris, pe bază de semnătură sau scrisoare recomandată, persoanei în cauză rectificarea declarației de avere și/sau a declarației de interese, în termen de cel mult 30 de zile de la transmiterea recomandării. Rectificarea declarației poate fi inițiată și de către persoanele prevăzute la art. 1, în termen de 40 de zile de la depunerea inițială. Declarația de avere și/sau declarația de interese rectificată pot/poate fi însoțite/însoțită de documente justificative.
+(1) Persoanele prevăzute la art. 1 alin. (1) au posibilitatea de a iniția rectificarea declarației de avere și, după caz, a declarației de interese, în termen de 40 de zile de la depunerea inițială. Declarațiile de avere și de interese rectificate pot fi însoțite de documente justificative.
 
-(2) Declarația de avere și/sau declarația de interese depuse/depusă, împreună cu documentele justificative, se trimit/se trimite de îndată Agenției prin intermediul e-DAI.
+(2) Persoanele prevăzute la art. 1 alin. (1), cu excepția celor de la pct. 39, au posibilitatea de a iniția rectificarea funcțiilor, calităților și, după caz, a datei de începere și de încetare a acestora, completate sau, după caz, actualizate în conformitate cu prevederile art. 4^1, în termen de 40 de zile de la transmiterea inițială. Rectificarea informațiilor poate fi însoțită de documente justificative.
 
-(3) Până la expirarea termenului de depunere a declarației de avere și/sau a declarației de interese rectificate, Agenția nu poate declanșa procedurile prevăzute de prezenta lege, în condițiile în care sunt depuse în termenul legal.
+(3) Declarațiile de avere și de interese rectificate, precum și rectificarea funcțiilor, calităților și/sau a datei de început ori de încetare, însoțite de documentele justificative, se transmit, de îndată, Agenției prin intermediul platformei e-DAI.
+
+(4) Până la expirarea termenelor prevăzute la alin. (1) și (2), Agenția nu poate declanșa procedurile de evaluare prevăzute de prezenta lege.

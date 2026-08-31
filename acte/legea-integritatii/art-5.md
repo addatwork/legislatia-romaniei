@@ -8,26 +8,8 @@ cale: ["Partea I", "Titlul I", "Capitolul II"]
 
 (1) În cadrul entităților în care persoanele au obligația de a depune declarații de avere și declarații de interese, în conformitate cu prevederile legale, se desemnează persoane responsabile care asigură implementarea prevederilor legale privind declarațiile de avere și declarațiile de interese.
 
-(2) Declarațiile de avere și declarațiile de interese se depun exclusiv prin intermediul e-DAI, după cum urmează:
+(2) În exercitarea atribuțiilor prevăzute de prezenta lege, persoanele desemnate cu rol de persoană responsabilă sunt subordonate direct conducătorului entității respective, care răspunde pentru desfășurarea în bune condiții a activității acestora.
 
-a) Președintele României, consilierii prezidențiali și consilierii de stat - la persoana desemnată de șeful Secretariatului General al Administrației Prezidențiale;
+(3) Persoanele care sunt obligate să depună declarații de avere și declarații de interese le depun la entitatea la care își desfășoară activitatea.
 
-b) președinții Camerelor Parlamentului, deputații și senatorii - la persoana desemnată de secretarul general al Camerei din care aceștia fac parte;
-
-c) membrii din România în Parlamentul European și membrii în Comisia Europeană din partea României - la Autoritatea Electorală Permanentă;
-
-d) prim-ministrul, membrii Guvernului, secretarii de stat, subsecretarii de stat și asimilații acestora, precum și consilierii de stat din aparatul de lucru al prim-ministrului - la persoana desemnată de secretarul general al Guvernului;
-
-e) membrii Consiliului Superior al Magistraturii, judecătorii, procurorii, asistenții judiciari și magistrații-asistenți - la persoana desemnată de secretarul general al Consiliului Superior al Magistraturii;
-
-f) membrii Consiliului Național de Integritate, precum și președintele și vicepreședintele Agenției - la persoana desemnată de secretarul general al Senatului;
-
-g) consilierii județeni și consilierii locali, primarii, precum și președinții de consiliu județean - la persoana desemnată de secretarii generali ai unităților administrativ-teritoriale respective;
-
-h) prefecții și subprefecții - la persoana desemnată de secretarul cancelariei prefectului;
-
-i) alte categorii de persoane prevăzute de lege - la persoana desemnată de șeful compartimentului de resurse umane sau, după caz, de șeful secretariatului din cadrul autorităților publice, instituțiilor publice sau unităților din care fac parte.
-
-(3) În exercitarea atribuțiilor prevăzute de prezenta lege, persoanele desemnate potrivit prevederilor alin. (2) sunt subordonate direct conducătorului instituției respective, care răspunde pentru desfășurarea în bune condiții a activității acestora.
-
-(4) În perioada detașării sau delegării, persoanele care sunt obligate să depună declarații de avere și declarații de interese le depun la instituția de la care au fost delegate sau detașate.
+(4) Prin excepție de la prevederile alin. (3), membrii din România în Parlamentul European și membrii în Comisia Europeană din partea României depun declarațiile de avere și de interese la Autoritatea Electorală Permanentă.

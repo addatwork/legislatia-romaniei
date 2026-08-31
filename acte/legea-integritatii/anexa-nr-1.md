@@ -6,136 +6,134 @@ cale: []
 
 # Anexa nr. 1
 
-DECLARATIE DE AVERE
+(Anexa nr. 1 la Legea nr. 176/2010 )
 
-Subsemnatul/Subsemnata, .........., având funcția de .............. la ........, CNP ..........., domiciliul ............., cunoscând prevederile art. 292 din Codul penal privind falsul în declarații, declar pe propria răspundere că împreună cu familia*1) dețin următoarele:
+DECLARAȚIE DE AVERE
 
-I. Bunuri imobile
+Capitolul I - Date de identificare
 
-1. Terenuri NOTĂ: Se vor declara inclusiv cele aflate în alte țări.
+Nume și prenume:
 
-| Adresa sau zona | Categoria*) | Anul dobândirii | Suprafața | Cota- parte | Modul de dobândire | Titularul*2) |
+CNP:
+
+Domiciliu:
+
+NOTĂ:
+
+Declarația de avere se întocmește pe propria răspundere și cuprinde drepturile și obligațiile declarantului și ale copiilor minori aflați în întreținere, sub sancțiunea prevăzută de art. 326 privind falsul în declarații din Legea nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare.
+
+Capitolul II - Active
+
+A. Bunuri imobile
+
+| Tip teren sau Tip clădire | Categorie | Adresă | Suprafață | Cota-parte | An dobândire | Mod dobândire | Preț dobândire + monedă | Observații | Titular |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |
+
+Pentru selecția „Tip teren“ se va selecta una dintre următoarele opțiuni: (1) intravilan; (2) extravilan; (3) luciu de apă.
+
+Pentru selecția „Tip clădire“, la tip 2 se va selecta una dintre următoarele opțiuni: (1) apartament; (2) casă de locuit; (3) spațiu de producție/industrial; (4) birouri și spații comerciale; (5) loc de parcare.
+
+Pentru rubrica „Mod dobândire“ se va selecta una dintre următoarele opțiuni, conform legislației în vigoare: (1) cumpărare; (2) construire; (3) donație; (4) moștenire; (5) schimb; (6) hotărâre judecătorească; (7) alte moduri prevăzute de lege - situație în care se va completa manual de către declarant.
+
+Pentru rubrica „Titular“ se va menționa, în cazul bunurilor proprii, numele proprietarului (titularul/copilul minor), iar în cazul bunurilor în coproprietate, cota-parte și numele coproprietarilor.
+
+B. Bunuri mobile
+
+B.1.
+
+Mijloace de deplasare supuse înmatriculării și utilaje agricole/industriale
+
+| Tip mijloace de deplasare | Marcă | Model | An fabricație | An dobândire | Mod dobândire | Preț dobândire + monedă | Observații | Titular |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |
+
+Pentru rubrica „Tip mijloace de deplasare“ se va selecta una dintre următoarele opțiuni: (1) autoturism; (2) autoutilitară; (3) camion - rulotă - remorcă; (4) motocicletă, scuter, ATV; (5) ambarcațiune; (6) utilaj agricol/industrial; (7) altele - situație în care se va completa manual de către declarant.
+
+Pentru rubrica „Mod dobândire“ se va selecta una dintre următoarele opțiuni, conform legislației în vigoare: (1) cumpărare; (2) donație; (3) moștenire; (4) schimb; (5) hotărâre judecătorească; (6) alte moduri prevăzute de lege - situație în care se va completa manual de către declarant.
+
+B.2.
+
+Bunuri de valoare semnificativă, altele decât cele prevăzute la pct. B.1 (valoare cumulată > 5.000 €)
+
+| Tip bunuri de valoare semnificativă | Descriere sumară | An dobândire | Mod dobândire | Preț dobândire/ estimată + monedă | Observații | Titular |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
 
-*) Categoriile indicate sunt: (1) agricol; (2) forestier; (3) intravilan; (4) luciu de apă; (5) alte categorii de terenuri extravilane, dacă se află în circuitul civil.
+Pentru rubrica „Tip bunuri de valoare semnificativă“ se va selecta una dintre următoarele opțiuni: (1) metale prețioase; (2) bijuterii; (3) obiecte de artă și de cult; (4) colecții de artă și numismatică; (5) obiecte care fac parte din patrimoniul cultural național sau universal; (6) altele - situație în care se va completa manual de către declarant.
 
-2. Clădiri NOTĂ: Se vor declara inclusiv cele aflate în alte țări.
+Pentru rubrica „Mod dobândire“ se va selecta una dintre următoarele opțiuni, conform legislației în vigoare: (1) cumpărare; (2) donație; (3) moștenire; (4) schimb; (5) hotărâre judecătorească; (6) alte moduri prevăzute de lege - situație în care se va completa manual de către declarant.
 
-| Adresa sau zona | Categoria*) | Anul dobândirii | Suprafața | Cota- parte | Modul de dobândire | Titularul*2) |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |
+C. Active financiare
 
-* Categoriile indicate sunt: (1) apartament; (2) casă de locuit; (3) casă de vacanță; (4) spații comerciale/de producție.
+C.1.
 
-*1) Prin familie se înțelege soțul/soția și copiii aflați în întreținerea acestora.
+Conturi, depozite, investiții financiare (valoare cumulată > 5.000 €)
 
-*2) La "Titular" se menționează, în cazul bunurilor proprii, numele proprietarului (titularul, soțul/soția, copilul), iar în cazul bunurilor în coproprietate, cota-parte și numele coproprietarilor.
-
-II. Bunuri mobile
-
-1. Autovehicule/autoturisme, tractoare, mașini agricole, șalupe, iahturi și alte mijloace de transport care sunt supuse înmatriculării, potrivit legii
-
-| Natura | Marca | Nr. bucăți | Anul de fabricație | Modul de dobândire |
+| Tip conturi, depozite, investiții financiare | Instituția care administrează | Valoare la zi + monedă | Observații | Titular |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-2. Bunuri sub formă de metale prețioase, bijuterii, obiecte de artă și de cult, colecții de artă și numismatică, obiecte care fac parte din patrimoniul cultural național sau universal, a căror valoare însumată depășește 5.000 Euro NOTĂ: Se vor menționa toate bunurile aflate în proprietate, indiferent dacă ele se află sau nu pe teritoriul României la momentul declarării.
+Pentru rubrica „Tip conturi, depozite, investiții financiare“ se va selecta una dintre următoarele opțiuni: (1) cont curent; (2) depozite bancare; (3) economii; (4) titluri de stat, certificate, obligațiuni, fonduri mutuale; (5) fonduri de investiții sau echivalente; (6) fonduri private de pensii; (7) altele - situație în care se va completa manual de către declarant.
 
-| Descriere sumară | Anul dobândirii | Valoarea estimată |
-| --- | --- | --- |
-|  |  |  |
+C.2.
 
-III. Bunuri mobile, a căror valoare depășește 3.000 de euro fiecare, și bunuri imobile înstrăinate în ultimele 12 luni
+Numerar și active digitale (valoare cumulată > 5.000 €)
 
-| Natura bunului înstrăinat | Data înstrăinării | Persoana către care s-a înstrăinat | Forma înstrăinării | Valoarea |
+| Tip numerar si active digitale | Platforma (excepție cash) | Nr. unități (excepție cash) | Valoare la zi + monedă | Observații | Titular |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+
+Pentru rubrica „Tip numerar și active digitale“ se va selecta una dintre următoarele opțiuni: (1) cash; (2) monede digitale sau virtuale/criptomonede; (3) tokenuri de securitate (Security Tokens); (4) stablecoinuri; (5) tokenuri utilitare (Utility Tokens); (6) NFT-uri (Non-Fungile Tokens); (7) tokenuri de guvernanță (Governance Tokens); (8) monede digitale ale băncilor centrale (CBDC); (9) tokenuri reprezentând active sintetice; (10) altele - situație în care se va completa manual de către declarant.
+
+C.3.
+
+Împrumuturi acordate (valoare individuală > 5.000 €)
+
+| Tip | Entitatea/Beneficiar | Dată acordare | Valoare acordată + monedă | Valoare la zi + monedă | Dată scadentă | Observații | Titular |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |
+
+D. Participații, acțiuni sau părți sociale în societăți, alte interese economice
+
+| Tip | Entitate | Țară înregistrare | CUI | Cotă (%) | Mod dobândire | Valoare monedă | Observații | Titular |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |
+
+Pentru rubrica „Tip“ se va selecta una dintre următoarele opțiuni: (1) participații; (2) acțiuni sau părți sociale în societăți; (3) alte interese economice - situație în care se va completa manual de către declarant.
+
+E. Venituri proprii*, precum și cadouri, servicii sau avantaje primite gratuit sau subvenționate față de valoarea de piață din partea unor persoane, organizații, societăți, regii autonome, companii/societăți naționale sau instituții publice românești sau străine, inclusiv burse, credite, garanții, decontări de cheltuieli, altele decât cele ale angajatorului, a căror valoare individuală depășește 500 de euro * Veniturile declarantului și ale minorilor aflați în întreținere, realizate în ultimul an fiscal încheiat.
+
+| Sursa | Tip venituri proprii | Valoarea anuală netă + monedă | Observații | Titular |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-IV. Active financiare
+Pentru rubrica „Tip venituri proprii“ se va selecta una dintre următoarele opțiuni: (1) salariu; (2) venituri din cedarea folosinței bunurilor; (3) dividende; (4) activități independente; (5) investiții; (6) pensii; (7) burse; (8) activități agricole; (9) premii/jocuri de noroc; (10) donații; (11) cadouri; (12) bunuri înstrăinate; (13) drepturi de autor; (14) servicii sau avantaje primite gratuit sau subvenționate față de valoarea de piață din partea unor persoane, organizații, societăți, regii autonome, companii/societăți naționale sau instituții publice românești sau străine, inclusiv burse, credite, garanții, decontări de cheltuieli, altele decât cele ale angajatorului; (15) despăgubiri ca urmare a încetării contractului de muncă sau mandatului; (16) venituri ca urmare a unei hotărâri judecătorești; (17) moștenire; (18) venituri din vânzarea/lichidarea unui activ; (19) indemnizații de maternitate/paternitate/șomaj/handicap; (20) venituri din consilii de administrație; (21) alte surse - situație în care se va completa manual de către declarant.
 
-1. Conturi și depozite bancare, fonduri de investiții, forme echivalente de economisire și investite, inclusiv carduri de credit, dacă valoarea însumată a tuturor acestora depășește 5.000 de euro NOTĂ: Se vor declara inclusiv cele aflate în bănci sau instituții financiare din străinătate.
+Capitolul III - Pasive
 
-| Instituția care administrează și adresa acesteia | Tipul*) | Valuta | Deschis în anul | Sold/valoare la zi |
+A. Credite, împrumuturi, datorii financiare
+
+| Tip credite, împrumuturi, datorii financiare | Creditor | Valoarea inițială + monedă | Sold curent + monedă | Data scadentă | Observații |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+
+Pentru rubrica „Tip credite, împrumuturi, datorii financiare“ se va selecta una dintre următoarele opțiuni: (1) credite; (2) carduri de credit; (3) împrumuturi de la persoane fizice/juridice; (4) obligații și angajamente de plată; (5) leasinguri; (6) datorii către IFN-uri; (7) alte surse - situație în care se va completa manual de către declarant.
+
+B. Garanții emise în beneficiul unui terț, ipoteci, obligații asumate (valoare cumulată > 5.000 €)
+
+| Tip | Creditor | Valoarea inițială + monedă | Data scadentă | Observații |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-*) Categoriile indicate sunt: (1) Cont curent sau echivalente (inclusiv card); (2) Depozit bancar sau echivalente; (3) Fonduri de investiții sau echivalente, inclusiv fonduri private de pensii sau alte sisteme cu acumulare (se vor declara cele aferente anului fiscal anterior).
+Pentru rubrica „Tip“ se va selecta una dintre următoarele opțiuni:
 
-2. Plasamente, investiții directe și împrumuturi acordate, dacă valoarea de piață însumată a tuturor acestora depășește 5.000 Euro NOTĂ: Se vor declara inclusiv investițiile și participările în străinătate.
+(1) garanții emise în beneficiul unui terț; (2) ipoteci; (3) alte obligații asumate - situație în care se va completa manual de către declarant.
 
-| Emitent titlu/societatea în care persoana este acționar sau asociat/beneficiar de împrumut | Tipul*) | Numar de titluri/Cota de participare | Valoarea zotală la zi |
-| --- | --- | --- | --- |
-|  |  |  |  |
+C. Donații acordate (valoare individuală > 5.000 €)
 
-*) Categoriile indicate sunt: (1) Hârtii de valoare deținute (titluri de stat, certificate, obligațiuni); (2) Acțiuni sau părți sociale în societăți comerciale; (3) împrumuturi acordate în nume personal.
+| Tip | Donatar | Valoarea | Data | Observații |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
 
-3. Alte active producătoare de venituri nete, care însumate depășesc echivalentul a 5.000 de euro pe an:
-
-.........................................................
-
-.........................................................
-
-NOTĂ: Se vor declara inclusiv cele aflate în străinătate.
-
-V. Datorii
-
-Debite, ipoteci, garanții emise în beneficiul unui terț, bunuri achiziționate în sistem leasing și alte asemenea bunuri, dacă valoarea însumată a tuturor acestora depășește 5.000 de euro.
-
-NOTĂ: Se vor declara inclusiv pasivele financiare acumulate în străinătate.
-
-| Creditor | Contractat în anul | Scadent la | Valoare |
-| --- | --- | --- | --- |
-|  |  |  |  |
-
-VI. Cadouri, servicii sau avantaje primite gratuit sau subvenționate față de valoarea de piață din partea unor persoane, organizații, societăți comerciale, regii autonome, companii/societăți naționale sau instituții publice românești sau străine, inclusiv burse, credite, garanții, decontări de cheltuieli, altele decât cele ale angajatorului, a căror valoare individuală depășește 500 de euro*
-
-| Cine a realizat venitul | Sursa venitului: numele, adresa | Serviciul prestat/Obiectul generator de venit | Venitul anual încasat |
-| --- | --- | --- | --- |
-| 1.1. Titular |  |  |  |
-| 1.2. Sot/soție |  |  |  |
-| 1.3. Copii |  |  |  |
-
-*) Se exceptează de la declarare cadourile și tratațiile uzuale primite din partea rudelor de gradul I și al II-lea.
-
-VII. Venituri ale declarantului și ale membrilor săi de familie, realizate în ultimul an fiscal încheiat (potrivit art. 41 din Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare) NOTĂ: Se vor declara inclusiv veniturile provenite din străinătate.
-
-| Cine a realizat venitul | Sursa venitului: numele, adresa | Serviciul prestat/Obiectul generator de venit | Venitul anual încasat |
-| --- | --- | --- | --- |
-| 1. Venituri din salarii |  |  |  |
-| 1.1. Titular |  |  |  |
-| 1.2. Soț/soție |  |  |  |
-| 1.3. Copii |  |  |  |
-| 2. Venituri din activități independente |  |  |  |
-| 2.1. Titular |  |  |  |
-| 2.2. Soț/soție |  |  |  |
-| 3. Venituri din cedarea folosinței bunurilor |  |  |  |
-| 3.1. Titular |  |  |  |
-| 3.2. Soț/soție |  |  |  |
-| 4. Venituri din investiții |  |  |  |
-| 4.1. Titular |  |  |  |
-| 4.2. Soț/soție |  |  |  |
-| 5. Venituri din pensii |  |  |  |
-| 5.1. Titular |  |  |  |
-| 5.2. Soț/soție |  |  |  |
-| 6. Venituri activități agricole |  |  |  |
-| 6.1. Titular |  |  |  |
-| 6.2. Soț/soție |  |  |  |
-| 7. Venituri din premii și din jocuri de noroc |  |  |  |
-| 7.1. Titular |  |  |  |
-| 7.2. Soț/soție |  |  |  |
-| 7.3. Copii |  |  |  |
-| 8. Venituri din alte surse |  |  |  |
-| 8.1. Titular |  |  |  |
-| 8.2. Soț/soție |  |  |  |
-| 8.3. Copii |  |  |  |
-
-Prezenta declarație constituie act public și răspund potrivit legii penale pentru inexactitatea sau caracterul incomplet al datelor menționate.
-
-Data completării
-
-…………………..
-
-Semnătura
-
-…………………….
+Pentru rubrica „Tip“ se va completa manual de către declarant tipul donației acordate.

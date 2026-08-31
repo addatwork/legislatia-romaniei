@@ -10,7 +10,7 @@ cale: ["Partea I", "Titlul I", "Capitolul III"]
 
 a) persoanele prevăzute la art. 47^2 alin. (1), art. 47^14 alin. (1) și art. 434 alin. (4) din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare;
 
-b) persoanele prevăzute la art. 1 alin. (1) pct. 30, care exercită funcția de ordonator principal de credite, pct. 32 și 34;
+b) aleșii locali care exercită funcția de ordonator principal de credite și persoanele prevăzute la art. 1 alin. (1) pct. 35 și 37;
 
 c) personalul instituțiilor și autorităților publice, inclusiv personalul angajat cu contract individual de muncă, care administrează sau implementează programe ori proiecte finanțate din fonduri externe sau din fonduri bugetare;
 

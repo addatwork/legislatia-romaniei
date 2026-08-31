@@ -10,7 +10,7 @@ cale: ["Partea I", "Titlul II", "Capitolul I", "Secțiunea a 2-a"]
 
 (2) Persoana informată și invitată potrivit alin. (1) poate să prezinte inspectorului de integritate date sau informații pe care le consideră necesare, personal ori prin transmiterea unui punct de vedere scris.
 
-(3) Informarea și invitarea se fac prin poștă, cu scrisoare recomandată cu confirmare de primire.
+(3) Informarea și invitarea se fac prin intermediul platformei e-DAI, în condițiile art. 2^1 alin. (5)-(9).
 
 (4) Persoana care face obiectul evaluării are dreptul de a fi asistată sau reprezentată de avocat și are dreptul de a prezenta orice probe, date ori informații pe care le consideră necesare.
 

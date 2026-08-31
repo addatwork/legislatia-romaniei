@@ -6,22 +6,20 @@ cale: ["Partea I", "Titlul I", "Capitolul II"]
 
 # Articolul 6
 
-(1) Persoanele responsabile cu implementarea prevederilor referitoare la declarațiile de avere și declarațiile de interese au obligația să se înregistreze în această calitate pe e-DAI și au următoarele atribuții:
+Persoanele responsabile cu implementarea prevederilor referitoare la declarațiile de avere și declarațiile de interese au obligația să se înregistreze în această calitate pe platforma e-DAI și au următoarele atribuții:
 
-a) primesc și înregistrează declarațiile de avere și declarațiile de interese prin intermediul e-DAI, cu respectarea legislației privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal, și eliberează la depunere o dovadă de primire;
+a) primesc și verifică îndeplinirea condițiilor de formă ale declarațiilor de avere și ale declarațiilor de interese prin intermediul e-DAI, cu respectarea legislației privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal;
 
-b) îndeplinesc formalitățile de înregistrare în e-DAI a persoanelor prevăzute la art. 1 alin. (1) pct. 1-38;
+b) îndeplinesc formalitățile de înregistrare în e-DAI a persoanelor prevăzute la art. 1 alin. (1), cu excepția celor de la pct. 39;
 
-c) verifică evidențierea declarațiilor de avere și a declarațiilor de interese în registre speciale, cu caracter public, accesibile prin e-DAI, denumite Registrul declarațiilor de avere și Registrul declarațiilor de interese, ale căror modele au fost stabilite prin Hotărârea Guvernului nr. 175/2008 privind stabilirea modelelor Registrului declarațiilor de avere și Registrului declarațiilor de interese;
+c) în vederea îndeplinirii atribuțiilor de evaluare, în conformitate cu prevederile art. 2^1 alin. (2), trimit Agenției, prin e-DAI, declarațiile de avere și declarațiile de interese și comunică funcțiile și/sau calitățile și data de începere sau încetare, în termen de cel mult 10 zile de la primirea acestora;
 
-d) asigură afișarea și menținerea declarațiilor de avere și ale declarațiilor de interese, prevăzute în anexele nr. 1 și 2, pe pagina de internet a instituției, în termen de cel mult 30 de zile de la primire, prin anonimizarea adresei imobilelor declarate, cu excepția localității unde sunt situate, adresei instituției care administrează activele financiare, a codului numeric personal, precum și a semnăturii olografe. Declarațiile de avere și declarațiile de interese se păstrează pe pagina de internet a instituției și a Agenției pe toată durata exercitării funcției sau mandatului și 3 ani după încetarea acestora și se arhivează potrivit legii;
+d) generează prin intermediul e-DAI, după expirarea termenului de depunere, o listă cu persoanele care nu au depus declarațiile de avere și declarațiile de interese sau nu au completat informațiile privind funcțiile și, după caz, calitățile, precum și data de începere și de încetare a acestora și informează de îndată aceste persoane, solicitându-le să depună un punct de vedere în termen de 10 zile lucrătoare;
 
-e) în vederea îndeplinirii atribuțiilor de evaluare, în conformitate cu prevederile art. 2^1 alin. (2), trimit Agenției declarațiile de avere și declarațiile de interese prin e-DAI, în termen de cel mult 10 zile de la primirea acestora;
+e) acordă consultanță referitor la conținutul și aplicarea prevederilor legale privind completarea și depunerea declarațiilor de avere și a declarațiilor de interese, precum și privind completarea informațiilor privind funcțiile și, după caz, calitățile deținute, data de începere și de încetare a acestora, persoanelor care au obligația depunerii și, după caz, completării acestora;
 
-f) generează prin intermediul e-DAI, după expirarea termenului de depunere, o listă cu persoanele care nu au depus declarațiile de avere și declarațiile de interese în acest termen și informează de îndată aceste persoane, solicitându-le un punct de vedere în termen de 10 zile lucrătoare;
+f) nominalizează, prin intermediul platformei e-DAI, persoanele care nu au depus în termen sau care au depus cu întârziere declarațiile de avere și declarațiile de interese, potrivit prevederilor art. 4 alin. (2), până la data de 1 august a aceluiași an, și atașează pentru fiecare dintre acestea punctele de vedere primite;
 
-g) acordă consultanță referitor la conținutul și aplicarea prevederilor legale privind completarea și depunerea declarațiilor de avere și a declarațiilor de interese persoanelor care au obligația depunerii acestora.
+g) nominalizează, prin intermediul platformei e-DAI, persoanele care nu au depus în termen sau au depus cu întârziere declarațiile de avere și declarațiile de interese, potrivit prevederilor art. 4 alin. (1), (4), (5) și (7), în termen de 10 zile lucrătoare de la expirarea termenului alocat pentru transmiterea punctului de vedere potrivit lit. d);
 
-(2) Lista definitivă cu persoanele care nu au depus în termen sau au depus cu întârziere declarațiile de avere și declarațiile de interese, însoțită de punctele de vedere primite, se transmite Agenției până la data de 1 august a aceluiași an.
-
-> Alin. (1) lit. d) nu mai produce efecte din 27 iulie 2025: declarat neconstituțional prin Decizia Curții Constituționale nr. 297/2025 (Monitorul Oficial nr. 543 din 12 iunie 2025).
+h) nominalizează, prin intermediul platformei e-DAI, persoanele care nu au declarat funcțiile și/sau calitățile deținute, precum și data de începere și de încetare a acestora, după caz, potrivit prevederilor art. 4^1, în termen de 10 zile lucrătoare de la expirarea termenului alocat pentru declararea acestora.

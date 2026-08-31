@@ -33,3 +33,5 @@ k) pentru celelalte persoane prevăzute de prezenta lege - comisiilor de discipl
 (2) Sancțiunea disciplinară se dispune și în cazul în care raportul de evaluare al Agenției a fost comunicat și organelor de urmărire penală, potrivit prevederilor art. 21 alin. (4).
 
 (3) Prin derogare de la dispozițiile legilor speciale care reglementează răspunderea disciplinară, sancțiunea poate fi aplicată în termen de cel mult 6 luni de la data rămânerii definitive a raportului de evaluare, potrivit prevederilor legale. În cazul în care cauza de incompatibilitate a încetat înainte de sesizarea Agenției, sancțiunea disciplinară poate fi aplicată în termen de 3 ani de la încetarea cauzei de incompatibilitate, dacă legea nu dispune altfel.
+
+(4) Conducătorii instituțiilor prevăzute la alin. (1) au obligația să comunice Agenției, în termen de 30 de zile de la comunicarea raportului de evaluare rămas definitiv, măsurile dispuse în vederea punerii în aplicare a sancțiunilor disciplinare sau administrative, după caz.

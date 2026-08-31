@@ -6,47 +6,48 @@ cale: []
 
 # Anexa nr. 2
 
+(Anexa nr. 2 la Legea nr. 176/2010 )
+
 DECLARAȚIE DE INTERESE
 
-Subsemnatul/Subsemnata, .........., având funcția de .............. la ........, CNP ..........., domiciliat în ............., cunoscând prevederile art. 292 din Codul penal privind falsul în declarații, declar pe propria răspundere:
+Capitolul I - Date de identificare
 
-1. Asociat sau acționar la societăți comerciale, companii/societăți naționale, instituții de credit, grupuri de interes economic, precum și membru în asociații, fundații sau alte organizații neguvernamentale:
+Nume și prenume:
 
-| Unitatea - denumirea și adresa - | Calitatea deținută | Nr. de părți sociale sau de acțiuni | Valoarea totală a părților sociale și/sau a acțiunilor |
-| --- | --- | --- | --- |
-| 1.1. |  |  |  |
+CNP:
 
-2. Calitatea de membru în organele de conducere, administrare și control ale societăților comerciale, ale regiilor autonome, ale companiilor/societăților naționale, ale instituțiilor de credit, ale grupurilor de interes economic, ale asociațiilor sau fundațiilor ori ale altor organizații neguvernamentale:
+Domiciliu:
 
-| Unitatea - denumirea și adresa - | Calitatea deținută | Valoarea beneficiilor |
-| --- | --- | --- |
-| 2.1. |  |  |
+NOTĂ: Declarația de interese se întocmește pe propria răspundere și cuprinde drepturile și obligațiile declarantului sub sancțiunea prevăzută de art. 326 privind falsul în declarații din Legea nr. 286/2009 privind Codul penal, cu modificările și completările ulterioare.
 
-3. Calitatea de membru în cadrul asociațiilor profesionale și/sau sindicale
+Capitolul II - Funcții și calități deținute*
 
-3.1.
+* Deținute în an calendaristic anterior până la data depunerii.
 
-4. Calitatea de membru în organele de conducere, administrare și control, retribuite sau neretribuite, deținute în cadrul partidelor politice, funcția deținută și denumirea partidului politic
+A. Funcții și calități în entități publice și private din țară și străinătate
 
-4.1.
+NOTĂ: Sunt exceptate funcțiile și calitățile prevăzute la art. 1 alin. (1) din Legea nr. 176/2010 privind integritatea în exercitarea funcțiilor și demnităților publice, pentru modificarea și completarea Legii nr. 144/2007 privind înființarea, organizarea și funcționarea Agenției Naționale de Integritate, precum și pentru modificarea și completarea altor acte normative, cu modificările și completările ulterioare.
 
-5. Contracte, inclusiv cele de asistență juridică, consultanță juridică, consultanță și civile, obținute ori aflate în derulare în timpul exercitării funcțiilor, mandatelor sau demnităților publice finanțate de la bugetul de stat, local și din fonduri externe ori încheiate cu societăți comerciale cu capital de stat sau unde statul este acționar majoritar/minoritar:
-
-| 5.1. Beneficiarul de contract: numele, prenumele/denumirea și adresa | Instituția contractantă: denumirea și adresa | Procedura prin care a fost încredințat contractul | Tipul contractului | Data încheierii contractului | Durata contractului | Valoarea totală a contractului |
+| Funcția/ Calitatea deținută | Entitate/Organism/ Comitet/Structură | CUI | Țară | Dată de început și modalitatea de numire | Dată de sfârșit (dacă este cazul) | Observații |
 | --- | --- | --- | --- | --- | --- | --- |
-| Titular .............. |  |  |  |  |  |  |
-| Soț/soție ............. |  |  |  |  |  |  |
-| Rude de gradul 1*1) ale titularului ...... |  |  |  |  |  |  |
-| Societăți comerciale/Persoană fizică autorizată/Asociații familiale/Cabinete individuale, cabinete asociate, societăți civile profesionale sau societăți civile profesionale cu răspundere limitată care desfășoară profesia de avocat/Organizații neguvernamentale/Fundații/Asociații*2) |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
-*1) Prin rude de gradul I se înțelege părinți pe linie ascendentă și copii pe linie descendentă.
+Pentru rubrica „Funcția/Calitatea deținută“ se completează manual de către declarant cu următoarele informații: (1) funcțiile și calitățile deținute în cadrul organismelor, comitetelor sau structurilor decizionale, consultative ori de coordonare la nivel internațional; (2) funcțiile și calitățile în cadrul asociațiilor, asociațiilor profesionale, asociațiilor sindicale, patronatelor, fundațiilor și organizațiilor neguvernamentale din țară și străinătate; (3) calitățile de asociat sau acționar la societăți, companii/societăți naționale, instituții de credit, grupuri de interes economic; (4) calitățile de membru în organele de conducere, administrare și control ale societăților, ale regiilor autonome, ale companiilor/societăților naționale, ale instituțiilor de credit, ale grupurilor de interes economic, ale asociațiilor sau fundațiilor ori ale altor organizații neguvernamentale; (5) alte funcții sau calități în entități publice și private înființate conform legii, din țară și din străinătate.
 
-*2) Se vor declara numele, denumirea și adresa beneficiarului de contract unde, prin calitatea deținută, titularul, soțul/soția și rudele de gradul I obțin contracte, așa cum sunt definite la pct. 5. Prezenta declarație constituie act public și răspund potrivit legii penale pentru inexactitatea sau caracterul incomplet al datelor menționate.
+B. Funcții și calități retribuite sau neretribuite în partide politice sau alte forme de organizare care participă la alegerile locale și/sau naționale*
 
-Data completării
+* Deținute în an calendaristic anterior până la data depunerii.
 
-…………………..
+| Funcția/Calitatea deținută | Partid politic | Dată de început | Dată de sfârșit (dacă este cazul) | Observații |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
 
-Semnătura
+Capitolul III - Contracte finanțate integral sau parțial de la bugetul de stat, local și din fonduri externe, inclusiv contractele finanțate de societăți cu capital de stat sau unde statul este acționar*
 
-…………………….
+* Contracte semnate sau aflate în derulare în anul anterior depunerii declarației, inclusiv cele ale copiilor minori aflați în întreținere.
+
+| Denumire entitate la care deponentul deține interese | CUI | Entitate finanțată integral sau parțial de la bugetul de stat, local și din fonduri externe/ societate cu capital de stat sau unde statul este acționar | CUI | Tip contract | Dată început | Dată finalizare | Valoare | Observații | Titular |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |
+
+Pentru câmpul „Tip contract“ se va selecta una dintre următoarele opțiuni: (1) prestări servicii; (2) furnizare; (3) asistență/consultanță juridică; (4) altele - situație în care se va completa manual de către declarant.

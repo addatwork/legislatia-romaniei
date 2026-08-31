@@ -8,7 +8,7 @@ cale: ["Partea I", "Titlul I", "Capitolul I"]
 
 (1) Declarațiile de avere și declarațiile de interese reprezintă acte personale, putând fi rectificate numai în condițiile prevăzute de prezenta lege.
 
-(2) Declarațiile de avere se întocmesc pe propria răspundere și cuprind drepturile și obligațiile declarantului, ale soțului/soției, precum și ale copiilor aflați în întreținere, potrivit anexei nr. 1.
+(2) Declarațiile de avere se întocmesc pe propria răspundere și cuprind drepturile și obligațiile declarantului și ale copiilor minori aflați în întreținere, potrivit anexei nr. 1.
 
 (3) Declarațiile de interese se întocmesc pe propria răspundere și cuprind funcțiile și activitățile prevăzute în anexa nr. 2, potrivit prevederilor Legii nr. 161/2003 privind unele măsuri pentru asigurarea transparenței în exercitarea demnităților publice, a funcțiilor publice și în mediul de afaceri, prevenirea și sancționarea corupției, cu modificările și completările ulterioare.
 
