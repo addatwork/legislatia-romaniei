@@ -63,3 +63,13 @@ b) unitate mobilă de vânzare cu amănuntul, în care profesionistul își desf
 20. funcționalitate - conform definiției de la art. 2 pct. 7 din Ordonanța de urgență a Guvernului nr. 141/2021;
 
 21. interoperabilitate - conform definiției de la art. 2 pct. 10 din Ordonanța de urgență a Guvernului nr. 141/2021.
+
+22. garanție comercială de durabilitate - garanția comercială de durabilitate a unui producător prevăzută la art. 15 din Ordonanța de urgență a Guvernului nr. 140/2021 privind anumite aspecte referitoare la contractele de vânzare de bunuri, aprobată cu modificări prin Legea nr. 205/2023, cu modificările ulterioare, în temeiul căreia producătorul este direct răspunzător față de consumator, pe întreaga perioadă a garanției comerciale de durabilitate respective, pentru repararea sau înlocuirea bunurilor potrivit prevederilor art. 12 din Ordonanța de urgență a Guvernului nr. 140/2021, aprobată cu modificări prin Legea nr. 205/2023, cu modificările ulterioare, ori de câte ori bunurile nu își mențin durabilitatea;
+
+23. durabilitate - durabilitate în sensul definiției prevăzute la art. 2 pct. 7 din Ordonanța de urgență a Guvernului nr. 140/2021, aprobată cu modificări prin Legea nr. 205/2023, cu modificările ulterioare;
+
+24. producător - producător în sensul definiției prevăzute la art. 2 pct. 15 din Ordonanța de urgență a Guvernului nr. 140/202 1, aprobată cu modificări prin Legea nr. 205/2023, cu modificările ulterioare;
+
+25. punctaj al posibilității de reparare - un punctaj care exprimă capacitatea unui bun de a fi reparat, pe baza unor cerințe armonizate stabilite la nivelul Uniunii;
+
+26. actualizare de software - o actualizare gratuită, inclusiv o actualizare de securitate, necesară pentru a menține conformitatea bunurilor cu elemente digitale, conținut digital și servicii digitale, în conformitate cu prevederile Ordonanței de urgență a Guvernului nr. 141/2021 privind anumite aspecte referitoare la contractele de furnizare de conținut digital și de servicii digitale și ale Ordonanței de urgență a Guvernului nr. 140/2021, aprobată cu modificări prin Legea nr. 205/2023, cu modificările ulterioare.

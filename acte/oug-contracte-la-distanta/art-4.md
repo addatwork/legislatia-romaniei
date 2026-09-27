@@ -16,7 +16,15 @@ c) prețul total al bunurilor sau serviciilor cu toate taxele incluse sau, în c
 
 d) după caz, modalitățile de plată, livrare și executare, data până la care profesionistul se angajează să livreze bunurile sau să presteze serviciile și politica profesionistului de soluționare a reclamațiilor;
 
-e) acolo unde este cazul, în plus față de o mențiune a existenței cerințelor de conformitate pentru bunuri, conținutul digital și serviciile digitale, existența și condițiile privind serviciile postvânzare și garanțiile comerciale;
+e) o mențiune privind existența garanției legale de conformitate pentru bunuri și privind principalele sale elemente, inclusiv durata sa minimă de doi ani, astfel cum se prevede în Ordonanța de urgență a Guvernului nr. 140/2021 privind anumite aspecte referitoare la contractele de vânzare de bunuri, într-un mod vizibil, utilizând notificarea armonizată menționată la art. 22^1;
+
+e^1) în cazul în care producătorul oferă consumatorului o garanție comercială de durabilitate fără costuri suplimentare, care acoperă întregul bun și cu o durată mai mare de doi ani, iar producătorul pune aceste informații la dispoziția profesionistului, informațiile conform cărora bunul în cauză beneficiază de o astfel de garanție, durata acesteia și o mențiune cu privire la existența garanției legale de conformitate, într-un mod vizibil, utilizând eticheta armonizată menționată la art. 22^1;
+
+e^2) o mențiune privind existența garanției legale de conformitate pentru conținutul digital și serviciile digitale;
+
+e^3) dacă este cazul, existența și condițiile aplicabile serviciilor postvânzare și garanțiilor comerciale;
+
+e^4) pentru bunurile cu elemente digitale, pentru conținutul digital și pentru serviciile digitale, în cazul în care producătorul sau furnizorul pune astfel de informații la dispoziția comerciantului, perioada minimă, exprimată fie ca perioadă de timp, fie prin referire la o dată, în care producătorul sau furnizorul furnizează actualizări de software;
 
 f) durata de valabilitate a contractului, după caz, sau, pentru un contract pe durată nedeterminată ori un contract care urmează să fie prelungit în mod automat, condițiile de încetare a contractului și penalitățile aplicabile, dacă este cazul;
 
@@ -27,6 +35,10 @@ h) acolo unde este cazul, orice compatibilitate și interoperabilitate relevante
 i) despăgubirile aplicabile și procedura de acordare a acestora în cazul nerespectării nivelurilor de calitate convenite și a celorlalte clauze contractuale;
 
 j) opțiunea consumatorului de a se include sau de a nu se include datele sale cu caracter personal în baze de date în vederea furnizării de servicii de informații privind abonații sau de registre ale abonaților, precum și, în cazul în care acesta optează pentru includerea în registrul abonaților, indicarea datelor în cauză, în conformitate cu prevederile Legii nr. 506/2004 privind prelucrarea datelor cu caracter personal și protecția vieții private în sectorul comunicațiilor electronice, cu modificările și completările ulterioare.
+
+k) acolo unde este cazul, punctajul posibilității de reparare a bunurilor;
+
+l) informații cu privire la disponibilitatea, costul estimat și procedura de comandare a pieselor de schimb care sunt necesare pentru a menține conformitatea bunurilor, cu privire la disponibilitatea instrucțiunilor de reparare și întreținere, precum și informații privind restricțiile de reparare în cazul în care prevederile lit. k) nu se aplică și cu condiția ca producătorul să pună astfel de informații la dispoziția comerciantului.
 
 (2) Prevederile alin. (1) se aplică și contractelor de furnizare a apei, gazelor naturale sau energiei electrice, atunci când acestea nu sunt puse în vânzare într-un volum limitat sau cantitate fixă, a energiei termice sau a conținuturilor digitale care nu sunt livrate pe un suport material.
 

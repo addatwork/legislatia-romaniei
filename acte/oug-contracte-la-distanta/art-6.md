@@ -22,7 +22,7 @@ e^1) acolo unde este cazul, faptul că prețul a fost personalizat pe baza unui 
 
 f) costul de utilizare a mijloacelor de comunicare la distanță în vederea încheierii contractului, atunci când este calculat pe baza unui alt tarif decât tariful de bază;
 
-g) modalitățile de plată, livrare, executare, data până la care profesionistul se angajează să livreze bunurile sau să presteze serviciile și, după caz, procedura profesionistului de soluționare a reclamațiilor;
+g) modalitățile de plată și de livrare, inclusiv, dacă sunt disponibile, modalitățile de livrare ecologice, modalitățile de executare, data până la care profesionistul se angajează să livreze bunurile sau să presteze serviciile și, după caz, politica de soluționare a reclamațiilor profesionistului;
 
 h) în cazul în care există un drept de retragere, condițiile, termenele și procedurile de exercitare a dreptului respectiv, în conformitate cu prevederile art. 11 alin. (1), formularul tipizat de retragere, prevăzut în anexă la partea B, precum și, după caz, informații cu privire la existența și amplasarea funcției de retragere prevăzute la art. 11^1;
 
@@ -32,7 +32,13 @@ j) în cazul în care consumatorul își exercită dreptul de retragere după fo
 
 k) în cazul în care dreptul de retragere nu este prevăzut în conformitate cu art. 16, informația conform căreia consumatorul nu va beneficia de un drept de retragere sau, după caz, circumstanțele în care consumatorul își pierde dreptul de retragere;
 
-l) o mențiune referitoare la existenței cerințelor de conformitate pentru bunuri, conținutul digital și serviciile digitale;
+l) o mențiune a existenței garanției legale de conformitate pentru bunuri și a principalelor sale elemente, inclusiv durata sa minimă de doi ani, astfel cum se prevede în Ordonanța de urgență a Guvernului nr. 140/2021 privind anumite aspecte referitoare la contractele de vânzare de bunuri, într-un mod vizibil, utilizând notificarea armonizată menționată la art. 22^1;
+
+l^1) în cazul în care producătorul îi oferă consumatorului o garanție comercială de durabilitate fără costuri suplimentare, care acoperă întregul bun și cu o durată mai mare de doi ani, iar producătorul pune aceste informații la dispoziția profesionistului, informațiile conform cărora bunul în cauză beneficiază de o astfel de garanție, durata acesteia și o mențiune cu privire la existența garanției legale de conformitate, într-un mod vizibil, utilizând eticheta armonizată menționată la art. 22^1;
+
+l^2) o mențiune referitoare la existența unei garanții legale de conformitate pentru conținutul digital și serviciile digitale;
+
+l^3) pentru bunurile cu elemente digitale, pentru conținutul digital și pentru serviciile digitale, în cazul în care producătorul sau furnizorul pune la dispoziție astfel de informații profesionistului, perioada minimă, exprimată fie ca perioadă de timp, fie prin referire la o dată, în care producătorul sau furnizorul furnizează actualizări de software;
 
 m) acolo unde este cazul, existența și condițiile de asistență după vânzare acordată consumatorului, serviciile prestate după vânzare și garanțiile comerciale;
 
@@ -49,6 +55,10 @@ r) acolo unde este cazul, funcționalitatea bunurilor cu elemente digitale, a co
 s) acolo unde este cazul, orice compatibilitate și interoperabilitate relevante ale bunurilor cu elemente digitale, ale conținutului digital și ale serviciilor digitale de care profesionistul are cunoștință sau se poate presupune în mod rezonabil că are cunoștință.
 
 t) acolo unde este cazul, posibilitatea și modalitatea de a recurge la un mecanism extrajudiciar de depunere și soluționare a reclamațiilor căruia i se supune profesionistul.
+
+ț) acolo unde este cazul, punctajul posibilității de reparare a bunurilor;
+
+u) în cazul în care lit. ț) nu se aplică, iar producătorul pune astfel de informații la dispoziția comerciantului, informațiile cu privire la disponibilitatea, costul estimat și procedura de comandare a pieselor de schimb care sunt necesare pentru a menține conformitatea bunurilor, cu privire la disponibilitatea instrucțiunilor de reparare și întreținere, precum și informații privind restricțiile de reparare.
 
 (2) Alin. (1) se aplică și contractelor de furnizare a apei, gazelor naturale sau energiei electrice atunci când acestea nu sunt puse în vânzare într-un volum limitat sau cantitate fixă, a energiei termice și a conținuturilor digitale care nu sunt livrate pe un suport material.
 
