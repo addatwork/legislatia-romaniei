@@ -1,10 +1,14 @@
 {
   "cod": "legea-invatamantului-preuniversitar",
   "titlu": "Legea învățământului preuniversitar (Legea nr. 198/2023)",
-  "in_vigoare_din": "2026-09-01",
+  "in_vigoare_din": "2026-09-28",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 613 din 5 iulie 2023",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Legea nr. 189/2026",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 820 din 25 septembrie 2026",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/314875"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/271896",
   "articole": 252,
   "anexe": 1,
