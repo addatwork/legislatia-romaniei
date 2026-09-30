@@ -15,3 +15,5 @@ cale: ["Capitolul II", "Secțiunea 1"]
 (4) Nivelul veniturilor salariale se stabilește, în condițiile prevăzute la alin. (1) și (3), fără a depăși nivelul indemnizației lunare a funcției de viceprimar sau, după caz, a indemnizației lunare a vicepreședintelui consiliului județean, sau, după caz, a viceprimarului municipiului București, corespunzător nivelului de organizare: comună, oraș, municipiu, sectoarele municipiului București, primăria generală a municipiului București, exclusiv majorările prevăzute la art. 16 alin. (2), cu încadrarea în cheltuielile de personal aprobate în bugetele de venituri și cheltuieli.
 
 (5) Angajarea, promovarea, avansarea în gradație a personalului prevăzut la alin. (1) se fac cu respectarea prevederilor prezentei legi, precum și a celorlalte reglementări specifice funcționarilor publici și personalului contractual.
+
+> Alin. (4) este neconstituțional în măsura în care sintagma „nivelul veniturilor salariale” se referă și la sporul pentru persoanele cu handicap, prevăzut la art. 22: Decizia Curții Constituționale nr. 836/2026 (Monitorul Oficial nr. 830 din 30 septembrie 2026).
