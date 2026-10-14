@@ -12,7 +12,7 @@ a) în vederea detalierii condițiilor de construire stabilite prin PUG;
 
 b) pentru modificarea limitei teritoriului intravilan, aprobat prin PUG, și realizarea unor operațiuni de urbanizare/dezurbanizare potrivit art. 151;
 
-c) pentru modificări ale parcelarului existent, cu excepția operațiunilor urbanistice descrise la art. 214 lit. d), sau orice alte modificări funcționale petrecute într-un teritoriu, pentru care reglementarea existentă aprobată prin PUG nu mai poate fi aplicată;
+c) pentru modificări ale parcelarului existent, cu excepția operațiunilor urbanistice descrise la art. 214 alin. (1) lit. d), sau orice alte modificări funcționale petrecute într-un teritoriu, pentru care reglementarea existentă aprobată prin PUG nu mai poate fi aplicată;
 
 d) proiecte de reconversie funcțională sau orice alt tip de proiect, care implică modificarea funcțiunilor unui teritoriu, pentru care reglementarea stabilită prin PUG nu poate fi aplicată, cu condiția limitării modificărilor POT și CUT la o creștere de maximum 20%;
 

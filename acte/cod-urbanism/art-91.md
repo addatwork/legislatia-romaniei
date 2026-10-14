@@ -40,7 +40,7 @@ o) administratorul ariei naturale protejate;
 
 p) operatorul regional sau local, după caz, al serviciilor publice de alimentare cu apă și canalizare;
 
-q) operatorii de distribuției a energiei electrice și gaze naturale, prin structurile regionale sau locale, după caz;
+q) operatorii de distribuție a energiei electrice și a gazelor naturale, prin structurile regionale sau locale, după caz;
 
 r) alți operatori de servicii de utilități publice și operatori din domeniul energiei electrice și gazelor naturale;
 

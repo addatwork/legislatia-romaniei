@@ -1,10 +1,14 @@
 {
   "cod": "cod-urbanism",
   "titlu": "Codul urbanismului (Legea nr. 169/2026)",
-  "in_vigoare_din": "2026-08-25",
-  "forma": "la intrarea în vigoare",
+  "in_vigoare_din": "2026-10-14",
+  "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 661 din 10 august 2026",
-  "act_modificator": null,
+  "act_modificator": {
+    "titlu": "Rectificarea Legii nr. 169/2026",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 862 din 14 octombrie 2026",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/315198"
+  },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
   "articole": 584,
   "anexe": 8,

@@ -50,7 +50,7 @@ s) planul de gospodărire integrată a zonei costiere, elaborat în baza Ordonan
 
 t) planurile de management al riscului la inundații;
 
-u) planurile teritoriale de peisaj pentru județele care conțin peisaje culturale de interes național, în conformitate cu prevederile art. 195;
+u) planurile teritoriale de peisaj pentru județele care conțin peisaje culturale de interes național, în conformitate cu prevederile art. 194;
 
 v) planul de amenajare a spațiului maritim, conform Hotărârii Guvernului nr. 436/2018 privind aprobarea Metodologiei de elaborare a planului de amenajare a spațiului maritim;
 

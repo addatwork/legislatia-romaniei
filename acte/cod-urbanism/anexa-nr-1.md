@@ -464,7 +464,7 @@ Reziliența construcției: capacitatea construcției de a rezista și de a sufer
 
 Risc: estimare matematică a probabilității producerii de pierderi umane și materiale pe o perioadă de referință viitoare și într-o zonă dată pentru un anumit tip de dezastru
 
-SNAOPSN: reprezintă sintagma Sistemul Național de Apărare, Ordine Publică și Securitate Națională, din care fac parte Serviciul Român de Informații, Serviciul de Informații Externe, Serviciul de Protecție și Pază, Ministerul Apărării Naționale, Ministerul Afacerilor Interne și Ministerul Justiției, prin structuri interne specializate, precum și Administrația Națională a Rezervelor de Stat și Probleme Speciale
+SNAOPSN: reprezintă sintagma Sistemul Național de Apărare, Ordine Publică și Securitate Națională, din care fac parte Serviciul Român de Informații, Serviciul de Informații Externe, Serviciul de Protecție și Pază, Serviciul de Telecomunicații Speciale, Ministerul Apărării Naționale, Ministerul Afacerilor Interne și Ministerul Justiției, prin structuri interne specializate, precum și Administrația Națională a Rezervelor de Stat și Probleme Speciale
 
 Servitute aeronautică: condiții, restricții, obligații impuse de reglementările naționale, europene și/sau internaționale în interesul siguranței zborului
 

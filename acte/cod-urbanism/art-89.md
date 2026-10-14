@@ -24,7 +24,7 @@ cale: ["Cartea I", "Partea I", "Titlul II", "Capitolul I"]
 
 (9) Pentru avizarea documentațiilor de amenajare a teritoriului și de urbanism de către toate entitățile emitente de avize și acorduri, se interzice:
 
-a) condiționarea emiterii avizelor sau acordurilor de obținerea prealabilă a altor avize sau acorduri, cu excepția avizului de oportunitate și a avizului arhitectului-șef. Avizele și acordurile se solicită concomitent de la toți avizatorii, iar informațiile și condiționalitățile din acestea se introduc prin grija proiectantului și a beneficiarului în documentație, pentru ca soluția finală ce va fi propusă spre aprobare să îndeplinească toate condițiile impuse de avizatori;
+a) condiționarea emiterii avizelor sau acordurilor de obținerea prealabilă a altor avize sau acorduri, cu excepția avizului de inițiere și a avizului arhitectului-șef. Avizele și acordurile se solicită concomitent de la toți avizatorii, iar informațiile și condiționalitățile din acestea se introduc prin grija proiectantului și a beneficiarului în documentație, pentru ca soluția finală ce va fi propusă spre aprobare să îndeplinească toate condițiile impuse de avizatori;
 
 b) solicitarea de documente sau informații care excedează studiilor de fundamentare sectoriale specifice și conținutul-cadru al documentațiilor de amenajarea teritoriului și al celor de urbanism, stabilite prin metodologiile de elaborare a documentațiilor de amenajarea teritoriului și de urbanism, emise în aplicarea legii, aprobate prin ordin al ministrului responsabil cu domeniul amenajării teritoriului și urbanismului;
 

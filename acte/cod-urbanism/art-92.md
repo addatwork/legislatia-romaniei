@@ -24,4 +24,4 @@ cale: ["Cartea I", "Partea I", "Titlul II", "Capitolul I"]
 
 (9) Avizul unic integrat se emite pe baza procesului-verbal al ședinței comisiei locale de avizare integrată a documentațiilor de amenajare a teritoriului și urbanism, care este semnat de fiecare membru în parte și în care se consemnează votul și observațiile membrilor, devenind anexă a acestuia. Avizul unic integrat se semnează de către secretariatul comisiei și arhitectul-șef menționat la alin. (1).
 
-(10) În termen de maximum 60 de zile lucrătoare de la intrarea în vigoare a prezentului cod, autoritățile administrației publice locale organizează comisia locală de avizare integrată a documentațiilor de amenajare a teritoriului și de urbanism.
+(10) În termen de maximum 45 de zile lucrătoare de la publicarea în Monitorul Oficial al României, Partea I, a prezentului cod, autoritățile administrației publice locale organizează comisia locală de avizare integrată a documentațiilor de amenajare a teritoriului și de urbanism.
