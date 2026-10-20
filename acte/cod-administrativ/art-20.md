@@ -6,9 +6,9 @@ cale: ["Partea a II-a", "Titlul I", "Capitolul II", "Secțiunea a 2-a"]
 
 # Articolul 20 - Secretariatul General al Guvernului
 
-(1) Guvernul are un Secretariat General care este condus de secretarul general al Guvernului care are rang de ministru, numit prin decizie a prim-ministrului.
+(1) Guvernul are un secretariat general, condus de secretarul general al Guvernului, care are rangul de ministru sau, după caz, calitatea de înalt funcționar public și este numit prin decizie a prim-ministrului.
 
-(2) Secretarul general al Guvernului este ajutat de unul sau mai mulți secretari generali adjuncți care au rang de secretar de stat, numiți prin decizie a prim-ministrului, precum și, după caz, de unul sau mai mulți secretari de stat, numiți, respectiv eliberați din funcție prin decizie a prim-ministrului.
+(2) Secretarul general al Guvernului este ajutat de unul sau mai mulți secretari generali adjuncți, care au rangul de secretar de stat sau, după caz, calitatea de înalți funcționari publici, numiți prin decizie a prim-ministrului, precum și, după caz, de unul sau mai mulți secretari de stat, numiți, respectiv eliberați din funcție prin decizie a prim-ministrului.
 
 (3) Secretariatul General al Guvernului face parte din aparatul de lucru al Guvernului și asigură derularea și continuitatea operațiunilor tehnice aferente actelor de guvernare, rezolvarea problemelor organizatorice, juridice, economice și tehnice ale activității Guvernului, precum și reprezentarea Guvernului în fața instanțelor judecătorești, constituind elementul de legătură și stabilitate al guvernării.
 

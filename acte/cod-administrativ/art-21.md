@@ -10,4 +10,4 @@ cale: ["Partea a II-a", "Titlul I", "Capitolul II", "Secțiunea a 2-a"]
 
 (2) În îndeplinirea atribuțiilor ce îi revin, viceprim-ministrul emite ordine.
 
-(3) În situațiile în care nu își poate îndeplini temporar atribuțiile, viceprim-ministrul poate delega, prin ordin, atribuțiile stabilite prin decizie a prim-ministrului secretarilor de stat sau, după caz, consilierilor de stat din aparatul propriu de lucru.
+(3) În situațiile în care nu își poate îndeplini temporar atribuțiile, cu excepția situațiilor prevăzute la art. 46, viceprim-ministrul poate delega, prin ordin, atribuțiile stabilite prin decizie a prim-ministrului secretarilor de stat sau, după caz, consilierilor de stat din aparatul propriu de lucru.
