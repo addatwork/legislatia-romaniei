@@ -12,7 +12,7 @@ cale: ["Capitolul V", "Secțiunea a 2-a", "§3"]
 
 (3) Atunci când prin manevra de depășire se trece peste axa care separă sensurile de circulație, conducătorii de vehicule trebuie să se asigure că din sens opus nu se apropie un vehicul și că dispun de spațiu suficient pentru a reintra pe banda inițială, unde au obligația să revină după efectuarea manevrei de depășire.
 
-(4) Nu constituie depășire, în sensul alin. (1), situația în care un vehicul circulă mai repede pe una dintre benzi decât vehiculele care circulă pe altă bandă în același sens de circulație.
+(4) Nu constituie depășire, în sensul alin. (1), situațiile în care un vehicul circulă mai repede pe una dintre benzi decât vehiculele care circulă pe altă bandă în același sens de circulație, respectiv o motocicletă sau un moped trece înaintea unui alt vehicul sau pe lângă un obstacol aflat pe același sens de circulație, dacă prin această manevră nu se trece peste marcajul de delimitare a benzii de circulație.
 
 (5) Depășirea se efectuează numai pe partea stângă a vehiculului depășit. Tramvaiul sau vehiculul al cărui conducător a semnalizat intenția și s-a încadrat corespunzător părăsirii sensului de mers spre stânga se depășește prin partea dreaptă.
 

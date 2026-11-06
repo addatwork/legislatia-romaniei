@@ -14,6 +14,6 @@ cale: ["Capitolul V", "Secțiunea 1"]
 
 (1^3) Conducătorilor de autovehicule le este interzis să transporte copii în vârstă de până la 3 ani în autovehicule care nu sunt echipate cu sisteme de siguranță, cu excepția celor destinate transportului public de persoane, precum și a taxiurilor dacă în acestea din urmă ocupă orice alt loc decât cel de pe scaunul din față, în condițiile prevăzute în regulament. Copiii cu vârsta de peste 3 ani, având o înălțime de până la 150 cm, pot fi transportați în autovehicule care nu sunt echipate cu sisteme de siguranță doar dacă ocupă, pe timpul transportului, orice alt loc decât cel de pe scaunul din față.
 
-(2) Pe timpul deplasării pe drumurile publice, conducătorii motocicletelor, mopedelor și persoanele transportate pe acestea au obligația să poarte cască de protecție omologată.
+(2) Pe timpul deplasării pe drumurile publice, conducătorii motocicletelor, mopedelor și persoanele transportate pe acestea au obligația să poarte pe cap cască de protecție omologată pentru această categorie de vehicul, cu elementele de siguranță cuplate în mod corespunzător.
 
 (3) Conducătorilor de vehicule le este interzisă folosirea telefoanelor mobile atunci când aceștia se află în timpul deplasării pe drumurile publice, cu excepția celor prevăzute cu dispozitive tip «mâini libere

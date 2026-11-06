@@ -111,3 +111,5 @@ cale: ["Capitolul I"]
 40. zonă rezidențială - perimetrul dintr-o localitate unde se aplică reguli speciale de circulație, având intrările și ieșirile semnalizate în conformitate cu prevederile legale.
 
 41. conducere auto defensivă - pregătire specială a conducătorilor auto în vederea prevenirii accidentelor rutiere;
+
+42. spațiu de siguranță pentru motociclete și mopede - spațiul necesar unei motociclete sau unui moped amplasat până în marcajul transversal de oprire la intrarea în intersecții semaforizate și la treceri la nivel cu calea ferată cu barieră și semibarieră. Acest spațiu este marcat perpendicular pe axa drumului, pe toată lățimea acestuia și cu lungimea de 3 m măsurată de la marcajul transversal de oprire la intrarea în intersecții semaforizate și treceri la nivel cu calea ferată cu barieră și semibarieră.
