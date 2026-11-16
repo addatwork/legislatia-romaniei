@@ -1,16 +1,16 @@
 {
   "cod": "legea-drepturilor-pacientului",
   "titlu": "Legea drepturilor pacientului (Legea nr. 46/2003)",
-  "in_vigoare_din": "2026-11-15",
+  "in_vigoare_din": "2026-11-16",
   "forma": "consolidată",
   "publicare": "Monitorul Oficial al României, Partea I, nr. 51 din 29 ianuarie 2003",
   "act_modificator": {
-    "titlu": "Legea nr. 210/2026",
-    "publicare": "Monitorul Oficial al României, Partea I, nr. 945 din 12 noiembrie 2026",
-    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/316189"
+    "titlu": "Legea nr. 214/2026",
+    "publicare": "Monitorul Oficial al României, Partea I, nr. 947 din 13 noiembrie 2026",
+    "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/316208"
   },
   "sursa": "https://legislatie.just.ro/Public/DetaliiDocument/41483",
-  "articole": 46,
+  "articole": 50,
   "cuprins": [
     {
       "nivel": 0,
@@ -40,7 +40,7 @@
     {
       "nivel": 0,
       "eticheta": "Capitolul V",
-      "denumire": "Drepturile pacientului în domeniul reproducerii"
+      "denumire": "Drepturile pacientului în domeniul reproducerii, al sarcinii și al nașterii"
     },
     {
       "nivel": 0,
