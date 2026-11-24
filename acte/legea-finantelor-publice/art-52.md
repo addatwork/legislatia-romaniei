@@ -10,15 +10,25 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (2) Execuția bugetară se bazează pe principiul separării atribuțiilor persoanelor care au calitatea de ordonator de credite de atribuțiile persoanelor care au calitatea de conducător al compartimentului financiar-contabil.
 
-(3) Operațiunile specifice angajării, lichidării și ordonanțării cheltuielilor sunt în competența ordonatorilor de credite și se efectuează pe baza avizelor compartimentelor de specialitate ale instituției publice.
+(3) Operațiunile specifice angajării, lichidării și ordonanțării cheltuielilor sunt în competența ordonatorilor de credite și se efectuează pe baza documentelor întocmite și/sau avizate de compartimentele de specialitate ale instituției publice.
 
-(4) Plata cheltuielilor se efectuează de conducătorul compartimentului financiar-contabil/persoana responsabilă cu efectuarea plății în baza ordonanțării acestora, în limita creditelor bugetare aprobate și a fondurilor disponibile cu această destinație.
+(3^1) În cadrul fazei de angajare a cheltuielilor este cuprinsă și operațiunea de dezangajare a acestora, în urma căreia creditele de angajament și/sau bugetare disponibilizate pot fi utilizate în același an bugetar.
+
+(3^2) Ordonatorii de credite pot încheia contracte multianuale, în limita creditelor de angajament aprobate la titlul «Bunuri și servicii», pentru asigurarea mentenanței tehnicii din dotare, lucrări pentru efectuarea de reparații curente, încheierea de contracte de prestării servicii, precum și furnizarea de utilități, cu încadrarea în prevederile bugetare aprobate.
+
+(4) Plata cheltuielilor se efectuează în baza ordonanțării acestora, în limita creditelor bugetare aprobate și a creditelor bugetare deschise, repartizate și neutilizate.
+
+(4^1) Plata cheltuielilor la instituțiile publice se efectuează de conducătorul compartimentului financiar-contabil/persoana desemnată să efectueze plata, precum și de încă o altă persoană împuternicită, ambele din cadrul acestui compartiment.
+
+(4^2) Plata cheltuielilor la instituțiile publice la care compartimentul financiar-contabil are un număr de persoane mai mic de cinci se efectuează de către ordonatorul de credite și de persoana împuternicită cu atribuții financiar-contabile, angajată a instituției publice.
+
+(4^3) Plata cheltuielilor la instituțiile publice la care nu există compartiment financiar-contabil se efectuează de către ordonatorul de credite și de o persoană desemnată, angajată a instituției publice.
 
 (5) Instrumentele de plată trebuie să fie însoțite la ordonatorul de credite de ordonanțarea la plată, la care se anexează documentele privind recepția cantitativă și calitativă a bunurilor/serviciilor/lucrărilor, după caz, în conformitate cu prevederile din angajamentele legale încheiate, care certifică sumele de plată.
 
 (6) Efectuarea plăților, în limita creditelor bugetare aprobate, se face numai pe bază de acte justificative, întocmite în conformitate cu dispozițiile legale, și numai după ce acestea au fost lichidate și ordonanțate potrivit prevederilor art. 24 și 25, după caz.
 
-(7) Plata cheltuielilor la instituțiile publice la care compartimentul financiar-contabil are un număr de personal mai mic de 5 persoane se realizează de către ordonatorul de credite și de persoana împuternicită cu atribuții financiar-contabile.
+(7) Abrogat.
 
 (8) Guvernul poate stabili, prin hotărâre, acțiunile și categoriile de cheltuieli pentru care se pot efectua plăți în avans de până la 30% din fondurile publice, criteriile, procedurile, precum și limitele care se vor folosi în acest scop.
 

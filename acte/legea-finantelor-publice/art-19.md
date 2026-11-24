@@ -14,9 +14,9 @@ b) dispune măsurile necesare pentru aplicarea politicii fiscal-bugetare;
 
 b^1) elaborează previziuni bugetare bazate pe previziunile macroeconomice elaborate și comunicate de către Comisia Națională de Prognoză;
 
-b^2) în momentul înscrierii candidaților la concursul pentru ocuparea postului de conducător al compartimentului financiar-contabil, aceștia sunt obligați să facă dovada deținerii certificatului de atestare a cunoștințelor dobândite în domeniul Sistemului European de Conturi. Atestarea se face gratuit, prin intermediul Școlii de Finanțe Publice și Vamă din cadrul Ministerului Finanțelor Publice. Modurile de dobândire și retragere a certificatului se stabilesc prin norme metodologice;
+b^2) abrogată;
 
-b^3) dobândirea și menținerea certificatului de atestare reprezintă condiție specifică obligatorie pentru ocuparea postului de conducător al compartimentului financiar-contabil, ordonatorii de credite având obligația modificării corespunzătoare a fișelor de post respective. La ocuparea postului de conducător al compartimentului financiar-contabil ordonatorii de credite au obligația de a verifica întrunirea condițiilor prevăzute de prezenta lege;
+b^3) abrogată;
 
 c) emite norme metodologice privind elaborarea bugetelor și forma de prezentare a acestora;
 

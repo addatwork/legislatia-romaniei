@@ -20,10 +20,16 @@ d) bugetului trezoreriei statului;
 
 e) bugetelor instituțiilor publice autonome;
 
-f) bugetelor instituțiilor publice finanțate integral sau parțial din bugetul de stat, bugetul asigurărilor sociale de stat și bugetele fondurilor speciale, după caz;
+f) bugetelor instituțiilor publice finanțate din venituri proprii și transferuri acordate de la bugetul de stat, bugetul asigurărilor sociale de stat și bugetele fondurilor speciale, după caz;
 
 g) bugetelor instituțiilor publice finanțate integral din venituri proprii;
 
 h) bugetului fondurilor provenite din credite externe contractate sau garantate de stat și ale căror rambursare, dobânzi și alte costuri se asigura din fonduri publice;
 
 i) bugetului fondurilor externe nerambursabile.
+
+j) bugetele activităților finanțate integral din venituri proprii pe lângă unele instituții publice;
+
+k) bugetele activității de privatizare;
+
+l) bugetul Fondului pentru mediu.

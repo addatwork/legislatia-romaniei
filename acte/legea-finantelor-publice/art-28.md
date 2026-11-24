@@ -20,7 +20,7 @@ d) politicilor și strategiilor sectoriale, a priorităților stabilite în form
 
 e) propunerilor de cheltuieli detaliate ale ordonatorilor principali de credite;
 
-f) programelor întocmite de către ordonatorii principali de credite în scopul finanțării unor acțiuni sau ansamblu de acțiuni, cărora le sunt asociate obiective precise și indicatori de rezultate și de eficienta; programele sunt însoțite de estimarea anuală a performanțelor fiecărui program, care trebuie să precizeze: acțiunile, costurile asociate, obiectivele urmărite, rezultatele obținute și estimate pentru anii următori, măsurate prin indicatori preciși, a căror alegere este justificată;
+f) programelor bugetare întocmite de către ordonatorii principali de credite;
 
 g) propunerilor de sume defalcate din unele venituri ale bugetului de stat, precum și de transferuri consolidabile pentru autoritățile administrației publice locale;
 

@@ -12,8 +12,10 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (2^1) Prin actele normative prevăzute la alin. (2) și (4), Guvernul poate aproba introducerea în bugetele ordonatorilor principali de credite a acelor subdiviziuni ale clasificației bugetare necesare reflectării destinației sumelor alocate din Fondul de rezervă bugetară la dispoziția Guvernului și din Fondul de intervenție la dispoziția Guvernului, dacă acestea nu existau anterior actelor normative în cauză în bugetul aprobat ordonatorului principal de credite, cu reflectarea corespunzătoare în anexele la bugetul acestuia, și, după caz, să modifice Programul de investiții publice inclusiv prin introducerea de noi fișe de obiectiv/proiect/categorie de investiții.
 
-(3) Alocarea de sume din Fondul de rezerva bugetară la dispoziția Guvernului, pentru bugetele locale, se face prin majorarea sumelor defalcate din unele venituri ale bugetului de stat sau a transferurilor de la bugetul de stat către bugetele locale pentru investiții finanțate parțial din împrumuturi externe, după caz.
+(3) Alocarea de sume din Fondul de rezervă bugetară la dispoziția Guvernului și din Fondul de intervenție la dispoziția Guvernului, pentru bugetele locale, se face prin majorarea sumelor defalcate din unele venituri ale bugetului de stat sau a transferurilor de la bugetul de stat către bugetele locale pentru investiții finanțate parțial din împrumuturi externe, după caz.
 
 (4) Fondul de intervenție la dispoziția Guvernului se repartizează unor ordonatori principali de credite ai bugetului de stat și ai bugetelor locale, pe baza de hotărâri ale Guvernului, pentru finanțarea unor acțiuni urgente în vederea înlăturării efectelor unor calamități naturale și sprijinirii persoanelor fizice sinistrate.
 
 (5) În cursul exercițiului bugetar Fondul de intervenție la dispoziția Guvernului poate fi majorat de Guvern din Fondul de rezerva bugetară la dispoziția Guvernului, în funcție de necesitățile privind asigurarea sumelor pentru înlăturarea efectelor calamităților naturale.
+
+(6) Ministerul Finanțelor avizează proiectele de hotărâri ale Guvernului prevăzute la alin. (2) și (4) din punctul de vedere al corectitudinii încadrării cheltuielilor în clasificația bugetară și al soldului fondurilor respective.

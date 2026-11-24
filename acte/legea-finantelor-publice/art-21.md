@@ -28,6 +28,8 @@ d) cheltuielile care decurg din obligații internaționale;
 
 e) sumele alocate ordonatorilor principali de credite din Fondul de rezervă bugetară la dispoziția Guvernului și Fondul de intervenție la dispoziția Guvernului, care vor fi repartizate integral.
 
+f) transferuri de echilibrare către bugetul asigurărilor sociale de stat, bugetul asigurărilor pentru șomaj și bugetul Fondului național unic de asigurări sociale de sănătate.
+
 (7) Repartizarea sumelor reținute în proporție de 10% se face în semestrul al doilea, după examinarea de către Guvern a raportului semestrial privind situația economică și bugetară și a opiniei Consiliului Fiscal cu privire la acesta.
 
-(8) Ordonatorii de credite prevăzuți la alin. (1) și (3) au obligația de a fundamenta, justifica și utiliza, în condiții de legalitate, regularitate, economicitate, eficiență și eficacitate, creditele bugetare repartizate din bugetele lor instituțiilor subordonate și altor beneficiari ai acestor fonduri.
+(8) Ordonatorii de credite au obligația de a fundamenta, justifica și utiliza, în condiții de legalitate, regularitate, economicitate, eficiență și eficacitate, creditele de angajament și creditele bugetare existente în bugetele acestora.

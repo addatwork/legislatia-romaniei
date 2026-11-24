@@ -10,7 +10,7 @@ cale: ["Capitolul I"]
 
 1. an bugetar - anul financiar pentru care se aproba bugetul; anul bugetar este anul calendaristic care începe la data de 1 ianuarie și se încheie la data de 31 decembrie;
 
-2. angajament bugetar - actul administrativ prin care se rezervă creditul bugetar în vederea stingerii obligației de plată ce rezultă din executarea angajamentului legal;
+2. angajament bugetar - operațiunea prin care ordonatorul de credite rezervă credite bugetare care sunt necesare pentru asigurarea plăților în vederea onorării unor angajamente legale;
 
 3. angajament legal - actul juridic prin care se creează, în cazul actelor administrative sau contractelor ori se constată, în cazul legilor, hotărârilor de Guvern, acordurilor, hotărârilor judecătorești, obligația de plată pe seama fondurilor publice;
 
@@ -20,15 +20,17 @@ cale: ["Capitolul I"]
 
 3^3. acțiuni multianuale - acțiuni a căror perioadă de realizare depășește un an bugetar;
 
-4. articol bugetar - subdiviziune a clasificației cheltuielilor bugetare, determinata în funcție de caracterul economic al operațiunilor în care acestea se concretizează și care desemnează natura unei cheltuieli, indiferent de acțiunea la care se referă;
+4. Abrogat.
 
 5. autorizare bugetară - aprobare dată ordonatorilor de credite de a angaja și/sau de a efectua plăți, într-o perioadă dată, în limita creditelor de angajament și/sau bugetare aprobate;
 
 6. buget - document prin care sunt prevăzute și aprobate în fiecare an veniturile și cheltuielile sau, după caz, numai cheltuielile, în funcție de sistemul de finanțare a instituțiilor publice;
 
+6^1. balanța fluxurilor financiare în relația cu Uniunea Europeană - instrumentul cu ajutorul căruia se determină poziția financiară netă a României în relația cu Uniunea Europeană și care cuprinde, pe de o parte, contribuția României la bugetul Uniunii Europene, precum și alte contribuții în relația cu Uniunea Europeană și, pe de altă parte, fondurile externe nerambursabile primite de la Uniunea Europeană;
+
 7. abrogat;
 
-7^1. bugetele centralizate ale instituțiilor publice finanțate parțial de la bugetul de stat, bugetul asigurărilor sociale de stat, bugetele fondurilor speciale - sinteza bugetelor instituțiilor finanțate parțial din bugetele menționate, anexe la bugetele ordonatorilor principali de credite, detaliate la nivel de capitol și de titluri de cheltuieli;
+7^1. bugetele centralizate ale instituțiilor publice finanțate integral din venituri proprii, ale activităților finanțate integral din venituri proprii pe lângă unele instituții publice, ale instituțiilor publice finanțate din venituri proprii și transferuri acordate de la bugetul de stat, bugetul asigurărilor sociale de stat, bugetele fondurilor speciale - sintezele aferente bugetelor instituțiilor finanțate integral din venituri proprii, ale bugetelor activităților finanțate integral din venituri proprii pe lângă unele instituții publice, respectiv ale bugetelor instituțiilor publice finanțate din venituri proprii și transferuri acordate de la bugetul de stat, bugetul asigurărilor sociale de stat, bugetele fondurilor speciale;
 
 7^2. cadru bugetar - totalitatea dispozițiilor și procedurilor care stau la baza aplicării sistemelor de contabilitate bugetară și de raportare statistică, regulilor și procedurilor privind elaborarea previziunilor pentru planificarea bugetară, regulilor fiscale numerice cu specific național, procedurilor bugetare pe care se bazează procesul bugetar în toate etapele sale, cadrelor bugetare pe termen mediu, acordurilor de monitorizare și analize independente destinate să mărească transparența procesului bugetar, care se aplică de către instituțiile și autoritățile publice, indiferent de modul de finanțare și subordonare;
 
@@ -42,21 +44,23 @@ cale: ["Capitolul I"]
 
 9. clasificație bugetară - gruparea veniturilor și cheltuielilor bugetare într-o ordine obligatorie și după criterii unitare. Clasificația bugetară nu reprezintă bază legală pentru efectuarea angajamentelor legale și/sau efectuarea plăților;
 
-10. clasificație economică - gruparea cheltuielilor după natura și efectul lor economic;
+10. clasificație economică - gruparea cheltuielilor după natura și efectul lor economic în titluri, articole, respectiv alineate, după caz;
 
-11. clasificație funcțională - gruparea cheltuielilor după destinația lor pentru a evalua alocarea fondurilor publice unor activități sau obiective care definesc necesitățile publice;
+11. clasificație funcțională - gruparea cheltuielilor după destinația lor în capitole, subcapitole, respectiv paragrafe, după caz, pentru a evalua alocarea fondurilor publice unor activități sau obiective care definesc necesitățile publice;
 
 12. abrogat;
 
-13. compartiment financiar-contabil - denumire generică pentru structura organizatorică - departament, direcție, serviciu, birou, compartiment sau alte structuri specifice - în cadrul instituției publice, cu atribuții în fundamentarea, elaborarea și execuția bugetului instituției și/sau în care este organizată evidența contabilă a elementelor patrimoniale de natura activelor, datoriilor și capitalurilor proprii, a veniturilor și cheltuielilor în baze contabile de numerar și de angajamente, se efectuează plata cheltuielilor, se întocmesc situațiile financiare și/sau se elaborează și fundamentează proiectul bugetului instituției, după caz;
+13. compartiment financiar-contabil - denumire generică pentru structura organizatorică - departament, direcție, serviciu, compartiment sau alte structuri specifice - în cadrul instituției publice, cu atribuții în fundamentarea, elaborarea și execuția bugetului instituției și/sau în care este organizată evidența contabilă a elementelor patrimoniale de natura activelor, datoriilor și capitalurilor proprii, a veniturilor și cheltuielilor și în care se întocmesc situațiile financiare și/sau în care se efectuează plata cheltuielilor, după caz;
 
-14. credite destinate unor acțiuni multianuale - sume alocate unor programe, proiecte, subproiecte, obiective și altele asemenea, care se desfășoară pe o perioada mai mare de un an și dau loc la credite de angajament și credite bugetare;
+14. Abrogat.
 
-15. credit de angajament - limita maximă în cadrul căreia pot fi încheiate angajamentele legale în timpul anului bugetar;
+15. credit de angajament - sumă aprobată prin buget, reprezentând limita maximă în cadrul căreia angajamentele legale pot fi încheiate sau constatate în cazul legilor, hotărârilor Guvernului, acordurilor, hotărârilor judecătorești, pe durata exercițiului bugetar respectiv;
 
 16. credit bugetar - sumă aprobată prin buget, reprezentând limita maximă până la care se pot ordonanța și efectua plăți în cursul anului bugetar pentru angajamentele legale contractate în cursul exercițiului bugetar și/sau din exerciții anterioare;
 
-17. cofinanțare - finanțarea unui program, proiect, subproiect, obiectiv și altele asemenea, parțial prin credite bugetare, parțial prin finanțarea provenită din surse externe;
+17. Abrogat.
+
+17^1. conducătorul compartimentului financiar-contabil - persoana care ocupă funcția de conducere a compartimentului financiar-contabil, precum și altă persoană împuternicită să îndeplinească această funcție, cu studii economice superioare și care răspunde, împreună cu personalul din subordine, de înregistrarea în contabilitate a operațiunilor patrimoniale de natura activelor, datoriilor, capitalurilor proprii, a veniturilor și cheltuielilor, de plata cheltuielilor, de întocmirea situațiilor financiare și/sau de elaborarea și fundamentarea proiectului bugetului instituției, după caz. În situația în care instituția publică nu are în structura sa un compartiment financiar-contabil, contabilitatea este condusă potrivit prevederilor art. 10 alin. (5) din Legea contabilității nr. 82/1991, republicată, cu modificările și completările ulterioare. În cadrul concursurilor pentru ocuparea posturilor vacante de conducător al compartimentului financiar-contabil, pentru personalul care nu deține certificatul de atestare a cunoștințelor dobândite în domeniul Sistemului European de Conturi se testează în mod obligatoriu cunoștințele în acest domeniu;
 
 18. consolidare - operațiunea de eliminare a transferurilor de sume dintre doua bugete componente ale bugetului general consolidat, în vederea evitării dublei evidențieri a acestora;
 
@@ -70,23 +74,29 @@ a) excedentul exprimă resursele financiare puse la dispoziția altor sectoare i
 
 b) deficitul bugetar exprimă resursele financiare generate de alte sectoare instituționale și utilizate de sectorul administrației publice;
 
-21. deschidere de credite bugetare - aprobare comunicată ordonatorului principal de credite de către Ministerul Finanțelor Publice prin trezoreria statului, în limita căreia se pot efectua repartizări de credite bugetare și plăți;
+21. deschidere de credite bugetare - aprobare comunicată ordonatorului de credite de către Ministerul Finanțelor sau de către unitățile Trezoreriei Statului, după caz, în limita căreia se pot efectua repartizări de credite bugetare deschise și/sau efectua plăți;
 
-22. donație - fonduri bănești sau bunuri materiale primite de o instituție publică de la o persoana juridică sau fizica cu titlu nerambursabil și fără contraprestație;
+21^1. dezangajarea cheltuielilor - operațiunea prin care ordonatorul de credite diminuează sau anulează, total sau parțial, obligația de plată asumată printr-un angajament legal, ca urmare a executării parțiale a acestuia ori a economiilor constatate la implementarea lui. Creditele de angajament angajate se diminuează corespunzător și redevin disponibile pentru încheierea de noi angajamente legale, în limita creditelor de angajament aprobate prin buget;
+
+21^2. rezervarea creditelor de angajament și/sau creditelor bugetare - etapă a operațiunii de angajare a cheltuielilor prin care sumele estimate într-un document de fundamentare se afectează din creditele de angajament și/sau din creditele bugetare disponibile. Sumele sunt cele necesare pentru emiterea unui angajament legal și pentru efectuarea plăților care rezultă din acesta;
+
+21^3. ajustarea creditelor de angajament și/sau creditelor bugetare rezervate - operațiunea prin care sumele rezervate pentru o cheltuială se diminuează sau se anulează și se realizează prin revizuirea documentului de fundamentare. Sumele eliberate redevin disponibile pentru noi rezervări. Ajustarea nu poate reduce creditele de angajament rezervate sub valoarea angajamentelor legale emise, respectiv creditele bugetare rezervate sub valoarea plăților efectuate;
+
+22. donație - fonduri bănești sau bunuri materiale primite de o instituție publică în temeiul unui contract de donație, în condițiile legii;
 
 23. excedent bugetar - parte a veniturilor bugetare ce depășește cheltuielile bugetare într-un an bugetar;
 
-24. execuție bugetară - activitatea de încasare a veniturilor bugetare și de efectuare a plății cheltuielilor aprobate prin buget;
+24. execuție bugetară - activitatea prin care se realizează veniturile bugetare și se efectuează cheltuielile bugetare aprobate prin buget;
 
-25. execuția de casa a bugetului - complex de operațiuni care se referă la încasarea veniturilor și plata cheltuielilor bugetare;
+25. execuția de casă a bugetului - ansamblu de operațiuni prin care sunt încasate venituri bugetare și sunt efectuate plăți ale cheltuielilor bugetare;
 
 26. exercițiu bugetar - perioada egala cu anul bugetar pentru care se elaborează, se aproba, se executa și se raportează bugetul;
 
-27. fonduri publice - sume alocate din bugetele prevăzute la art. 1 alin. (2);
+27. fonduri publice - totalitatea resurselor financiare gestionate prin bugetele prevăzute la art. 1 alin. (2);
 
 27^1. fonduri rambursabile - asistență financiară rambursabilă primită de la instituțiile financiare interne și internaționale și de la alți finanțatori potrivit memorandumurilor/acordurilor/contractelor de finanțare încheiate cu acestea;
 
-27^2. fonduri externe postaderare și alți donatori - totalitatea fondurilor externe nerambursabile postaderare primite de România în cadrul unor proiecte/programe/instrumente/facilități finanțate conform unor decizii/acorduri/înțelegeri/ memorandumuri ale Uniunii Europene și/sau ale altor donatori;
+27^2. fonduri externe nerambursabile - totalitatea resurselor financiare nerambursabile primite de România în cadrul unor proiecte/programe/instrumente/facilități finanțate conform unor decizii/acorduri/înțelegeri/memorandumuri ale Uniunii Europene și/sau ale altor donatori externi;
 
 28. fonduri speciale - venituri publice constituite prin legi speciale prin care se stabilesc și destinațiile acestora;
 
@@ -94,27 +104,33 @@ b) deficitul bugetar exprimă resursele financiare generate de alte sectoare ins
 
 30. instituții publice - denumire generică ce include Parlamentul, Administrația Prezidențială, ministerele, celelalte organe de specialitate ale administrației publice, alte autorități publice, instituțiile publice autonome, precum și instituțiile din subordinea/coordonarea acestora, finanțate din bugetele prevăzute la art. 1 alin. (2);
 
+30^1. instituție publică autonomă - autoritate administrativă autonomă sau instituție publică, finanțată integral din venituri proprii și al cărei conducător are calitatea de ordonator principal de credite;
+
 31. lege bugetară anuală - lege care prevede și autorizează pentru fiecare an bugetar veniturile și cheltuielile bugetare, precum și reglementări specifice exercițiului bugetar;
 
 32. lege de rectificare - lege care modifica în cursul exercițiului bugetar legea bugetară anuala;
 
 33. lichidarea cheltuielilor - fază în procesul execuției bugetare în care ordonatorul de credite verifică existența dreptului creditorului, determină sau verifică realitatea și cuantumul obligației de plată și verifică condițiile de exigibilitate ale obligației de plată pe baza documentelor justificative;
 
+33^1. obiective/proiecte de investiții semnificative - acele obiective/proiecte de investiții noi sau în continuare finanțate din fonduri publice, aprobate/reaprobate de Guvern, și a căror valoare totală estimată se încadrează în prevederile art. 42 alin. (1) lit. a);
+
 34. ordonanțarea cheltuielilor - fază în procesul execuției bugetare prin care ordonatorul de credite dă dispoziție conducătorului compartimentului financiar-contabil să efectueze plata cheltuielilor care au parcurs faza de lichidare;
 
-35. plata cheltuielilor - faza în procesul execuției bugetare reprezentând actul final prin care instituția publică achită obligațiile sale față de terți;
+35. plata cheltuielilor - fază în procesul execuției bugetare prin care instituția publică achită obligațiile sale;
 
 35^1. plăți restante - sume datorate și neachitate care au depășit termenul de plată prevăzut de actele normative sau de contract/factură. Pentru sumele datorate și neachitate, reeșalonate la plată, cu acordul părților, se modifică termenul de plată în mod corespunzător;
 
 36. proces bugetar - etape consecutive de elaborare, aprobare, executare, control și raportare ale bugetului, care se încheie cu aprobarea contului general de execuție a acestuia;
 
-37. program - o acțiune sau un ansamblu coerent de acțiuni ce se referă la același ordonator principal de credite, proiectate pentru a realiza un obiectiv sau un set de obiective definite și pentru care sunt stabiliți indicatori de program care să evalueze rezultatele ce vor fi obținute, în limitele de finanțare aprobate;
+37. program bugetar - un ansamblu coerent de măsuri proiectate pentru a realiza un obiectiv sau un set de obiective definite și pentru care sunt stabiliți indicatori de rezultat pentru politicile publice, indicatori de realizare imediată și indicatori de eficiență care să evalueze rezultatele ce vor fi obținute, în limitele de finanțare aprobate;
 
 37^1. redistribuire de credite - operațiunea de realocare de credite de angajament și credite bugetare între ordonatorii principali de credite ai bugetului asigurărilor sociale de stat, precum și între proiecte și programe cu finanțare din fonduri externe între ordonatorii principali de credite ai bugetului de stat/bugetului asigurărilor sociale de stat/bugetelor fondurilor speciale, în condițiile prezentei legi;
 
-38. sistem bugetar - sistem unitar de bugete care cuprinde bugetele prevăzute la art. 1 alin. (2) și bugetele locale;
+37^2. prevederi bugetare aprobate - credite de angajament și credite bugetare aprobate;
 
-39. conducătorul compartimentului financiar-contabil - persoana care ocupă funcția de conducere a compartimentului financiar-contabil, precum și altă persoană împuternicită să îndeplinească această funcție, cu studii economice superioare și care răspunde, împreună cu personalul din subordine, de înregistrarea în contabilitate a operațiunilor patrimoniale de natura activelor, datoriilor, capitalurilor proprii, a veniturilor și cheltuielilor în baze contabile de numerar și de angajamente, de plata cheltuielilor, de întocmirea situațiilor financiare și de elaborarea și fundamentarea proiectului bugetului instituției, după caz. În situația în care instituția publică nu are în structura sa un compartiment financiar-contabil, contabilitatea este condusă potrivit prevederilor art. 10 alin. (5) din Legea contabilității nr. 82/1991, republicată, cu modificările și completările ulterioare;
+38. sistem bugetar - sistem unitar de bugete care cuprinde bugetele prevăzute la art. 1 alin. (2) și bugetele prevăzute de Legea nr. 273/2006 privind finanțele publice locale, cu modificările și completările ulterioare;
+
+39. Abrogat.
 
 40. taxa - suma plătită de o persoana fizica sau juridică, de regula, pentru serviciile prestate acesteia de către un agent economic, o instituție publică sau un serviciu public;
 
@@ -122,7 +138,7 @@ b) deficitul bugetar exprimă resursele financiare generate de alte sectoare ins
 
 41. vărsământ - modalitate de stingere a obligației legale, prin virarea unei sume de bani, efectuată de un agent economic sau de o instituție publică ori financiară;
 
-42. venituri bugetare - resursele bănești care se cuvin bugetelor prevăzute la art. 1 alin. (2), în baza unor prevederi legale, formate din impozite, taxe, contribuții și alte vărsăminte;
+42. venituri bugetare - resursele bănești care se cuvin bugetelor prevăzute la art. 1 alin. (2), în baza unor prevederi legale, formate din impozite, taxe, tarife, contribuții și alte vărsăminte, grupate pe capitole, subcapitole, precum și paragrafe, după caz;
 
 43. virare de credite - operațiune prin care se diminuează creditul de angajament și/sau creditul bugetar de la o subdiviziune a clasificației bugetare și/sau program/proiecte și programe cu finanțare din fonduri externe, care prezintă disponibilități, și se majorează corespunzător o altă subdiviziune și/sau program/proiecte și programe cu finanțare din fonduri externe la care fondurile sunt insuficiente, cu respectarea dispozițiilor legale de efectuare a operațiunilor respective, în cadrul bugetului aceluiași ordonator principal de credite.
 

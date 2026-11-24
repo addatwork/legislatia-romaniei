@@ -8,11 +8,13 @@ cale: ["Capitolul III", "Secțiunea a 4-a"]
 
 (1) Execuția bugetară se încheie la data de 31 decembrie a fiecărui an.
 
-(2) Orice venit neîncasat și orice cheltuiala angajată, lichidată și ordonanțată, în cadrul prevederilor bugetare, și neplătită până la data de 31 decembrie se vor încasa sau se vor plăti, după caz, în contul bugetului pe anul următor.
+(2) Orice venit bugetar încasat în cursul unui an bugetar reprezintă venit al exercițiului bugetar respectiv.
+
+(2^1) Orice cheltuială angajată, lichidată și ordonanțată și neplătită până la data de 31 decembrie se ordonanțează și se plătește în limita creditelor bugetare aprobate în anul următor.
 
 (3) Creditele de angajament pentru care nu au fost încheiate angajamente legale și creditele bugetare neutilizate la sfârșitul anului bugetar sunt anulate de drept.
 
-(4) Disponibilitățile din fondurile externe nerambursabile și cele din fondurile publice destinate cofinanțării contribuției financiare a Comunității Europene, rămase la finele exercițiului bugetar în conturile structurilor de implementare, se reportează în anul următor.
+(4) Abrogat.
 
 (5) Fondurile prevăzute la alin. (4) se utilizează în condițiile prevederilor prezentei legi și potrivit acordurilor încheiate cu partenerii externi.
 

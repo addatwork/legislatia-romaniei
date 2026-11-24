@@ -8,14 +8,8 @@ cale: ["Capitolul III", "Secțiunea 1"]
 
 (1) Veniturile și cheltuielile se grupează în buget pe baza clasificației bugetare.
 
-(2) Veniturile sunt structurate pe capitole și subcapitole, iar cheltuielile pe părți, capitole, subcapitole, titluri, articole, precum și alineate, după caz.
+(2) Veniturile sunt structurate pe capitole, subcapitole, precum și paragrafe, după caz, iar cheltuielile pe capitole, subcapitole, paragrafe, titluri, articole, precum și alineate, după caz.
 
-(3) Cheltuielile prevăzute în capitole și articole au destinație precisă și limitată.
+(3) Cheltuielile bugetare au destinație precisă și limitată.
 
-(4) Numărul maxim de posturi finanțat și fondul aferent salariilor de bază se aprobă distinct, prin anexă la bugetul fiecărui ordonator principal de credite. Numărul maxim de posturi aprobat prin legea bugetară anuală nu poate fi depășit.
-
-(5) Cheltuielile de capital se cuprind la fiecare capitol bugetar, în conformitate cu creditele de angajament și duratele de realizare a investițiilor.
-
-(6) Abrogat.
-
-(7) Fondurile externe nerambursabile se cuprind în anexe la bugetele ordonatorilor principali de credite și se aproba o data cu acestea.
+(4) Numărul maxim de posturi care se finanțează din fonduri publice, pentru instituțiile și autoritățile publice, indiferent de modul de finanțare și de subordonare, se stabilește de către ordonatorii de credite, astfel încât să fie asigurată plata integrală a drepturilor salariale acordate potrivit legii, cu încadrarea în cheltuielile de personal aprobate prin buget. În termen de 45 de zile calendaristice de la data intrării în vigoare a legilor bugetare anuale, ordonatorii principali de credite transmit Ministerului Finanțelor, prin intermediul sistemului informatic de programare, monitorizare a programelor bugetare și a programului de investiții publice, denumit în continuare Sistemul Informatic eBuget_NG, detalierea în structură, pe funcții, a numărului maxim de posturi finanțat în condițiile legii și salariul mediu de bază pe funcții.

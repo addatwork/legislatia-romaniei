@@ -10,7 +10,7 @@ cale: ["Capitolul II", "Secțiunea a 2-a"]
 
 (2) Ordonatorii de credite răspund, potrivit legii, de:
 
-a) angajarea, lichidarea și ordonanțarea cheltuielilor în limita creditelor de angajament și creditelor bugetare repartizate și aprobate potrivit prevederilor art. 21;
+a) angajarea, lichidarea și ordonanțarea cheltuielilor în limita creditelor de angajament și creditelor bugetare aprobate și disponibile în bugetele acestora;
 
 b) realizarea veniturilor;
 
@@ -20,7 +20,7 @@ d) integritatea bunurilor încredințate instituției pe care o conduc;
 
 e) organizarea și ținerea la zi a contabilității și prezentarea la termen a situațiilor financiare asupra situației patrimoniului aflat în administrare și execuției bugetare;
 
-f) organizarea sistemului de monitorizare a programului de achiziții publice și a programului de lucrări de investiții publice;
+f) organizarea sistemului de monitorizare a programului de achiziții publice și a programului de investiții publice;
 
 g) organizarea evidenței programelor, inclusiv a indicatorilor aferenți acestora;
 
