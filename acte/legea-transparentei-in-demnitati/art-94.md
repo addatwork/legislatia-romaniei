@@ -32,9 +32,9 @@ d) exercită raporturi de serviciu cu timp parțial în cadrul autorităților a
 
 (2^2) Nu se află în situație de incompatibilitate, în sensul prevederilor alin. (2), funcționarul public care este desemnat prin act administrativ pentru a face parte din echipa de proiect finanțat din fonduri comunitare nerambursabile postaderare, precum și din împrumuturi externe contractate sau garantate de stat rambursabile sau nerambursabile, cu excepția funcționarilor publici care exercită atribuții ca auditor sau atribuții de control asupra activității derulate în cadrul acesteia și a funcționarilor publici care fac parte din echipa de proiect, dar pentru care activitatea desfășurată în cadrul respectivei echipe generează o situație de conflict de interese cu funcția publică pe care o ocupă.
 
-(2^3) Nu se află în situație de incompatibilitate, în sensul prevederilor alin. (2), funcționarul public al cărui raport de serviciu este suspendat în condițiile prevăzute la art. 514 alin. (1) lit. k) din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
+(2^3) Nu se află în situație de incompatibilitate, în sensul prevederilor alin. (2), funcționarul public al cărui raport de serviciu este suspendat în condițiile prevăzute la art. 514 alin. (1) lit. j) și k) din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
 
-(2^4) Prevederile alin. (2) lit. a) și c)-e) se aplică și în situația în care raportul de serviciu al funcționarului public este suspendat conform legii.
+(2^4) Prevederile alin. (2) lit. a), c) și d) se aplică și în situația în care raportul de serviciu al funcționarului public este suspendat conform legii.
 
 (3) Abrogat.
 

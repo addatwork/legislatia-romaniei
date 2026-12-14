@@ -24,9 +24,9 @@ g) calitatea de deputat sau senator;
 
 h) funcția de ministru, secretar de stat, subsecretar de stat și funcțiile asimilate acestora.
 
-i) calitatea de consilier personal al primarului, în cazul consilierului local, respectiv calitatea de consilier personal al președintelui sau vicepreședintelui consiliului județean, în cazul consilierului județean;
+i) calitatea de consilier personal al primarului sau al viceprimarului unității administrativ-teritoriale în care își exercită mandatul, în cazul consilierului local, respectiv calitatea de consilier personal al președintelui sau al vicepreședintelui consiliului județean în care își exercită mandatul, în cazul consilierului județean;
 
-j) funcția de administrator public al unității administrativ-teritoriale;
+j) funcția de administrator public al unității administrativ-teritoriale în care își exercită mandatul, în cazul consilierului local, respectiv funcția de administrator public al județului în care își exercită mandatul, în cazul consilierului județean;
 
 k) calitatea de angajat cu contract individual de muncă în cadrul agenției pentru dezvoltare regională al cărei membru este unitatea administrativ-teritorială în care alesul local își exercită mandatul.
 
