@@ -30,4 +30,4 @@ cale: ["Titlul I", "Capitolul V", "Secțiunea a 5-a"]
 
 (12) Elevii identificați ca fiind în categoria cu risc de abandon școlar participă cu prioritate la activitățile programului „Școala după școală“, ale programului național „Învățare remedială“, la activitățile de consiliere psihopedagogică și beneficiază de gratuitate la taberele organizate în centrele de agrement aflate în domeniul statului.
 
-> Aplicarea alin. (4) este amânată până la 1 ianuarie 2027: Legea nr. 141/2025 (Monitorul Oficial nr. 699 din 25 iulie 2025).
+> Aplicarea alin. (4) este amânată până la 1 ianuarie 2028: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).

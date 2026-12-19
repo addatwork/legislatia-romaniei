@@ -24,4 +24,4 @@ b) asistență socială completă, constând în asigurarea alocației zilnice d
 
 (7) Unitățile de învățământ preuniversitar care școlarizează beneficiari primari cu CES pot beneficia și de sprijinul instituțiilor de protecție socială, al altor organisme private autorizate, al persoanelor fizice sau juridice din țară și din străinătate, pentru stimulare, compensare și recuperare.
 
-> Aplicarea alin. (5) lit. a) este suspendată până la începutul anului școlar 2027-2028: Legea nr. 141/2025 (Monitorul Oficial nr. 699 din 25 iulie 2025).
+> Aplicarea alin. (5) lit. a) este suspendată până la începutul anului școlar 2028-2029: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).

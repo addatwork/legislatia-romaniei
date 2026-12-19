@@ -18,4 +18,4 @@ cale: ["Titlul I", "Capitolul V", "Secțiunea a 4-a"]
 
 (6) Activitățile derulate în cadrul programelor de tip „Școala după școală“ pot fi realizate inclusiv în regim de plata cu ora de personal didactic de predare și, în regim de voluntariat, de către persoane cu pregătire în domeniul pedagogic, în situația în care unitatea de învățământ desfășoară programul în parteneriat cu o organizație neguvernamentală sau cu un cult religios recunoscut în România.
 
-> Aplicarea alin. (4) este suspendată până la începutul anului școlar 2027-2028: Legea nr. 141/2025 (Monitorul Oficial nr. 699 din 25 iulie 2025).
+> Aplicarea alin. (4) este suspendată până la începutul anului școlar 2028-2029: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).

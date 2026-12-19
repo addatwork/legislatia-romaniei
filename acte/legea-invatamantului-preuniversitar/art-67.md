@@ -62,4 +62,6 @@ b) să exploateze drepturi de proprietate intelectuală.
 
 (12) Personalul unităților de învățământ este obligat să păstreze confidențialitatea informațiilor privind situația economică, socială, familială, legală și de sănătate a preșcolarilor/elevilor, cu excepția contextelor în care acestea sunt necesare personalului sau autorităților abilitate pentru luarea de decizii și intervenții în beneficiul superior al copilului.
 
-> Aplicarea alin. (4) și (6)-(8) este amânată până la începutul anului școlar 2027-2028: Legea nr. 141/2025 (Monitorul Oficial nr. 699 din 25 iulie 2025).
+> Aplicarea alin. (8) este amânată până la începutul anului școlar 2028-2029: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).
+
+> Aplicarea alin. (4), (6) și (7) este amânată până la începutul anului școlar 2027-2028: Legea nr. 141/2025 (Monitorul Oficial nr. 699 din 25 iulie 2025).
