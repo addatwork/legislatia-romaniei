@@ -9,3 +9,5 @@ cale: ["Capitolul II", "Secțiunea 1"]
 (1) Salariile de bază, soldele de funcție/salariile de funcție, soldele de grad/salariile gradului profesional deținut, gradațiile, soldele de comandă/salariile de comandă, indemnizațiile de încadrare și indemnizațiile lunare se stabilesc potrivit prevederilor prezentei legi și anexelor nr. I-IX, astfel încât, împreună cu celelalte elemente ale sistemului de salarizare, să se încadreze în fondurile aprobate de la bugetul de stat, bugetul asigurărilor sociale de stat, bugetele locale și bugetele fondurilor speciale pentru cheltuielile de personal, în vederea realizării obiectivelor, programelor și proiectelor stabilite.
 
 (2) Începând cu anul 2023, salariile de bază, soldele de funcție/salariile de funcție și indemnizațiile de încadrare se stabilesc prin înmulțirea coeficienților prevăzuți în anexele nr. I-VIII cu salariul de bază minim brut pe țară garantat în plată în vigoare.
+
+> În anul 2027, salariile de bază se mențin la nivelul din decembrie 2026: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).

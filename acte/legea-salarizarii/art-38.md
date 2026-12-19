@@ -74,4 +74,4 @@ c) începând cu 1 septembrie 2021 de salariile de bază prevăzute de lege pent
 
 (10) Raportul de muncă al personalului contractual plătit din fonduri publice în conformitate cu prezenta lege, care îndeplinește condițiile de pensionare și pentru care a fost emisă decizia de pensionare, încetează de drept, în condițiile art. 56 alin. (1) lit. c) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, chiar dacă salariatul a solicitat suspendarea plății pensiei.
 
-> Aplicarea alin. (10) este suspendată până la 31 decembrie 2026: Ordonanța de urgență a Guvernului nr. 84/2025 (Monitorul Oficial nr. 1.182 din 19 decembrie 2025).
+> Aplicarea alin. (10) este suspendată până la 31 decembrie 2027: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).

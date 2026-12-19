@@ -17,3 +17,5 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 (5) La locurile de muncă la care durata normală a timpului de lucru a fost redusă, potrivit legii, sub 8 ore pe zi, depășirea programului de lucru astfel aprobat se poate face numai temporar, fiind obligatorie compensarea cu timp liber corespunzător.
 
 (6) Prevederile prezentului articol nu se aplică persoanelor salarizate prin plata cu ora, prin cumul de funcții în cadrul aceleiași instituții sau autorități publice ori persoanelor angajate cu timp parțial.
+
+> În anul 2027, munca suplimentară se compensează, de regulă, numai cu timp liber: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).

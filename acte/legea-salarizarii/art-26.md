@@ -19,3 +19,5 @@ cale: ["Capitolul II", "Secțiunea a 3-a"]
 (6) Indemnizația de vacanță prevăzută la alin. (4) și (5) se acordă cu încadrarea în prevederile art. 25 alin. (1).
 
 (7) Indemnizația de vacanță nu se acordă persoanelor care ocupă funcții de demnitate publică, alese și numite.
+
+> Alin. (4)-(6) se aplică din 1 ianuarie 2028: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).
