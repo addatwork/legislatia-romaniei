@@ -10,4 +10,4 @@ cale: ["Capitolul VII"]
 
 (2) Refuzul nejustificat al deținătorului terenului de a-și da acordul prevăzut la alin. (1) va putea fi soluționat de instanța de judecata, hotărârea acesteia înlocuind consimțământul celui în cauză.
 
-> Modificările aduse acestui articol de Legea nr. 254/2022 se aplică până la 31 decembrie 2026: Legea nr. 254/2022 (Monitorul Oficial nr. 736 din 21 iulie 2022).
+> Modificările aduse acestui articol de Legea nr. 254/2022 se aplică până la 31 decembrie 2028: Legea nr. 235/2026 (Monitorul Oficial nr. 1.050 din 23 decembrie 2026).

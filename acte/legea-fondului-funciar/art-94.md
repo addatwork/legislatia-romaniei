@@ -16,4 +16,4 @@ b^1) prin decizie a directorului direcției pentru agricultură județene, pentr
 
 c) prin hotărâre a Guvernului, pentru terenurile agricole a căror suprafață depășește 100 ha, inițiată de Ministerul Agriculturii și Dezvoltării Rurale.
 
-> Modificările aduse acestui articol de Legea nr. 254/2022 se aplică până la 31 decembrie 2026: Legea nr. 254/2022 (Monitorul Oficial nr. 736 din 21 iulie 2022).
+> Modificările aduse acestui articol de Legea nr. 254/2022 se aplică până la 31 decembrie 2028: Legea nr. 235/2026 (Monitorul Oficial nr. 1.050 din 23 decembrie 2026).
