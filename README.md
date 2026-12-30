@@ -21,3 +21,8 @@ Forma din 1991 păstrează ortografia de atunci (`sînt`, `pînă`).
 
 Articolele au fost renumerotate la republicarea din 2003: `art-41.md` din 1991 nu este același
 articol cu `art-41.md` din 2003.
+
+## Licență
+
+Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
+Structura, metadatele și istoricul din acest repo sunt sub licența [CC BY 4.0](LICENSE).
