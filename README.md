@@ -42,6 +42,19 @@ articol cu `art-41.md` din 2003.
 - Deciziile Curții Constituționale care au suspendat sau au lipsit de efecte o prevedere apar ca
   forme separate, cu o notă (`> ...`) la articolul respectiv.
 
+## Codul civil
+
+15 forme, de la intrarea în vigoare (Legea nr. 287/2009, republicată, 1 octombrie 2011) până la cea din
+3 mai 2026.
+
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0). Au fost scoase
+  notele editoriale, iar împărțirea în paragrafe (§) vine din textul oficial republicat.
+- Forma republicată și fiecare paragraf modificat au fost comparate cu textele din API-ul oficial.
+- Art. 164 alin. (1), declarat neconstituțional, și-a păstrat textul, cu o notă, până la înlocuirea lui
+  din 18 august 2022 (portalul scrie doar „Încetare aplicabilitate”).
+- Legea de punere în aplicare (nr. 71/2011) și deciziile Înaltei Curți de Casație și Justiție nu sunt
+  incluse, nici mențiunea despre transpunerea directivelor adăugată la final de Legea nr. 122/2024.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
