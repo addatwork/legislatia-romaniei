@@ -55,6 +55,19 @@ articol cu `art-41.md` din 2003.
 - Legea de punere în aplicare (nr. 71/2011) și deciziile Înaltei Curți de Casație și Justiție nu sunt
   incluse, nici mențiunea despre transpunerea directivelor adăugată la final de Legea nr. 122/2024.
 
+## Codul penal
+
+66 de forme, de la intrarea în vigoare (Legea nr. 286/2009, 1 februarie 2014) până la cea din
+26 decembrie 2026.
+
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
+- Textul publicat în 2009, fiecare paragraf modificat și deciziile Curții Constituționale au fost comparate
+  cu textele din API-ul oficial.
+- Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege (portalul
+  le-a șters din art. 301 și 336). Notele despre deciziile nr. 518/2017 (art. 298), 603/2015 (art. 308) și
+  651/2018 (art. 4) lipsesc din sursă și au fost adăugate după textul oficial al deciziilor.
+- Deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
