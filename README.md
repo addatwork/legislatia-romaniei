@@ -5,7 +5,7 @@ commit datat cu ziua intrării în vigoare, deci `git log` și `git diff` arată
 
 Textele de aici sunt documente de lucru. Autentic este doar textul din Monitorul Oficial.
 
-- `acte/<act>/art-<n>.md`: articolele, în forma în vigoare
+- `acte/<act>/art-<n>.md`: articolele, în forma în vigoare; anexele, unde există, sunt în `anexa-….md`
 - `acte/<act>/act.json`: data intrării în vigoare, actul modificator (o listă, când sunt mai multe
   în aceeași zi), sursa și cuprinsul
 
@@ -67,6 +67,20 @@ articol cu `art-41.md` din 2003.
   le-a șters din art. 301 și 336). Notele despre deciziile nr. 518/2017 (art. 298), 603/2015 (art. 308) și
   651/2018 (art. 4) lipsesc din sursă și au fost adăugate după textul oficial al deciziilor.
 - Deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
+## Codul fiscal
+
+97 de forme, de la cea din 1 ianuarie 2021 până la cea din 27 decembrie 2026 (Legea nr. 227/2015).
+
+- **Istoricul începe la 1 ianuarie 2021.** Codul este în vigoare din 1 ianuarie 2016, dar sursa folosită nu
+  are formele din 2017-2020, așa că ele lipsesc deocamdată.
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
+  Titlurile articolelor și structura vin din textul oficial din 2015 și din actele modificatoare.
+- Paragrafele și tabelele modificate au fost comparate cu actele modificatoare din API-ul oficial.
+- Corectate față de sursă: art. 316 alin. (6^1) și (6^2) apar din 1 aprilie 2021 (sursa: iulie 2021), iar din
+  art. 25, 334 și 359 au fost scoase texte repetate sau care țin de normele metodologice.
+- Deciziile Curții Constituționale nr. 650/2022 și 724/2024 apar ca forme separate, cu o notă la articolele atinse.
+- Normele metodologice și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
 ## Licență
 
