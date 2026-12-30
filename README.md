@@ -82,6 +82,23 @@ articol cu `art-41.md` din 2003.
 - Deciziile Curții Constituționale nr. 650/2022 și 724/2024 apar ca forme separate, cu o notă la articolele atinse.
 - Normele metodologice și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Codul de procedură civilă
+
+38 de forme, de la intrarea în vigoare (Legea nr. 134/2010, republicată, 15 februarie 2013) până la cea din
+14 decembrie 2025. Articolele au fost renumerotate la republicarea din 10 aprilie 2015.
+
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
+  Împărțirea în paragrafe (§) vine din textul oficial republicat.
+- Cele două forme republicate (2012 și 2015) și fiecare paragraf modificat au fost comparate cu textele din
+  API-ul oficial.
+- Din sursă lipseau articole în șase forme: 18 în cele din 31 august și 19 octombrie 2014, 15 în cele din
+  18 august și 11 decembrie 2022 și 304 în cele din 9 martie 2023 și 8 octombrie 2024. Au fost completate din
+  formele vecine.
+- Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege. Decizia
+  nr. 479/2024 nu apare: privește art. 493, abrogat din 21 decembrie 2018.
+- Legea de punere în aplicare (nr. 76/2012), prorogările din Legea nr. 2/2013 și deciziile Înaltei Curți de
+  Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
