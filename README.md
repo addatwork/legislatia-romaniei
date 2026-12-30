@@ -70,15 +70,20 @@ articol cu `art-41.md` din 2003.
 
 ## Codul fiscal
 
-97 de forme, de la cea din 1 ianuarie 2021 până la cea din 27 decembrie 2026 (Legea nr. 227/2015).
+160 de forme, de la intrarea în vigoare (Legea nr. 227/2015, 1 ianuarie 2016) până la cea din 27 decembrie 2026.
 
-- **Istoricul începe la 1 ianuarie 2021.** Codul este în vigoare din 1 ianuarie 2016, dar sursa folosită nu
-  are formele din 2017-2020, așa că ele lipsesc deocamdată.
-- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
+- Formele din 2016-2020 (63) au fost construite din textele din API-ul oficial: codul publicat în 2015, apoi
+  modificările din fiecare act, în ordinea intrării lor în vigoare. Rezultatul a fost comparat cu formele consolidate
+  din 2016 și din 1 ianuarie 2021, iar datele modificărilor cu notele editoriale ale portalului.
+- Anexele titlului II din 2016-2020 sunt cele din forma de la 1 ianuarie 2021: niciun act nu le-a modificat, iar din
+  textul oficial din 2015 lipsesc denumirile în bulgară și greacă.
+- Rectificarea Legii nr. 239/2020 (18 noiembrie 2020) este aplicată de la început: art. 76 alin. (4) lit. x).
+- Formele de după 1 ianuarie 2021 vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
   Titlurile articolelor și structura vin din textul oficial din 2015 și din actele modificatoare.
 - Paragrafele și tabelele modificate au fost comparate cu actele modificatoare din API-ul oficial.
 - Corectate față de sursă: art. 316 alin. (6^1) și (6^2) apar din 1 aprilie 2021 (sursa: iulie 2021), iar din
-  art. 25, 334 și 359 au fost scoase texte repetate sau care țin de normele metodologice.
+  art. 25, 334 și 359 și din anexa nr. 2 la titlul VIII au fost scoase texte repetate sau care țin de normele
+  metodologice. Au mai fost corectate art. 150 (titlul), 168 alin. (9^3), 474 alin. (1), 495^2 și anexa nr. 1 la titlul VIII.
 - Deciziile Curții Constituționale nr. 650/2022 și 724/2024 apar ca forme separate, cu o notă la articolele atinse.
 - Normele metodologice și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
