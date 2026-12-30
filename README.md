@@ -99,6 +99,22 @@ articol cu `art-41.md` din 2003.
 - Legea de punere în aplicare (nr. 76/2012), prorogările din Legea nr. 2/2013 și deciziile Înaltei Curți de
   Casație și Justiție nu sunt incluse.
 
+## Codul de procedură penală
+
+141 de forme, de la intrarea în vigoare (Legea nr. 135/2010, 1 februarie 2014) până la cea din 13 iunie 2026.
+
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
+  Structura vine din textul publicat în 2010 și din actele modificatoare.
+- Textul publicat în 2010, fiecare paragraf modificat și deciziile Curții Constituționale au fost comparate cu
+  textele din API-ul oficial.
+- Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege (portalul a șters
+  o parte dintre ele). Decizia nr. 496/2015 (art. 335) lipsește din sursă și a fost adăugată după textul oficial.
+- Nu apar deciziile care privesc un text deja modificat la publicarea lor: nr. 712/2014, 51/2016, 501/2016, 704/2016,
+  18/2017 și 233/2021.
+- Corectate față de portal: art. 518 este separat de art. 517 în toate formele, iar titlul art. 345 este cel din
+  Legea nr. 75/2016.
+- Legea de punere în aplicare (nr. 255/2013) și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
