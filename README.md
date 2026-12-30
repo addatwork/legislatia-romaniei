@@ -139,6 +139,20 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
 - Anexa nr. 2 (indicatoare, marcaje și semnale), mențiunea despre transpunerea directivelor, regulamentul de aplicare
   (Hotărârea Guvernului nr. 1.391/2006) și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Legea societăților
+
+37 de forme, de la cea republicată la 17 noiembrie 2004 până la cea din 18 decembrie 2025 (Legea nr. 31/1990).
+
+- **Istoricul începe la 17 noiembrie 2004**, când legea a fost republicată cu articolele renumerotate. Formele din
+  1990-2004 lipsesc: sursa are doar o parte dintre ele.
+- Forma din 2004 este textul oficial republicat. Celelalte vin tot din surse-oficiale-ro-data (Forever Works,
+  CC BY 4.0), fără notele editoriale. Structura vine din textul republicat și din actele modificatoare.
+- Forma republicată și fiecare paragraf modificat au fost comparate cu textele din API-ul oficial.
+- Corectate față de sursă: trimiterile din art. 66^1, 251^14 și 251^18 (2015-2018), care pierduseră indicele, iar
+  art. 196^1 alin. (4) apare ca abrogat din 17 aprilie 2009 (sursa: „Eliminat”).
+- Decizia Curții Constituționale nr. 382/2018 apare ca formă separată, cu o notă la art. 114.
+- Deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
