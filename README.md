@@ -115,6 +115,25 @@ articol cu `art-41.md` din 2003.
   Legea nr. 75/2016.
 - Legea de punere în aplicare (nr. 255/2013) și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Codul rutier
+
+91 de forme, de la cea din 1 decembrie 2006 până la cea din 20 decembrie 2026 (Ordonanța de urgență a Guvernului
+nr. 195/2002 privind circulația pe drumurile publice, republicată).
+
+- **Istoricul începe la 1 decembrie 2006**, când a intrat în vigoare forma republicată. Formele din 2003-2006 lipsesc.
+- Nu vine din surse-oficiale-ro-data, care nu are acest act. Fiecare formă a fost construită din textele din API-ul
+  oficial: forma republicată în 2006, apoi modificările din fiecare act, în ordinea intrării lor în vigoare.
+- Rezultatul a fost comparat cu două forme consolidate publicate de primăriile din Lupeni (1 septembrie 2017) și
+  Apahida (14 martie 2024). Formele de după martie 2024 au fost verificate numai cu actele modificatoare.
+- Expresiile înlocuite de Ordonanța Guvernului nr. 21/2014 („tractor agricol sau forestier”, „substanțe psihoactive”)
+  apar în toate locurile vizate de ea, la forma gramaticală potrivită.
+- Modificarea art. 106^2 alin. (1) prin OUG nr. 7/2026 apare din 1 iulie 2026. Ordonanța spune „data de 1 a lunii
+  calendaristice calculate la 5 luni de la data publicării” (25 februarie 2026), ceea ce se poate citi și ca 1 august.
+- Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege.
+- Diacriticele lipsă din textul oficial din 2006 au fost completate.
+- Anexa nr. 2 (indicatoare, marcaje și semnale), mențiunea despre transpunerea directivelor, regulamentul de aplicare
+  (Hotărârea Guvernului nr. 1.391/2006) și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
