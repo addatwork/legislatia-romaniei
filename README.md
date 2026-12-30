@@ -6,7 +6,11 @@ commit datat cu ziua intrării în vigoare, deci `git log` și `git diff` arată
 Textele de aici sunt documente de lucru. Autentic este doar textul din Monitorul Oficial.
 
 - `acte/<act>/art-<n>.md`: articolele, în forma în vigoare
-- `acte/<act>/act.json`: data intrării în vigoare, actul modificator, sursa și cuprinsul
+- `acte/<act>/act.json`: data intrării în vigoare, actul modificator (o listă, când sunt mai multe
+  în aceeași zi), sursa și cuprinsul
+
+`git log -- acte/cod-muncii` arată istoricul unei legi, iar `git log -p -- acte/cod-muncii/art-56.md`
+pe cel al unui articol.
 
 ## Constituția
 
@@ -21,6 +25,22 @@ Forma din 1991 păstrează ortografia de atunci (`sînt`, `pînă`).
 
 Articolele au fost renumerotate la republicarea din 2003: `art-41.md` din 1991 nu este același
 articol cu `art-41.md` din 2003.
+
+## Codul muncii
+
+71 de forme, de la cea inițială (Legea nr. 53/2003, în vigoare din 1 martie 2003) până la cea din
+27 aprilie 2026. Articolele au fost renumerotate la republicarea din 18 mai 2011.
+
+- Formele consolidate vin din [surse-oficiale-ro-data](https://github.com/foreverworks/surse-oficiale-ro-data)
+  (Forever Works, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), care le preia de pe
+  Portalul Legislativ. Au fost modificate: notele editoriale au fost scoase, iar diacriticele lipsă
+  din formele de dinainte de 2011 au fost completate automat, deci acolo pot rămâne greșeli de scriere.
+- Forma inițială, cea republicată și fiecare paragraf modificat au fost comparate cu textele din
+  API-ul oficial al Portalului Legislativ.
+- Corectate față de portal: art. 52 alin. (1) lit. c^1) apare din 1 februarie 2014 (portalul o pusese
+  întâi la art. 51), iar art. 264 alin. (4) este abrogat din 7 august 2017 (portalul: iulie 2018).
+- Deciziile Curții Constituționale care au suspendat sau au lipsit de efecte o prevedere apar ca
+  forme separate, cu o notă (`> ...`) la articolul respectiv.
 
 ## Licență
 
