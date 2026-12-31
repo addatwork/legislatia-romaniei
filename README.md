@@ -250,6 +250,47 @@ ultimei modificări.
 - Derogările din alte acte (de exemplu cele de la e-Factura din Ordonanța Guvernului nr. 6/2026) și deciziile Înaltei Curți de Casație
   și Justiție nu sunt incluse.
 
+### Din romania-law
+
+Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
+
+| Act | Forma din | Ultima modificare | Anexe lipsă |
+|---|---|---|---|
+| Regimul contravențiilor (OG nr. 2/2001) | 27 martie 2026 | OUG nr. 7/2026 |  |
+| Legea contenciosului administrativ (Legea nr. 554/2004) | 10 iulie 2025 | Decizia Curții Constituționale nr. 208/2025 |  |
+| Statutul judecătorilor și procurorilor (Legea nr. 303/2022) | 19 decembrie 2026 | OUG nr. 58/2026 | 2 |
+| Legea organizării judiciare (Legea nr. 304/2022) | 31 decembrie 2025 | OUG nr. 93/2025 | 2 |
+| Legea Consiliului Superior al Magistraturii (Legea nr. 305/2022) | 31 octombrie 2023 | neidentificată | 1 |
+| Legea Curții Constituționale (Legea nr. 47/1992) | 8 decembrie 2023 | Legea nr. 361/2023 |  |
+| Legea tehnicii legislative (Legea nr. 24/2000) | 15 decembrie 2022 | Legea nr. 343/2022 |  |
+| Legea contabilității (Legea nr. 82/1991) | 4 februarie 2025 | OG nr. 10/2025 |  |
+| Legea achizițiilor publice (Legea nr. 98/2016) | 1 ianuarie 2026 | neidentificată | 2 |
+| Legea pensiilor (Legea nr. 360/2023) | 28 iulie 2025 | Legea nr. 141/2025 | 15 |
+| Legea securității și sănătății în muncă (Legea nr. 319/2006) | 25 iulie 2021 | Legea nr. 208/2021 |  |
+| Legea dialogului social (Legea nr. 367/2022) | 2 decembrie 2023 | Legea nr. 358/2023 | 4 |
+| Legea fondului funciar (Legea nr. 18/1991) | 26 decembrie 2026 | Legea nr. 235/2026 | 2 |
+| Legea cadastrului (Legea nr. 7/1996) | 13 martie 2026 | OUG nr. 17/2026 |  |
+| Legea drepturilor copilului (Legea nr. 272/2004) | 30 decembrie 2026 | OUG nr. 62/2026 |  |
+| Protecția consumatorilor (OG nr. 21/1992) | 11 noiembrie 2023 | Legea nr. 296/2023 |  |
+| Aplicarea GDPR (Legea nr. 190/2018) | 1 decembrie 2019 | Legea nr. 233/2019 | 1 |
+| Legea dreptului de autor (Legea nr. 8/1996) | 1 mai 2022 | Legea nr. 69/2022 |  |
+| Accesul la informații publice (Legea nr. 544/2001) | 17 iulie 2016 | Legea nr. 144/2016 |  |
+| Transparența decizională (Legea nr. 52/2003) | 2 martie 2022 | OUG nr. 16/2022 |  |
+| Legea evaziunii fiscale (Legea nr. 241/2005) | 16 mai 2024 | Legea nr. 126/2024 |  |
+| Legea spălării banilor (Legea nr. 129/2019) | 26 octombrie 2025 | Legea nr. 164/2025 |  |
+
+- Textele vin din [romania-law](https://github.com/lexifina/romania-law) (Lexifina, CC0), care le preia de pe Portalul Legislativ.
+  Împărțirea în titluri, capitole și secțiuni vine din textele oficiale.
+- Fiecare paragraf a fost căutat în textul inițial, în republicări și în actele modificatoare din API-ul oficial. Excepție fac
+  cele în care alte legi au înlocuit denumiri (de exemplu, „furnizor privat acreditat”), verificate separat, și câteva sume:
+  pragurile din 2026 de la art. 7 și 19 din Legea achizițiilor publice și cei 32 de lei de la art. 129 din Legea drepturilor
+  copilului, pentru care actul care le-a stabilit nu a fost găsit.
+- Modificările din 2026 care lipseau din sursă au fost aplicate după textele oficiale: Legea nr. 48/2026, Legea nr. 235/2026,
+  OUG nr. 58/2026 și OUG nr. 62/2026.
+- Modificările aduse de OUG nr. 58/2026 legilor nr. 304/2022 și 305/2022 se aplică abia după intrarea în vigoare a legii bugetului
+  de stat pe 2027 și nu sunt incluse.
+- Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege. Derogările din alte acte nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
