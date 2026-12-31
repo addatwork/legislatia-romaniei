@@ -153,6 +153,25 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
 - Decizia Curții Constituționale nr. 382/2018 apare ca formă separată, cu o notă la art. 114.
 - Deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Codul administrativ
+
+67 de forme, de la intrarea în vigoare (Ordonanța de urgență a Guvernului nr. 57/2019, 5 iulie 2019) până la cea din
+26 decembrie 2026.
+
+- **Nouă anexe au doar titlul**: nr. 1, 6, 6^1, 6^2, 8, 9, 10, 11 și 12. Conținutul lor lipsește și din sursă, și din
+  API-ul oficial, deci nici modificările lor nu apar. Anexele nr. 2, 3, 4, 5, 5^1, 7 și 13 sunt complete.
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale. Structura
+  vine din textul publicat în 2019 și din actele modificatoare.
+- Textul publicat în 2019 și fiecare paragraf modificat au fost comparate cu textele din API-ul oficial.
+- Articolele suspendate prin alte acte au o notă: art. 210 (indemnizația pentru limită de vârstă a aleșilor locali),
+  suspendat din 2020, și părți din art. 467, 467^1, 469 și 482, suspendate din 28 decembrie 2023.
+- Corectate față de sursă: art. 398 este abrogat din 1 aprilie 2025 (sursa: februarie 2026), iar abrogările din art. 63,
+  art. 390 și anexa nr. 5 prin Legea nr. 296/2023 apar din 1 noiembrie 2023 (sursa: 30 octombrie).
+- Unele articole se aplică de la o dată ulterioară, prevăzută la art. 597.
+- Deciziile Curții Constituționale nr. 240/2020 (art. 151) și 112/2021 (art. 517) apar ca forme separate, cu o notă.
+  Decizia nr. 206/2025 nu apare: privește art. 494 alin. (9), abrogat din 11 iunie 2021.
+- Derogările temporare din alte acte și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
