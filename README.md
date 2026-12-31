@@ -71,7 +71,7 @@ articol cu `art-41.md` din 2003.
 
 ## Codul fiscal
 
-160 de forme, de la intrarea în vigoare (Legea nr. 227/2015, 1 ianuarie 2016) până la cea din 27 decembrie 2026.
+161 de forme, de la intrarea în vigoare (Legea nr. 227/2015, 1 ianuarie 2016) până la cea din 1 ianuarie 2027.
 
 - Formele din 2016-2020 (63) au fost construite din textele din API-ul oficial: codul publicat în 2015, apoi
   modificările din fiecare act, în ordinea intrării lor în vigoare. Rezultatul a fost comparat cu formele consolidate
@@ -105,7 +105,7 @@ puncte în loc de articole, numerotate de la 1 în fiecare titlu, deci un fișie
 
 ## Codul de procedură fiscală
 
-74 de forme, de la intrarea în vigoare (Legea nr. 207/2015, 1 ianuarie 2016) până la cea din 19 decembrie 2026.
+75 de forme, de la intrarea în vigoare (Legea nr. 207/2015, 1 ianuarie 2016) până la cea din 1 ianuarie 2027.
 
 - Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
   Structura vine din textul publicat în 2015 și din actele modificatoare.
@@ -208,8 +208,8 @@ Regulamentul de aplicare a OUG nr. 195/2002, aprobat prin HG nr. 1.391/2006: 13 
 
 ## Codul administrativ
 
-67 de forme, de la intrarea în vigoare (Ordonanța de urgență a Guvernului nr. 57/2019, 5 iulie 2019) până la cea din
-26 decembrie 2026.
+68 de forme, de la intrarea în vigoare (Ordonanța de urgență a Guvernului nr. 57/2019, 5 iulie 2019) până la cea din
+1 ianuarie 2027.
 
 - **Nouă anexe au doar titlul**: nr. 1, 6, 6^1, 6^2, 8, 9, 10, 11 și 12. Conținutul lor lipsește și din sursă, și din
   API-ul oficial, deci nici modificările lor nu apar. Anexele nr. 2, 3, 4, 5, 5^1, 7 și 13 sunt complete.
@@ -279,7 +279,7 @@ publicată rectificarea lui. Înlocuiește, între altele, legile nr. 350/2001 �
 
 ## Alte legi, cu istoric
 
-57 de legi, cu 1.177 de forme. Formele cu data mai târzie decât ziua de azi nu sunt incluse.
+57 de legi, cu 1.180 de forme. Formele cu data mai târzie decât ziua de azi nu sunt incluse.
 
 ### Din surse-oficiale-ro-data
 
@@ -330,7 +330,7 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 | Legea spălării banilor (Legea nr. 129/2019) | 14 | 21 iulie 2019 | 26 octombrie 2025 |  |
 | Legea salarizării bugetarilor (Legea-cadru nr. 153/2017) | 63 | 1 iulie 2017 | 19 decembrie 2026 |  |
 | Drepturile consumatorilor în contracte (OUG nr. 34/2014) | 10 | 13 iunie 2014 | 27 septembrie 2026 |  |
-| Legea persoanelor cu handicap (Legea nr. 448/2006) | 66 | 1 ianuarie 2007 | 31 august 2026 |  |
+| Legea persoanelor cu handicap (Legea nr. 448/2006) | 67 | 1 ianuarie 2007 | 1 ianuarie 2027 |  |
 | Legea violenței domestice (Legea nr. 217/2003) | 26 | 27 august 2003 | 28 martie 2026 |  |
 | Punerea în aplicare a Codului civil (Legea nr. 71/2011) | 13 | 1 octombrie 2011 | 30 august 2025 |  |
 | Punerea în aplicare a Codului penal (Legea nr. 187/2012) | 3 | 1 februarie 2014 | 9 iulie 2023 |  |
@@ -355,8 +355,8 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 | Casele de marcat (OUG nr. 28/1999) | 32 | 31 martie 1999 | 2 februarie 2026 |  |
 | Legea finanțelor publice locale (Legea nr. 273/2006) | 44 | 1 ianuarie 2007 | 19 decembrie 2026 |  |
 | Legea sănătății (Legea nr. 95/2006) | 215 | 1 mai 2006 | 29 decembrie 2026 |  |
-| Legea pensiilor (Legea nr. 360/2023) | 3 | 1 septembrie 2024 | 28 iulie 2025 |  |
-| Legea finanțelor publice (Legea nr. 500/2002) | 25 | 1 ianuarie 2003 | 24 noiembrie 2026 |  |
+| Legea pensiilor (Legea nr. 360/2023) | 4 | 1 septembrie 2024 | 1 ianuarie 2027 |  |
+| Legea finanțelor publice (Legea nr. 500/2002) | 26 | 1 ianuarie 2003 | 1 ianuarie 2027 |  |
 
 - Textele vin din [romania-law](https://github.com/lexifina/romania-law) (Lexifina, CC0), care le preia de pe Portalul Legislativ. Forma
   inițială și republicările au fost comparate, cuvânt cu cuvânt, cu textele din API-ul oficial.
