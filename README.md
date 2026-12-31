@@ -227,6 +227,23 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
   2025-2027; valoarea standard a fondului de burse, art. 149 alin. (21) și (22), până la începutul anului universitar 2028-2029; cuantumul
   burselor din 2026, art. 107 alin. (3). Nici deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Codul urbanismului
+
+2 forme, de la intrarea în vigoare (Legea nr. 169/2026, 25 august 2026) până la cea din 14 octombrie 2026, când a fost
+publicată rectificarea lui. Înlocuiește, între altele, legile nr. 350/2001 și nr. 50/1991.
+
+- Ambele forme sunt construite din textele din API-ul oficial al Portalului Legislativ: codul publicat și rectificarea.
+  Articolele au fost comparate și cu cele din [romania-law](https://github.com/lexifina/romania-law).
+- **Lipsesc anexele nr. 6, 7 și 8**: sunt tabele care și-au pierdut forma în API-ul oficial. Lipsește deci și corectura din anexa
+  nr. 6. Anexele nr. 1-5 sunt incluse.
+
+## Codul silvic
+
+7 forme, de la intrarea în vigoare (Legea nr. 331/2024, 12 ianuarie 2025) până la cea din 10 decembrie 2026.
+
+- Toate formele sunt construite din textele din API-ul oficial al Portalului Legislativ: legea publicată și cele 6 acte modificatoare.
+- Anexa nr. 1 (termeni și expresii) este inclusă. **Lipsesc anexele nr. 2 și 3**, cu fișe de calcul și tabele.
+
 ## Acte cu forma actuală, fără istoric
 
 Aceste acte au doar forma de azi. Istoricul lor va fi adăugat mai târziu; până atunci, primul commit al fiecăruia are data
@@ -269,7 +286,7 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 | Legea securității și sănătății în muncă (Legea nr. 319/2006) | 25 iulie 2021 | Legea nr. 208/2021 |  |
 | Legea dialogului social (Legea nr. 367/2022) | 2 decembrie 2023 | Legea nr. 358/2023 | 4 |
 | Legea fondului funciar (Legea nr. 18/1991) | 26 decembrie 2026 | Legea nr. 235/2026 | 2 |
-| Legea cadastrului (Legea nr. 7/1996) | 13 martie 2026 | OUG nr. 17/2026 |  |
+| Legea cadastrului (Legea nr. 7/1996) | 13 iulie 2026 | Legea nr. 127/2026 |  |
 | Legea drepturilor copilului (Legea nr. 272/2004) | 30 decembrie 2026 | OUG nr. 62/2026 |  |
 | Protecția consumatorilor (OG nr. 21/1992) | 11 noiembrie 2023 | Legea nr. 296/2023 |  |
 | Aplicarea GDPR (Legea nr. 190/2018) | 1 decembrie 2019 | Legea nr. 233/2019 | 1 |
@@ -278,6 +295,34 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 | Transparența decizională (Legea nr. 52/2003) | 2 martie 2022 | OUG nr. 16/2022 |  |
 | Legea evaziunii fiscale (Legea nr. 241/2005) | 16 mai 2024 | Legea nr. 126/2024 |  |
 | Legea spălării banilor (Legea nr. 129/2019) | 26 octombrie 2025 | Legea nr. 164/2025 |  |
+| Legea sănătății (Legea nr. 95/2006) | 29 decembrie 2026 | OUG nr. 65/2026 |  |
+| Legea salarizării bugetarilor (Legea-cadru nr. 153/2017) | 19 decembrie 2026 | OUG nr. 54/2026 | 9 |
+| Drepturile consumatorilor în contracte (OUG nr. 34/2014) | 27 septembrie 2026 | OUG nr. 18/2026 | 1 |
+| Legea persoanelor cu handicap (Legea nr. 448/2006) | 31 august 2026 | Legea nr. 178/2026 |  |
+| Legea violenței domestice (Legea nr. 217/2003) | 28 martie 2026 | Legea nr. 36/2026 | 1 |
+| Punerea în aplicare a Codului civil (Legea nr. 71/2011) | 30 august 2025 | Decizia CCR nr. 200/2025 |  |
+| Punerea în aplicare a Codului penal (Legea nr. 187/2012) | 9 iulie 2023 | Legea nr. 200/2023 | 1 |
+| Punerea în aplicare a Codului de procedură civilă (Legea nr. 76/2012) | 19 octombrie 2014 | Legea nr. 138/2014 |  |
+| Punerea în aplicare a Codului de procedură penală (Legea nr. 255/2013) | 28 iunie 2014 | Legea nr. 85/2014 |  |
+| Legea IMM-urilor (Legea nr. 346/2004) | 12 decembrie 2025 | OUG nr. 75/2025 |  |
+| Legea privind faptele de corupție (Legea nr. 78/2000) | 23 iulie 2022 | Legea nr. 234/2022 |  |
+| Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004) | 19 octombrie 2025 | Legea nr. 156/2025 | 14 |
+| Legea executării pedepselor (Legea nr. 254/2013) | 24 martie 2024 | Legea nr. 59/2024 |  |
+| Executarea pedepselor neprivative de libertate (Legea nr. 253/2013) | 21 mai 2021 | Legea nr. 146/2021 |  |
+| Protecția mediului (OUG nr. 195/2005) | 7 aprilie 2022 | OUG nr. 38/2022 |  |
+| Indemnizația de creștere a copilului (OUG nr. 111/2010) | 19 septembrie 2023 | OUG nr. 164/2022 |  |
+| Creditele pentru consumatori (OUG nr. 50/2010) | 17 martie 2024 | OUG nr. 15/2024 | 3 |
+| Legea alegerilor parlamentare (Legea nr. 208/2015) | 8 octombrie 2024 | Legea nr. 214/2024 | 2 |
+| Legea alegerilor locale (Legea nr. 115/2015) | 27 iulie 2023 | Legea nr. 256/2023 |  |
+| Codul aerian (Legea nr. 21/2020) | 2 martie 2022 | OUG nr. 17/2022 |  |
+| Concediile medicale (OUG nr. 158/2005) | 1 iulie 2026 | OUG nr. 89/2025 |  |
+| Legea integrității (Legea nr. 176/2010) | 31 august 2026 | Legea nr. 180/2026 | 2 |
+| Legea șomajului (Legea nr. 76/2002) | 9 martie 2026 | OUG nr. 11/2026 |  |
+| Legea drepturilor pacientului (Legea nr. 46/2003) | 16 noiembrie 2026 | Legea nr. 214/2026 |  |
+| Legea drogurilor (Legea nr. 143/2000) | 30 decembrie 2026 | OUG nr. 66/2026 | 3 |
+| Casele de marcat (OUG nr. 28/1999) | 2 februarie 2026 | OG nr. 5/2026 |  |
+| Legea finanțelor publice locale (Legea nr. 273/2006) | 19 decembrie 2026 | OUG nr. 54/2026 | 2 |
+| Legea finanțelor publice (Legea nr. 500/2002) | 24 noiembrie 2026 | OUG nr. 45/2026 |  |
 
 - Textele vin din [romania-law](https://github.com/lexifina/romania-law) (Lexifina, CC0), care le preia de pe Portalul Legislativ.
   Împărțirea în titluri, capitole și secțiuni vine din textele oficiale.
@@ -286,7 +331,15 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
   pragurile din 2026 de la art. 7 și 19 din Legea achizițiilor publice și cei 32 de lei de la art. 129 din Legea drepturilor
   copilului, pentru care actul care le-a stabilit nu a fost găsit.
 - Modificările din 2026 care lipseau din sursă au fost aplicate după textele oficiale: Legea nr. 48/2026, Legea nr. 235/2026,
-  OUG nr. 58/2026 și OUG nr. 62/2026.
+  OUG nr. 58/2026 și OUG nr. 62/2026. La Legea sănătății, Legea persoanelor cu handicap, Legea violenței domestice, OUG nr. 34/2014
+  și Legea cadastrului, formele de după cea din sursă sunt construite din fiecare act modificator din 2025 și 2026.
+- La fel, după actele modificatoare din 2025 și 2026: OUG nr. 158/2005, OUG nr. 28/1999 și legile nr. 176/2010, 76/2002, 46/2003,
+  143/2000, 273/2006 și 500/2002. Punctul 50 din OUG nr. 45/2026 (art. 60 din Legea nr. 500/2002) se aplică din 1 ianuarie 2027.
+- Legile nr. 71/2011 și 187/2012 citează articolele din alte legi pe care le-au modificat. Sursa înlocuiește uneori citatul cu forma de azi
+  a legii citate; aici, articolele pe care niciun act nu le-a modificat direct au textul din Monitorul Oficial.
+- Tabelele de salarii din Legea-cadru nr. 153/2017 sunt în anexe, deci lipsesc. Menținerea salariilor în 2027 apare ca notă la articole.
+- Legea nr. 61/2026, care modifică Legea sănătății, se aplică abia la 30 de zile după intrarea în vigoare a legii bugetului de stat pe
+  2027 și nu este inclusă.
 - Modificările aduse de OUG nr. 58/2026 legilor nr. 304/2022 și 305/2022 se aplică abia după intrarea în vigoare a legii bugetului
   de stat pe 2027 și nu sunt incluse.
 - Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege. Derogările din alte acte nu sunt incluse.
