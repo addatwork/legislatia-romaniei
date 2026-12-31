@@ -189,6 +189,25 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
   art. 207 alin. (4) lit. c)-h) este înlocuită de cea din art. LVIII al Legii nr. 141/2025. Nici deciziile Înaltei Curți de
   Casație și Justiție nu sunt incluse.
 
+## Legea învățământului superior
+
+16 forme, de la intrarea în vigoare (Legea nr. 199/2023, 3 septembrie 2023) până la cea din 19 decembrie 2026.
+
+- Toate formele sunt construite din texte oficiale: legea publicată și actele care o modifică, luate din API-ul oficial al
+  Portalului Legislativ. Fiecare paragraf nou a fost căutat în textul actului.
+- Prima formă cuprinde și Ordonanța de urgență a Guvernului nr. 72/2023 (art. 57, 98 și 128), în vigoare din aceeași zi.
+- Art. 260 alin. (16) spune că modificările făcute prin lege intră în vigoare din anul universitar următor. Aici apar de la data
+  obișnuită, trei zile de la publicare, aceeași cu cea din API-ul oficial. După regula din art. 260, modificările făcute în 2026
+  prin Legile nr. 16, 17 și 133 s-ar aplica din octombrie 2026, iar cele din anii anteriori, din luna octombrie următoare; textul
+  de azi este același.
+- Legea nr. 17/2026 schimbă cerințele pentru locurile de practică (art. 52 și 54) abia din anul universitar 2029-2030, deci schimbarea nu
+  apare încă.
+- Aplicarea art. 147 (minimum 15% din cheltuielile bugetului general consolidat pentru educație) a fost amânată de trei ori, acum
+  până la 1 ianuarie 2028. Articolul are o notă.
+- Derogările din alte acte nu sunt incluse: tariful redus al studenților la transport, în locul celui din art. 128 alin. (3), în
+  2025-2027; valoarea standard a fondului de burse, art. 149 alin. (21) și (22), până la începutul anului universitar 2028-2029; cuantumul
+  burselor din 2026, art. 107 alin. (3). Nici deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
