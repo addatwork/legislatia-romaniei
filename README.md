@@ -227,6 +227,29 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
   2025-2027; valoarea standard a fondului de burse, art. 149 alin. (21) și (22), până la începutul anului universitar 2028-2029; cuantumul
   burselor din 2026, art. 107 alin. (3). Nici deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Acte cu forma actuală, fără istoric
+
+Aceste acte au doar forma de azi. Istoricul lor va fi adăugat mai târziu; până atunci, primul commit al fiecăruia are data
+ultimei modificări.
+
+| Act | Forma din | Ultima modificare |
+|---|---|---|
+| Legea insolvenței (Legea nr. 85/2014) | 18 decembrie 2025 | Legea nr. 239/2025 |
+| Legea registrului comerțului (Legea nr. 265/2022) | 11 decembrie 2026 | OUG nr. 51/2026 |
+| Activitatea PFA, a întreprinderilor individuale și familiale (OUG nr. 44/2008) | 26 noiembrie 2022 | Legea nr. 265/2022 |
+| Sistemul RO e-Factura (OUG nr. 120/2021) | 1 iunie 2026 | Legea nr. 88/2026 |
+| Sistemul RO e-Transport (OUG nr. 41/2022) | 24 aprilie 2025 | OUG nr. 29/2025 (suspendare încheiată la 31 decembrie 2025) |
+| Codul vamal (Legea nr. 86/2006) | 18 decembrie 2025 | Legea nr. 239/2025 |
+| Legea asociațiilor de proprietari (Legea nr. 196/2018) | 19 decembrie 2025 | OUG nr. 82/2025 |
+
+- Textele vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale. Fiecare paragraf a fost căutat
+  în textul inițial și în actele modificatoare din API-ul oficial. Excepție fac cele în care alte legi au înlocuit denumiri
+  („Autoritatea Vamală Română”, „încheierea registratorului de registrul comerțului”), verificate separat.
+- Din Codul vamal au rămas în vigoare 61 de articole; restul au fost abrogate, regulile fiind acum cele din codul vamal al Uniunii Europene.
+- Termenul de la art. 106 din Legea asociațiilor de proprietari a fost prorogat până la 1 ianuarie 2022.
+- Derogările din alte acte (de exemplu cele de la e-Factura din Ordonanța Guvernului nr. 6/2026) și deciziile Înaltei Curți de Casație
+  și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
