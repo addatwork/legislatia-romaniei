@@ -5,7 +5,8 @@ commit datat cu ziua intrării în vigoare, deci `git log` și `git diff` arată
 
 Textele de aici sunt documente de lucru. Autentic este doar textul din Monitorul Oficial.
 
-- `acte/<act>/art-<n>.md`: articolele, în forma în vigoare; anexele, unde există, sunt în `anexa….md`
+- `acte/<act>/art-<n>.md`: articolele, în forma în vigoare; anexele, unde există, sunt în `anexa….md`, iar punctele
+  normelor metodologice în `titlul-<t>-pct-<n>.md`
 - `acte/<act>/act.json`: data intrării în vigoare, actul modificator (o listă, când sunt mai multe
   în aceeași zi), sursa și cuprinsul
 
@@ -85,7 +86,22 @@ articol cu `art-41.md` din 2003.
   art. 25, 334 și 359 și din anexa nr. 2 la titlul VIII au fost scoase texte repetate sau care țin de normele
   metodologice. Au mai fost corectate art. 150 (titlul), 168 alin. (9^3), 474 alin. (1), 495^2 și anexa nr. 1 la titlul VIII.
 - Deciziile Curții Constituționale nr. 650/2022 și 724/2024 apar ca forme separate, cu o notă la articolele atinse.
-- Normele metodologice și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+- Deciziile Înaltei Curți de Casație și Justiție nu sunt incluse. Normele metodologice sunt separat, mai jos.
+
+## Normele metodologice ale Codului fiscal
+
+31 de forme, de la publicare (Hotărârea Guvernului nr. 1/2016, 13 ianuarie 2016) până la cea din 31 martie 2026. Normele au
+puncte în loc de articole, numerotate de la 1 în fiecare titlu, deci un fișier pentru fiecare punct.
+
+- Forma inițială vine din API-ul oficial al Portalului Legislativ. Celelalte sunt formele consolidate ale portalului, preluate din
+  [romanian-law-data](https://github.com/scriptogre/romanian-law-data) (Christian Tanul, CC BY 4.0), fără notele editoriale.
+- Formele din 9 februarie 2016, 6 martie 2023, 30 aprilie și 30 mai 2024, 1 august 2025 și 2 februarie 2026 lipsesc din sursă.
+  Au fost refăcute din forma următoare, în care punctele schimbate de fiecare hotărâre se pot separa.
+- Punctele schimbate în fiecare formă au fost comparate cu cele numite în hotărârile de modificare din API-ul oficial.
+- Punctele anulate de instanțe apar ca forme separate, cu o notă (VIII 79 și 82, VII 42) sau fără textul anulat (VIII 94).
+- Corectate față de portal: IX 83 alin. (1) lit. d), rămas fără sfârșit, și VIII 164, abrogat din 16 octombrie 2020.
+  Tabelele și exemplele de la II 17, 18 și 25 și VII 28 au fost reașezate; celelalte tabele sunt păstrate ca rânduri de text.
+- Cele 57 de anexe (modele de formulare) lipsesc, deci și modificările care le privesc doar pe ele, ca HG nr. 435/2018.
 
 ## Codul de procedură fiscală
 
