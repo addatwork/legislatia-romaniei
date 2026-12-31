@@ -163,6 +163,19 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
 - Anexa nr. 2 (indicatoare, marcaje și semnale), mențiunea despre transpunerea directivelor, regulamentul de aplicare
   (Hotărârea Guvernului nr. 1.391/2006) și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Regulamentul Codului rutier
+
+Regulamentul de aplicare a OUG nr. 195/2002, aprobat prin HG nr. 1.391/2006: 13 forme, de la 26 octombrie 2006 la 19 iulie 2024.
+
+- Forma inițială vine din API-ul oficial al Portalului Legislativ. Celelalte sunt formele consolidate ale portalului, preluate din
+  [romanian-law-data](https://github.com/scriptogre/romanian-law-data) (Christian Tanul, CC BY 4.0), fără notele editoriale.
+- Schimbările dintre forme au fost comparate cu notele portalului, care arată actul modificator al fiecărui articol.
+- Forma din 14 februarie 2015 pierduse litere de la art. 142 și 149, pe care niciun act nu le-a abrogat; au fost puse la loc.
+- Art. 25 alin. (1), în forma dată de HG nr. 815/2023, se aplică de la intrarea în vigoare a ordinului ministrului afacerilor interne
+  prevăzut de OG nr. 11/2023.
+- Diacriticele lipsă din formele vechi au fost completate automat, deci pot rămâne greșeli de scriere.
+- Anexele nr. 1A-1H (modele de procese-verbale și dovezi) lipsesc.
+
 ## Legea societăților
 
 37 de forme, de la cea republicată la 17 noiembrie 2004 până la cea din 18 decembrie 2025 (Legea nr. 31/1990).
