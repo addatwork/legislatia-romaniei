@@ -148,9 +148,14 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
 - Nu vine din surse-oficiale-ro-data, care nu are acest act. Fiecare formă a fost construită din textele din API-ul
   oficial: forma republicată în 2006, apoi modificările din fiecare act, în ordinea intrării lor în vigoare.
 - Rezultatul a fost comparat cu două forme consolidate publicate de primăriile din Lupeni (1 septembrie 2017) și
-  Apahida (14 martie 2024). Formele de după martie 2024 au fost verificate numai cu actele modificatoare.
+  Apahida (14 martie 2024), apoi cu formele consolidate de pe Portalul Legislativ, până la cea din 27 martie 2026, adunate în
+  [romanian-law-data](https://github.com/scriptogre/romanian-law-data) (Christian Tanul, CC BY 4.0).
 - Expresiile înlocuite de Ordonanța Guvernului nr. 21/2014 („tractor agricol sau forestier”, „substanțe psihoactive”)
   apar în toate locurile vizate de ea, la forma gramaticală potrivită.
+- „Subcategoriile” de vehicule au devenit „categorii” la 19 ianuarie 2013 (Legea nr. 203/2012), în toate locurile, ca pe portal.
+- **Denumirile ministerelor** sunt cele din forma consolidată de pe portal, care le-a înlocuit la 1 septembrie 2014. Schimbările
+  vin din acte de reorganizare (OUG nr. 24/2007, 221/2008, 115/2009 și 96/2012), aplicate deci cu întârziere. Unele denumiri
+  sunt și azi cele vechi.
 - Modificarea art. 106^2 alin. (1) prin OUG nr. 7/2026 apare din 1 iulie 2026. Ordonanța spune „data de 1 a lunii
   calendaristice calculate la 5 luni de la data publicării” (25 februarie 2026), ceea ce se poate citi și ca 1 august.
 - Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege.
