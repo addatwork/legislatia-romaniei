@@ -279,7 +279,7 @@ publicată rectificarea lui. Înlocuiește, între altele, legile nr. 350/2001 �
 
 ## Alte legi, cu istoric
 
-57 de legi, cu 1.141 de forme. Formele cu data mai târzie decât ziua de azi nu sunt incluse.
+57 de legi, cu 1.177 de forme. Formele cu data mai târzie decât ziua de azi nu sunt incluse.
 
 ### Din surse-oficiale-ro-data
 
@@ -328,7 +328,7 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 | Transparența decizională (Legea nr. 52/2003) | 4 | 4 aprilie 2003 | 2 martie 2022 |  |
 | Legea evaziunii fiscale (Legea nr. 241/2005) | 10 | 26 august 2005 | 16 mai 2024 |  |
 | Legea spălării banilor (Legea nr. 129/2019) | 14 | 21 iulie 2019 | 26 octombrie 2025 |  |
-| Legea salarizării bugetarilor (Legea-cadru nr. 153/2017) | 27 | 1 iulie 2017 | 19 decembrie 2026 | 9 |
+| Legea salarizării bugetarilor (Legea-cadru nr. 153/2017) | 63 | 1 iulie 2017 | 19 decembrie 2026 |  |
 | Drepturile consumatorilor în contracte (OUG nr. 34/2014) | 10 | 13 iunie 2014 | 27 septembrie 2026 |  |
 | Legea persoanelor cu handicap (Legea nr. 448/2006) | 66 | 1 ianuarie 2007 | 31 august 2026 |  |
 | Legea violenței domestice (Legea nr. 217/2003) | 26 | 27 august 2003 | 28 martie 2026 |  |
@@ -378,7 +378,9 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 - Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege, chiar dacă portalul le-a șters.
 - Legile nr. 71/2011 și 187/2012 citează articolele din alte legi pe care le-au modificat. Sursa înlocuiește uneori citatul cu forma de azi
   a legii citate; aici, articolele pe care niciun act nu le-a modificat direct au textul din Monitorul Oficial.
-- Tabelele de salarii din Legea-cadru nr. 153/2017 sunt în anexe, deci lipsesc. Menținerea salariilor în 2027 apare ca notă la articole.
+- Anexele Legii-cadru nr. 153/2017 (tabelele de salarii) vin din textul publicat și din cele 49 de forme consolidate ale portalului. Tabelele au
+  fost refăcute, iar fiecare modificare apare la data la care a intrat în vigoare. Sumele sunt cele din lege, pentru anul 2022. Salariile
+  plătite efectiv sunt stabilite și prin alte acte, de exemplu OUG nr. 128/2023, 19/2024 și 54/2026. Menținerea lor în 2027 apare ca notă la articole.
 - Modificările aduse de OUG nr. 58/2026 legilor nr. 304/2022 și 305/2022 se aplică abia după intrarea în vigoare a legii bugetului
   de stat pe 2027 și nu sunt incluse.
 - Derogările din alte acte nu sunt incluse.
