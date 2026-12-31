@@ -190,7 +190,7 @@ Regulamentul de aplicare a OUG nr. 195/2002, aprobat prin HG nr. 1.391/2006: 13 
 - Art. 25 alin. (1), în forma dată de HG nr. 815/2023, se aplică de la intrarea în vigoare a ordinului ministrului afacerilor interne
   prevăzut de OG nr. 11/2023.
 - Diacriticele lipsă din formele vechi au fost completate automat, deci pot rămâne greșeli de scriere.
-- Anexele nr. 1A-1H (modele de procese-verbale și dovezi) lipsesc.
+- Anexele nr. 1A-1H (modele de procese-verbale și dovezi) vin din API-ul oficial: forma inițială și hotărârile care le-au schimbat.
 
 ## Legea societăților
 
@@ -268,19 +268,18 @@ publicată rectificarea lui. Înlocuiește, între altele, legile nr. 350/2001 �
 
 - Ambele forme sunt construite din textele din API-ul oficial al Portalului Legislativ: codul publicat și rectificarea.
   Articolele au fost comparate și cu cele din [romania-law](https://github.com/lexifina/romania-law).
-- **Lipsesc anexele nr. 6, 7 și 8**: sunt tabele care și-au pierdut forma în API-ul oficial. Lipsește deci și corectura din anexa
-  nr. 6. Anexele nr. 1-5 sunt incluse.
+- Tabelele din anexele nr. 6, 7 și 8 și-au pierdut forma în API-ul oficial și au fost refăcute.
 
 ## Codul silvic
 
 7 forme, de la intrarea în vigoare (Legea nr. 331/2024, 12 ianuarie 2025) până la cea din 10 decembrie 2026.
 
 - Toate formele sunt construite din textele din API-ul oficial al Portalului Legislativ: legea publicată și cele 6 acte modificatoare.
-- Anexa nr. 1 (termeni și expresii) este inclusă. **Lipsesc anexele nr. 2 și 3**, cu fișe de calcul și tabele.
+- Tabelele din anexele nr. 2 și 3 și-au pierdut forma în API-ul oficial și au fost refăcute.
 
 ## Alte legi, cu istoric
 
-55 de legi, cu 918 de forme. Formele cu data mai târzie decât ziua de azi nu sunt incluse.
+57 de legi, cu 1.141 de forme. Formele cu data mai târzie decât ziua de azi nu sunt incluse.
 
 ### Din surse-oficiale-ro-data
 
@@ -310,51 +309,53 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 |---|---|---|---|---|
 | Regimul contravențiilor (OG nr. 2/2001) | 27 | 24 august 2001 | 27 martie 2026 |  |
 | Legea contenciosului administrativ (Legea nr. 554/2004) | 31 | 6 ianuarie 2005 | 10 iulie 2025 |  |
-| Statutul judecătorilor și procurorilor (Legea nr. 303/2022) | 6 | 16 decembrie 2022 | 19 decembrie 2026 | 2 |
-| Legea organizării judiciare (Legea nr. 304/2022) | 3 | 16 decembrie 2022 | 31 decembrie 2025 | 2 |
-| Legea Consiliului Superior al Magistraturii (Legea nr. 305/2022) | 2 | 16 decembrie 2022 | 31 octombrie 2023 | 1 |
+| Statutul judecătorilor și procurorilor (Legea nr. 303/2022) | 6 | 16 decembrie 2022 | 19 decembrie 2026 |  |
+| Legea organizării judiciare (Legea nr. 304/2022) | 4 | 16 decembrie 2022 | 31 decembrie 2025 |  |
+| Legea Consiliului Superior al Magistraturii (Legea nr. 305/2022) | 2 | 16 decembrie 2022 | 31 octombrie 2023 |  |
 | Legea Curții Constituționale (Legea nr. 47/1992) | 12 | 22 mai 1992 | 8 decembrie 2023 |  |
 | Legea tehnicii legislative (Legea nr. 24/2000) | 11 | 31 martie 2000 | 15 decembrie 2022 |  |
 | Legea contabilității (Legea nr. 82/1991) | 24 | 26 august 2002 | 4 februarie 2025 |  |
-| Legea achizițiilor publice (Legea nr. 98/2016) | 23 | 26 mai 2016 | 1 ianuarie 2026 | 2 |
+| Legea achizițiilor publice (Legea nr. 98/2016) | 23 | 26 mai 2016 | 1 ianuarie 2026 |  |
 | Legea securității și sănătății în muncă (Legea nr. 319/2006) | 6 | 1 octombrie 2006 | 25 iulie 2021 |  |
-| Legea dialogului social (Legea nr. 367/2022) | 4 | 25 decembrie 2022 | 2 decembrie 2023 | 4 |
-| Legea fondului funciar (Legea nr. 18/1991) | 40 | 20 februarie 1991 | 26 decembrie 2026 | 2 |
+| Legea dialogului social (Legea nr. 367/2022) | 4 | 25 decembrie 2022 | 2 decembrie 2023 |  |
+| Legea fondului funciar (Legea nr. 18/1991) | 42 | 20 februarie 1991 | 26 decembrie 2026 |  |
 | Legea cadastrului (Legea nr. 7/1996) | 53 | 24 iunie 1996 | 13 iulie 2026 |  |
 | Legea drepturilor copilului (Legea nr. 272/2004) | 32 | 1 ianuarie 2005 | 30 decembrie 2026 |  |
 | Protecția consumatorilor (OG nr. 21/1992) | 10 | 28 martie 2007 | 11 noiembrie 2023 |  |
-| Aplicarea GDPR (Legea nr. 190/2018) | 2 | 31 iulie 2018 | 1 decembrie 2019 | 1 |
+| Aplicarea GDPR (Legea nr. 190/2018) | 2 | 31 iulie 2018 | 1 decembrie 2019 |  |
 | Legea dreptului de autor (Legea nr. 8/1996) | 22 | 24 iunie 1996 | 1 mai 2022 |  |
 | Accesul la informații publice (Legea nr. 544/2001) | 6 | 22 decembrie 2001 | 17 iulie 2016 |  |
 | Transparența decizională (Legea nr. 52/2003) | 4 | 4 aprilie 2003 | 2 martie 2022 |  |
 | Legea evaziunii fiscale (Legea nr. 241/2005) | 10 | 26 august 2005 | 16 mai 2024 |  |
 | Legea spălării banilor (Legea nr. 129/2019) | 14 | 21 iulie 2019 | 26 octombrie 2025 |  |
 | Legea salarizării bugetarilor (Legea-cadru nr. 153/2017) | 27 | 1 iulie 2017 | 19 decembrie 2026 | 9 |
-| Drepturile consumatorilor în contracte (OUG nr. 34/2014) | 10 | 13 iunie 2014 | 27 septembrie 2026 | 1 |
+| Drepturile consumatorilor în contracte (OUG nr. 34/2014) | 10 | 13 iunie 2014 | 27 septembrie 2026 |  |
 | Legea persoanelor cu handicap (Legea nr. 448/2006) | 66 | 1 ianuarie 2007 | 31 august 2026 |  |
-| Legea violenței domestice (Legea nr. 217/2003) | 26 | 27 august 2003 | 28 martie 2026 | 1 |
+| Legea violenței domestice (Legea nr. 217/2003) | 26 | 27 august 2003 | 28 martie 2026 |  |
 | Punerea în aplicare a Codului civil (Legea nr. 71/2011) | 13 | 1 octombrie 2011 | 30 august 2025 |  |
-| Punerea în aplicare a Codului penal (Legea nr. 187/2012) | 3 | 1 februarie 2014 | 9 iulie 2023 | 1 |
+| Punerea în aplicare a Codului penal (Legea nr. 187/2012) | 3 | 1 februarie 2014 | 9 iulie 2023 |  |
 | Punerea în aplicare a Codului de procedură civilă (Legea nr. 76/2012) | 4 | 15 februarie 2013 | 19 octombrie 2014 |  |
 | Punerea în aplicare a Codului de procedură penală (Legea nr. 255/2013) | 2 | 1 februarie 2014 | 28 iunie 2014 |  |
 | Legea IMM-urilor (Legea nr. 346/2004) | 19 | 1 august 2004 | 12 decembrie 2025 |  |
 | Legea privind faptele de corupție (Legea nr. 78/2000) | 13 | 18 mai 2000 | 23 iulie 2022 |  |
-| Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004) | 17 | 30 august 2004 | 19 octombrie 2025 | 14 |
+| Cooperarea judiciară internațională în materie penală (Legea nr. 302/2004) | 17 | 30 august 2004 | 19 octombrie 2025 |  |
 | Legea executării pedepselor (Legea nr. 254/2013) | 14 | 1 februarie 2014 | 24 martie 2024 |  |
 | Executarea pedepselor neprivative de libertate (Legea nr. 253/2013) | 4 | 1 februarie 2014 | 21 mai 2021 |  |
 | Protecția mediului (OUG nr. 195/2005) | 21 | 29 ianuarie 2006 | 7 aprilie 2022 |  |
 | Indemnizația de creștere a copilului (OUG nr. 111/2010) | 20 | 1 ianuarie 2011 | 19 septembrie 2023 |  |
-| Creditele pentru consumatori (OUG nr. 50/2010) | 8 | 21 iunie 2010 | 17 martie 2024 | 3 |
-| Legea alegerilor parlamentare (Legea nr. 208/2015) | 15 | 27 iulie 2015 | 8 octombrie 2024 | 2 |
+| Creditele pentru consumatori (OUG nr. 50/2010) | 9 | 21 iunie 2010 | 17 martie 2024 |  |
+| Legea alegerilor parlamentare (Legea nr. 208/2015) | 16 | 27 iulie 2015 | 8 octombrie 2024 |  |
 | Legea alegerilor locale (Legea nr. 115/2015) | 7 | 23 mai 2015 | 27 iulie 2023 |  |
 | Codul aerian (Legea nr. 21/2020) | 2 | 19 iunie 2020 | 2 martie 2022 |  |
 | Concediile medicale (OUG nr. 158/2005) | 38 | 1 ianuarie 2006 | 1 iulie 2026 |  |
-| Legea integrității (Legea nr. 176/2010) | 17 | 5 septembrie 2010 | 31 august 2026 | 2 |
+| Legea integrității (Legea nr. 176/2010) | 17 | 5 septembrie 2010 | 31 august 2026 |  |
 | Legea șomajului (Legea nr. 76/2002) | 37 | 1 martie 2002 | 9 martie 2026 |  |
 | Legea drepturilor pacientului (Legea nr. 46/2003) | 15 | 28 februarie 2003 | 16 noiembrie 2026 |  |
 | Legea drogurilor (Legea nr. 143/2000) | 15 | 3 august 2000 | 30 decembrie 2026 | 3 |
 | Casele de marcat (OUG nr. 28/1999) | 32 | 31 martie 1999 | 2 februarie 2026 |  |
-| Legea finanțelor publice locale (Legea nr. 273/2006) | 44 | 1 ianuarie 2007 | 19 decembrie 2026 | 2 |
+| Legea finanțelor publice locale (Legea nr. 273/2006) | 44 | 1 ianuarie 2007 | 19 decembrie 2026 |  |
+| Legea sănătății (Legea nr. 95/2006) | 215 | 1 mai 2006 | 29 decembrie 2026 |  |
+| Legea pensiilor (Legea nr. 360/2023) | 3 | 1 septembrie 2024 | 28 iulie 2025 |  |
 | Legea finanțelor publice (Legea nr. 500/2002) | 25 | 1 ianuarie 2003 | 24 noiembrie 2026 |  |
 
 - Textele vin din [romania-law](https://github.com/lexifina/romania-law) (Lexifina, CC0), care le preia de pe Portalul Legislativ. Forma
@@ -381,17 +382,12 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 - Modificările aduse de OUG nr. 58/2026 legilor nr. 304/2022 și 305/2022 se aplică abia după intrarea în vigoare a legii bugetului
   de stat pe 2027 și nu sunt incluse.
 - Derogările din alte acte nu sunt incluse.
-
-## Acte cu forma actuală
-
-| Act | Forma din | Ultima modificare | Anexe lipsă |
-|---|---|---|---|
-| Legea pensiilor (Legea nr. 360/2023) | 28 iulie 2025 | Legea nr. 141/2025 | 15 |
-| Legea sănătății (Legea nr. 95/2006) | 29 decembrie 2026 | OUG nr. 65/2026 |  |
-
-- Textele vin tot din romania-law. Istoricul lor va fi adăugat mai târziu.
-- Legea nr. 61/2026, care modifică Legea sănătății, se aplică abia la 30 de zile după intrarea în vigoare a legii bugetului de stat pe
-  2027 și nu este inclusă.
+- Legea sănătății a fost republicată în 2015 cu articolele renumerotate. Textul art. 266 alin. (1) și art. 281 alin. (1) lit. g) din
+  2011-2013 nu a fost găsit în forma lui originală. Legea nr. 61/2026, care o modifică, se aplică abia la 30 de zile după intrarea în
+  vigoare a legii bugetului de stat pe 2027 și nu este inclusă.
+- Istoricul Legii pensiilor începe la 1 septembrie 2024, când a intrat în vigoare aproape toată legea.
+- Anexele au fost comparate, cuvânt cu cuvânt, cu textele oficiale. Rândurile de puncte din formulare pot avea altă lungime, iar căsuțele
+  de completat sunt scrise `/_/`. Formula dobânzii anuale efective din OUG nr. 50/2010 a fost rescrisă pe un singur rând.
 
 ## Licență
 
