@@ -87,6 +87,25 @@ articol cu `art-41.md` din 2003.
 - Deciziile Curții Constituționale nr. 650/2022 și 724/2024 apar ca forme separate, cu o notă la articolele atinse.
 - Normele metodologice și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
 
+## Codul de procedură fiscală
+
+74 de forme, de la intrarea în vigoare (Legea nr. 207/2015, 1 ianuarie 2016) până la cea din 19 decembrie 2026.
+
+- Formele consolidate vin tot din surse-oficiale-ro-data (Forever Works, CC BY 4.0), fără notele editoriale.
+  Structura vine din textul publicat în 2015 și din actele modificatoare.
+- Textul publicat în 2015 și fiecare paragraf modificat au fost comparate cu textele din API-ul oficial. Prima formă
+  cuprinde și Ordonanța de urgență a Guvernului nr. 50/2015, în vigoare din aceeași zi.
+- Corectate față de sursă: art. 336 alin. (1) lit. g) este modificat din 7 ianuarie 2023 (sursa: 3 februarie), art. 304
+  alin. (4^1) apare din 10 decembrie 2025 (sursa îl pusese întâi la art. 303), iar art. 163 alin. (8) este abrogat din
+  1 ianuarie 2018. Din câteva forme lipseau texte pe care niciun act nu le-a scos, puse la loc: art. 80 alin. (2) și (3),
+  mențiunile despre directive de la art. 354 și un punct din anexa nr. 1.
+- Textele declarate neconstituționale sunt păstrate, cu o notă, până la modificarea lor prin lege: art. 350 (Decizia
+  nr. 72/2019), art. 213 alin. (8) (Decizia nr. 581/2019) și art. 25 alin. (3) (Decizia nr. 49/2025).
+- Articolele a căror aplicare a fost amânată sau suspendată au o notă: art. 30 alin. (3^1) în 2018, art. 270, 272 și 274
+  în 2020-2022 și art. 7 alin. (10) până la 31 decembrie 2026.
+- Prorogările unor termene de raportare (art. 62 alin. (3) în 2016, art. 291^4 în 2020), derogările din alte acte și deciziile
+  Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Codul de procedură civilă
 
 38 de forme, de la intrarea în vigoare (Legea nr. 134/2010, republicată, 15 februarie 2013) până la cea din
