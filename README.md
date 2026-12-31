@@ -5,7 +5,7 @@ commit datat cu ziua intrării în vigoare, deci `git log` și `git diff` arată
 
 Textele de aici sunt documente de lucru. Autentic este doar textul din Monitorul Oficial.
 
-- `acte/<act>/art-<n>.md`: articolele, în forma în vigoare; anexele, unde există, sunt în `anexa-….md`
+- `acte/<act>/art-<n>.md`: articolele, în forma în vigoare; anexele, unde există, sunt în `anexa….md`
 - `acte/<act>/act.json`: data intrării în vigoare, actul modificator (o listă, când sunt mai multe
   în aceeași zi), sursa și cuprinsul
 
@@ -171,6 +171,23 @@ nr. 195/2002 privind circulația pe drumurile publice, republicată).
 - Deciziile Curții Constituționale nr. 240/2020 (art. 151) și 112/2021 (art. 517) apar ca forme separate, cu o notă.
   Decizia nr. 206/2025 nu apare: privește art. 494 alin. (9), abrogat din 11 iunie 2021.
 - Derogările temporare din alte acte și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
+## Legea învățământului preuniversitar
+
+19 forme, de la intrarea în vigoare (Legea nr. 198/2023, 3 septembrie 2023) până la cea din 19 decembrie 2026.
+
+- Toate formele sunt construite din texte oficiale: legea publicată și actele care o modifică, luate din API-ul oficial al
+  Portalului Legislativ. Fiecare paragraf nou a fost căutat în textul actului.
+- Prima formă cuprinde și Ordonanța de urgență a Guvernului nr. 72/2023 (art. 85 și anexa), în vigoare din aceeași zi.
+- Art. 10 alin. (2) spune că modificările făcute prin lege intră în vigoare din anul școlar următor. Aici apar de la data
+  obișnuită, trei zile de la publicare, aceeași cu cea din API-ul oficial. Pentru cine aplică regula din art. 10, cele șapte legi
+  din 2023-2026 care nu derogă de la ea ar avea efect mai târziu; textul de azi este același.
+- Articolele a căror aplicare a fost amânată sau suspendată prin alte acte au o notă, cu actul și termenul. Începutul anului
+  școlar este socotit la 1 septembrie.
+- Legea nr. 56/2026 (art. 93, manualele gratuite) se aplică din anul școlar 2027-2028, deci nu apare încă.
+- Derogările din alte acte nu sunt incluse. Cea mai importantă: între anii școlari 2025-2026 și 2028-2029, norma didactică de la
+  art. 207 alin. (4) lit. c)-h) este înlocuită de cea din art. LVIII al Legii nr. 141/2025. Nici deciziile Înaltei Curți de
+  Casație și Justiție nu sunt incluse.
 
 ## Licență
 
