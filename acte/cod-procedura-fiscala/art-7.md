@@ -48,12 +48,10 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 
 (9) Procedura de soluționare a contestațiilor nu se realizează în funcție de clasa/subclasa de risc.
 
-(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului. Clasa/Subclasa de risc fiscal se comunică contribuabilului, la cererea acestuia, prin orice mijloc de comunicare care asigură dovada primirii informației, cu excepția cazului în care obiective de interes general justifică restrângerea accesului la această informație.
+(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului.
 
 (11) Contribuabilul nu poate face obiecții cu privire la modul de stabilire a riscului și a clasei/subclasei de risc fiscal în care a fost încadrat.
 
 (12) Procedurile de administrare corespunzătoare fiecărei clase/subclase de risc fiscal se stabilesc prin ordin al președintelui A.N.A.F.
 
 (13) Ordinele prevăzute la alin. (8) și (12) se elaborează în termen de 90 de zile de la data intrării în vigoare a prezentei legi și se publică în Monitorul Oficial al României, Partea I.
-
-> Aplicarea alin. (10) este suspendată până la 31 decembrie 2026: Ordonanța de urgență a Guvernului nr. 13/2026 (Monitorul Oficial nr. 181 din 9 martie 2026).
