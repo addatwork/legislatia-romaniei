@@ -38,6 +38,14 @@ Pentru verificarea încadrării în plafonul anual, cursul de schimb utilizat pe
 
 În cazul unui angajat care se mută în cursul anului la un alt angajator unde obține venituri din salarii la funcția de bază, verificarea încadrării în plafonul anual a sumelor, suportate de angajați, pentru dobândirea de acțiuni, obligațiuni și/sau titluri de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile (Exchange Traded Fund - ETF) definite potrivit legislației în materie, prin intermediul entităților prevăzute la art. 96^1 alin. (1), pentru care se acordă deducerea, se efectuează în baza documentelor justificative eliberate de către angajatorul anterior prin care se atestă nivelul deducerilor acordate până la momentul mutării.
 
+(vii) contribuțiile în conturile de economii și de investiții CEID suportate de angajați, potrivit legii.
+
+Sumele se deduc din veniturile lunii în care s-a efectuat plata contribuțiilor, pe baza documentelor justificative eliberate de către administratorii de conturi de economii și de investiții CEI-D, prevăzuți de lege, indiferent de numărul acestora.
+
+Documentul justificativ cuprinde cel puțin următoarele elemente: datele de identificare ale persoanei fizice, data decontării tranzacției, valoarea contribuției, precum și tipul de cont.
+
+În situația în care angajatul se mută în cursul lunii la un alt angajator unde obține venituri din salarii la funcția de bază, deducerea contribuțiilor la acesta pentru luna curentă se poate efectua în baza documentelor justificative eliberate de către angajatorul anterior privind cuantumul deducerilor acordate pentru aceeași lună până la momentul mutării.
+
 b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 10% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
 
 (2^1) În cazul avantajelor în bani și/sau în natură primite de la terți ca urmare a prevederilor contractului individual de muncă, a unui raport de serviciu, act de detașare sau a unui statut special prevăzut de lege ori a unei relații contractuale între părți, după caz, obligația de calcul, reținere, plată și declarare a impozitului revine, după cum urmează:

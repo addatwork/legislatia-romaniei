@@ -38,4 +38,6 @@ c) statul de plată aferent veniturilor din salarii și asimilate salariilor, ob
 
 6. Prosumatorii persoane fizice, altele decât cele organizate conform Ordonanței de urgență a Guvernului nr. 44/2008 privind desfășurarea activităților economice de către persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale, aprobată cu modificări și completări prin Legea nr. 182/2016, pentru veniturile obținute din vânzarea energiei electrice la furnizorii de energie electrică cu care respectivii prosumatori au încheiate contracte de furnizare a energiei electrice, dacă centralele electrice de producere a energiei electrice din surse regenerabile pe care le dețin au puterea electrică instalată de cel mult 27 kW pe loc de consum.
 
+6^1. persoanele fizice, titulari și/sau moștenitori ai conturilor de economii și de investiții CEI-S, pentru veniturile reprezentând sumele retrase din aceste conturi, potrivit legii.
+
 7. Abrogat.

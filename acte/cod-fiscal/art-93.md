@@ -18,6 +18,8 @@ Același regim fiscal se aplică și veniturilor realizate la prima tranzacțion
 
 d) veniturile aferente titlurilor de plată obținute de persoanele îndreptățite potrivit legii, titularii inițiali aflați în evidența Comisiei Centrale pentru Stabilirea Despăgubirilor sau moștenitorii acestora.
 
+e) veniturile realizate în conturile de economii și de investiții CEI, pe perioada deținerii acestora, potrivit legii.
+
 (2) Nu generează venituri impozabile următoarele:
 
 a) transferul de titluri de valoare și/sau aur de investiții la momentul dobândirii acestora cu titlu de moștenire ori donație;
@@ -51,3 +53,5 @@ k) transferurile de proprietate asupra valorilor mobiliare la momentul constitui
 l) operațiunile efectuate în condițiile prevăzute la art. 32 și 33;
 
 m) aportul în natură reprezentând acțiuni emise de societăți/părți sociale, în conformitate cu prevederile Legii nr. 31/1990, republicată, cu modificările și completările ulterioare.
+
+n) transferul, integral sau parțial, al activelor acumulate de titulari în conturile de economii și de investiții CEI, în alte conturi de același tip și cu același titular, precum și transferul activelor din contul titularului decedat în contul moștenitorilor, potrivit legii.

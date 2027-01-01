@@ -30,7 +30,17 @@ g) păstrarea unui loc fix de activitate numai pentru o combinație a activită�
 
 (5) Prin excepție de la prevederile alin. (1) și (2), un nerezident este considerat a avea un sediu permanent în România, în ceea ce privește activitățile pe care o persoană, alta decât un agent cu statut independent, le întreprinde în numele nerezidentului, dacă persoana acționează în România în numele nerezidentului și dacă este îndeplinită una dintre următoarele condiții:
 
-a) persoana este autorizată și exercită în România autoritatea de a încheia contracte în numele nerezidentului, cu excepția cazurilor în care activitățile respective sunt limitate la cele prevăzute la alin. (4) lit. a)-f);
+a) persoana este autorizată și exercită în România autoritatea de a încheia contracte sau are în mod curent rolul principal în procesul de încheiere a contractelor care se semnează în mod obișnuit, fără modificări semnificative din partea societății nerezidente, iar aceste contracte sunt:
+
+(i) în numele societății nerezidente; sau
+
+(ii) pentru a transfera dreptul de proprietate sau pentru a acorda dreptul de utilizare a unor proprietăți deținute de către acea societate sau pe care acea societate are dreptul de a le utiliza; sau
+
+(iii) pentru prestarea unor servicii de către acea societate nerezidentă,
+
+cu excepția cazurilor în care activitățile respective sunt limitate la cele prevăzute la alin. (4) lit. a)-f).
+
+Expresia «încheie contracte» vizează situațiile în care un contract este încheiat fără nicio negociere activă a termenilor acelui contract sau este încheiat în România, conform legii, chiar dacă acel contract este semnat în afara României. O persoană care negociază în România toate elementele și detaliile unui contract care angajează compania nerezidentă se consideră că a încheiat contractul în România, chiar dacă acel contract este semnat de o altă persoană în afara României;
 
 b) persoana menține în România un stoc de produse sau bunuri din care livrează produse sau bunuri în numele nerezidentului.
 

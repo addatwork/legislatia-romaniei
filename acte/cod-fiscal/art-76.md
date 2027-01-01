@@ -68,7 +68,7 @@ s) orice alte sume sau avantaje în bani ori în natură.
 
 a) utilizarea oricărui bun, inclusiv a unui vehicul de orice tip, din patrimoniul afacerii sau închiriat de la o terță persoană, în scop personal, cu excepția deplasării pe distanță dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității;
 
-a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-j), pentru partea care depășește limitele prevăzute la alin. (4^1);
+a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-k), pentru partea care depășește limitele prevăzute la alin. (4^1);
 
 b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței, altele decât cele care se încadrează în limitele prevăzute la alin. (4^1) lit. b) și c);
 
@@ -194,6 +194,8 @@ Suma se acordă unui singur părinte, astfel cum este definit la art. 77 alin. (
 
 j) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite.
 
+k) contribuțiile în conturile de economii și de investiții CEI-D, potrivit legii, suportate de angajator pentru angajații proprii, la locul unde se află funcția de bază, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
+
 (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
@@ -214,4 +216,6 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 (13) Sumele reprezentând diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite, se consideră venituri aferente fiecăreia dintre lunile în care este scadent creditul, respectiv luna în care se înregistrează în cont dobânda aferentă depozitului.
 
-(14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+(13^1) Sumele reprezentând contribuții efectuate în conturile de economii și de investiții CEI-D potrivit legii, suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. k), se consideră venituri aferente lunii în care s-a efectuat plata.
+
+(14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13^1) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.

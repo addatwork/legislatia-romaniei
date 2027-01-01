@@ -68,6 +68,8 @@ k) în cazul activelor neamortizabile prevăzute la art. 28 alin. (4), cheltuiel
 
 (4^2) Sunt cheltuieli deductibile contravaloarea testelor medicale de diagnosticare a infecției COVID-19 efectuate pentru contribuabil, cu scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității, individual sau într-o formă de asociere, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
 
+(4^3) Sunt cheltuieli deductibile cheltuielile reprezentând contribuții efectuate în conturile de economii și de investiții CEID, potrivit legii, plătite de către contribuabil, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere.
+
 (5) Următoarele cheltuieli sunt deductibile limitat:
 
 a) cheltuielile pentru acordarea de burse private, efectuate conform legii, în limita unei cote de 5% din baza de calcul determinată conform alin. (6);

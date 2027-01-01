@@ -17,3 +17,5 @@ c) câștiguri din transferul titlurilor de valoare și orice alte operațiuni c
 d) câștiguri din transferul aurului de investiții, definit potrivit legii;
 
 e) venituri din lichidarea unei persoane juridice.
+
+f) venituri reprezentând sumele retrase din conturile de economii și de investiții CEI, respectiv CEI-D și CEI-S, potrivit legii.
