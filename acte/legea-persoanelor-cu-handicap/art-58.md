@@ -59,3 +59,5 @@ c) adulții cu handicap grav sau accentuat care realizează venituri, aflați î
 (13) În situația în care din calculul prestațiilor prevăzute la alin. (4) și (5) rezultă fracțiuni în bani, acestea se rotunjesc la un leu în favoarea beneficiarilor.
 
 (14) Drepturile restante aferente deciziilor emise și neplătite în anul 2006 pentru persoanele cu handicap vizual, stabilite în baza Ordonanței de urgență a Guvernului nr. 102/1999 privind protecția specială și încadrarea în muncă a persoanelor cu handicap, aprobată cu modificări și completări prin Legea nr. 519/2002, cu modificările și completările ulterioare, se asigură și se plătesc de către Ministerul Muncii și Justiției Sociale prin agențiile pentru plăți și inspecție socială județene, respectiv a municipiului București.
+
+> Din 1 ianuarie 2027, indemnizația de la alin. (3) crește cu 4,5% față de cea din decembrie 2026: Ordonanța de urgență a Guvernului nr. 54/2026 (Monitorul Oficial nr. 1.038 din 19 decembrie 2026).
