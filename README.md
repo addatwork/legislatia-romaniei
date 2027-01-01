@@ -90,7 +90,7 @@ articol cu `art-41.md` din 2003.
 
 ## Normele metodologice ale Codului fiscal
 
-31 de forme, de la publicare (Hotărârea Guvernului nr. 1/2016, 13 ianuarie 2016) până la cea din 31 martie 2026. Normele au
+32 de forme, de la publicare (Hotărârea Guvernului nr. 1/2016, 13 ianuarie 2016) până la cea din 31 martie 2026. Normele au
 puncte în loc de articole, numerotate de la 1 în fiecare titlu, deci un fișier pentru fiecare punct.
 
 - Forma inițială vine din API-ul oficial al Portalului Legislativ. Celelalte sunt formele consolidate ale portalului, preluate din
@@ -101,7 +101,11 @@ puncte în loc de articole, numerotate de la 1 în fiecare titlu, deci un fișie
 - Punctele anulate de instanțe apar ca forme separate, cu o notă (VIII 79 și 82, VII 42) sau fără textul anulat (VIII 94).
 - Corectate față de portal: IX 83 alin. (1) lit. d), rămas fără sfârșit, și VIII 164, abrogat din 16 octombrie 2020.
   Tabelele și exemplele de la II 17, 18 și 25 și VII 28 au fost reașezate; celelalte tabele sunt păstrate ca rânduri de text.
-- Cele 57 de anexe (modele de formulare) lipsesc, deci și modificările care le privesc doar pe ele, ca HG nr. 435/2018.
+- Cele 57 de anexe în vigoare (modele de formulare) și cele abrogate vin din API-ul oficial: forma inițială și hotărârile care le-au
+  schimbat. Au fost comparate cu formele consolidate ale portalului. Celulele unite sunt păstrate ca celule goale, iar căsuțele de bifat
+  sunt scrise „[ ]”. Anexa nr. 18 la titlul VIII a fost reașezată manual.
+- Modelele din anexele nr. 33 și 34 la titlul VIII sunt publicate din 30 aprilie 2024 doar ca imagini, deci textul lor lipsește. Din anexa
+  nr. 40 la titlul VIII (machetele timbrelor) sunt păstrate dimensiunile, nu și desenele.
 
 ## Codul de procedură fiscală
 
