@@ -397,7 +397,8 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 
 ## Legi cu forma actuală
 
-10 legi, cu 23 de forme. La primele nouă, istoricul începe cu forma din care au fost preluate și urmează să fie completat.
+20 de legi, cu 42 de forme. La Legea nr. 196/2016 istoricul e complet. La celelalte începe cu forma din care au fost preluate și urmează să fie
+completat.
 
 | Act | Forme | Prima formă | Forma de azi |
 |---|---|---|---|
@@ -411,12 +412,25 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 | Legea partidelor politice (Legea nr. 14/2003) | 1 | 10 iunie 2015 | 10 iunie 2015 |
 | Legea avocaților (Legea nr. 51/1995) | 2 | 15 aprilie 2023 | 6 iulie 2026 |
 | Venitul minim de incluziune (Legea nr. 196/2016) | 4 | 1 aprilie 2023 | 14 aprilie 2026 |
+| Finanțarea partidelor politice și a campaniilor electorale (Legea nr. 334/2006) | 3 | 19 septembrie 2020 | 13 februarie 2021 |
+| Legea alegerilor prezidențiale (Legea nr. 370/2004) | 1 | 10 mai 2024 | 10 mai 2024 |
+| Legea alegerilor europarlamentare (Legea nr. 33/2007) | 3 | 15 februarie 2013 | 13 februarie 2014 |
+| Actele de stare civilă (Legea nr. 119/1996) | 2 | 27 martie 2025 | 6 iulie 2026 |
+| Libera circulație în străinătate și pașapoartele (Legea nr. 248/2005) | 1 | 15 martie 2025 | 15 martie 2025 |
+| Legea concurenței (Legea nr. 21/1996) | 2 | 26 iunie 2025 | 13 martie 2026 |
+| Legea notarilor publici (Legea nr. 36/1995) | 1 | 6 decembrie 2024 | 6 decembrie 2024 |
+| Legea Poliției Române (Legea nr. 218/2002) | 1 | 25 august 2022 | 25 august 2022 |
+| Legea energiei electrice și a gazelor naturale (Legea nr. 123/2012) | 3 | 19 decembrie 2025 | 26 iulie 2026 |
+| Regimul deșeurilor (OUG nr. 92/2021) | 2 | 15 mai 2025 | 11 iulie 2026 |
 
 - Textele vin din [romania-law](https://github.com/lexifina/romania-law) (Lexifina, CC0), iar Legea nr. 196/2016 din
   [romanian-law-data](https://github.com/scriptogre/romanian-law-data) (Christian Tanul, CC BY 4.0). Au fost comparate între ele și cu
   actele modificatoare din API-ul oficial al Portalului Legislativ. Capitolele și anexele vin din textele oficiale.
 - Modificările mai noi decât sursa au fost aplicate după textul oficial al actelor.
 - Art. 34^2 din Legea cetățeniei (dosarul electronic) se aplică din 30 noiembrie 2026: Legea nr. 104/2026 a amânat termenul de la 30 iunie.
+- Legea nr. 33/2007 a fost republicată în august 2012, dar textul republicat se aplică din 15 februarie 2013, odată cu Codul de procedură civilă.
+  Formele ei sunt refăcute din textul publicat și din cele două acte care l-au modificat, apoi comparate cu forma de pe portal.
+- Lipsesc anexele publicate doar ca imagine: cele 12 modele de acte din Legea nr. 119/1996 și anexele 4 și 5 din OUG nr. 92/2021.
 - Din Legea nr. 161/2003 lipsește Cartea a II-a, care doar modifică alte legi.
 - Legea nr. 196/2016 a fost modificată de mai multe ori înainte să se aplice; istoricul începe la 1 aprilie 2023, cu aceste modificări incluse.
 - Mențiunile despre transpunerea directivelor europene și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
