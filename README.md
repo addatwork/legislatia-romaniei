@@ -395,6 +395,32 @@ Pe site și în `act.json` (`anexe_lipsa`) scrie câte anexe lipsesc.
 - Anexele au fost comparate, cuvânt cu cuvânt, cu textele oficiale. Rândurile de puncte din formulare pot avea altă lungime, iar căsuțele
   de completat sunt scrise `/_/`. Formula dobânzii anuale efective din OUG nr. 50/2010 a fost rescrisă pe un singur rând.
 
+## Legi cu forma actuală
+
+10 legi, cu 23 de forme. La primele nouă, istoricul începe cu forma din care au fost preluate și urmează să fie completat.
+
+| Act | Forme | Prima formă | Forma de azi |
+|---|---|---|---|
+| Asociațiile și fundațiile (OG nr. 26/2000) | 4 | 8 octombrie 2024 | 6 noiembrie 2026 |
+| Legea ordinii și liniștii publice (Legea nr. 61/1991) | 1 | 13 iunie 2026 | 13 iunie 2026 |
+| Transparența în exercitarea demnităților publice (Legea nr. 161/2003) | 5 | 29 mai 2023 | 14 decembrie 2026 |
+| Legea locuinței (Legea nr. 114/1996) | 1 | 30 iulie 2022 | 30 iulie 2022 |
+| Combaterea discriminării (OG nr. 137/2000) | 1 | 2 iulie 2022 | 2 iulie 2022 |
+| Legea cetățeniei (Legea nr. 21/1991) | 3 | 15 martie 2025 | 30 noiembrie 2026 |
+| Asigurarea obligatorie auto, RCA (Legea nr. 132/2017) | 1 | 13 decembrie 2025 | 13 decembrie 2025 |
+| Legea partidelor politice (Legea nr. 14/2003) | 1 | 10 iunie 2015 | 10 iunie 2015 |
+| Legea avocaților (Legea nr. 51/1995) | 2 | 15 aprilie 2023 | 6 iulie 2026 |
+| Venitul minim de incluziune (Legea nr. 196/2016) | 4 | 1 aprilie 2023 | 14 aprilie 2026 |
+
+- Textele vin din [romania-law](https://github.com/lexifina/romania-law) (Lexifina, CC0), iar Legea nr. 196/2016 din
+  [romanian-law-data](https://github.com/scriptogre/romanian-law-data) (Christian Tanul, CC BY 4.0). Au fost comparate între ele și cu
+  actele modificatoare din API-ul oficial al Portalului Legislativ. Capitolele și anexele vin din textele oficiale.
+- Modificările mai noi decât sursa au fost aplicate după textul oficial al actelor.
+- Art. 34^2 din Legea cetățeniei (dosarul electronic) se aplică din 30 noiembrie 2026: Legea nr. 104/2026 a amânat termenul de la 30 iunie.
+- Din Legea nr. 161/2003 lipsește Cartea a II-a, care doar modifică alte legi.
+- Legea nr. 196/2016 a fost modificată de mai multe ori înainte să se aplice; istoricul începe la 1 aprilie 2023, cu aceste modificări incluse.
+- Mențiunile despre transpunerea directivelor europene și deciziile Înaltei Curți de Casație și Justiție nu sunt incluse.
+
 ## Licență
 
 Textele oficiale ale legilor nu sunt protejate de drepturi de autor (Legea nr. 8/1996, art. 9).
